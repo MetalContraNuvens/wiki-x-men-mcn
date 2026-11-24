@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - v5
+    paths:
+      - 'Publicar-Wiki/**'
   workflow_dispatch:
 
 permissions:
@@ -12,7 +14,7 @@ permissions:
 
 jobs:
   deploy-v5:
-    if: ${{ github.repository == 'jackyzha0/quartz' }}
+    if: ${{ github.repository == 'MetalContraNuvens/wiki-x-men-mcn' }}
     runs-on: ubuntu-latest
     name: Deploy v5 to Cloudflare Pages
     steps:
@@ -50,7 +52,7 @@ jobs:
         run: npm run check
 
       - name: Build Quartz
-        run: npx quartz build -d docs -v
+        run: npx quartz build -d Publicar-Wiki -v
 
       - name: Deploy to Cloudflare Pages
         uses: AdrianGonz97/refined-cf-pages-action@v1
@@ -58,7 +60,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           githubToken: ${{ secrets.GITHUB_TOKEN }}
-          projectName: quartz
+          projectName: wiki-x-men-mcn
           deploymentName: v5 Branch Preview
           branch: v5
           directory: public
