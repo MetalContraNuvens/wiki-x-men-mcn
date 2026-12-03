@@ -13,6 +13,7 @@ on:
       - 'tsconfig.json'
       - 'package.json'
       - 'package-lock.json'
+      - '.github/workflows/deploy-v5.yaml'
   workflow_dispatch:
 
 permissions:
