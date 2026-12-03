@@ -4,7 +4,7 @@ description: Organizações e interesses descritos no material público aprovado
 aliases: []
 ---
 
-# Facções de Coronado City
+# Facções em disputa
 
 ## X-Corp
 

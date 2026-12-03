@@ -72,6 +72,6 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           githubToken: ${{ secrets.GITHUB_TOKEN }}
           projectName: wiki-x-men-mcn
-          deploymentName: X-MEN // Coronado 1997
+          deploymentName: X-MEN // Arquivo Público
           branch: v5
           directory: public
