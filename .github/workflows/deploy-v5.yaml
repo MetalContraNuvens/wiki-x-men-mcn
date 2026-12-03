@@ -1,4 +1,4 @@
-name: Deploy v5 Preview
+name: Deploy public wiki
 
 on:
   push:
@@ -6,6 +6,13 @@ on:
       - v5
     paths:
       - 'Publicar-Wiki/**'
+      - 'quartz.config.yaml'
+      - 'quartz.config.default.yaml'
+      - 'quartz/styles/**'
+      - 'quartz/**'
+      - 'tsconfig.json'
+      - 'package.json'
+      - 'package-lock.json'
   workflow_dispatch:
 
 permissions:
@@ -16,7 +23,7 @@ jobs:
   deploy-v5:
     if: ${{ github.repository == 'MetalContraNuvens/wiki-x-men-mcn' }}
     runs-on: ubuntu-latest
-    name: Deploy v5 to Cloudflare Pages
+    name: Deploy public wiki to Cloudflare Pages
     steps:
       - uses: actions/checkout@v6
         with:
@@ -43,10 +50,10 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-plugins-
 
-      - run: npm install
+      - run: npm ci
 
       - name: Install Quartz plugins
-        run: npx quartz plugin install
+        run: npx quartz plugin install --from-config
 
       - name: Check types and style
         run: npm run check
@@ -61,6 +68,6 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           githubToken: ${{ secrets.GITHUB_TOKEN }}
           projectName: wiki-x-men-mcn
-          deploymentName: v5 Branch Preview
+          deploymentName: X-MEN // Coronado 1997
           branch: v5
           directory: public

@@ -23,6 +23,8 @@
     ".quartz/**/src/**",
     ".quartz/**/test/**",
     "node_modules/**",
+    "quartz.config.ts",
+    "quartz.layout.ts",
     "quartz/cli/tui/**"
   ]
 }
