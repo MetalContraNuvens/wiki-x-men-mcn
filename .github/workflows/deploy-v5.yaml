@@ -5,15 +5,15 @@ on:
     branches:
       - v5
     paths:
-      - 'Publicar-Wiki/**'
-      - 'quartz.config.yaml'
-      - 'quartz.config.default.yaml'
-      - 'quartz/styles/**'
-      - 'quartz/**'
-      - 'tsconfig.json'
-      - 'package.json'
-      - 'package-lock.json'
-      - '.github/workflows/deploy-v5.yaml'
+      - "Publicar-Wiki/**"
+      - "quartz.config.yaml"
+      - "quartz.config.default.yaml"
+      - "quartz/styles/**"
+      - "quartz/**"
+      - "tsconfig.json"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/deploy-v5.yaml"
   workflow_dispatch:
 
 permissions:
@@ -56,8 +56,11 @@ jobs:
       - name: Install Quartz plugins
         run: npx tsx ./quartz/plugins/loader/install-plugins.ts
 
-      - name: Check types and style
-        run: npm run check
+      - name: Check TypeScript
+        run: npx tsc --noEmit
+
+      - name: Check site formatting
+        run: npx prettier .github/workflows/deploy-v5.yaml quartz.config.yaml quartz/styles/custom.scss tsconfig.json "Publicar-Wiki/**/*.md" --check
 
       - name: Build Quartz
         run: npx quartz build -d Publicar-Wiki -v

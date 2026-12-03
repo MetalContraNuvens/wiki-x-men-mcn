@@ -11,11 +11,16 @@ body {
     radial-gradient(ellipse at 12% 0%, rgba(0, 212, 230, 0.07), transparent 42rem),
     linear-gradient(rgba(255, 255, 255, 0.012) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.012) 1px, transparent 1px);
-  background-size: auto, 36px 36px, 36px 36px;
+  background-size:
+    auto,
+    36px 36px,
+    36px 36px;
   background-attachment: fixed;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   letter-spacing: 0.035em;
 }
 
@@ -26,7 +31,9 @@ h1 {
 
 a {
   text-underline-offset: 0.2em;
-  transition: color 140ms ease, text-shadow 140ms ease;
+  transition:
+    color 140ms ease,
+    text-shadow 140ms ease;
 }
 
 a:hover {
