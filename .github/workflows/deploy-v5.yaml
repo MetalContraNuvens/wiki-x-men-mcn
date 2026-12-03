@@ -53,7 +53,7 @@ jobs:
       - run: npm ci
 
       - name: Install Quartz plugins
-        run: npx quartz plugin install --from-config
+        run: npx tsx ./quartz/plugins/loader/install-plugins.ts
 
       - name: Check types and style
         run: npm run check
