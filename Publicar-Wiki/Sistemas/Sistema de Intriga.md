@@ -34,19 +34,19 @@ O tom percebido durante a fase de Diálogo converte-se no **Tratamento** mecâni
 
 ### 2.1. Tabela de Níveis de Tratamento
 
-| Nível de Tratamento | Valor de Postura (VP) | Descrição do Tom                                       | Exemplo Cênico                                    |
+| Nível de Tratamento | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|Valor de Postura (VP)]] | Descrição do Tom                                       | Exemplo Cênico                                    |
 | :------------------ | :-------------------: | :----------------------------------------------------- | :------------------------------------------------ |
-| **Solenidade**      |       **VP 7**        | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência com um Rei em seu trono.                |
-| **Formal**          |       **VP 5**        | Educação refinada, compostura profissional.            | Comerciante atendendo cliente de alto status.     |
-| **Informal**        |       **VP 3**        | Linguagem despojada, irreverente ou cotidiana.         | Conversa entre amigos em uma taverna.             |
-| **Emocional**       |       **VP 1**        | Emoções à flor da pele, descontrole ou tensão verbal.  | Discussão acalorada ou briga de taverna.          |
-| **Animalesco**      |       **VP 0**        | Ausência total de civilidade ou pudor.                 | Violência verbal, escatologia e intimidação crua. |
+| **Solenidade**      |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 7**        | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência com um Rei em seu trono.                |
+| **Formal**          |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 5**        | Educação refinada, compostura profissional.            | Comerciante atendendo cliente de alto status.     |
+| **Informal**        |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 3**        | Linguagem despojada, irreverente ou cotidiana.         | Conversa entre amigos em uma taverna.             |
+| **Emocional**       |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 1**        | Emoções à flor da pele, descontrole ou tensão verbal.  | Discussão acalorada ou briga de taverna.          |
+| **Animalesco**      |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 0**        | Ausência total de civilidade ou pudor.                 | Violência verbal, escatologia e intimidação crua. |
 
 ### 2.2. Mecânica do Valor de Postura
 
 $$\text{Valor de Postura (VP)} = \text{Tabela de Tratamento}$$
 
-Qualquer **Influência** (dano psíquico) aplicada por uma Manobra só reduz a **Compostura** do alvo na quantidade em que **exceder** o seu Valor de Postura (VP).
+Qualquer **Influência** (dano psíquico) aplicada por uma Manobra só reduz a **[[Sistemas/Sistema de Intriga#32-compostura|Compostura]]** do alvo na quantidade em que **exceder** o seu Valor de Postura (VP).
 
 ---
 
@@ -68,8 +68,8 @@ A **Compostura** é a reserva de saúde psicológica e capacidade de resistênci
 
 $$\mathbf{Compostura = 3 \times Graduação\ em\ Vontade}$$
 
-- **Perda de Compostura:** Quando a Influência de um ataque excede o VP do alvo, a Compostura é reduzida pelo valor excedente.
-- **Derrota em Intriga:** Quando a Compostura chega a **zero (0)**, o personagem é derrotado e sofre os efeitos dos **Níveis de Efetividade da Intriga (NEI)**. A Compostura não atinge valores negativos e retorna ao total após a resolução das consequências.
+- **Perda de Compostura:** Quando a Influência de um ataque excede o [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] do alvo, a Compostura é reduzida pelo valor excedente.
+- **Derrota em Intriga:** Quando a Compostura chega a **zero (0)**, o personagem é derrotado e sofre os efeitos dos **Níveis de Efetividade da Intriga ([[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]])**. A Compostura não atinge valores negativos e retorna ao total após a resolução das consequências.
 
 ---
 
@@ -87,16 +87,16 @@ A **Frustração** é a salvaguarda final para impedir a derrota imediata quando
 
 ### 3.4. Níveis de Efetividade da Intriga (NEI)
 
-Ao ser derrotado, o personagem deve aceitar Níveis de Efetividade da Intriga (NEI) para absorver a Influência excedente até que sua Compostura retorne a um valor maior que zero.
+Ao ser derrotado, o personagem deve aceitar Níveis de Efetividade da Intriga (NEI) para absorver a Influência excedente até que sua [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] retorne a um valor maior que zero.
 
 $$ \begin{aligned}
-\mathbf{1º\ NEI} &\implies \text{Reduz } (2 + \text{VP}) \text{ de Influência} \\
-\mathbf{2º\ NEI} &\implies \text{Reduz } (3 + \text{VP}) \text{ de Influência} \\
-\mathbf{3º\ NEI} &\implies \text{Reduz } (5 + \text{VP}) \text{ de Influência} \\
+\mathbf{1º\ NEI} &\implies \text{Reduz } (2 + \text{[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]]}) \text{ de Influência} \\
+\mathbf{2º\ NEI} &\implies \text{Reduz } (3 + \text{[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]]}) \text{ de Influência} \\
+\mathbf{3º\ NEI} &\implies \text{Reduz } (5 + \text{[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]]}) \text{ de Influência} \\
 \mathbf{4º\ NEI} &\implies \text{Reduz toda a Influência restante (Capitulação Absoluta)}
 \end{aligned}$$
 
-> **Obrigatoriedade Interpretativa:** Ao aceitar um NEI, o jogador fica estritamente vinculado à consequência da Manobra. O descumprimento ou má interpretação das obrigações do NEI autoriza o Narrador a impor pontos de Frustração adicionais na narrativa.
+> **Obrigatoriedade Interpretativa:** Ao aceitar um NEI, o jogador fica estritamente vinculado à consequência da Manobra. O descumprimento ou má interpretação das obrigações do NEI autoriza o Narrador a impor pontos de [[Sistemas/Sistema de Intriga#33-frustração|Frustração]] adicionais na narrativa.
 
 ---
 
@@ -129,7 +129,7 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
   * *Falha Crítica:* $-2B$ nas Manobras do aliado até o fim da intriga.
   * *1 GS:* Soma metade da graduação em Persuasão/Manipulação (arredondado para baixo) por GS nas rolagens do aliado.
   * *2 GS:* $+1B$ de Apoio para cada graduação que você possuir na especialidade utilizada pelo aliado.
-  * *3 GS:* O interlocutor passa a ser afetado pelo menor VP da dupla.
+  * *3 GS:* O interlocutor passa a ser afetado pelo menor [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] da dupla.
   * *4 GS:* O aliado pode utilizar a sua Influência na Manobra no lugar da dele.
 
 ### 5.2. Coação
@@ -140,17 +140,17 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
   * *1 GS:* Substitui a Influência da Manobra pelo Dano da Arma.
   * *2 GS:* Soma o Dano da Arma nos testes de Persuasão/Manipulação ($-1$ por metro além do alcance).
   * *3 GS:* Permite realizar uma *Intriga Rápida com Atletismo*.
-  * *4 GS:* Impõe $+1\text{ DI}$ no alvo para cada ponto de VA que você possuir.
+  * *4 GS:* Impõe $+1\text{ [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}$ no alvo para cada ponto de VA que você possuir.
 
 ### 5.3. Etiqueta
 * **Teste:** `Status + Criação` vs. `Defesa de Intriga (DI)`.
-* **Função:** Utiliza polidez e protocolo para anular o Valor de Postura (VP) do alvo.
+* **Função:** Utiliza polidez e protocolo para anular o [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|Valor de Postura (VP)]] do alvo.
 * **Resultados por GS:**
   * *Falha Crítica:* $-1B$ até o fim da intriga.
-  * *1 GS:* Ignora 1 ponto de VP do oponente. Permite *Intriga Rápida com Status*.
-  * *2 GS:* Ignora 2 pontos de VP do oponente. Recebe Efeitos de Idioma no comum.
-  * *3 GS:* Ignora 3 pontos de VP do oponente. Ignora a Astúcia na DI do interlocutor.
-  * *4 GS:* Ignora 5 pontos de VP do oponente. Converte dados Bônus de Idioma em Dados de Teste ($D$).
+  * *1 GS:* Ignora 1 ponto de [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] do oponente. Permite *Intriga Rápida com Status*.
+  * *2 GS:* Ignora 2 pontos de [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] do oponente. Recebe [[Sistemas/Sistema de Intriga#81-efeitos-de-idioma|Efeitos de Idioma]] no comum.
+  * *3 GS:* Ignora 3 pontos de [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] do oponente. Ignora a Astúcia na [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] do interlocutor.
+  * *4 GS:* Ignora 5 pontos de [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] do oponente. Converte dados Bônus de Idioma em Dados de Teste ($D$).
 
 ### 5.4. Escudo de Reputação
 * **Teste:** `Status + Reputação` vs. `Passivo de Coragem`.
@@ -158,8 +158,8 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
 * **Resultados por GS:**
   * *Falha Crítica:* $-1$ de Influência.
   * *1 GS:* Permite realizar uma *Intriga Rápida com Status*.
-  * *2 GS:* Recebe Efeitos de Idioma aplicáveis à situação.
-  * *3 GS:* Ignora o Status na DI do interlocutor.
+  * *2 GS:* Recebe [[Sistemas/Sistema de Intriga#81-efeitos-de-idioma|Efeitos de Idioma]] aplicáveis à situação.
+  * *3 GS:* Ignora o Status na [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] do interlocutor.
   * *4 GS:* Utiliza a graduação de Status inteira como Influência na Manobra.
 
 ### 5.5. Sentir Motivação
@@ -167,10 +167,10 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
 * **Função:** Leitura de microexpressões e linguagem não verbal.
 * **Resultados por GS:**
   * *Falha Crítica:* Interpreta exatamente o que o alvo deseja que você acredite.
-  * *1 GS:* $+1B$ em todos os testes; revela Compostura perdida e Frustrações acumuladas do alvo.
+  * *1 GS:* $+1B$ em todos os testes; revela [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] perdida e Frustrações acumuladas do alvo.
   * *2 GS:* $+1$ de Influência; identifica as motivações imediatas aparentes do alvo.
   * *3 GS:* $+1D$ em todos os testes (substitui o $+1B$); identifica se o alvo está usando Manipulação ou Persuasão.
-  * *4 GS:* Revela a Compostura máxima e Frustrações prévias do alvo; identifica motivações subconscientes e concede $+1$ de Influência para desconstruir intrigas pré-existentes.
+  * *4 GS:* Revela a [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] máxima e Frustrações prévias do alvo; identifica motivações subconscientes e concede $+1$ de Influência para desconstruir intrigas pré-existentes.
 
 ### 5.6. Imposição
 * **Teste:** `Persuasão + Provocar` vs. `Passivo de Dedicação`.
@@ -186,12 +186,12 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
 * **Teste:** `Vontade + Dedicação` vs. Dificuldade por Diferença de Tratamento (Automático 0 a Formidável 12).
 * **Função:** Postura defensiva e irredutível; recusa ser influenciado.
 * **Resultados por GS:**
-  * *Falha Crítica:* VA se torna 0 e Compostura se reduz a 1 imediato.
-  * *Falha:* Substitui a Compostura atual pelo resultado numérico do teste.
-  * *1 GS:* $+1\text{ DI}$ por Grau de Sucesso obtido.
-  * *2 GS:* Aceita 1 ponto de Frustração desvinculado dos seus Traços de Personalidade.
-  * *3 GS:* Sempre que o interlocutor sofrer Falha Crítica ao tentar influenciá-lo, recupere toda a Compostura.
-  * *4 GS:* Aceita Frustração adicional sem relação com Traços de Personalidade.
+  * *Falha Crítica:* VA se torna 0 e [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] se reduz a 1 imediato.
+  * *Falha:* Substitui a [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] atual pelo resultado numérico do teste.
+  * *1 GS:* $+1\text{ [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}$ por Grau de Sucesso obtido.
+  * *2 GS:* Aceita 1 ponto de [[Sistemas/Sistema de Intriga#33-frustração|Frustração]] desvinculado dos seus Traços de Personalidade.
+  * *3 GS:* Sempre que o interlocutor sofrer Falha Crítica ao tentar influenciá-lo, recupere toda a [[Sistemas/Sistema de Intriga#32-compostura|Compostura]].
+  * *4 GS:* Aceita [[Sistemas/Sistema de Intriga#33-frustração|Frustração]] adicional sem relação com Traços de Personalidade.
 
 ### 5.8. Ponderar
 * **Teste:** `Astúcia + Lógica` vs. Dificuldade por Perturbação Ambiental (Desafiador 9 a Heroico 18).
@@ -212,7 +212,7 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
   * *1 GS:* $+1$ turno de duração na intriga; $+1$ de Influência para Charme.
   * *2 GS:* $+2$ turnos na intriga; $+1B$ nos testes de Charme.
   * *3 GS:* $+3$ turnos na intriga; converte todos os dados Bônus de Charme em Dados de Teste ($D$).
-  * *4 GS:* Ignora a Percepção na DI do interlocutor.
+  * *4 GS:* Ignora a Percepção na [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] do interlocutor.
 
 ### 5.10. Sair da Intriga / Iniciar Combate
 * **Teste:** `Agilidade + Rapidez` vs. Dificuldade Situacional da Ação Física (Base: Automático 0).
@@ -228,13 +228,13 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
 ---
 
 ### 5.11. Mecânica de Intriga Rápida
-Quando a superioridade de um Atributo entre os interlocutores for igual ou superior a **3 graduações** e a consequência não interferir em acordos históricos vitais, o alvo vulnerável inicia a intriga com apenas **1 de Compostura**. A disputa é resolvida em uma **única rolagem de Manobra**.
+Quando a superioridade de um Atributo entre os interlocutores for igual ou superior a **3 graduações** e a consequência não interferir em acordos históricos vitais, o alvo vulnerável inicia a intriga com apenas **1 de [[Sistemas/Sistema de Intriga#32-compostura|Compostura]]**. A disputa é resolvida em uma **única rolagem de Manobra**.
 
 ---
 
 ## 6. MANOBRAS DE INTRIGA
 
- As Manobras representam os ataques dialéticos direcionados à Compostura do oponente. A Influência básica é calculada multiplicando a graduação do **Atributo de Influência** da Manobra pelos **Graus de Sucesso (GS)** obtidos no teste.
+ As Manobras representam os ataques dialéticos direcionados à [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] do oponente. A Influência básica é calculada multiplicando a graduação do **Atributo de Influência** da Manobra pelos **Graus de Sucesso (GS)** obtidos no teste.
 
 $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 
@@ -247,13 +247,13 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Oferece algo que o alvo almeja intensamente.
   * $+3$: Oferta generosa para os padrões do alvo.
-  * $\text{DI}+3$: Proposta vergonhosa, desonrosa ou desagradável.
-  * $\text{DI}+12$: Exige que o alvo abra mão de algo com profundo apego emocional.
-* **Efeitos por NEI Sofrido:**
-  * **1 NEI:** Considera um mau negócio; cumprirá até encontrar a primeira oportunidade de abandonar o acordo.
-  * **2 NEI:** Considera uma troca justa; só voltará atrás se descobrir fraude ou engano.
-  * **3 NEI:** Considera um bom negócio; não desistirá da transação por reveses menores.
-  * **4 NEI:** Considera um negócio excelente; justifica o acordo por motivos não citados na negociação.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Proposta vergonhosa, desonrosa ou desagradável.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+12$: Exige que o alvo abra mão de algo com profundo apego emocional.
+* **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
+  * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um mau negócio; cumprirá até encontrar a primeira oportunidade de abandonar o acordo.
+  * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera uma troca justa; só voltará atrás se descobrir fraude ou engano.
+  * **3 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um bom negócio; não desistirá da transação por reveses menores.
+  * **4 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um negócio excelente; justifica o acordo por motivos não citados na negociação.
 
 ---
 
@@ -264,13 +264,13 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Alvo considera você um amigo íntimo; ou oferta de presente altamente desejado.
   * $+3$: Compartilham interesses em comum; ou oferta de presente simpático.
-  * $\text{DI}+3$: Alvo possui interesses opostos aos seus.
-  * $\text{DI}+6$: Alvo considera que "não pega bem" andar com você ou o vê como inimigo.
-* **Efeitos por NEI Sofrido:**
-  * **1 NEI:** Releva pequenas gafes cometidas no Diálogo; pode acompanhá-lo por mais alguns minutos.
-  * **2 NEI:** Perdoa ofensas moderadas do Diálogo; pode acompanhá-lo por mais 1 hora.
-  * **3 NEI:** Apazigua nervosismo, ignora ofensas graves ou desiste de iniciar um combate; acompanha-o por 1 dia.
-  * **4 NEI:** Apazigua fúria cega e desenvolve afeto duradouro; interpreta ofensas como brincadeira e acompanha-o por até 1 semana.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Alvo possui interesses opostos aos seus.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Alvo considera que "não pega bem" andar com você ou o vê como inimigo.
+* **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
+  * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Releva pequenas gafes cometidas no Diálogo; pode acompanhá-lo por mais alguns minutos.
+  * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Perdoa ofensas moderadas do Diálogo; pode acompanhá-lo por mais 1 hora.
+  * **3 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Apazigua nervosismo, ignora ofensas graves ou desiste de iniciar um combate; acompanha-o por 1 dia.
+  * **4 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Apazigua fúria cega e desenvolve afeto duradouro; interpreta ofensas como brincadeira e acompanha-o por até 1 semana.
 
 ---
 
@@ -281,13 +281,13 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Argumentos sustentados por provas físicas ou evidências irrefutáveis.
   * $+3$: Argumentos reforçam as crenças fundamentais do alvo.
-  * $\text{DI}+3$: Argumentos enfraquecem as crenças fundamentais do alvo.
-  * $\text{DI}+6$: Argumentos não desqualificam as contraprovas que o alvo possui.
-* **Efeitos por NEI Sofrido:**
-  * **1 NEI:** Enxerga sentido parcial; segue a lógica até surgir a primeira variável não citada.
-  * **2 NEI:** Acredita na razão das palavras; segue o raciocínio até que a lógica seja desacreditada.
-  * **3 NEI:** Aceita a tese integralmente; mantém a posição até que cada ponto seja desconstruído.
-  * **4 NEI:** Apoia a posição ostensivamente e concede auxílio mesmo em pontos não debatidos na intriga.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Argumentos enfraquecem as crenças fundamentais do alvo.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Argumentos não desqualificam as contraprovas que o alvo possui.
+* **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
+  * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Enxerga sentido parcial; segue a lógica até surgir a primeira variável não citada.
+  * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Acredita na razão das palavras; segue o raciocínio até que a lógica seja desacreditada.
+  * **3 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Aceita a tese integralmente; mantém a posição até que cada ponto seja desconstruído.
+  * **4 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Apoia a posição ostensivamente e concede auxílio mesmo em pontos não debatidos na intriga.
 
 ---
 
@@ -298,13 +298,13 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Imputações confirmam o que o alvo já suspeitava sobre o terceiro.
   * $+3$: Imputações alinham-se perfeitamente com o senso moral do alvo.
-  * $\text{DI}+3$: Imputações são irrelevantes para o senso moral do alvo.
-  * $\text{DI}+6$: Imputações contrariam abertamente as opiniões prévias do alvo.
-* **Efeitos por NEI Sofrido:**
-  * **1 NEI:** Toma atitudes a favor/contra a facção apontada até que se torne um inconveniente.
-  * **2 NEI:** Atua ativamente a favor/contra desde que não gere grandes riscos pessoais.
-  * **3 NEI:** Atua com grande esforço pessoal, aceitando riscos moderados.
-  * **4 NEI:** Atua com empenho total, custe o que custar, independente dos perigos.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Imputações são irrelevantes para o senso moral do alvo.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Imputações contrariam abertamente as opiniões prévias do alvo.
+* **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
+  * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Toma atitudes a favor/contra a facção apontada até que se torne um inconveniente.
+  * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Atua ativamente a favor/contra desde que não gere grandes riscos pessoais.
+  * **3 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Atua com grande esforço pessoal, aceitando riscos moderados.
+  * **4 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Atua com empenho total, custe o que custar, independente dos perigos.
 
 ---
 
@@ -315,13 +315,13 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Alvo está lesionado, indefeso ou em menor número severo.
   * $+3$: Alvo está ferido, cansado ou desarmado.
-  * $\text{DI}+3$: Alvo possui proteção, escolta ou armas relevantes.
-  * $\text{DI}+6$: Alvo está em maior número evidente.
-* **Efeitos por NEI Sofrido:**
-  * **1 NEI:** Sente-se ameaçado; retira-se do local rapidamente (podendo atacar para abrir caminho).
-  * **2 NEI:** Busca afastar-se sem confronto; entrega pertences ou revela informações para se livrar do agressor.
-  * **3 NEI:** Paralisado pelo medo; não consegue fugir nem atacar (apenas defende-se se for atacado).
-  * **4 NEI:** Paralisado e totalmente indefeso, incapaz de reagir ou prestar auxílio de forma consciente.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Alvo possui proteção, escolta ou armas relevantes.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Alvo está em maior número evidente.
+* **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
+  * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Sente-se ameaçado; retira-se do local rapidamente (podendo atacar para abrir caminho).
+  * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Busca afastar-se sem confronto; entrega pertences ou revela informações para se livrar do agressor.
+  * **3 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Paralisado pelo medo; não consegue fugir nem atacar (apenas defende-se se for atacado).
+  * **4 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Paralisado e totalmente indefeso, incapaz de reagir ou prestar auxílio de forma consciente.
 
 ---
 
@@ -332,13 +332,13 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Alvo já estava prestes a agir e a provocação serviu como gatilho imediato.
   * $+3$: Insulto atinge pontos emocionais sensíveis do alvo.
-  * $\text{DI}+3$: Insulto atinge aspectos sobre os quais o alvo possui alta auto-estima.
-  * $\text{DI}+6$: Alvo encontrava-se em um estado emocional oposto à provocação.
-* **Efeitos por NEI Sofrido:**
-  * **1 NEI:** Impulsionado a uma ação curta e imediata sem risco à vida (sem teste de Coragem).
-  * **2 NEI:** Impulsionado a agir por até 2 horas, aceitando risco moderado (Coragem 9).
-  * **3 NEI:** Impulsionado a agir em algum momento da semana, aceitando risco elevado (Coragem 15).
-  * **4 NEI:** Reage de forma imediata e totalmente irracional até o final do dia.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Insulto atinge aspectos sobre os quais o alvo possui alta auto-estima.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Alvo encontrava-se em um estado emocional oposto à provocação.
+* **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
+  * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Impulsionado a uma ação curta e imediata sem risco à vida (sem teste de Coragem).
+  * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Impulsionado a agir por até 2 horas, aceitando risco moderado (Coragem 9).
+  * **3 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Impulsionado a agir em algum momento da semana, aceitando risco elevado (Coragem 15).
+  * **4 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Reage de forma imediata e totalmente irracional até o final do dia.
 
 ---
 
@@ -349,14 +349,14 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Ambos já estavam dispostos à interação romântica/sexual.
   * $+3$: Compatibilidade presente, ambiente privado ou alvos embriagados.
-  * $\text{DI}+3$: Risco de interrupção imediata por terceiros.
-  * $\text{DI}+6$: Presença de familiares ou do parceiro romântico oficial do alvo.
-  * $\text{DI}+12$: Incompatibilidade de orientação sexual ou aversão física total.
-* **Efeitos por NEI Sofrido:**
-  * **1 NEI:** Encantado; mantém pudor e cortesia formal, oferecendo pequenas gentilezas.
-  * **2 NEI:** Excitado; mantém tom formal, mas concede favores maiores em até 2 horas.
-  * **3 NEI:** Entrega-se à atração; reduz o pudor ao nível Informal e aceita riscos moderados até o fim do dia.
-  * **4 NEI:** Apaixonado/Descontrolado; atua sob tom Animalesco, pronto para cumprir qualquer exigência sem hesitação até a noite seguinte.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Risco de interrupção imediata por terceiros.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Presença de familiares ou do parceiro romântico oficial do alvo.
+  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+12$: Incompatibilidade de orientação sexual ou aversão física total.
+* **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
+  * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Encantado; mantém pudor e cortesia formal, oferecendo pequenas gentilezas.
+  * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Excitado; mantém tom formal, mas concede favores maiores em até 2 horas.
+  * **3 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Entrega-se à atração; reduz o pudor ao nível Informal e aceita riscos moderados até o fim do dia.
+  * **4 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Apaixonado/Descontrolado; atua sob tom Animalesco, pronto para cumprir qualquer exigência sem hesitação até a noite seguinte.
 
 ---
 
@@ -375,7 +375,7 @@ Aplicam-se integralmente as regras do sistema padrão, efetuando a substituiçã
 
 * **Intriga Rápida com Animais:** `Lidar com Animais` vs. `Vontade do Animal`.
 * **Atuação Passiva:** Substituída por `Dedicação Passiva`.
-* **Cálculo da Defesa de Intriga (DI) do Animal:** $\mathbf{DI = Vontade - Ast\acute{u}cia}$.
+* **Cálculo da [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|Defesa de Intriga (DI)]] do Animal:** $\mathbf{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] = Vontade - Ast\acute{u}cia}$.
 
 | Patamar de Dificuldade | Faixa de Resultado ($\mathbf{Vontade - Ast\acute{u}cia}$) |
 | :---: | :---: |
@@ -387,20 +387,20 @@ Aplicam-se integralmente as regras do sistema padrão, efetuando a substituiçã
 ---
 
 ### 7.2. Intriga por Cartas
-Utilizada em comunicações à distância por mensageiros ou corvos. O remetente estabelece o Tipo de Iniciativa (**Ponderar**, **Etiqueta** ou **Escudo de Reputação**) e o Tratamento da missiva com base na sua **Graduação no Idioma**.
+Utilizada em comunicações à distância por mensageiros ou corvos. O remetente estabelece o Tipo de Iniciativa (**[[Sistemas/Sistema de Intriga#58-ponderar|Ponderar]]**, **[[Sistemas/Sistema de Intriga#53-etiqueta|Etiqueta]]** ou **[[Sistemas/Sistema de Intriga#54-escudo-de-reputação|Escudo de Reputação]]**) e o Tratamento da missiva com base na sua **Graduação no Idioma**.
 
 #### Tabela de Redação e Envio de Missivas
 
 | Graduação no Idioma | Tratamento Máximo Oferecido | Manobras por Hora de Escrita | Máx. Manobras por Corvo | Máx. Manobras por Mensageiro |
 | :---: | :---: | :---: | :---: | :---: |
-| **Graduação 2** | VP 3 (Informal) | 1 Manobra | 1 Manobra | 4 Manobras |
-| **Graduação 3** | VP 5 (Formal) | 2 Manobras | 3 Manobras | 5 Manobras |
-| **Graduação 4+** | VP 7 (Solenidade) | 3 Manobras | 5 Manobras | 6 Manobras |
+| **Graduação 2** | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 3 (Informal) | 1 Manobra | 1 Manobra | 4 Manobras |
+| **Graduação 3** | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 5 (Formal) | 2 Manobras | 3 Manobras | 5 Manobras |
+| **Graduação 4+** | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 7 (Solenidade) | 3 Manobras | 5 Manobras | 6 Manobras |
 
 * **Penalidade de Tratamento:** Redigir em Tratamento Solene impõe $-2$ Manobras/hora; Tratamento Formal impõe $-1$ Manobra/hora. Se o resultado de Manobras/hora for $0$, a carta não pode ser escrita.
 * **Bônus de Sotsu:** Escrever no idioma Sotsu concede $+1$ Manobra no limite máximo por corvo ou mensageiro.
 * **Restrições:** O remetente não pode utilizar Tratamento Animalesco e rola a perícia `Idioma` no lugar de Persuasão/Manipulação.
-* **Reação do Destinatário:** Ao ler a carta, o destinatário pode aceitar a intriga, **Teimar** para resistir, ou tentar **Sair da Intriga** (substituindo Agilidade+Rapidez por `Idioma + Dedicação` contra Dificuldade Desafiadora 9). Se a carta possuir o Tratamento adequado, a intriga nunca é reduzida a menos de 1 turno.
+* **Reação do Destinatário:** Ao ler a carta, o destinatário pode aceitar a intriga, **[[Sistemas/Sistema de Intriga#57-teimar|Teimar]]** para resistir, ou tentar **[[Sistemas/Sistema de Intriga#510-sair-da-intriga--iniciar-combate|Sair da Intriga]]** (substituindo Agilidade+Rapidez por `Idioma + Dedicação` contra Dificuldade Desafiadora 9). Se a carta possuir o Tratamento adequado, a intriga nunca é reduzida a menos de 1 turno.
 
 ---
 
@@ -413,7 +413,7 @@ Ocorre quando um personagem estuda tomos e manuscritos para extrair conhecimento
   * **Desafiadora (9):** 2 períodos ao longo de 3 dias $\implies$ O Autor executa **3 Manobras**.
   * **Difícil (15):** 1 período do dia (3 horas em 1 dia) $\implies$ O Autor executa **2 Manobras**.
   * **Heroica (21):** Mínimo de 1 hora de leitura contínua $\implies$ O Autor executa **1 Manobra**.
-* **Mecânica de Resolução:** Cada GS obtido no teste de Pesquisa autoriza o leitor a fazer **1 pergunta direta** ao conteúdo do livro. O leitor não pode influenciar o autor, mas pode ter sua Compostura reduzida pelas ideias do livro.
+* **Mecânica de Resolução:** Cada GS obtido no teste de Pesquisa autoriza o leitor a fazer **1 pergunta direta** ao conteúdo do livro. O leitor não pode influenciar o autor, mas pode ter sua [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] reduzida pelas ideias do livro.
 * **Falha Crítica:** O leitor absorve conclusões distorcidas transmitidas por uma projeção mental fictícia ("vozes da sua cabeça").
 * **Bônus de Erudição:** Recebe $+1B$ no teste para cada 2 graduações que possuir no Idioma do livro.
 

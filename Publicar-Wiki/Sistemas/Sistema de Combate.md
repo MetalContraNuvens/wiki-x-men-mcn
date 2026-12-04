@@ -93,14 +93,14 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 - **Carregar / Equipar (Passivo):** Todo item Equipado está sendo Carregado, mas nem todo item Carregado está Equipado.
 - **Limite de Equipamento:** Não é possível Equipar um item cujo Volume seja superior à graduação em **Atletismo + Força** do personagem.
 - **Penalidades por Volume:** Para cada nível de Volume Total mantido, o personagem sofre **-1 em todos os Passivos** e em testes ativos de Agilidade, Atletismo e Percepção.
-- **Colapso por Volume:** Se o MOV (Deslocamento) for reduzido a menos de 0 devido ao Volume, o personagem é obrigado a largar itens imediatamente até que seu MOV se reatribua a 0.
+- **Colapso por Volume:** Se o [[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]] (Deslocamento) for reduzido a menos de 0 devido ao Volume, o personagem é obrigado a largar itens imediatamente até que seu [[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]] se reatribua a 0.
 
 ### Tabela de Manobras de Saque e Equipamento
 
 #### ⚔ CARREGAR / EQUIPAR
 
 - **Custo:** Passivo.
-- **Efeito:** Apenas itens devidamente **Equipados** podem ser usados como arma para realizar Ataques ou conceder bônus de Defesa de Combate (DC).
+- **Efeito:** Apenas itens devidamente **Equipados** podem ser usados como arma para realizar Ataques ou conceder bônus de [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]].
 
 #### ⚔ RECARREGAR
 
@@ -126,16 +126,16 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 
 - **Custo:** Passivo (no momento do Saque).
 - **Efeito:** Para remover uma arma cravada em um corpo ou objeto durante um Saque, faça um teste de **Atletismo com Força** contra Dificuldade igual à _Durabilidade_ do item/armadura.
-  - Cada tentativa causa 1 Ferimento ou Lesão no alvo empalado.
-  - Cada GS adicional causa mais 1 Ferimento ou Lesão.
+  - Cada tentativa causa 1 Ferimento ou [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] no alvo empalado.
+  - Cada GS adicional causa mais 1 Ferimento ou [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]].
   - Armas com a propriedade _Escorregadia_ recebem **+1D** no teste, não causam dano ao desempalar e podem realizar esta manobra como **Reação**.
 
 #### ⚔ REMOVER ARMA EMPALADA
 
 - **Custo:** Ação Primária.
-- **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Tratar Ferimento** (Dificuldade $9 + \frac{1}{3}\text{VA}$).
-  - A tentativa bem-sucedida causa 1 Ferimento ou Lesão.
-  - Uma **Falha Crítica** causa obrigatoriamente 1 **Lesão**.
+- **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Tratar Ferimento** (Dificuldade $9 + \frac{1}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]]}$).
+  - A tentativa bem-sucedida causa 1 Ferimento ou [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]].
+  - Uma **Falha Crítica** causa obrigatoriamente 1 **[[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]]**.
 
 #### ⚔ SAQUE / GUARDAR
 
@@ -150,7 +150,7 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 #### ⚔ SOLTAR PARTE DE ARMADURA
 
 - **Custo:** Ação Primária.
-- **Efeito:** Desprende componentes de proteção rígida (elmo, grevas, ombreiras) para recuperar mobilidade. Reduz **6 de VA para cada ponto de Volume de armadura removido**. Não pode reduzir o Volume da armadura a zero.
+- **Efeito:** Desprende componentes de proteção rígida (elmo, grevas, ombreiras) para recuperar mobilidade. Reduz **6 de [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]] para cada ponto de Volume de armadura removido**. Não pode reduzir o Volume da armadura a zero.
 
 #### ⚔ PEGAR NO AR
 
@@ -172,7 +172,7 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 
 - **Custo:** Efeito de Iniciativa (Intenção Surpreender).
 - **Efeito:** Torna as ações do combatente imperceptíveis para qualquer oponente cujo **Passivo de Notar** seja inferior ao resultado da rolagem de Iniciativa (_Agilidade com Esgueirar_).
-  - Alvos que não notarem o atacante não podem designá-lo como alvo e perdem o atributo **Percepção** em sua Defesa de Combate (DC) contra o ataque furtivo.
+  - Alvos que não notarem o atacante não podem designá-lo como alvo e perdem o atributo **Percepção** em sua [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o ataque furtivo.
   - Ao realizar uma ação ostensiva (como atacar), a posição é revelada para todos na cena imediatamente após a conclusão da ação.
 - **Modificadores Situacionais para Furtividade / Notar:**
   - _Luz:_ Luz/Sombra forte (-1B Furtividade / +1B Notar); Baixa Luz (+1B Furtividade / -1B Notar); Escuridão Total (+2B Furtividade / -2B Notar).
@@ -193,8 +193,8 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 - **Efeito:** Aceita 1 ponto de **Fadiga** (impondo penalidade cumulativa de -1 em todos os testes ativos/passivos). O limite máximo de Fadiga acumulável é igual à graduação no atributo **Vigor**. Usos imediatos de Fadiga em combate:
   - Ignorar metade do Volume Total (arredondado para baixo) por 1 rodada.
   - Ignorar a Penalidade de Armadura (PA) por 1 rodada.
-  - Ignorar 1 Lesão ativa por 1 rodada.
-  - Ignorar todos os Ferimentos ativos por 1 rodada.
+  - Ignorar 1 [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] ativa por 1 rodada.
+  - Ignorar todos os [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]] ativos por 1 rodada.
   - Ganhar 1 Ação Secundária ou 1 Reação EXTRA no turno.
 
 #### 🎯 PROCURAR
@@ -211,7 +211,7 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 #### 🎯 MIRAR
 
 - **Custo:** Ação Secundária.
-- **Efeito:** Aplica os efeitos de _Concentrar_ e, em contrapartida, abre mão da Percepção na sua Defesa de Combate (DC) até o início do seu próximo turno.
+- **Efeito:** Aplica os efeitos de _Concentrar_ e, em contrapartida, abre mão da Percepção na sua [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] até o início do seu próximo turno.
 
 #### 🎯 PREPARAR
 
@@ -223,7 +223,7 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 #### 🎯 DESARMAR
 
 - **Custo:** Ação Primária.
-- **Efeito:** Prepara o próximo ataque para desarmar. Se o ataque superar a DC e o Passivo de Luta do alvo (o que for maior), o atacante sacrifica Graus de Sucesso (GS) do Dano para remover a arma do inimigo. Armas com a propriedade _Desarmar_ concedem **+1D** neste teste.
+- **Efeito:** Prepara o próximo ataque para desarmar. Se o ataque superar a [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] e o Passivo de Luta do alvo (o que for maior), o atacante sacrifica Graus de Sucesso (GS) do Dano para remover a arma do inimigo. Armas com a propriedade _Desarmar_ concedem **+1D** neste teste.
   - **-1 GS:** Perde a empunhadura (a arma deixa de estar Equipada, mas continua Carregada pelo alvo).
   - **-2 GS:** A arma é arremessada a 1 metro de distância para cada 6 entre os Dados Válidos (mínimo 1m) em direção aleatória.
   - **-3 GS:** O atacante escolhe a direção na qual a arma cai.
@@ -232,25 +232,25 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 #### 🎯 DERRUBAR
 
 - **Custo:** Ação Secundária.
-- **Efeito:** Prepara o próximo ataque para derrubar o alvo. Se superar a DC e o Passivo de Equilíbrio/Cavalgar do alvo (o que for maior), sacrifica GS do dano para derrubá-lo. Com armas de _Agarrar_, é possível cair junto com o alvo para ganhar **+1D** no teste.
-  - **-1 GS:** O alvo cai no mesmo lugar, mas amortece a queda (soma Agilidade na VA do impacto).
-  - **-2 GS:** O alvo cai sem jeito (não soma Agilidade na VA).
+- **Efeito:** Prepara o próximo ataque para derrubar o alvo. Se superar a [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] e o Passivo de Equilíbrio/Cavalgar do alvo (o que for maior), sacrifica GS do dano para derrubá-lo. Com armas de _Agarrar_, é possível cair junto com o alvo para ganhar **+1D** no teste.
+  - **-1 GS:** O alvo cai no mesmo lugar, mas amortece a queda (soma Agilidade na [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]] do impacto).
+  - **-2 GS:** O alvo cai sem jeito (não soma Agilidade na [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]]).
   - **-3 GS:** O alvo é arremessado a 2 metros de distância para cada 6 nos Dados Válidos (-1m para cada 2 graduações em Atletismo+Vigor do alvo).
-  - **-4 GS:** O alvo cai de mau jeito e sofre 1 Ferimento ou 1 Lesão imediata.
+  - **-4 GS:** O alvo cai de mau jeito e sofre 1 Ferimento ou 1 [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] imediata.
 
 #### 🎯 DISTRAIR
 
 - **Custo:** Ação Primária.
 - **Efeito:** Arremessa poeira, líquido ou panos no rosto do inimigo. Teste de **Ladinagem com Prestidigitação** contra o _Passivo de Notar_ do alvo.
-  - **1 GS:** O alvo perde sua primeira Reação do turno (pode aceitar Fadiga para ter outra).
+  - **1 GS:** O alvo perde sua primeira Reação do turno (pode aceitar [[Sistemas/Sistema de Combate#-fadiga|Fadiga]] para ter outra).
   - **2 GS:** O alvo fica impossibilitado de realizar Reações contra o atacante neste turno.
-  - **3 GS:** O alvo perde a Percepção em sua Defesa de Combate (DC) até o final do seu próximo turno.
+  - **3 GS:** O alvo perde a Percepção em sua [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] até o final do seu próximo turno.
   - **4 GS:** O alvo perde TODAS as Reações durante a rodada inteira.
 
 #### 🎯 FINTAR
 
 - **Custo:** Reação.
-- **Efeito:** Caso uma ação do combatente esteja para ser cancelada por uma Reação adversária (como um Contra-Ataque), o combatente pode usar _Fintar_ para abortar sua própria ação como blefe, aceitar 1 Fadiga e realizar outra Ação Primária ou Secundária no mesmo turno.
+- **Efeito:** Caso uma ação do combatente esteja para ser cancelada por uma Reação adversária (como um Contra-Ataque), o combatente pode usar _Fintar_ para abortar sua própria ação como blefe, aceitar 1 [[Sistemas/Sistema de Combate#-fadiga|Fadiga]] e realizar outra Ação Primária ou Secundária no mesmo turno.
 
 #### 🎯 ADAPTAÇÃO
 
@@ -268,11 +268,11 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 
 ### Tamanho e Porte (TP) Passivo Geral
 
-A diferença significativa de tamanho entre combatentes aplica modificadores proporcionais na Defesa de Combate (DC), no Dano infligido, no Volume do corpo e na manobra _Atropelar_.
+A diferença significativa de tamanho entre combatentes aplica modificadores proporcionais na [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]], no Dano infligido, no Volume do corpo e na manobra _Atropelar_.
 
-- **TP 1 (Significativa):** +1 Dano da Arma / +2 Dano Bônus / +6 VA.
-- **TP 2 (Grande):** +2 Dano da Arma / +4 Dano Bônus / +12 VA.
-- **TP 3 (Extrema):** +4 Dano da Arma / +8 Dano Bônus / +24 VA.
+- **TP 1 (Significativa):** +1 Dano da Arma / +2 Dano Bônus / +6 [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]].
+- **TP 2 (Grande):** +2 Dano da Arma / +4 Dano Bônus / +12 [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]].
+- **TP 3 (Extrema):** +4 Dano da Arma / +8 Dano Bônus / +24 [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]].
 
 ### Regras de Coletivos 👨‍👨‍👦‍👦
 
@@ -310,8 +310,8 @@ Grandes massas de combatentes são tratadas como entidades únicas que operam so
 
 #### 3. Resiliência e Degradação de Coletivos
 
-- Coletivos aceitam pontos de Fadiga sob ordens de um comandante com 4+ GS no teste de _Liderar_.
-- Coletivos **não possuem Barra de Saúde** e não sofrem Ferimentos/Lesões individuais. Em vez disso, gerenciam **Moral** e acumulam níveis de **Desorganização** e **Fragmentação**.
+- Coletivos aceitam pontos de [[Sistemas/Sistema de Combate#-fadiga|Fadiga]] sob ordens de um comandante com 4+ GS no teste de _Liderar_.
+- Coletivos **não possuem Barra de Saúde** e não sofrem [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]]/[[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesões]] individuais. Em vez disso, gerenciam **Moral** e acumulam níveis de **Desorganização** e **Fragmentação**.
 - Quando a Moral atinge Zero, o Coletivo **Debanda** e retira-se da batalha.
 - **Redução:** Quando derrotado por um Coletivo de nível inferior, em vez de ser destruído, o Coletivo é rebaixado em 1 Nível de magnitude (ex: Legião passa a Companhia), recupera TODA a Moral e limpa as condições de Desorganização.
 
@@ -324,7 +324,7 @@ Grandes massas de combatentes são tratadas como entidades únicas que operam so
 O deslocamento base por ação é calculado pela fórmula:
 $$\mathbf{MOV = 3m + \left\lfloor \frac{\text{Atletismo} + \text{Correr}}{2} \right\rfloor}$$
 
-- **Reduções:** Cada 4 pontos no total de Ferimentos+Frustração+Fadiga ou cada 1 Lesão reduz o MOV em -1m.
+- **Reduções:** Cada 4 pontos no total de [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]]+Frustração+[[Sistemas/Sistema de Combate#-fadiga|Fadiga]] ou cada 1 [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] reduz o MOV em -1m.
 - **Morfologia:** Bípedes perdem -1m de MOV para cada 2 de Volume Carregado. Quadrúpedes perdem -1m de MOV para cada 4 de Volume Carregado.
 - **Arrastar:** Para mover um inimigo preso por _Agarrar_, faça um teste de **Atletismo com Força** contra o _Passivo de Força_ do oponente. Move ambos em 1m por GS (limitado ao MOV máximo). Se arrastado 1m além do seu MOV, o oponente cai.
 
@@ -333,33 +333,33 @@ $$\mathbf{MOV = 3m + \left\lfloor \frac{\text{Atletismo} + \text{Correr}}{2} \ri
 #### 🏃‍♂️ CORRIDA
 
 - **Custo:** Ação Primária.
-- **Efeito:** Projeta o maior deslocamento no turno, equivalente a **$3 \times \text{MOV}$** (multiplicação aplicada antes de penalidades de Volume ou Terreno).
-  - Qualquer ataque feito contra ou pelo personagem após se mover pelo menos $1 \times \text{MOV}$ sofre **-1D na rolagem de Ataque**.
-  - Soma $+1 \times \text{MOV}$ adicional ao deslocar-se para: _Fugir_ (afastar-se); _Matar/Conter_ (alcançar alvo); _Guardar_ (alcançar protegido).
+- **Efeito:** Projeta o maior deslocamento no turno, equivalente a **$3 \times \text{[[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]]}$** (multiplicação aplicada antes de penalidades de Volume ou Terreno).
+  - Qualquer ataque feito contra ou pelo personagem após se mover pelo menos $1 \times \text{[[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]]}$ sofre **-1D na rolagem de Ataque**.
+  - Soma $+1 \times \text{[[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]]}$ adicional ao deslocar-se para: _Fugir_ (afastar-se); _Matar/Conter_ (alcançar alvo); _Guardar_ (alcançar protegido).
 
 #### 🏃‍♂️ MOVIMENTO
 
 - **Custo:** Ação Secundária.
-- **Efeito:** Deslocamento simples de até $1 \times \text{MOV}$ em terreno desobstruído. Terrenos complexos que exijam testes (Escalar, Salto, Equilíbrio) concedem apenas 1m de movimento por GS obtido no teste.
+- **Efeito:** Deslocamento simples de até $1 \times \text{[[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]]}$ em terreno desobstruído. Terrenos complexos que exijam testes (Escalar, Salto, Equilíbrio) concedem apenas 1m de movimento por GS obtido no teste.
 
 #### 🏃‍♂️ ESQUIVAR / CAIR
 
 - **Custo:** Reação.
-- **Efeito:** Caso não tenha realizado manobra de deslocamento na rodada, pode mover-se até $\frac{\text{MOV}}{2}$ ou jogar-se no chão para evitar um ataque.
-  - Teste de **Agilidade com Rapidez** com modificadores de DC. O resultado substitui a Defesa de Combate (DC) contra o ataque.
-  - Se a esquiva não provocar uma Falha Crítica no atacante, o personagem deve aceitar 1 Fadiga ou cair no chão sofrendo 1 Ferimento/Lesão.
+- **Efeito:** Caso não tenha realizado manobra de deslocamento na rodada, pode mover-se até $\frac{\text{[[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]]}}{2}$ ou jogar-se no chão para evitar um ataque.
+  - Teste de **Agilidade com Rapidez** com modificadores de [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]]. O resultado substitui a [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o ataque.
+  - Se a esquiva não provocar uma Falha Crítica no atacante, o personagem deve aceitar 1 [[Sistemas/Sistema de Combate#-fadiga|Fadiga]] ou cair no chão sofrendo 1 Ferimento/[[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]].
 
 #### 🏃‍♂️ PROTEGER
 
 - **Custo:** Reação.
-- **Efeito:** Move-se até $\frac{\text{MOV}}{2}$ (ou $1 \times \text{MOV}$ se estiver na Intenção _Guardar_) para interceptar um ataque direcionado a um aliado, abrindo mão da Agilidade na sua própria DC.
+- **Efeito:** Move-se até $\frac{\text{[[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]]}}{2}$ (ou $1 \times \text{[[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]]}$ se estiver na Intenção _Guardar_) para interceptar um ataque direcionado a um aliado, abrindo mão da Agilidade na sua própria [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]].
   - Se o atacante não tiver alcance para ajustar o golpe, é obrigado a atacar o protetor.
-  - Se o atacante mantiver o alvo original, o protetor atua como _Obstáculo Médio/Maior_. Se o ataque falhar no alvo original mas superar a DC do protetor, este sofre o dano.
+  - Se o atacante mantiver o alvo original, o protetor atua como _Obstáculo Médio/Maior_. Se o ataque falhar no alvo original mas superar a [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] do protetor, este sofre o dano.
 
 #### 🏃‍♂️ LEVANTAR / MONTAR / DESMONTAR
 
 - **Custo:** Ação Secundária.
-- **Efeito:** Levanta-se do solo permanecendo no mesmo metro ou monta/desmonta em uma montaria. Se o MOV for 3 ou menor, exige 1 Reação adicional além da Ação Secundária.
+- **Efeito:** Levanta-se do solo permanecendo no mesmo metro ou monta/desmonta em uma montaria. Se o [[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]] for 3 ou menor, exige 1 Reação adicional além da Ação Secundária.
 
 ### Regras de Movimento Aéreo (VOO) e Queda Livre 🦅
 
@@ -368,12 +368,12 @@ $$\mathbf{MOV = 3m + \left\lfloor \frac{\text{Atletismo} + \text{Correr}}{2} \ri
 $$\mathbf{VOO = (8m \times \text{Graduação em Voar}) + (2m \times \text{Graduação em Atletismo})}$$
 
 - Ataques contra alvos em voo sofrem **-1D no teste de Ataque**.
-- Volume/Lesão reduz o VOO em -4m por ponto.
-- Ferimentos/Frustração/Fadiga reduzem o VOO em -1m por ponto.
+- Volume/[[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] reduz o VOO em -4m por ponto.
+- [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]]/Frustração/[[Sistemas/Sistema de Combate#-fadiga|Fadiga]] reduzem o VOO em -1m por ponto.
 
 #### Queda Livre e Tabela de Dano de Impacto
 
-A gravidade puxa 10m por turno em voo e aproximadamente 40m por turno em Queda Livre. Ao atingir o solo, o terreno realiza um **Ataque Múltiplo** contra o personagem, ignorando sua Percepção na DC e ignorando 100% da VA de armadura.
+A gravidade puxa 10m por turno em voo e aproximadamente 40m por turno em Queda Livre. Ao atingir o solo, o terreno realiza um **Ataque Múltiplo** contra o personagem, ignorando sua Percepção na [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] e ignorando 100% da [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]] de armadura.
 
 - _Base de Dano:_ 6 (terra/grama) ou 10 (rochas pontudas/concreto).
 
@@ -411,25 +411,25 @@ $$\mathbf{DC = Agilidade + Atletismo + Percepção + Modificadores}$$
 
 ### Tabela de Modificadores Situacionais de DC
 
-- **Obstáculo Menor:** +2 DC (objeto menor do mesmo TP do alvo).
-- **Obstáculo Médio:** +4 DC (objeto maior do mesmo TP do alvo).
-- **Obstáculo Maior:** +8 DC (objeto de TP maior que o alvo, mas ainda visível).
-- **Penalidade por F F F:** -1 na DC para cada 2 pontos acumulados em Ferimento+Frustração+Fadiga.
-- **Penalidade por Lesão:** -3 na DC para cada Lesão ativa.
-- **Penalidade por Volume:** -1 na DC para cada 2 de Volume Carregado na luta.
-- **Fadiga Defensiva:** O combatente pode aceitar 1 Fadiga para ignorar Ferimentos, Lesões, PA ou Volume na DC durante 1 rodada.
+- **Obstáculo Menor:** +2 [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] (objeto menor do mesmo TP do alvo).
+- **Obstáculo Médio:** +4 [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] (objeto maior do mesmo TP do alvo).
+- **Obstáculo Maior:** +8 [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] (objeto de TP maior que o alvo, mas ainda visível).
+- **Penalidade por F F F:** -1 na [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] para cada 2 pontos acumulados em Ferimento+Frustração+[[Sistemas/Sistema de Combate#-fadiga|Fadiga]].
+- **Penalidade por [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]]:** -3 na [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] para cada [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] ativa.
+- **Penalidade por Volume:** -1 na [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] para cada 2 de Volume Carregado na luta.
+- **[[Sistemas/Sistema de Combate#-fadiga|Fadiga]] Defensiva:** O combatente pode aceitar 1 [[Sistemas/Sistema de Combate#-fadiga|Fadiga]] para ignorar [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]], [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesões]], PA ou Volume na [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] durante 1 rodada.
 - **Avolumado:** Quando atingido por arma com a propriedade _Avolumar_, a arma fica engalhada e adiciona 2 de Volume/GS ao defensor.
 
 ### Falha Crítica do Atacante na DC
 
-Quando um atacante tira uma **Falha Crítica** ao tentar superar a DC em ataques de Luta, o defensor ganha **+1D em qualquer Ataque contra aquele oponente em seu próximo turno**. Falhas Críticas em Pontaria podem atingir alvos involuntários na cena com dano de 1 GS.
+Quando um atacante tira uma **Falha Crítica** ao tentar superar a [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] em ataques de Luta, o defensor ganha **+1D em qualquer Ataque contra aquele oponente em seu próximo turno**. Falhas Críticas em Pontaria podem atingir alvos involuntários na cena com dano de 1 GS.
 
 ### Tabela de Manobras de Defesa Ativa
 
 #### 🛡 LEVANTAR A GUARDA
 
 - **Custo:** Ação Primária.
-- **Efeito:** Abre mão da Agilidade na DC para preparar a absorção. Executa a manobra _Deflexão_ e ganha **+1 de VA até o final da rodada para cada graduação em Atletismo + Especialidade da Arma utilizada**. Perde o bônus se trocar de arma.
+- **Efeito:** Abre mão da Agilidade na [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] para preparar a absorção. Executa a manobra _Deflexão_ e ganha **+1 de [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]] até o final da rodada para cada graduação em Atletismo + Especialidade da Arma utilizada**. Perde o bônus se trocar de arma.
 
 #### 🛡 DEFLEXÃO
 
@@ -439,14 +439,14 @@ Quando um atacante tira uma **Falha Crítica** ao tentar superar a DC em ataques
 #### 🛡 BLOQUEIO
 
 - **Custo:** Reação.
-- **Efeito:** Executa a manobra _Deflexão_ imediatamente e aceita 1 Fadiga (se impossibilitado de aceitar Fadiga, sofre 1 Ferimento ou Lesão voluntária).
+- **Efeito:** Executa a manobra _Deflexão_ imediatamente e aceita 1 [[Sistemas/Sistema de Combate#-fadiga|Fadiga]] (se impossibilitado de aceitar [[Sistemas/Sistema de Combate#-fadiga|Fadiga]], sofre 1 Ferimento ou [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] voluntária).
 
 #### 🛡 RECUPERAR O FÔLEGO
 
 - **Custo:** Ação Primária + Ação Secundária.
 - **Efeito:** Pausa para recuperar Saúde. Teste de **Vigor com Vitalidade** (Dificuldade Automática 0).
   - Cada GS recupera **3 pontos de Saúde**.
-  - A manobra é cancelada se o personagem receber qualquer Fadiga na mesma rodada.
+  - A manobra é cancelada se o personagem receber qualquer [[Sistemas/Sistema de Combate#-fadiga|Fadiga]] na mesma rodada.
   - _Modificadores:_ Volume (-1B a cada 2 de Volume); Deitado (+2B); Sentado/Montado (+1B); Sequencial (+1D por turno seguido dedicando-se a esta manobra); Local Quente/Elevado (-1B).
 
 ---
@@ -455,20 +455,20 @@ Quando um atacante tira uma **Falha Crítica** ao tentar superar a DC em ataques
 
 ### Estrutura das Barras de Vitalidade
 
-O sistema divide o desgaste biológico em três camadas progressivas de integridade física: **Saúde**, **Ferimentos** e **Lesões**.
+O sistema divide o desgaste biológico em três camadas progressivas de integridade física: **Saúde**, **[[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]]** e **[[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesões]]**.
 
 #### 1. Barra de Saúde (3x Vigor)
 
 - Representa o fôlego, energia e capacidade de absorção de impactos superficiais.
 - Cada ponto de Saúde reduz **1 ponto de Dano Líquido** (proporção 1:1).
 - Quando a Saúde chega a Zero, o combatente é derrotado, cai inconsciente e fica indefeso (acorda 2d6 horas depois). Se o combate encerrar e o personagem sobreviver, a Saúde é completamente restaurada em poucos minutos.
-- A Saúde nunca pode assumir valores negativos. Dano excedente deve ser obrigatoriamente convertido em Ferimentos ou Lesões.
+- A Saúde nunca pode assumir valores negativos. Dano excedente deve ser obrigatoriamente convertido em [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]] ou [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesões]].
 
 #### 2. Barra de Ferimentos (1x Vigor)
 
 - Representa cortes superficiais, contusões musculares e desgaste tecidual.
 - Cada ponto de Ferimento reduz **3 pontos de Dano Líquido** (proporção 1:3).
-- Ferimentos acumulam penalidades de desgaste que afetam o MOV, DC e testes ativos.
+- Ferimentos acumulam penalidades de desgaste que afetam o [[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]], [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] e testes ativos.
 
 #### 3. Barra de Lesões (Vigor - 1)
 
@@ -481,21 +481,21 @@ O sistema divide o desgaste biológico em três camadas progressivas de integrid
 
 #### 🗡 ATORDOAR (Impacto)
 
-Para cada Lesão aceite para reduzir dano de armas de impacto (maças, martelos, escudos), o alvo perde metade de sua Saúde atual (arredondado para cima) e perde **1 Ação Primária, Secundária ou Reação** no seu próximo turno por Lesão atordoante sofrida de uma só vez.
+Para cada [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] aceite para reduzir dano de armas de impacto (maças, martelos, escudos), o alvo perde metade de sua Saúde atual (arredondado para cima) e perde **1 Ação Primária, Secundária ou Reação** no seu próximo turno por [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] atordoante sofrida de uma só vez.
 
 #### 🗡 EMPALAR (Perfuração)
 
-Para cada Lesão aceite contra dano perfurante (lanças, flechas, estoques), a arma atravessa o corpo do alvo (podendo atingir quem está a 0m atrás) e fica empalada. Armas empaladas aplicam o **dobro do seu Volume no corpo do alvo** (itens de Volume 0 passam a contar como Volume 1).
+Para cada [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] aceite contra dano perfurante (lanças, flechas, estoques), a arma atravessa o corpo do alvo (podendo atingir quem está a 0m atrás) e fica empalada. Armas empaladas aplicam o **dobro do seu Volume no corpo do alvo** (itens de Volume 0 passam a contar como Volume 1).
 
 #### 🗡 VORPAL (Corte / Queimadura / Veneno)
 
-Para cada Lesão aceite contra dano de corte, fogo ou veneno, o personagem recebe **1 Defeito permanente** imediatamente (escolhido pelo Narrador). Além disso, sofre **1 de Dano Líquido automático por sangramento/queimadura** ao final de cada um dos seus turnos enquanto a Lesão persistir.
+Para cada [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] aceite contra dano de corte, fogo ou veneno, o personagem recebe **1 Defeito permanente** imediatamente (escolhido pelo Narrador). Além disso, sofre **1 de Dano Líquido automático por sangramento/queimadura** ao final de cada um dos seus turnos enquanto a [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] persistir.
 
 ### Tabela de Capacidade de Absorção por Graduação em Vigor
 
-| Graduação em Vigor | Saúde (3x Vig) | Ferimentos (Max Vig) | Lesões Máximas (Vig - 1) | Capacidade Máxima de Abs. de Dano |
+| Graduação em Vigor | Saúde (3x Vig) | [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]] (Max Vig) | [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesões]] Máximas (Vig - 1) | Capacidade Máxima de Abs. de Dano |
 | :----------------: | :------------: | :------------------: | :----------------------: | :-------------------------------: |
-|    **Vigor 1**     |       3        |       3 (1x3)        |  0 (Morte na 1ª Lesão)   |            **6 Dano**             |
+|    **Vigor 1**     |       3        |       3 (1x3)        |  0 (Morte na 1ª [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]])   |            **6 Dano**             |
 |    **Vigor 2**     |       6        |       6 (2x3)        |         1 (1x2)          |            **14 Dano**            |
 |    **Vigor 3**     |       9        |       9 (3x3)        |         2 (2x3)          |            **24 Dano**            |
 |    **Vigor 4**     |       12       |       12 (4x3)       |         3 (3x4)          |            **36 Dano**            |
@@ -548,7 +548,7 @@ $$\mathbf{DANO\ LÍQUIDO = DANO - VA}$$
 Where:
 
 - $\mathbf{A}$ **(Dano da Arma):** Dano base da arma + QA (-1 a +2) + TP da arma (+1 / +2 / +4).
-- $\mathbf{GS}$ **(Graus de Sucesso):** Quantidade de sucessos obtidos na rolagem de Ataque que superaram a Defesa de Combate (DC) do alvo.
+- $\mathbf{GS}$ **(Graus de Sucesso):** Quantidade de sucessos obtidos na rolagem de Ataque que superaram a [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] do alvo.
 - $\mathbf{B}$ **(Dano Bônus):** Bônus da Manobra + Atributo Requisito (Atletismo, Agilidade ou Luta) + TP (+2 / +4 / +8) + Modificadores Situacionais de Dano.
 - $\mathbf{VA}$ **(Valor de Armadura):** Armadura do alvo (3 a 30) + QA (-10 a +20) + TP do defensor (+6 / +12 / +24).
 
@@ -559,7 +559,7 @@ Where:
 | **Dano da Arma (A)**       |           -1            |   0    |           +1            |           +2            |
 | **Modificador de Ataque**  |           -1            |   0    |           +1            |           +2            |
 | **Volume**                 |           +1            |   0    |           -1            |           -2            |
-| **Valor de Armadura (VA)** | $-\frac{1}{3}\text{VA}$ |   0    | $+\frac{1}{3}\text{VA}$ | $+\frac{2}{3}\text{VA}$ |
+| **[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|Valor de Armadura (VA)]]** | $-\frac{1}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]]}$ |   0    | $+\frac{1}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]]}$ | $+\frac{2}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]]}$ |
 | **Penetrante**             |          -50%           |   0    |          +25%           |          +50%           |
 | **Estilhaçar**             |          -50%           |   0    |          +25%           |          +50%           |
 | **Alcance Máximo**         |           50m           |  100m  |          200m           |          400m           |
@@ -569,10 +569,10 @@ Where:
 
 #### Modificadores de Ataque
 
-- **Ajudar:** Múltiplos atacantes contra o mesmo alvo. Cada ajudante reduz a DC do alvo em valor igual à sua graduação em Luta/Pontaria (até o mínimo de 0).
+- **Ajudar:** Múltiplos atacantes contra o mesmo alvo. Cada ajudante reduz a [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] do alvo em valor igual à sua graduação em Luta/Pontaria (até o mínimo de 0).
 - **Derrubado:** -1B na rolagem de Ataque enquanto estiver jogado no chão.
-- **Furtivo:** +1D no Ataque e ignora a Percepção na DC do alvo.
-- **Inimigo Indefeso:** +1D no Ataque e ignora a Agilidade na DC do alvo.
+- **Furtivo:** +1D no Ataque e ignora a Percepção na [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] do alvo.
+- **Inimigo Indefeso:** +1D no Ataque e ignora a Agilidade na [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 - **Submerso:** -2D em Luta e -1D em Pontaria (impossível arremessar armas).
 - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta (não afeta Pontaria).
 - **Falta de Treinamento:** -1B para cada nível de Treinamento exigido pela arma que o personagem não possuir.
@@ -581,10 +581,10 @@ Where:
 
 - **Carga:** Ao atacar com Luta no final de um deslocamento, ganha **+2 de Dano Bônus para cada 3m deslocados** em linha reta antes do golpe.
 - **Montado:** Em investida montada, adiciona o _Nível de Tração_ da arma como Dano Bônus para cada ponto de Força da montaria.
-- **Atropelar:** Guiar montaria sobre inimigos. Teste de **Lidar c/ Animais com Cavalgar** contra a DC dos alvos.
+- **Atropelar:** Guiar montaria sobre inimigos. Teste de **Lidar c/ Animais com Cavalgar** contra a [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] dos alvos.
   - Dano A = TP (+1/+2/+4).
   - Dano B = TP (+4/+8/+16) + Carga + Atletismo+Vigor da montaria.
-  - A montaria perde -2m de MOV e o atacante sofre -1D no teste para cada alvo atropelado após o primeiro.
+  - A montaria perde -2m de [[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]] e o atacante sofre -1D no teste para cada alvo atropelado após o primeiro.
 
 ### Propriedades das Armas
 
@@ -594,7 +594,7 @@ Where:
 - **Crítico (X):** Concede +X de Dano Bônus em Acertos Críticos (4+ GS). Perde o bônus se sacrificar GS para manobras.
 - **Cruel (X):** Adiciona +X de Dano Bônus permanente em todos os ataques.
 - **Engalhar (X):** Se a metade dos Dados Válidos do ataque for $\le X$, a arma fica presa no alvo ou estrutura.
-- **Enredar:** Ao atingir, reduz o MOV do alvo para 1m. Exige teste de _Atletismo com Força_ ou _Ladinagem com Contorcionismo_ contra o Passivo de Luta do atacante para se soltar.
+- **Enredar:** Ao atingir, reduz o [[Sistemas/Sistema de Combate#movimento-passivo-mov|MOV]] do alvo para 1m. Exige teste de _Atletismo com Força_ ou _Ladinagem com Contorcionismo_ contra o Passivo de Luta do atacante para se soltar.
 - **Haste:** Quando o oponente não estiver no alcance máximo da haste, a arma deve ser usada como Bastão ou realizar _Ataque Curto_.
 - **Tiro:** Disparos de Arco/Besta exigem saque/recarga prévia de Flecha/Virote. O DnB utiliza a Agilidade do Arco/Besta. Somam-se as estatísticas de Dano, Cruel, Penetrante e Crítico de ambos os componentes (Arma + Projétil).
 
@@ -608,7 +608,7 @@ Where:
 
 - **Custo:** Ação Primária.
 - **Efeito:** Executa um _Ataque Desajeitado_ de corte ou contusão varrendo uma arco de 180º contra múltiplos alvos adjacentes.
-  - Compara o resultado do ataque com a DC do primeiro alvo; se atingir ou passar, resolve o dano e segue para o próximo alvo da linha.
+  - Compara o resultado do ataque com a [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] do primeiro alvo; se atingir ou passar, resolve o dano e segue para o próximo alvo da linha.
   - A varredura atinge todos no arco (incluindo aliados).
 
 #### 🗡 ATAQUE PODEROSO
@@ -616,14 +616,14 @@ Where:
 - **Custo:** Ação Primária.
 - **Efeito:** Golpe brutal com duas mãos sacrificando até -1B para cada nível de _Poderoso_ da arma.
   - Para cada dado sacrificado, soma a graduação em **Força como Dano Bônus**.
-  - Após o dano, reduz a VA do alvo em valor igual ao nível de _Estilhaçar_ da arma.
+  - Após o dano, reduz a [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]] do alvo em valor igual ao nível de _Estilhaçar_ da arma.
   - Em caso de Falha, resolve como manobra _Quebrar Objeto_ contra a arma defensiva do oponente.
 
 #### 🗡 QUEBRAR OBJETO
 
 - **Custo:** Ação Secundária.
 - **Efeito:** Se o atacante estiver equipado com o objeto, faz teste de **Atletismo com Força** contra a Durabilidade. Se não, executa um _Ataque Poderoso_ contra o objeto.
-  - A Durabilidade (definida pela QA) atua simultaneamente como DC, Saúde e VA do item.
+  - A Durabilidade (definida pela QA) atua simultaneamente como [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]], Saúde e [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]] do item.
   - Soma o nível de _Estilhaçar_ da arma como Dano Bônus contra objetos.
   - O objeto é destruído ao ter sua Durabilidade reduzida a Zero.
 
@@ -631,9 +631,9 @@ Where:
 
 - **Custo:** Ação Primária.
 - **Efeito:** Designa uma área anatômica específica ou fenda na armadura. Sacrifica Graus de Sucesso (GS) do Dano para restringir a absorção do alvo:
-  - **-1 GS:** Reduz o nível de Penetrante necessário contra a VA do alvo.
+  - **-1 GS:** Reduz o nível de Penetrante necessário contra a [[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]] do alvo.
   - **-2 GS:** O alvo fica impossibilitado de reduzir o dano utilizando a barra de Saúde.
-  - **-3 GS:** O alvo só pode reduzir o dano utilizando a barra de Lesões.
+  - **-3 GS:** O alvo só pode reduzir o dano utilizando a barra de [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesões]].
 
 #### 🗡 ATAQUE DUPLO
 
@@ -659,7 +659,7 @@ Where:
 #### 🗡 ESTRANGULAR
 
 - **Custo:** Ação Primária.
-- **Efeito:** Realiza ataque com arma de Agarrar contra alvo _Indefeso_. O alvo não pode aceitar Ferimentos para reduzir o dano nem usar _Recuperar o Fôlego_. Lesões de estrangulamento são limpas ao recuperar o fôlego após libertar-se.
+- **Efeito:** Realiza ataque com arma de Agarrar contra alvo _Indefeso_. O alvo não pode aceitar [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]] para reduzir o dano nem usar _Recuperar o Fôlego_. [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesões]] de estrangulamento são limpas ao recuperar o fôlego após libertar-se.
 
 #### 🗡 ATAQUE RÁPIDO
 
@@ -684,7 +684,7 @@ Where:
 #### 🗡 CONTRA-ATAQUE
 
 - **Custo:** Reação.
-- **Efeito:** Ataque com **-2D** que subtrai a Agilidade da DC do combatente até seu próximo turno.
+- **Efeito:** Ataque com **-2D** que subtrai a Agilidade da [[Sistemas/Sistema de Combate#defesa-de-combate-dc-passiva|DC]] do combatente até seu próximo turno.
   - Se causar 1 Ferimento, pode interromper uma ação adversária que NÃO seja Ação Primária.
-  - Se causar 1 Lesão, pode interromper QUALQUER ação adversária (inclusive Ação Primária).
+  - Se causar 1 [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]], pode interromper QUALQUER ação adversária (inclusive Ação Primária).
   - Se o alvo estava em movimento, aplica o Dano Bônus de _Carga_.

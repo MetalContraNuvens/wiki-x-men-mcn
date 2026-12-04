@@ -20,7 +20,7 @@ Qualidades de fortuna que representam a imersão total em um estrato social de *
 
 Você conhece o idioma do asfalto sujo e as regras invisíveis de quem a cidade decidiu esquecer, onde o respeito é conquistado pela postura e não pelo título.
 
-_Sistema:_ Pode realizar a iniciativa de [**Etiqueta**](https://nove-reinos-de-matria.travelrpg.com/sistema-de-intriga#etiqueta) utilizando um teste de **Persuasão com Intimidar** ao lidar com outros marginais ou gangues. Você substitui a polidez social pela "moral" e imposição de rua para ser aceito ou ouvido no ambiente. Pode se comunicar como se tivesse o idioma **Gírias de Rua** já com 1 graduação para cada duas graduações em **Ladinagem**.
+_Sistema:_ Pode realizar a iniciativa de [[Sistemas/Sistema de Intriga#53-etiqueta|Etiqueta]] utilizando um teste de **Persuasão com Intimidar** ao lidar com outros marginais ou gangues. Você substitui a polidez social pela "moral" e imposição de rua para ser aceito ou ouvido no ambiente. Pode se comunicar como se tivesse o idioma **Gírias de Rua** já com 1 graduação para cada duas graduações em **Ladinagem**.
 
 _Perda:_ Ficar muito tempo longe das ruas.
 
@@ -28,7 +28,7 @@ _Perda:_ Ficar muito tempo longe das ruas.
 
 Você utiliza o peso do seu sobrenome, cargo e conhecimento do protocolo para oprimir o interlocutor socialmente.
 
-_Sistema:_ Você faz parte de uma das grandes corporações. Pode somar sua graduação em **Criação** em todas as suas rolagens de **Manha** sobre as grandes corporações. Pode fazer um teste de **Status com Criação** em vez de Atletismo com Força quando fizer uma [**Coação**](https://nove-reinos-de-matria.travelrpg.com/sistema-de-intriga#coacao) em alguém com **PV** menor que o seu. Considerando o **PV** como Dano da Arma. Recebe +1 **PV** para cada duas graduações em **Criação** (Máximo PV 9 - Novo Rico).
+_Sistema:_ Você faz parte de uma das grandes corporações. Pode somar sua graduação em **Criação** em todas as suas rolagens de **Manha** sobre as grandes corporações. Pode fazer um teste de **Status com Criação** em vez de Atletismo com Força quando fizer uma [[Sistemas/Sistema de Intriga#52-coação|Coação]] em alguém com **PV** menor que o seu. Considerando o **PV** como Dano da Arma. Recebe +1 **PV** para cada duas graduações em **Criação** (Máximo PV 9 - Novo Rico).
 
 _Perda:_ Ficar muito tempo longe do ambiente corporativo.
 
@@ -36,7 +36,7 @@ _Perda:_ Ficar muito tempo longe do ambiente corporativo.
 
 Você vive na corda bamba entre a civilização e as rodovias, valorizando a família, o escambo e a liberdade sobre rodas.
 
-_Sistema_: Pode realizar a iniciativa de [**Tagarelar**](https://nove-reinos-de-matria.travelrpg.com/sistema-de-intriga#tagarelar) utilizando um teste de **Sobrevivência com Orientar-se** (em vez de Manipulação com Charme) para estender a cena de intriga durante viagens ou longos deslocamentos. Pode usar **Sobrevivência com Conduzir** para fazer manutenção em seu próprio carro para modifica-lo, fazendo com que: Pelo custo de um carro de qualidade Baixa, recebe os benefícios de um carro Comum, ou ao custo de um carro Comum recebe os benefícios de um carro Superior.
+_Sistema_: Pode realizar a iniciativa de [[Sistemas/Sistema de Intriga#59-tagarelar|Tagarelar]] utilizando um teste de **Sobrevivência com Orientar-se** (em vez de Manipulação com [[Sistemas/Sistema de Intriga#62-charme|Charme]]) para estender a cena de intriga durante viagens ou longos deslocamentos. Pode usar **Sobrevivência com Conduzir** para fazer manutenção em seu próprio carro para modifica-lo, fazendo com que: Pelo custo de um carro de qualidade Baixa, recebe os benefícios de um carro Comum, ou ao custo de um carro Comum recebe os benefícios de um carro Superior.
 
 _Perda_: Ficar muito tempo longe das estradas e dos comboios
 
@@ -48,7 +48,7 @@ _Perda_: Ficar muito tempo longe das estradas e dos comboios
 
 Você possui uma beleza que abre portas, seja pelo padrão de Hollywood ou pelo exotismo urbano.
 
-_Sistema:_ Durante uma intriga, transforme todos os Bs em Ds quando fizer um teste de **Charme** ou **Seduzir**. Contudo, para cada graduação em Status, você perde -1 em **Mesclar-se** (Você chama muita atenção).
+_Sistema:_ Durante uma intriga, transforme todos os Bs em Ds quando fizer um teste de [[Sistemas/Sistema de Intriga#62-charme|**Charme**]] ou [[Sistemas/Sistema de Intriga#67-seduzir|**Seduzir**]]. Contudo, para cada graduação em Status, você perde -1 em **Mesclar-se** (Você chama muita atenção).
 
 _Perda:_ Se sofrer desfiguração física ou envelhece significativamente.
 
@@ -56,15 +56,15 @@ _Perda:_ Se sofrer desfiguração física ou envelhece significativamente.
 
 Você exala perigo. Seja por cicatrizes, olhar frio ou postura aterradora, as pessoas pensam duas vezes antes de cruzar seu caminho.
 
-_Sistema:_ Receba bônus de +2 na Defesa de Intriga (DI). Contudo, subtraia metade do seu Atletismo dos testes de **Mesclar-se** (Você tem "cara de problema").
+_Sistema:_ Receba bônus de +2 na [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|Defesa de Intriga (DI)]]. Contudo, subtraia metade do seu Atletismo dos testes de **Mesclar-se** (Você tem "cara de problema").
 
-_Perda:_ Se sofrer Lesão grave ou se seu total de Ferimento/Estresse for maior que 3 (parece fraco/quebrado).
+_Perda:_ Se sofrer [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão grave]] ou se seu total de [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimento]]/Estresse for maior que 3 (parece fraco/quebrado).
 
 **😎 CASCA GROSSA** | _Exige_ **SINISTRO***, Atletismo 5 e Resistência 2B*
 
 Você é um veterano das ruas ou de guerras corporativas. Quando olham para você, veem alguém que sobreviveu ao inferno e voltou.
 
-_Sistema:_ Você não perde a qualidade SINISTRO por ferimentos leves. Além disso, receba +1R1 em Intimidação para cada graduação na perícia.
+_Sistema:_ Você não perde a qualidade SINISTRO por [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|ferimentos leves]]. Além disso, receba +1R1 em Intimidação para cada graduação na perícia.
 
 _Perda:_ Ao ficar incapacitado permanentemente.
 
@@ -137,7 +137,7 @@ _Sistema:_ Você possui um empreendimento e alguns clientes que lhe garantem ren
 
 Você é músico, pintor ou ator. Sua arte abre portas que o dinheiro não abre.
 
-_Sistema:_ Defina um teste de Atributo com Especialidade para sua arte. Você pode substituir sua iniciativa de **Etiqueta** pelo teste desta qualidade ao apresentar sua arte em uma intriga. Receba **+1 Nível de PV para cada duas graduações em Reputação** (Máximo PV 7 - Elite Local).
+_Sistema:_ Defina um teste de Atributo com Especialidade para sua arte. Você pode substituir sua iniciativa de [[Sistemas/Sistema de Intriga#53-etiqueta|**Etiqueta**]] pelo teste desta qualidade ao apresentar sua arte em uma intriga. Receba **+1 Nível de PV para cada duas graduações em Reputação** (Máximo PV 7 - Elite Local).
 
 _Perda:_ Se for desacreditado como artista, considerado um plagiador.
 
@@ -147,7 +147,7 @@ Você é lutador de MMA, piloto de racha ou estrela de esportes.
 
 _Sistema:_ Pode fazer um teste entrópico de **Status com Reputação** para ganhar +5 em testes de competição esportiva. Receba **+1 Nível de PV** para cada duas graduações na Especialidade Requerida (Máximo PV 7 - Elite Local).
 
-_Perda:_ Lesão Vorpal ou banimento da liga.
+_Perda:_ [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão Vorpal]] ou banimento da liga.
 
 **💎 CAÇADOR DE RECOMPENSAS** | _Exige CONTATOS -_ SUBMUNDO (Canal) e **OFÍCIO** _com a especialidade de Luta ou Pontaria_
 
@@ -165,11 +165,11 @@ _Sistema:_ Esta qualidade conta como uma compra extra de **CONTATOS**. Pode usar
 
 _Perda:_ Se a sua rede de informantes for desmantelada ou se a sua reputação for arruinada.
 
-💎 **JURISTA** | _Exige_ **OFÍCIO** _em Convencer e Astúcia 5_
+💎 **JURISTA** | _Exige_ **OFÍCIO** _em [[Sistemas/Sistema de Intriga#63-convencer|Convencer]] e Astúcia 5_
 
 Você é um mestre dos labirintos burocráticos e contratos predatórios de Coronado City.
 
-_Sistema_: Pode utilizar **Astúcia com Lógica** no lugar de **Status com Criação** ao lidar com agentes da Lei. Além disso, ao realizar as manobras **Convencer** ou **Barganha** fundamentadas em documentos físicos com assinatura, transforme todos os seus **B**s em **D**s. Receba +1 Nível de PV para cada duas graduações em especializações de **Astúcia** (Máximo PV 7 - Elite Local)
+_Sistema_: Pode utilizar **Astúcia com Lógica** no lugar de **Status com Criação** ao lidar com agentes da Lei. Além disso, ao realizar as manobras [[Sistemas/Sistema de Intriga#63-convencer|**Convencer**]] ou [[Sistemas/Sistema de Intriga#61-barganha|**Barganha**]] fundamentadas em documentos físicos com assinatura, transforme todos os seus **B**s em **D**s. Receba +1 Nível de PV para cada duas graduações em especializações de **Astúcia** (Máximo PV 7 - Elite Local)
 
 _Perda_: Se tiver sua licença profissional cassada.
 
@@ -189,7 +189,7 @@ _Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em qualquer es
 
 _Perda:_ Se perder seu Canal (Contato).
 
-**💎 MODELO** | _Exige_ **ATRAENTE** e **OFÍCIO** _em Criação, Charme ou Seduzir_
+**💎 MODELO** | _Exige_ **ATRAENTE** e **OFÍCIO** _em Criação, [[Sistemas/Sistema de Intriga#62-charme|Charme]] ou Seduzir_
 
 Você é filiado a alguma corporação da Medical Row, como a TTI, Biotechnica para exercer legalmente a medicina.
 
@@ -237,7 +237,7 @@ _Perda:_ Ser cancelado.
 
 Você não é apenas bonito; você acumulou admiradores que se inspiram em você. As pessoas não apenas gostam de você; elas ficam obcecadas.
 
-_Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO**. Você recebe uma nova iniciativa de intriga "**Divar**". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar **Escudo de Reputação** e **Imposição**. Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de Escudo de Reputação e Teimar. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo)
+_Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO**. Você recebe uma nova iniciativa de intriga "**Divar**". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] e [[Sistemas/Sistema de Intriga#56-imposição|**Imposição**]]. Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|Escudo de Reputação]] e [[Sistemas/Sistema de Intriga#57-teimar|Teimar]]. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo)
 
 _Perda:_ Ser cancelado.
 
@@ -245,7 +245,7 @@ _Perda:_ Ser cancelado.
 
 Você é uma estrela do show business.
 
-_Sistema:_ Esta qualidade conta como uma compra extra de **FAMOSO**. Além disso, reduz para 2 a diferença entre seu **Status** e o de um interlocutor para uma **Intriga Rápida** com um interlocutor que conhece a sua fama. Receba +1 PV para cada duas graduações em **Reputação** (Máximo PV 10 - Novo Rico).
+_Sistema:_ Esta qualidade conta como uma compra extra de **FAMOSO**. Além disso, reduz para 2 a diferença entre seu **Status** e o de um interlocutor para uma [[Sistemas/Sistema de Intriga#511-mecânica-de-intriga-rápida|**Intriga Rápida**]] com um interlocutor que conhece a sua fama. Receba +1 PV para cada duas graduações em **Reputação** (Máximo PV 10 - Novo Rico).
 
 _Perda:_ Ter menos de três nichos de fama.
 
@@ -261,7 +261,7 @@ _Perda:_ Fracassar publicamente.
 
 Você tem um distintivo, uma patente ou uma aura de comando inegável.
 
-_Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO.** Nova iniciativa **Impor Respeito**. Quando impor sua autoridade com interlocutores com **Status** menor que o seu, utilizando Tratamento Solene ou Formal, faça um teste de **Status com Reputação** contra a Dedicação Passiva do interlocutor. Você recebe os mesmos benefícios de **Etiqueta** e **Escudo de Reputação** como resultado do teste.
+_Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO.** Nova iniciativa **Impor Respeito**. Quando impor sua autoridade com interlocutores com **Status** menor que o seu, utilizando Tratamento Solene ou Formal, faça um teste de **Status com Reputação** contra a Dedicação Passiva do interlocutor. Você recebe os mesmos benefícios de [[Sistemas/Sistema de Intriga#53-etiqueta|**Etiqueta**]] e [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] como resultado do teste.
 
 Perda: Ser desautorizado.
 
@@ -269,7 +269,7 @@ Perda: Ser desautorizado.
 
 Sua presença aumenta o valor da sua Corporação/Facção/Família.
 
-_Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO.** Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Reputação**. Além disso, você pode ter iniciativas de **Escudo de Reputação** em diálogos mesmo sem citar sua posição social, feitos ou títulos. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo).
+_Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO.** Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Reputação**. Além disso, você pode ter iniciativas de [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] em diálogos mesmo sem citar sua posição social, feitos ou títulos. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo).
 
 _Perda_: Você perde esta qualidade quando sua reputação reduz a estima do seu grupo.
 
