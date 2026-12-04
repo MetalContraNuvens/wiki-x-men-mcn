@@ -7,6 +7,7 @@ aliases: ["S02E19"]
 # S02E19 — Salto de Fé
 
 <!-- INICIO_RESUMO_SESSAO -->
+
 Campanha: Mutantes Coronado City
 Data: 2026-10-13
 Nome da Sessão: Salto de Fé
@@ -16,19 +17,23 @@ Jogadores: Caio, Diogo, Edilson, Kojiro
 Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
+
 Greeze paralisa o tempo para revelar sua mutação à noviça Joane Aux e investigar os crimes do clero em Heywood, enquanto Mael e Viktor apoiam a vingança de Jade contra os inquisidores nas Terras Baldias. Paralelamente, nos esgotos de Coronado City, Dante e Marianne descobrem o Mercado Cinza e a identidade da líder dos Morlocks como avó de Marianne.
 
 ## RESUMO COMPLETO
 
 ### 1. CONTEXTO E ABERTURA
+
 Após exaustivo plantão cirúrgico na Torre X, Doutor Greeze desloca-se com precisão temporal ao Roster Café em Heywood para encontrar Joane Aux, noviça infiltrada no monastério do Vale do Arrependimento. Nas Terras Baldias, Viktor Hale e Mael posicionam-se em desfiladeiros rochosos para emboscar o destacamento de caçadores fanáticos responsáveis pelo assassinato do filho de Jade. Nos subterrâneos metropolitanos, Dante e Marianne acompanham Nobody em direção às instalações ocultas da comunidade mutante.
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
 - **A Revelação Temporal de Greeze:** Joane relata em choque a execução sumária de um jovem nômade pelo xerife Billy Wilson e a manifestação monstruosa de Jade. Para desconstruir o dogma de maldição demoníaca pregado pelo Padre Kevin King, Greeze congela o fluxo temporal do café, exibe seus dons mutantes, oferece refúgio em seu apartamento em New Harbour e firma pacto com Joane para violar os arquivos sigilosos da igreja.
 - **A Emboscada e a Vingança de Jade:** Nas Terras Baldias, Viktor imobiliza a escolta fanática manipulando a umidade corpórea dos alvos, enquanto Mael invoca colunas de poeira e tomba a caminhonete dos caçadores com rajadas de vento. Jade avança em fúria cega e arranca parte do pescoço de Billy Wilson com uma mordida letal, incapacitando o carrasco e dispersando os inquisidores sobreviventes pelo deserto.
 - **O Mercado Cinza e a Linhagem Calder:** Nos túneis profundos, Dante e Marianne chegam ao Mercado Cinza em uma estação abandonada, conhecendo a autossuficiência dos Morlocks liderados por Nobody. Durante a travessia, Nobody revela ser Nyx Calder, mãe de Woodrow e avó biológica de Marianne, detalhando como cuidou da família nas sombras apesar da mutação passiva que apaga sua memória da mente de terceiros.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
+
 No ferro-velho de Charlie, Dante debate com Nobody as divergências filosóficas entre o isolacionismo Morlock, a beligerância revolucionária de Viktor Hale e o pragmatismo midiático de Elias Ward. Marianne e Dante retornam à superfície cientes das raízes familiares da jovem, enquanto Mael recolhe os espólios bélicos da emboscada nas Terras Baldias.
 <!-- FIM_RESUMO_SESSAO -->
 

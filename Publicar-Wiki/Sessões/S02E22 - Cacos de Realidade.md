@@ -7,6 +7,7 @@ aliases: ["S02E22"]
 # S02E22 — Cacos de Realidade
 
 <!-- INICIO_RESUMO_SESSAO -->
+
 Campanha: Mutantes Coronado City
 Data: 2026-11-04
 Nome da Sessão: Cacos de Realidade
@@ -16,19 +17,23 @@ Jogadores: Fernando, Renzen, Bruno, Kojiro, Edilson
 Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
+
 Sofia ultrapassa os limites seguros de sua mutação ao abrir um colossal Portal Devorador para neutralizar a assassina corporativa na Torre X, desencadeando um colapso espacial que suga aliados e a mergulha em coma. Enquanto Nala mergulha no plano dos sonhos para resgatar a consciência de Sofia, Alec, Dante e Marianne mobilizam esforços para conter as fraturas deixadas pelo ataque aos membros de The Echoes.
 
 ## RESUMO COMPLETO
 
 ### 1. CONTEXTO E ABERTURA
+
 A sessão dá continuidade imediata à violenta invasão na sala de segurança da Torre X, onde a assassina infiltrada atacou Alec e Stephanie. Cercada e pressionada pelo perigo iminente aos seus companheiros, Sofia assume a linha de frente para repelir a invasora antes que novas mortes ocorram nas dependências corporativas.
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
 - **O Colapso do Portal Devorador:** Em um ato desesperado de defesa, Sofia canaliza seus dons dimensionais para abrir um portal voraz de escala desmedida. O vórtice consome a assassina, mas a força gravitacional descontrolada traga mobílias inteiras e arrasta Bart e Teff (companheiros de banda de Alec), arremessando-os para além dos limites da cidade nas Terras Baldias.
 - **O Coma Dimensional e Resgate Onírico:** O esforço extremo esgota a vitalidade de Sofia, fazendo-a desmaiar em choque catatônico com gravidade instável ao redor. Percebendo a fragmentação psíquica da jovem, Nala adormece ao seu lado e projeta-se no plano onírico. Em meio a um cenário distorcido por portais caóticos e espelhos partidos, Nala ergue vinhas oníricas para ancorar Sofia e impedir que sua mente seja tragada pelo vazio.
 - **Mobilização Tática e Contenção de Danos:** Dante e Marianne articulam a evacuação da sala de segurança, gerenciam a contenção de laudos confidenciais e avaliam a gravidade dos ferimentos de Stephanie. Alec, abalado pela perda e dispersão de seus músicos às vésperas de compromissos públicos cruciais, tenta coordenar pistas sobre o paradeiro de Bart e Teff com o apoio dos contatos externos de Vic e da X-Corp.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
+
 Nala estabiliza temporariamente o núcleo emocional de Sofia no plano dos sonhos, permitindo que a jovem recupere sinais vitais seguros, embora permaneça sob vigilância médica. Alec e Dante reconhecem a vulnerabilidade das defesas da Torre X e preparam operações de busca nas Terras Baldias para recuperar os membros desaparecidos da banda.
 <!-- FIM_RESUMO_SESSAO -->
 

@@ -7,6 +7,7 @@ aliases: ["S02E25"]
 2026-11-25 — S02E25 — Tempos Diferentes
 
 <!-- INICIO_RESUMO_SESSAO -->
+
 Campanha: Mutantes Coronado City
 
 Nome da Sessão: O Castelo Vazio e a Raiz

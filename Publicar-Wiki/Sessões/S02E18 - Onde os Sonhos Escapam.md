@@ -7,6 +7,7 @@ aliases: ["S02E18"]
 # S02E18 — Onde os Sonhos Escapam
 
 <!-- INICIO_RESUMO_SESSAO -->
+
 Campanha: Mutantes Coronado City
 Data: 2026-10-07
 Nome da Sessão: Onde os Sonhos Escapam
@@ -16,19 +17,23 @@ Jogadores: Fernando, Bruno, Kojiro, Renzen, Edilson
 Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
+
 Dante e Alec forjam e operam uma câmara de contenção material para salvar Arthur nos esgotos, enquanto um experimento dimensional entre os sonhos de Nala e os portais de Sofia na Torre X provoca a misteriosa desintegração de Trixie.
 
 ## RESUMO COMPLETO
 
 ### 1. CONTEXTO E ABERTURA
+
 Nos subterrâneos de Coronado City, o descontrole pirocinético de Arthur ameaça detonar as galerias de esgoto e incinerar seus próprios órgãos vitais. Na Torre X, Bastien recupera a consciência e recebe suporte de Nala, Sofia e da jovem aluna Trixie, que organizam atividades para amenizar a rotina hospitalar do convalescente.
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
 - **A Câmara de Cura nos Esgotos:** Dante canaliza sua transmutação entrópica para condensar a matéria do ambiente e criar uma câmara médica improvisada, sofrendo intenso desgaste físico para sustentar a estrutura. Conectado telepaticamente a Elias Ward, Alec utiliza empatia intuitiva para operar os comandos da máquina e estabilizar o calor interno de Arthur. Nobody surge nas sombras alertando sobre a escalada militar das megacorporações contra os mutantes, levando Marianne a permanecer nos esgotos enquanto Alec regressa via portal.
 - **O Notebook de Bastien:** Na Torre X, Sofia abre um portal breve para obter um notebook novo para Bastien, permitindo que o jovem internado navegue na rede e conecte-se com a comunidade externa.
 - **A Fenda entre Sonho e Realidade:** Durante uma confraternização no quarto de Trixie, as garotas decidem explorar os limites combinados de seus dons. Nala molda uma paisagem onírica estável e convoca Sofia. Juntas, criam uma fenda que conecta o plano dos sonhos ao mundo físico, demonstrando sucesso inicial ao transportar uma rosa tangível para a cama do quarto desperto.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
+
 A passagem dimensional sofre uma sobrecarga desestabilizadora: em meio a um turbilhão de borboletas de energia, Trixie dissipa-se completamente e desaparece do plano físico e do plano onírico. Sofia e Nala despertam apavoradas ao lado da rosa tangível, contemplando uma fenda neon estática que permanece emanando energia no teto do dormitório.
 <!-- FIM_RESUMO_SESSAO -->
 

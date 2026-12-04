@@ -7,6 +7,7 @@ aliases: ["S02E20"]
 # S02E20 — Sombra no Espelho
 
 <!-- INICIO_RESUMO_SESSAO -->
+
 Campanha: Mutantes Coronado City
 Data: 2026-10-21
 Nome da Sessão: Sombra no Espelho
@@ -16,19 +17,23 @@ Jogadores: Fernando, Bruno, Renzen, Edilson
 Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
+
 Enquanto Alec administra as pressões artísticas de sua banda e Sofia e Nala acompanham o despertar das habilidades umbracéticas de Bastien na Torre X, uma infiltrada corporativa executa guardas na sala de segurança e tenta assassinar o astro dos Echoes, deflagrando um confronto armado de emergência.
 
 ## RESUMO COMPLETO
 
 ### 1. CONTEXTO E ABERTURA
+
 Nos aposentos de Alec na Torre X, o popstar acolhe Bart em colapso pessoal e enfrenta cobranças de sua empresária Vicky sobre os shows vinculados à agenda da prefeitura de Richard Night. Na ala médica, Bastien desperta do coma e começa a condensar sombras involuntárias, motivando Sofia e Nala a investigarem a origem desse novo dom.
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
 - **O Despertar de Bastien e Consulta ao Senhor X:** Sofia e Nala buscam audiência com Elias Ward para compreender a mutação latente de Bastien manifestada após o atentado em Pacifica. Ward discute as nuances do Gene X e aponta projetos sociais no distrito. Paralelamente, Dante pesquisa arquivos confidenciais na biblioteca da Torre X sobre as conexões entre mutantes e megacorporações como Arasaka e Biotechnica.
 - **A Infiltração Corporativa:** Stephanie visita Alec acompanhada por sua namorada Inkeyes. Ao utilizar ressonância empática, Alec identifica uma assinatura biológica letal e hostil camuflada na visitante.
 - **Massacre na Sala de Segurança:** Inkeyes desvencilha-se do disfarce, invade o centro de vigilância da Torre X, abate guardas de plantão e atira contra Stephanie. Alec, Dante e Sofia intervêm coordenadamente: Dante ergue barreiras e manipula o ambiente, Alec utiliza pressão acústica e Sofia abre portais dimensionais táticos para isolar a assassina e estancar os disparos.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
+
 A assassina é encurralada temporariamente na área de segurança enquanto Stephanie recebe os primeiros socorros em estado grave. Sofia prepara a ampliação de seus portais para expelir a agressora da torre, preparando o cenário imediato para a crise dimensional de S02E22.
 <!-- FIM_RESUMO_SESSAO -->
 

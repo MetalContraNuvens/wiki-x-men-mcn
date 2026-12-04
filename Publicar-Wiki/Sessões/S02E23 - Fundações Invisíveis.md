@@ -7,6 +7,7 @@ aliases: ["S02E23"]
 # S02E23 — Fundações Invisíveis
 
 <!-- INICIO_RESUMO_SESSAO -->
+
 Campanha: Mutantes Coronado City
 Data: 2026-11-13
 Nome da Sessão: Fundações Invisíveis
@@ -16,19 +17,23 @@ Jogadores: Luiz, Diogo
 Ouvintes: nunesjaun
 
 ## RESUMO RÁPIDO
+
 A sessão se divide em duas frentes de consolidação estratégica e política em Coronado City. Na primeira metade, Viktor Hale instrui Mael Weyland nas fronteiras litorâneas das Terras Baldias a transcender a liberação emocional de seus dons e dominar a retenção e estocagem de umidade atmosférica, alinhando uma conspiração para sabotar o festival de rock com o qual o prefeito Richard Night pretende apagar a memória da repressão popular em Pacifica. Na segunda metade, Phoenix Wright Morgan avança na estruturação de sua inteligência artificial (NIA) e no planejamento de sua inserção política institucional, inspecionando o canteiro de obras de sua nova residência de alto padrão. Ao sondar telepaticamente a mente do mestre de obras, Phoenix desenterra segredos sobre o envolvimento histórico da máfia italiana na infraestrutura subterrânea da cidade e o sepultamento de resíduos contaminantes, definindo como próximo passo um alinhamento direto com Elias Ward na Torre X.
 
 ## RESUMO COMPLETO
 
 ### 1. CONTEXTO E ABERTURA
+
 A sessão dá continuidade imediata ao rescaldo das operações nas Terras Baldias e ao sepultamento do filho de Jade, conduzido por Viktor Hale com o suporte de Mael. Enquanto a caravana retorna à zona metropolitana, Mael e Viktor isolam-se na faixa costeira para calibrar o salto de poder do jovem mutante. Paralelamente, Phoenix reorganiza seus recursos após missões de campo pela X-Corp, gerindo sua dependência financeira junto a Elias Ward para manter seu padrão de vida e articulando sua projeção no cenário civil e corporativo de Coronado City.
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
 - **Doutrinação Climática e Manobra em Pacifica:** Sob a tutela de Viktor Hale, Mael é desafiado a modificar sua relação psicológica com os poderes: em vez de purgar chuva para buscar alívio, deve aceitar a retenção da umidade e a concentração de massa de água no ar. Viktor expõe a manobra política do prefeito Richard Night, que planeja sobrepor a lembrança do massacre e repressão em Pacifica promovendo um grande show de rock na praça central. Viktor propõe sabotar o evento e Mael assume o compromisso de agir pela memória de sua comunidade. Em demonstração prática, Mael canaliza correntes aéreas de alta intensidade, criando um vórtice/tornado ascendente que limpa o céu e suspende Viktor no ar.
 - **Consolidação Tecnológica e Política de Phoenix:** Phoenix formaliza o desenvolvimento da NIA (inteligência artificial alimentada pela matriz mental e comportamental de Nash Morgan) voltada para processamento de dados e antecipação de ameaças. Em diálogo com o narrador, delineia sua estratégia para as próximas eleições de meio de mandato, buscando uma nomeação de influência no corpo administrativo da cidade.
 - **Infiltração Telepática no Canteiro de Obras:** Phoenix segue de helicóptero para vistoriar a construção de sua nova residência de luxo. Ao abordar o mestre de obras responsável pela execução do projeto, utiliza leitura mental ativa para mapear o histórico da obra e da mão de obra local. A varredura revela que os contratos civis de Coronado City sob o consórcio de Richard Night foram executados com forte participação de famílias da máfia italiana, revelando suspeitas operacionais de descarte clandestino de material radioativo e químico nas fundações subterrâneas da cidade.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
+
 Mael atinge estabilidade no armazenamento de umidade e assume a missão tática de intervir no festival de Pacifica contra a propaganda da prefeitura. Phoenix assegura o andamento de sua base física sem inconformidades aparentes na superfície, colhe inteligência crítica sobre as entranhas subterrâneas de Coronado City e determina que seu próximo passo imediato será uma reunião estratégica de alinhamento com Elias Ward.
 <!-- FIM_RESUMO_SESSAO -->
 

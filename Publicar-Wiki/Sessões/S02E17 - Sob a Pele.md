@@ -7,6 +7,7 @@ aliases: ["S02E17"]
 # S02E17 — Sob a Pele
 
 <!-- INICIO_RESUMO_SESSAO -->
+
 Campanha: Mutantes Coronado City
 Data: 2026-09-28
 Nome da Sessão: Sob a Pele
@@ -16,19 +17,23 @@ Jogadores: Fernando, Caio, Renzen
 Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
+
 Sofia tenta desesperadamente purgar o pânico de Michael com um portal de filtragem extrema, provocando mutilações severas que exigem cirurgia de urgência do Doutor Greeze, enquanto Nala e o médico mergulham no plano dos sonhos para desbloquear a mente paralisada de Bastien.
 
 ## RESUMO COMPLETO
 
 ### 1. CONTEXTO E ABERTURA
+
 Nas Terras Baldias, Sofia encontra Michael em surto de pânico paralisante provocado pelas habilidades morfogênicas de Marianne. Determinada a cessar o sofrimento do rapaz antes do retorno à base, Sofia toma uma decisão arriscada sem supervisão médica. Na Torre X, Dr. Greeze assume o quadro clínico de Bastien, que jaz em coma após ser baleado no abdômen com perda motora das pernas.
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
 - **O Portal da Mutilação:** Em tentativa extrema de drenar o medo de Michael comparando a fobia a uma substância escura, Sofia abre um portal com filtro seletivo. A passagem arranca as roupas, calçados e camadas superficiais da pele com as tatuagens de Michael, esfolando o rapaz em agonia. Em desespero, Sofia abre um portal para a cobertura da Torre X, onde Silas e Elias Ward imobilizam o paciente e convocam a emergência.
 - **A Incursão Onírica em Bastien:** Na ala médica, Nala convence Greeze a usar seus conhecimentos clínicos em conjunto com a oniromancia. Ambos adormecem e projetam-se na mente de Bastien, navegando por uma metrópole veloz inspirada em videogames e motocicletas.
 - **O Confronto com o Trauma:** Nala e Greeze conduzem a projeção de Bastien até a porta que guarda a memória do atentado armado sofrido contra Ives. Bastien aceita cruzar a barreira psicológica para despertar seu Gene X, mas o bip de emergência de Greeze dispara no plano desperto, obrigando o cirurgião a acordar às pressas enquanto Nala permanece sustentando o sonho.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
+
 Greeze assume o centro cirúrgico do quinto andar e lidera a equipe médica em procedimentos intensivos para estancar as hemorragias e estabilizar a pele de Michael. Sofia, coberta de sangue e tomada pela culpa, é recolhida por Maya (Mímica) para seus aposentos, recebendo suporte emocional e advertências sobre o perigo de agir isoladamente.
 <!-- FIM_RESUMO_SESSAO -->
 

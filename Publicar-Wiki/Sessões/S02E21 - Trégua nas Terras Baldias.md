@@ -7,6 +7,7 @@ aliases: ["S02E21"]
 # S02E21 — Trégua nas Terras Baldias
 
 <!-- INICIO_RESUMO_SESSAO -->
+
 Campanha: Mutantes Coronado City
 Data: 2026-10-30
 Nome da Sessão: Trégua nas Terras Baldias
@@ -16,20 +17,24 @@ Jogadores: Kojiro, Diogo
 Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
+
 Enquanto Mael e os Salvadores interceptam violentamente um comboio armado nas Terras Baldias após o sepultamento do filho de Jade, Marianne e Nobody infiltram-se nos mesmos veículos para resgatar vítimas de tráfico humano e a jovem mutante Lin Mei. O confronto inesperado culmina no recuo tenso de Viktor Hale diante da autoridade histórica de Nobody e na revelação da natureza espectral da matriarca dos Morlocks.
 
 ## RESUMO COMPLETO
 
 ### 1. CONTEXTO E ABERTURA
+
 A caminho de Coronado City, Viktor e Mael convencem a enlutada Jade a sepultar seu filho nas rochas do desfiladeiro, honrando a natureza mutante do garoto com um casulo de seda e uma lápide esculpida com jatos d'água de alta pressão. Enquanto retornam pela rodovia nas Terras Baldias, avistam um comboio armado de contrabandistas e nômades. Em paralelo, Marianne intercepta nos esgotos um comunicado urgente da X-Corp alertando que a gangue Garras de Tigre (Tyger Claws) transporta um lote de tráfico humano contendo a mutante chinesa Lin Mei, partindo a pé ao lado de Nobody para o resgate.
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
 - **Intercepção dos Salvadores nas Terras Baldias:** Tomados pelo ímpeto de retaliação e defesa de seu povo, Mael invoca uma violenta tempestade de areia que cega os condutores do comboio. Jade salta vorazmente sobre os veículos de escolta, estraçalhando as defesas e executando os guardas armados em um combate brutal.
 - **Infiltração e Resgate por Marianne e Nobody:** Sob a névoa de poeira que paralisa os caminhões, Marianne utiliza morfogênese psicocromática para drenar o pavor das mulheres encarceradas em tonéis e projeta um construto sombrio defensivo no exterior. Nobody cruza a matéria e desativa o maquinário dos veículos.
 - **O Encontro e a Trégua Histórica:** A emersão da criatura sombria e o surgimento espectral de Nobody diante do furgão dos Salvadores chocam Viktor Hale. Reconhecendo a matriarca dos Morlocks e honrando um pacto de não agressão forjado no passado, Viktor ordena o recuo imediato de Mael e Jade.
 - **Revelação Espectral e Vínculo Familiar:** Marianne liberta Lin Mei de seu confinamento aquático e conduz as sobreviventes ao ferro-velho de Charles. Em conversa íntima, Nobody expõe a dolorosa mecânica de seu dom mutante: sendo naturalmente invisível, intangível e esquecida como um fantasma, precisa despender esforço extenuante para ser vista e tocada, culminando em um abraço caloroso e lúcido entre avó e neta.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
+
 Marianne aciona Maya (Mímica) e a logística da X-Corp para providenciar abrigo institucional e cuidados médicos a Lin Mei e às civis chinesas na Torre X. No refúgio do Estômago da Baleia, Viktor Hale expõe a Mael sua repulsa pela jogada política do prefeito Richard Night e articula o treinamento do jovem para condensar nuvens marítimas e desabar uma tempestade sabotadora sobre o festival na Praça Tungstênio.
 <!-- FIM_RESUMO_SESSAO -->
 

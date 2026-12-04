@@ -19,6 +19,7 @@ Toda cena de interação interpessoal, conflito político ou negociação entre 
 ```
 
 ### 1.1. As Três Fases da Cena
+
 1. **1º Introdução:** Os personagens são apresentados e descritos quanto às suas vestimentas, postura física, linguagem corporal e expressões iniciais.
 2. **2º Diálogo:** Interação interpretativa livre entre os interlocutores até o encerramento da cena ou ocorrência de um **Impasse**. O Narrador avalia a intenção, a estratégia e a Proximidade Emocional adotada.
 3. **3º Intriga:** Inicia-se mediante um **Impasse** ou ao término natural do Diálogo. O Narrador estabelece a duração da intriga (geralmente de **2 a 5 turnos**), determina a **Proximidade Emocional** e o **Tratamento** oferecido, e os jogadores rolam suas **Iniciativas** e **Manobras**.
@@ -33,15 +34,16 @@ O tom percebido durante a fase de Diálogo converte-se no **Tratamento** mecâni
 
 ### 2.1. Tabela de Níveis de Tratamento
 
-| Nível de Tratamento | Valor de Postura (VP) | Descrição do Tom | Exemplo Cênico |
-| :--- | :---: | :--- | :--- |
-| **Solenidade** | **VP 7** | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência com um Rei em seu trono. |
-| **Formal** | **VP 5** | Educação refinada, compostura profissional. | Comerciante atendendo cliente de alto status. |
-| **Informal** | **VP 3** | Linguagem despojada, irreverente ou cotidiana. | Conversa entre amigos em uma taverna. |
-| **Emocional** | **VP 1** | Emoções à flor da pele, descontrole ou tensão verbal. | Discussão acalorada ou briga de taverna. |
-| **Animalesco** | **VP 0** | Ausência total de civilidade ou pudor. | Violência verbal, escatologia e intimidação crua. |
+| Nível de Tratamento | Valor de Postura (VP) | Descrição do Tom                                       | Exemplo Cênico                                    |
+| :------------------ | :-------------------: | :----------------------------------------------------- | :------------------------------------------------ |
+| **Solenidade**      |       **VP 7**        | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência com um Rei em seu trono.                |
+| **Formal**          |       **VP 5**        | Educação refinada, compostura profissional.            | Comerciante atendendo cliente de alto status.     |
+| **Informal**        |       **VP 3**        | Linguagem despojada, irreverente ou cotidiana.         | Conversa entre amigos em uma taverna.             |
+| **Emocional**       |       **VP 1**        | Emoções à flor da pele, descontrole ou tensão verbal.  | Discussão acalorada ou briga de taverna.          |
+| **Animalesco**      |       **VP 0**        | Ausência total de civilidade ou pudor.                 | Violência verbal, escatologia e intimidação crua. |
 
 ### 2.2. Mecânica do Valor de Postura
+
 $$\text{Valor de Postura (VP)} = \text{Tabela de Tratamento}$$
 
 Qualquer **Influência** (dano psíquico) aplicada por uma Manobra só reduz a **Compostura** do alvo na quantidade em que **exceder** o seu Valor de Postura (VP).
@@ -51,39 +53,43 @@ Qualquer **Influência** (dano psíquico) aplicada por uma Manobra só reduz a *
 ## 3. DEFESAS DA INTRIGA E TOLERÂNCIA PSÍQUICA
 
 ### 3.1. Defesa de Intriga (DI)
+
 A **Defesa de Intriga (DI)** representa a dificuldade passiva que o oponente precisa superar em um teste de Manobra para infligir Influência.
 
 $$\mathbf{DI = Astúcia + Percepção + Status + Situacional}$$
 
-* **Modificador Situacional:** Varia conforme a adequação do local, vestimenta ou contexto (geralmente $+3$ para inadequado, $+6$ para grande peso, $+12$ para totalmente inapropriado).
+- **Modificador Situacional:** Varia conforme a adequação do local, vestimenta ou contexto (geralmente $+3$ para inadequado, $+6$ para grande peso, $+12$ para totalmente inapropriado).
 
 ---
 
 ### 3.2. Compostura
+
 A **Compostura** é a reserva de saúde psicológica e capacidade de resistência do personagem contra pressões externas.
 
 $$\mathbf{Compostura = 3 \times Graduação\ em\ Vontade}$$
 
-* **Perda de Compostura:** Quando a Influência de um ataque excede o VP do alvo, a Compostura é reduzida pelo valor excedente.
-* **Derrota em Intriga:** Quando a Compostura chega a **zero (0)**, o personagem é derrotado e sofre os efeitos dos **Níveis de Efetividade da Intriga (NEI)**. A Compostura não atinge valores negativos e retorna ao total após a resolução das consequências.
+- **Perda de Compostura:** Quando a Influência de um ataque excede o VP do alvo, a Compostura é reduzida pelo valor excedente.
+- **Derrota em Intriga:** Quando a Compostura chega a **zero (0)**, o personagem é derrotado e sofre os efeitos dos **Níveis de Efetividade da Intriga (NEI)**. A Compostura não atinge valores negativos e retorna ao total após a resolução das consequências.
 
 ---
 
 ### 3.3. Frustração
+
 A **Frustração** é a salvaguarda final para impedir a derrota imediata quando uma consequência mecânica violaria gravemente a coerência do personagem.
 
-* **Absorção por Traço de Personalidade:** O jogador pode aceitar **1 ponto de Frustração** para cada Traço de Personalidade (Objetivo, Motivação, Vício ou Virtude) contrariado na intriga.
-* **Redução de Influência:** Cada ponto de Frustração aceito reduz a Influência sofrida em um valor igual à graduação em **Vontade** do personagem.
-* **Penalidade Ativa:** Cada ponto de Frustração impõe uma penalidade fixa de **$-1$ em todos os testes** do personagem.
-* **Limite Extremo:** Se a Frustração acumulada exceder a graduação em Vontade, o personagem é derrotado imediatamente e recebe um **Defeito permanente**.
-* **Recuperação:** A Frustração é removida ao final de um turno de intriga ou combate em que o jogador interprete devidamente seu Vício/Virtude ou declare uma ação prolongada de descanso.
+- **Absorção por Traço de Personalidade:** O jogador pode aceitar **1 ponto de Frustração** para cada Traço de Personalidade (Objetivo, Motivação, Vício ou Virtude) contrariado na intriga.
+- **Redução de Influência:** Cada ponto de Frustração aceito reduz a Influência sofrida em um valor igual à graduação em **Vontade** do personagem.
+- **Penalidade Ativa:** Cada ponto de Frustração impõe uma penalidade fixa de **$-1$ em todos os testes** do personagem.
+- **Limite Extremo:** Se a Frustração acumulada exceder a graduação em Vontade, o personagem é derrotado imediatamente e recebe um **Defeito permanente**.
+- **Recuperação:** A Frustração é removida ao final de um turno de intriga ou combate em que o jogador interprete devidamente seu Vício/Virtude ou declare uma ação prolongada de descanso.
 
 ---
 
 ### 3.4. Níveis de Efetividade da Intriga (NEI)
+
 Ao ser derrotado, o personagem deve aceitar Níveis de Efetividade da Intriga (NEI) para absorver a Influência excedente até que sua Compostura retorne a um valor maior que zero.
 
-$$\begin{aligned}
+$$ \begin{aligned}
 \mathbf{1º\ NEI} &\implies \text{Reduz } (2 + \text{VP}) \text{ de Influência} \\
 \mathbf{2º\ NEI} &\implies \text{Reduz } (3 + \text{VP}) \text{ de Influência} \\
 \mathbf{3º\ NEI} &\implies \text{Reduz } (5 + \text{VP}) \text{ de Influência} \\
@@ -469,3 +475,4 @@ Quando o personagem realiza um teste de **Memória** durante a fase de Diálogo 
 | **Impiedoso** | Crueldade e ausência total de compaixão. | **Piedoso** | Misericórdia e facilidade em oferecer o perdão. |
 | **Traiçoeiro** | Propenso a violar a confiança alheia por ganho. | **Devoto** | Lealdade inabalável a uma causa ou pessoa. |
 | **Tolo** | Imprudência, inocência ou julgamento falho. | **Sábio** | Discernimento, prudência e vasto julgamento. |
+$$
