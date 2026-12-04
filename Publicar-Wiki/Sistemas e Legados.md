@@ -6,9 +6,13 @@ aliases: []
 
 # Sistemas e Legados
 
-O material aprovado descreve o legado como um registro histórico de marcadores e feitos submetidos à auditoria de continuidade: conquistas pessoais, feitos extraordinários, aprofundamentos dramáticos e fracassos catastróficos.
+Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas individuais de qualidades por personagem e poderes mutantes permanecem fora da área pública.
 
-Nenhuma regra, marcador individual ou conquista aprovada foi fornecida; não há registros específicos nesta página.
+## Regras disponíveis
+
+- [[Sistemas/Sistema de Combate|Sistema de Combate]] — estrutura de turnos, economia de ações, iniciativa, intenções e manobras.
+- [[Sistemas/Sistema de Intriga|Sistema de Intriga]] — fluxo de cena social, tratamento, valor de postura e manobras de influência.
+- [[Sistemas/Qualidades Fortuna|Qualidades Fortuna (Adaptação 1997)]] — qualidades sociais, de vivência, aparência, contatos, recursos e fama disponíveis no sistema (sem poderes).
 
 ## Navegação
 
