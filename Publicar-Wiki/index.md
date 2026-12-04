@@ -21,4 +21,4 @@ Este é o arquivo público de uma campanha de RPG **X-Men**. A história começa
 - [[NPCs|NPCs]] — índice de personagens não jogadores.
 - [[Sistemas e Legados|Sistemas e Legados]] — regras e feitos aprovados para divulgação.
 
-> **Estado dos registros:** esta entrada reúne apenas fatos do material público aprovado. Não contém transcrições de sessão, fichas ou antecedentes secretos de personagens.
+> **Estado dos registros:** as páginas individuais incluem as lores dos personagens jogadores liberadas para leitura. Fichas mecânicas e material reservado permanecem fora deste arquivo público.

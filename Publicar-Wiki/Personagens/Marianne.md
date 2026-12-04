@@ -1,0 +1,40 @@
+---
+title: "Marianne Calder"
+description: "A história de Marianne Calder."
+aliases:
+  - "Marianne"
+---
+
+# Marianne Calder
+
+Guilherme Calder nasceu em Nova York, no Lower East Side. Desde muito cedo, porém, sempre se identificou como mulher — uma certeza íntima que nunca encontrou espelho no mundo ao redor. As palavras faltavam, mas o sentimento era claro.
+
+As cores foram seu primeiro idioma.
+
+Enquanto crescia em um ambiente que insistia em chamá-la por um nome e um papel que não eram seus, Guilherme encontrava nas tintas um lugar seguro. Para ela, cores não eram apenas visuais: tinham peso, textura, emoção. Era ali que conseguia existir sem explicações.
+
+Aos 14 anos, duas transformações aconteceram quase ao mesmo tempo.
+
+Na mesma fase em que começou sua transição e passou a se apresentar como Marianne, o gene X despertou. Em uma noite chuvosa, sozinha em um beco, ela terminou um grafite simples — símbolos abstratos, cores cruas. Pessoas que passaram por ali sentiram um medo súbito e inexplicável. O pânico se espalhou. Sirenes. Gritos.
+
+Marianne entendeu antes de qualquer um: não era apenas arte.
+
+Ela percebeu que certas cores provocavam reações emocionais específicas. Alegria. Raiva. Confusão. Medo. Não era controle mental — era indução, um empurrão invisível no emocional de quem olhava. A mutação surgiu junto de sua afirmação pessoal, entrelaçando identidade e poder de forma inseparável.
+
+Seus pais não aceitaram nenhuma das duas mudanças.
+
+Ao assumir quem era, Marianne foi expulsa de casa. Quem a acolheu foi sua tia — a única da família que, sem hesitar, a chamou pelo nome certo, respeitou sua identidade e ofereceu abrigo. Foi com ela que Marianne aprendeu que existir também podia ser um ato de resistência silenciosa.
+
+Durante dois anos, viveram juntas. Marianne aprofundou sua arte, começou a entender seus poderes e a controlar melhor as projeções cromáticas. Foi também quando passou a usar o codinome Chroma, não como fantasia, mas como afirmação: ela escolhia quais cores mostrar ao mundo.
+
+Então veio a perda.
+
+Sua tia faleceu após uma longa batalha contra o câncer. A morte deixou um vazio profundo — emocional e físico — mas também um último gesto de cuidado: um pequeno apartamento/estúdio foi deixado para Marianne. Um espaço simples, com paredes manchadas de tinta e janelas amplas. Pela primeira vez, algo era verdadeiramente seu.
+
+A ausência da tia forçou seus pais a encararem a realidade. A dor abriu espaço para reflexão. O contato foi retomado de forma cautelosa, ainda imperfeita. Eles começaram a aceitar Marianne, mesmo que de maneira lenta e em transição — aprendendo, errando, tentando.
+
+Hoje, Marianne está na faculdade de artes visuais. Vive sozinha no estúdio herdado, dividindo seus dias entre aulas, grafites e o controle constante de um poder que pode facilmente ultrapassar limites éticos.
+
+Ela ainda carrega culpa por influenciar emoções. Ainda teme que as pessoas nunca saibam se sentem algo por ela de verdade. Mas também aprendeu algo essencial: ninguém tem o direito de definir suas cores.
+
+Marianne não quer controlar o mundo. Ela só quer existir nele — sem ser distorcida pelo olhar dos outros.

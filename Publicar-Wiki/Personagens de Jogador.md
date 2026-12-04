@@ -1,18 +1,21 @@
 ---
 title: Personagens de Jogador
-description: Índice público de personagens de jogador mencionados no material aprovado.
+description: Índice público das lores dos personagens jogadores.
 aliases: []
 ---
 
 # Personagens de Jogador
 
-O material aprovado menciona os seguintes personagens como PCs; não inclui biografias, estados, lesões ou acontecimentos individuais.
+As páginas abaixo reúnem as lores dos personagens jogadores, liberadas para leitura na wiki.
 
-- Alexander “Alec” O’Neil
-- Phoenix Wright Morgan
-- Dante Alighieri
-- Nala Weyland
-- Marienne Calder
+- [[Personagens/Alec|Alexander “Alec” O’Neil]]
+- [[Personagens/Phoenix|Phoenix Wright Morgan]]
+- [[Personagens/Dante|Dante Alighieri]]
+- [[Personagens/Nala|Nala Weyland]]
+- [[Personagens/Marianne|Marianne Calder]]
+- [[Personagens/Sofia|Sofia Holloway]]
+- [[Personagens/Greeze|Greeze]]
+- [[Personagens/Mael|Mael Weyland]]
 
 ## Navegação
 
