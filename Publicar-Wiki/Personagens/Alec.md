@@ -7,7 +7,7 @@ aliases:
 
 # Alexander “Alec” O’Neil
 
-## O Eco de Night City
+## O Eco de Coronado
 
 I. Subfrequência (Subfrequency) | 1984 – 1990
 Nas sombras periféricas de Heywood, em 1984, aos 8 anos, Alec descobriu que o silêncio era uma ilusão. Para ele, o mundo era um bombardeio de frequências emocionais que ele não conseguia desligar. Ele possuía uma inteligência existencial precoce, ouvindo o que os adultos escondiam: a mágoa dos pais e o peso do cansaço operário.
@@ -15,7 +15,7 @@ Nas sombras periféricas de Heywood, em 1984, aos 8 anos, Alec descobriu que o s
 Nesta fase de isolamento, Alec sentia que sua natureza — tanto sua atração por outros garotos quanto sua mente que ecoava a dor alheia — o colocava em uma "subfrequência" que ninguém mais ouvia. Sua voz surgiu como o único instrumento capaz de organizar essa dissonância, transformando o ruído branco da cidade em sua primeira soberania musical.
 
 II. Armadura de Vidro (Glass Armor) | 1990 – 1995
-Em 1990, aos 14 anos, a vida de Alec colidiu com a de Julian Vane (17 anos). Juntos, fundaram a banda The Echoes, uma fusão de guitarras viscerais e sintetizadores etéreos. Julian foi o primeiro a ouvir a verdadeira nota de Alec. No entanto, em Night City, ser diferente era um alvo nas costas.
+Em 1990, aos 14 anos, a vida de Alec colidiu com a de Julian Vane (17 anos). Juntos, fundaram a banda The Echoes, uma fusão de guitarras viscerais e sintetizadores etéreos. Julian foi o primeiro a ouvir a verdadeira nota de Alec. No entanto, em Coronado City, ser diferente era um alvo nas costas.
 
 Aos 16 anos, em 1992, Alec realizou sua primeira manobra de sobrevivência: rompeu com a família e usou o sucesso meteórico da banda para construir sua Armadura de Vidro. Ele assumiu a persona do frontman sedutor e magnético, um ídolo glam-rock cujo brilho impenetrável escondia sua orientação sexual e sua mutação latente. A fama tornou-se o esconderijo perfeito; se todos estivessem cegos pelo brilho da estrela, ninguém veria o mutante no escuro.
 

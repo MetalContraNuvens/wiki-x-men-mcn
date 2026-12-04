@@ -8,8 +8,9 @@ Todo o conteúdo em `Publicar-Wiki/` é destinado aos jogadores. Não incluir se
 
 ## Regras de revelação (privado → público)
 
-- Nenhum conteúdo do repositório privado `x-men-rpg` (lore secreta, dossiês internos, spoilers de sessão) pode ser copiado, adaptado ou resumido para esta wiki sem autorização explícita do Narrador.
-- A transferência privado → público é deliberadamente manual. Não implementar, automatizar ou presumir publicação.
+- Nenhum conteúdo secreto do repositório privado `x-men-rpg` (lore secreta, dossiês internos, spoilers privados) pode ser publicado sem autorização explícita do Narrador.
+- **Sem duplicação privado ↔ público:** arquivos integralmente publicados na wiki devem ser **movidos** de `x-men-rpg` para `Publicar-Wiki/`, nunca copiados ou mantidos duplicados no repositório privado.
+- **Sessões são sempre públicas:** registros de sessão (`SxxEyy`) devem ser saneados (correção de termos transcritos errados) antes de publicar e então movidos integralmente para `Publicar-Wiki/Sessões/` e indexados em `Cronologia e Sessões.md`.
 - Publicação: `npx quartz build` + deploy. Nunca fazer build, commit ou push de publicação sem ordem explícita do Narrador.
 
 ## Estrutura
@@ -31,8 +32,8 @@ Todo o conteúdo em `Publicar-Wiki/` é destinado aos jogadores. Não incluir se
 
 ## Precedência da verdade
 
-1. Sessão mais recente (`SxxEyy`), vinda do NBLM.
-2. `[LORE]` local (fonte: repositório privado `x-men-rpg`).
+1. Sessão mais recente (`SxxEyy`), vinda do NBLM (publicada em `Publicar-Wiki/Sessões/`).
+2. `[LORE]` canônica (tanto privada em `x-men-rpg` quanto pública em `wiki-x-men-mcn/Publicar-Wiki/`).
 3. `[REFERÊNCIA]` (inspiração externa, só canônica se assimilada).
 
-Esta wiki não é fonte primária da verdade; a fonte é o repositório privado `x-men-rpg`.
+Tanto o conteúdo público quanto o privado são canônicos; qualquer divergência relevante entre eles deve ser apontada imediatamente ao Narrador.
