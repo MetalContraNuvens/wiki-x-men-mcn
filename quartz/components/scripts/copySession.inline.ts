@@ -1,0 +1,70 @@
+function fallbackCopy(text: string) {
+  const textarea = document.createElement("textarea")
+  textarea.value = text
+  textarea.setAttribute("readonly", "")
+  textarea.style.position = "fixed"
+  textarea.style.top = "-1000px"
+  textarea.style.left = "-1000px"
+  textarea.style.opacity = "0"
+  document.body.appendChild(textarea)
+  textarea.select()
+  textarea.setSelectionRange(0, textarea.value.length)
+  const ok = document.execCommand("copy")
+  textarea.remove()
+  if (!ok) {
+    throw new Error("Nao foi possivel copiar o texto")
+  }
+}
+
+async function copyText(text: string) {
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(text)
+      return
+    } catch {
+      // cai no fallback abaixo
+    }
+  }
+  fallbackCopy(text)
+}
+
+function setupCopySession() {
+  const container = document.querySelector<HTMLElement>("[data-copy-session]")
+  if (!container) return
+
+  const isSession = (document.body.dataset.slug ?? "").startsWith("sessões/")
+  container.hidden = !isSession
+  if (!isSession) return
+
+  const button = container.querySelector<HTMLButtonElement>("[data-copy-session-button]")
+  if (!button) return
+
+  const defaultLabel = "Copiar sessão"
+  let resetTimeout: number | undefined
+
+  const onClick = async () => {
+    const article = document.querySelector<HTMLElement>("article")
+    const text = article?.innerText ?? ""
+    if (!text.trim()) return
+
+    try {
+      await copyText(text)
+      button.textContent = "Copiado!"
+      if (resetTimeout) window.clearTimeout(resetTimeout)
+      resetTimeout = window.setTimeout(() => {
+        button.textContent = defaultLabel
+      }, 2000)
+    } catch (error) {
+      console.error(error)
+    }
+  }
+
+  button.addEventListener("click", onClick)
+  window.addCleanup(() => {
+    button.removeEventListener("click", onClick)
+    if (resetTimeout) window.clearTimeout(resetTimeout)
+  })
+}
+
+document.addEventListener("nav", setupCopySession)
+setupCopySession()

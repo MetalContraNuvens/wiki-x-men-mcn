@@ -49,3 +49,38 @@ blockquote {
 .page-title a {
   text-shadow: 0 0 14px color-mix(in srgb, var(--secondary) 30%, transparent);
 }
+
+
+/* Transcrições de sessão: preserva as quebras de linha do Markdown */
+body[data-slug^="sessões/"] article p {
+  white-space: pre-line;
+}
+
+/* Botão "Copiar sessão" */
+.copy-session {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0.75rem 0;
+}
+
+.copy-session[hidden] {
+  display: none;
+}
+
+.copy-session-button {
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--secondary) 50%, transparent);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--secondary);
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.copy-session-button:hover {
+  background: color-mix(in srgb, var(--secondary) 15%, transparent);
+}
