@@ -3,6 +3,7 @@ title: "S02E25 — Tempos Diferentes"
 description: "Registro completo da sessão S02E25 da campanha X-Men."
 aliases: ["S02E25"]
 ---
+🎬 [Assistir à sessão no YouTube](https://www.youtube.com/watch?v=3n_fVXJ_vu0)
 
 2026-11-25 — S02E25 — Tempos Diferentes
 
