@@ -1,4 +1,3 @@
----
 title: "S02E22 — Cacos de Realidade"
 description: "Registro completo da sessão S02E22 da campanha X-Men."
 aliases: ["S02E22"]
@@ -32,9 +31,9 @@ A sessão dá continuidade imediata à violenta invasão na sala de segurança d
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
 
-- **O Colapso do Portal Devorador:** Em um ato desesperado de defesa, Sofia canaliza seus dons dimensionais para abrir um portal voraz de escala desmedida. O vórtice consome a assassina, mas a força gravitacional descontrolada traga mobílias inteiras e arrasta Bart e Teff (companheiros de banda de Alec), arremessando-os para além dos limites da cidade nas Terras Baldias.
+- **O Colapso do Portal Devorador:** Em um ato desesperado de defesa, Sofia canaliza seus dons dimensionais para abrir um portal voraz de escala desmedida. O vórtice consome a assassina, mas a força gravitacional descontrolada traga mobílias inteiras e arrasta Bart e Teth (companheiros de banda de Alec), arremessando-os para além dos limites da cidade nas Terras Baldias.
 - **O Coma Dimensional e Resgate Onírico:** O esforço extremo esgota a vitalidade de Sofia, fazendo-a desmaiar em choque catatônico com gravidade instável ao redor. Percebendo a fragmentação psíquica da jovem, Nala adormece ao seu lado e projeta-se no plano onírico. Em meio a um cenário distorcido por portais caóticos e espelhos partidos, Nala ergue vinhas oníricas para ancorar Sofia e impedir que sua mente seja tragada pelo vazio.
-- **Mobilização Tática e Contenção de Danos:** Dante e Marianne articulam a evacuação da sala de segurança, gerenciam a contenção de laudos confidenciais e avaliam a gravidade dos ferimentos de Stephanie. Alec, abalado pela perda e dispersão de seus músicos às vésperas de compromissos públicos cruciais, tenta coordenar pistas sobre o paradeiro de Bart e Teff com o apoio dos contatos externos de Vic e da X-Corp.
+- **Mobilização Tática e Contenção de Danos:** Dante e Marianne articulam a evacuação da sala de segurança, gerenciam a contenção de laudos confidenciais e avaliam a gravidade dos ferimentos de Stephanie. Alec, abalado pela perda e dispersão de seus músicos às vésperas de compromissos públicos cruciais, tenta coordenar pistas sobre o paradeiro de Bart e Teth com o apoio dos contatos externos de Vic e da X-Corp.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
@@ -269,7 +268,7 @@ Roque: e tu tomou uma fadiga só, tá? Porque ele é super-heróico!
 Bruno: Ela desapareceu, Rock. Ela desapareceu, Rock. Eu preciso saber. Eu tô com pressa, cara.
 Roque: Ah não vou narrar porra! Beleza cara, é... O Heinzen você não fez filtro nenhum isso significa quando aparece aquele enorme portal da parede
 Renzen: O Silas está do outro lado do portal ele não passou ainda só para deixar claro.
-Roque: que faz... é, mas tudo em volta de 15 metros dela vai ser levado o que inclui móveis do Bruno, o que inclui também a Teffe que está caída e o Bart.
+Roque: que faz... é, mas tudo em volta de 15 metros dela vai ser levado o que inclui móveis do Bruno, o que inclui também a Tethe que está caída e o Bart.
 Renzen: Ele é rico.
 Bruno: Não, o Bart não tava perto. O Bart tava lá no sapato, na sala.
 Roque: São todos ali na sala? 15 metros!
@@ -397,7 +396,7 @@ Edilson: Ela finha junto, né?
 Bruno: Cara, mas como que eles não estavam do lado do outro se tu fez a porra do teste de coragem dele pra ele ir ajudar ela?
 Roque: se ela quiser ir, se meter, entrar ali.
 Edilson: Só se ela quiser vir. Ele está falando da mulher, cara, da assassina.
-Roque: Ele está com medo de buscar assassina também, o Bruno só está se metendo e o cara não está falando coisa certa! O Barty foi levado porque ele está com a tefe nos braços
+Roque: Ele está com medo de buscar assassina também, o Bruno só está se metendo e o cara não está falando coisa certa! O Barty foi levado porque ele está com a Teth nos braços
 Bruno: Uhum. Aham.
 Roque: então se fizer um portal pequeno... Não leva os dois, porque até para você passar tem que abaixar a cabeça Para puxar os dois tem que ser um portal grande E sim, o Portal Grande não alcança onde a Inquiaz estava. Mas é um teste cego né? Você não está vendo o que está acontecendo lá.
 Renzen: Então vou trazer um por vez e torcer para eles não morrerem no caminho. ou não vai ter a opção se quer que a risca e trago um grande tendo a opção de trazer eu trago os dois de uma vez e ela pode vir junto 50 50 ou não não eu não então esquece
@@ -407,7 +406,7 @@ Renzen: conversa eu só abro o portal que eu não vou esperar muito não não é
 Bruno: Ah, tá, tá.
 Roque: do portal. Se for pequeno não é problema nenhum, o problema é grande. Fazer grande com esses filtros que aí quebra.
 Renzen: é 15 mais mais três mais doze.
-Bruno: Traz um por vez, cara. Começa trazendo Bart. Sei lá, Bart tá vivo. A Teff eu acho mais difícil de tar, mas...
+Bruno: Traz um por vez, cara. Começa trazendo Bart. Sei lá, Bart tá vivo. A Teth eu acho mais difícil de tar, mas...
 Roque: Porque você quer fazer uma evolução do portal Voraz e ele só desfaz o que fez?
 Renzen: Não eu quero fazer um porto.
 Roque: Ele vai abrir no mesmo local em que jogou para trazer para onde você jogou. Só que...
@@ -927,7 +926,7 @@ Roque: Não localizei Júlia. Ainda não localizei Júlia.
 Kojiro: você já tava aqui, o invasor veio, sua banda tá em algum lugar específico? Vamos direto. Se você
 Bruno: Eu vou falar assim, estávamos nos reunindo, Marianne, para definir as diretrizes do show. A Maesteth resolveu trazer alguém com ela, uma namorada. Bem, a namorada era uma assassina contratada para nos abater. E ela agia, além de um treinamento excepcional, ela agia com uma freza digna de filmes que contam esse tipo de história. Achei difícil de acreditar. Daí, eu estou cansado e a adrenalina está passando, eu me escoro assim na parede, demonstrando um pouco de fraqueza. E eu digo assim... Na verdade, até a Tess interpôs o golpe que era para ter sido em mim. Eu deveria estar morto agora. E provavelmente ela está.
 Kojiro: tava numa reunião, você tava em algum lugar. Você consegue ainda usar o poder da Sofia para aquele as pessoas lá aonde elas estavam estão bem aí eu usei até o barri
-Bruno: Nós estávamos na minha casa e estávamos em um ambiente privativo. A única pessoa que estava lá, além de mim e da Teff, era o Bart, que está ali. Eu aponto ali para o corredor.
+Bruno: Nós estávamos na minha casa e estávamos em um ambiente privativo. A única pessoa que estava lá, além de mim e da Teth, era o Bart, que está ali. Eu aponto ali para o corredor.
 Roque: Ouvindo esse depoimento, Ed, poeta imutou, achei que ele estava aí, na hora em que eu falei Ed. Ed? Ed, ouviu a conversa do Corjulio e do Bruno?
 Edilson: Agora eu tô ouvindo. Agora ouviu? Não.
 Roque: Então ouvindo um borburinho de conversas no corredor que não sabe o quê é exatamente, você consegue abrir a porta da escada. Dificuldade porque aquelas escadas de cabeça para baixo não são escadas, são rampas e você tinha que subir as rampas e não descer as escadas E foi meio incômodo fazer esse caminho e você acabou demorando mais na verdade só desculpa por que eu achei que você não estava aí
@@ -958,7 +957,7 @@ Bruno: Ela não tá numa posta de sangue. Que exagero, Rocky.
 Edilson: Eu pergunto ali no fone, cara.
 Roque: Obrigado.
 Edilson: Ela retornou?
-Bruno: Aí a assassina já foi neutralizada pela Sofia. Eles mataram a Teff. no meu apartamento. Ela estava lá infiltrada. Eles foram enviados para me matar. Parecia que você estava prevendo as coisas. Eu falo assim. Eu tinha acabado de falar com você no telefone. Eu dou um soco na parede, cara, com raiva, sabe? Tipo, vem a tristeza, daí agora vem a frustração, sabe? Por eu ter sido impotente. É, eu estava indo até lá, né? A gente vai todo mundo.
+Bruno: Aí a assassina já foi neutralizada pela Sofia. Eles mataram a Teth. no meu apartamento. Ela estava lá infiltrada. Eles foram enviados para me matar. Parecia que você estava prevendo as coisas. Eu falo assim. Eu tinha acabado de falar com você no telefone. Eu dou um soco na parede, cara, com raiva, sabe? Tipo, vem a tristeza, daí agora vem a frustração, sabe? Por eu ter sido impotente. É, eu estava indo até lá, né? A gente vai todo mundo.
 Roque: E você que tem um passivo de notar muito alto, cara. Você percebe o choro e a frustração do Bruno não é única, cara. Tem outra pessoa chorando e frustrada só que está longe, tá em outra sala, tá próximo... você consegue ouvir mas não é do teu lado como Bruno fazendo e você ouve os dois chorando ao mesmo tempo.
 Kojiro: Eu vou até essa outra pessoa.
 Roque: Tá, mas você tá socando na parede e e a primeira pessoa que abre a porta é Marianne, que vai para um outro corredor ali do lado. Não era o mesmo corredor mas era próximo E nessa proximidade aí cara nesse outro corredor você vê o Bart no chão chorando, ajoelhado cheio de sangue Mas agora que você não está vendo uma câmara de segurança de cima Você tá vendo ele ajoelhado no chão cheia de sangue Ele não esta só ajoelhado no chão cheio de sangue tem braços na mão dele nos braços dele
@@ -1503,7 +1502,7 @@ Edilson: A mulher me roubou.
 Kojiro: que também são muito preciosos.
 Roque: Mas ela não vai deixar de existir não cara, ela existe, está contigo. E beleza!
 Edilson: Eu tô levando.
-Roque: e vocês vão voltar pro prédio. E aí cara, por mais que eles estejam mais amigáveis com vocês com a Marianne por causa do acolhimento o Julien continua brabo ele vai dizer assim... e ele vai dizendo ali no caminho, né? O Alick tá cada vez pior. Desde que entrou na X-Corp, agora o quê? Ele tem esses capangas com ele? Eu vou falar dos dois ali. A gente tem que botar ele na linha, ó. volta pra gente, senão ele vai se perder lá em cima e ainda vai arrastar a gente para lá. Aí o aioto que parece estar meio chapado ele fala assim... as henezes estão muito estranhas cara eu sinto coisa muito ruim aconteceu. Aí o Otto vira ali pra vocês, o Julian que reclamou no início fala com vocês dois ali. E quem é que vai estar lá nessa festa esperando a gente? A Teff e o Bart já deve ter chegado né pergunta para você.
+Roque: e vocês vão voltar pro prédio. E aí cara, por mais que eles estejam mais amigáveis com vocês com a Marianne por causa do acolhimento o Julien continua brabo ele vai dizer assim... e ele vai dizendo ali no caminho, né? O Alick tá cada vez pior. Desde que entrou na X-Corp, agora o quê? Ele tem esses capangas com ele? Eu vou falar dos dois ali. A gente tem que botar ele na linha, ó. volta pra gente, senão ele vai se perder lá em cima e ainda vai arrastar a gente para lá. Aí o aioto que parece estar meio chapado ele fala assim... as henezes estão muito estranhas cara eu sinto coisa muito ruim aconteceu. Aí o Otto vira ali pra vocês, o Julian que reclamou no início fala com vocês dois ali. E quem é que vai estar lá nessa festa esperando a gente? A Teth e o Bart já deve ter chegado né pergunta para você.
 Edilson: Os membros remanescentes já se encontram na X-Corp. Eu não tinha pensado nem nisso não, tinha pensado nos membros da banda mesmo,
 Kojiro: Se a palavra vem à polícia, muito bom usado.
 Roque: E a Vic, os membros estão todos lá.
@@ -1516,7 +1515,7 @@ Roque: E a Vic?
 Kojiro: Vic. Eu...
 Edilson: Aí eu boto a mão no ponto aqui, e a Vic?
 Kojiro: Pera aí. Eu sei o quê é a Vic da banda, pera aí. é bem Viki.
-Roque: Não, cara. Você deduz inclusive a primeira coisa que vem à cabeça se não é namorada da Teff, essa tal assassina aí... Será que ela viu? E aí na hora que tu pergunta o xx responde prontamente
+Roque: Não, cara. Você deduz inclusive a primeira coisa que vem à cabeça se não é namorada da Teth, essa tal assassina aí... Será que ela viu? E aí na hora que tu pergunta o xx responde prontamente
 Edilson: Não, pô, bota a mão, eu boto a mão no ponto aqui e pergunto o que é, e a Vic?
 Kojiro: E é isso aí.
 Edilson: É o ponto, é o som que eu não vou ligar, pô. Eu preciso ficar até pra descobrir o que é que tem umas coisas.
@@ -1574,7 +1573,7 @@ Roque: E aí beleza, você vai subir, mas vocês vão chegar lá depois do Renze
 Bruno: Eu quero participar dessa reunião também.
 Roque: Mas eu não vou fazer essa cena porque ela vai ser longa...
 Bruno: Já vou avisando.
-Roque: Na próxima sessão eu vou começar com o Renzen e depois vocês dois chegam então vocês tem que jogar. O Bruno como você falou? Você quer né? Porque tu quer, tu vai jogar, mas tu não é obrigado a jogar com eles Mas o que eu vou fazer agora, Bruno, contigo, e aí deixando claro, tá? Você vai que você quer estar na outra sessão. Tu vai querer estar com eles mas a cena que eu vou encerrar para você é o Santorua o Otto e o Julian te encontrando. Você está, a menos que você queira mudar porque tu tem esse poder de falar com os seus amigos... Você não vai estar na área X, você vai estar naquela área dos estúdios Com toda assistência, comida, bebida ou tudo que quiser E sua missão é uma cara Tu já sabe qual é a tua missão Seu X estatizou, seu X não vai estar te chamando Ele vai te convocar Você tem uma missão importante Que é manter essa banda e fazer o que tem que ser feito Só que você sabe a treta que deu. Então, o que você quiser fazer para cumprir a missão, compra! Mas pra você até agora, a Teff deve estar morta? Não é possível! E se ela está viva, ela perdeu os dois braços. Os dois braços dela estão em algum lugar e... E o Bart viu.
+Roque: Na próxima sessão eu vou começar com o Renzen e depois vocês dois chegam então vocês tem que jogar. O Bruno como você falou? Você quer né? Porque tu quer, tu vai jogar, mas tu não é obrigado a jogar com eles Mas o que eu vou fazer agora, Bruno, contigo, e aí deixando claro, tá? Você vai que você quer estar na outra sessão. Tu vai querer estar com eles mas a cena que eu vou encerrar para você é o Santorua o Otto e o Julian te encontrando. Você está, a menos que você queira mudar porque tu tem esse poder de falar com os seus amigos... Você não vai estar na área X, você vai estar naquela área dos estúdios Com toda assistência, comida, bebida ou tudo que quiser E sua missão é uma cara Tu já sabe qual é a tua missão Seu X estatizou, seu X não vai estar te chamando Ele vai te convocar Você tem uma missão importante Que é manter essa banda e fazer o que tem que ser feito Só que você sabe a treta que deu. Então, o que você quiser fazer para cumprir a missão, compra! Mas pra você até agora, a Teth deve estar morta? Não é possível! E se ela está viva, ela perdeu os dois braços. Os dois braços dela estão em algum lugar e... E o Bart viu.
 Bruno: Sim, sim. Cara, eu posso antes de tomar uma decisão tentar identificar se o Santorua é um tante?
 Roque: Você vai estar realmente no estúdio com comida e bebida e vai receber eles ou tu vai, ou quer outros recursos, quer outras pessoas. O que você quer? Porque o que você pediu, seu x vai te dar porque é também a sua prioritária E eu quero que você desça isso hoje porque na próxima sessão já vou começar com a tua decisão É não! Essa decisão é antes de eles chegarem porque você vai estar esperando ele em algum lugar A menos que você fale que...
 Bruno: Eu não quero que esse cara esteja junto, eu quero só os meus.
