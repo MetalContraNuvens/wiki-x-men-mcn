@@ -1,9 +1,9 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { CopySession } from "./quartz/components"
 import { QuartzComponent } from "./quartz/components/types"
+import { PageTypeDispatcher } from "./quartz/plugins/pageTypes"
 
 const config = await loadQuartzConfig()
-export default config
 
 // O layout do site é montado a partir de quartz.config.yaml (quando o arquivo
 // existe, quartz.layout.ts é ignorado). Inserimos o botão "Copiar sessão" no
@@ -29,3 +29,14 @@ export const layout = {
     ]),
   ),
 }
+
+config.plugins.emitters = config.plugins.emitters.map((emitter) =>
+  emitter.name === "PageTypeDispatcher"
+    ? PageTypeDispatcher({
+        defaults: layout.defaults,
+        byPageType: layout.byPageType,
+      })
+    : emitter,
+)
+
+export default config
