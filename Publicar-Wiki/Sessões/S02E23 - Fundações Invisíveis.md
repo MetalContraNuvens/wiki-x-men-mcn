@@ -2,7 +2,11 @@
 title: "S02E23 — Fundações Invisíveis"
 description: "Registro completo da sessão S02E23 da campanha X-Men."
 aliases: ["S02E23"]
+youtube: "https://www.youtube.com/watch?v=E3sE7WPVaBw"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-23"
 ---
+
+[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=E3sE7WPVaBw)
 
 # S02E23 — Fundações Invisíveis
 
@@ -12,7 +16,7 @@ Campanha: Mutantes Coronado City
 Data: 2026-11-13
 Nome da Sessão: Fundações Invisíveis
 Narrador: Roque
-Personagens: Phoenix, Mael
+Personagens: [[Personagens/Phoenix|Phoenix]], [[Personagens/Mael|Mael]]
 Jogadores: Luiz, Diogo
 Ouvintes: nunesjaun
 

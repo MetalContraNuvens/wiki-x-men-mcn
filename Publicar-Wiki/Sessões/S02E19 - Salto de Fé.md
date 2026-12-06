@@ -2,7 +2,11 @@
 title: "S02E19 — Salto de Fé"
 description: "Registro completo da sessão S02E19 da campanha X-Men."
 aliases: ["S02E19"]
+youtube: "https://www.youtube.com/watch?v=IFMLxigSg0I"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-19"
 ---
+
+[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=IFMLxigSg0I)
 
 # S02E19 — Salto de Fé
 
@@ -12,7 +16,7 @@ Campanha: Mutantes Coronado City
 Data: 2026-10-13
 Nome da Sessão: Salto de Fé
 Narrador: Roque
-Personagens: Greeze, Mael, Dante, Marianne
+Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Mael|Mael]], [[Personagens/Dante|Dante]], [[Personagens/Marianne|Marianne]]
 Jogadores: Caio, Diogo, Edilson, Kojiro
 Ouvintes: Não informados
 

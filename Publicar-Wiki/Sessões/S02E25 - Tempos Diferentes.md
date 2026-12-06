@@ -2,7 +2,10 @@
 title: "S02E25 — Tempos Diferentes"
 description: "Registro completo da sessão S02E25 da campanha X-Men."
 aliases: ["S02E25"]
+youtube: "https://www.youtube.com/watch?v=3n_fVXJ_vu0"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-25"
 ---
+
 🎬 [Assistir à sessão no YouTube](https://www.youtube.com/watch?v=3n_fVXJ_vu0)
 
 2026-11-25 — S02E25 — Tempos Diferentes
@@ -14,7 +17,7 @@ Campanha: Mutantes Coronado City
 Nome da Sessão: O Castelo Vazio e a Raiz
 
 Narrador: Roque
-Personagens: Greeze, Nala/Oneira, Dante
+Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Nala|Nala/Oneira]], [[Personagens/Dante|Dante]]
 Jogadores: Caio, Fernando, Edilson
 Ouvintes: Dota, Renzen
 

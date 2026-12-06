@@ -2,7 +2,11 @@
 title: "S02E22 — Cacos de Realidade"
 description: "Registro completo da sessão S02E22 da campanha X-Men."
 aliases: ["S02E22"]
+youtube: "https://www.youtube.com/watch?v=84wf8HwMiAg"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-22"
 ---
+
+[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=84wf8HwMiAg)
 
 # S02E22 — Cacos de Realidade
 
@@ -12,7 +16,7 @@ Campanha: Mutantes Coronado City
 Data: 2026-11-04
 Nome da Sessão: Cacos de Realidade
 Narrador: Roque
-Personagens: Nala, Sofia, Alec, Marianne, Dante
+Personagens: [[Personagens/Nala|Nala]], [[Personagens/Sofia|Sofia]], [[Personagens/Alec|Alec]], [[Personagens/Marianne|Marianne]], [[Personagens/Dante|Dante]]
 Jogadores: Fernando, Renzen, Bruno, Kojiro, Edilson
 Ouvintes: Não informados
 

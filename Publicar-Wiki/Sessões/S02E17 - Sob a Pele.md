@@ -2,7 +2,11 @@
 title: "S02E17 — Sob a Pele"
 description: "Registro completo da sessão S02E17 da campanha X-Men."
 aliases: ["S02E17"]
+youtube: "https://www.youtube.com/watch?v=88PR_u3ndr4"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-17"
 ---
+
+[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=88PR_u3ndr4)
 
 # S02E17 — Sob a Pele
 
@@ -12,7 +16,7 @@ Campanha: Mutantes Coronado City
 Data: 2026-09-28
 Nome da Sessão: Sob a Pele
 Narrador: Roque
-Personagens: Nala, Greeze, Sofia
+Personagens: [[Personagens/Nala|Nala]], [[Personagens/Greeze|Greeze]], [[Personagens/Sofia|Sofia]]
 Jogadores: Fernando, Caio, Renzen
 Ouvintes: Não informados
 

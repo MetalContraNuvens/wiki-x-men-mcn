@@ -2,7 +2,11 @@
 title: "S02E21 — Trégua nas Terras Baldias"
 description: "Registro completo da sessão S02E21 da campanha X-Men."
 aliases: ["S02E21"]
+youtube: "https://www.youtube.com/watch?v=wFFMsCO4t-4"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-21"
 ---
+
+[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=wFFMsCO4t-4)
 
 # S02E21 — Trégua nas Terras Baldias
 
@@ -12,7 +16,7 @@ Campanha: Mutantes Coronado City
 Data: 2026-10-30
 Nome da Sessão: Trégua nas Terras Baldias
 Narrador: Roque
-Personagens: Marianne, Mael
+Personagens: [[Personagens/Marianne|Marianne]], [[Personagens/Mael|Mael]]
 Jogadores: Kojiro, Diogo
 Ouvintes: Não informados
 

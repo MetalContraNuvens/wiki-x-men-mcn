@@ -2,7 +2,11 @@
 title: "S02E20 — Sombra no Espelho"
 description: "Registro completo da sessão S02E20 da campanha X-Men."
 aliases: ["S02E20"]
+youtube: "https://www.youtube.com/watch?v=w0vAz3EmVdU"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-20"
 ---
+
+[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=w0vAz3EmVdU)
 
 # S02E20 — Sombra no Espelho
 
@@ -12,7 +16,7 @@ Campanha: Mutantes Coronado City
 Data: 2026-10-21
 Nome da Sessão: Sombra no Espelho
 Narrador: Roque
-Personagens: Nala, Alec, Sofia, Dante
+Personagens: [[Personagens/Nala|Nala]], [[Personagens/Alec|Alec]], [[Personagens/Sofia|Sofia]], [[Personagens/Dante|Dante]]
 Jogadores: Fernando, Bruno, Renzen, Edilson
 Ouvintes: Não informados
 

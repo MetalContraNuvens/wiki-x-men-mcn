@@ -2,7 +2,11 @@
 title: "S02E18 — Onde os Sonhos Escapam"
 description: "Registro completo da sessão S02E18 da campanha X-Men."
 aliases: ["S02E18"]
+youtube: "https://www.youtube.com/watch?v=uRv6JYSK6mU"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-18"
 ---
+
+[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=uRv6JYSK6mU)
 
 # S02E18 — Onde os Sonhos Escapam
 
@@ -12,7 +16,7 @@ Campanha: Mutantes Coronado City
 Data: 2026-10-07
 Nome da Sessão: Onde os Sonhos Escapam
 Narrador: Roque
-Personagens: Nala, Alec, Marianne, Sofia, Dante
+Personagens: [[Personagens/Nala|Nala]], [[Personagens/Alec|Alec]], [[Personagens/Marianne|Marianne]], [[Personagens/Sofia|Sofia]], [[Personagens/Dante|Dante]]
 Jogadores: Fernando, Bruno, Kojiro, Renzen, Edilson
 Ouvintes: Não informados
 

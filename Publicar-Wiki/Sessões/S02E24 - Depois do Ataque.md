@@ -2,7 +2,11 @@
 title: "S02E24 — Depois do Ataque"
 description: "Registro completo da sessão S02E24 da campanha X-Men."
 aliases: ["S02E24"]
+youtube: "https://www.youtube.com/watch?v=tdxIYPJbiv8"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-24"
 ---
+
+[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=tdxIYPJbiv8)
 
 2026-11-18 — S02E24 — Depois do Ataque
 
@@ -13,7 +17,7 @@ Campanha: Mutantes Coronado City
 Nome da Sessão: Depois da Tempestade
 
 Narrador: Roque
-Personagens: Sofia, Alec O'Neill, Marianne/Mímica
+Personagens: [[Personagens/Sofia|Sofia]], [[Personagens/Alec|Alec O'Neill]], [[Personagens/Marianne|Marianne/Mímica]]
 Jogadores: Renzen, Bruno, Kojiro
 Ouvintes: Não informados
 

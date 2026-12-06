@@ -19,6 +19,7 @@ Esta seção reúne os registros públicos das sessões já saneadas e liberadas
 - [[Sessões/S02E23 - Fundações Invisíveis|S02E23 — Fundações Invisíveis]]
 - [[Sessões/S02E24 - Depois do Ataque|S02E24 — Depois do Ataque]]
 - [[Sessões/S02E25 - Tempos Diferentes|S02E25 — Tempos Diferentes]]
+- [[Sessões/S02E26 - A Busca pelo Quarto Oculto|S02E26 — A Busca pelo Quarto Oculto]]
 
 ## Navegação
 
