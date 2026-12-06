@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: a188c7d2dbe527129d9b477da4d162560d789b1d)
+---
 title: "S02E26 — Prisioneiras de mundos distintos"
 description: "O grupo invade uma abadia improvisada, resgata Eva, noviça mantida prisioneira há mais de um mês, e faz o nivelamento da nova mutante, a Mímica.""
 aliases: ["S02E26"]
