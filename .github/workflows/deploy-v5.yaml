@@ -8,6 +8,7 @@ on:
       - "Publicar-Wiki/**"
       - "quartz.config.yaml"
       - "quartz.config.default.yaml"
+      - "quartz.ts"
       - "quartz/styles/**"
       - "quartz/**"
       - "tsconfig.json"
