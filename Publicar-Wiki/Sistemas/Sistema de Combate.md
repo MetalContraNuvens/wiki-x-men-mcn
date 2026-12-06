@@ -495,13 +495,13 @@ Para cada [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] ac
 
 | Graduação em Vigor | Saúde (3x Vig) | [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|Ferimentos]] (Max Vig) | [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesões]] Máximas (Vig - 1) | Capacidade Máxima de Abs. de Dano |
 | :----------------: | :------------: | :------------------: | :----------------------: | :-------------------------------: |
-|    **Vigor 1**     |       3        |       3 (1x3)        |  0 (Morte na 1ª [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]])   |            **6 Dano**             |
-|    **Vigor 2**     |       6        |       6 (2x3)        |         1 (1x2)          |            **14 Dano**            |
-|    **Vigor 3**     |       9        |       9 (3x3)        |         2 (2x3)          |            **24 Dano**            |
-|    **Vigor 4**     |       12       |       12 (4x3)       |         3 (3x4)          |            **36 Dano**            |
-|    **Vigor 5**     |       15       |       15 (5x3)       |         4 (4x5)          |            **46 Dano**            |
-|    **Vigor 6**     |       18       |       18 (6x3)       |         5 (5x6)          |            **66 Dano**            |
-|    **Vigor 7**     |       21       |       21 (7x3)       |         6 (6x7)          |            **84 Dano**            |
+| **Vigor 1** | 3 | 3 (1x3) | 0 (Morte na 1ª [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]]) | **6 Dano** |
+| **Vigor 2** | 6 | 6 (2x3) | 1 (1x2) | **14 Dano** |
+| **Vigor 3** | 9 | 9 (3x3) | 2 (2x3) | **24 Dano** |
+| **Vigor 4** | 12 | 12 (4x3) | 3 (3x4) | **36 Dano** |
+| **Vigor 5** | 15 | 15 (5x3) | 4 (4x5) | **46 Dano** |
+| **Vigor 6** | 18 | 18 (6x3) | 5 (5x6) | **66 Dano** |
+| **Vigor 7** | 21 | 21 (7x3) | 6 (6x7) | **84 Dano** |
 
 ---
 
@@ -554,16 +554,16 @@ Where:
 
 ### Tabela de Qualidades de Armas e Armaduras (QA)
 
-| Atributo de Equipamento    |       Improvisado       | Padrão |        Superior         |     Extraordinária      |
-| :------------------------- | :---------------------: | :----: | :---------------------: | :---------------------: |
-| **Dano da Arma (A)**       |           -1            |   0    |           +1            |           +2            |
-| **Modificador de Ataque**  |           -1            |   0    |           +1            |           +2            |
-| **Volume**                 |           +1            |   0    |           -1            |           -2            |
-| **[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|Valor de Armadura (VA)]]** | $-\frac{1}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]]}$ |   0    | $+\frac{1}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]]}$ | $+\frac{2}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano-|VA]]}$ |
-| **Penetrante**             |          -50%           |   0    |          +25%           |          +50%           |
-| **Estilhaçar**             |          -50%           |   0    |          +25%           |          +50%           |
-| **Alcance Máximo**         |           50m           |  100m  |          200m           |          400m           |
-| **Durabilidade**           |            6            |   12   |           15            |           21            |
+| Atributo de Equipamento                                   |        Improvisado         |                                   Padrão                                   | Superior | Extraordinária |
+| :-------------------------------------------------------- | :------------------------: | :------------------------------------------------------------------------: | :------: | :------------: |
+| **Dano da Arma (A)**                                      |             -1             |                                     0                                      |    +1    |       +2       |
+| **Modificador de Ataque**                                 |             -1             |                                     0                                      |    +1    |       +2       |
+| **Volume**                                                |             +1             |                                     0                                      |    -1    |       -2       |
+| **[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano- | Valor de Armadura (VA)]]** | $-\frac{1}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano- |  VA]]}$  |       0        | $+\frac{1}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano- | VA]]}$ | $+\frac{2}{3}\text{[[Sistemas/Sistema de Combate#a-equação-matriz-de-dano- | VA]]}$ |
+| **Penetrante**                                            |            -50%            |                                     0                                      |   +25%   |      +50%      |
+| **Estilhaçar**                                            |            -50%            |                                     0                                      |   +25%   |      +50%      |
+| **Alcance Máximo**                                        |            50m             |                                    100m                                    |   200m   |      400m      |
+| **Durabilidade**                                          |             6              |                                     12                                     |    15    |       21       |
 
 ### Modificadores Situacionais de Ataque e Dano
 

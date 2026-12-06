@@ -34,13 +34,13 @@ O tom percebido durante a fase de Diálogo converte-se no **Tratamento** mecâni
 
 ### 2.1. Tabela de Níveis de Tratamento
 
-| Nível de Tratamento | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|Valor de Postura (VP)]] | Descrição do Tom                                       | Exemplo Cênico                                    |
+| Nível de Tratamento | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|Valor de Postura (VP)]] | Descrição do Tom | Exemplo Cênico |
 | :------------------ | :-------------------: | :----------------------------------------------------- | :------------------------------------------------ |
-| **Solenidade**      |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 7**        | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência com um Rei em seu trono.                |
-| **Formal**          |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 5**        | Educação refinada, compostura profissional.            | Comerciante atendendo cliente de alto status.     |
-| **Informal**        |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 3**        | Linguagem despojada, irreverente ou cotidiana.         | Conversa entre amigos em uma taverna.             |
-| **Emocional**       |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 1**        | Emoções à flor da pele, descontrole ou tensão verbal.  | Discussão acalorada ou briga de taverna.          |
-| **Animalesco**      |       **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 0**        | Ausência total de civilidade ou pudor.                 | Violência verbal, escatologia e intimidação crua. |
+| **Solenidade** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 7** | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência com um Rei em seu trono. |
+| **Formal** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 5** | Educação refinada, compostura profissional. | Comerciante atendendo cliente de alto status. |
+| **Informal** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 3** | Linguagem despojada, irreverente ou cotidiana. | Conversa entre amigos em uma taverna. |
+| **Emocional** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 1** | Emoções à flor da pele, descontrole ou tensão verbal. | Discussão acalorada ou briga de taverna. |
+| **Animalesco** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 0** | Ausência total de civilidade ou pudor. | Violência verbal, escatologia e intimidação crua. |
 
 ### 2.2. Mecânica do Valor de Postura
 

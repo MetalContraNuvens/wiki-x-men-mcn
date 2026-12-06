@@ -50,7 +50,6 @@ blockquote {
   text-shadow: 0 0 14px color-mix(in srgb, var(--secondary) 30%, transparent);
 }
 
-
 /* Transcrições de sessão: preserva as quebras de linha do Markdown */
 body[data-slug^="sessões/"] article p {
   white-space: pre-line;
