@@ -44,8 +44,24 @@ function setupCopySession() {
 
   const onClick = async () => {
     const article = document.querySelector<HTMLElement>("article")
-    const text = article?.innerText ?? ""
-    if (!text.trim()) return
+    const rawText = article?.innerText ?? ""
+    if (!rawText.trim()) return
+
+    const lines = rawText.split(/\r?\n/)
+    while (
+      lines.length > 0 &&
+      (lines[0].trim() === "" || /assistir à sessão no youtube/i.test(lines[0]))
+    ) {
+      lines.shift()
+    }
+
+    const title = document.querySelector<HTMLElement>("h1.article-title")?.innerText?.trim() ?? ""
+    if (title && (lines[0]?.trim() ?? "") !== title) {
+      lines.unshift(title, "")
+    }
+
+    const text = lines.join("\n").trim()
+    if (!text) return
 
     try {
       await copyText(text)
@@ -60,7 +76,7 @@ function setupCopySession() {
   }
 
   button.addEventListener("click", onClick)
-  window.addCleanup(() => {
+  window.addCleanup?.(() => {
     button.removeEventListener("click", onClick)
     if (resetTimeout) window.clearTimeout(resetTimeout)
   })

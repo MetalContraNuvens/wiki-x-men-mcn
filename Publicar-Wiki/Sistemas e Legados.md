@@ -16,4 +16,4 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 
 ## Navegação
 
-[[Início|Voltar ao arquivo público]] · [[Personagens de Jogador|Personagens de Jogador]] · [[Cronologia e Sessões|Cronologia e Sessões]]
+[[Início|Voltar ao início]] · [[Personagens de Jogador|Personagens de Jogador]] · [[Cronologia e Sessões|Cronologia e Sessões]]

@@ -19,4 +19,4 @@ As páginas abaixo reúnem as lores dos personagens jogadores, liberadas para le
 
 ## Navegação
 
-[[Início|Voltar ao arquivo público]] · [[Gene X|Gene X]] · [[Cronologia e Sessões|Cronologia e Sessões]]
+[[Início|Voltar ao início]] · [[Gene X|Gene X]] · [[Cronologia e Sessões|Cronologia e Sessões]]

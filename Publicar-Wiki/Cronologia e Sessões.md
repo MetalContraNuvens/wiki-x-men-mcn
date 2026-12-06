@@ -23,4 +23,4 @@ Esta seção reúne os registros públicos das sessões já saneadas e liberadas
 
 ## Navegação
 
-[[Início|Voltar ao arquivo público]] · [[Cenário|Cenário]] · [[Personagens de Jogador|Personagens de Jogador]]
+[[Início|Voltar ao início]] · [[Cenário|Cenário]] · [[Personagens de Jogador|Personagens de Jogador]]

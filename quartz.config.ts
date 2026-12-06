@@ -7,7 +7,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "X-MEN // ARQUIVO PÚBLICO",
+    pageTitle: "X-Men — RPG MCN",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,

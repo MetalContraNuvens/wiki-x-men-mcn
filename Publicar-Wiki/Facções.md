@@ -30,4 +30,4 @@ Ligada a Phoenix Wright Morgan. Corporação biotecnológica emergente voltada �
 
 ## Navegação
 
-[[Início|Voltar ao arquivo público]] · [[Cenário|Cenário]] · [[Gene X|Gene X]] · [[NPCs|NPCs]]
+[[Início|Voltar ao início]] · [[Cenário|Cenário]] · [[Gene X|Gene X]] · [[NPCs|NPCs]]

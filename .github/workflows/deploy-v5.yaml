@@ -73,6 +73,6 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           githubToken: ${{ secrets.GITHUB_TOKEN }}
           projectName: wiki-x-men-mcn
-          deploymentName: X-MEN // Arquivo Público
+          deploymentName: X-Men — RPG MCN
           branch: v5
           directory: public
