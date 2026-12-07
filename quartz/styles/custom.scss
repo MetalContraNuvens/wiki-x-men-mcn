@@ -85,6 +85,6 @@ body[data-slug^="sessões/"] article p {
 }
 
 /* Tabela da página /sessões/: ícone do YouTube sozinho, sem a seta de link externo */
-body[data-slug="sessões/index"] table td a.external img[src*="simpleicons.org"] + svg.external-icon {
+body[data-slug="sessões/index"] td a.external img[src*="simpleicons.org"] + svg.external-icon {
   display: none;
 }
