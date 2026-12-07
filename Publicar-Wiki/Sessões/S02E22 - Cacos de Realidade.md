@@ -1,3 +1,4 @@
+---
 title: "S02E22 — Cacos de Realidade"
 description: "Registro completo da sessão S02E22 da campanha X-Men."
 aliases: ["S02E22"]

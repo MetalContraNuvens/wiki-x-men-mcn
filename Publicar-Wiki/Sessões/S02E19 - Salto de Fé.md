@@ -1,3 +1,4 @@
+---
 title: "S02E19 — Salto de Fé"
 description: "Registro completo da sessão S02E19 da campanha X-Men."
 aliases: ["S02E19"]

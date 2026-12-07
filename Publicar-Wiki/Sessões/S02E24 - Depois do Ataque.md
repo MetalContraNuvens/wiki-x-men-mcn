@@ -1,3 +1,4 @@
+---
 title: "S02E24 — Depois do Ataque"
 description: "Registro completo da sessão S02E24 da campanha X-Men."
 aliases: ["S02E24"]
