@@ -12,4 +12,4 @@ Nas rodovias federais, a Constituição dos Estados Unidos está suspensa sob o 
 
 ## Navegação
 
-[[Início|Voltar ao início]] · [[Gene X|Gene X]] · [[Facções|Facções]] · [[Cronologia e Sessões|Cronologia e Sessões]]
+[[Início|Voltar ao início]] · [[Gene X|Gene X]] · [[Facções|Facções]] · [[Sessões/index|Sessões]]

@@ -15,4 +15,4 @@ O material aprovado menciona estes NPCs, sem fornecer biografias ou histórico d
 
 ## Navegação
 
-[[Início|Voltar ao início]] · [[Facções|Facções]] · [[Cronologia e Sessões|Cronologia e Sessões]]
+[[Início|Voltar ao início]] · [[Facções|Facções]] · [[Sessões/index|Sessões]]

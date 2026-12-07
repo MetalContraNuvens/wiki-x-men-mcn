@@ -11,7 +11,7 @@ Todo o conteúdo em `Publicar-Wiki/` é destinado aos jogadores. Não incluir se
 
 - Nenhum conteúdo secreto do repositório privado `x-men-rpg` (lore secreta, dossiês internos, spoilers privados) pode ser publicado sem autorização explícita do Narrador.
 - **Sem duplicação privado ↔ público:** arquivos integralmente publicados na wiki devem ser **movidos** de `x-men-rpg` para `Publicar-Wiki/`, nunca copiados ou mantidos duplicados no repositório privado.
-- **Sessões são sempre públicas:** registros de sessão (`SxxEyy`) devem ser saneados (correção de termos transcritos errados) antes de publicar e então movidos integralmente para `Publicar-Wiki/Sessões/` e indexados em `Cronologia e Sessões.md`.
+- **Sessões são sempre públicas:** registros de sessão (`SxxEyy`) devem ser saneados (correção de termos transcritos errados) antes de publicar e então movidos integralmente para `Publicar-Wiki/Sessões/` e indexados em `Publicar-Wiki/Sessões/index.md`.
 - **Saneamento ontológico em todos os arquivos MD públicos:** as regras de saneamento do saneamento-ontologico-coronado-1997 (dicionário de nomes do onomastics_cache.json) devem ser aplicadas a todos os arquivos Markdown de Publicar-Wiki/, não apenas aos registros de sessão (SxxEyy). Isso inclui sistemas, qualidades, facções, locais, NPCs, cenário e qualquer outro arquivo público. Correções de apelido (ex.: Teff -> Teth, nunca Stephanie) seguem a grafia canônica estabelecida; deltas canônicos secretos permanecem privados e nunca são publicados.
 - Publicação: `npx quartz build` + deploy. Nunca fazer build, commit ou push de publicação sem ordem explícita do Narrador.
 
