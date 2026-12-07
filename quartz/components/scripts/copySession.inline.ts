@@ -32,7 +32,8 @@ function setupCopySession() {
   const container = document.querySelector<HTMLElement>("[data-copy-session]")
   if (!container) return
 
-  const isSession = (document.body.dataset.slug ?? "").startsWith("sessões/")
+  const slug = document.body.dataset.slug ?? ""
+  const isSession = slug.startsWith("sessões/") && slug !== "sessões/index"
   container.hidden = !isSession
   if (!isSession) return
 

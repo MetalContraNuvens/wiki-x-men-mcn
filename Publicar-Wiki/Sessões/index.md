@@ -4,13 +4,13 @@ title: Sessões
 
 | Data | Sessão | YouTube |
 | --- | --- | --- |
-| 02/12/2026 | [[S02E26 - Prisioneiras de mundos distintos]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=QOIrru61Sb8) |
-| 25/11/2026 | [[S02E25 - Tempos Diferentes]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=3n_fVXJ_vu0) |
-| 18/11/2026 | [[S02E24 - Depois do Ataque]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=tdxIYPJbiv8) |
-| 13/11/2026 | [[S02E23 - Fundações Invisíveis]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=E3sE7WPVaBw) |
-| 04/11/2026 | [[S02E22 - Cacos de Realidade]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=84wf8HwMiAg) |
-| 30/10/2026 | [[S02E21 - Trégua nas Terras Baldias]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=wFFMsCO4t-4) |
-| 21/10/2026 | [[S02E20 - Sombra no Espelho]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=w0vAz3EmVdU) |
-| 13/10/2026 | [[S02E19 - Salto de Fé]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=IFMLxigSg0I) |
-| 07/10/2026 | [[S02E18 - Onde os Sonhos Escapam]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=uRv6JYSK6mU) |
-| 28/09/2026 | [[S02E17 - Sob a Pele]] | [<img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24">](https://www.youtube.com/watch?v=88PR_u3ndr4) |
+| 02/12/2026 | [[S02E26 - Prisioneiras de mundos distintos]] | <a href="https://www.youtube.com/watch?v=QOIrru61Sb8" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 25/11/2026 | [[S02E25 - Tempos Diferentes]] | <a href="https://www.youtube.com/watch?v=3n_fVXJ_vu0" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 18/11/2026 | [[S02E24 - Depois do Ataque]] | <a href="https://www.youtube.com/watch?v=tdxIYPJbiv8" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 13/11/2026 | [[S02E23 - Fundações Invisíveis]] | <a href="https://www.youtube.com/watch?v=E3sE7WPVaBw" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 04/11/2026 | [[S02E22 - Cacos de Realidade]] | <a href="https://www.youtube.com/watch?v=84wf8HwMiAg" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 30/10/2026 | [[S02E21 - Trégua nas Terras Baldias]] | <a href="https://www.youtube.com/watch?v=wFFMsCO4t-4" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 21/10/2026 | [[S02E20 - Sombra no Espelho]] | <a href="https://www.youtube.com/watch?v=w0vAz3EmVdU" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 13/10/2026 | [[S02E19 - Salto de Fé]] | <a href="https://www.youtube.com/watch?v=IFMLxigSg0I" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 07/10/2026 | [[S02E18 - Onde os Sonhos Escapam]] | <a href="https://www.youtube.com/watch?v=uRv6JYSK6mU" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 28/09/2026 | [[S02E17 - Sob a Pele]] | <a href="https://www.youtube.com/watch?v=88PR_u3ndr4" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |

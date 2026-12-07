@@ -4,11 +4,12 @@ import script from "./scripts/copySession.inline"
 
 /**
  * "Copiar sessão": botão que copia o texto do <article>.
- * Só aparece em páginas de sessão (slug começando com "sessões/").
+ * Só aparece em páginas de sessão (slug começando com "sessões/"),
+ * exceto a página de índice ("sessões/index").
  */
 const CopySession: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
   const slug = fileData.slug ?? ""
-  const isSession = slug.startsWith("sessões/")
+  const isSession = slug.startsWith("sessões/") && slug !== "sessões/index"
 
   return (
     <div class="copy-session" data-copy-session hidden={!isSession}>
