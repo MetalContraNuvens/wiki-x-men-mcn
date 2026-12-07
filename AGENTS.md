@@ -1,4 +1,3 @@
-essfully downloaded text file (SHA: a9d1ca058df3d195f8fb2433164ca31deefca814)
 # AGENTS.md — Wiki Pública (wiki-x-men-mcn)
 
 ## Função deste repositório
