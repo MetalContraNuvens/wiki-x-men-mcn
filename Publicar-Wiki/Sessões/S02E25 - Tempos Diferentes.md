@@ -40,7 +40,7 @@ Caio: Eu vou hyper resumir, cara. Encontrei a Joane, ela tá fazendo, ela tá nu
 Roque: pediu socorro pré, porque tu chamou ela pra morar contigo, tu pulou essa parte, tu deu
 Caio: eu resolvi que eu vou ajudar ela utilizando meus poderes, fiz um salto de fé ao falar pra ela dos mutantes, fiz ela prometer pra mim de que ela ia confiar em mim e não ia sair falando do segredo, e que eu ia ajudar ela se ela confiasse em mim. E ela confiou, eu parei o tempo e a gente tava fazer uma investigação que se tudo der certo vai poupar ela do risco que ela tá correndo de dar merda porque quanto mais tempo ela faz o que ela está fazendo maior a chance de dar merda. Ah é verdade eu fiz isso também eu fiz isso também verdade eu tinha esquecido mesmo. Para mim a última sessão o nome é
 Roque: esse outro salto de fé aí, ok, que show, então, nessa tua recapitulação ali cara,
-Caio: assalto de fé, entendeu? Lembro que o Hansen esfolou o menino.
+Caio: assalto de fé, entendeu? Lembro que o Renzen esfolou o menino.
 Roque: após, eu vou te falar mais de outra coisa que eu estava fazendo antes, você ficou 12 horas em cirurgia para restaurar a pele do Michael, lembra disso? E aí você só teve umas duas horas de descanso, até você lembrar do teu encontro agendado e quando você viu faltava cinco minutos e você ainda chegou três minutos mais cedo. Você chegou lá no encontro com a Joana no Rústia Café, nessa imagem maneira que eu fiz dela aí, lá em Riúdeo e também tem outra imagem que é o lugar por lá de fora, como é que
 Caio: Ah, é? Falando em mais de maneira, eu tenho que trocar a foto porque essa foto.
 Roque: ela tá nesse café, nessa chuva, a chuva que agora está congelada, ah tá, quando para o tempo né,
@@ -836,7 +836,7 @@ Edilson: Eu pensei, foi o seguinte, o caralho, se eu me separar dele, o tempo va
 Roque: vou passar
 Edilson: e a pessoa vai morrer.
 Roque: Uhum. É, olhando pra esse lado né, tu que se apegar a isso. Mas tem intriga também cara, dá para intrigar os outros. Mas tá bom, força! Vou passar pro Fernando aqui já vai dar 10 horas. Fernando? Fernando! Porra... É, o que tu lembra da última sessão cara?
-Fernando: louca lá do do hansen que tava transtornada ajudei ela acalmei ela levei pro meu sonho
+Fernando: louca lá do do Renzen que tava transtornada ajudei ela acalmei ela levei pro meu sonho
 Roque: Sim.
 Fernando: Tentei ver o que aconteceu na memória dela, daí ela surtou e não quis ajuda e foi embora.
 Roque: Tomou calmante. Abriu um portal pra sair do teu sonho através de um portal dela

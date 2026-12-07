@@ -2152,7 +2152,7 @@ Renzen: Isso vai ser interessante. Eu não vou pensar nisso, porque senão vai v
 Fernando: Eu não sei. Vamos testar?
 Roque: o que pode dar de errado
 Fernando: É.
-Roque: hansen
+Roque: Renzen
 Renzen: Ok, prometo.
 Fernando: Nós vamos... Só que assim, não é pra passar. Não é pra passar. Se você passar, eu não garanto o que vai acontecer. Você pode morrer, pode acontecer qualquer coisa. Então, pra que você não corra esse risco, a gente abre e joga alguma coisa daqui de dentro pra lá. A gente faz esse teste. Se der certo, na próxima a gente vai aumentando os testes, tá bom? Você promete? Ok.
 Renzen: Ainda mais depois de hoje, eu prometo.
@@ -2161,7 +2161,7 @@ Renzen: Ok, eu vou me concentrar ali, tentar pensar no quarto da Tríxta com nó
 Fernando: Com o meu poder. E, basicamente, ela vai ser quem vai criar o destino. Então, eu crio o objeto aqui no meu sonho.
 Roque: estou entendendo
 Fernando: E esse sonho mostra lá fora. Através do poder dela. Nossa, mas tem tanto poder assim.
-Roque: entendi o que vocês querem hansen como tu vai fazer a tua parte porque ele já explicou dele mecanicamente agora assim
+Roque: entendi o que vocês querem Renzen como tu vai fazer a tua parte porque ele já explicou dele mecanicamente agora assim
 Renzen: Certo.
 Roque: ou interpretativo também tem um nível e um poder
 Renzen: Deixa eu pensar aqui rapidinho. Como posso fazer isso? A unir a manipulações. Eu quebro a realidade. É isso que eu estava tentando encontrar ele aqui.
