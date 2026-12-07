@@ -1,3 +1,4 @@
+---
 title: "S02E20 — Sombra no Espelho"
 description: "Registro completo da sessão S02E20 da campanha X-Men."
 aliases: ["S02E20"]
