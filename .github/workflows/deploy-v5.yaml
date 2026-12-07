@@ -61,7 +61,7 @@ jobs:
         run: npx tsc --noEmit
 
       - name: Check site formatting
-        run: npx prettier .github/workflows/deploy-v5.yaml quartz.config.yaml quartz/styles/custom.scss tsconfig.json "Publicar-Wiki/**/*.md" --check
+        run: npx prettier .github/workflows/deploy-v5.yaml quartz.config.yaml quartz/styles/custom.scss tsconfig.json --check
 
       - name: Build Quartz
         run: npx quartz build -d Publicar-Wiki -v

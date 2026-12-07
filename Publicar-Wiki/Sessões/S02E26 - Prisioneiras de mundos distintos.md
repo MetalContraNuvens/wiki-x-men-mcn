@@ -1,11 +1,9 @@
 ---
-title: S02E26 — Prisioneiras de mundos distintos
-description: Registro completo da sessão S02E26 da campanha X-Men.
-aliases:
-  - S02E26
-youtube: https://www.youtube.com/watch?v=QOIrru61Sb8
-fonte: https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-26
----
+title: "S02E26 — Prisioneiras de mundos distintos"
+description: "O grupo invade uma abadia improvisada, resgata Eva, noviça mantida prisioneira há mais de um mês, e assiste ao nivelamento da nova mutante, a Mímica, conduzido por Lin Mei."
+aliases: ["S02E26"]
+youtube: "https://www.youtube.com/watch?v=QOIrru61Sb8"
+fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-26"
 ---
 
 [Assistir à sessão no YouTube](https://www.youtube.com/watch?v=QOIrru61Sb8)
@@ -16,7 +14,7 @@ fonte: https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%2
 
 Campanha: Mutantes Coronado City
 
-Nome da Sessão: A Prisioneira da Abadia
+Nome da Sessão: Prisioneiras de mundos distintos
 
 Narrador: Roque
 
@@ -26,9 +24,9 @@ Jogadores: Caio, Kojiro, Bruno, Edilson, Renzen
 
 Ouvintes: Nao informados
 
-Resumo Rápido: A sessão abre com Teth em estado crítico na sede do Trauma Team. Julian Vane exige acesso para resgatá-la, mas Alec o convence a esperar enquanto reúne informações. Joane guia os mutantes por um caminho escondido até uma abadia improvisada, onde resgatam Eva, freira mantida prisioneira há mais de um mês, revelada como mutante. No nivelamento, conduzido por Mímica e Marianne, Lin Mei mostra seu corpo elástico e regeneração rápida, e a sessão termina com Sofia abrindo um portal até Trixie.
+Resumo Rápido: O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante. No nivelamento conduzido por Lin Mei, Eva, a Mímica, mostra corpo elástico e regeneração rápida, e a sessão termina com Renzen abrindo um portal para um quarto sem computador, fora da NexCorp.
 
-Resumo Completo: Stephanie permanece em estado crítico na sede do Trauma Team, em cirurgia, com alto risco de morte. Julian Vane exige acesso para resgatá-la, e Alec usa tecnopatia para obter os relatórios médicos, enquanto Vic, empresária dele, liga e circulam boatos de que a Arasaka quer apagar os mutantes. Alec convence Julian a esperar enquanto reúne mais informações, e ninguém vai ao Trauma Team. Joane guia os mutantes por um caminho escondido entre as casas até uma abadia improvisada, onde os inquisidores mantêm registros de pagamentos e celas. Arcano cai no escuro, ouve grilhões e chega às celas de calabouço. Na última cela está Eva, uma freira que pensavam ter saída em missão, presa há mais de um mês. Joane não sabia que ela era mutante, e retiram-na dali na hora. No nivelamento, Lin Mei revela sua mutação: corpo elástico, resistente a contusão, regeneração. Criada para ser estrela de circo no interior da China, foi vendida, resistiu, e os captores, cortaram um dedo dela como punição, dedo que cresceu de volta. O nivelamento é conduzido por Lin Mei, a outra mímica, que traduz do mandarim e já foi prisioneira antes, e todos respeitam o protocolo do Sr. X sem ultrapassar os limites éticos dos testes. Em paralelo, Alec treina a assimilação dos talentos da banda de Julião, Otto e Bart. A sessão termina no meio da ação: Sofia abre um portal para um quarto de Trixie.
+Resumo Completo: A sessão abre com Stephanie em estado crítico na Trauma Team, em coma e em cirurgia, com alto risco de morte. Julian Vane exige acesso para resgatá-la, e Alec usa tecnopatia para obter os relatórios médicos, enquanto Vic, empresária dele, liga e circulam boatos de que a Arasaka quer apagar o grupo. Joane guia o grupo por um caminho escondido entre as casas até uma abadia improvisada, onde os inquisidores Pedro e Kevin mantêm registros de pagamentos e o sapato do garoto queimado. Renzen cai no escuro, ouve grilhões e chega às celas vazias. Na última cela está Eva, noviça dada como saída em missão, congelada no tempo, presa há mais de um mês. Joane não sabia que ela era mutante, e o grupo decide retirá-la dali na hora. No nivelamento conduzido por Lin Mei, Eva, a Mímica, revela uma única mutação, nível 1: corpo elástico, resistente a contusão, regenera cortes em turnos e sente dor. Criada para ser estrela de circo, foi vendida, resistiu, e os captores cortaram um dedo dela como punição, dedo que cresceu de volta. O grupo respeita o protocolo do Sr. X e não ultrapassa os limites éticos dos testes. Em paralelo, Alec treina a assimilação dos talentos da banda de Julião, Otto e Bart. A sessão termina no meio da ação: Renzen abre um portal para um quarto de menina arrumado e escuro, sem computador, ao contrário de todos os quartos da NexCorp, e tenta enviar Eva para lá.
 
 <!-- FIM_RESUMO_SESSAO -->
 
@@ -36,7 +34,7 @@ Roque: faz as honras em Renzen. Então, primeiro apareceu o Bruno. Bruno, o que 
 Renzen: Jogo 2 do 12, jogando quem aparecer, mestrando o rock. O jogador ainda descobre quando vai aparecendo.
 Bruno: E aí cara, foi um jogo de saída do armário do Alec com os companheiros da The Eagles. Tem uma memória bem positiva dessa cena, acho que foi tudo bem legal, correu tudo muito bem. Teve a participação ali da Mariani junto, pintando e confundindo a cabeça do Julian, irritando ele, o que pra mim já é de grande utilidade. E aí depois a gente saiu pra conhecer a X-Corp e aí rolou um momento, como é que é o nome desse gênero musical, momento musical, né?
 Roque: Uhum. Uhum. Uhum. Olha, ele falou, bora lá e vamos falar, tem um plano mais caro ali,
-Bruno: Essa é uma cena musical do Glee, em que o Alec começa uma cantoria mostrando os dons mutantes dele ali na cafeteria, sei lá no refeitório e aí depois a Marianne chega ali tentando impedir mas é cativada pelo charme implacável do Alec e ela não interrompe o momento. Depois disso a gente voltou tão mais sério lá com o lance de que a gente tem que ir ver a Teph lá na Trauma Team e tal. Só que... Ah, tem que baixar plug-in, tá. Só que eu insisti com ele... É, eu preciso me ajudar a lembrar. Eu lembro que eu insisti com ele que a gente não fosse imediatamente antes de saber, sei lá, das regras da traumatência, a gente pode mesmo visitar ela, qual o estado que ela tá, o que tá... Isso, e eu convenci ele a esperar eu conseguir mais informações
+Bruno: Essa é uma cena musical do Glee, em que o Alec começa uma cantoria mostrando os dons mutantes dele ali na cafeteria, na lancheria sei lá no refeitório e aí depois a Marianne chega ali tentando impedir mas é cativada pelo charme implacável do Alec e ela não interrompe o momento. Depois disso a gente voltou tão mais sério lá com o lance de que a gente tem que ir ver a Teth lá na Trauma Team e tal. Só que... Ah, tem que baixar plug-in, tá. Só que eu insisti com ele... É, eu preciso me ajudar a lembrar. Eu lembro que eu insisti com ele que a gente não fosse imediatamente antes de saber, sei lá, das regras da traumatência, a gente pode mesmo visitar ela, qual o estado que ela tá, o que tá... Isso, e eu convenci ele a esperar eu conseguir mais informações
 Roque: ele deve ter um apartamento lá pra receber visita, a gente vai pra lá e vai ver, Alpa.
 Bruno: sobre isso. Enfim, eu lembro que teve uma discussão, eu lembro que houve uma
 Roque: Não, você aí, e em questão de informação sobre isso, você chegou a falar aqui e tu ia falar com o seu X, né?
@@ -45,7 +43,7 @@ Roque: Não, pode ser não, tu quer saber o que aconteceu, eu tô falando do pas
 Bruno: tecnopatia também, mas pode ser com o Sr. X. O Sr. X pode ajudar até a me convencer eles de que a gente não pode ir até lá. Pode ser, pode ser. Não, é que a cena tornou na rua depois disso, pra mim. Eu não me lembro. Então, eu não lembro
 Roque: mas eu quero saber só o que você, digamos assim, se comprometeu, o que você falou, porque... tá,
 Bruno: exatamente. Isso, tá. Então, vai ser isso. Logo, eu preciso ir para um dos
-Roque: deixa eu ver aqui, de acordo com o encerramento e o dilema da Tramatim, a cena concluiu-se com a chegada de Julian Vane, que exige pessoalmente a Tramatim, pra te resgatar a Stephanie. Eric pondera contra imprudência de eras cegas e propõe utilizar tecanopatia primeiro para obter relatórios médicos e localização exata da companheira antes de realizar a incursão. Então você falou realmente de usar o negócio. É, mas isso foi porque você não estava na dita área X da
+Roque: deixa eu ver aqui, de acordo com o encerramento e o dilema da Trauma Team, a cena concluiu-se com a chegada de Julian Vane, que exige pessoalmente a Trauma Team, pra te resgatar a Stephanie. Eric pondera contra imprudência de eras cegas e propõe utilizar tecanopatia primeiro para obter relatórios médicos e localização exata da companheira antes de realizar a incursão. Então você falou realmente de usar o negócio. É, mas isso foi porque você não estava na dita área X da
 Bruno: que tem mais acessos, né, que tem mais categorias de acessos, que são mais complexos, porque você já me explicou da questão do fluxo de informação, né, de sensibilidade das informações. Lembra que a gente teve isso na sessão passada também? Ou seja, não
 Roque: torre da X-Corp. É, agora você está. Você levou eles aí para cima, você revelou para eles, eles já estão ali no meio da aula, eles viram o garoto lagarto na escola, você expõe a verdade mutante para eles.
 Bruno: é um problema mais acessar esses computadores, é isso que você tá me dizendo? Então tá.
@@ -53,7 +51,7 @@ Roque: Eu estou dizendo que os computadores ali não têm essa restrição de ac
 Bruno: posso testar aí, eu quero o máximo de informações possíveis, onde ela tá, como ela tá, com que profissionais estão atendendo ela, quais são, eu quero todos os relatórios da Traumatim lá, cara, sobre isso. O Sr. X, o Sr. X deve ter computadores que ficam sequestrando, mas eu ainda não troquei o plugin, peraí, mas eu me apresentei. A possível última atualização o que vai fazer agora com plug-in novo me apresentei de novo é 21 né eu imagino
 Roque: faça o teste aí da dificuldade para você acessar os computadores do x-hop tá não tem um imitismo dificuldade gênero avançado a computadores aéreo naves é isso não falou a gente tem qual a intenção
 Bruno: três graus que fala aí é me revelar informações é um palhaço
-Roque: colocar aí. A intenção é te revelar e tá, é o seguinte, ele vai revelar para você o que o estado dele é crítico, preocupante e que mesmo para a tecnologia moderna e corporativa da... você percebe ali, você vai vendo porque ele vai te explicando, né, o computador vai mostrando para você que o de morte dela é alto, embora ela ainda esteja sendo mantida em coma e em cirurgia na sede da trauma teen pelos melhores profissionais que o plano pode pagar. O problema não é recursos, ela tá tendo todos os recursos e pode não ser suficiente. Você tá vendo isso, você tá vendo esse relatório, o Julian tá atrás de você bater no pé esperando porque ele não quer ver, ele quer que você fale e quando você chega essa conclusão ali é do que aconteceu porque o computador te explicou claramente né é do que tá acontecendo o teu telefone toca e é isso o que você vai decidir fazer. Tá, tu pede o meu
+Roque: colocar aí. A intenção é te revelar e tá, é o seguinte, ele vai revelar para você o que o estado dele é crítico, preocupante e que mesmo para a tecnologia moderna e corporativa da... você percebe ali, você vai vendo porque ele vai te explicando, né, o computador vai mostrando para você que o de morte dela é alto, embora ela ainda esteja sendo mantida em coma e em cirurgia na sede da Trauma Team pelos melhores profissionais que o plano pode pagar. O problema não é recursos, ela tá tendo todos os recursos e pode não ser suficiente. Você tá vendo isso, você tá vendo esse relatório, o Julian tá atrás de você bater no pé esperando porque ele não quer ver, ele quer que você fale e quando você chega essa conclusão ali é do que aconteceu porque o computador te explicou claramente né é do que tá acontecendo o teu telefone toca e é isso o que você vai decidir fazer. Tá, tu pede o meu
 Bruno: cara eu vou pedir pro pratele mostrar em que se atender o computador eu vou pedir pra tela mostrar os protocolos ali de visita coisas assim porque o julian Eu quero que a tela mostre pra ele tudo que ir lá implicaria nesse sentido de presença de outras pessoas, quem pode, quem não pode, enfim. E eu vou atender o telefone apontando pra tela, assim, pra convidar ele a ler. E vou atender o telefone.
 Roque: telefone mostrar isso. Tu vai, pega o telefone e tu e tu já, assim que atende o telefone cara você eu ouvi a voz da Vic, sua empresária do Icos, vou botar a imagem dela aqui, embora você não esteja vendo ela, e ela já está dizendo assim, Alec, você está sabendo do que aconteceu com a
 Bruno: Sim, Vicky, já estamos sabendo, estamos todos cientes.
@@ -70,31 +68,31 @@ Bruno: vem da alta cúpula da X-Corp. E é por isso que estamos aqui para invest
 Roque: tá você insiste ele passa com... aham entendi mas ela tá achando absurdo isso aí tá sendo loucura isso que você tá falando
 Bruno: saiba disso tá ligado ok eu olho pro julian e digo eu eu talvez eu
 Roque: e ela diz assim é fique aí que eu passarei mais tarde e aí ela desliga o telefone ela diz assim bem eu não tô
-Bruno: possa fazer algo talvez eu possa fazer algo pela tefe usando os meus próprios poderes mutantes mas eu não vou conseguir fazer isso tranquilamente pensando que a qualquer momento julian você vai querer reunir a galera e sair, que nem um maluco pela rua, pra ver a Teph só porque sim.
+Bruno: possa fazer algo talvez eu possa fazer algo pela Teth usando os meus próprios poderes mutantes mas eu não vou conseguir fazer isso tranquilamente pensando que a qualquer momento julian você vai querer reunir a galera e sair, que nem um maluco pela rua, pra ver a Teth só porque sim.
 Roque: Eu estou conversando com um maluco pela rua, ele diz assim, a gente poderia ir de helicóptero e usar a ala VIP deles, aí ele aponta para a tela que você não leu e lá está dizendo
 Bruno: Uhum.
 Roque: que existe uma ala VIP, que é do plano platínio, o plano dela é um plano platínio e por isso
 Bruno: Uhum.
 Roque: tem como você chegar lá e acessar e ficar na área de VIP esperando, tomando champanhe e num lugar confortável enquanto ela está operando, tem como vocês ficarem ali de boa eu tô esperando ela lá, que é garantido pela segurança da Trauma Team, você é capaz de curar
 Bruno: Uhum. Eu vou dizer pra ele assim, sim, nós podemos fazer isso então, mas, como eu disse, eu posso fazer coisas por ela e talvez os médicos não possam, eu sou um mutante. Você prefere que eu fique lá esperando com vocês ou que eu tente fazer algo por ela diferente de esperar por ela. Aí eu boto a mão no computador, eu digo assim, meus
-Roque: ela com as suas mãos, você não só, eu não só quero que você faça, você deve fazer isso, é a TEF que a gente tá falando, você tá dizendo que tem algo que você possa fazer e você tá está aqui excitando, vai e faz. Não. Sim, sim, sim, mas ele está te cobrando, ele está falando assim.
+Roque: ela com as suas mãos, você não só, eu não só quero que você faça, você deve fazer isso, é a Teth que a gente tá falando, você tá dizendo que tem algo que você possa fazer e você tá está aqui excitando, vai e faz. Não. Sim, sim, sim, mas ele está te cobrando, ele está falando assim.
 Bruno: poderes estão se expandindo muito rápido com o treinamento no X-Corp. Muitos deles estão para além do meu domínio ainda. Eu conheço o alcance, mas não o alcance, entende? Sei até onde vai, mas não consigo alcançar, entende? Falo assim para ele. É uma analogia cara, sobre algo que está além daquilo que tu está vendo onde fica, mas tu não consegue começar a porra. Eu vou tocar de novo ali no computador, eu não preciso rolar o teste
 Roque: Não, cara, eu não entendo sobre isso. Eu só entendi que você acha que pode fazer alguma coisa.
 Bruno: de novo pra pedir informações pra ele, né? Ele está ainda sob o efeito. Não, não, eu
 Roque: As informações estão na tela. O que que tu quer saber? Depende do que que tu quer. Aí realmente
 Bruno: vou pedir, eu quero que ele me revele outras informações. Eu preciso fazer outro teste por isso. Cara, eu quero saber se existe no catálogo da X-Corp mutantes com poderes curativos.
-Roque: você está olhando para outro lugar, está pedindo uma outra coisa. Mas deixa eu ver sobre o poder. O alvo executará ou recusará... A função de pesquisar sobre a TEF não é a mesma função de pesquisar sobre mutantes corativos, é outra rolagem.
+Roque: você está olhando para outro lugar, está pedindo uma outra coisa. Mas deixa eu ver sobre o poder. O alvo executará ou recusará... A função de pesquisar sobre a Teth não é a mesma função de pesquisar sobre mutantes corativos, é outra rolagem.
 Bruno: Ok, eu rolo de novo. Eu acho que eu não transformei... Ah não, eu transformei sim. Deu a mesma coisa.
 Roque: Esse poder tem a ver com funcionalidade, por uma cena. Por uma cena, não é só por tema, ele vai executar aquela função dentro das capacidades dele, não vem capacidade nova, né?
 Bruno: Deu dois graus agora. O que que me dá dois graus? Eu não me lembro o... Ah, é pela cena. É por tempo. Eu não lembro do que cada grau dava. É tempo, então. Tempo de... Certo.
 Roque: o que aquele terminal, aquele computador da escola tem sobre motores corativos, o que ele pode te falar, dentro de uma cena ele vai fazer, ele vai ficar te falando.
 Bruno: E o que que ele me fala sobre isso? Porque eu sei que existem restrições do Sr. X. Mas eu não acho que o Sr. X vai me bloquear sem informatório.
 Roque: Cara, isso que eu falei, cara, a única restrição que tu viu até agora foi aquela de acesso de humano, você nunca te viu uma restrição aí em cima para nada que você pediu até hoje. E aí, quando você pede agora sobre mutantes curativos, cara, não há... Como é que eu vou dizer? Há catálogos de mutantes ali, ele mostra uma lista de mutantes que teria o poder de curativos. O problema é que ele faz isso, você pediu uma lista de mutantes curativos e tu vê. E tu vê que praticamente todos eles estão inacessíveis, no sentido que ou mortos, ou em outro país, ou alguma coisa assim, ou desaparecido. O único que está em localização conhecida em Coronado. Coronado, não está nem falando onde. É um chamado tritão, que você já ouviu falar, né?
-Bruno: Eu sei quem é o Tritão, eu vou falar dele. Interessante. Aí eu digo assim, eu tiro a mão na tela e digo assim, bem, eu consigo reproduzir a capacidade médica do melhor dos médicos. Mas pelo que eu estou entendendo, o que a TEF precisa é de coisas sobrenaturais,
+Bruno: Eu sei quem é o Tritão, eu vou falar dele. Interessante. Aí eu digo assim, eu tiro a mão na tela e digo assim, bem, eu consigo reproduzir a capacidade médica do melhor dos médicos. Mas pelo que eu estou entendendo, o que a Teth precisa é de coisas sobrenaturais,
 Roque: Algo sobrenatural, sobre humanos.
 Bruno: isso, algo sobre humano.
 Roque: E não tem nenhum médico sobre humano, né?
-Bruno: Aí eu falo que eu também consigo fazer algumas coisas sobre humanas. Eu e o Arkano, por exemplo, já salvamos um cara à beira da morte Construindo e operando uma máquina extremamente futurística feita para tratar exatamente o problema dele. Talvez eu possa fazer isso com a TEF também.
+Bruno: Aí eu falo que eu também consigo fazer algumas coisas sobre humanas. Eu e o Arkano, por exemplo, já salvamos um cara à beira da morte Construindo e operando uma máquina extremamente futurística feita para tratar exatamente o problema dele. Talvez eu possa fazer isso com a Teth também.
 Roque: Então vamos fazer isso agora. o cara tipo o julia pra ele não tem você não tem outra coisa mais importante fazer ele cagou porque a vi que disse que é praticar né que até está sim sim
 Bruno: Aí eu vou dizer assim, certo, eu preciso tentar. E aí eu quero ir para aquela sala de testes, onde a gente treina os poderes mutantes e tal. Isso. Eu quero tentar fazer uma coisa nova, eu quero tentar fazer algo novo com meus testes. Porém, dentro daquelas condições que você sempre diz que são mais favoráveis para isso e tudo mais, que não é de sopetão, que não sabe, tudo bem.
 Roque: sim isso que você está fazendo tem muito a ver com o jogo do cogilio do ranz por que pareça você é uma pessoa no jogo deles vai jogar na cena deles aí dá pra frente mas eu não tenho como fazer a cena dele se fazer do edgy do cairo então agora que chegou vamos parar por aqui é mas por hora tu vai jogar com e com cojeiro. Vamos lá, Kyle Edge. É, Kyle, e aí cara, tudo bem? Instala a nova versão do fiche aí.
@@ -104,7 +102,7 @@ Roque: Cara, agora tem Iacar. Eu tenho uma pipeline aqui de produção de fiche 
 Bruno: Não é possível.
 Caio: você não gosta de IA, entendeu? Antes de trazer o bem, traria o mal. Beleza, versão atual termina com 32. Então tá ótimo, tá atualizado, vambora. Eu construí uma estrada de inércia graças à
 Roque: Isso. Vamos embora. É, o que tu lembra do teu último jogo, cara? A falta de linearidade da sua memória me lembra
-Caio: intervenção do Ed, que veio me trazer uma outra quest enquanto eu estou tentando finalizar a minha. E aí eu acabei trazendo ele para o Dom Jhin para eu tentar ter mais sucesso de finalizar a minha logo e então ir para a quest que ele me trouxe porque alguém que perdeu os braços está morrendo e eu preciso salvar duas pessoas ao mesmo tempo que primeiro a Joane da vida merda que ela tá levando e depois essa pessoa que perdeu os braços.
+Caio: intervenção do Ed, que veio me trazer uma outra quest enquanto eu estou tentando finalizar a minha. E aí eu acabei trazendo ele para o Dong-Jing para eu tentar ter mais sucesso de finalizar a minha logo e então ir para a quest que ele me trouxe porque alguém que perdeu os braços está morrendo e eu preciso salvar duas pessoas ao mesmo tempo que primeiro a Joane da vida merda que ela tá levando e depois essa pessoa que perdeu os braços.
 Roque: é muita minha. Tudo bem, tu Ed, quer acrescentar uma coisa ou tu nem ouviu? Certo. Eu lembro
 Caio: Ah não, você falou, você falou o que aconteceu. Eu só não botei nada em ordem. Eu só te falei o que aconteceu.
 Edilson: Eu não ouvi, eu acho que tá tudo certo, mas foi bem isso mesmo, o Elias me deu a missão de procurar por ele. Eu encontrei ele, mas não necessariamente ele e ele, né? Eu encontrei ele no sentido de encontrar o rastro dele, a partir do rastro dele eu descobri que ele estava em problemas e aí eu fui ajudar ele. E, de certa forma, eu me igualei com ele aí no tempo e ele conseguiu me puxar para dentro do domínio dele, e aí a gente passou por alguns estudos ali tentando entender a melhor forma de fazer o poder dele funcionar, e eu fiquei enquanto ele experimentava lá, eu tive uma conversa com a Joane sobre o que é que eles estão me fazendo.
@@ -255,7 +253,7 @@ Roque: Ok, essa é a sua iniciativa, porra.
 Edilson: Então, sair da intriga. Exato, uma iniciativa é sair da intriga, outra iniciativa é...
 Roque: O problema do sistema é que ele previu até isso, cara.
 Caio: Você quer que eu rola o quê?
-Roque: Apresente-se, é isso que eu quero. Aí agora você rola a iniciativa de fugir da entrega. Foi uma intriga curta, vou fazer só três turnos. Eita, o código não foi não. Você botou a versão nova, né? Você se apresentou lá em cima, não só apresentou só aqui em baixo. Apresentou de novo aí, cara, por favor. Foi não pra mim? Deixa... Ah, tu apresentou lá em cima assim. Eu que não tinha... Colar... Caralho... Colar... Ah, foi, o último foi. Uhum, grizi, tá. Ela tá teimando, em posição, apoia a etiqueta, tá, ela tá falando contigo de maneira informal, uhum, tá, vou tentar ponderar com ela. Não ponderar, não, ela não tá ponderando, ela tá falando, ela tá teimando que não vai mudar nada pro ataque. Você só saiu do intrigue, então foda-se a iniciativa dela. Eu vou fazer aqui o provocar ela eu vou cá e tá fraco de novo mais um tá fraco ela não te convence você sai é se você reduzir o turno dela não muda nada então o resultado da iniciativa também nem foi preciso embora você ter reduzido um turno dela é você ela falou falou ela provocou e você saiu andando Então andou pra onde, já que foi você que escolheu pra onde ir, não ela.
+Roque: Apresente-se, é isso que eu quero. Aí agora você rola a iniciativa de fugir da entrega. Foi uma intriga curta, vou fazer só três turnos. Eita, o código não foi não. Você botou a versão nova, né? Você se apresentou lá em cima, não só apresentou só aqui em baixo. Apresentou de novo aí, cara, por favor. Foi não pra mim? Deixa... Ah, tu apresentou lá em cima assim. Eu que não tinha... Colar... Caralho... Colar... Ah, foi, o último foi. Uhum, Greeze, tá. Ela tá teimando, em posição, apoia a etiqueta, tá, ela tá falando contigo de maneira informal, uhum, tá, vou tentar ponderar com ela. Não ponderar, não, ela não tá ponderando, ela tá falando, ela tá teimando que não vai mudar nada pro ataque. Você só saiu do intrigue, então foda-se a iniciativa dela. Eu vou fazer aqui o provocar ela eu vou cá e tá fraco de novo mais um tá fraco ela não te convence você sai é se você reduzir o turno dela não muda nada então o resultado da iniciativa também nem foi preciso embora você ter reduzido um turno dela é você ela falou falou ela provocou e você saiu andando Então andou pra onde, já que foi você que escolheu pra onde ir, não ela.
 Caio: Ela falou, lá embaixo. Eu vou procurar uma porta pra gente ir lá embaixo. A gente faz sentido que seja uma porta. Você falou que é um galpão? Não deve ter muitas outras portas.
 Roque: Não. Você vai pra trás pra outra sala, tu vê corredores ali que levam pra outros lugares. Atrás ali do... que ficaria ali a parte da... que ficaria ali a parte do clero, né, onde eles trocam o copo, onde eles colocam... onde tem os cálices, onde tem os materiais de guardado, acaba tendo várias gavetas e armários e coisas que talvez dê para fusticar, mas é corredores, é um lugar de passagem que tem esses armários, assim como uma escola que tem armários no corredor, sabe, você pode só seguir em frente para outras portas, mas escada descendo, não, você não encontra, você vai esperar por eles e vai junto com eles, né?
 Caio: Eu vou esperar. Então terminamos por aqui? Ok. Cara, eu dou uma olhada ali e eu queria,
@@ -319,7 +317,7 @@ Caio: Eu lhe garanto o tempo necessário. Eu peço para ela esperar, eu falo, n�
 Edilson: Aí eu vou tentar fazer ali uma projeção astral para além da porta.
 Roque: com todo o tempo e espera ali, né?
 Edilson: Eu me sento ali na posição de lotos, respiro fundo várias vezes.
-Roque: Como você se para, senta e fala que vai tentar, ela não tá com essa paciência e ela fala contigo o Grease, você vai pedir a ela pra esperar porque ela fala assim, vamos atravessar logo só quero tirar umas fotos a gente vai embora cara você vê que ela ela tá
+Roque: Como você se para, senta e fala que vai tentar, ela não tá com essa paciência e ela fala contigo o Greeze, você vai pedir a ela pra esperar porque ela fala assim, vamos atravessar logo só quero tirar umas fotos a gente vai embora cara você vê que ela ela tá
 Caio: Se no final, se essa porta tiver qualquer armadilha, não vai ter adiantado de nada a gente ter feito tudo o que fez. A arcana é bom no que faz, deixa ele verificar. E ele está no cenário perfeito de ter tempo para fazer com calma. Eu explico para ela, ele precisa comprar qualidade moça, pelo amor de Deus.
 Roque: ela tá impaciente mas ela vai aceitar a tua intriga ali e você e ela vai é esperar porque ela vê que já conhece só esse lugar diferente do ela falou que ela conhece ela só nunca passou por essa porta e e aí ela vai fazer ela vai
 Caio: O que é mais um motivo para ela pensar que pode ser perigoso mesmo. Deixa o menino trabalhar, a menina Arcana é menino bom, ele é brasileiro.
@@ -388,7 +386,7 @@ Caio: uma das portinhas interessantes dele.
 Edilson: Joguei desafiador também. Deu 3 graus. Fui.
 Roque: teste porque é só desafiador cara você cara com grau se foder muito porque com
 Caio: É, foi porra, foi bizarro mesmo. Se eu precisasse entrar aí, cara, com o tempo parado, eu teria
-Roque: grau você ouviria o som de metal como grilhões na verdade tenho certeza que você ouve o som de grilhões. Você está no escuro, três graus, você não vê nada, você ouve, tá? É três graus de sucesso de audição. E você ouviu grilhões. E isso seria desesperador, no sentido de caralho, pronto, eu sou fantasma, eu sou preto, eu estou no grilhões e não consigo sair daqui. Só que você tem certeza que esse som de grilhões, você esbarrou neles. Você não está preso por eles. E você está um lugar abaixo porque você ouve por causa do silêncio absoluto debaixo, além do som de parece talvez ratos, você tem certeza que são animais que não estão na mesma sala que você, mas que estão fazendo um som ali como ratos atrás da parede e você ouve claramente a voz da Joane e do Grease lá em cima que você com três graus, você sabe que é eles, vocês sabem que eles estão falando sobre o que ela está fazendo, sobre trabalho, sobre foto, mas também eu ouvi bem a conversa, porque mesmo com três graus, você não consegue ouvir claramente todas as palavras, mas eu ouvi ela falando, não, o xerife, fotos, e ele fala assim, ah, a gente está amanhã, e algumas palavras você decifra, mas a conversa contínua você não entende ele e você você sabe que eles estão em cima de você você tá embaixo deles teste automático
+Roque: grau você ouviria o som de metal como grilhões na verdade tenho certeza que você ouve o som de grilhões. Você está no escuro, três graus, você não vê nada, você ouve, tá? É três graus de sucesso de audição. E você ouviu grilhões. E isso seria desesperador, no sentido de caralho, pronto, eu sou fantasma, eu sou preto, eu estou no grilhões e não consigo sair daqui. Só que você tem certeza que esse som de grilhões, você esbarrou neles. Você não está preso por eles. E você está um lugar abaixo porque você ouve por causa do silêncio absoluto debaixo, além do som de parece talvez ratos, você tem certeza que são animais que não estão na mesma sala que você, mas que estão fazendo um som ali como ratos atrás da parede e você ouve claramente a voz da Joane e do Greeze lá em cima que você com três graus, você sabe que é eles, vocês sabem que eles estão falando sobre o que ela está fazendo, sobre trabalho, sobre foto, mas também eu ouvi bem a conversa, porque mesmo com três graus, você não consegue ouvir claramente todas as palavras, mas eu ouvi ela falando, não, o xerife, fotos, e ele fala assim, ah, a gente está amanhã, e algumas palavras você decifra, mas a conversa contínua você não entende ele e você você sabe que eles estão em cima de você você tá embaixo deles teste automático
 Edilson: Cara, então com isso aí, eu vou usar ali minha inversão de gravidade ali. E começar a subir ali pela parede pra subir pra onde eles estão.
 Roque: olha aí não vai falhar no automático eu sei
 Edilson: Qual é o teste? É vontade de dedicação também né? Não, é astúcia com lógica.
@@ -628,7 +626,7 @@ Roque: Você gritou, aham, apresenta, aham, ah foi mal, foi mal, foi mal, que se
 Bruno: rolou intriga, né Renzen? Ah, mas o Alan que gosta de tirar roupa, talvez ele aceitasse.
 Kojiro: Pra mim, teve o negócio lá da treta do Alex resolvendo as coisas, não, pra ele não. Teve o negócio de resolver lá a treta do Alex com a banda dele,
 Roque: Aluno de voz?
-Kojiro: ele ficou conversando, eu fiquei pintando o Pink Floyd na parede, pela zobeira. Eu lembro de ter usado o meu poder em algum momento, pra dar uma ajudada, mas eu não lembro o que. Depois teve esse showzinho aí do Alex, que eu só cheguei puto, tentei fazer uma, tentei ali fazer uma parada, o Bruno aqui me quebrou. Depois a gente foi conversar sobre a Teph lá, que ele pediu pra trocar uma ideia, porque os malucos queriam, porque queriam levar o Bruno lá na TESC para visitar ela. E aí eu fiz o TESC lá mais difícil, tentando fazer o ciano nele, falhei e aí a gente foi para a Mímica lá que a Lin Mei ia fazer o nivelamento de poder e a gente poderia ajudar.
+Kojiro: ele ficou conversando, eu fiquei pintando o Pink Floyd na parede, pela zobeira. Eu lembro de ter usado o meu poder em algum momento, pra dar uma ajudada, mas eu não lembro o que. Depois teve esse showzinho aí do Alex, que eu só cheguei puto, tentei fazer uma, tentei ali fazer uma parada, o Bruno aqui me quebrou. Depois a gente foi conversar sobre a Teth lá, que ele pediu pra trocar uma ideia, porque os malucos queriam, porque queriam levar o Bruno lá na TESC para visitar ela. E aí eu fiz o TESC lá mais difícil, tentando fazer o ciano nele, falhei e aí a gente foi para a Mímica lá que a Lin Mei ia fazer o nivelamento de poder e a gente poderia ajudar.
 Roque: É, você se ofereça pra ajudar com a liberdade de poder, eu limpei. E aí quando vocês chegaram aí vocês encontraram duas mímicas, você ficou até meio decepcionado ali, aí pô, então o poder dela é esse, teve mais uma coisa depois disso?
 Kojiro: Isso, ok, aí você vai dar um plot twist. Não, ela estava uma copiando a outra ali e tal, eu só lembro disso. Eu não sei se o Renzo lembra de alguma coisa.
 Roque: Sim, eu lembro que tu tinha perguntado sobre o poder dela pra mímica, ela falou que não era exatamente a mesma coisa. E aí vocês se juntaram ali. E a Mímica, para continuar a cena, ela falou com vocês assim, bem, temos que levá-la para cima para concluir todos os testes seguindo o protocolo. Mas antes disso, eu quis sair um pouco do protocolo para ganhar a confiança dela. E nem é bom que a gente continue falando em inglês aqui por tanto tempo. Eu não posso fazer ela sentir excluída, então vou voltar a falar aqui em chinês com ela, tudo bem? Eu vou... Observem um pouco e tentem entender.
@@ -661,7 +659,7 @@ Kojiro: mais um piste e menos de decenta, tá? O poder dela é ser uma macinha d
 Roque: Isso, e aí depois que ela mexe ali no corpo dela e altera ele a aparência, ela pede alguma coisa e tu vê que ela fala alguma coisa assim e tu vê que a tu sabe que ela tá pedindo porque a mímica consente. E aí ela volta a ficar alta, ela vai esticando ali, ela faz como um alongamento para cima sabe, esticando os dois braços assim ficando na ponta do pé e tu vê que ela volta a ficar mais Aí tu vê que depois ela sorri, a mímica sorri pra ela, depois ela olha pra você, eu acho que ela prefere assim.
 Renzen: Ah não, ele tem que se operar. Não quero operar, pô.
 Roque: Aí ela diz assim, bem, aí tu vê que ela, aí tu vê que a você, eu vou perguntar se
-Kojiro: ele me falou pergunta pro Grease, eu soube em um fórum que as pessoas fazem alguma coisa no joelho de martelar, dá uma esticada ali que aumenta pelo menos 2 centímetros. Com Grease você nem vai sentir. Já? Mas o que é isso? Já? Tenho certeza?
+Kojiro: ele me falou pergunta pro Greeze, eu soube em um fórum que as pessoas fazem alguma coisa no joelho de martelar, dá uma esticada ali que aumenta pelo menos 2 centímetros. Com Greeze você nem vai sentir. Já? Mas o que é isso? Já? Tenho certeza?
 Roque: ela quer mostrar pra vocês, e aí ela, mas já sabemos a resposta, né, Mariana? Aí tu vê que ela fala ali, pergunta pra, é, porque tu mexeu ali nela, não mexeu nas emoções dela. deu quatro graus de sucesso, deu quatro neis ali, né, de coragem pra ela. E aí tu vê que a Mímica fala ali, fala alguma coisa em chinês pra ela, mas você entende ali que é tipo, mostra pra ela, sabe? E ela, cara, na hora que você fala isso, tu vê que ela ainda de pé, que ela acabou de aumentar de tamanho, ela levanta uma perna e coloca essa perna nas costas. e segura ali do lado da orelha e tu vê que ela faz isso sem nem... Quando eu falo que ela levanta a perna e coloca do lado da orelha, a outra perna continua no chão e ela continua em pé. E aí ela abaixa essa perna que ela está em pé, como se estivesse cruzando, com a outra perna na orelha, passando pelas costas, assim, por trás. E ela coloca ali, cruza a perna, levanta e coloca a outra do outro lado da orelha. e enrola de maneira que os dois pés dela ficam um lado de cada rosto, um em cada bochecha, e está com as pernas completamente contorcidas. Ela logo depois vira um braço, vira o outro, de uma maneira que vocês acham que é impossível, e ela se contorce completamente ali com facilidade, com uma facilidade como quem não tem ossos. E aí a mímica fala assim, ela disse que era de um circo no interior da China, antes de vendê-la para os garros. E aí ela desfaz aquela coisa toda que ela fez no corpo, aquela dobradura toda que ela fez, impossível com a perna e os braços, se levanta de novo e fala alguma coisa. E aí ela fala alguma coisa tranquila, sabe? E aí tu vê que ela mímica, olha e traduz, finalmente ela traduz alguma coisa. E diz assim, ela agradeceu por vocês não ficarem com nojo ou saírem correndo, é porque é o que geralmente fazem quando ela faz isso, sabe?
 Kojiro: Por que eu ficaria com nojo? Eu tomo a frente ali, cara, eu pego a mão dela ali,
 Renzen: Que parceria correndo?
@@ -826,7 +824,7 @@ Bruno: pera aí é com sintonia estável assimulação estável tá sem qualidad
 Roque: cara, só uma coleção tem, tu vai fazer dificuldade? Então, você vai se recordar das
 Bruno: é um requisito da qualidade, de limitar a gravação do alvo. Se a dele é a mesma que a minha, não aumenta em nada. Cara, não vai adiantar fazer o que eu quero. O talentoso dele só vai me dar mais dois. Eu quero fazer um pouco... Tu entendeu o que eu quero treinar, né? Qual é o teste que vai me cobrar para isso?
 Roque: coisa, você tá discutindo com eles e falando, eu ia estender essa cena com uma cena mais longa, na qual você conversou com eles, falou com eles e acabou ali pegando o talentoso outra coisa, se você for copiar, né? E ele foi, e ele falou, ah, mas aí não tem nada a ver com o passado,
-Bruno: Não, mas a cena... Eu tenho uma contribuição bem boa para a cena, só para tu entender. O poder que eu quero me lembrar e que não ficou suturado geneticamente em mim é justamente o poder do Grease, o poder de parar o tempo. E eu lembro do sabor emocional desse poder.
+Bruno: Não, mas a cena... Eu tenho uma contribuição bem boa para a cena, só para tu entender. O poder que eu quero me lembrar e que não ficou suturado geneticamente em mim é justamente o poder do Greeze, o poder de parar o tempo. E eu lembro do sabor emocional desse poder.
 Roque: porra, tem a ver com o agora, foi uns dias atrás. Eu entendi, mas aí vem o que eu falei, né? O problema
 Bruno: Sim, sim, mas tudo bem. Mas o que eu quero é justamente puxar da memória aquele sabor emocional, que eu me lembro do poder dele, quero de não tocar em nada, não querer tocar em nada, aquela germofobia, que nesse momento, através da minha frustração, Ah, meu Deus, como eu queria que o tempo parasse, que ficasse tudo sozinho, entendeu?
 Roque: da situação que você tá, essa situação era muito propícia pra você lembrar coisas antigas e conversar e falar com eles do passado, para lembrar disso aí que eles não tem nada a ver e você puxar e tudo mais, seria ruim porque você teria que fazer um teste com mais 21 e um teste heroico.
@@ -902,7 +900,7 @@ Roque: a gente está fazendo teste com o cabelo, talvez o tempo que o cabelo ten
 Renzen: Sim.
 Roque: do braço dela. Sim, eu coletei algumas amostras do sangue, da unha, do cabelo dela e da saliva
 Kojiro: É porque deve ter mais moléculas e coisa científica por isso eu falei só com esses dados a a probabilidade do Breezy poder fazer uma matemática e dizer a resposta ou até mesmo mudante é mais fácil. A gente não precisa aprofundar, então tá feito
-Roque: pra eles fazerem teste no laboratório também sobre isso. E o Grease saiu, você não colocaria ele até pra fazer essa parte, mas ele acabou de sair. Sim. Não, cara, na verdade pelo
+Roque: pra eles fazerem teste no laboratório também sobre isso. E o Greeze saiu, você não colocaria ele até pra fazer essa parte, mas ele acabou de sair. Sim. Não, cara, na verdade pelo
 Kojiro: você não tem que se propagar ela é uma delta né? Beta assim como todos os mós
 Roque: negócio ali, o que vocês mediram e tudo mais, é beta. Não, a Sofia gostou da alfa, até
 Renzen: Ela não desliga.
@@ -1000,7 +998,7 @@ Renzen: saber o que vai acontecer uma forma de dormir mais fácil eu não tô vi
 Kojiro: vou controlar ainda e eu falo assim é eu acho melhor você não fazer mais se eu
 Roque: ela vai fazer e não impede. Tu abre o portal para a Trix, né? Teste aí. Ela é familiar
 Kojiro: enquadrinho, pode quebrar linha de tempo. Pode ter um monte de coisas, se isso for verdade. Grizzled é o mais esperto do grupo da família. Eu não sei, Sofia...
-Renzen: Eu tô indo pro plano do Grease, eu tô indo pro plano dos sonhos.
+Renzen: Eu tô indo pro plano do Greeze, eu tô indo pro plano dos sonhos.
 Kojiro: É! Se você não fizer aqui, vai fazer no seu quarto. Vai fazer a diferença? Então tá bom.
 Renzen: Não.
 Kojiro: Pode fazer no seu quarto porque eu já sei. Eu preciso de um tempo sozinho.
@@ -1060,53 +1058,3 @@ Roque: mais a frente e aparecer na frente dela. Não, peraí, porra, é o minuto
 Kojiro: Tchau.
 Renzen: Eu não tô abrindo pro Guiice porque ele não tá aqui, pô.
 Roque: se o gris vai tá ou não vai tá vamos encerrar aqui
-(() => {
-const sessions = [...document.querySelectorAll('.session')];
-const search = document.querySelector('#search');
-const selectedButton = document.querySelector('#copy-selected');
-const all = document.querySelector('#select-visible');
-const feedback = document.querySelector('#feedback');
-let timer;
-const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase();
-const searchable = new Map(sessions.map(session => [session, normalize(session.querySelector('h2').textContent + '\n' + session.querySelector('pre').textContent)]));
-function status(text) { feedback.textContent = text; feedback.hidden = false; clearTimeout(timer); timer = setTimeout(() => feedback.hidden = true, 4000); }
-async function copy(text) {
-try {
-try { await navigator.clipboard.writeText(text); }
-catch {
-const area = document.createElement('textarea'); area.value = text; area.style.position = 'fixed'; area.style.opacity = '0'; document.body.append(area); area.select();
-const ok = document.execCommand('copy'); area.remove(); if (!ok) throw Error('A cópia foi bloqueada pelo navegador.');
-}
-status('Texto copiado.');
-} catch(error) { status(error.message); }
-}
-const text = session => session.querySelector('h2').textContent + '\n\n' + session.querySelector('pre').textContent;
-function update() {
-const selected = sessions.filter(s => s.querySelector('.selection').checked);
-const visible = sessions.filter(s => !s.hidden);
-selectedButton.disabled = !selected.length;
-document.querySelector('#selected-count').textContent = selected.length ? '(' + selected.length + ')' : '';
-all.checked = !!visible.length && visible.every(s => s.querySelector('.selection').checked);
-all.indeterminate = visible.some(s => s.querySelector('.selection').checked) && !all.checked;
-}
-search.addEventListener('input', () => {
-const query = normalize(search.value);
-sessions.forEach(session => {
-session.hidden = !searchable.get(session).includes(query);
-document.querySelector('[data-session="' + session.id + '"]').hidden = session.hidden;
-});
-document.querySelector('#count').textContent = sessions.filter(s => !s.hidden).length + ' / ' + sessions.length + ' sessões'; update();
-});
-document.querySelectorAll('[data-copy]').forEach(button => button.addEventListener('click', () => copy(text(document.getElementById(button.dataset.copy)))));
-document.querySelectorAll('.selection').forEach(box => box.addEventListener('change', update));
-all.addEventListener('change', () => { sessions.filter(s => !s.hidden).forEach(s => s.querySelector('.selection').checked = all.checked); update(); });
-selectedButton.addEventListener('click', () => copy(sessions.filter(s => s.querySelector('.selection').checked).map(text).join('\n\n' + '─'.repeat(40) + '\n\n')));
-if ('IntersectionObserver' in window) {
-const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) {document.querySelectorAll('nav a').forEach(a => a.classList.toggle('active', a.dataset.session === entry.target.id));} }), {rootMargin:'-80px 0px -65% 0px'});
-sessions.forEach(session => observer.observe(session));
-}
-})();
-document.getElementById('campaign')?.addEventListener('change',event=>{
-const url=new URL(event.target.value,location.href);
-if(['https:','http:'].includes(url.protocol)) location.assign(url.href);
-});

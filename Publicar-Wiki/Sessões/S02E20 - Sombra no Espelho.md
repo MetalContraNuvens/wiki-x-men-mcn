@@ -1,4 +1,3 @@
----
 title: "S02E20 — Sombra no Espelho"
 description: "Registro completo da sessão S02E20 da campanha X-Men."
 aliases: ["S02E20"]
@@ -189,7 +188,7 @@ Roque: desculpa, eu falei seu X, né, Elias Alec, o Elias News Ward confirmou a 
 Bruno: Aça Tungstenio. Nossa tá extremo. Ela não é uma mensagem que demanda resposta então você vai internalizar.
 Roque: na praça tungstênio será a grande cartada da Galo Corp isso é novo, tá? na X-Media é aquele jornal lá seria uma revista na X-Stream da X-Stream a cobertura vai ser gigante eu já garanti um assento no camarote VIP ao lado do prefeito só faz um favor, enquadra a banda e garante que ninguém vai dar vexame este é o show mais importante da carreira de vocês e aí ela também só deu um aviso
 Bruno: É tipo assim OK. Essa é a resposta.
-Roque: e aí cara, tu vê que a outra mensagem ali da TEF e ela escreveu assim só pode ser sacanagem que a gente trocou o nosso show em Tóquio pra ficar tocando em evento de praça pra prefeitura é a mesma estagnação medíocre de sempre e agora a Vicky tá querendo que a gente lamba a bola de político me inclua fora dessa essa é a da Tef não tem mais mensagem não tu quer mandar pra todos
+Roque: e aí cara, tu vê que a outra mensagem ali da Teth e ela escreveu assim só pode ser sacanagem que a gente trocou o nosso show em Tóquio pra ficar tocando em evento de praça pra prefeitura é a mesma estagnação medíocre de sempre e agora a Vicky tá querendo que a gente lamba a bola de político me inclua fora dessa essa é a da Tef não tem mais mensagem não tu quer mandar pra todos
 Bruno: Tá eu o convite que pode ser por tecnapatia de novo eu vou mandar a mesma mensagem ali para todo mundo, para o Otto, para a Teph, para o Julian, para a gente reunir na minha casa, fazer uma janta lá e tal, fazer uma social, conversar, reunir a banda, sabe, para o feedback
 Roque: beleza cara
 Bruno: ali.

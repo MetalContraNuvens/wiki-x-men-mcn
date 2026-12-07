@@ -1,4 +1,3 @@
----
 title: "S02E19 — Salto de Fé"
 description: "Registro completo da sessão S02E19 da campanha X-Men."
 aliases: ["S02E19"]
@@ -350,11 +349,11 @@ Roque: é Costa Leste é Neua é da onde você cresceu lá com a Marianne é ond
 Caio: imagina, imagina
 Roque: essa cidade vai mudar de nome por hora por hora, enquanto esse lugar
 Caio: aham, ah sim
-Roque: ainda se chama Coronado ela fala desde que eu cheguei aqui em Coronado eu havia conseguido entrar na na X-College tu sabe lá que o X-Corp também tem o colégio dele em jornalismo, junto com a Maggie. Você, eu acho que não chegou a conhecê-la, mas eu não cheguei a completar nenhum primeiro semestre. Eles me obrigaram a abandonar a faculdade e meus pais me colocaram naquele internato. Eu não queria criar um conflito com eles. Você sabe como é que é, como nossos lares eram conservadores. O mesmo motivo que a Marianne saiu, você também saiu
+Roque: ainda se chama Coronado ela fala desde que eu cheguei aqui em Coronado eu havia conseguido entrar na na X-College tu sabe lá que o X-Corp também tem o colégio dele em jornalismo, junto com a Mag. Você, eu acho que não chegou a conhecê-la, mas eu não cheguei a completar nenhum primeiro semestre. Eles me obrigaram a abandonar a faculdade e meus pais me colocaram naquele internato. Eu não queria criar um conflito com eles. Você sabe como é que é, como nossos lares eram conservadores. O mesmo motivo que a Marianne saiu, você também saiu
 Caio: aham
 Roque: a família dela era diferente você lembra como é que
 Caio: parece que o seu dom de migrar
-Roque: mas eu fiz um acordo não mas eu e Maggie nos nos comprometemos que ela continuaria na faculdade e que nós teríamos esse blog juntos e que assim que ela se formasse e pudesse ela bancaria a minha faculdade já que eu já perdi a minha bolsa aí ela diz assim além de tudo eu estou aproveitando que eu estou lá para fazer o trabalho de campo como eu disse eu tenho anotado todas as transgressões que eu vejo e levado para o nosso blog eu tive de certa forma eu não menti pra você eu estou segura lá, protegida como uma freira no convento, eles me tratam ali como se eu fosse uma preciosidade sei lá, ela fala e não e não chegam perto de mim e eu estou lá dentro ouvindo tudo as freiras falam bastante, sabe, do que acontece lá então eu consigo informações de dentro onde nem a polícia de coronado chega e por isso
+Roque: mas eu fiz um acordo não mas eu e Mag nos nos comprometemos que ela continuaria na faculdade e que nós teríamos esse blog juntos e que assim que ela se formasse e pudesse ela bancaria a minha faculdade já que eu já perdi a minha bolsa aí ela diz assim além de tudo eu estou aproveitando que eu estou lá para fazer o trabalho de campo como eu disse eu tenho anotado todas as transgressões que eu vejo e levado para o nosso blog eu tive de certa forma eu não menti pra você eu estou segura lá, protegida como uma freira no convento, eles me tratam ali como se eu fosse uma preciosidade sei lá, ela fala e não e não chegam perto de mim e eu estou lá dentro ouvindo tudo as freiras falam bastante, sabe, do que acontece lá então eu consigo informações de dentro onde nem a polícia de coronado chega e por isso
 Caio: migrar os meus sentimentos continua Muito válido Durante alguns momentos
 Roque: como eu disse
 Caio: Eu fiquei aliviado E agora, rapidamente, eu estou mais preocupado do que eu tava antes É quase um poder
