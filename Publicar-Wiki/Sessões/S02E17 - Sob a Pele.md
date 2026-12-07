@@ -1185,7 +1185,7 @@ Roque: soluçando, que foi, mas eu entendi que tu deixa claro que foi você que 
 Renzen: Eu sei que era tinta. Sim.
 Roque: tu tenta tirar, fez isso com ele.
 Renzen: O portal já fechou.
-Roque: E Caio, então, quando você chega ali, Caio, o senhor X, ele já, tá, primeiro, Caio, você levou alguma equipe ali, porque, assim, tu não tem essa instrução, tá? Não tem um protocolo, você não está na traumatinha, tá? Então,
+Roque: E Caio, então, quando você chega ali, Caio, o senhor X, ele já, tá, primeiro, Caio, você levou alguma equipe ali, porque, assim, tu não tem essa instrução, tá? Não tem um protocolo, você não está na Trauma Team, tá? Então,
 Caio: a exploração já pensei que é da merda assim teria chamado gente sim eu vou lendo ali com a cara
 Roque: tu levou ali contigo algum enfermeiro, algum médico ali, tá, alguma coisa ali, e como você chegou ali, o senhor X já sabia que você ia chegar. Antes do negócio abrir, antes do elevador chegar, ele fala com a Sofia pra ela fechar o portal, que tá vindo,
 Renzen: Ele só dura 6 turnos.

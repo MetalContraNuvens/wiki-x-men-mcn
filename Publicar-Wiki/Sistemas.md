@@ -4,7 +4,7 @@ description: Índice de regras e marcadores de feitos autorizados para divulgaç
 aliases: []
 ---
 
-# Sistemas e Legados
+# Sistemas
 
 Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas individuais de qualidades por personagem e poderes mutantes permanecem fora da área pública.
 

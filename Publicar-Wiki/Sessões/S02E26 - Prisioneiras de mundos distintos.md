@@ -1,20 +1,22 @@
 ---
-title: "S02E26 — A Busca pelo Quarto Oculto"
-description: "Registro completo da sessão S02E26 da campanha X-Men."
-aliases: ["S02E26"]
-youtube: "https://www.youtube.com/watch?v=QOIrru61Sb8"
-fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-26"
+title: S02E26 — Prisioneiras de mundos distintos
+description: Registro completo da sessão S02E26 da campanha X-Men.
+aliases:
+  - S02E26
+youtube: https://www.youtube.com/watch?v=QOIrru61Sb8
+fonte: https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-26
+---
 ---
 
 [Assistir à sessão no YouTube](https://www.youtube.com/watch?v=QOIrru61Sb8)
 
-2026-12-02 — S02E26 — A Busca pelo Quarto Oculto
+2026-12-02 — S02E26 — Prisioneiras de mundos distintos
 
 <!-- INICIO_RESUMO_SESSAO -->
 
 Campanha: Mutantes Coronado City
 
-Nome da Sessão: A Busca pelo Quarto Oculto
+Nome da Sessão: A Prisioneira da Abadia
 
 Narrador: Roque
 
@@ -24,17 +26,17 @@ Jogadores: Caio, Kojiro, Bruno, Edilson, Renzen
 
 Ouvintes: Nao informados
 
-Resumo Rápido: Renzen tenta abrir um portal para o quarto de alguém, enfrentando desafios de dificuldade e confusão sobre a localização do quarto. Interage com Roque e Kojiro, que discutem mecânicas de jogo e resultados de testes falhos.
+Resumo Rápido: A sessão abre com Teth em estado crítico na sede do Trauma Team. Julian Vane exige acesso para resgatá-la, mas Alec o convence a esperar enquanto reúne informações. Joane guia os mutantes por um caminho escondido até uma abadia improvisada, onde resgatam Eva, freira mantida prisioneira há mais de um mês, revelada como mutante. No nivelamento, conduzido por Mímica e Marianne, Lin Mei mostra seu corpo elástico e regeneração rápida, e a sessão termina com Sofia abrindo um portal até Trixie.
 
-Resumo Completo: Na sessão, Renzen busca abrir um portal para o quarto de uma pessoa, mas enfrenta obstáculos relacionados a dificuldades de teste e ambiguidade sobre o local. Roque e Kojiro discutem mecânicas como 'cura com diagnóstico' e 'memória', enquanto Renzen confunde-se entre a realidade do quarto e uma versão virtual. A interação inclui falhas em testes, discussões sobre a ausência de equipamentos como computadores nos quartos de NexCorp, e a decisão de continuar a busca após ajustar a dificuldade. A sessão reflete desafios narrativos e mecânicos em um ambiente de roleplay.
+Resumo Completo: Stephanie permanece em estado crítico na sede do Trauma Team, em cirurgia, com alto risco de morte. Julian Vane exige acesso para resgatá-la, e Alec usa tecnopatia para obter os relatórios médicos, enquanto Vic, empresária dele, liga e circulam boatos de que a Arasaka quer apagar os mutantes. Alec convence Julian a esperar enquanto reúne mais informações, e ninguém vai ao Trauma Team. Joane guia os mutantes por um caminho escondido entre as casas até uma abadia improvisada, onde os inquisidores mantêm registros de pagamentos e celas. Arcano cai no escuro, ouve grilhões e chega às celas de calabouço. Na última cela está Eva, uma freira que pensavam ter saída em missão, presa há mais de um mês. Joane não sabia que ela era mutante, e retiram-na dali na hora. No nivelamento, Lin Mei revela sua mutação: corpo elástico, resistente a contusão, regeneração. Criada para ser estrela de circo no interior da China, foi vendida, resistiu, e os captores, cortaram um dedo dela como punição, dedo que cresceu de volta. O nivelamento é conduzido por Lin Mei, a outra mímica, que traduz do mandarim e já foi prisioneira antes, e todos respeitam o protocolo do Sr. X sem ultrapassar os limites éticos dos testes. Em paralelo, Alec treina a assimilação dos talentos da banda de Julião, Otto e Bart. A sessão termina no meio da ação: Sofia abre um portal para um quarto de Trixie.
 
 <!-- FIM_RESUMO_SESSAO -->
 
-Roque: faz as honras em Hanzer. Então, primeiro apareceu o Bruno. Bruno, o que que tu lembra aí do último jogo?
+Roque: faz as honras em Renzen. Então, primeiro apareceu o Bruno. Bruno, o que que tu lembra aí do último jogo?
 Renzen: Jogo 2 do 12, jogando quem aparecer, mestrando o rock. O jogador ainda descobre quando vai aparecendo.
 Bruno: E aí cara, foi um jogo de saída do armário do Alec com os companheiros da The Eagles. Tem uma memória bem positiva dessa cena, acho que foi tudo bem legal, correu tudo muito bem. Teve a participação ali da Mariani junto, pintando e confundindo a cabeça do Julian, irritando ele, o que pra mim já é de grande utilidade. E aí depois a gente saiu pra conhecer a X-Corp e aí rolou um momento, como é que é o nome desse gênero musical, momento musical, né?
 Roque: Uhum. Uhum. Uhum. Olha, ele falou, bora lá e vamos falar, tem um plano mais caro ali,
-Bruno: Essa é uma cena musical do Glee, em que o Alec começa uma cantoria mostrando os dons mutantes dele ali na cafeteria, na lancheria sei lá no refeitório e aí depois a Marianne chega ali tentando impedir mas é cativada pelo charme implacável do Alec e ela não interrompe o momento. Depois disso a gente voltou tão mais sério lá com o lance de que a gente tem que ir ver a Teff lá na Traumatinha e tal. Só que... Ah, tem que baixar plug-in, tá. Só que eu insisti com ele... É, eu preciso me ajudar a lembrar. Eu lembro que eu insisti com ele que a gente não fosse imediatamente antes de saber, sei lá, das regras da traumatência, a gente pode mesmo visitar ela, qual o estado que ela tá, o que tá... Isso, e eu convenci ele a esperar eu conseguir mais informações
+Bruno: Essa é uma cena musical do Glee, em que o Alec começa uma cantoria mostrando os dons mutantes dele ali na cafeteria, sei lá no refeitório e aí depois a Marianne chega ali tentando impedir mas é cativada pelo charme implacável do Alec e ela não interrompe o momento. Depois disso a gente voltou tão mais sério lá com o lance de que a gente tem que ir ver a Teph lá na Trauma Team e tal. Só que... Ah, tem que baixar plug-in, tá. Só que eu insisti com ele... É, eu preciso me ajudar a lembrar. Eu lembro que eu insisti com ele que a gente não fosse imediatamente antes de saber, sei lá, das regras da traumatência, a gente pode mesmo visitar ela, qual o estado que ela tá, o que tá... Isso, e eu convenci ele a esperar eu conseguir mais informações
 Roque: ele deve ter um apartamento lá pra receber visita, a gente vai pra lá e vai ver, Alpa.
 Bruno: sobre isso. Enfim, eu lembro que teve uma discussão, eu lembro que houve uma
 Roque: Não, você aí, e em questão de informação sobre isso, você chegou a falar aqui e tu ia falar com o seu X, né?
@@ -68,7 +70,7 @@ Bruno: vem da alta cúpula da X-Corp. E é por isso que estamos aqui para invest
 Roque: tá você insiste ele passa com... aham entendi mas ela tá achando absurdo isso aí tá sendo loucura isso que você tá falando
 Bruno: saiba disso tá ligado ok eu olho pro julian e digo eu eu talvez eu
 Roque: e ela diz assim é fique aí que eu passarei mais tarde e aí ela desliga o telefone ela diz assim bem eu não tô
-Bruno: possa fazer algo talvez eu possa fazer algo pela tefe usando os meus próprios poderes mutantes mas eu não vou conseguir fazer isso tranquilamente pensando que a qualquer momento julian você vai querer reunir a galera e sair, que nem um maluco pela rua, pra ver a Teff só porque sim.
+Bruno: possa fazer algo talvez eu possa fazer algo pela tefe usando os meus próprios poderes mutantes mas eu não vou conseguir fazer isso tranquilamente pensando que a qualquer momento julian você vai querer reunir a galera e sair, que nem um maluco pela rua, pra ver a Teph só porque sim.
 Roque: Eu estou conversando com um maluco pela rua, ele diz assim, a gente poderia ir de helicóptero e usar a ala VIP deles, aí ele aponta para a tela que você não leu e lá está dizendo
 Bruno: Uhum.
 Roque: que existe uma ala VIP, que é do plano platínio, o plano dela é um plano platínio e por isso
@@ -612,7 +614,7 @@ Edilson: Tem um 3, atletismo. Eu lavo, seu...
 Caio: A gente reveza. Eu tenho três também. Tá de nutrida. Ela tá o mais leve que ela já esteve.
 Edilson: Eu lavo, pô, tem um 3.
 Roque: Você vai ter que revezar, mas dá. Ela até que não é muito pesada, vocês vão levar ela assim. E vocês vão levar ela assim. Demorando e com dificuldade vocês vão levar.
-Bruno: 40 quilos. Ficou mesmo, falou mais de uma vez. Mas não rolou intriga, né Hanzer? Não
+Bruno: 40 quilos. Ficou mesmo, falou mais de uma vez. Mas não rolou intriga, né Renzen? Não
 Roque: Na moto de você, você pode fazer mais uma viagem, então eu não vou implicar com isso. E você vai botá-la ali, vai, faz uma viagem ou outra, foda-se, eu só quero passar logo para os outros, porque já tá tarde.
 Caio: De boa. Olha o nível do trabalho que eu vou ter.
 Roque: Então Kogiro e Hansen. Tá, vamos lá. Para vocês encontraram com o Brun, eu quero concluir ainda aquela cena que vocês estavam
@@ -623,10 +625,10 @@ Renzen: Eu tive um show no refeitório que eu falei, vai tirar roupa. Aí depois
 Roque: Aham, aham, show, tirar a roupa, acaba aí, tira a roupa.
 Renzen: é isso que eu lembro, roubou a intriga, a minha intriga é ruim também pô, eu não ganho de você não, é mais fácil, eu tenho sem voz, ok,
 Roque: Você gritou, aham, apresenta, aham, ah foi mal, foi mal, foi mal, que se apresenta aí?
-Bruno: rolou intriga, né Hanzer? Ah, mas o Alan que gosta de tirar roupa, talvez ele aceitasse.
+Bruno: rolou intriga, né Renzen? Ah, mas o Alan que gosta de tirar roupa, talvez ele aceitasse.
 Kojiro: Pra mim, teve o negócio lá da treta do Alex resolvendo as coisas, não, pra ele não. Teve o negócio de resolver lá a treta do Alex com a banda dele,
 Roque: Aluno de voz?
-Kojiro: ele ficou conversando, eu fiquei pintando o Pink Floyd na parede, pela zobeira. Eu lembro de ter usado o meu poder em algum momento, pra dar uma ajudada, mas eu não lembro o que. Depois teve esse showzinho aí do Alex, que eu só cheguei puto, tentei fazer uma, tentei ali fazer uma parada, o Bruno aqui me quebrou. Depois a gente foi conversar sobre a Teff lá, que ele pediu pra trocar uma ideia, porque os malucos queriam, porque queriam levar o Bruno lá na TESC para visitar ela. E aí eu fiz o TESC lá mais difícil, tentando fazer o ciano nele, falhei e aí a gente foi para a Mímica lá que a Lin Mei ia fazer o nivelamento de poder e a gente poderia ajudar.
+Kojiro: ele ficou conversando, eu fiquei pintando o Pink Floyd na parede, pela zobeira. Eu lembro de ter usado o meu poder em algum momento, pra dar uma ajudada, mas eu não lembro o que. Depois teve esse showzinho aí do Alex, que eu só cheguei puto, tentei fazer uma, tentei ali fazer uma parada, o Bruno aqui me quebrou. Depois a gente foi conversar sobre a Teph lá, que ele pediu pra trocar uma ideia, porque os malucos queriam, porque queriam levar o Bruno lá na TESC para visitar ela. E aí eu fiz o TESC lá mais difícil, tentando fazer o ciano nele, falhei e aí a gente foi para a Mímica lá que a Lin Mei ia fazer o nivelamento de poder e a gente poderia ajudar.
 Roque: É, você se ofereça pra ajudar com a liberdade de poder, eu limpei. E aí quando vocês chegaram aí vocês encontraram duas mímicas, você ficou até meio decepcionado ali, aí pô, então o poder dela é esse, teve mais uma coisa depois disso?
 Kojiro: Isso, ok, aí você vai dar um plot twist. Não, ela estava uma copiando a outra ali e tal, eu só lembro disso. Eu não sei se o Renzo lembra de alguma coisa.
 Roque: Sim, eu lembro que tu tinha perguntado sobre o poder dela pra mímica, ela falou que não era exatamente a mesma coisa. E aí vocês se juntaram ali. E a Mímica, para continuar a cena, ela falou com vocês assim, bem, temos que levá-la para cima para concluir todos os testes seguindo o protocolo. Mas antes disso, eu quis sair um pouco do protocolo para ganhar a confiança dela. E nem é bom que a gente continue falando em inglês aqui por tanto tempo. Eu não posso fazer ela sentir excluída, então vou voltar a falar aqui em chinês com ela, tudo bem? Eu vou... Observem um pouco e tentem entender.
