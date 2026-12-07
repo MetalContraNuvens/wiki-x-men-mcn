@@ -83,3 +83,8 @@ body[data-slug^="sessões/"] article p {
 .copy-session-button:hover {
   background: color-mix(in srgb, var(--secondary) 15%, transparent);
 }
+
+/* Tabela da página /sessões/: ícone do YouTube sozinho, sem a seta de link externo */
+body[data-slug="sessões/index"] table td a.external img[src*="simpleicons.org"] + svg.external-icon {
+  display: none;
+}
