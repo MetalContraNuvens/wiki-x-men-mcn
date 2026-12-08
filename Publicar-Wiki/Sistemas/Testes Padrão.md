@@ -7,28 +7,26 @@ aliases:
 
 # [SISTEMA] 🎲 Testes Padrão
 
-Todo teste do sistema segue o mesmo procedimento. A rolagem básica e o sistema de dificuldade vêm do sistema oficial de Guerra dos Tronos (Livro Básico, Capítulo 2: Regras), adaptados para 1997.
-
-## A rolagem básica
+## A rolagem básica e o sistema de dificuldade.
 
 1. O jogador declara a ação.
 2. O narrador escolhe a habilidade.
 3. O narrador determina a Dificuldade.
 4. O jogador rola **dados de teste** em número igual à graduação da habilidade, mais os **dados de bônus**.
-5. Descarta uma quantidade de dados igual aos dados de bônus (os menores), soma o restante e aplica os modificadores.
-6. Compara o resultado com a Dificuldade: **igualar ou exceder é sucesso**.
-7. O narrador descreve o desenrolar.
-
-**Exemplo:** Lady Renee tem Percepção 3 e 2B em Notar (especialidade de Percepção). Ela rola 5 dados e soma apenas os 3 melhores. Rolando 6, 6, 5, 2 e 1, descarta 1 e 2 e soma 17. Contra Dificuldade Formidável (12), é um sucesso.
+5. Rola-se novamente o valores de Rerolls obtidos em cada dado.
+6. Descarta uma quantidade de dados igual aos dados de bônus (os menores), soma o restante e aplica os modificadores.
+7. Compara o resultado com a Dificuldade: **igualar ou exceder é sucesso**.
+8. O narrador descreve o desenrolar.
 
 ## Dados de teste, de bônus e de penalidade
 
 - **Dado de teste (#D):** dado rolado e somado ao resultado. A graduação da habilidade define quantos dados de teste você rola.
 - **Dado de bônus (+#B):** dado extra rolado (por especialidade ou ajuda). Uma quantidade de dados igual aos dados de bônus é descartada antes da soma — sempre os menores.
-- **Dado de penalidade (–#D):** um dado subtraído dos dados de teste (começando pelo menor) depois de descartar os dados de bônus e antes de somar.
+- **Dado de penalidade (–#D):** um dado subtraído dos dados de teste.
+- **Dado de penalidade (–#B):** um dado subtraído dos dados de teste (começando pelo menor) depois de descartar os dados de bônus e antes de somar.
+- **Rerolls de Um(+#R1):** Role novamente os primeiros '1's da rolagem.
+- **Rerolls de Seis(+#R6):** Role novamente os primeiros '6's da rolagem.
 - **Modificador (+#/–#):** bônus ou penalidade aplicado ao resultado do teste.
-
-**Exemplo com penalidade:** Reinhart tem Pontaria 4 e Arcos 2B, sofrendo –1D por uma lesão. Rola 6 dados e obtém 6, 5, 4, 4, 3 e 1. Descarta 1 e 3 (dados de bônus) e descarta um 4 (dado de penalidade), ficando com resultado 15.
 
 ## A escada de dificuldade
 
@@ -49,12 +47,12 @@ A Dificuldade é medida em incrementos de 3 pontos, de 0 (automática) a 21 ou m
 
 Basta igualar a Dificuldade para ter sucesso. Exceder a Dificuldade por uma margem significativa produz graus de sucesso:
 
-| O resultado excede a Dificuldade por | Graus de Sucesso |
-| :--- | :---: |
-| 0 a 4 | **1 GS**, sucesso Marginal |
-| 5 a 9 | **2 GS**, sucesso Grande |
-| 10 a 14 | **3 GS**, sucesso Incrível |
-| 15 ou mais | **4 GS**, sucesso Impressionante |
+| O resultado excede a Dificuldade por |         Graus de Sucesso         |
+| :----------------------------------- | :------------------------------: |
+| 0 a 4                                |    **1 GS**, sucesso Marginal    |
+| 5 a 9                                |     **2 GS**, sucesso Grande     |
+| 10 a 14                              |    **3 GS**, sucesso Incrível    |
+| 15 ou mais                           | **4 GS**, sucesso Impressionante |
 
 O narrador pode exigir um grau específico para que uma ação seja bem-sucedida, principalmente quando tempo e qualidade importam. Em [[Sistemas/Sistema de Intriga|Intriga]], o GS multiplica o Atributo de Influência e destrava efeitos por grau; em [[Sistemas/Sistema de Combate|Combate]], o GS alimenta o dano.
 
@@ -74,5 +72,3 @@ Quando um personagem não está rolando ativamente, seu resultado passivo é **4
 As defesas passivas do sistema usam fórmulas próprias: a [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] na intriga e a DC no combate.
 
 ---
-
-Fonte: Guerra dos Tronos RPG — Livro Básico, Capítulo 2: Regras (Testes & Dificuldades, Tabela 2-1, Graus de Sucesso, Testes Passivos).
