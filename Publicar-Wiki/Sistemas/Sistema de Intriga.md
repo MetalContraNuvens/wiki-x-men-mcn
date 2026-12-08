@@ -419,13 +419,7 @@ Ocorre quando um personagem estuda uma fonte escrita (livro, artigo, site, revis
 ### 8.1. Efeitos de Idioma
 * **Barreira Linguística:** Se o interlocutor não compreender o idioma utilizado pelo atacante, o atacante sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação e fica impedido de participar de intrigas por Texto ou Fontes Escritas.
 * **Idioma Natal:** A graduação no idioma natal do personagem equivale à sua graduação total na perícia `Idioma - 1`.
-* **Bônus de Erudição:** Demonstrar domínio de idiomas acadêmicos ou rituais concede $+1B$ durante toda a intriga para cada 2 graduações no idioma utilizado nos Diálogos nos seguintes contextos:
-  * **Dracônico:** Em interações com a nobreza de Ardem ($Status \ge 4$) ou em intrigas com Dragões.
-  * **Bereones:** Em cenas de apresentação artística ou teatral.
-  * **Sotsu:** Em negociações entre nativos de Sukutsu.
-  * **Slavia:** Em interações com indivíduos de classe baixa ($Status = 1$).
-  * **Acuc:** Em comunicação com animais comuns ou rituais da Oca.
-  * **Mortis:** Em comunicação com os mortos ou rituais Ravnus.
+* **Bônus de Erudição:** Demonstrar domínio de idiomas acadêmicos ou rituais concede $+1B$ durante toda a intriga para cada 2 graduações no idioma utilizado nos Diálogos.
 
 ---
 
