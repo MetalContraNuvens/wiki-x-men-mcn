@@ -192,7 +192,7 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
   * *4 GS:* Aceita [[Sistemas/Sistema de Intriga#33-frustração|Frustração]] adicional sem relação com Traços de Personalidade.
 
 ### 5.8. Ponderar
-* **Teste:** `Astúcia + Lógica` vs. Dificuldade por Perturbação Ambiental (Desafiador 9 a Heroico 18).
+* **Teste:** `Astúcia + Lógica` vs. Dificuldade por Perturbação Ambiental (Desafiador 9 a Heroico 21).
 * **Função:** Observação analítica prévia; age sempre por último na rodada.
 * **Resultados por GS:**
   * *Falha Crítica:* Perde o primeiro e o último turno da intriga.
