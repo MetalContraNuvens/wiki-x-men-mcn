@@ -34,13 +34,13 @@ O tom percebido durante a fase de Diálogo converte-se no **Tratamento** mecâni
 
 ### 2.1. Tabela de Níveis de Tratamento
 
-| Nível de Tratamento | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|Valor de Postura (VP)]] | Descrição do Tom | Exemplo Cênico |
+| Nível de Tratamento | Valor de Postura (VP) | Descrição do Tom | Exemplo Cênico |
 | :------------------ | :-------------------: | :----------------------------------------------------- | :------------------------------------------------ |
-| **Solenidade** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 7** | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência formal com uma autoridade (diretor, juiz, prefeito). |
-| **Formal** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 5** | Educação refinada, compostura profissional. | Comerciante atendendo cliente de alto status. |
-| **Informal** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 3** | Linguagem despojada, irreverente ou cotidiana. | Conversa entre amigos em um bar. |
-| **Emocional** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 1** | Emoções à flor da pele, descontrole ou tensão verbal. | Discussão acalorada ou briga de bar. |
-| **Animalesco** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 0** | Ausência total de civilidade ou pudor. | Violência verbal, escatologia e intimidação crua. |
+| **Solenidade** | **VP 7** | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência formal com uma autoridade (diretor, juiz, prefeito). |
+| **Formal** | **VP 5** | Educação refinada, compostura profissional. | Comerciante atendendo cliente de alto status. |
+| **Informal** | **VP 3** | Linguagem despojada, irreverente ou cotidiana. | Conversa entre amigos em um bar. |
+| **Emocional** | **VP 1** | Emoções à flor da pele, descontrole ou tensão verbal. | Discussão acalorada ou briga de bar. |
+| **Animalesco** | **VP 0** | Ausência total de civilidade ou pudor. | Violência verbal, escatologia e intimidação crua. |
 
 ### 2.2. Mecânica do Valor de Postura
 
@@ -389,9 +389,9 @@ Utilizada em comunicações à distância por texto (mensagens, e-mail). O remet
 
 | Graduação no Idioma | Tratamento Máximo Oferecido | Manobras por Hora de Escrita | Máx. Manobras por Mensagem | Máx. Manobras por E-mail |
 | :---: | :---: | :---: | :---: | :---: |
-| **Graduação 2** | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 3 (Informal) | 1 Manobra | 1 Manobra | 4 Manobras |
-| **Graduação 3** | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 5 (Formal) | 2 Manobras | 3 Manobras | 5 Manobras |
-| **Graduação 4+** | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 7 (Solenidade) | 3 Manobras | 5 Manobras | 6 Manobras |
+| **Graduação 2** | VP 3 (Informal) | 1 Manobra | 1 Manobra | 4 Manobras |
+| **Graduação 3** | VP 5 (Formal) | 2 Manobras | 3 Manobras | 5 Manobras |
+| **Graduação 4+** | VP 7 (Solenidade) | 3 Manobras | 5 Manobras | 6 Manobras |
 
 * **Penalidade de Tratamento:** Redigir em Tratamento Solene impõe $-2$ Manobras/hora; Tratamento Formal impõe $-1$ Manobra/hora. Se o resultado de Manobras/hora for $0$, a mensagem não pode ser escrita.
 * **Restrições:** O remetente não pode utilizar Tratamento Animalesco e rola a perícia `Idioma` no lugar de Persuasão/Manipulação.
