@@ -187,15 +187,15 @@ Você é filiado a alguma corporação da Medical Row, como a TTI, Biotechnica p
 
 _Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em qualquer especialidade de Cura (Máximo PV 7 - Elite Local).
 
-_Perda:_ Se perder seu Canal (Contato).
+_Perda:_ Se tiver sua licença cassada ou perder sua filiação à Medical Row.
 
 **💎 MODELO** | _Exige_ **ATRAENTE** e **OFÍCIO** _em Criação, [[Sistemas/Sistema de Intriga#62-charme|Charme]] ou Seduzir_
 
-Você é filiado a alguma corporação da Medical Row, como a TTI, Biotechnica para exercer legalmente a medicina.
+Você trabalha como modelo em Coronado City, com contratos de moda, publicidade e mídia.
 
-_Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em especializações de Cura (Máximo PV 7 - Elite Local).
+_Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em especializações de Criação, Charme ou Seduzir (Máximo PV 7 - Elite Local).
 
-_Perda:_ Se perder seu Canal (Contato).
+_Perda:_ Se for desacreditado como modelo ou perder seu contrato com a agência.
 
 **💎 TÉCNICO** | _Exige Ofício com Conduzir e Sobrevivência 5_
 
