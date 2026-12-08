@@ -241,14 +241,6 @@ Cada defeito novo pode se tornar uma nova desvantagem ou "progredir" de nível o
 - **Defeito I:** Confuso(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Taquifemia(Desbalanceamento) ou Animalesco(Desbalanceamento) ou [aberto a sugestões]
 
-### Eunuco - Status III
-
-**Desvantagem:** Você foi cortado, ou possui alguma deficiencia que te impede de ter filhos - e assim, não pode gerar herdeiros.
-
-- **Defeito I:** Cicatriz Horrenda, Decadente(Inabilidade) ou Humilde(Guarda Baixa) ou [aberto a sugestões]
-- **Defeito II:**
-- **Defeito III:** Não pode gerar mais herdeiros. Por outro lado, você pode aceitar Frustações para reduzir a Influência de Seduzir contra você.
-
 ### Escritor Aflito - Idiomas II
 
 **Desvantagem:** Você teme pelo que vão persar ao ler seus textos, como se fossem registros do que se passa em sua cabeça e que podem te comprometer de alguma forma.
