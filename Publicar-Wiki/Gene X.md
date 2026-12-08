@@ -12,4 +12,4 @@ Seus portadores enfrentam estigma, rejeição social e trauma em um ambiente mar
 
 ## Navegação
 
-[[Início|Voltar ao início]] · [[Cenário|Cenário]] · [[Facções|Facções]] · [[Personagens de Jogador|Personagens de Jogador]]
+[[Início|Voltar ao início]] · [[Cenário|Cenário]] · [[Facções|Facções]] · [[Personagens/index|Personagens de Jogador]]
