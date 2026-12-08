@@ -138,7 +138,7 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
   * *1 GS:* Substitui a Influência da Manobra pelo Dano da Arma.
   * *2 GS:* Soma o Dano da Arma nos testes de Persuasão/Manipulação ($-1$ por metro além do alcance).
   * *3 GS:* Permite realizar uma *Intriga Rápida com Atletismo*.
-  * *4 GS:* Impõe $+1\text{ DI}$ no alvo para cada ponto de VA que você possuir.
+  * *4 GS:* Impõe $+1\text{ DI}$ no alvo para cada ponto de VP que você possuir.
 
 ### 5.3. Etiqueta
 * **Teste:** `Status + Criação` vs. `Defesa de Intriga (DI)`.
@@ -184,7 +184,7 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
 * **Teste:** `Vontade + Dedicação` vs. Dificuldade por Diferença de Tratamento (Automático 0 a Formidável 12).
 * **Função:** Postura defensiva e irredutível; recusa ser influenciado.
 * **Resultados por GS:**
-  * *Falha Crítica:* VA se torna 0 e [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] se reduz a 1 imediato.
+  * *Falha Crítica:* VP se torna 0 e [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] se reduz a 1 imediato.
   * *Falha:* Substitui a [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] atual pelo resultado numérico do teste.
   * *1 GS:* $+1\text{ DI}$ por Grau de Sucesso obtido.
   * *2 GS:* Aceita 1 ponto de [[Sistemas/Sistema de Intriga#33-frustração|Frustração]] desvinculado dos seus Traços de Personalidade.
