@@ -150,7 +150,7 @@ Cada defeito novo pode se tornar uma nova desvantagem ou "progredir" de nível o
 - **Defeito I:** Chamativo(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** -1 de Influência em todos os testes de Charme e Sedução.
 
-### Opacidade Ocular - Mesclar/Disfarse
+### Opacidade Ocular - Mesclar/Disfarse III
 
 **Desvantagem:** Você carrega o diagnóstico de Distrofia de Schnyder como fachada clínica, a aparência de seus globos oculares transcende a biologia comum, evocando um desconforto instintivo (o "Vale da Estranheza") em quem o observa
 
