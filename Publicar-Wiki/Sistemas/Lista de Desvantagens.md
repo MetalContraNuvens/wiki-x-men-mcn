@@ -140,61 +140,12 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 - **Defeito I:** Você recebe -X em qualquer teste de Habilidade sendo X igual a sua graduação em outra Habilidade que você possua ao menos 5 graduações.
 - **Defeito II:** Você recebe +1R6 em um teste de Habilidade para cada graduação em outra Habilidade que você possua ao menos 5 graduações.
 
-| Habilidade | Desvantagem |
-|---|---|
-| Agilidade - Atletismo | Brutamontes: Seus movimentos são lentos devido ao seu grande porte. |
-| Agilidade - Percepção | Desasado (apenas warg): Você está tão habituado a se orientar aos olhos de aves que tropeça com suas pernas. |
-| Agilidade - Luta | Rigidez Marcial: Após muitas lutas, suas juntas e cicatrizações, seus movimentos se tornaram rígidos. |
-| Agilidade - Vontade | Habito Pesados: Seus determinação de fazer tudo sempre do mesmo modo te deixa fisicamente inflexível. |
-| Astúcia - Guerra | Pensamento Rígido: Sua lógica militar ofusca compreender contextos civis. |
-| Astúcia - Status | Egocentrico: Sua posição elevada atrapalha seu raciocínio. |
-| Astúcia - Vontade | Afobado: Seus sentimentos atrapalham seu raciocínio. |
-| Atletismo - Furtividade | Suavidade: Seus movimentos sãos empre suaves e cautelosos. |
-| Atletismo - Percepção | Medo do Perigo: Você identifica riscos mínimos, tornando-o excessivamente cauteloso. |
-| Atletismo - Vontade | Dores Fantasmas: Você sente dores de ferimentos que nunca sofreu. |
-| Conhecimento - Astúcia | Ceticismo Crônico: Você duvida de mais de tudo que estudou/ouviu. |
-| Conhecimento - Status | Presunçoso: Você coloca sua posição a cima da sabedoria. |
-| Cura - Luta | Mão de Guerreiro: Suas mãos foram feitas para ferir, não para curar. |
-| Cura - Pontaria | Toque Rígido: Anos de prática de tiro deixaram seus dedos rígidos e insensíveis. |
-| Guerra - Conhecimento | Pacifista: Você conhece os males que a guerra trás até mesmo para os vencedores. |
-| Furtividade - Agilidade | Afoito: Você não tem a paciência que uma esboscada exige. |
-| Furtividade - Vontade | Inconsequênte: Você confia tanto em si que ignora os cuidados básicos da furtividade. |
-| Idioma - Conhecimento | Preciosista Intelecual: Você tenta ser tão preciosista em registrar seus pensamentos que se atrapalha. |
-| Ladinagem - Luta | Honra de Lutador: Você recebeu um treinamento rigoroso na qual exigia disciplina e honra. |
-| Manipulação - Agilidade | Taquifemia: Você fica ansioso e fala rápido de mais. |
-| Manipulação - Guerra | Rigidez Militar: Você tem uma ríspida honestidade militar. |
-| Manipulação - Idioma | Obscurantista: Você altera seu vocabulário involuntáriamente quando esta enganando. |
-| Manipulação - Lidar com Animais | Animalesco: Você expressa claramente seus sentimentos, como raiva, aprovação, desgosto e calma. |
-| Manipulação - Percepção | Compassivo: Você é tão empático que tem dificuldade de manipular os outros. |
-| Manipulação - Status | Pessoa de Palavra: Você sente o peso do seu próprio nome sempre que pensa em mentir. |
-| Manipulação - Vontade | Sincericida: Você é confiante para dizer o que pensa, até de mais. |
-| Persuasão - Status | Arrogante: Sua posição social te tornou desagradável. |
-| Percepção - Status | Egocentrico: Você só enxerga o próprio umbigo. |
-| Percepção - Vontade | Ignorante: Você só enxerga o que quer ver. |
-| Sobrevivência - Conhecimento | Sábio Inexperiente: Você acumula tanta teórico que hesita em situações de sobrevivência. |
-| Sobrevivência - Status | Mimado: Você está acostumado a depender dos outros para tudo. |
-| Status - Persuasão | Insolênte: Você não mede suas palavras. |
-| Vigor - Vontade | Inquieto: Você não consegue repousar. |
-| Vontade - Conhecimento | Terror Literal: Você foi abalado por tudo que sabe e que para alguns são apenas lendas. |
-| Vontade - Status | Responsabilidade Opressora: Você acaba cedendo as pressões diante da sua importância social. |
-| Vontade - Vigor | Sobrevivente: Você passou martírios que a maioria das pessoas já teria sucumbido, e não aguenta mais. |
+Ver tabelas em [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]].
 
 - **Defeito II:** Você recebe -X em qualquer teste de Especialidade sendo X igual a sua graduação em outra Habilidade que você possua ao menos 5 graduações.
 - **Defeito III:** Você recebe +1R6 em um teste de Especialidade para cada graduação em outra Habilidade que você possua ao menos 5 graduações.
 
-| Especialidade | Desvantagem |
-|---|---|
-| Briga - Astúcia | Antever a Dor: Você hesita ao atacar desarmado na tentativa de não machucar suas mãos. |
-| Caçar - Status | Nojinho: Você não lida bem com o trabalho que antecede a carne a chegar ao seu prato. |
-| Criação - Sobrevivência | Selvagem: Você tem dificuldade de cumprir os padrões sociais. |
-| Criação - Vontade | Irreverente: Você faz questão de não atender aos padrões sociais. |
-| Dedicação - Astúcia | Mente Desfocada: Sua mente rápida que é dificil para você manter o foco. |
-| Disfarce - Pontaria | Ombros Largos: Anos de treinamento moldaram seu corpo de forma muito característica. |
-| Diagnóstico - Pontaria | Precipitado: Você tira conclusões rápido de mais. |
-| Educação - Astúcia | Negacionista: Você questina tudo que estudou. |
-| Empatia - Status | Burocrata: Sua posição te afasta sentimentalmente. |
-| Furtar - Status | Soberbo: Sua arrogância não admite que você se rebaixe. |
-| Rapidez - Astúcia | Hesitante: Você pensa de mais antes de agir. |
+Ver tabelas em [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]].
 
 ### Despersonalização - Astúcia III
 
@@ -266,79 +217,31 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 - **Defeito I:** Você não soma uma das Habilidades na Defesa de Combate/Intriga.
 
-| Defesa | Desvantagem |
-|---|---|
-| DC - Atletismo | Delicado: Você é frágil a qualquer ataque |
-| DC - Agilidade | Lento: Você não consegue evadir de ataques |
-| DC - Percepção | Distraído: Você não acompanha os movimentos do oponente |
-| DI - Astúcia | Inguênuo: Você não sabe detectar manipulações. |
-| DI - Percepção | Introspectivo: Você está focado apenas nos seus pensamentos. |
-| DI - Status | Humilde: Você não deixa sua posição subir a cabeça. |
+Ver tabelas em [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]].
 
 ### Guarda Baixa - Astúcia/Percepção/Status II
 
 - **Defeito I:** Avoado(Inabilidade) ou Egocentrico(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Você não soma Astúcia na Defesa em Intriga contra uma manobra de intriga.
 
-| Astúcia | Desvantagem |
-|---|---|
-| Barganha | Otário: Você não tem noção de preço. |
-| Charme | Coração Mole: Você se cativa facilmente. |
-| Convencer | Susceptível: Você se deixa levar por argumentos fracos. |
-| Incitar | Inflamável: Você dá muito peso a opinião das pessoas sobre as outras. |
-| Intimidar | Covarde: É facil te colocarem medo. |
-| Provocar | Emotivo: Você deixa a emoção sobrepor a razão. |
-| Seduzir | Lacivo: Você não resiste aos prazeres da carne. |
+Ver tabelas em [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]].
 
 - **Defeito I:** Obtuso(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Você não soma Percepção na Defesa em Intriga contra uma manobra de intriga.
 
-| Percepção | Desvantagem |
-|---|---|
-| Barganha | Ingênuo: Você acredita facilmente nas intenções das outras pessoas, mesmo que sejam desonestas. |
-| Charme | Desavisado: Você tem dificuldade em perceber segundas intenções em elogios ou atenções. |
-| Convencer | Crédulo: Você não percebe as motivações por trás dos agurmentos das pessoas. |
-| Incitar | Manipulável: O se deixa levar pelo sentimento dos outros. |
-| Intimidar | Inseguro: É fácil te abalar com ameaças ou palavras firmes. |
-| Provocar | Sensível: Você se deixa levar pela emoção. |
-| Seduzir | Derretido: Você não resiste a qualquer sinal de interesse. |
+Ver tabelas em [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]].
 
 - **Defeito I:** Decadente(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Você não soma Status na Defesa em Intriga contra uma manobra de intriga.
 
-| Status | Desvantagem |
-|---|---|
-| Barganha | Mão Aberta: Você não se importa de pagar um pouco mais caro. |
-| Charme | Vaidoso: Você é facilmente influenciado por elogios ou bajulações, mesmo que falsas. |
-| Convencer | Imediatista: Você não pondera bem os argumentos antes de agir. |
-| Incitar | Impressionável: O que dizem sobre outros te impactam mais facilidade do que deveriam. |
-| Intimidar | Submisso: Você tende a se dobrar diante de figuras que exibem poder ou autoridade. |
-| Provocar | Orgulhoso: Você reage exageradamente a insultos ou provocações, sentindo-se obrigado a revidar. |
-| Seduzir | Insegurança: Você aceita qualquer migalha de afeto. |
+Ver tabelas em [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]].
 
 ### Guarda Baixa - Especialidade I ou II
 
 - **Defeito I:** Reduz o passivo de uma Especialidade relevante pela Metade arredondado para baixo.
 
-| Especialidade I | Desvantagem |
-|---|---|
-| Atuar | Transparente: Você não consegue esconder suas intensões. |
-| Criação | Grosseiro: Você não tem modos. |
-| Coragem | Assustado: Você toma susto por qualquer coisa. |
-| Correr | Manco: Você se desloca com dificuldade. |
-| Equilíbrio | Tontura: Você tem dificuldade de manter o equilíbrio ou andar em linha reta. |
-| Força | Fraco: Você é Fraco. |
-| Lógica | Tapado: Você fica confuso facilmente. |
-| Notar | Desatento: Você se ditrai olhando para o nada, deixando passar muito do que acontece ao seu redor. |
-| Resistência | Imunosuprimido: Você adoece facilmente. |
+Ver tabelas em [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]].
 
-| Especialidade II | Desvantagem |
-|---|---|
-| Cavalgar | Instável: É facil derruba-lo da montaria. |
-| Dirfarse | Marcante: Você é chamativo, seja por um cheiro marcante ou ter um traço chamativo no rosto. |
-| Mesclar | Chamativo: Você se destaca em uma multidão. |
-| Esgueirar | Atrapalhado: Você não consegue ser discreto. |
-| Notar | Caolho: Você perdeu a visão de um dos olhos. |
 
 ### Hábito Perturbador - Vontade II
 
@@ -356,36 +259,8 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Inabilidade - Habilidade I
 
-| Habilidade | Desvantagem |
-|---|---|
-| Agilidade | Desajeitado: Você é atrapalhado e vive tropeçando. |
-| Astucia | Avoado: Sua mente voa longe, e você tem dificuldade de lembrar de pequenos detalhes. |
-| Atletismo | Sedentário: Você evita todo tipo de atividade física. |
-| Conhecimento | Inculto: Você tem dificuldade de aprender as coisas. |
-| Cura | Insensível: Você sempre machuca alguém quando está tentando ajudar. |
-| Manipulação | Sincero: Você se incomoda quando esconde algo. |
-| Furtividade | Obvio: Você tem hábitos chamativos. |
-| Guerra | Pacifista: Você acredita que o conflito armado sempre pode ser evitado. |
-| Idioma | Ininteligível: Você tem dificuldade de usar as palavras. |
-| Ladinagem | Culpa: Você possui um limite moral muito rígido. |
-| Lidar com Animais | Cruel: Você tente a tratar os animais como hostilidade. |
-| Luta | Inepto: Você não se da bem com armas. |
-| Percepção | Obtuso: Sua visão/audição é turva/baixa. |
-| Persuasão | Confuso: Você tem dificuldade de se expressar. |
-| Pontaria | Tremulo: Você não consegue ficar parado enquanto mira um alvo. |
-| Sobrevivência | Dependente: Você não se da bem na natureza |
-| Status | Decadente: As pessoas lhe veem a baixo da sua posição de direito. |
-| Vigor | Franzino: Você não está em boa condição física. |
-| Vontade | Condescendente: Você se dobra facilmente. |
+Ver tabelas em [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]].
 
-| Habilidade (Defeito II) | Desvantagem |
-|---|---|
-| Atletismo | Criotérmico: Seu metabolismo desacelera no Calor. |
-| Idioma | Mãos Suadas: Você sempre borra a tinta quanto está com calor. |
-| Agilidade | Desembarcado cambaleante: Seu corpo acostumado ao balanço do navio se mostra pesado e desequilibrado em solo firme. |
-| Cura | Hemofóbico: Você tem receio de piorar a situação de um paciente que está perdendo muito sangue. |
-| Vontade | Carne Fraca: Sua vontade enfraquece enquanto excitado. |
-| Vontade | Ansiedade de Batalha: Sua vontade enfraquece em combate. |
 
 ### Inimigo [nome do inimigo] - Status I
 
