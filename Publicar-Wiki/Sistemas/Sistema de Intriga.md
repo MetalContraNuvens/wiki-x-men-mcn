@@ -80,7 +80,7 @@ A **Frustração** é a salvaguarda final para impedir a derrota imediata quando
 - **Absorção por Traço de Personalidade:** O jogador pode aceitar **1 ponto de Frustração** para cada Traço de Personalidade (Objetivo, Motivação, Vício ou Virtude) contrariado na intriga.
 - **Redução de Influência:** Cada ponto de Frustração aceito reduz a Influência sofrida em um valor igual à graduação em **Vontade** do personagem.
 - **Penalidade Ativa:** Cada ponto de Frustração impõe uma penalidade fixa de **$-1$ em todos os testes** do personagem.
-- **Limite Extremo:** Se a Frustração acumulada exceder a graduação em Vontade, o personagem é derrotado imediatamente e recebe um **Defeito permanente**.
+- **Limite Extremo:** Se a Frustração acumulada exceder a graduação em Vontade, o personagem é derrotado imediatamente e recebe um **[[Sistemas/Lista de Desvantagens|Defeito permanente]]**.
 - **Recuperação:** A Frustração é removida ao final de um turno de intriga ou combate em que o jogador interprete devidamente seu Vício/Virtude ou declare uma ação prolongada de descanso.
 
 ---
@@ -473,4 +473,3 @@ Quando o personagem realiza um teste de **Memória** durante a fase de Diálogo 
 | **Impiedoso** | Crueldade e ausência total de compaixão. | **Piedoso** | Misericórdia e facilidade em oferecer o perdão. |
 | **Traiçoeiro** | Propenso a violar a confiança alheia por ganho. | **Devoto** | Lealdade inabalável a uma causa ou pessoa. |
 | **Tolo** | Imprudência, inocência ou julgamento falho. | **Sábio** | Discernimento, prudência e vasto julgamento. |
-$$
