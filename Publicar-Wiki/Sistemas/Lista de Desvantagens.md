@@ -397,6 +397,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | Furtar - Status | Soberbo: Sua arrogância não admite que você se rebaixe. |
 | Rapidez - Astúcia | Hesitante: Você pensa de mais antes de agir. |
 </details>
+
 ### Guarda Baixa
 
 **Desvantagem de Habilidade de Nível I**
@@ -415,6 +416,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | DI - Percepção | Introspectivo: Você está focado apenas nos seus pensamentos. |
 | DI - Status | Humilde: Você não deixa sua posição subir a cabeça. |
 </details>
+
 ### Guarda Baixa
 
 **Desvantagem de Astúcia, Percepção e Status de Nível II**
@@ -461,6 +463,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | Provocar | Orgulhoso: Você reage exageradamente a insultos ou provocações, sentindo-se obrigado a revidar. |
 | Seduzir | Insegurança: Você aceita qualquer migalha de afeto. |
 </details>
+
 ### Guarda Baixa
 
 **Desvantagem de Especialidade de Nível I ou II**
@@ -490,6 +493,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | Esgueirar | Atrapalhado: Você não consegue ser discreto. |
 | Notar | Caolho: Você perdeu a visão de um dos olhos. |
 </details>
+
 ### Inabilidade
 
 **Desvantagem de Habilidade de Nível I**
@@ -530,6 +534,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | Vontade | Carne Fraca: Sua vontade enfraquece enquanto excitado. |
 | Vontade | Ansiedade de Batalha: Sua vontade enfraquece em combate. |
 </details>
+
 ### DEPENDÊNCIA VITAL - LONGEVIDADE
 
 **Desvantagem III:** Dependencia Vital: O que deveria ser imortalidade tornou-se uma corrida contra a própria biologia, e você depende de um coquetel medicinal constante para manter as engrenagens girando. Sem ele, o corpo lembra do preço cobrado pelo tempo.
