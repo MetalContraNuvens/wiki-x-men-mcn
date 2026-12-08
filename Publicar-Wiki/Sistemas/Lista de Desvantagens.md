@@ -4,105 +4,107 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ## Desvantagens de Nível I
 
-### Inimigo [nome do inimigo]: Desvantagem de Status de Nível I
+### Inimigo [nome do inimigo]
 
-**Desvantagem:** Você tem um inimigo mortal, um individuo que sente total desprezo por você, quer você mereça isto ou não.
+**Desvantagem de Status de Nível I:** Você tem um inimigo mortal, um individuo que sente total desprezo por você, quer você mereça isto ou não.
 
 - **Defeito I:** O personage especificado te odeia e te culpa por tudo que for possível. Caso seu inimigo morra, ou acredite que você esteja morto ou não tenha mais motivo para odia-lo, você perde esta desvantagem.
 
-### Protegido Indefeso: Desvantagem de Vontade de Nível I
+### Protegido Indefeso
 
-**Desvantagem:** Você carrega o fardo de proteger alguém que não pode cuidar de si.
+**Desvantagem de Vontade de Nível I:** Você carrega o fardo de proteger alguém que não pode cuidar de si.
 
 - **Defeito I:** Gatilho quando seu Protegido estiver em perigo ou sendo ameaçado. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI para mitigar todo o perigo.
 
 ## Desvantagens de Nível II
 
-### Alvo: Desvantagem de Status de Nível II
+### Alvo
 
-**Desvantagem:** Você tem alcançado um nível considerável de influência, mas isso trouxe olhares indesejados. Sua posição faz de você um alvo constante de inimigos e rivais que estão dispostos a tudo para enfraquecer sua reputação e poder. Mentiras, conspirações e sabotagens são frequentes, dificultando suas tentativas de expandir ou consolidar seu status. Cada movimento seu é observado, e cada avanço é meticulosamente bloqueado. A pressão só aumenta à medida que seus adversários se multiplicam, tornando cada nova conquista mais difícil e arriscada.
+**Desvantagem de Status de Nível II:** Você tem alcançado um nível considerável de influência, mas isso trouxe olhares indesejados. Sua posição faz de você um alvo constante de inimigos e rivais que estão dispostos a tudo para enfraquecer sua reputação e poder. Mentiras, conspirações e sabotagens são frequentes, dificultando suas tentativas de expandir ou consolidar seu status. Cada movimento seu é observado, e cada avanço é meticulosamente bloqueado. A pressão só aumenta à medida que seus adversários se multiplicam, tornando cada nova conquista mais difícil e arriscada.
 
 - **Defeito I:** Arrogante(Desbalanceamento) ou Burocrata(Desbalanceamento) ou Egocentrico(Desbalanceamento) ou Inimigo ou [aberto a sugestões]
 - **Defeito II:** Você reuniu muitos inimigos, incluindo alguns que você nem conhece.
 
-### Cicatriz Horrenda: Desvantagem de Persuasão e Manipulação de Nível II
+### Cicatriz Horrenda
 
-**Desvantagem:** Você carrega uma horrenda cicatriz ou um defeito físico em um lugar difícil de esconder, que inibe.
+**Desvantagem de Persuasão e Manipulação de Nível II:** Você carrega uma horrenda cicatriz ou um defeito físico em um lugar difícil de esconder, que inibe.
 
 - **Defeito I:** Chamativo(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** -1 de Influência em todos os testes de Charme e Sedução.
 
-### Claustrofobia: Desvantagem de Vontade de Nível II
+### Claustrofobia
 
-**Desvantagem:** Você tem um medo irracional de espaços fechados ou confinados, que pode desencadear reações extremas.
+**Desvantagem de Vontade de Nível II:** Você tem um medo irracional de espaços fechados ou confinados, que pode desencadear reações extremas.
 
 - **Defeito I:** Gatilho em locais fechados ou quando estiver preso/amarrado.
 - **Defeito II:** Inquieto(Desblanceamento) ou Medroso ou [aberto a sugestões]
 
-### Dependência de Vínculo: Desvantagem de Vontade de Nível II
+### Dependência de Vínculo
 
-**Desvantagem:** Você é dependente de algo ou alguém que não consegue ficar afastado nem por alguns minutos.
+**Desvantagem de Vontade de Nível II:** Você é dependente de algo ou alguém que não consegue ficar afastado nem por alguns minutos.
 
 - **Defeito I:** Arrogante(Desbalanceamento) ou Burocrata(Desbalanceamento) ou Egocentrico(Desbalanceamento) ou Cruel(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Gatilho quando estiver com seu vínculo. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI para se aproximar de seu vínculo.
 
-### Dificuldade de Fala: Desvantagem de Persuasão e Enganação de Nível II
+### Dificuldade de Fala
 
-**Desvantagem:** Talvez você seja gago, tenha a lingua presa ou outra dificuldade de fala.
+**Desvantagem de Persuasão e Enganação de Nível II:** Talvez você seja gago, tenha a lingua presa ou outra dificuldade de fala.
 
 - **Defeito I:** Confuso(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Taquifemia(Desbalanceamento) ou Animalesco(Desbalanceamento) ou [aberto a sugestões]
 
-### Escritor Aflito: Desvantagem de Idiomas de Nível II
+### Escritor Aflito
 
-**Desvantagem:** Você teme pelo que vão persar ao ler seus textos, como se fossem registros do que se passa em sua cabeça e que podem te comprometer de alguma forma.
+**Desvantagem de Idiomas de Nível II:** Você teme pelo que vão persar ao ler seus textos, como se fossem registros do que se passa em sua cabeça e que podem te comprometer de alguma forma.
 
 - **Defeito I:** Fobia ou Preciosista Intelectual(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Gatilho quando escrever cartas. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI para destruir todas as cartas que você escreveu.
 
-### Exibido: Desvantagem de Vontade de Nível II
+### Exibido
 
-**Desvantagem:** Você gosta de ser o centro das atenções.
+**Desvantagem de Vontade de Nível II:** Você gosta de ser o centro das atenções.
 
 - **Defeito I:** Condescendente(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Gatilho quando você NÃO for o centro das atenções. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI para chamar atenção.
 
-### Fobia: Desvantagem de Vigor de Nível II
+### Fobia
 
-**Desvantagem:** Você teme profundamente alguma coisa ou situação. Escolha um foco para o seu medo - fogo, cobras, lobos, mulheres, multidão, altura, mar, etc.
+**Desvantagem de Vigor de Nível II:** Você teme profundamente alguma coisa ou situação. Escolha um foco para o seu medo - fogo, cobras, lobos, mulheres, multidão, altura, mar, etc.
 
 - **Defeito I:** Gatilho na presença do foco do seu medo. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Intimidar de 4 NEI.
 - **Defeito II:** Assustado(Guarda Baixa).
 
-### Frágil: Desvantagem de Vigor de Nível II
+### Frágil
 
-**Desvantagem:** Seus ossos se quebram como galhos secos e sua pele se corta com facilidade.
+**Desvantagem de Vigor de Nível II:** Seus ossos se quebram como galhos secos e sua pele se corta com facilidade.
 
 - **Defeito I:** Lesões reduzem 1 para cada graduação de Vigor.
 - **Defeito II:** Ferimentos reduzem apenas 1 de dano.
 
-### Fúria Assassina: Desvantagem de Vontade de Nível II
+### Fúria Assassina
 
-**Desvantagem:** Você possui uma fera dentro de si.
+**Desvantagem de Vontade de Nível II:** Você possui uma fera dentro de si.
 
 - **Defeito I:** Gatilho em toda rodada de combate que não desferir um ataque. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI para atacar o alvo mais próximo.
 - **Defeito II:** Emotivo(Guarda Baixa) ou Manipulável(Guarda Baixa), Ansiedade de Batalha(Inabilidade), ou [aberto a sugestões]
 
-### Hábito Perturbador: Desvantagem de Vontade de Nível II
+### Hábito Perturbador
 
-**Desvantagem:** Você tem uma compulsão incomum, um hábito que as outras pessoas acham enervante/nojento/repulsivo. Quando estiver em uma intriga com alguém que conheça seu hábito, ou seus hábitos se tornem públicos, leia a Desvantagem Odiado. Caso seu hábito faça mal a sua saúde, leia a Desvantagem Vício.
+**Desvantagem de Vontade de Nível II:** Você tem uma compulsão incomum, um hábito que as outras pessoas acham enervante/nojento/repulsivo. Quando estiver em uma intriga com alguém que conheça seu hábito, ou seus hábitos se tornem públicos, leia a Desvantagem Odiado. Caso seu hábito faça mal a sua saúde, leia a Desvantagem Vício.
 
 - **Defeito I:** Condescendente(Inabilidade) ou Responsabilidade Opressora(Desbalanceamento) ou Introspectivo(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** Você é incapaz de recuperar Frustrações, mesmo interpretando seus traços de personalidade, caso não tenha saciado seu hábito naquele dia.
 
-### Honrado: Desvantagem de Persuasão e Manipulação de Nível II
+### Honrado
 
-**Desvantagem:** Você leva a honra a sério - talvez a sério demais.
+**Desvantagem de Persuasão e Manipulação de Nível II:** Você leva a honra a sério - talvez a sério demais.
 
 - **Defeito I:** Gatilho quando mentir em uma intriga. Se não puder mais receber frustrações desta maneira, você é consumido pela culpa e sofre uma intriga de Provocar de 4 NEI para se redimir sobre todas as intrigas que você fez.
 - **Defeito II:** Desbalanceamento II (Pessoa de Palavra ou Rigidez militar ou Taquifemia ou Ombros Largos) ou [aberto a sugestões].
 
-### Impulsivo: Desvantagem de Persuasão e Manipulação de Nível II
+### Impulsivo
+
+**Desvantagem de Persuasão e Manipulação de Nível II**
 
 - **Defeito I:** Gatilho até utilizar a manobra que sacia seu impulso pela primeira vez. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no proximo turno.
 - **Defeito II:** Gatilho até utilizar a manobra que sacia seu impulso. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no proximo turno.
@@ -119,209 +121,209 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | Reputação | Convencido: Você precisa relembrar a todos os seus títulos. |
 | Sentir Motivação | Desconfiado: Você está sempre preocupado com o que as pessoas escondem. |
 
-### Intolerante: Desvantagem de Vontade de Nível II
+### Intolerante
 
-**Desvantagem:** Você incapaz de tolerar ideias, culturas ou comportamentos que considera inadequados. Podendo agir com hostilidade.
+**Desvantagem de Vontade de Nível II:** Você incapaz de tolerar ideias, culturas ou comportamentos que considera inadequados. Podendo agir com hostilidade.
 
 - **Defeito I:** Condescendente(Inabilidade) ou Egocentrico(Desbalanceamento) ou Ignorante(Desbalanceamento) ou Inimigo ou Responsabilidade Opressora(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Gatilho convivendo com alguém que represente seus preconceitos. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer uma intimidação no alvo de seu preconceito.
 
-### Limitação Física: Desvantagem de Atletismo de Nível II
+### Limitação Física
 
-**Desvantagem:** Você sente dores ao se esforçar muito em uma atividade física.
+**Desvantagem de Atletismo de Nível II:** Você sente dores ao se esforçar muito em uma atividade física.
 
 - **Defeito I:** Delicado(Guarda Baixa) ou Manco(Guarda Baixa) ou Sedentário(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Você não pode rolar mais do que 4 dados em testes de Atletismo
 
-### Medroso: Desvantagem de Vontade de Nível II
+### Medroso
 
-**Desvantagem:** Você não tem coragem. Se assusta com até com a própria sombra e está sempre com medo.
+**Desvantagem de Vontade de Nível II:** Você não tem coragem. Se assusta com até com a própria sombra e está sempre com medo.
 
 - **Defeito I:** Condescendente(Inabilidade) ou Covarde(Guarda Baixa) ou Humilde(Guarda Baixa) ou [aberto a sugestões].
 - **Defeito II:** +1R6 em testes de Coragem para cada ameaça (ou possível ameaça) na cena.
 
-### Mente Fraca: Desvantagem de Vontade de Nível II
+### Mente Fraca
 
-**Desvantagem:** Você é fraco, de pouco empenho, ânimo ou força moral.
+**Desvantagem de Vontade de Nível II:** Você é fraco, de pouco empenho, ânimo ou força moral.
 
 - **Defeito I:** Condescendente(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Sua compostura máxima é 2x Vontade.
 
-### Narcolepsia Reativa: Desvantagem de Vigor de Nível II
+### Narcolepsia Reativa
 
-**Desvantagem:** Você dorme reativamente em situações de estresse.
+**Desvantagem de Vigor de Nível II:** Você dorme reativamente em situações de estresse.
 
 - **Defeito I:** Gatilho na presença do foco do seu estresse. Se não puder mais receber frustrações desta maneira, você cai no sono imediatamente.
 - **Defeito II ou III:** Assustado(Guarda Baixa) ou Covarde(Guarda Baixa) ou Introspectivo (Guarda Baixa) ou [aberto a sugestões]. Como Defeito II vale sempre; como Defeito III só na condição escolhida.
 
-### Odiado: Desvantagem de Status de Nível II
+### Odiado
 
-**Desvantagem:** Você é conhecido por atos hediondos que o torna um pária em todos os Reinos.
+**Desvantagem de Status de Nível II:** Você é conhecido por atos hediondos que o torna um pária em todos os Reinos.
 
 - **Defeito I:** Decadente(Inabilidade) ou Inimigo ou [aberto a sugestões]
 - **Defeito II:** +1R6 em testes de Status para cada pessoa que conhece seus pecados na cena.
 
-### Peso da Responsabilidade: Desvantagem de Persuasão, Manipulação e Status de Nível II
+### Peso da Responsabilidade
 
-**Desvantagem:** Você valoriza suas promessas e sua palavra, tenando tornar-las verdade mesmo quando mente.
+**Desvantagem de Persuasão, Manipulação e Status de Nível II:** Você valoriza suas promessas e sua palavra, tenando tornar-las verdade mesmo quando mente.
 
 - **Defeito I:** Pessoa de Palavra ou Sincericida (Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Gatilho quando te lembram de um compromisso não finalizado. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI fazer exatamente o que se comprometeu.
 
-### Saúde Fraca: Desvantagem de Vigor de Nível II
+### Saúde Fraca
 
-**Desvantagem:** Você possui pouco empenho, ânimo ou fôlego.
+**Desvantagem de Vigor de Nível II:** Você possui pouco empenho, ânimo ou fôlego.
 
 - **Defeito I:** Franzino(Inabilidade) ou Frágil ou [aberto a sugestões]
 - **Defeito II:** Sua saúde máxima é 2x Vigor.
 
-### Tímido: Desvantagem de Persuasão de Nível II
+### Tímido
 
-**Desvantagem:** Você teme ser o centro das atenções.
+**Desvantagem de Persuasão de Nível II:** Você teme ser o centro das atenções.
 
 - **Defeito I:** Humilde(Guarda Baixa) ou Condescendente(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Gatilho quando for o centro das atenções. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Intimidar de 4 NEI.
 
-### Vício: Desvantagem de Vigor de Nível II
+### Vício
 
-**Desvantagem:** Você é dependende fisico e metalmente de algum entorpecente, como Bebida, Leite de Papoula, Pó de Caranguejo...
+**Desvantagem de Vigor de Nível II:** Você é dependende fisico e metalmente de algum entorpecente, como Bebida, Leite de Papoula, Pó de Caranguejo...
 
 - **Defeito I:** Franzino(Inabilidade) ou Imunossuprimido(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** Gatilho quando não estiver sob efeito de seu vício. Caso não possa mais sofrer frustrações desta maneira, sofre 1 Ferimento ou lesão por abstinência.
 
 ## Desvantagens de Nível III
 
-### Amnésia Dissociativa: Desvantagem de Astúcia de Nível III
+### Amnésia Dissociativa
 
-**Desvantagem:** Perda repentina de memórias importantes, especialmente ligadas a eventos traumáticos.
+**Desvantagem de Astúcia de Nível III:** Perda repentina de memórias importantes, especialmente ligadas a eventos traumáticos.
 
 - **Defeito I:** Avoado(Inabilidade) ou Egocentrico(Desbalanceamento) ou Pensamento Rígido(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Alguma Guarda Baixa de astúcia.
 - **Defeito III:** Sempre que sofrer uma falha crítica em um teste de Memória ou quando sua Memória Passiva for reduzida a menos de 5, você entra em um estado dissociativo. Durante este período, você perde o controle de suas ações. O narrador assume o comando das suas próximas rodadas, cenas ou dias, mantendo suas escolhas ocultas para o jogador, até que você recupere a consciência ou o controle emocional.
 
-### Anão: Desvantagem de Agilidade e Atletismo de Nível III
+### Anão
 
-**Desvantagem:** Você tem estatura anormalmente baixa.
+**Desvantagem de Agilidade e Atletismo de Nível III:** Você tem estatura anormalmente baixa.
 
 - **Defeito I:** Desajeitado(Inabilidade) ou Lento(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** Limitação Física ou [aberto a sugestões]
 - **Defeito III:** Diminua seu Movimento pela metade arredondado para baixo.
 
-### Animaníaco (apenas Wargs): Desvantagem de Vontade de Nível III
+### Animaníaco (apenas Wargs)
 
-**Desvantagem:** Você prefere estar em outra pele que não a sua.
+**Desvantagem de Vontade de Nível III:** Você prefere estar em outra pele que não a sua.
 
 - **Defeito I:** Avoado(Inabilidade) ou Desasado(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Alguma Guarda Baixa de astúcia ou Dependência de Vínculo.
 - **Defeito III:** Gatilho se não passar ao menos um dia wargado em um animal. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI para wargar qualquer coisa.
 
-### Assombrado: Desvantagem de Vontade de Nível III
+### Assombrado
 
-**Desvantagem:** Você sente culpa e um luto mal resolvido que te faz ver e ouvir pessoas que você sabe que estão mortas e sempre te cobram e responsabilizam por isso.
+**Desvantagem de Vontade de Nível III:** Você sente culpa e um luto mal resolvido que te faz ver e ouvir pessoas que você sabe que estão mortas e sempre te cobram e responsabilizam por isso.
 
 - **Defeito I:** Protegido Indefeso ou Responsabilidade Opressora ou Sobrevivente ou Ignorante(Desbalanceamento) ou Desatento(Guarda Baixa) ou Introspectivo(Guarda Baixa) ou Condescendente(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Responsabilidade Opressora ou Sobrevivente ou Ignorante(Desbalanceamento) ou Condescendente(Inabilidade) ou [aberto a sugestões]
 - **Defeito III:** Sempre que sofrer uma falha crítica em um teste de Dedicação ou quando sua Dedicação Passiva for reduzida a menos de 5, você é assobrado por suas memórias. Mesmo consciente de que se tratar de uma visão, receba 1 Frustração, seja por se deixar afetar pelas farpas das palavras duras e auto punitivas criadas por sua mente ou por ignorar isso e sentir que esta enterrando estes sentimentos.
 
-### Cego: Desvantagem de Percepção de Nível III
+### Cego
 
-**Desvantagem:** Você é incapaz enxergar.
+**Desvantagem de Percepção de Nível III:** Você é incapaz enxergar.
 
 - **Defeito I:** Obtuso(Inabilidade) ou Baixo Reflexo(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** Caolho(Guarda Baixa) ou Cicatriz Horrenda
 - **Defeito III:** Você falha automaticamente em todos os testes que exigem Percepção com Notar relacionados a visão.
 
-### Despersonalização: Desvantagem de Astúcia de Nível III
+### Despersonalização
 
-**Desvantagem:** Sentimento de desconexão do próprio corpo ou mente, como se você fosse um observador externo das suas ações.
+**Desvantagem de Astúcia de Nível III:** Sentimento de desconexão do próprio corpo ou mente, como se você fosse um observador externo das suas ações.
 
 - **Defeito I:** Avoado(Inabilidade) ou Egocentrico(Desbalanceamento) ou Pensamento Rígido(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Alguma Guarda Baixa de astúcia.
 - **Defeito III:** Sempre que sofrer uma falha crítica em um teste de Lógica ou quando sua Lógica Passiva for reduzida a menos de 5, sua mente entra em um estado de desconexão do proprio corpo. Durante este período, você perde o controle de suas ações, assistindo apenas como um observador impotente. O narrador assume o comando das suas próximas rodadas, cenas ou dias, até que você recupere a consciência ou o controle emocional.
 
-### Esquisofrênico: Desvantagem de Percepção de Nível III
+### Esquisofrênico
 
-**Desvantagem:** Você vê e ouve coisas e pessoas que não existem ou existem mas não estão ali.
+**Desvantagem de Percepção de Nível III:** Você vê e ouve coisas e pessoas que não existem ou existem mas não estão ali.
 
 - **Defeito I:** Afobado(Desbalanceamento) ou Desatento(Guarda Baixa) ou Introspectivo(Guarda Baixa) ou Obtuso(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Emotivo(Guarda Baixa) ou Ignorante(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito III:** Existe um ou mais personagens que só você vê/interage.
 
-### Invejado: Desvantagem de Status de Nível III
+### Invejado
 
-**Desvantagem:** Seu sucesso e influência chamaram a atenção, mas não no bom sentido. Em vez de inimigos declarados, você atrai a inveja silenciosa de aliados e figuras importantes. Isso gera desconfiança e hesitação nos que o cercam, tornando cada negociação e tentativa de usar sua influência mais complicada. As pessoas hesitam em lhe conceder favores ou apoiar suas iniciativas, temendo que seu sucesso eclipse o deles.
+**Desvantagem de Status de Nível III:** Seu sucesso e influência chamaram a atenção, mas não no bom sentido. Em vez de inimigos declarados, você atrai a inveja silenciosa de aliados e figuras importantes. Isso gera desconfiança e hesitação nos que o cercam, tornando cada negociação e tentativa de usar sua influência mais complicada. As pessoas hesitam em lhe conceder favores ou apoiar suas iniciativas, temendo que seu sucesso eclipse o deles.
 
 - **Defeito I:** Arrogante(Desbalanceamento) ou Egocentrico(Desbalanceamento) ou Inimigo ou [aberto a sugestões]
 - **Defeito II:** Alvo ou Visado ou [aberto a sugestões]
 - **Defeito III:** Outros personagens perdem 1 grau de sucesso para fazer Incitar ao seu favor.
 
-### Maneta: Desvantagem de Atletismo e Luta de Nível III
+### Maneta
 
-**Desvantagem:** Você perdeu uma mão ou um braço em uma luta ou acidente.
+**Desvantagem de Atletismo e Luta de Nível III:** Você perdeu uma mão ou um braço em uma luta ou acidente.
 
 - **Defeito I:** Inepto(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Inabilidade em Atletismo, exceto ao andar/correr.
 - **Defeito III:** Você é incapaz de usar arco e flecha, armas de duas mãos, ou duas armas.
 
-### Mudo: Desvantagem de Persuasão de Nível III
+### Mudo
 
-**Desvantagem:** Quer tenha nascido desta forma ou sido mutilado mais tarde, você é incapaz de falar.
+**Desvantagem de Persuasão de Nível III:** Quer tenha nascido desta forma ou sido mutilado mais tarde, você é incapaz de falar.
 
 - **Defeito I:** Confuso(Inabilidade) ou [aberto a sugestões]
 - **Defeito II:** Dificuldade de Fala
 - **Defeito III:** Você não pode falar. Em uma intriga com um interlocutor entenda sua linguagem de sinais, você recebe os efeitos de não possuir um idioma mesmo quando possui.
 
-### Opacidade Ocular: Desvantagem de Mesclar e Disfarse de Nível III
+### Opacidade Ocular
 
-**Desvantagem:** Você carrega o diagnóstico de Distrofia de Schnyder como fachada clínica, a aparência de seus globos oculares transcende a biologia comum, evocando um desconforto instintivo (o "Vale da Estranheza") em quem o observa
+**Desvantagem de Mesclar e Disfarse de Nível III:** Você carrega o diagnóstico de Distrofia de Schnyder como fachada clínica, a aparência de seus globos oculares transcende a biologia comum, evocando um desconforto instintivo (o "Vale da Estranheza") em quem o observa
 
 - **Defeito I:** Chamativo(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** Marcante(Guarda Baixa) ou [aberto a sugestões].
 - **Defeito III:** Orgulhoso(Guarda Baixa). Recebe +1 influência para Intimidar
 
-### Paranóico: Desvantagem de Astúcia e Vontade de Nível III
+### Paranóico
 
-**Desvantagem:** Sua mente constantemente trabalha contra você, vendo ameaças onde não existem e transformando aliados em potenciais inimigos.
+**Desvantagem de Astúcia e Vontade de Nível III:** Sua mente constantemente trabalha contra você, vendo ameaças onde não existem e transformando aliados em potenciais inimigos.
 
 - **Defeito I:** Desconfiado(Impulsivo) ou Covarde(Guarda Baixa) ou Egocentrico(Desbalanceamento) ou Ignorante(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Medroso ou Hábito Pertubador ou Inquieto(Desbalanceamento) ou Mente Fraca ou [aberto a sugestões]
 - **Defeito III:** Todos os testes que exigem Percepção com Empatia e de Astúcia com Lógica têm duas respostas sendo que no máximo uma é verdadeira. Por outro lado, você pode aceitar Frustações para reduzir a Influência de Convencer contra você.
 
-### Perneta: Desvantagem de Agilidade e Atletismo de Nível III
+### Perneta
 
-**Desvantagem:** Você perdeu uma perna ou um pé em uma luta ou acidente.
+**Desvantagem de Agilidade e Atletismo de Nível III:** Você perdeu uma perna ou um pé em uma luta ou acidente.
 
 - **Defeito I:** Tontura(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** Limitação Física
 - **Defeito III:** Seu passivo de Correr é Zero. Você precisa fazer um teste de Acrobacia para se deslocar 1m por grau de sucesso.
 
-### Piromaníaco: Desvantagem de Vontade de Nível III
+### Piromaníaco
 
-**Desvantagem:** Você sente uma compulsão perigosa e obsessiva por fogo, frequentemente colocando você e outros em risco.
+**Desvantagem de Vontade de Nível III:** Você sente uma compulsão perigosa e obsessiva por fogo, frequentemente colocando você e outros em risco.
 
 - **Defeito I:** Condescendente(Inabilidade) ou Egocentrico(Desbalanceamento) ou Ignorante(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Hábito Pertubador ou Inquieto(Desbalanceamento) ou Mente Fraca ou [aberto a sugestões]
 - **Defeito III:** Gatilho quando não incendiar algo. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI para incendiar tudo que possível.
 
-### Psicopatia: Desvantagem de Percepção de Nível III
+### Psicopatia
 
-**Desvantagem:** Você é incapaz de compreender ou se conectar emocionalmente com os outros devido a uma condição psicológica subjacente, como psicopatia ou falta de empatia.
+**Desvantagem de Percepção de Nível III:** Você é incapaz de compreender ou se conectar emocionalmente com os outros devido a uma condição psicológica subjacente, como psicopatia ou falta de empatia.
 
 - **Defeito I:** Egocentrico(Desbalanceamento) ou Ignorante(Desbalanceamento) ou Introspectivo(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** Abusado(Impulsivo) ou Caolho(Guarda Baixa) ou Carente(Impulsivo) ou Cicatriz Horrenda ou Fúria Assassina ou Hábito Pertubador
 - **Defeito III:** Você falha automaticamente em todos os testes que exigem Percepção com Empatia, tornando-se incapaz de ler as emoções dos outros ou de se envolver em interações emocionais significativas. Por outro lado, você pode aceitar Frustações para reduzir a Influência de Charme contra você.
 
-### Transtorno Obsessivo Compulsivo: Desvantagem de Vontade de Nível III
+### Transtorno Obsessivo Compulsivo
 
-**Desvantagem:** Pensamentos repetitivos e intrusivos que forçam comportamentos compulsivos.
+**Desvantagem de Vontade de Nível III:** Pensamentos repetitivos e intrusivos que forçam comportamentos compulsivos.
 
 - **Defeito I:** Condescendente(Inabilidade) ou Egocentrico(Desbalanceamento) ou Responsabilidade Opressora(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Mente Fraca ou Medroso ou [aberto a sugestões]
 - **Defeito III:** Gatilho quando não praticar sua compulsão. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI ceder a sua compulsão.
 
-### Visado: Desvantagem de Status de Nível III
+### Visado
 
-**Desvantagem:** Você é constantemente visado, seja por inveja ou preconceito, por características peculiares suas ou segredos revelados
+**Desvantagem de Status de Nível III:** Você é constantemente visado, seja por inveja ou preconceito, por características peculiares suas ou segredos revelados
 
 - **Defeito I:** Humilde(Guarda Baixa) ou Arrogante(Desbalanceamento) ou Burocrata(Desbalanceamento) ou Egocentrico(Desbalanceamento) ou Inimigo ou [aberto a sugestões]
 - **Defeito II:** Alvo ou Irreverente(Desbalanceamento)
@@ -329,7 +331,9 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ## Nível variável
 
-### Desbalanceamento: Desvantagem de Habilidade ou Especialidade de Nível variável
+### Desbalanceamento
+
+**Desvantagem de Habilidade ou Especialidade de Nível variável**
 
 - **Defeito I:** Você recebe -X em qualquer teste de Habilidade sendo X igual a sua graduação em outra Habilidade que você possua ao menos 5 graduações.
 - **Defeito II:** Você recebe +1R6 em um teste de Habilidade para cada graduação em outra Habilidade que você possua ao menos 5 graduações.
@@ -393,7 +397,9 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | Furtar - Status | Soberbo: Sua arrogância não admite que você se rebaixe. |
 | Rapidez - Astúcia | Hesitante: Você pensa de mais antes de agir. |
 </details>
-### Guarda Baixa: Desvantagem de Habilidade de Nível I
+### Guarda Baixa
+
+**Desvantagem de Habilidade de Nível I**
 
 - **Defeito I:** Você não soma uma das Habilidades na Defesa de Combate/Intriga.
 
@@ -409,7 +415,9 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | DI - Percepção | Introspectivo: Você está focado apenas nos seus pensamentos. |
 | DI - Status | Humilde: Você não deixa sua posição subir a cabeça. |
 </details>
-### Guarda Baixa: Desvantagem de Astúcia, Percepção e Status de Nível II
+### Guarda Baixa
+
+**Desvantagem de Astúcia, Percepção e Status de Nível II**
 
 - **Defeito I:** Avoado(Inabilidade) ou Egocentrico(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Você não soma Astúcia na Defesa em Intriga contra uma manobra de intriga.
@@ -453,7 +461,9 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | Provocar | Orgulhoso: Você reage exageradamente a insultos ou provocações, sentindo-se obrigado a revidar. |
 | Seduzir | Insegurança: Você aceita qualquer migalha de afeto. |
 </details>
-### Guarda Baixa: Desvantagem de Especialidade de Nível I ou II
+### Guarda Baixa
+
+**Desvantagem de Especialidade de Nível I ou II**
 
 - **Defeito I:** Reduz o passivo de uma Especialidade relevante pela Metade arredondado para baixo.
 
@@ -480,7 +490,9 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | Esgueirar | Atrapalhado: Você não consegue ser discreto. |
 | Notar | Caolho: Você perdeu a visão de um dos olhos. |
 </details>
-### Inabilidade: Desvantagem de Habilidade de Nível I
+### Inabilidade
+
+**Desvantagem de Habilidade de Nível I**
 
 ## Desvantagens de Poderes
 

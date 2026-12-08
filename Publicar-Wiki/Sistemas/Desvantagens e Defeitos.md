@@ -97,9 +97,9 @@ Cada defeito novo pode se tornar uma nova desvantagem ou “progredir” de nív
 
 ## Um exemplo montado
 
-Hemofobia: Desvantagem de Vontade de Nível III
+Hemofobia
 
-Descrição: Você tem medo irracional de sangue e congela quando o vê.
+**Desvantagem de Vontade de Nível III:** Você tem medo irracional de sangue e congela quando o vê.
 
 - **Defeito I:** Gatilho na presença de sangue.
 - **Defeito II:** Mente Fraca
@@ -107,6 +107,6 @@ Descrição: Você tem medo irracional de sangue e congela quando o vê.
 
 ## Como ler uma entrada
 
-Cada desvantagem é apresentada assim: o nome, depois "Desvantagem de [Atributo] de Nível [I, II ou III]", depois a descrição e os Defeitos I, II e III. Cada Defeito traz só o nome, o tipo e a condição, sem repetir o que cada defeito faz. O efeito de cada defeito está definido uma vez só, no tipo dele.
+Cada desvantagem é apresentada assim: o nome como título, depois "Desvantagem de [Atributo] de Nível [I, II ou III]: [descrição]" e os Defeitos I, II e III. Cada Defeito traz só o nome, o tipo e a condição, sem repetir o que cada defeito faz. O efeito de cada defeito está definido uma vez só, no tipo dele.
 
 Veja a lista completa em [[Sistemas/Lista de Desvantagens|Lista de Desvantagens]].
