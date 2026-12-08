@@ -20,9 +20,9 @@ Toda cena de interação interpessoal, conflito político ou negociação entre 
 
 ### 1.1. As Três Fases da Cena
 
-1. **1º Introdução:** Os personagens são apresentados e descritos quanto às suas vestimentas, postura física, linguagem corporal e expressões iniciais.
-2. **2º Diálogo:** Interação interpretativa livre entre os interlocutores até o encerramento da cena ou ocorrência de um **Impasse**. O Narrador avalia a intenção, a estratégia e a Proximidade Emocional adotada.
-3. **3º Intriga:** Inicia-se mediante um **Impasse** ou ao término natural do Diálogo. O Narrador estabelece a duração da intriga (geralmente de **2 a 5 turnos**), determina a **Proximidade Emocional** e o **Tratamento** oferecido, e os jogadores rolam suas **Iniciativas** e **Manobras**.
+1. **Introdução:** Os personagens são apresentados e descritos quanto às suas vestimentas, postura física, linguagem corporal e expressões iniciais.
+2. **Diálogo:** Interação interpretativa livre entre os interlocutores até o encerramento da cena ou ocorrência de um **Impasse**. O Narrador avalia a intenção, a estratégia e a Proximidade Emocional adotada.
+3. **Intriga:** Inicia-se mediante um **Impasse** ou ao término natural do Diálogo. O Narrador estabelece a duração da intriga (geralmente de **2 a 5 turnos**), determina a **Proximidade Emocional** e o **Tratamento** oferecido, e os jogadores rolam suas **Iniciativas** e **Manobras**.
 
 > **Impasse:** Ocorre quando se torna inviável prosseguir com a interpretação pura sem antes definir sistematicamente as consequências de influência e impacto psicológico entre as partes.
 
