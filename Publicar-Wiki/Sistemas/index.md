@@ -1,5 +1,5 @@
 ---
-title: Sistemas e Legados
+title: Sistemas
 description: Índice de regras e marcadores de feitos autorizados para divulgação.
 aliases: []
 ---
