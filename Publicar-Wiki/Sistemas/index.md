@@ -10,6 +10,7 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 
 ## Regras disponíveis
 
+- [[Sistemas/Testes Padrão|Testes Padrão]] — rolagem básica, graus de sucesso e a escada de dificuldade.
 - [[Sistemas/Sistema de Combate|Sistema de Combate]] — estrutura de turnos, economia de ações, iniciativa, intenções e manobras.
 - [[Sistemas/Sistema de Intriga|Sistema de Intriga]] — fluxo de cena social, tratamento, valor de postura e manobras de influência.
 - [[Sistemas/Qualidades Fortuna|Qualidades Fortuna (Adaptação 1997)]] — qualidades sociais, de vivência, aparência, contatos, recursos e fama disponíveis no sistema (sem poderes).
