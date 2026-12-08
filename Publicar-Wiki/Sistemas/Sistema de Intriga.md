@@ -36,10 +36,10 @@ O tom percebido durante a fase de Diálogo converte-se no **Tratamento** mecâni
 
 | Nível de Tratamento | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|Valor de Postura (VP)]] | Descrição do Tom | Exemplo Cênico |
 | :------------------ | :-------------------: | :----------------------------------------------------- | :------------------------------------------------ |
-| **Solenidade** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 7** | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência com um Rei em seu trono. |
+| **Solenidade** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 7** | Polidez absoluta, protocolo estrito e máximo respeito. | Audiência formal com uma autoridade (diretor, juiz, prefeito). |
 | **Formal** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 5** | Educação refinada, compostura profissional. | Comerciante atendendo cliente de alto status. |
-| **Informal** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 3** | Linguagem despojada, irreverente ou cotidiana. | Conversa entre amigos em uma taverna. |
-| **Emocional** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 1** | Emoções à flor da pele, descontrole ou tensão verbal. | Discussão acalorada ou briga de taverna. |
+| **Informal** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 3** | Linguagem despojada, irreverente ou cotidiana. | Conversa entre amigos em um bar. |
+| **Emocional** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 1** | Emoções à flor da pele, descontrole ou tensão verbal. | Discussão acalorada ou briga de bar. |
 | **Animalesco** | **[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 0** | Ausência total de civilidade ou pudor. | Violência verbal, escatologia e intimidação crua. |
 
 ### 2.2. Mecânica do Valor de Postura
@@ -366,9 +366,7 @@ Aplicam-se integralmente as regras do sistema padrão, efetuando a substituiçã
 ```
 [ Intimidar / Incitar / Provocar ]  ──>  Treinar
 [ Charme / Barganha / Seduzir ]     ──>  Encantar
-[ Convencer ]                       ──>  Cavalgar (se montado)
 [ Persuasão / Manipulação / Status ] ──>  Lidar com Animais
-[ Criação / Reputação ]              ──>  Acuc (animais) ou Dracônico (dragões)
 ```
 
 * **Intriga Rápida com Animais:** `Lidar com Animais` vs. `Vontade do Animal`.
@@ -384,26 +382,25 @@ Aplicam-se integralmente as regras do sistema padrão, efetuando a substituiçã
 
 ---
 
-### 7.2. Intriga por Cartas
-Utilizada em comunicações à distância por mensageiros ou corvos. O remetente estabelece o Tipo de Iniciativa (**[[Sistemas/Sistema de Intriga#58-ponderar|Ponderar]]**, **[[Sistemas/Sistema de Intriga#53-etiqueta|Etiqueta]]** ou **[[Sistemas/Sistema de Intriga#54-escudo-de-reputação|Escudo de Reputação]]**) e o Tratamento da missiva com base na sua **Graduação no Idioma**.
+### 7.2. Intriga por Texto
+Utilizada em comunicações à distância por texto (mensagens, e-mail). O remetente estabelece o Tipo de Iniciativa (**[[Sistemas/Sistema de Intriga#58-ponderar|Ponderar]]**, **[[Sistemas/Sistema de Intriga#53-etiqueta|Etiqueta]]** ou **[[Sistemas/Sistema de Intriga#54-escudo-de-reputação|Escudo de Reputação]]**) e o Tratamento da mensagem com base na sua **Graduação no Idioma**.
 
-#### Tabela de Redação e Envio de Missivas
+#### Tabela de Redação e Envio de Mensagens
 
-| Graduação no Idioma | Tratamento Máximo Oferecido | Manobras por Hora de Escrita | Máx. Manobras por Corvo | Máx. Manobras por Mensageiro |
+| Graduação no Idioma | Tratamento Máximo Oferecido | Manobras por Hora de Escrita | Máx. Manobras por Mensagem | Máx. Manobras por E-mail |
 | :---: | :---: | :---: | :---: | :---: |
 | **Graduação 2** | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 3 (Informal) | 1 Manobra | 1 Manobra | 4 Manobras |
 | **Graduação 3** | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 5 (Formal) | 2 Manobras | 3 Manobras | 5 Manobras |
 | **Graduação 4+** | [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] 7 (Solenidade) | 3 Manobras | 5 Manobras | 6 Manobras |
 
-* **Penalidade de Tratamento:** Redigir em Tratamento Solene impõe $-2$ Manobras/hora; Tratamento Formal impõe $-1$ Manobra/hora. Se o resultado de Manobras/hora for $0$, a carta não pode ser escrita.
-* **Bônus de Sotsu:** Escrever no idioma Sotsu concede $+1$ Manobra no limite máximo por corvo ou mensageiro.
+* **Penalidade de Tratamento:** Redigir em Tratamento Solene impõe $-2$ Manobras/hora; Tratamento Formal impõe $-1$ Manobra/hora. Se o resultado de Manobras/hora for $0$, a mensagem não pode ser escrita.
 * **Restrições:** O remetente não pode utilizar Tratamento Animalesco e rola a perícia `Idioma` no lugar de Persuasão/Manipulação.
-* **Reação do Destinatário:** Ao ler a carta, o destinatário pode aceitar a intriga, **[[Sistemas/Sistema de Intriga#57-teimar|Teimar]]** para resistir, ou tentar **[[Sistemas/Sistema de Intriga#510-sair-da-intriga--iniciar-combate|Sair da Intriga]]** (substituindo Agilidade+Rapidez por `Idioma + Dedicação` contra Dificuldade Desafiadora 9). Se a carta possuir o Tratamento adequado, a intriga nunca é reduzida a menos de 1 turno.
+* **Reação do Destinatário:** Ao ler a mensagem, o destinatário pode aceitar a intriga, **[[Sistemas/Sistema de Intriga#57-teimar|Teimar]]** para resistir, ou tentar **[[Sistemas/Sistema de Intriga#510-sair-da-intriga--iniciar-combate|Sair da Intriga]]** (substituindo Agilidade+Rapidez por `Idioma + Dedicação` contra Dificuldade Desafiadora 9). Se a mensagem possuir o Tratamento adequado, a intriga nunca é reduzida a menos de 1 turno.
 
 ---
 
-### 7.3. Intriga com Livros
-Ocorre quando um personagem estuda tomos e manuscritos para extrair conhecimento. O autor do livro atua como o interlocutor passivo.
+### 7.3. Intriga com Fontes Escritas
+Ocorre quando um personagem estuda uma fonte escrita (livro, artigo, site, revista) para extrair conhecimento. O autor da fonte atua como o interlocutor passivo.
 
 * **Teste de Leitura:** `Conhecimento + Pesquisa` vs. Dificuldade por Tempo Gasto.
 * **Tabela de Tempo de Leitura:**
@@ -411,16 +408,16 @@ Ocorre quando um personagem estuda tomos e manuscritos para extrair conhecimento
   * **Desafiadora (9):** 2 períodos ao longo de 3 dias $\implies$ O Autor executa **3 Manobras**.
   * **Difícil (15):** 1 período do dia (3 horas em 1 dia) $\implies$ O Autor executa **2 Manobras**.
   * **Heroica (21):** Mínimo de 1 hora de leitura contínua $\implies$ O Autor executa **1 Manobra**.
-* **Mecânica de Resolução:** Cada GS obtido no teste de Pesquisa autoriza o leitor a fazer **1 pergunta direta** ao conteúdo do livro. O leitor não pode influenciar o autor, mas pode ter sua [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] reduzida pelas ideias do livro.
+* **Mecânica de Resolução:** Cada GS obtido no teste de Pesquisa autoriza o leitor a fazer **1 pergunta direta** ao conteúdo da fonte. O leitor não pode influenciar o autor, mas pode ter sua [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] reduzida pelas ideias da fonte.
 * **Falha Crítica:** O leitor absorve conclusões distorcidas transmitidas por uma projeção mental fictícia ("vozes da sua cabeça").
-* **Bônus de Erudição:** Recebe $+1B$ no teste para cada 2 graduações que possuir no Idioma do livro.
+* **Bônus de Erudição:** Recebe $+1B$ no teste para cada 2 graduações que possuir no Idioma da fonte.
 
 ---
 
 ## 8. REGRAS COMPLEMENTARES E IDIOMAS
 
 ### 8.1. Efeitos de Idioma
-* **Barreira Linguística:** Se o interlocutor não compreender o idioma utilizado pelo atacante, o atacante sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação e fica impedido de participar de intrigas por Cartas ou Livros.
+* **Barreira Linguística:** Se o interlocutor não compreender o idioma utilizado pelo atacante, o atacante sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação e fica impedido de participar de intrigas por Texto ou Fontes Escritas.
 * **Idioma Natal:** A graduação no idioma natal do personagem equivale à sua graduação total na perícia `Idioma - 1`.
 * **Bônus de Erudição:** Demonstrar domínio de idiomas acadêmicos ou rituais concede $+1B$ durante toda a intriga para cada 2 graduações no idioma utilizado nos Diálogos nos seguintes contextos:
   * **Dracônico:** Em interações com a nobreza de Ardem ($Status \ge 4$) ou em intrigas com Dragões.
