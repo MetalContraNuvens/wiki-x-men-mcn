@@ -23,10 +23,10 @@ Uma Desvantagem é um conjunto de Defeitos que representam limitações mecânic
 ### Desbalanceamento
 (prejudica apenas os testes ativos)
 
-- **Defeito I:** Você recebe -X em qualquer teste de Habilidade sendo X igual a sua graduação em outra Habilidade que você possua ao menos 5 graduações.
-- **Defeito II:** Você recebe -X em qualquer teste de Especialidade sendo X igual a sua graduação em outra Habilidade que você possua ao menos 5 graduações.
-- **Defeito II:** Você recebe +1R6 em um teste de Habilidade para cada graduação em outra Habilidade que você possua ao menos 5 graduações.
-- **Defeito III:** Você recebe +1R6 em um teste de Especialidade para cada graduação em outra Habilidade que você possua ao menos 5 graduações.
+- **Defeito I:** Você recebe -X em qualquer teste de Atributo sendo X igual a sua graduação em outro Atributo que você possua ao menos 5 graduações.
+- **Defeito II:** Você recebe -X em qualquer teste de Especialidade sendo X igual a sua graduação em outro Atributo que você possua ao menos 5 graduações.
+- **Defeito II:** Você recebe +1R6 em um teste de Atributo para cada graduação em outro Atributo que você possua ao menos 5 graduações.
+- **Defeito III:** Você recebe +1R6 em um teste de Especialidade para cada graduação em outro Atributo que você possua ao menos 5 graduações.
 - **Defeito III:** Defeito II com compensação.
 - **Defeito III:** Defeito II em uma condição específica.
 ### Gatilho
@@ -38,14 +38,14 @@ Uma Desvantagem é um conjunto de Defeitos que representam limitações mecânic
 ### Guarda Baixa
 (prejudica apenas os valores passivos)
 
-- **Defeito I:** Você não soma uma das Habilidades na DC ou DI.
+- **Defeito I:** Você não soma um dos Atributos na DC ou DI.
 - **Defeito I:** Reduz o passivo de uma Especialidade pela Metade arredondado para baixo para resistir a algumas manobras frequentes.
-- **Defeito II:** Você não soma uma das Habilidades na DC ou DI contra uma manobra específica.
+- **Defeito II:** Você não soma um dos Atributos na DC ou DI contra uma manobra específica.
 - **Defeito II:** Reduz o passivo de uma Especialidade pela Metade arredondado para baixo para resistir a algumas manobras ocasionais.
 ### Inabilidade
 (prejudica simultâneamente ativo e passivo de forma mais leve em relação a Desbalanceamento/Guarda Baixa)
 
-- **Defeito I:** -1 graduação em uma Habilidade, ou seja: Você sofre -1D em todos os testes envolvendo a habilidade, ao calcular o resultado do seu teste passivo com a habilidade, você trata-a como se fosse 1 ponto menor. Por exemplo, se tem Agilidade 3 e uma inabilidade nesta habilidade, desconte -4 no passivo de Agilidade. Você também reduz quaisquer características derivadas (como Defesa em Combate ou Dano de Arma) em 1. Na pratica, o atributo passa a contar 1 a menos da graduação atual para tudo exceto como requisitos de qualidades e desvantagens.
+- **Defeito I:** -1 graduação em um Atributo, ou seja: Você sofre -1D em todos os testes envolvendo o atributo, ao calcular o resultado do seu teste passivo com o atributo, você trata-o como se fosse 1 ponto menor. Por exemplo, se tem Agilidade 3 e uma inabilidade neste atributo, desconte -4 no passivo de Agilidade. Você também reduz quaisquer características derivadas (como Defesa em Combate ou Dano de Arma) em 1. Na pratica, o atributo passa a contar 1 a menos da graduação atual para tudo exceto como requisitos de qualidades e desvantagens.
 - **Defeito II:** Defeito I de Inabilidade quando em uma condição específica.
 - **Defeito III:** Defeito I de Inabilidade mas com alguma compensação.
 
@@ -59,7 +59,7 @@ Quando um slot aponta para outra **Desvantagem**, a referência é um ponteiro, 
 
 ## Limite
 
-O número máximo de **Defeitos** que um personagem pode ter em uma habilidade é igual à graduação da habilidade menos 1. Por exemplo, um personagem com 2 em Atletismo só pode ter 1 defeito em Atletismo.
+O número máximo de **Defeitos** que um personagem pode ter em um atributo é igual à graduação do atributo menos 1. Por exemplo, um personagem com 2 em Atletismo só pode ter 1 defeito em Atletismo.
 
 ## Restrição
 

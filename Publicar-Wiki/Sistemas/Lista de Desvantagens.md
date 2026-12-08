@@ -109,7 +109,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 - **Defeito I:** Gatilho até utilizar a manobra que sacia seu impulso pela primeira vez. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no proximo turno.
 - **Defeito II:** Gatilho até utilizar a manobra que sacia seu impulso. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no proximo turno.
 
-| Habilidade | Desvantagem |
+| Atributo | Desvantagem |
 |---|---|
 | Barganha | Inconveniente: Você põe um preço em tudo. |
 | Charme | Carente: Você precisa que as pessoas gostem de você. |
@@ -333,18 +333,18 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Desbalanceamento
 
-**Desvantagem de Habilidade ou Especialidade de Nível variável**
+**Desvantagem de Atributo ou Especialidade de Nível variável**
 
-- **Defeito I:** Você recebe -X em qualquer teste de Habilidade sendo X igual a sua graduação em outra Habilidade que você possua ao menos 5 graduações.
-- **Defeito II:** Você recebe +1R6 em um teste de Habilidade para cada graduação em outra Habilidade que você possua ao menos 5 graduações.
+- **Defeito I:** Você recebe -X em qualquer teste de Atributo sendo X igual a sua graduação em outro Atributo que você possua ao menos 5 graduações.
+- **Defeito II:** Você recebe +1R6 em um teste de Atributo para cada graduação em outro Atributo que você possua ao menos 5 graduações.
 
-- **Defeito II:** Você recebe -X em qualquer teste de Especialidade sendo X igual a sua graduação em outra Habilidade que você possua ao menos 5 graduações.
-- **Defeito III:** Você recebe +1R6 em um teste de Especialidade para cada graduação em outra Habilidade que você possua ao menos 5 graduações.
+- **Defeito II:** Você recebe -X em qualquer teste de Especialidade sendo X igual a sua graduação em outro Atributo que você possua ao menos 5 graduações.
+- **Defeito III:** Você recebe +1R6 em um teste de Especialidade para cada graduação em outro Atributo que você possua ao menos 5 graduações.
 
 <details>
 <summary>Ver lista completa de Desbalanceamento</summary>
 
-| Habilidade | Desvantagem |
+| Atributo | Desvantagem |
 |---|---|
 | Agilidade - Atletismo | Brutamontes: Seus movimentos são lentos devido ao seu grande porte. |
 | Agilidade - Percepção | Desasado (apenas warg): Você está tão habituado a se orientar aos olhos de aves que tropeça com suas pernas. |
@@ -400,9 +400,9 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Guarda Baixa
 
-**Desvantagem de Habilidade de Nível I**
+**Desvantagem de Atributo de Nível I**
 
-- **Defeito I:** Você não soma uma das Habilidades na Defesa de Combate/Intriga.
+- **Defeito I:** Você não soma um dos Atributos na Defesa de Combate/Intriga.
 
 <details>
 <summary>Ver lista completa de Guarda Baixa</summary>
@@ -496,14 +496,14 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Inabilidade
 
-**Desvantagem de Habilidade de Nível I**
+**Desvantagem de Atributo de Nível I**
 
 ## Desvantagens de Poderes
 
 <details>
 <summary>Ver lista completa de Inabilidade</summary>
 
-| Habilidade | Desvantagem |
+| Atributo | Desvantagem |
 |---|---|
 | Agilidade | Desajeitado: Você é atrapalhado e vive tropeçando. |
 | Astucia | Avoado: Sua mente voa longe, e você tem dificuldade de lembrar de pequenos detalhes. |
@@ -525,7 +525,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 | Vigor | Franzino: Você não está em boa condição física. |
 | Vontade | Condescendente: Você se dobra facilmente. |
 
-| Habilidade (Defeito II) | Desvantagem |
+| Atributo (Defeito II) | Desvantagem |
 |---|---|
 | Atletismo | Criotérmico: Seu metabolismo desacelera no Calor. |
 | Idioma | Mãos Suadas: Você sempre borra a tinta quanto está com calor. |
