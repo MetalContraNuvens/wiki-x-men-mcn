@@ -90,9 +90,9 @@ A **Frustração** é a salvaguarda final para impedir a derrota imediata quando
 Ao ser derrotado, o personagem deve aceitar Níveis de Efetividade da Intriga (NEI) para absorver a Influência excedente até que sua [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] retorne a um valor maior que zero.
 
 $$ \begin{aligned}
-\mathbf{1º\ NEI} &\implies \text{Reduz } (2 + \text{[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]]}) \text{ de Influência} \\
-\mathbf{2º\ NEI} &\implies \text{Reduz } (3 + \text{[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]]}) \text{ de Influência} \\
-\mathbf{3º\ NEI} &\implies \text{Reduz } (5 + \text{[[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]]}) \text{ de Influência} \\
+\mathbf{1º\ NEI} &\implies \text{Reduz } (2 + \text{VP}) \text{ de Influência} \\
+\mathbf{2º\ NEI} &\implies \text{Reduz } (3 + \text{VP}) \text{ de Influência} \\
+\mathbf{3º\ NEI} &\implies \text{Reduz } (5 + \text{VP}) \text{ de Influência} \\
 \mathbf{4º\ NEI} &\implies \text{Reduz toda a Influência restante (Capitulação Absoluta)}
 \end{aligned}$$
 
@@ -140,7 +140,7 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
   * *1 GS:* Substitui a Influência da Manobra pelo Dano da Arma.
   * *2 GS:* Soma o Dano da Arma nos testes de Persuasão/Manipulação ($-1$ por metro além do alcance).
   * *3 GS:* Permite realizar uma *Intriga Rápida com Atletismo*.
-  * *4 GS:* Impõe $+1\text{ [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}$ no alvo para cada ponto de VA que você possuir.
+  * *4 GS:* Impõe $+1\text{ DI}$ no alvo para cada ponto de VA que você possuir.
 
 ### 5.3. Etiqueta
 * **Teste:** `Status + Criação` vs. `Defesa de Intriga (DI)`.
@@ -188,7 +188,7 @@ O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultad
 * **Resultados por GS:**
   * *Falha Crítica:* VA se torna 0 e [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] se reduz a 1 imediato.
   * *Falha:* Substitui a [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] atual pelo resultado numérico do teste.
-  * *1 GS:* $+1\text{ [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}$ por Grau de Sucesso obtido.
+  * *1 GS:* $+1\text{ DI}$ por Grau de Sucesso obtido.
   * *2 GS:* Aceita 1 ponto de [[Sistemas/Sistema de Intriga#33-frustração|Frustração]] desvinculado dos seus Traços de Personalidade.
   * *3 GS:* Sempre que o interlocutor sofrer Falha Crítica ao tentar influenciá-lo, recupere toda a [[Sistemas/Sistema de Intriga#32-compostura|Compostura]].
   * *4 GS:* Aceita [[Sistemas/Sistema de Intriga#33-frustração|Frustração]] adicional sem relação com Traços de Personalidade.
@@ -247,8 +247,8 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Oferece algo que o alvo almeja intensamente.
   * $+3$: Oferta generosa para os padrões do alvo.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Proposta vergonhosa, desonrosa ou desagradável.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+12$: Exige que o alvo abra mão de algo com profundo apego emocional.
+  * $\text{DI}+3$: Proposta vergonhosa, desonrosa ou desagradável.
+  * $\text{DI}+12$: Exige que o alvo abra mão de algo com profundo apego emocional.
 * **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
   * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um mau negócio; cumprirá até encontrar a primeira oportunidade de abandonar o acordo.
   * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera uma troca justa; só voltará atrás se descobrir fraude ou engano.
@@ -264,8 +264,8 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Alvo considera você um amigo íntimo; ou oferta de presente altamente desejado.
   * $+3$: Compartilham interesses em comum; ou oferta de presente simpático.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Alvo possui interesses opostos aos seus.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Alvo considera que "não pega bem" andar com você ou o vê como inimigo.
+  * $\text{DI}+3$: Alvo possui interesses opostos aos seus.
+  * $\text{DI}+6$: Alvo considera que "não pega bem" andar com você ou o vê como inimigo.
 * **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
   * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Releva pequenas gafes cometidas no Diálogo; pode acompanhá-lo por mais alguns minutos.
   * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Perdoa ofensas moderadas do Diálogo; pode acompanhá-lo por mais 1 hora.
@@ -281,8 +281,8 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Argumentos sustentados por provas físicas ou evidências irrefutáveis.
   * $+3$: Argumentos reforçam as crenças fundamentais do alvo.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Argumentos enfraquecem as crenças fundamentais do alvo.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Argumentos não desqualificam as contraprovas que o alvo possui.
+  * $\text{DI}+3$: Argumentos enfraquecem as crenças fundamentais do alvo.
+  * $\text{DI}+6$: Argumentos não desqualificam as contraprovas que o alvo possui.
 * **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
   * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Enxerga sentido parcial; segue a lógica até surgir a primeira variável não citada.
   * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Acredita na razão das palavras; segue o raciocínio até que a lógica seja desacreditada.
@@ -298,8 +298,8 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Imputações confirmam o que o alvo já suspeitava sobre o terceiro.
   * $+3$: Imputações alinham-se perfeitamente com o senso moral do alvo.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Imputações são irrelevantes para o senso moral do alvo.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Imputações contrariam abertamente as opiniões prévias do alvo.
+  * $\text{DI}+3$: Imputações são irrelevantes para o senso moral do alvo.
+  * $\text{DI}+6$: Imputações contrariam abertamente as opiniões prévias do alvo.
 * **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
   * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Toma atitudes a favor/contra a facção apontada até que se torne um inconveniente.
   * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Atua ativamente a favor/contra desde que não gere grandes riscos pessoais.
@@ -315,8 +315,8 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Alvo está lesionado, indefeso ou em menor número severo.
   * $+3$: Alvo está ferido, cansado ou desarmado.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Alvo possui proteção, escolta ou armas relevantes.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Alvo está em maior número evidente.
+  * $\text{DI}+3$: Alvo possui proteção, escolta ou armas relevantes.
+  * $\text{DI}+6$: Alvo está em maior número evidente.
 * **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
   * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Sente-se ameaçado; retira-se do local rapidamente (podendo atacar para abrir caminho).
   * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Busca afastar-se sem confronto; entrega pertences ou revela informações para se livrar do agressor.
@@ -332,8 +332,8 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Alvo já estava prestes a agir e a provocação serviu como gatilho imediato.
   * $+3$: Insulto atinge pontos emocionais sensíveis do alvo.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Insulto atinge aspectos sobre os quais o alvo possui alta auto-estima.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Alvo encontrava-se em um estado emocional oposto à provocação.
+  * $\text{DI}+3$: Insulto atinge aspectos sobre os quais o alvo possui alta auto-estima.
+  * $\text{DI}+6$: Alvo encontrava-se em um estado emocional oposto à provocação.
 * **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
   * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Impulsionado a uma ação curta e imediata sem risco à vida (sem teste de Coragem).
   * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Impulsionado a agir por até 2 horas, aceitando risco moderado (Coragem 9).
@@ -349,9 +349,9 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 * **Modificadores Situacionais:**
   * $+6$: Ambos já estavam dispostos à interação romântica/sexual.
   * $+3$: Compatibilidade presente, ambiente privado ou alvos embriagados.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+3$: Risco de interrupção imediata por terceiros.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+6$: Presença de familiares ou do parceiro romântico oficial do alvo.
-  * $\text{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]]}+12$: Incompatibilidade de orientação sexual ou aversão física total.
+  * $\text{DI}+3$: Risco de interrupção imediata por terceiros.
+  * $\text{DI}+6$: Presença de familiares ou do parceiro romântico oficial do alvo.
+  * $\text{DI}+12$: Incompatibilidade de orientação sexual ou aversão física total.
 * **Efeitos por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
   * **1 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Encantado; mantém pudor e cortesia formal, oferecendo pequenas gentilezas.
   * **2 [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]:** Excitado; mantém tom formal, mas concede favores maiores em até 2 horas.
@@ -375,7 +375,7 @@ Aplicam-se integralmente as regras do sistema padrão, efetuando a substituiçã
 
 * **Intriga Rápida com Animais:** `Lidar com Animais` vs. `Vontade do Animal`.
 * **Atuação Passiva:** Substituída por `Dedicação Passiva`.
-* **Cálculo da [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|Defesa de Intriga (DI)]] do Animal:** $\mathbf{[[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] = Vontade - Ast\acute{u}cia}$.
+* **Cálculo da [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|Defesa de Intriga (DI)]] do Animal:** $\mathbf{DI = Vontade - Ast\acute{u}cia}$.
 
 | Patamar de Dificuldade | Faixa de Resultado ($\mathbf{Vontade - Ast\acute{u}cia}$) |
 | :---: | :---: |
