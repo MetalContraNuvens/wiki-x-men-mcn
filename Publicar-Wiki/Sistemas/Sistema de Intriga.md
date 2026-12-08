@@ -89,12 +89,10 @@ A **Frustração** é a salvaguarda final para impedir a derrota imediata quando
 
 Ao ser derrotado, o personagem deve aceitar Níveis de Efetividade da Intriga (NEI) para absorver a Influência excedente até que sua [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] retorne a um valor maior que zero.
 
-$$ \begin{aligned}
-\mathbf{1º\ NEI} &\implies \text{Reduz } (2 + \text{VP}) \text{ de Influência} \\
-\mathbf{2º\ NEI} &\implies \text{Reduz } (3 + \text{VP}) \text{ de Influência} \\
-\mathbf{3º\ NEI} &\implies \text{Reduz } (5 + \text{VP}) \text{ de Influência} \\
-\mathbf{4º\ NEI} &\implies \text{Reduz toda a Influência restante (Capitulação Absoluta)}
-\end{aligned}$$
+- **1º NEI:** Reduz (2 + [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]]) de Influência.
+- **2º NEI:** Reduz (3 + [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]]) de Influência.
+- **3º NEI:** Reduz (5 + [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]]) de Influência.
+- **4º NEI:** Reduz toda a Influência restante (Capitulação Absoluta).
 
 > **Obrigatoriedade Interpretativa:** Ao aceitar um NEI, o jogador fica estritamente vinculado à consequência da Manobra. O descumprimento ou má interpretação das obrigações do NEI autoriza o Narrador a impor pontos de [[Sistemas/Sistema de Intriga#33-frustração|Frustração]] adicionais na narrativa.
 
