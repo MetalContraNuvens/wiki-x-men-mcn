@@ -44,13 +44,13 @@ A passagem dimensional sofre uma sobrecarga desestabilizadora: em meio a um turb
 Roque: Vamos lá, dia 7 de outubro, jogando Fernando, Bruno, Renzen, Ed e Kojiro. Começando contigo, Fernando, já que os outros estão ausentes só para registrar. O que tu lembra do teu último jogo? Foi o jogo que tu jogou com o Kyra.
 Fernando: Isso. Bom, após a situação lá do meu retorno, eu fui ver o bashing, e eu encontrei o personagem do...
 Roque: O Dr. Grizzly.
-Fernando: do Caio, que eu não lembro o nome, Grease, acho que é. Dr. Grease. E ele tinha um emblema ali do andar, da partição do hospital que era relacionada aos mutantes, então eu reconheci aquilo e eu entendi que ele queria saber mais ali sobre como eu tinha feito, tinha trazido ele de volta do coma, então eu expliquei um pouco sobre a minha mutação, como que eu consegui entrar no inconsciente dele, nos sonhos, e despertar. Ele ficou meio, o bashing ficou meio ressabiado ainda, mas eu consegui acalmar e falar que o Grease tava ali pra ajudar e que a X-Corp iria, pra ele confiar em mim, que a X-Corp iria tentar fazer o máximo pra retornar os movimentos dele e tal. Eu e o Grease conversamos um pouco sobre a questão do gene dele, que poderia ser ativado ali, né? E aí eu resolvi, eu sugeri mostrar pra ele na prática como ele se imaginava, então ele nos deu uma anestesia ali, um sonífero, e nós dormimos. Fomos por meu
+Fernando: do Caio, que eu não lembro o nome, Greeze, acho que é. Dr. Greeze. E ele tinha um emblema ali do andar, da partição do hospital que era relacionada aos mutantes, então eu reconheci aquilo e eu entendi que ele queria saber mais ali sobre como eu tinha feito, tinha trazido ele de volta do coma, então eu expliquei um pouco sobre a minha mutação, como que eu consegui entrar no inconsciente dele, nos sonhos, e despertar. Ele ficou meio, o bashing ficou meio ressabiado ainda, mas eu consegui acalmar e falar que o Greeze tava ali pra ajudar e que a X-Corp iria, pra ele confiar em mim, que a X-Corp iria tentar fazer o máximo pra retornar os movimentos dele e tal. Eu e o Greeze conversamos um pouco sobre a questão do gene dele, que poderia ser ativado ali, né? E aí eu resolvi, eu sugeri mostrar pra ele na prática como ele se imaginava, então ele nos deu uma anestesia ali, um sonífero, e nós dormimos. Fomos por meu
 Roque: Vocês dormiram e sonharam juntos.
-Fernando: sonho, primeiro fomos pro sonho do Grease, onde ele tinha um castelo oriental e ele estava operando o mesmo, a princípio. Ah, assim, eu deixei ele lá no meu sonho. Isso, reuni todo mundo, e isso daí no meu
+Fernando: sonho, primeiro fomos pro sonho do Greeze, onde ele tinha um castelo oriental e ele estava operando o mesmo, a princípio. Ah, assim, eu deixei ele lá no meu sonho. Isso, reuni todo mundo, e isso daí no meu
 Roque: O primeiro sonho foi o teu, que junto com... Na verdade, o primeiro sonho não foi do Grizzly, o Grizzly foi o último. O primeiro sonho foi do Bastien, que ele estava fugindo de moto. E aí você levou ele para o seu sonho e depois você foi buscar o Grizzly no sonho dele. Mas se você quiser pular essa parte para recapitular, é só... Quando tu passou, reuniu todo mundo. Tu reuniu os três nozão. E aí vocês foram acordados.
-Fernando: sonho o bashing estava encarnado como um cavaleiro, e ele lutou contra o Wives, mas ele sentiu ali aquela dor, aquele trauma, então nós fomos pro pro sonho dele, e lá nós pegamos as motos, fomos até o centro e conversamos mais um pouco, entendemos que pra que ele despertasse o gene mutante dele, ele teria que enfrentar sozinho, porque a dor ali, aquela situação iria poder, poderia acelerar o processo. Acho que ele entrou pela porta do trauma dele, e nós acordamos por um barulho, que era o tablet do Grease, que tinha, o professor X estava chamando ele lá, porque daí ele estava
+Fernando: sonho o bashing estava encarnado como um cavaleiro, e ele lutou contra o Wives, mas ele sentiu ali aquela dor, aquele trauma, então nós fomos pro pro sonho dele, e lá nós pegamos as motos, fomos até o centro e conversamos mais um pouco, entendemos que pra que ele despertasse o gene mutante dele, ele teria que enfrentar sozinho, porque a dor ali, aquela situação iria poder, poderia acelerar o processo. Acho que ele entrou pela porta do trauma dele, e nós acordamos por um barulho, que era o tablet do Greeze, que tinha, o professor X estava chamando ele lá, porque daí ele estava
 Roque: O Próspero X não te acordou, para deixar claro. Ele acordou com o Grizzly, especificamente, para uma emergência. E o Grizzly que decidiu te acordar. Teve essas duas etapas. E ele ia acordar também o cara. Ele ia também acordar o Bastien, mas você falou para deixar ele dormindo.
-Fernando: sentindo aquela situação lá. Uma coisa importante é que o Grease reparou por um momento que o tablet
+Fernando: sentindo aquela situação lá. Uma coisa importante é que o Greeze reparou por um momento que o tablet
 Roque: Isso, e aí o Grizzly foi para a emergência e você ficou para trás e não teve mais cena, né? Não, você está falando que o Grizzly, quando ele acordou, ele tinha desligado tudo ali
 Fernando: dele ficou sem funcionar, ou algo assim, que não tinha acontecido antes. Como eu não tinha ido ali
 Roque: para conseguir dormir em paz e ninguém ia acordar ele. Só que aquela porra ligou de alguma forma e acordou ele. Mas ele entendeu ali, ele supôs que era o seu X que fez isso. Tá, então... Eu não pretendo começar contigo, a menos que você queira, que você peça, eu não vou te privar disso, né? Exatamente de onde parou. Por mim, você vai continuar poucas horas depois. A menos que você queira fazer alguma coisa imediatamente depois que o Grizzly subiu para atender a emergência, só você e o Bastien ir dormindo, eu vou te contar o que aconteceu nessas entre horas aí, até o momento que eu vou fazer a primeira cena mesmo.
@@ -59,10 +59,10 @@ Roque: Não, você não foi na aula, não está pretendendo voltar,
 Fernando: coisas, mas só pra garantir que ele estava bem. Eu me debruço ali na maca, o lado dele falou,
 Roque: você continua ali para ver se ele está bem. Ele não acorda de imediato, ele está tendo um sonho ali bem intenso. Ele vai acordar e você sabe, você conhece seu poder, não precisa explicar, que no mundo dos sonhos é dez vezes mais devagar do que no mundo real. Então, se você esperou uma hora ali ele acordar, na verdade ele sonhou por dez horas ali. Embora, não necessariamente ele vai se lembrar de tudo, né? Ele não tenha os seus poderes. Mas é mesmo que você tenha dado um turno para ele, na verdade foi dez, quando você não deixou o Grizzly acordar ele. Só que ele não ficou alguns segundos ali dormindo, ele, como o Grizzly saiu apressado e a Nala ficou ali velando o sonho do Bastien até ele acordar, tu percebe ali que ele não chega a ser uma hora, mas por um bom tempo ali,
 Renzen: Fale a crítica rock sempre me fode.
-Roque: ele continua dormindo até acordar. E até ele acordar você percebe um sonho difícil, uma pessoa que realmente está tendo um pesadelo, que está se mexendo, tu vê que os olhos dele, aquele movimento heiné, movimento rápido dos olhos, enquanto ele está com as pálperas fechadas, ele está meio incomodado ali, mas o sedativo mantém ele acordado, mantém ele dormindo até ele acordar naturalmente. E quando ele acorda naturalmente, ele não acorda com susto, ele não acorda gritando, ele acorda meio lento, meio dopado mesmo, tal qual você também estava quando o Grizzly te acordou né, por mais que o Grizzly tenha te acordado ali e tal, você não está um pouco sob o efeito do sedativo, isso aí foi à tarde, tipo como você falou na hora da aula, vocês nem estavam com sono, vocês estavam dormindo ali pelo efeito das drogas. Então você ficou ali meio cochilando ali vendo, velando ele, e quando ele acorda ele acorda assim, meu sono é lento, você está sono lento ainda, mas você já está melhor, porque tu já está acordando há mais tempo, ele acorda aparentemente tranquilo, só que essa tranquilidade ali de vocês é só aí dentro, você já anotou do lado de fora o movimento apressado, porque não foi só o doutor Grizzly que foi chamado, enfermeira, os outros médicos, tem toda uma movimentação, tem uma agitação lá fora, como você sabe, o Grizzly foi acordado, foi chamado para uma emergência médica, e tudo lá fora, o quarto do Bastien está bem agitado, mas as persianas foram abaixadas, o quarto ainda está escuro, o Grizzly não acendeu quando ele saiu, a luz está apagada, a pouca luz que entra é a luz que passa por baixo da porta, a luz que passa pelas persianas, ali pela lateral da persiana, e da janela que também está com a persiana abaixada, mas está um pouquinho escurinho, está confortável ali dentro, todo o barulho da agitação lá fora, dos corredores e de alguma emergência que está rolando, mas aí naquela ilha de tranquilidade onde só tem você e o Bastien, ele acorda vagarosamente, sonolento, vira a cabeça, olha para você, cadê aqui a imagem dele, né, e ele fala, Renze, muta, ele de Nala, ele fala ali tentando recobrar, ele olha para você assim, Nala, eu sonhei com você, ele fala, você estava, você passou a noite aqui?
+Roque: ele continua dormindo até acordar. E até ele acordar você percebe um sonho difícil, uma pessoa que realmente está tendo um pesadelo, que está se mexendo, tu vê que os olhos dele, aquele movimento heiné, movimento rápido dos olhos, enquanto ele está com as pálperas fechadas, ele está meio incomodado ali, mas o sedativo mantém ele acordado, mantém ele dormindo até ele acordar naturalmente. E quando ele acorda naturalmente, ele não acorda com susto, ele não acorda gritando, ele acorda meio lento, meio dopado mesmo, tal qual você também estava quando o Grizzly te acordou né, por mais que o Grizzly tenha te acordado ali e tal, você não está um pouco sob o efeito do sedativo, isso aí foi à tarde, tipo como você falou na hora da aula, vocês nem estavam com sono, vocês estavam dormindo ali pelo efeito das drogas. Então você ficou ali meio cochilando ali vendo, velando ele, e quando ele acorda ele acorda assim, meu sono é lento, você está sono lento ainda, mas você já está melhor, porque tu já está acordando há mais tempo, ele acorda aparentemente tranquilo, só que essa tranquilidade ali de vocês é só aí dentro, você já anotou do lado de fora o movimento apressado, porque não foi só o doutor Grizzly que foi chamado, enfermeira, os outros médicos, tem toda uma movimentação, tem uma agitação lá fora, como você sabe, o Grizzly foi acordado, foi chamado para uma emergência médica, e tudo lá fora, o quarto do Bastien está bem agitado, mas as persianas foram abaixadas, o quarto ainda está escuro, o Grizzly não acendeu quando ele saiu, a luz está apagada, a pouca luz que entra é a luz que passa por baixo da porta, a luz que passa pelas persianas, ali pela lateral da persiana, e da janela que também está com a persiana abaixada, mas está um pouquinho escurinho, está confortável ali dentro, todo o barulho da agitação lá fora, dos corredores e de alguma emergência que está rolando, mas aí naquela ilha de tranquilidade onde só tem você e o Bastien, ele acorda vagarosamente, sonolento, vira a cabeça, olha para você, cadê aqui a imagem dele, né, e ele fala, Renzen, muta, ele de Nala, ele fala ali tentando recobrar, ele olha para você assim, Nala, eu sonhei com você, ele fala, você estava, você passou a noite aqui?
 Fernando: então espero que tenha sido bom, você dormiu bastante até. Bom, agora ainda não é noite,
 Roque: Claramente ele não sabe se é de manhã, se é de tarde, ele está meio grog,
-Fernando: nós passamos a manhã, e tarde talvez, ainda tem um pouco de sol lá fora. É, o Dr. Grease. Sim,
+Fernando: nós passamos a manhã, e tarde talvez, ainda tem um pouco de sol lá fora. É, o Dr. Greeze. Sim,
 Roque: aí ele olha para o lado assim, tinha um médico aqui com a gente, né, aquele Corp, aí ele diz assim, isso foi hoje? Eu estou um pouco confuso, ele fala, eu não sei mais em que eu acredito,
 Fernando: foi hoje, eu vim de manhã ver como você estava, e ele veio ver como a gente estava, e aí a gente, a gente dormiu um pouco, e aí você sonhou, mas você sabe que o seu sonho não foi só um sonho, né? Você, sim, ainda tá, talvez por pouco tempo, se você colaborar.
 Roque: se eu acredito em loas, em corpos, em médicos, eu não sei se eu vou conseguir, aquele doutor disse que eu ainda estou com uma bala alojada na coluna, aí ele fala assim, sai correndo daqui que eu não vou, né,
@@ -80,7 +80,7 @@ Fernando: você quer voltar pra lá, pra continuar fazendo nada? Pra que? A gent
 Roque: Ele diz assim, você sabe como é nosso povo,
 Fernando: morrer com um tiro a qualquer momento? Eles não tinham gente de lá. A gente precisa mostrar pra
 Roque: eles não vão confiar nem na gente se nós não estivermos lá com eles, e como é que você acha que a gente pode levar essas coisas para, como é que você acha que a gente pode levar o que o nosso povo precisa para lá, se nem os figurões da X-Corp e da Night Corp conseguiram com o projeto Tucson, aí eles dizam assim, agora a gente tem que pensar na gente,
-Fernando: eles na prática tudo que eles podem perder se eles não quiserem entender a gente ou ajudar a gente, tudo que eles mesmo estão tirando deles, a oportunidade de ser alguém, mas se eles quiserem ficar lá, tudo bem também, ninguém vai obrigar ninguém a ser outro, a acreditar em alguma coisa, só que eu vou mostrar na prática. Eu vou fazer pelo meu povo independente se eles estão comigo ou não. É sobre a gente, Baixinho, não é sobre eles. A gente vai voltar pra lá sim, Baixinho, a gente
+Fernando: eles na prática tudo que eles podem perder se eles não quiserem entender a gente ou ajudar a gente, tudo que eles mesmo estão tirando deles, a oportunidade de ser alguém, mas se eles quiserem ficar lá, tudo bem também, ninguém vai obrigar ninguém a ser outro, a acreditar em alguma coisa, só que eu vou mostrar na prática. Eu vou fazer pelo meu povo independente se eles estão comigo ou não. É sobre a gente, Baixin, não é sobre eles. A gente vai voltar pra lá sim, Baixin, a gente
 Roque: a gente nem sabe se vai vê-lo de novo, a gente diz, como é que, aí ele fala, eu me lembro do, não me lembro agora,
 Fernando: vai ajudar todo mundo, a gente vai livrar eles de um cara como Arves. Eu tenho certeza que você quer
 Roque: na verdade eu não sei exatamente o que aconteceu e o que foi sonho, mas eu me lembro que foi ele que me deixou assim, mas e você Nella, como você veio para aqui? Foi o, quem?
@@ -88,11 +88,11 @@ Fernando: Eu tive a ajuda de uma amiga que era dos nossos também, mas ela veio 
 Roque: Você falou que ela é uma dos nossos?
 Fernando: fazendo as coisas, tentando enfiar a guela abaixo do outro povo daqui, dando certo, mas o que ela me mostrou dá certo. É que você não conheceu ainda, mas eu vou te apresentar ela, mas o que eu quero
 Roque: Quem ela? Ah cara, ele viu assim, depois que ele acordou, a Simone levou,
-Fernando: ver, que eu quero saber, Baixinho. Ah tá, lembro. Mas ele não conhece tipo a pessoa, né? Então considera
+Fernando: ver, que eu quero saber, Baixin. Ah tá, lembro. Mas ele não conhece tipo a pessoa, né? Então considera
 Roque: ele apareceu aí, a mímica apareceu, lembram que você, que ela veio contigo, ela veio falar com o Diogo, ele acordou e foi ela que trouxe o Ed, foi ela que trouxe o Ed. Ah não, tudo bem, você pode manter essa cena, só estou te lembrando, porque eu sei que o Fernando não é ela. Não, tudo bem.
 Fernando: que eu falei no sentido de não conhece de conversa, enfim. Aí eu só termino assim, falo assim, mas dito
 Roque: Aí eles dizam assim, eu não posso fazer nada preso nessa cama, né?
-Fernando: com tudo que eu te falei e prometendo para você que eu vou fazer tudo que tiver o meu alcance para te ajudar a sair dessa cama, eu tenho uma pergunta para te fazer, Baixinho. E certamente isso vai definir aonde a gente vai, se a gente vai estar junto, se vai estar separado e o que você quer? Você quer acreditar em mim e dar uma chance para esse caminho ou você quer voltar e fazer a justiça com as tuas mãos? Eu vou te ajudar de qualquer jeito, mas você decide. Não precisa agradecer não, eu vou ajudar
+Fernando: com tudo que eu te falei e prometendo para você que eu vou fazer tudo que tiver o meu alcance para te ajudar a sair dessa cama, eu tenho uma pergunta para te fazer, Baixin. E certamente isso vai definir aonde a gente vai, se a gente vai estar junto, se vai estar separado e o que você quer? Você quer acreditar em mim e dar uma chance para esse caminho ou você quer voltar e fazer a justiça com as tuas mãos? Eu vou te ajudar de qualquer jeito, mas você decide. Não precisa agradecer não, eu vou ajudar
 Roque: Mais o que eu, mais, mais respondendo a sua pergunta, bem, no momento, eu só queria agradecer a você pelo que está fazendo por mim. Não, eu faço questão, foi a ingratidão que me colocou nessa cama
 Fernando: eu vou ajudar crianças, eu vou ajudar o povo que precisa. Então tá combinado. E para começar,
 Roque: e eu preciso disso, é por mim. Te ajudar é uma forma de mostrar para mim mesmo que eu não sou igual o Yves. Ele diz, como é que ele está?
@@ -435,7 +435,7 @@ Roque: deslocamento três metros também,
 Kojiro: tá bom, vamos, tudo bem
 Roque: tão longo, você só passa pelo primeiro, atravessa o do estúdio, passa pelo segundo e fica bem na frente da porta do segundo, entendeu? Essas dois.
 Kojiro: mas o leaco tá do lado da X-Force, é isso que é o mais importante tá, tudo bem perfeito
-Roque: Essas dois, tu arrasta ele e tá tranquilo. Depois o Bruno. Bruno? Alex?
+Roque: Essas dois, tu arrasta ele e tá tranquilo. Depois o Bruno. Bruno? Alec?
 Bruno: Não, o Neco tirou três.
 Roque: O Ed tirou três, não foi? Não!
 Bruno: Não é.
@@ -458,7 +458,7 @@ Roque: viajei, cara, eu imaginei realmente uma máscara de gás, tu tá falando 
 Edilson: Ah, a pessoa que era uma máscara zona, aquela normal, né? Zona galáctica.
 Roque: É, exatamente. Então, só viagem minha. Bruno, é...
 Bruno: Uhum.
-Roque: Tu viu a Mariana e ela ganhou o seu iniciativo, ela puxou o moleque e atravessou o portal. O portal ali tá um pouco mais, tipo assim, ela tava aí bem em cima do portal pra você tá tipo, é... Um metro e meio, dois... Um quadradinho de um metro e meio, sabe? Pra chegar até o portal.
+Roque: Tu viu a Mariane e ela ganhou o seu iniciativo, ela puxou o moleque e atravessou o portal. O portal ali tá um pouco mais, tipo assim, ela tava aí bem em cima do portal pra você tá tipo, é... Um metro e meio, dois... Um quadradinho de um metro e meio, sabe? Pra chegar até o portal.
 Bruno: Não, o Alec não vai...
 Roque: Um quadrado de sino de DID. Cara, ele acende o cigarro de boa.
 Bruno: O Alec vai ficar um pouco apreensivo pela ação do arcano ali, né? De ficar confortavelmente ali pra trás. É. Mas ele imagina que ele tem um plano, ele conhece os poderes do arcano, então... Ele segue, mesmo apreensivo. E... Cara, eu tô correndo pra entrar no primeiro portal e eu vou sair da frente do portal. Eu não vou entrar no segundo portal, entendeu? E sair da frente é só.
@@ -733,7 +733,7 @@ Bruno: Ou nos meus portais não apresentam isso?
 Roque: você abriu o portal
 Bruno: Eu treinei na X-Corp
 Roque: duas vezes e você abriu e passou por ele. Você nunca analisou, virou... Não,
-Bruno: por semanas em que tu não declarou, cara. Eu usei esse portal mais vezes na vida. O Bruno não, mas o Alex usou.
+Bruno: por semanas em que tu não declarou, cara. Eu usei esse portal mais vezes na vida. O Bruno não, mas o Alec usou.
 Roque: eu declarei
 Bruno: Uhum.
 Roque: o teu uso e a tua dedicação ali por hora dos poderes do Arthur. Não que você não tenha feito o portal, mas tu não fez tanta análise do portal quanto tu fez do Arthur.
@@ -776,12 +776,12 @@ Bruno: Caio não tá jogando hoje, não?
 Roque: estudando o portal ali.
 Bruno: Não, né?
 Roque: Vocês... e aí eu...
-Kojiro: eu comento assim tá tudo bem com Arthur agora? e eu tô indo atrás do Alex
+Kojiro: eu comento assim tá tudo bem com Arthur agora? e eu tô indo atrás do Alec
 Roque: Ed, o que que tu responde?
 Bruno: Eu tô com a Red acolhendo o Arthur ali,
 Roque: Não, você...
 Bruno: de forma confortável.
-Roque: Pelas tuas ações, Bruno, tu chega no quarto junto com o Kojiro, junto com a Mariana. Ed, como é que tu...
+Roque: Pelas tuas ações, Bruno, tu chega no quarto junto com o Kojiro, junto com a Mariane. Ed, como é que tu...
 Bruno: Não, cara. Você que insistiu em eu ficar cuidando
 Roque: Então, eu tô falando,
 Bruno: o portal. Eu não tava preocupado do portal. Eu vou voltar e ver o que tava acontecendo lá. Uhum.
@@ -906,8 +906,8 @@ Roque: Kojiro, o telefone.
 Kojiro: não, vai lá
 Bruno: O portal ali, e entendendo que é o Sr. X, eu estenderia a mão, assim, pedindo o telefone.
 Roque: Kojiro, então vai falar alguma coisa ainda com o seu X ou você vai passar o telefone? Uhum.
-Kojiro: aí eu falo, pera aí que o Alex tem uma ideia maluca aqui, só um minuto e aí eu dou o telefone
-Bruno: Cara, o Alex dá uma brincadeira pra Marianne. O Alex dá uma brincadeira pra Marianne totalmente fora de contexto, porque a situação é meio tensa ali, né. O cara tá machucado e tal.
+Kojiro: aí eu falo, pera aí que o Alec tem uma ideia maluca aqui, só um minuto e aí eu dou o telefone
+Bruno: Cara, o Alec dá uma brincadeira pra Marianne. O Alec dá uma brincadeira pra Marianne totalmente fora de contexto, porque a situação é meio tensa ali, né. O cara tá machucado e tal.
 Roque: Certo.
 Bruno: Mas ele faz igual.
 Kojiro: e aí eu falo, brilha-se
@@ -1226,7 +1226,7 @@ Roque: Então vocês tiveram que deixá-lo inconsciente.
 Edilson: Isso foi uma falha do meu poder.
 Bruno: Uhum.
 Edilson: A manifestação do poder dele...
-Bruno: Eu falo assim. Tem a ver com a natureza da mutação de Arthur. Uhum. Ele... Rocky, eu vou usar as palavras do sistema aqui, tá? Porque o Alex vem estudando mutação, né? Então eu vou falar de forma mais técnica mesmo. Eu vou dizer assim... Há um gatilho... Há gatilhos emocionais associados à mutação dele. Uhum. Gatilhos que foram acionados. E aqui eu compartilho da culpa com... Da antiga. Gatilhos que não previmos que fossem ser acionados. Achamos que ele se sentiria grato
+Bruno: Eu falo assim. Tem a ver com a natureza da mutação de Arthur. Uhum. Ele... Rocky, eu vou usar as palavras do sistema aqui, tá? Porque o Alec vem estudando mutação, né? Então eu vou falar de forma mais técnica mesmo. Eu vou dizer assim... Há um gatilho... Há gatilhos emocionais associados à mutação dele. Uhum. Gatilhos que foram acionados. E aqui eu compartilho da culpa com... Da antiga. Gatilhos que não previmos que fossem ser acionados. Achamos que ele se sentiria grato
 Kojiro: eu sei que o Arthur
 Bruno: que buscava de fato o controle de seu poder, de sua mutação, para que não machucasse pessoas. Uhum. Já que esse é um trauma muito forte pra ele. Uhum. Mas o que tivemos, aí eu olho pra ele pra ele dentro do tanque, né? Olho pra ela de novo. Mas o que tivemos foi uma... Uma reação de alto... De auto... De auto flagelação. Ele se odeia por ser um mutante. Ele não quer controlar o seu poder. Ele quer extirpá-lo. Uhum. E o fogo ajuda, e muito com isso. Uhum. Quando... Quando queimamos... Quando... Eu vou falar como sou seu e ele mesmo, tá? Agora. Até pra revelar um pouco ele da natureza do meu poder. Quando queimamos... Uhum. Quando queimamos, queimamos não apenas... Uhum. Não é apenas a combustão física. Mas fazemos isso com... Com os sentimentos que estamos associando ao momento. Bem. Uhum. Para suprimir o poder dele, e aí eu entrego de novo a palavra pro... Pro Dante ali, né? Eu faço com a cabeça assim. O que a gente faz com a cabeça pra ele continuar?
 Edilson: Provavelmente explodiria a grande parte do lugar. Eu estava atento pra conseguir controlá-la ao nível normal. Mas...
@@ -1239,9 +1239,9 @@ Bruno: Eu completo.
 Edilson: Mas ao emanar a energia escarlate, para reduzir os efeitos, parece que eu reduzi as suas capacidades de controle inferiores ao mínimo. E isso fez com que o fogo retrocedesse para dentro dele. Ele tem um corpo forte. E está com alguns ferimentos. Então por isso eu criei uma máquina própria pra ele. Que vai servir pra ele se curar sempre que se machucar. Se ela funcionar eu posso deixar ela aí. Eu até me espanto um pouco ali.
 Roque: Aí ela diz assim... É...
 Bruno: Ela vai funcionar, está perfeita.
-Roque: Aí ela fala assim... E você? Ela vira pra... Ela vira pra Mariani. Ele é... O... O arcano estava aqui para contê-lo e mantê-lo protegido, enquanto... Você se apresentou como Alec, né? O Bruno. Enquanto o Alec
-Bruno: Eu não me apresentei, mas eu complemento ali quando ela para enquanto oi, eu digo eu sou o Alex. Eu posso...
-Roque: parece... Parece conhecer profundamente a mutação de... A mutação de Arthur. É... Aí ela diz assim... Eu entendo porque o seu xixi mandou eles. Eu nunca achei que eles tinham alguma intenção de ferir ou machucar o Alec. O Alec não é o Arthur. Eu sei que a intenção dele é outra. E por isso ele precisa de... Um empata ou um telepata. É o seu caso, Mariani?
+Roque: Aí ela fala assim... E você? Ela vira pra... Ela vira pra Mariane. Ele é... O... O arcano estava aqui para contê-lo e mantê-lo protegido, enquanto... Você se apresentou como Alec, né? O Bruno. Enquanto o Alec
+Bruno: Eu não me apresentei, mas eu complemento ali quando ela para enquanto oi, eu digo eu sou o Alec. Eu posso...
+Roque: parece... Parece conhecer profundamente a mutação de... A mutação de Arthur. É... Aí ela diz assim... Eu entendo porque o seu xixi mandou eles. Eu nunca achei que eles tinham alguma intenção de ferir ou machucar o Alec. O Alec não é o Arthur. Eu sei que a intenção dele é outra. E por isso ele precisa de... Um empata ou um telepata. É o seu caso, Mariane?
 Kojiro: precisa de ajuda não só no corpo mas também na mente eu consigo ajudar ele com coisas emocionantes mas eu
 Roque: Eu vi o que você fez da primeira vez que vi aqui. Você o manteve calmo, não foi? O... Ele diz assim... Então ele precisa de você mais do que dos outros.
 Kojiro: preciso dele primeiro com que a armadura o contenha suficientemente para que nesse lugar não propício para poder ajudar mentalmente ele eu consigo pelo menos diminuir esse sofrimento que ele tem
@@ -1469,21 +1469,21 @@ Edilson: Eu vou seguindo.
 Bruno: Eu vou me separar dela. Eu despeço dela ali. Eu entendo que é os dois.
 Roque: Então, não, ela vai te guiar ainda.
 Bruno: Não, se ela está me
-Roque: Eu vou passar por Rinzen, mas deixa eu falar o que vai acontecer nos próximos momentos. Ela vai...
+Roque: Eu vou passar por Renzen, mas deixa eu falar o que vai acontecer nos próximos momentos. Ela vai...
 Bruno: considerando junto, eu vou. Mas eu não pretendo ficar no esgoto, entendeu? Eu não pretendo ficar o tempo que a Marianne
 Roque: Eu sei.
 Bruno: e o Arcano
 Roque: E assim, você declarou
 Bruno: dedicaram para isso.
-Roque: que iria embora. E o que vai acontecer? Ela vai levar vocês por um caminho, por caminhos ali até a saída. Vocês vão conversar nesse caminho. Eu quero fazer cena com essa conversa, mas eu vou passar por Rinzen. Mas a ideia é que vocês vão... Ele vai levar o Alec e depois vai para outro lugar. Aí o que eu tô perguntando é pra quando voltar a cena. Vocês querem agir os três, ou o Alec já quer voltar pra outro lugar, já quer ir pra outro lugar quando voltar pra vocês? Porque vai ter
+Roque: que iria embora. E o que vai acontecer? Ela vai levar vocês por um caminho, por caminhos ali até a saída. Vocês vão conversar nesse caminho. Eu quero fazer cena com essa conversa, mas eu vou passar por Renzen. Mas a ideia é que vocês vão... Ele vai levar o Alec e depois vai para outro lugar. Aí o que eu tô perguntando é pra quando voltar a cena. Vocês querem agir os três, ou o Alec já quer voltar pra outro lugar, já quer ir pra outro lugar quando voltar pra vocês? Porque vai ter
 Kojiro: é uma pergunta pro Bruno
 Roque: tempo de...
 Bruno: Não, você quer fazer a cena?
 Roque: Vai ter tempo os três juntos com
 Bruno: Uhum.
-Roque: ela até ela levar a saída. Que vai ser só interpretativa, você pode só declarar se quiser. Ou eu já volto quando o Bruno já foi pra outro lugar, ele foi fazer outra coisa e os outros dois ficaram com ela. O que vocês preferem? Eu tô pensando pra decidir agora, mas o que você decidir vai ficar e eu vou passar por Rinzen.
+Roque: ela até ela levar a saída. Que vai ser só interpretativa, você pode só declarar se quiser. Ou eu já volto quando o Bruno já foi pra outro lugar, ele foi fazer outra coisa e os outros dois ficaram com ela. O que vocês preferem? Eu tô pensando pra decidir agora, mas o que você decidir vai ficar e eu vou passar por Renzen.
 Kojiro: é o Bruno que dá sucesso
-Roque: Inclusive, Bruno, se você for pro... Se você for pra X-Corp, pode ser que você ainda aja na cena do Rinzen, dependendo do que o Rinzen vai fazer. Mas é claro que o Rinzen quer decidir de acordo com aquele complexo.
+Roque: Inclusive, Bruno, se você for pro... Se você for pra X-Corp, pode ser que você ainda aja na cena do Renzen, dependendo do que o Renzen vai fazer. Mas é claro que o Renzen quer decidir de acordo com aquele complexo.
 Bruno: Cara, eu... Eu não tenho muito interesse na... Na ninguém.
 Roque: Uhum.
 Bruno: E eu acho que isso é uma treta que os dois ali abraçaram para lidar. Eu não preciso jogar essa cena de conversa com ela.
@@ -1497,7 +1497,7 @@ Roque: Porta pra onde? Tá, então só faça esse teste do portal aí.
 Bruno: Um portal para X-Corp.
 Roque: Sim, agora.
 Bruno: O que é que eu faço agora, este teste? Uhum.
-Roque: Porque dependendo do resultado dele, muda o jogo do Rinzen. Nove.
+Roque: Porque dependendo do resultado dele, muda o jogo do Renzen. Nove.
 Bruno: É um portal só para mim passar? Qual que é a dificuldade? Aquele... Dois graus.
 Roque: Dois graus é próximo, mas você não vai
 Bruno: Tá? O específico seria
@@ -1806,7 +1806,7 @@ Roque: ah tá, mas você sabe que você pode me contar tudo né, minha amiga
 Renzen: Pois eu concordo com a cabeça ali.
 Roque: tá bom, depois quando a gente quando a gente estiver no nosso quarto e
 Fernando: Uhum. Ó.
-Roque: vocês vão nós três pra visitar o Baixi
+Roque: vocês vão nós três pra visitar o Baixin
 Fernando: Uhum.
 Roque: quando tu chega ali cara, tu vê que a enfermeira está saindo do quarto dele ele tem uma bandeja de comida ali, seria a hora da janta dele, mas ele não está jantando ele deixou a bandeja de lado ali
 Fernando: Então, eu entro ali, dou uma olhadinha, né?
@@ -1860,7 +1860,7 @@ Renzen: Você estava falando que outro aquilo, o que você estava pensando?
 Bruno: Maldosa que tu é.
 Fernando: O quê?
 Renzen: Você fez aquilo, aquilo, aquilo, aquilo com ele?
-Fernando: Gente, isso não é o ponto. O ponto é que ele não consegue sair da cama e a gente tá fazendo tudo que pode, até a mímica e o Dr. Grease e também mais um, acho que é Arkan no nome dele, esteve aqui alguns dias e ajudou ele. Então falta só uma cirurgia e mais algumas coisinhas e logo ele vai estar por aí correndo igual um... Não sei, uma gazela.
+Fernando: Gente, isso não é o ponto. O ponto é que ele não consegue sair da cama e a gente tá fazendo tudo que pode, até a mímica e o Dr. Greeze e também mais um, acho que é Arkan no nome dele, esteve aqui alguns dias e ajudou ele. Então falta só uma cirurgia e mais algumas coisinhas e logo ele vai estar por aí correndo igual um... Não sei, uma gazela.
 Bruno: Ô, magazela. Desculpa, foi o primeiro que veio na cabeça.
 Fernando: Um leopardo, talvez?
 Roque: e aí tu vê que ele pronto desbloquei aí diz assim
@@ -1968,9 +1968,9 @@ Roque: chegou a participação especial do show sabe
 Fernando: Tá. Mas eu não vou cantar agora, não. Eu falo Trix.
 Roque: ela, gente aqui está comigo a oneira
 Fernando: Oh, meu Deus.
-Roque: essa é a projeção do Hans
+Roque: essa é a projeção do Hansen
 Fernando: É... Tá, isso é ótimo.
-Roque: que o Hans está interpretando
+Roque: que o Hansen está interpretando
 Fernando: Eu quero fazer chover pra todo mundo ir embora e deixar a gente.
 Roque: começa começa uma chuva cara começa uma chuva e todo mundo vai correndo
 Fernando: Ih, Trix, parece que a gente vai ter que deixar pro próximo dia.
@@ -2054,8 +2054,8 @@ Fernando: Foi muito ruim.
 Roque: mas deu azar também tu deu azar
 Fernando: Deu 31, é uma falha pra 39. 31 é tão longe.
 Roque: porque tu tinha dado pra conseguir assim é cara a porta deixa eu ver aqui
-Fernando: Nossa, Renzi. Não basta só você querer vir. Você precisa fazer tudo isso daí porque ele não sonha.
-Roque: se vocês treinarem juntas e tudo mais mas naturalmente o Renzo não conseguiria ceder assim
+Fernando: Nossa, Renzen. Não basta só você querer vir. Você precisa fazer tudo isso daí porque ele não sonha.
+Roque: se vocês treinarem juntas e tudo mais mas naturalmente o Renzen não conseguiria ceder assim
 Renzen: Eu estou sabendo o que vai acontecer.
 Roque: pera ai
 Fernando: Porque se ele sonha, eu posso ter acesso.

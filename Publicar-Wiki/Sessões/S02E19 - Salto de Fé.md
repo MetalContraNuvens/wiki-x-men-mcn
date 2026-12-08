@@ -124,7 +124,7 @@ Caio: Ele deslogou Tá, peraí, deixa eu pegar a imagem aqui E eu colo ali Talve
 Kojiro: rodou, passa pro próximo, Roque.
 Roque: Se ele cair, eu só dou um minuto. Aí eu vou voltar.
 Kojiro: Um minuto, Roque. Passou.
-Roque: Giro com a paciência dele, já criança de cinco anos.
+Roque: Kojiro com a paciência dele, já criança de cinco anos.
 Diogo: Aí, ó.
 Roque: Falei, Caio,
 Caio: Vocês estavam me ouvindo até agora a pouco?
@@ -274,7 +274,7 @@ Roque: E com falha crítica, lembrando, porque tem tempo que tu não joga em sis
 Caio: Bom, eu só fui Até lá por você Então Se você está dizendo que não tem mais motivo Para eu me preocupar E ir até lá, significa que lá é um lugar Seguro para você também Né?
 Roque: É, mas ela hesita claramente. que mesmo na tua leitura
 Caio: Aham
-Roque: tu percebe que também não é bem assim é mais seguro pra mim, mas não é um lugar seguro no geral ela solta um suspiro ali, cara e diz assim ah acontece tanta coisa lá o Greasy eu ainda estou tentando entender o que aconteceu, sabe tu vê que ela fala baixa assim, se debruça de leve na mesa buscando uma aproximação ali no... pra não ter que falar muito alto contigo, né? Tu percebe que
+Roque: tu percebe que também não é bem assim é mais seguro pra mim, mas não é um lugar seguro no geral ela solta um suspiro ali, cara e diz assim ah acontece tanta coisa lá o Greeze eu ainda estou tentando entender o que aconteceu, sabe tu vê que ela fala baixa assim, se debruça de leve na mesa buscando uma aproximação ali no... pra não ter que falar muito alto contigo, né? Tu percebe que
 Caio: Aham
 Roque: ela tá entrelaçando a mão dela ali como se ela tivesse uma posição de orar, né?
 Caio: Aí ele fala, tá, você claramente está tensa
@@ -413,7 +413,7 @@ Caio: e ele olha com o contorno meio como se ele estivesse gerindo alguma coisa
 Roque: ele é, eu sou uma noviça
 Caio: aí ele fala, eu atravessei
 Roque: é, Grise pra ele nós não podemos andar sozinhas é que eu fiz amizades lá dentro bem, eu tenho que voltar com uma outra noviça que veio comigo, pra eles eu tô distribuindo panfletos e evangelizando aqui, mas a gente precisa andar sempre em duplas, sabe o que que houve
-Caio: meio mundo pra encontrar você e Mariana e e ambas estão verdadeiramente soterradas de complicações É uma sensação É uma sensação interessante estar de volta em casa Ela, não, na verdade ela tá ótima
+Caio: meio mundo pra encontrar você e Mariane e e ambas estão verdadeiramente soterradas de complicações É uma sensação É uma sensação interessante estar de volta em casa Ela, não, na verdade ela tá ótima
 Roque: com a Marianne? não tá bem? o que que houve? aí ela diz
 Caio: Assim como você parece estar ótima também Mas Ambas com complicações Bem, e pouco tempo Aí ele olha
 Roque: aí ela diz
@@ -529,9 +529,9 @@ Caio: Para proteger pessoas E eu virei um doutor Para proteger pessoas E agora q
 Roque: souberem que isso é natural ela diz assim, não vão não vão chamar os outros
 Caio: Aí ele fala
 Roque: de demônio por aí como estão fazendo elas já estão caçando é literalmente uma caça bruxas.
-Caio: É diferente, Jane É diferente quando a caça é de eventos esporádicos Como é o caso desse daí E dividir a sociedade em duas Aí
+Caio: É diferente, Joane É diferente quando a caça é de eventos esporádicos Como é o caso desse daí E dividir a sociedade em duas Aí
 Roque: Mas as pessoas de lá vivem como se estivessem na Idade das Trevas ainda. Eles são completamente
-Caio: Ela fala, eu sei, Jane
+Caio: Ela fala, eu sei, Joane
 Roque: antitecnofóbicos. Como disse, eu tenho que vir até aqui para publicar uma coisa no blog. Eu acho que tem um computador. Lá não tem um computador em lugar nenhum naquele bairro.
 Caio: E é exatamente por isso que eu disse Que eu vou te ajudar com tudo que for necessário Mas em troca eu preciso que você me ajude E guarde o segredo que eu tô te contando Eu tô te confiando isso É a forma como eu encontrei de voltar Pra sua vida de maneira segura mas isso não vai ser seguro se a gente não seguir essas regras, não só
 Roque: Tá, tudo bem. É claro, é óbvio que eu não vou contar para ninguém sobre você. Mas mas ela precisa de ajuda
@@ -671,7 +671,7 @@ Diogo: Sim
 Roque: lá para o estômago da baleia e lá os peticionários começaram a falar deles e um peticionário chamado César falou lá do Vale do Arrependimento, essa mesma história
 Diogo: Estava assim
 Roque: que a Joane contou aí não sei se você estava ouvindo o jogo do Caio mas aí percebeu
-Diogo: E aí O Viktor falou que ele se importava Muito porque Dentre muitos o que aconteceu ele se importava muito Pelo fato de ser um humano Ele não estava lá para proteger o Mami Estava lá para proteger os mutantes E o Mael ficou revoltado com aquilo Por causa do que ele já tinha passado Lá em Pacifica De também ser Deixado para lá Por ser pobre Por ser de uma região mais afastada E ele questiona o Vitor Sobre isso O Vitor pouco dá Interesse ao que o Mael fala O Mael volta para o prédio Aí ele começa a investigar onde é que fica esse lugar Por causa que ele ia fugir de madrugada Pra poder ir lá Que era um lugar difícil de ir e tal
+Diogo: E aí O Viktor falou que ele se importava Muito porque Dentre muitos o que aconteceu ele se importava muito Pelo fato de ser um humano Ele não estava lá para proteger o Mami Estava lá para proteger os mutantes E o Mael ficou revoltado com aquilo Por causa do que ele já tinha passado Lá em Pacifica De também ser Deixado para lá Por ser pobre Por ser de uma região mais afastada E ele questiona o Victor Sobre isso O Victor pouco dá Interesse ao que o Mael fala O Mael volta para o prédio Aí ele começa a investigar onde é que fica esse lugar Por causa que ele ia fugir de madrugada Pra poder ir lá Que era um lugar difícil de ir e tal
 Roque: que é o maior rolê e teria problema para chegar lá mas ele esmurra a tua porta
 Diogo: Ele meio que desiste No meio da madrugada o Viktor acorda ele Dizendo que eles vão pra algum lugar E aí é isso
 Roque: lá pra te acordar e fala que vocês vão pra lá sim e aparentemente ele descobriu que tem um mutante na parada ele já conheceu ela adiante
@@ -1234,7 +1234,7 @@ Roque: eu também já era invisível muito antes dos meus poderes eu não existo
 Kojiro: Essa invisibilidade não precisa ser pra sempre. Você não pode viver invisível pra sempre. E eu penso nos meus 15 anos de vida.
 Roque: não somos nós
 Kojiro: Em algum momento você tem que aparecer. Se sentir livre e bem com o que você é. Eu conheço bem isso
-Roque: que não nos sentimos bem com o que nós somos a verdade Mariana, que lá fora aparecer não é só não é só existência aparecer é confrontar e os
+Roque: que não nos sentimos bem com o que nós somos a verdade Mariane, que lá fora aparecer não é só não é só existência aparecer é confrontar e os
 Kojiro: Eu conheço bem isso
 Roque: morloques evitam o confronto que bom que ela estava com você
 Kojiro: Eu posso não ter chifres ou esporos no rosto Mas por 15 anos Eu vivi sem ser eu mesmo E uma pessoa somente Me abraçou E eu consegui viver como eu quero agora Mesmo que a sociedade Diga o contrário Com lógica
@@ -1394,7 +1394,7 @@ Roque: eu não entendo
 Edilson: Não. Você deve ficar ouvindo tudo agora ao mesmo tempo. Certo?
 Roque: os filmes é longo e aí quando tu começa a explicar
 Edilson: Isso. Aí, eu tava pensando que talvez se você tivesse um investimento que pudesse separar as ondas em instâncias, e você pudesse ouvir uma de cada vez, do jeito que desejasse. Entendeu? Tipo um filtro. E o que faz pensar que seria do Sr. X?
-Roque: como é que vai ser um vestido e tudo mais aí tu vê que a Nobari fala a gente não quer nada do Senhor X arcano ele diz assim
+Roque: como é que vai ser um vestido e tudo mais aí tu vê que a Nobore fala a gente não quer nada do Senhor X arcano ele diz assim
 Edilson: Não, acho que você ainda não entendeu.
 Roque: porque ele já ofereceu muito tipo de coisas pra muito tipo de mutante eu sei como é que é mas nada que vem dele é de graça isso vale pra vocês também fica o aviso nada que vem do senhor X é de graça aí ele diz
 Edilson: Eu posso fazer o que eu quiser agora.
@@ -1457,7 +1457,7 @@ Roque: ela diz, eu sinceramente não sei se é possível, Calvá. Talvez eu viva
 Edilson: investigar, então talvez
 Roque: que tecnicamente eu nem estou vivo uma vez o seu x disse que eu nem sequer estava
 Edilson: sua forma de pensar faça sentido giro, não, mas
-Roque: vivo, é isso eu também teria mais coisa para fazer com Kogirmo, Kogirmo, Kogirmo, já mais de meia noite quer fazer mais alguma coisa específica
+Roque: vivo, é isso eu também teria mais coisa para fazer com Kojiro, Kojiro, Kojiro, já mais de meia noite quer fazer mais alguma coisa específica
 Edilson: eu já entendi não, já entendi bem, provavelmente eu iria eu ia conjurar um carro, um carro aí, um troller aí, ia dirigir pra casa.
 Roque: tá, então a declaração que tu voltaria pra Torre X, né, depois.
 Edilson: E eu provavelmente ia ali, de trás da torre do carro, ia procurar o carro de manutenção ali,

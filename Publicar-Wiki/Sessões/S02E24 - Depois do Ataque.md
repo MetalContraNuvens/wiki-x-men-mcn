@@ -21,11 +21,11 @@ Personagens: [[Personagens/Sofia|Sofia]], [[Personagens/Alec|Alec O'Neill]], [[P
 Jogadores: Renzen, Bruno, Kojiro
 Ouvintes: Não informados
 
-Resumo Rápido: Noite seguinte ao atentado de Yuriko Sato contra Alec. Sir X debriefa Sofia sobre a assassina da Arasaka e o estado crítico de Stephanie. Alec revela os mutantes a Bart Galvani e realiza um show improvisado no refeitório da ala estudantil. Marianne extrai a tristeza de Alec como construto. Lin Mei inicia nivelamento com a Mímica.
+Resumo Rápido: Noite seguinte ao atentado de Yuriko Sato contra Alec. Senhor X debriefa Sofia sobre a assassina da Arasaka e o estado crítico de Stephanie. Alec revela os mutantes a Bart Galvani e realiza um show improvisado no refeitório da ala estudantil. Marianne extrai a tristeza de Alec como construto. Lin Mei inicia nivelamento com a Mímica.
 
 Resumo Completo: Dois fios paralelos conduzem a sessão no dia seguinte ao atentado.
 
-**Sofia / Sir X — Briefing e Consequências (manhã, escritório do Sir X):** Sofia acorda no hospital e abre portal direto para o escritório do Sir X, ainda com hematomas do esforço do dia anterior. Ele revela a identidade completa de Yuriko Sato (codinome _Inkeyes_): assassina mutante delta treinada pelos ninjas da Arasaka, infiltrada na banda _The Echoes_ através de Stephanie semanas antes do atentado. Assim que Yuriko detectou a mutação de Alec ao tentar imitá-lo, pediu autorização via celular descartável do banheiro e iniciou o assassinato imediato. Sir X confirma que Stephanie está viva — internada em estado grave na Traumatina Platinum, onde Silas interceptou o sinal de socorro e a encaminhou para o melhor tratamento disponível na cidade. Sofia questiona o risco da Arasaka agora que Yuriko a viu usar portais; Sir X adverte que a assassina tem memória fotográfica e que um confronto direto com ela não é recomendado no momento.
+**Sofia / Senhor X — Briefing e Consequências (manhã, escritório do Senhor X):** Sofia acorda no hospital e abre portal direto para o escritório do Senhor X, ainda com hematomas do esforço do dia anterior. Ele revela a identidade completa de Yuriko Sato (codinome _Inkeyes_): assassina mutante delta treinada pelos ninjas da Arasaka, infiltrada na banda _The Echoes_ através de Stephanie semanas antes do atentado. Assim que Yuriko detectou a mutação de Alec ao tentar imitá-lo, pediu autorização via celular descartável do banheiro e iniciou o assassinato imediato. Senhor X confirma que Stephanie está viva — internada em estado grave na Traumatina Platinum, onde Silas interceptou o sinal de socorro e a encaminhou para o melhor tratamento disponível na cidade. Sofia questiona o risco da Arasaka agora que Yuriko a viu usar portais; Senhor X adverte que a assassina tem memória fotográfica e que um confronto direto com ela não é recomendado no momento.
 
 **Alec, Bart Galvani e The Echoes — O Segredo Revelado (estúdio/sala técnica da X-Corp):** Alec está no estúdio da X-Corp com Bart Galvani, que se encontra em estado de colapso nervoso — abalado pela violência do atentado, os braços decepados de Stephanie e as coisas sobrenaturais que presenciou. Alec acessa o sistema da X-Corp via tecnopatia e confirma a Bart que Stephanie está viva. Ao tentar manter Bart sob controle enquanto ele tenta fugir pelo corredor (suspeitando que Alec seja um alienígena), Alec o contém pela sinestesia cromática e Charme e revela, formalmente, a existência dos mutantes. Bart aceita aguardar o restante da X-Force e é levado para o estúdio, onde aguardam os outros.
 
@@ -45,7 +45,7 @@ Renzen: mas eu fugi dela. Eu sou ótimo pra fugir de conflitos, ainda mais confl
 Roque: Uhum.
 Renzen: Aí eu fugi dela e acordei no hospital, estou todo fudida, malpaga, espera, acordei no hospital,
 Roque: Certo. Não, você não só acordou no hospital, não. Você declarou que ia abrir um portal e ir até o seu x.
-Renzen: estou toda fudida, olhei para a cama, olhei ali, lembrei do que eu tinha acordado no desespero para ajudar o Bruno, mas o Bruno não precisava de ajuda, por um segundo pensei em voltar dormi mas desisti, fui contra o Sir X. Já baixei, já é a última que você colocou.
+Renzen: estou toda fudida, olhei para a cama, olhei ali, lembrei do que eu tinha acordado no desespero para ajudar o Bruno, mas o Bruno não precisava de ajuda, por um segundo pensei em voltar dormi mas desisti, fui contra o Senhor X. Já baixei, já é a última que você colocou.
 Roque: não vou começar com a situação seu x mas aí duas coisas primeiro a primeira coisa eu vou pedir para você é baixar a ficha tem uma versão nova lá 10 27 a 10 27 isso aí tá certo nossa outra 10 27 tá certo é então se apresenta na mesa eu começo a cena já pode ser
 Renzen: Poxa, ficha aqui. 1027, isso mesmo. Não sei se a rpg que tá mais lenta ou a sua ficha que ficou lenta. A foto errada. Não, eu tava no hospital, pô. Então, mas eu tinha saído
 Roque: Ah, eu pensei que tu já tinha chegado uniformizada pro combate, pô. Hahahaha Mas tu tava no hospital, eles nem chegaram a botar uma roupa de hospital ou nada, não? Você foi, tipo...
@@ -99,7 +99,7 @@ Renzen: Não, ela tem um negócio platino lá.
 Roque: quando ele for fazer agora o convencimento dele, a tua VP é zero, né? E ele, deixa eu fui só ver mais uma coisa aqui sobre o sistema de intriga intriga etiqueta ele te ganha intriga rápida com relação a quer dizer que você só fica com um de compostura porra não tem como tudo tanca essa agora agora pra ti com a palavra correta etiqueta tá ignora astúcia na defesa de intriga tu tem três gostou-se, né? Recebe efeito de idioma, tá, efeito de idioma não aplicáveis, tá, ele tem 2B, tá, convencimento, com mais 2B de idioma, sendo que teu VP foi zerado, porra, isso é convencimento dele, cara. Cara, mesmo se você não tivesse uma intriga rápida, ele te derrubaria na segunda porrada e tem que ter direito a três. Você, por intriga e convencimento, com... calma aí, um, dois, três, com quatro
 Renzen: Certo.
 Roque: neis de convencer, você, com quatro neis em convencer, você acredita que é melhor não contar pra suas amigas lá, que não são da X-Force, sobre isso aí. Isso não te impede de falar com o Bruno, não te em um jogador, você pode falar com um jogador de 100 quilômetros, só impede de você te contar Patricks e essas coisas, entendeu? É, mas não recomendo. Uma queima de chão por causa disso, guarda.
-Renzen: Tranquilo. Nada que uma queima de destino não resolva. Roca, eu não tenho o que fazer com o destino.
+Renzen: Tranquilo. Nada que uma queima de destino não resolva. Rock, eu não tenho o que fazer com o destino.
 Roque: Ah, então queima, porra. Foda-se. Então queima, foda-se. Bruno, você está presente na mesa.
 Bruno: Olha o que aconteceu aquele dia. Tu não tem o que fazer com o destino, cara.
 Renzen: Ele que não foi pra 20 de qualidade?
@@ -123,13 +123,13 @@ Bruno: Uhum, uhum, uhum, sim, uhum. Tá ligado, tá ligado. Tem computadores aí
 Roque: Tem os aparelhos de mixagem, de som, instrumento e várias coisas ali, tem sofá e tudo mais, mas não é onde vocês tocam. Onde vocês tocariam seria uma sala, a prova de som ali, que tem aquele vidro, então você está naquela parte onde fica o pessoal que controla o áudio, o pessoal técnico, olhando para vocês lá dentro tocar. Só que essa sala lá dentro está vazia, a sala técnica também está vazia, tem um frigobar ali onde pegou a bebida, vocês se sentaram em um sofá ali e estão conversando nesse lugar. É um lugar que tem os equipamentos, tem uma outra sala ainda para a audição do lado que vocês tocariam, mas não tem, está vazia, e para fora aí seria o corredor. E essa parte, só para te lembrar, não é na área X. Ali fora tem empregados e o pessoal do prédio que trabalha na parte de produção. Não é muito longe daí, tem a parte de televisão, entendeu? mas aí também tem um rádio da X-Corp, você tá numa parte aí que seria da rádio da X-Corp, só que o pessoal foi dispensado, entendeu? Tem aquela luz assim, não é, não entra enquanto a luz tá acesa, tá ligado? Quando você chegou lá eles acenderam aquela luz, sabe? Tipo, não entra enquanto essa luz tá acesa, gravando. E você tá, sim, sim, sim, tem também. Ok, uhum, quer fazer.
 Bruno: Eu vou ir até o computador, então. Eu vou tocar nele, cara. Através da minha tecnopatia, eu acho que eu estaria preocupado. Tipo, o Bart está ali comigo. Eu assumi que a Teth tá desaparecida por causa dos eventos que aconteceram na luta. Ela foi teleportada junto com a Yuriko. Eu só vi o Bart de voltar, mas eu vi a Sofia caindo e se machucando, e eu estaria preocupado com ela. Eu buscaria algum relatório médico, alguma coisa assim, sobre ela ali, para entender o que está acontecendo com ela a partir dali, entendeu, sem precisar sair dali. Eu estou fazendo isso meio, eu, Bruno, sei como a Sofia está, eu estou interpretando o personagem. Sabendo onde está a Sofia, os registros da Sofia, o lance dos médicos da X-Corp e tudo mais, eu quero fazer uma... Não, depois disso, é que vai me cobrar um teste, né? Vai me cobrar um teste para fazer isso que eu vou te perguntar.
 Roque: o uso de poder eu sempre cobro. Aham, tudo bem cara, mas aí tu sabe o teste, sabe...
-Bruno: Só que eu não quero o meu teste para saber como está a Sofia. Saber como está a Sofia seria a primeira coisa que eu faria. Mas a relevância da minha ação aqui é que, depois da Sofia, eu ia pesquisar sobre Yuriko ali nos arquivos do DexCorp. Eu quero me apropriar. Eu não ouvi muito do que contou ali pro Renzin, porque eu cheguei no meio. Mas eu quero até te culpar de interpretar o seu artista me contando quem é ela, porque eu vou perguntar, eu vou ficar interessado. Eu, sabe, eu vou, vou ir atrás dessas coisas.
+Bruno: Só que eu não quero o meu teste para saber como está a Sofia. Saber como está a Sofia seria a primeira coisa que eu faria. Mas a relevância da minha ação aqui é que, depois da Sofia, eu ia pesquisar sobre Yuriko ali nos arquivos do DexCorp. Eu quero me apropriar. Eu não ouvi muito do que contou ali pro Renzen, porque eu cheguei no meio. Mas eu quero até te culpar de interpretar o seu artista me contando quem é ela, porque eu vou perguntar, eu vou ficar interessado. Eu, sabe, eu vou, vou ir atrás dessas coisas.
 Roque: Uhum, uhum, tá, tu vai pelo computador e vai querer saber quem é o Rictum, mas você
 Bruno: É isso. Sério que é heroico? Pô, é um computador? Sim, sim.
 Roque: sabe qual é a dificuldade, é heroico, você pode rolar o teste aí do... É, mas tá escrito lá no teu poder, é aparelho, é complexo, é, mas você não tá querendo saber do computador, você querendo do sistema, quanto quer câmera, você quer informação, você quer, né, ou não. Os computadores tem sensores,
 Bruno: Não, não, tudo completinho, pode ser heroico. Vamos lá.
 Roque: ele tem tudo, então... É, porra, tô com dificuldade de abrir um programa aqui? Sim. Sobre... Sobre escrita,
-Bruno: Três graus. Ah, e outra coisa que eu quero deixar expressa na minha interpretação. A Alec está de luto, está assustado, está traumatizado. Eu comprei defeito para justificar isso e tudo mais. Mas Alex tem um profundo nível de empatia, e ele projetou essa empatia contra essa assassina em algum momento. E ele viu que não era pessoal, ele viu aquilo que tu me descreveu, né? Alex não está com raiva. Alex está curioso, ele quer chegar no fundo da história. Ele quer entender porque é tu por quê, entende? Não tem raiva, não tem ódio, não tem desejo de vingança, não tem isso, tá? Ainda não. Acho que tá 19. Nessa última eu peço atributo, não peço atributo.
+Bruno: Três graus. Ah, e outra coisa que eu quero deixar expressa na minha interpretação. A Alec está de luto, está assustado, está traumatizado. Eu comprei defeito para justificar isso e tudo mais. Mas Alec tem um profundo nível de empatia, e ele projetou essa empatia contra essa assassina em algum momento. E ele viu que não era pessoal, ele viu aquilo que tu me descreveu, né? Alec não está com raiva. Alec está curioso, ele quer chegar no fundo da história. Ele quer entender porque é tu por quê, entende? Não tem raiva, não tem ódio, não tem desejo de vingança, não tem isso, tá? Ainda não. Acho que tá 19. Nessa última eu peço atributo, não peço atributo.
 Renzen: Você não põe a qualidade dessa... Sleblin? Pô, Bruno, aí você me fode, pô. Pô, pô a qualidade.
 Roque: Foram instituições que duram até um dia, vocês acessam o computador que você está acessando agora, você percebe isso empaticamente, ele é, digamos assim, de alta tecnologia, de ponta de linha, para a função dele, que é a parte de gravação de música e tal. Você entende que essa coisa aí foi feita e construída para isso, e que a ligação que ele tem na rede da XCorp, sim, dá acesso a ele, está interligado, né, com a parte da área X, vamos dizer, área X virtual, né. só que o farol tá ao contrário, né? Neste caso, nessa ponta que você ir, você teria que pedir acesso, né? E esse computador não é acessível normalmente, tá aí, a partir daí, é o controle lá de cima, pelo contrário, lá de cima você controla, poderia controlar esse lugar aí. Então como você tá nessa, você percebe que você está lidando com um terminal, você está lidando com uma máquina ali, que está baixo da hierarquia, na hierarquia de segurança do seu x, mas você percebe que essa hierarquia, essa barreira, ela não é uma barreira fria e burra, tu sabe que a barreira do seu x ela é inteligente. Se você estivesse lidando com outro sistema de informática, provavelmente, só para te explicar, você sente ali que você iria bater num funcionário burro que ia falar, não pode passar, Só que agora você está batendo um funcionário inteligente que ele fala, poada aqui, tu não pode passar não, mas o que tu precisa? Tu sabe que o seu oxe está trabalhando agora, né?
 Bruno: Entendi, cara. E é nesse nível de... Como isso?
@@ -246,7 +246,7 @@ Roque: o cara no cabristo ali aqui pra mim tão aparentemente normal cogero é v
 Kojiro: Todos nós, tá?
 Bruno: É?
 Kojiro: Eu já voltei pra reconectar umas três vezes aqui.
-Roque: estão de o renzer tá conectado vocês dois estão desconectados que não print
+Roque: estão de o Renzen tá conectado vocês dois estão desconectados que não print
 Bruno: Ó, cinco graus. Eu rolei 6, 6, 6, 5, 5. Eu tirei.
 Roque: bota no discord porque eu não tô vendo você tá desconectado aqui
 Bruno: Ah, então não valeu.
@@ -268,19 +268,19 @@ Roque: vezes você fez isso com os outros? Tá, mas o Bart não tem muitas ruas,
 Bruno: Eu nunca escondi nada.
 Roque: você já fez isso com ele antes. Foi assim que tu comeu ele pela primeira vez. Tá bom cara, foi assim que ele te comeu ele pela primeira vez. Vai!
 Bruno: Eu nunca escondi nada.
-Kojiro: Caralho, agressivo, você estrupou o cara, e a Mariana já tá chegando aqui. Tem o Santo Rua, tá?
+Kojiro: Caralho, agressivo, você estrupou o cara, e a Mariane já tá chegando aqui. Tem o Santo Rua, tá?
 Bruno: Eu nunca escondi nada.
 Renzen: Preciso de confiar em você, Bruno.
 Bruno: Eu nunca escondi nada. O que aconteceu? Isso não está escrito no OBG, não, cara. Então, ele me deu a mão e a gente atravessou o portal. E eu vou ficar dizendo assim, está um pouco difícil lidar com tudo, Elias. E eu não tenho mais direito de mantê-los no escuro. E Bart estava lá comigo, sozinho até o momento. Eu abraço a Sofia de volta, cara, com bastante afeto.
 Renzen: Abraça ali o Alec. Você está bem, Alec?
 Bruno: Eu vou dizer assim, na verdade, eu tô bem aliviado de ver você aqui bem. Mas, sim, eu não fui ferido.
 Roque: Uhum, beleza. E aí eu vou acelerar um pouco pra você ouvir o que você já sabia, já sabe o óbvio porque tu viu a sessão do Heinze, né?
-Bruno: A cena com a minha banda, eu quero a Mariani junto, tá?
+Bruno: A cena com a minha banda, eu quero a Mariane junto, tá?
 Roque: você que saiu de onde a banda vai chegar, então espere. E aí, vocês vão chegar ao ponto ali que o
-Bruno: Eu vou voltar pra lá, tô te avisando que eu quero a Mariani.
-Roque: que o Renzo ou você também ouviu, o Bart também, conversando, leva um pouco mais de tempo porque tem que explicar pro Bart também o que tá acontecendo, e aí vai chegar uma hora que o seu X vai ser avisado que o Arcano e a Chroma chegaram, e é ali com o resto da banda. Só que o que tava instruído, que eles vão ser enviados lá para aquele estúdio, não por aí para cima. E aí o SeuX diz assim, Alex, talvez seja melhor você... É verdade, ele também está com... Ah, mas eu não ia subir para o negócio, já estava determinado que ele ia ficar para fora.
+Bruno: Eu vou voltar pra lá, tô te avisando que eu quero a Mariane.
+Roque: que o Renzen ou você também ouviu, o Bart também, conversando, leva um pouco mais de tempo porque tem que explicar pro Bart também o que tá acontecendo, e aí vai chegar uma hora que o seu X vai ser avisado que o Arcano e a Chroma chegaram, e é ali com o resto da banda. Só que o que tava instruído, que eles vão ser enviados lá para aquele estúdio, não por aí para cima. E aí o SeuX diz assim, Alec, talvez seja melhor você... É verdade, ele também está com... Ah, mas eu não ia subir para o negócio, já estava determinado que ele ia ficar para fora.
 Kojiro: Sim, eu só tô falando sobre, pra você não esquecer, uma calma sem. Calma. Não, não tá, eu só tô lavando a louça aí pra deslutar a demônica.
-Roque: Mas quando o SeuX avisa, eles chegaram. Alex, talvez seja melhor para o primeiro contato, da mesma forma que você falou com... é com Barte primeiro, que ele encontre só com vocês dois e antes de encontrar comigo, na verdade, eu tenho muito que resolver ainda com relação a, com relação aos incidentes de hoje. Eu posso te dar isso se te ajudar a conversê-los e aí ele mostra ali para a tela uma imagem de vídeo provavelmente hackeada, lá do centro da Trauma Team. Você está vendo ali porque não é só o vídeo, né? Tem dados ali aparecendo lá, assim e tal. Não é aí no prédio, é em outro lugar. O Bart, que não leu porra nenhuma, ele só foi ali até o... É ela, ela está aqui. E você está vendo que ela está numa marca, com uma equipe médica cuidando dela e tudo, só que você mesmo já sabe a resposta. Está escrito ali no monitor. Isso é no prédio da Trauma Team, em outro lugar. E que ela está sendo tratada, ela está com aquela mágica de oxigênio, tem os caras cuidando dela ali e tal, e que ainda estão no processo, é um processo de emergência que estão levando ela, sabe? E aí ele fala, aí ela diz assim, eu posso mostrar,
+Roque: Mas quando o SeuX avisa, eles chegaram. Alec, talvez seja melhor para o primeiro contato, da mesma forma que você falou com... é com Barte primeiro, que ele encontre só com vocês dois e antes de encontrar comigo, na verdade, eu tenho muito que resolver ainda com relação a, com relação aos incidentes de hoje. Eu posso te dar isso se te ajudar a conversê-los e aí ele mostra ali para a tela uma imagem de vídeo provavelmente hackeada, lá do centro da Trauma Team. Você está vendo ali porque não é só o vídeo, né? Tem dados ali aparecendo lá, assim e tal. Não é aí no prédio, é em outro lugar. O Bart, que não leu porra nenhuma, ele só foi ali até o... É ela, ela está aqui. E você está vendo que ela está numa marca, com uma equipe médica cuidando dela e tudo, só que você mesmo já sabe a resposta. Está escrito ali no monitor. Isso é no prédio da Trauma Team, em outro lugar. E que ela está sendo tratada, ela está com aquela mágica de oxigênio, tem os caras cuidando dela ali e tal, e que ainda estão no processo, é um processo de emergência que estão levando ela, sabe? E aí ele fala, aí ela diz assim, eu posso mostrar,
 Renzen: Ela vai ficar bem?
 Roque: você pode levar umas fotos dela, mas eu não acho que isso pode, talvez isso ajude, então eles se acalmarem, só convencê-los do que aconteceu. Você quer? Ok.
 Bruno: Eu confirmo. Na verdade, eu vou falar assim, lembrando, eles nem sabem que houve um atentado ainda.
@@ -295,11 +295,11 @@ Renzen: Vamos abrir um portal e nós vamos tacar uma bomba que vai destruir os c
 Bruno: Se eu não fosse tão sério, o Alec entraria na brincadeira, ele daria continuidade.
 Renzen: Brincadeira, eu estou falando sério.
 Bruno: Sim, sim, mas eu, Bruno, não consigo interpretar. Ele falaria então de piada mesmo, porque eu estava falando sério. E eu digo assim, tudo bem então. Você sabe se eles estão prestes a chegar?
-Roque: Aí, ele diz assim, nesse momento, a tela muda para a tela do grupo se separando ali. E você está vendo que a Mariana e o Arcano andando para um lado e eles andando para o outro com a equipe do Silas, com a equipe tática do Silas que está levando eles... Nesse momento, eles estão se dirigindo para os estúdios. A Mariana e o Arcano estão vindo para cá.
+Roque: Aí, ele diz assim, nesse momento, a tela muda para a tela do grupo se separando ali. E você está vendo que a Mariane e o Arcano andando para um lado e eles andando para o outro com a equipe do Silas, com a equipe tática do Silas que está levando eles... Nesse momento, eles estão se dirigindo para os estúdios. A Mariane e o Arcano estão vindo para cá.
 Bruno: Eu vou falar assim, ótimo. Eu preciso, eu vou falar assim, eu posso contar com a Mariane nessa reunião? Você se importa se eu for falar comigo?
-Roque: Bem, eu ia enviá-los atrás do Grease, vamos precisar dele. Mas eu vou mandar o arcano, e a Mariana pode falar contigo, não é necessidade, você sabe que ela não tá bem, você sabe que ela...
-Renzen: Eu posso ir atrás do Greasy. Greasy, eu posso ir atrás do Greasy. Eu estou bem, eu posso ir atrás do Greasy.
-Bruno: Eu vou falar assim, Sofia, eu vi tudo que, eu vou me meter ali, cara, eu vou dizer assim, eu vi tudo que você fez, você, aí eu não sei, eu abro um sorriso torto ali, um sorriso que é difícil eu conseguir abrir naquele momento, mas ele sai, tá, o Renzi? E nesse sorriso o Alec diz assim, você foi a minha heroína, foi. E aí eu volto, assim, assim, aí eu abro um sorriso mais largo, assim, depois do silêncio,
+Roque: Bem, eu ia enviá-los atrás do Greeze, vamos precisar dele. Mas eu vou mandar o arcano, e a Mariane pode falar contigo, não é necessidade, você sabe que ela não tá bem, você sabe que ela...
+Renzen: Eu posso ir atrás do Greeze. Greeze, eu posso ir atrás do Greeze. Eu estou bem, eu posso ir atrás do Greeze.
+Bruno: Eu vou falar assim, Sofia, eu vi tudo que, eu vou me meter ali, cara, eu vou dizer assim, eu vi tudo que você fez, você, aí eu não sei, eu abro um sorriso torto ali, um sorriso que é difícil eu conseguir abrir naquele momento, mas ele sai, tá, o Renzen? E nesse sorriso o Alec diz assim, você foi a minha heroína, foi. E aí eu volto, assim, assim, aí eu abro um sorriso mais largo, assim, depois do silêncio,
 Renzen: Sério?
 Bruno: e digo, mas por favor, você precisa descansar, você caiu desmaiada lá depois do esforço que ele fez. E eu acendo ali pro Elias e fecho o portal, né? E digo, já que encontraremos
 Renzen: Tá, já que você está pedindo.
@@ -318,7 +318,7 @@ Kojiro: deixando. Peraí, o senhor dá uma coquinha? Que porra é essa? Tá aqui
 Bruno: anos, cara. Dois dias que tu não vê teu irmão só. Ah, mas olha só, tu pode interpretar,
 Kojiro: Eu liguei pra ele umas quatro sessões já e ele não me responde, safado. Eu falei pro Caio que eu ia dar porrada nele. Não dá, tem alguma interferência.
 Renzen: é isso mesmo na verdade esse outro dia porque eu já dormi com a outra e acordei depois do deserto
-Bruno: fica à vontade, tá Rafa? Porque eu tô falando sério, pode interpretar o que tu preferir. Porque o Alex iria te pedir ajuda, uma ajuda muito... Ele cria um carro que ele sabe dirigir,
+Bruno: fica à vontade, tá Rafa? Porque eu tô falando sério, pode interpretar o que tu preferir. Porque o Alec iria te pedir ajuda, uma ajuda muito... Ele cria um carro que ele sabe dirigir,
 Kojiro: Transcensão. Transcensão. Em óptimo. Eu não sei da parada, então você não precisa me contar.
 Roque: Voltei.
 Kojiro: Não tenho obrigação de você me falar isso. Sabe o que eu me senti. Cara, o que eu lembro da última sessão?
@@ -338,22 +338,22 @@ Roque: tirou o carro e você dirigiu e devolta tá mas não precisa de recapitul
 Kojiro: Eu liguei dois dias seguidos e ele também não me atendeu, Sérgio.
 Roque: Aí ele diz assim, ele tinha saído para um encontro, não é nada para se preocupar, mas precisamos de você aqui,
 Kojiro: Eu abri o sorriso. Ah, eu sei, a freira. Aham, tá tudo velho.
-Roque: Ali é que precisa de você, entre no elevador. O Arcano vai voltar para o carro para dar um jeito de atrás do Grease,
+Roque: Ali é que precisa de você, entre no elevador. O Arcano vai voltar para o carro para dar um jeito de atrás do Greeze,
 Kojiro: É isso mesmo. Eu falo assim, tá, porque o super-star precisa de mim. E eu dou o passo para dentro do elevador. Eu bato ele no ombro do arcano, tipo, valeu. Aprendi a dirigir. Caramba, ele não sabe dirigir, caralho.
 Roque: E aí ele se virga. E você entra no elevador, que vai te levar até o ALIC, no meio do caminho
 Bruno: cara.
-Roque: ali, então vocês vão estar em algum lugar na área X. Próximo aonde tem a área de treinamento, onde você treinou o Bruno com o Arcano e tudo mais, obviamente não na sala de treinamento, numa área de elevadores ali e corredores, que em alguma sala à frente aí você entraria nessa sala de treinamento, só que o teu elevador para ali, ao mesmo tempo que o da Mariana também para ali, e nesse meio do caminho, sei lá, no andar 30 e alguma coisa, vocês se encontram porque você queria. Então, o que vocês vão falar? Só pra deixar claro,
+Roque: ali, então vocês vão estar em algum lugar na área X. Próximo aonde tem a área de treinamento, onde você treinou o Bruno com o Arcano e tudo mais, obviamente não na sala de treinamento, numa área de elevadores ali e corredores, que em alguma sala à frente aí você entraria nessa sala de treinamento, só que o teu elevador para ali, ao mesmo tempo que o da Mariane também para ali, e nesse meio do caminho, sei lá, no andar 30 e alguma coisa, vocês se encontram porque você queria. Então, o que vocês vão falar? Só pra deixar claro,
 Kojiro: Eu já me aproximo olhando para ver o estado do Alec e analisando ele, tá?
-Roque: isso é a mesma noite com o Giro, que você tava naquela missão. No início da noite, você foi pro deserto com a tua avó, ao longo da noite teve o lance lá com as mulheres que você esgatou, Você foi com a mímica até lá, não foi no... a sessão que eu tô narrando é a sessão que ele jogou com Diogo, cara.
+Roque: isso é a mesma noite com o Kojiro, que você tava naquela missão. No início da noite, você foi pro deserto com a tua avó, ao longo da noite teve o lance lá com as mulheres que você esgatou, Você foi com a mímica até lá, não foi no... a sessão que eu tô narrando é a sessão que ele jogou com Diogo, cara.
 Kojiro: Não, não, é o mesmo dia, é o mesmo dia, eu tô ligado, mas você não vai me dar canseira porque eu
 Renzen: Ah tá. Vai ter show aí? Vocês me mandaram pra cá e me vão fazer um show?
 Kojiro: descansei do carro, ouvi uma boa música. Tá, deixa eu me apresentar na mesa, porque eu tô com
 Roque: Não, não, eu não tô falando que tem fadiga, eu só tô falando que agora que vocês estão se encontrando lá no elevador, no hall do elevador, no andar 30 e pouco, isso já é tipo mais de meia-noite e vocês tiveram um dia cheio. É só isso que eu quero narrar. E vocês estão cansados interpretativamente, mas eu ainda não apliquei fadiga.
-Kojiro: eu tenho que me apresentar. Mas a primeira coisa que eu te fiz é uma pergunta. Qual é a cara que o Alex tá antes de eu abordar qualquer coisa? Me apresentei, não tô moderado, o que que adianta?
+Kojiro: eu tenho que me apresentar. Mas a primeira coisa que eu te fiz é uma pergunta. Qual é a cara que o Alec tá antes de eu abordar qualquer coisa? Me apresentei, não tô moderado, o que que adianta?
 Roque: Não sei, Alec, qual cara, Bruno, qual cara que o Alec estaria? Apresentem-se na mesa, os dois. Chato pra caralho.
 Bruno: Ah é, eu me apresentei... Bom, aqui caiu o nome assim. Peraí, travando aqui o RPG.
 Roque: Vocês saíram e entraram, pô. Vai de novo.
-Kojiro: Eu sou chato pra caralho. E deu voz. A vida tá difícil. Porra, a Mariana tem voz. Eu falo chegando
+Kojiro: Eu sou chato pra caralho. E deu voz. A vida tá difícil. Porra, a Mariane tem voz. Eu falo chegando
 Roque: Muito maneiro essa imagem.
 Bruno: Ah, muito bom mesmo. Também gostei da expressão dela.
 Roque: Ficou muito foda essa imagem, eu juro. Porra. Não, com um xzinho metálico ali no peito. Ficou muito...
@@ -377,7 +377,7 @@ Roque: Você já pensou como é que eles vão reagir, como é, você já pensou 
 Bruno: O Álvaro tá rindo. Mas eu nunca identifiquei nenhum gene mutante em nenhum dos meus amigos, que não fossem vocês aqui da torre.
 Kojiro: pelo jeito que ele viaja, ele chega em lugares exatos com a viagem dele.
 Bruno: Então, mas respondendo a sua pergunta, Bart, há muito tempo venho pensando sobre como vocês reagiriam a isso. Mas eu não posso mais fugir disso. Já foi longe demais. As consequências disso foram longe demais. Mas eu preciso saber se posso contar contigo mais uma vez. Nós precisamos dar uma notícia por vez e eu quero priorizar a Teth nesse momento. Precisamos explicar a eles que sofremos um atentado, um assassinato da própria namorada dela. E que isso foi um crime político por causa do show que planejamos. E explicar a condição mutante deve ser num segundo momento. Aí eu falo isso e termino olhando para a Mariane, como quem busca ali, tipo, vocês concordam? Não acham que é melhor assim?
-Kojiro: Eu faço um positivo com a cabeça, principalmente porque você não era o único alvo, né, Alex?
+Kojiro: Eu faço um positivo com a cabeça, principalmente porque você não era o único alvo, né, Alec?
 Bruno: Eu concordo, é isso que eu quero fazer. E eu não quero falar de política, não. Mas isso motivou o ataque contra a gente. Essa pergunta vai surgir.
 Kojiro: E todos têm que ter a consciência que estarão seguros aqui.
 Roque: eles já não o o é o o chefe de vocês falou que o é falou que ele é que a arasaka persegue persegue os mutantes e eu faço eu acho que já disse que a gente
@@ -395,7 +395,7 @@ Bruno: Eu corrigi o ele na hora, então, que eu disse assim. Não foi só isso q
 Roque: É... Aí ele... Quando tu fala isso, isso é pra ele, ele, ah, sei lá, cara. É muita coisa pra digerir. Eu não consigo imaginar que a Arasaka tá atrás de mim.
 Bruno: Sim, é verdade. Fala duas vezes antes de pensar. Não fala duas vezes antes de pensar, pensa duas vezes antes de falar.
 Roque: Isso não parece verdade. na verdade não parece, nem o que aconteceu com a Teth parece verdade ainda, aí ele diz
-Kojiro: Então é melhor dar tempo ao tempo. Vai digerindo, deixa que o Alex fala. E na hora que você quiser falar, para. Pensa duas vezes. Espera, espera a digitação. Pensa duas vezes antes de falar e digere a informação primeiro. Eu olho para a minha paleta de cores,
+Kojiro: Então é melhor dar tempo ao tempo. Vai digerindo, deixa que o Alec fala. E na hora que você quiser falar, para. Pensa duas vezes. Espera, espera a digitação. Pensa duas vezes antes de falar e digere a informação primeiro. Eu olho para a minha paleta de cores,
 Roque: cara, ele diz, calma aí, foi muita branca de nota pergunta, você tá falando, você tá falando de que
 Bruno: Eu posso contar com o seu apoio lá. Talvez ele seja fundamental. Eu não sei como nossos amigos vão reagir a tudo isso. Verdade, aí eu falo assim, ah, isso, isso, eu vou dizer assim, mas eu não estou pedindo
 Roque: coisas e que cores? Ah, você ainda tem coisa no teu jet ali, né? Ah, teria cara, teria sim, eu não respondi,
@@ -403,7 +403,7 @@ Kojiro: Normalmente. Então eu acho que eu já tenho poder, provavelmente eu ten
 Roque: Ele perguntou pra ele, eu posso contar contigo? E ele fala, Alec, porra, pra cima de mim, você sabe que eu faço tudo por essa banda, você e sua minha família, e você é o vocalista da banda, você é o vocalista da banda, é o que mantém esse grupo unido.
 Bruno: o nome da banda, eu estou pedindo o meu nome agora, é sobre mim, é sobre mim dessa vez, Bart.
 Roque: Você acha que é quem? O Júlio? Você acha que é quem que faz esse papel? O Júlio?
-Bruno: Eu vou, eu vou dizer, não, eu vou pensar, o Alex não diria isso nesse momento, mas eu faço questão de deixar na gravação, Alex pensaria que se ele não fosse tão bom no que ele faz nos palcos e na cama, ele não faria parte dessa banda.
+Bruno: Eu vou, eu vou dizer, não, eu vou pensar, o Alec não diria isso nesse momento, mas eu faço questão de deixar na gravação, Alec pensaria que se ele não fosse tão bom no que ele faz nos palcos e na cama, ele não faria parte dessa banda.
 Roque: E aí, cara, ele claramente dizendo, tipo, menos... E eu falei assim, você vai ter trabalho com eles.
 Bruno: Mas é isso, cara. Ele provavelmente vai me culpar por isso, mas eu já tô fazendo isso por ele.
 Roque: Aí eles, assim, o... Você vai ter trabalho com eles. Ainda mais com o que aconteceu com a Teferi, vai ficar mais assim... Mas foi a Arasaka, não foi você. É só dizer isso pra ele.
@@ -415,8 +415,8 @@ Bruno: Tô louco.
 Kojiro: Obrigado.
 Bruno: Ah, o estúdio, sim. Eu só precisava que tu descansasse, cara. Ah, eu tranquilizaria. Eu diria que ela foi excepcional e fundamental pra que a gente ficasse vivo.
 Roque: Cara... Beleza, já é mais de meia-noite. Vocês vão... Tá, mas o que... Vocês podem falar em off o que que um conta pro outro, tá? Beleza.
-Kojiro: Ô Roque, só para não ter interpretativo, só para a gente dar essa passagem, eu perguntaria para o Alex sobre a Sofia, tá? E não precisa me dar a fazer cena, nem nada assim. Só tipo, ela tá bem. É a única coisa que eu me preocuparia.
-Bruno: Só que ela se desgastou muito no combate, mas ela não foi ferida, ela se desgastou. Ela só precisa descansar. Eu deixaria a Mariana tranquila sobre isso.
+Kojiro: Ô Roque, só para não ter interpretativo, só para a gente dar essa passagem, eu perguntaria para o Alec sobre a Sofia, tá? E não precisa me dar a fazer cena, nem nada assim. Só tipo, ela tá bem. É a única coisa que eu me preocuparia.
+Bruno: Só que ela se desgastou muito no combate, mas ela não foi ferida, ela se desgastou. Ela só precisa descansar. Eu deixaria a Mariane tranquila sobre isso.
 Kojiro: Tá?
 Roque: Então você se dirige até o estúdio. Quando você chegou lá, quando você chegou lá, você vê que vocês ouvem, na hora que passa pela porta, o som da bateria, porque até a porta lá de isolamento, entre a parte técnica e a parte onde vocês tocam, tá aberta, foi deixada aberta. O auto tá ali batendo nos instrumentos de uma forma raivosa como um roqueiro é o ótomo
 Bruno: O Julian ou o Otto? O Otto fazendo isso raivosamente?
@@ -446,13 +446,13 @@ Roque: Por que quando você tá falando isso,
 Bruno: Eu vou botar a mão no ombro dele pra fazer ele acreditar que é sério. Não sei como eu posso fazer ele acreditar que é sério.
 Roque: aquela artista que você contratou tá ali pintando como se isso aqui fosse uma reunião conceitual.
 Kojiro: Não, não, não se preocupa, não. Tá tudo bem.
-Bruno: Eu vou dizer assim, Tethy está sendo tratada pela traumatia nesse momento. Ela está em um estado muito grave. A Mariane faz aquilo porque precisa se acalmar. Ela está tão nervosa quanto nós, eu falo.
+Bruno: Eu vou dizer assim, Tethy está sendo tratada pela Trauma Team nesse momento. Ela está em um estado muito grave. A Mariane faz aquilo porque precisa se acalmar. Ela está tão nervosa quanto nós, eu falo.
 Kojiro: Muito, né, Fose? Eu abro a sorriso.
 Bruno: Mas não tem nenhuma sacanagem aqui não, Julia. o Papo Estéreo. E eu trouxe vocês aqui na Torre Utis, porque nesse momento é o lugar mais seguro nessa cidade onde podemos estar. Olha, eu começo a abrir o computador ali enquanto ele está falando.
-Roque: Mas, a Elisa, fala sério, né? se a Elisa sentiu o, a Elisa sentiu no, a gente, a gente tá, fala sério né, o Alex, a gente tá bem no coração dos mídias e falando de ataque terrorista. Ele diz assim, quem foi que contou pra vocês o que aconteceu, essa história sobre a Teth?
-Bruno: Eu abro, eu termino, enquanto ele está falando isso, eu termino de configurar a imagem e viro o notebook para eles, da Tef. Tef não compreendia o porquê da atitude da garota que estava com ela,
+Roque: Mas, a Elisa, fala sério, né? se a Elisa sentiu o, a Elisa sentiu no, a gente, a gente tá, fala sério né, o Alec, a gente tá bem no coração dos mídias e falando de ataque terrorista. Ele diz assim, quem foi que contou pra vocês o que aconteceu, essa história sobre a Teth?
+Bruno: Eu abro, eu termino, enquanto ele está falando isso, eu termino de configurar a imagem e viro o notebook para eles, da Teph. Teph não compreendia o porquê da atitude da garota que estava com ela,
 Roque: Você faz isso e o Bart fala assim, ninguém contou não, Julia, a gente viu, vimos com nossos olhos, foi na nossa frente e eu eu tava com é ainda tem um pouco de sangue dela na minha roupa ele tá com uma roupa preta e não como aí aí aí eu tô aqui ele chega o cara porque até então você
-Bruno: e quando ela tentou me matar, a Tef interveio. E o golpe foi nela. Certamente teria me matado,
+Bruno: e quando ela tentou me matar, a Teph interveio. E o golpe foi nela. Certamente teria me matado,
 Roque: falou que aconteceu com ela mas pode já ter com outro lugar vocês terem ouvido a notícia entendeu mas agora está falando que vocês foram atacar estavam juntos mudou a história um pouco mudou ampliou, você não mudou, só ampliou ali, ficou mais grave, aprofundou a história. E aí quando eu tô dando esse detalhe que vocês estavam juntos, eu tô vendo esse ok e tal, eu tô vendo que esse cara, por um momento, é o ator, diz, peraí, vocês não fizeram nada? Vocês deixaram aqueles vampiros sugarem ela? Tipo, ele fala num sentido metafórico, mas eles deixaram aqueles vampiros matarem ela
 Bruno: É claro que não, cara, houve uma luta. E por muito pouco é que estamos aqui falando com você. Ela era uma assassina altamente treinada. Ela tinha um nível de treinamento militar que nunca
 Kojiro: É, quando... quando...
@@ -563,7 +563,7 @@ Roque: Aí ele diz assim, mas por que que a Arasaka ia querer matar a gente? Por
 Bruno: Eu sorriu. Os motivos não são excludentes, Juliano. E todo mundo sabe como essas corporações são sujas. Essa, infelizmente, é uma resposta que eu ainda não tenho, sobre quais os reais motivos da Arasaka. Mas o fato de cantarmos músicas que contrariam seus próprios princípios, e com elas não sendo metáforas, como eu acabei de disser lá, O The Echoes foi um marco decisório para uma guerra que está prestes a iniciar nessa cidade.
 Kojiro: E?
 Bruno: Sabe do que eu estou falando, porra? Sim, sim.
-Roque: Mariana, eu sei que você está falando, mas a Mariana faz um de verdade em um, porque
+Roque: Mariane, eu sei que você está falando, mas a Mariane faz um de verdade em um, porque
 Kojiro: E? Tem cu que aguenta um pônei, Bruno.
 Roque: essa reação tem a ver com todo o jogo dela que você não sabe, o que você falou encaixou como um maluco com o jogo dela, mas aí continue, que eu quero passar por Hanz, mas aí continue, dá mais um tempo ainda.
 Bruno: E aí eu suspiro e vou dizer assim, como eu estava te dizendo, eu vou pegar ali, cara, deve ter papel ali para a tijura, coisas assim ali, né? Eu vou pegar uma bola de papel, vou amassar e vou jogar dentro de um cinzeiro, onde as cinzas do beck estão indo. E assim que eu jogo papel no cinzeiro, eu vou criar ali uma pequena bolinha de fogo na mão e soltar. Eu não estou fazendo um ataque, né? Eu posso fazer isso? Ou eu só consigo manifestar o poder do fogo ali fazendo um ataque?
@@ -608,7 +608,7 @@ Kojiro: You know how to do it, do it, do it.
 Roque: vai conseguir sim, só anota uma fadiga, que é bem interpretativo, já a final do dia você está trabalhando até essa hora. E beleza, cara. O coragem artificial é bem suficiente,
 Kojiro: Ah, trabalho.
 Roque: ele não vai ter nenhuma treta, a bolinha de papel cai na cabeça do Júlia, eles vão ficar impressionados com o truque de mágica ali. Afinal de contas, cara, o espaço está quebrando na tua frente, aquele barulho de vidro quebrando a medida que ele vai abrindo e rasgando, você joga a bolinha e cai em cima dele, tu dá o teu show ali. E como eu quero passar pro Renzen, e eles tão ali com uma parada nova, você assustar, não vão treta nem nada, eles vão ficar entusiasmados com aquilo, tipo, caralho, essa porra é incrível, que foda, esse é rock'n'roll, de maneira que eu só vou
-Kojiro: Eu faço um positivo pro Alex, assim.
+Kojiro: Eu faço um positivo pro Alec, assim.
 Roque: que daí para frente você está contando o que é mutante, que é você e tudo mais, depois a Teth, e eles vão estar tão empolgados que eles ainda nem entendem, que é diferente de você e do Bart, que vivenciaram a treta da Teth, e vocês viram ela, o braço dela ali, vocês olharam, para ele é tão longe, é tão fantástico tudo que está acontecendo, que eles quase não acreditam nisso, ele viu o vídeo ali, mas é diferente, entendeu? eles acreditam de verdade, mas eles não sentiram, eles ainda estão meio que em negação. E a fantástica e tudo, que quer dizer que os ninjas estão vindo e a gente vai se proteger e tal, então é muita loucura, muito entusiasmo, eles estão preocupados com a Teth, não, a gente tem que trazer a Teth pra cá, ela tem que ficar com a gente, então a gente tem que até ela pra salvar ela, todo esse papo louco vai acontecer. E eu só quero direcionamento para a condona Rapunzel, depois de convencer, de conversar, vocês realmente vão dormir na torre X, todo mundo, vai para os seus após, não, não,
 Bruno: Eu e a banda, sim. Se tu não me cobrar, tem que convencê-los disso.
 Roque: não vou cobrar isso não, já houve muito convencimento aí, tá tranquilo. Eles ainda estão muito confusos com tudo que aconteceu, eles ainda estão processando, mas eles estão animados, mas é uma animação, tá, o Otto não é muito diferente no sentido
@@ -707,10 +707,10 @@ Roque: Voltei. Tá, mais três, cê é sete, três, mais sete é dez. Seis? Mas 
 Kojiro: botar percepção no sete. Obrigado. Então, é isso. Eu é um filho da puta, né? Eu vou lembrar no
 Renzen: Não, você pode ir pro, você só não rola dado, pô.
 Bruno: O pior é que o Rafa dele feriça muitas culpas, né, muito engraçado. Você não deixou.
-Roque: É, o Renzi tem 9 e o teto dele é 8. Ele tem 9 no atributo. Não, nesse atributo é 8.
+Roque: É, o Renzen tem 9 e o teto dele é 8. Ele tem 9 no atributo. Não, nesse atributo é 8.
 Renzen: Não, meu, até cinco. Não, não, é só oito quando eu rolo uma especialização.
 Kojiro: eu faço o meu legado e você me dá o ponto, tá? Vai com raiz logo. Chinesa, chinesa, porra, ela é chinesa,
-Roque: Tá, Renzi, enquanto os outros estão dormindo, transando, de conchinha, sei lá, a Sofia
+Roque: Tá, Renzen, enquanto os outros estão dormindo, transando, de conchinha, sei lá, a Sofia
 Renzen: Oi. Meu Deus do céu. Você sabe se eu falo eu só fecho a bruta, né? Cadê? Deixa eu só achar aqui os meus testes aqui. Não, pera.
 Roque: foi para os aposentos, porta de cansaço, para começar um novo dia, recuperada, ou não, eu entendo que você vai ver um portal direto para o seu quarto, e foda-se, mas assim, você está de madrugada ali na e-shop, pode simplesmente chegar, desabar na cama, dormir, tomar um banho, se arrumar e tal, mas você percebe, né, um portal para o seu quarto, ou melhor, faça o teu teste aí, desafiador, rapidão para ver uma coisa. Não tem problema, cara. Desafiador, tu tá com debuff, né? Porque
 Renzen: Portal desafiador. Tá, eu vou rodar com o formidável. Eu vou rolar com os dados de formidável porque eu tô com muito menos dados. Tô com menos 6. É, pera, eu recupero um ponto de frutação, eu tenho frustração ainda pra recuperar, não tem? Tem! Eu posso recuperar um ponto de frutação por ter falado pra nós explodir o centro de computação dos negócios?
@@ -718,7 +718,7 @@ Roque: tu é tolo. Tudo bem, cara, pode ir. Eu recomendo os dois dados a mais, p
 Renzen: Sim! Tá, vai cair pra 5 agora. Cadê? Deixa eu só ver, 5, 3, 1, tá. Atributo, 5.
 Roque: cinco, mas é contigo. Desafiador, né? Um portal pequeno, três graus. Beleza. Ficou
 Renzen: Eu acho que dá. Dificuldade é? Defedor, certo? 3 graus
-Roque: bem para o teu quarto, de maneira que, como eu falei, tu não é incomodado por ninguém nem nada, mas você tá ali no quarto à noite e tu percebe, por exemplo, uma música alta por alguém que não foi dormir cedo, um quarto ao lado, você percebe as luzes da cidade, as coisas acontecendo, você tá cansado, mas você inquieta, você vai se forçar a dormir e descansar e eu posso avançar para outro dia, você quer acordar cedo para a aula, quer desligar o despertador, que hora é, o que que eu narro para tu, Renzi?
+Roque: bem para o teu quarto, de maneira que, como eu falei, tu não é incomodado por ninguém nem nada, mas você tá ali no quarto à noite e tu percebe, por exemplo, uma música alta por alguém que não foi dormir cedo, um quarto ao lado, você percebe as luzes da cidade, as coisas acontecendo, você tá cansado, mas você inquieta, você vai se forçar a dormir e descansar e eu posso avançar para outro dia, você quer acordar cedo para a aula, quer desligar o despertador, que hora é, o que que eu narro para tu, Renzen?
 Renzen: eu vou desligar o despertador e vou dormir meu ídolo falou pra eu ir descansar eu vou escutar eles, só por isso
 Roque: Então você perde o primeiro tempo, cara, descansando. Você está com quantas fadigas? Três, né?
 Renzen: 3
@@ -730,10 +730,10 @@ Roque: ah não, foi pelo mesmo dia ainda, eu vou botar aqui o teste, é feriment
 Renzen: menos 9, rotineiro menos 9 eu falho rock
 Bruno: Cara, claro que falha.
 Roque: tá falhando. Então, tem como o médico ignorar a sua desvantagem, tá? Mas isso significa medicação,
-Bruno: Ah, mas que defeito de merda que tu pegou, hein, Renzi?
+Bruno: Ah, mas que defeito de merda que tu pegou, hein, Renzen?
 Renzen: É defeito porque isso daqui não é um defeito menos dois, é um defeito menos três, eu esqueci que o sistema do Rocky aí não deixa os médicos lá a medicina pra mim.
 Roque: significa você ser dopado para você conseguir relaxar. E aí você ignora esse menos 9 aí da tua vontade muito alta, tá? Ah não, essa falha crítica causa mais é só para lesão,
-Bruno: Pelo menos foi uma falha, né, Renzi? Tu não ficou mais ferido, tu só não curou o ferimento. A falha é a crítica no ferimento, não dá outro ferimento?
+Bruno: Pelo menos foi uma falha, né, Renzen? Tu não ficou mais ferido, tu só não curou o ferimento. A falha é a crítica no ferimento, não dá outro ferimento?
 Roque: ter um ferimento? Não, não, só com razão. Então, pode tirar toda a fadiga, manter um ferimento e no
 Bruno: Ah, não sabia. Um veneno, né?
 Roque: dia seguinte você vai receber, você só vai acordar com a visita do médico que o senhor x prometeu, que vai perguntar como você vai dormir, como você dormiu, não sei o quê e tal, muito interpretativo que eu não estou afim de fazer, mas então vou direto com o mecânico contigo. Ao saber, perceber muito inquietude, você não dormiu bem e tal, ela vai te oferecer ali um relaxante, um negócio pra você dormir mais, descansar mais, ou só te receitar, te dar e você não precisa tomar agora, você pode guardar pra depois, entendeu? E aí você teria esse remédio que você pode tomar agora e descansar mais, ou tomar depois pra você descansar ignorando esse defeito aí que eu tô falando aí, entendeu? Mas é um remédio, é exatamente isso, tá? tem um veneno, um sistema ali de que vai bater na sua resistência passiva e que com efeito positivo ali vai remover essa tua inquietude, esse teu defeito, entendeu? Esse remédio que tu recebe essa receita, Enza, você pode pedir de novo, até quantas vezes quiser, não necessariamente você tem que estar com ferimento pra isso, mas enfim,
@@ -768,16 +768,16 @@ Roque: até porque, pelo pouco que eu sei da nossa nova aluna, ela não é muito
 Renzen: Como assim?
 Roque: Eu também quero saber a resposta disso.
 Renzen: Ok, você não sabe o poder dela? Qual o poder dessa garota aí?
-Roque: Rápidinho, Renzo, rápido.
+Roque: Rápidinho, Renzen, rápido.
 Renzen: Eu giro, o amor é a primeira cor, ok. Exatamente com a habilidade dela?
 Kojiro: cabeça é super força, mas depois que eu paro, no meio da sessão eu achei isso, e aí depois, no até o final da sessão eu comecei a conectar várias coisas para ele não faz sentido, é outra coisa, porque pode até ser Super Força e o Rock fez a referência Super Homem, talvez, mas ela é muito difícil de ser contida e aparentemente ela tava num tipo um aquário dentro da caminhonete que tava ali eu não tinha descontado ela, nem a tinta conseguia sair dela, sair do aquário, eu acho que é isso,
-Bruno: O Alex sabe identificar a mutação, cara.
+Bruno: O Alec sabe identificar a mutação, cara.
 Kojiro: e aí tipo a Mímica tinha falado que eu ia pedir ajuda para o Alec, me ajudaram a conversar com ela, conversar com as outras meninas e tal, mas aí o Alec arruma o problema, mas eu não vi assim,
 Bruno: Problema mesmo, ó, né, cara?
 Kojiro: Eu só vi o problema e tô indo contigo, só isso, a batata que a gente estourou em tudo. Mas aí eu ia saber essas coisas, mas eu não tive tempo, né? Eu nem consegui perguntar para o Sr. X sobre elas. E eu sei que quando atravessou e estourou o vidro para ela sair do aquário, minha avó estava junto, então eu acho que foi o poder da minha avó que fez quebrar o vidro. E não ela, já que ela estava presa. Mas ela me ama, em teoria, sem eu falar a língua dela. É, eu usei o Ambar nela fortemente pra eu poder conversar comigo. Então eu espero que quando o meu nome for citado você a respeite e não fique espiante chinesa, tá? Sem ciúmes de pupilas. Mas eu abracei ela pra ela ficar comigo. Pra botar até como aliado na ficha, eu já tentei, o Rocco ainda achou. Mas aqui ó, foto que tinha sido usada. botar no ar RPG, pegar essa foto aí. Químico? Não sei. De não conseguir conter ela, isso me
 Bruno: Será que ela é inspirada na... Naquela do The Boys? A... Químico?
 Kojiro: fez sopor que ela era super forte, mas eu não sei. Um vidro segurar ela? Não sei o motivo, mas podia ter algo que tira a força dela, não sei lá. Se for o rock, errou o país, né? E a químico, ela é japonês. Não, acho que pode ser, acho que pode ser. Isso não, tá, mas eu vou recuperar a minha fadiga, né?
-Roque: Voltei. Alô? Então, Renzo, eu não ouvi tua resposta. Quando eu falei que ela não é muito diferente de mim, o que que você disse? Ah, isso que eu quero saber. Eu... Como eu falei, a gente vai fazer um envelamento mais tarde. Posso contar contigo, né?
+Roque: Voltei. Alô? Então, Renzen, eu não ouvi tua resposta. Quando eu falei que ela não é muito diferente de mim, o que que você disse? Ah, isso que eu quero saber. Eu... Como eu falei, a gente vai fazer um envelamento mais tarde. Posso contar contigo, né?
 Renzen: Pode, eu falo ali com uma voz de desanimo. Não, podemos sim.
 Roque: Cara, se você ainda estiver se recuperando, a gente pode deixar pro outro dia. Cara, eu acho que o Aile aqui tá por aqui também, ele pode ajudar também.
 Renzen: Você quer que eu vá chamar o Alec? Não, eu só tava pensando em cabular o resto do dia, mas sim, podemos ajudá-lo.
@@ -840,8 +840,8 @@ Roque: Sim. Inclusive, a Júlia faz um comentário muito para explicar sobre iss
 Bruno: Bem, existe mais de uma facção dentre os mutantes. Elas não são necessariamente antagônicas, pelo menos não estão em guerra entre si, mas têm perspectivas diferentes sobre como tratar a mutandade. A ExCorp busca compreendê-la, estudá-la de todo ponto de que for possível, mantendo a ética dentro de suas estruturas. Mas eu conheci outros grupos. Conheci um outro grupo também, um que é meio invisível, mas esse não vem ao caso. Eu quero que vocês vejam com os olhos de vocês como os mutantes são tratados aqui. E também quero que eles saibam que estamos ao lado deles nessa causa. Ou pelo menos espero que ainda estejamos. Eu falo ali, cara, puxando o assunto do dia anterior, né? Do tipo, agora que a gente não tá drogado pela Mariane e tal, aquela coisa, sabe?
 Roque: Não, vocês acordaram ali mais 9, 10 da manhã, tomaram banho, café, vocês estão ali... Quando você vai finalmente encontrar os alunos, na hora do almoço, depois do almoço. Então quando o Renzen saiu do refeitório, ele foi para o quarto da Nala, constatou que ela não estava lá e lá do quarto da Nala eles ouviram o grito vindo do refeitório e voltaram para ver o que era aquela gritaria, eram vocês.
 Bruno: Uhum, uhum, uhum, sim, nem sim. Um monte de homens já viu o Renzen, tá? Isso não é tão exclusivo assim, mas é. É, os homens também, cara.
-Roque: Então, Renzi, voltando contigo já, foi esse o trajeto, você interagiu com a Trixie, foi para o cardanala, não encontrou ela, descobriu que ela não estava no prédio, e ouviu a gritaria e voltou correndo, vocês duas curiosas, até o Efeitório, Quando vocês veem o rabana de vocês sendo assediada pelos alunos, que estão muito felizes de ver os The Echoes, essa é a melhor escola do mundo. E estão ali pedindo autógrafo e querendo passar a mão no Júlia E perguntando do show, porque o show a essa altura já foi anunciado, todo mundo sabe que você levantou o show.
-Renzen: Eu vou me gabar ali pra outra ali. Você acredita que eu já vi o Alex Pelado? Eu vi ele é o Pelado ao vivo.
+Roque: Então, Renzen, voltando contigo já, foi esse o trajeto, você interagiu com a Trixie, foi para o cardanala, não encontrou ela, descobriu que ela não estava no prédio, e ouviu a gritaria e voltou correndo, vocês duas curiosas, até o Efeitório, Quando vocês veem o rabana de vocês sendo assediada pelos alunos, que estão muito felizes de ver os The Echoes, essa é a melhor escola do mundo. E estão ali pedindo autógrafo e querendo passar a mão no Júlia E perguntando do show, porque o show a essa altura já foi anunciado, todo mundo sabe que você levantou o show.
+Renzen: Eu vou me gabar ali pra outra ali. Você acredita que eu já vi o Alec Pelado? Eu vi ele é o Pelado ao vivo.
 Roque: Quando você fala, tu sabia que eu vi ele pelado? Ah, eu também tenho essa revista. Não, ao vivo.
 Bruno: Eu também tenho isso aí, muito bom.
 Roque: Aí, ao vivo?
@@ -853,7 +853,7 @@ Renzen: Ele conhecia a Lia antes? ele é um espião chinês também? Ele não é
 Roque: eu saiba ele tá é que eu saiba ele ele tá ele tá na américa desde que nasceu desde que nasceu desde que era bebê ou sei lá ou sei lá ele é japonês não pode caramba vocês estão na mesma
 Bruno: Ô Roque, eu posso fazer uma ação aí com a galera? Eu vou deixar só o Enzo terminar o diálogo dele, eu tenho uma ação pra fazer.
 Roque: cena só que não um lado do outro né tem um mar aí óbvio tá não são tantos alunos assim quando E o refeitório tem uns 20 alunos ali, sabe? Não é muita gente.
-Renzen: Ceno ali pro Alex. Oi Alex. Dormia noite toda como você mandou.
+Renzen: Ceno ali pro Alec. Oi Alec. Dormia noite toda como você mandou.
 Bruno: Aí eu vou até a Sofia ali, vou levando o pessoal que tá comigo até a Sofia. E eu vou dizer, ah, eu não costumo vir muito por aqui, mas que bom ver que você tá descansada e aparentemente bem.
 Roque: Aí era de...
 Bruno: Ah, eu não mando em você, Sofia, eu não ousaria. Eu já vi o que você pode fazer. dando moral a olho pra ela, cara. Aí, cara, ela... Ela ativou uma crise existencial do
@@ -880,7 +880,7 @@ Bruno: E, porra, isso tá conversando com a jornada que eu quero para o meu pers
 Roque: mas agora faz o teste, não é só um alto-falante, não é um computador, então não vai ser um teste heroico, vai ser um teste desafiador. Pode fazer o teste. Perfeito, cara. Ele pode tocar um negócio
 Bruno: Aham. Um teste desafiador de empatia com percepção, ok, eu vou rolar um monte de um, mas deu quatro graus.
 Roque: que você quer por uma semana até. Então não tira da roupa, tu transforma alguma coisa, tu pega
-Bruno: Só que depois de fazer isso, eu vou tirar de dentro da roupa ali do Alex, o Alex anda com aquele sobretudo bonitinho ali e tal, eu vou puxar de dentro da roupa, usando aí a reescrita do Arcano, Um microfone, um isqueiro, alguma coisa que tinha ali no meu bolso.
+Bruno: Só que depois de fazer isso, eu vou tirar de dentro da roupa ali do Alec, o Alec anda com aquele sobretudo bonitinho ali e tal, eu vou puxar de dentro da roupa, usando aí a reescrita do Arcano, Um microfone, um isqueiro, alguma coisa que tinha ali no meu bolso.
 Roque: teu isqueiro e transforma, não tem problema. O isqueiro, por teu azar, não é uma rasura de roda-peste,
 Bruno: Isso, tudo bem. Desafiador.
 Roque: você fuma pra caraca, eu vou começar com uma edição contextual. É desafiador, tranquilo,
@@ -957,7 +957,7 @@ Roque: porque é o que tu quer, tu quer conter essa galera. Eu acho que é rapid
 Kojiro: Porra, aí a gente tá de sacanagem, aí a gente fica zoeira. Aí eu brinquei xuxmica. Porra, eu passei 3 graus na atividade 40, tu vai me fazer rolar uma licenciatura.
 Roque: Não, eu só quero saber se você agiu primeiro que ele, só isso. Não, não conseguiu. Bruno,
 Kojiro: Maluca do caralho. Comter, 3 dados só, não tem como, tem como. Mas como é que ele sabe qual o poder eu vou usar?
-Roque: você tem um instante ali que tu percebe, tu pode reagir, que ela vai usar o poder dela e aí tu percebe isso? O que tu faz? Tá, Bruno. Tá, heroico por causa que ela é 21, né, o Kujiro?
+Roque: você tem um instante ali que tu percebe, tu pode reagir, que ela vai usar o poder dela e aí tu percebe isso? O que tu faz? Tá, Bruno. Tá, heroico por causa que ela é 21, né, o Kojiro?
 Bruno: Peraí, a gente explicou aqui. Deixa eu ver o exato. Eu tentei upar a música no YouTube, mas eu não consegui.
 Kojiro: É isso que eu tenho que pensar.
 Bruno: Tem que ser vídeo, enfim, mas eu queria pegar um momento ali da música, eu não vou ter específico aqui agora, mas algum momento da música em que parece que a música é para a Mariane, é sobre a Mariane, porque eu canto muito pros Mutantes, então é muito fácil algo parecer muito pessoal, entende, e nesse momento eu olho pra ela e canto fazendo caras e bocas é aquela coisa muito pouco do artista. E eu estou usando a ressonância límbica especificamente contra a Mariante. Não tem nada de novo que eu estou fazendo.
@@ -971,7 +971,7 @@ Kojiro: você vai me jogar no estresse. Não, mas não tem sentido você saber m
 Bruno: Eu vou te explicar, antes de fazer o teste então, deixa eu explicar para o Kojiro. Vários poderes, existe uma intuição passiva associada a eles, que é inerente a qual é a dificuldade do meu test rock para fazer isso. O meu poder de copiar poderes, Rafael, eu consigo estimar a dificuldade dele porque eu tenho esse pequeno lápiz intuitivo de entender, por exemplo, qual é a diferença do teu atributo para o meu. Um dos elementos, um dos elementos, mas a tua rolagem não fez a menor diferença,
 Kojiro: vou ser Naruto agora, vou jogar Naruto. Vai ser assim. 21, qualquer poder passa. Viu? Nem é tão bom.
 Bruno: Não, o Roque ia me falar se tu rolasse no meu VD.
-Roque: de de ressonância límbica. 3 graus da têis nêis de Charm, o Kujiro. Então, Kujiro,
+Roque: de de ressonância límbica. 3 graus da têis nêis de Charm, o Kojiro. Então, Kojiro,
 Bruno: Nem é bom esse teste, nem é tão bom esse teste. Três graus. O que ele deu em mim a noite passada de grau de sucesso.
 Roque: antes de você fazer teu poder, a única coisa que tu afeta você, vou ler aqui exatamente pra ver se isso cancela a atuação. Ou não, né? Charm, você sente mais calmo, muito
 Kojiro: Tá bom? Ok, ele tirou ofensa, eu não vou conseguir fazer o negócio. Tá tudo bem? É cômodo.
@@ -997,10 +997,10 @@ Bruno: Pode incluir a Sofia, não tem problema. Se ela estiver perto da Sofia, n
 Roque: leva um tempo tá é você também rezem mas nada posso acelerar não tá em algum
 Bruno: Por mim, sim. Eu já construí um legado que eu queria aqui. Tipo, a cena de continuação pode estragar até. Prefiro passear.
 Renzen: Aqueles, ele tira a roupa? Droga
-Roque: momento onde vocês vão conseguir com que o julian e eu voto fique um pouco com atenção dos outros alunos em algum lugar vocês três vão conseguir algum momento ali pra vocês onde a mariana já tomou o café dela e já já terminou o
+Roque: momento onde vocês vão conseguir com que o julian e eu voto fique um pouco com atenção dos outros alunos em algum lugar vocês três vão conseguir algum momento ali pra vocês onde a Mariane já tomou o café dela e já já terminou o
 Kojiro: Eu já tomei. Tô na terceira caneta.
 Bruno: Eufórica também.
-Roque: todos os alunos, já se recuperou de tudo o que aconteceu e aí você se reúne ali, talvez naquele jardim dos coelhos azuis, lá no... não, não viu, mas o Renzi pode te comunicar sobre isso já na
+Roque: todos os alunos, já se recuperou de tudo o que aconteceu e aí você se reúne ali, talvez naquele jardim dos coelhos azuis, lá no... não, não viu, mas o Renzen pode te comunicar sobre isso já na
 Kojiro: Eu não, eu não via nem mesmo, não, né?
 Roque: cena de agora, né? Vamos lá, gente, que é que vocês interpretem, vocês três juntos aí depois daquilo
 Kojiro: Tá bom, só pergunto.
@@ -1009,7 +1009,7 @@ Bruno: Pode brigar comigo agora. Ah não, o Rafael por um dia não pode brigar c
 Kojiro: Oh, caralho! Eu falo, que porra foi aquela supra estrela?
 Bruno: Eu acho que é um dia. Ah, tá, tá.
 Roque: tipo, um convite e tal, mas já tirou tão bem da Sofia no outro dia lá na tua casa,
-Bruno: Entendi, entendi. Eu acho que eu precisava tentar alguma coisa por mim, Mariani. Mas não só por mim. Você não viu o que aconteceu antes da música? chegou aqui no meio de tudo, houve, eu vou falar assim, houve um vínculo com eles, da minha banda
+Bruno: Entendi, entendi. Eu acho que eu precisava tentar alguma coisa por mim, Mariane. Mas não só por mim. Você não viu o que aconteceu antes da música? chegou aqui no meio de tudo, houve, eu vou falar assim, houve um vínculo com eles, da minha banda
 Kojiro: Claro, eu tava dormindo, um dia qualquer, como uma supra estrela, andando pelos seus fãs?
 Bruno: e dos estudantes mutantes. Você tem noção do que isso representa para mim? Não, não, você ainda não me conhece tão bem, mas de qualquer forma aquilo era uma armadura de vidro. Eu ainda estou me sentindo devastado por tudo o que aconteceu. Não para de pensar na TES. Acho que hoje me bateu uma bad sobre todo o cenário que a gente está vivendo. Aquilo foi só... Eu olho ali para o local onde aconteceu o evento, o showzinho, Eu disse assim, aquilo ali foi só uma performance. Mais por mim do que por eles. Enfim, pode falar. Falei bastante.
 Kojiro: Tá... é... é... isso dói em você agora ainda, você quer que eu tire essa dor?
@@ -1070,9 +1070,9 @@ Kojiro: meu discórdia. Eu só vou ver aqui qual é, o que que eu tenho que rola
 Bruno: Eu tenho que emprestar o prompt, cara, do que tu usa pra criar esses constructos, daí eu uso pro Alec, na minha, no meu chat EPT?
 Kojiro: não tem, não tem como, não tem como. Não, eu só tô vendo aqui pra extrair a emoção dos outros,
 Roque: Não preciso da imagem. Não, cara. Se quiser só rolar o teste fácil, pode rolar.
-Kojiro: é percepção com charme. É, miúda dificuldade é 3. O Bruno, o prompt é o seguinte, o Mariani cria
+Kojiro: é percepção com charme. É, miúda dificuldade é 3. O Bruno, o prompt é o seguinte, o Mariane cria
 Roque: Fácil.
-Kojiro: constructo e tal. O meu prompt não é muito elaborado porque é o da Mariani, entendeu? Tudo que eu faço de imagem é dentro dela. Percepção com charme, eu tenho que aumentar umas 6 aqui. A dificuldade é 3, que vai ser isso mesmo. A tristeza, eu vou pegar no Discord, já tinha pego lá. Então é esse,
+Kojiro: constructo e tal. O meu prompt não é muito elaborado porque é o da Mariane, entendeu? Tudo que eu faço de imagem é dentro dela. Percepção com charme, eu tenho que aumentar umas 6 aqui. A dificuldade é 3, que vai ser isso mesmo. A tristeza, eu vou pegar no Discord, já tinha pego lá. Então é esse,
 Bruno: Eu vou criar a imagem mesmo assim, cadê?
 Roque: É tristeza, cara. Pode ser aquela miúda ainda. Pode ser aquela... Pode ser o... Pode ser o do... a tristeza pode ser a tristeza do divertido a mente porra é vai no google
 Kojiro: é esse que a gente tá usando, só que eu não lembro onde está, é isso que eu tô procurando. Eu acho que alguém colou em X-Men e aí ferrou, mas tem uma imagem que eu acho que foi o Renzen
@@ -1093,7 +1093,7 @@ Kojiro: É, depois eu reiniciar no computador que eu perguntei, é uma boa, mas 
 Renzen: Pede pro personagem elétrico, eu esqueci o nome, fazer alguma coisa aqui,
 Bruno: Marcando.
 Renzen: fazer uma máquina que traduza tudo que ela fale. Mas isso nós não vamos hoje. Então fazer o exame dela. Ele respondeu que caiu, então eu tô.
-Kojiro: Podemos ir na minha e-mail agora, aproveitar que o Alex tá aqui, isso já resolve muito. E aí o Alex consegue, e aí eu tomo Alex, sua tristeza.
+Kojiro: Podemos ir na minha e-mail agora, aproveitar que o Alec tá aqui, isso já resolve muito. E aí o Alec consegue, e aí eu tomo Alec, sua tristeza.
 Roque: também do discord? Não, do discord, tu tá respondendo, porra. Tá, então, não, tudo bem, cara, tu
 Bruno: Caí.
 Kojiro: Não, não discorde, não. Ele tá resolvendo. Eu falo, calma sua tristeza. Eu tirei 27 agora. 27. Eu tirei a 3. Ele chora...
@@ -1110,7 +1110,7 @@ Roque: é somos tem dito que é botar igual o negócio cara o poder dele faz a e
 Bruno: Eu... X-Men em geral... Imagens X-Men, Alec... Cadê? Echo, na verdade. Vê o que tu acha dessa ideia. Eu tô imaginando menor do que tá aí, tá? Menorzinho, assim. Quase como se comece a ficar de pé no ombro.
 Kojiro: Palma da mão. É palma da mão, amigo. Palma da mão. Eu destruo, ó. Eu destruo. E pra isso, eu estouro.
 Bruno: É, tipo isso.
-Roque: Mas aí deixa eu contar, né, o construtor ele sabe, mas ele não tem a forma, você pode, ela pode ter traços ali que te lembra, pode, mas é, mas uma coisa com certeza que ele faz quando ele começa a chorar, ele não sei que, ele parece ser senciente, ele fala, e esse construtor quando ele ele fala, ele chora chorando e fala assim, Tef, eu não pude protegê-la, e ele tá chorando ali, né, com uma criancinha, ele tem uma vozinha de criança, ele é muito pequenininho, e ele chora ali por não ter conseguido proteger a Tef. Então, por mais que ele tenha tirado a tristeza de você naquele momento, você sente ela indo embora, é deprimente olhar aquele ser ali, chorando por uma coisa que você de verdade contigo. Não que você tenha ficado deprimido na mesma hora, mas estar na presença dele poderia até te trazer de novo, florescer de novo a tristeza ali dentro de você, entendeu?
+Roque: Mas aí deixa eu contar, né, o construtor ele sabe, mas ele não tem a forma, você pode, ela pode ter traços ali que te lembra, pode, mas é, mas uma coisa com certeza que ele faz quando ele começa a chorar, ele não sei que, ele parece ser senciente, ele fala, e esse construtor quando ele ele fala, ele chora chorando e fala assim, Teph, eu não pude protegê-la, e ele tá chorando ali, né, com uma criancinha, ele tem uma vozinha de criança, ele é muito pequenininho, e ele chora ali por não ter conseguido proteger a Teph. Então, por mais que ele tenha tirado a tristeza de você naquele momento, você sente ela indo embora, é deprimente olhar aquele ser ali, chorando por uma coisa que você de verdade contigo. Não que você tenha ficado deprimido na mesma hora, mas estar na presença dele poderia até te trazer de novo, florescer de novo a tristeza ali dentro de você, entendeu?
 Bruno: Eu quero reagir, eu quero roagir pra copiar o poder, tá?
 Kojiro: Eu estouro e falo assim, por isso que eu uso a apatia, primeiro ali. Esse é pra tirar um charme, pra tirar dos outros é charme.
 Roque: Tá, tu vai querer copiar o poder dele, né Bruno? Qual a diferença de atributo de vocês? Mariene, isso é Charme, tu precisaria de Charme, como você tem, como você, o teu poder de empatia,
@@ -1140,7 +1140,7 @@ Roque: Ela dizia, mas isso para mim parece bobojo, porque a gente está falando 
 Bruno: Podemos enviar agentes da X-Corp para fazerem a vigília dela. Muito melhor do que nós faríamos.
 Roque: da Medical Row ali, bem próximo ao centro da cidade, isso seria absurdo imaginar uma guerra.
 Bruno: Eu tô com medo, cara. Eu vi o que aquela mina sozinha foi capaz de fazer. Vem cá, vamos pegar as notícias da Teth. Vem comigo no laboratório, no meu laboratório. Eu vou chamar de meu laboratório aquele que eu estava usando com a Ed, né?
-Roque: Aí ele vai responder assim, eu não quero ver o laptop, eu quero ver ela, eu quero ir lá visitar ela, ela tem um plano platino da Tramatinha, então ela pode receber visitas.
+Roque: Aí ele vai responder assim, eu não quero ver o laptop, eu quero ver ela, eu quero ir lá visitar ela, ela tem um plano platino da Trauma Team, então ela pode receber visitas.
 Kojiro: Você consegue... o lago está próximo da gente, você falou, correto?
 Roque: Lago, lago, não, tem coelhinho, tem um bosque, mas lago já é muito forte, coelhinho tem
 Kojiro: É, tem uns lagozinhos com os coelhinhos, pelo menos eu lembro dessa imagem. Não tinha um negocinho de fonte ou alguma porra assim, né, com os coelhinhos?
@@ -1241,7 +1241,7 @@ Roque: de ontem pra hoje. E aí tu vê que a outra fala em chinês pra ela, a qu
 Kojiro: Sim, mas tinha me falado que ela era
 Renzen: Eu já estou participando.
 Kojiro: difícil de conter? É isso? Ela tem o mesmo poder que você.
-Roque: nenhum nenhum gene x é igual mariana é eu vou explicar pra vocês e aí quando eu começar a explicar é sobre a letrinha para você porque você no próximo episódio mas é esse sentido vou avançar aqui já volta
+Roque: nenhum nenhum gene x é igual Mariane é eu vou explicar pra vocês e aí quando eu começar a explicar é sobre a letrinha para você porque você no próximo episódio mas é esse sentido vou avançar aqui já volta
 Kojiro: Ah, vai tomar no cu! Me explica só porra que você não faz isso como ele...
 Bruno: É bem simples, cara, não é nenhum poder.
 Renzen: Ela é difícil de conter, acho que ela copia, ela tem uma habilidade de mimicar o poder, talvez?

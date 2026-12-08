@@ -34,7 +34,7 @@ A sessão dá continuidade imediata à violenta invasão na sala de segurança d
 
 - **O Colapso do Portal Devorador:** Em um ato desesperado de defesa, Sofia canaliza seus dons dimensionais para abrir um portal voraz de escala desmedida. O vórtice consome a assassina, mas a força gravitacional descontrolada traga mobílias inteiras e arrasta Bart e Teth (companheiros de banda de Alec), arremessando-os para além dos limites da cidade nas Terras Baldias.
 - **O Coma Dimensional e Resgate Onírico:** O esforço extremo esgota a vitalidade de Sofia, fazendo-a desmaiar em choque catatônico com gravidade instável ao redor. Percebendo a fragmentação psíquica da jovem, Nala adormece ao seu lado e projeta-se no plano onírico. Em meio a um cenário distorcido por portais caóticos e espelhos partidos, Nala ergue vinhas oníricas para ancorar Sofia e impedir que sua mente seja tragada pelo vazio.
-- **Mobilização Tática e Contenção de Danos:** Dante e Marianne articulam a evacuação da sala de segurança, gerenciam a contenção de laudos confidenciais e avaliam a gravidade dos ferimentos de Stephanie. Alec, abalado pela perda e dispersão de seus músicos às vésperas de compromissos públicos cruciais, tenta coordenar pistas sobre o paradeiro de Bart e Teth com o apoio dos contatos externos de Vic e da X-Corp.
+- **Mobilização Tática e Contenção de Danos:** Dante e Marianne articulam a evacuação da sala de segurança, gerenciam a contenção de laudos confidenciais e avaliam a gravidade dos ferimentos de Stephanie. Alec, abalado pela perda e dispersão de seus músicos às vésperas de compromissos públicos cruciais, tenta coordenar pistas sobre o paradeiro de Bart e Teth com o apoio dos contatos externos de Vicky e da X-Corp.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
@@ -54,7 +54,7 @@ Roque: que lutando com as corporações, o inimigo vai enfrentar você, foi na b
 Edilson: Na bala, eles provavelmente iam ter alguma forma de bloquear os poderes, e era bem isso,
 Roque: e vai que você não consegue usar seus poderes, né, tu tem que aprender a se... Uhum.
 Edilson: E aí depois disso eu percebi que eu não ia conseguir falar com Silas. Aí eu decidi falar com o Bruno.
-Roque: Aí... Não, o porquê tu não ia falar com o Silas é porque ele tava tratando da segurança do show que ia acontecer, e aí você fez uma memória lá que lembrou que o Bruno também me chamou pra... O Alex também me chamou pra ser segurança nessa parada aí, entendeu?
+Roque: Aí... Não, o porquê tu não ia falar com o Silas é porque ele tava tratando da segurança do show que ia acontecer, e aí você fez uma memória lá que lembrou que o Bruno também me chamou pra... O Alec também me chamou pra ser segurança nessa parada aí, entendeu?
 Edilson: Isso aí eu liguei para ele e estava metido numa treta aí. Mas ele não me disse o que era só disse que só deu ter ligado ele eu já ajudei.
 Roque: Uhum.
 Edilson: E aí beleza ele disse que ia ajeitar para mim. Disligou aí minutos depois. Eu estava lá no meu quarto deu uma alerta vermelha eu liguei.
@@ -83,7 +83,7 @@ Edilson: Eu também, então eu vou jogar meu teste de astúcio, eu só vou reduz
 Roque: Tudo bem? Mas é com dedicação, cara. Acho que com dedicação você não ganha mais dois. Não, tudo bem. Só estou lembrando que você tem isso aí. Eu estou tomando menos
 Edilson: Ganhou mais dois, mas eu perco um dado que eu tenho uma menos de astúcio. Tem um 6 de astúcio, mas tem um 7 de vontade, entendeu? Ah não, tá anotado aqui.
 Roque: tá vamos lá é uma coisa que você nunca fez antes ali pra ele é meio que você tá obrigando de você não é que ele está usando esse poder e você tá nirfando o bufano que é o que tu já faz você sabe é tem que ser o bom é eu é e os
-Edilson: Na verdade, Roca, é melhor jogar separado, porque se eu zoar aqui vai zoar é tudo. Porque tem os bônus aqui que é diferente. É porque a minha dedicação tem um bônus... não entra, porque a astúcia não são minha astúcia.
+Edilson: Na verdade, Rock, é melhor jogar separado, porque se eu zoar aqui vai zoar é tudo. Porque tem os bônus aqui que é diferente. É porque a minha dedicação tem um bônus... não entra, porque a astúcia não são minha astúcia.
 Bruno: Eu faria um teste de verificação e tiraria um dado, cara. Acho que é a melhor forma de fazer esse teste aí.
 Renzen: Os bônus de dedicação que você tem entram nesse teste de astúcia, então não, os bônus
 Roque: bônus de astúcia também não mas é você ganhar é em dedicação correto
@@ -133,8 +133,8 @@ Roque: tá vendo ali no monitor o que tá acontecendo. Aí deixa eu ir pra eles 
 Bruno: Uhum. Tô sendo afetado ali pela adrenalina, né? De pé, correndo.
 Roque: o teu ídolo, que você já viu de até essa roupa, agora você está vendo ele com sangue na cara. Tu não sabe se o sangue dele, na verdade pelo teu nível de cura tu acha que ele tá morrendo. É porque ele vai morrer, ele tá com sangue na cara, mas ele tá se mexendo falando de
 Edilson: Cada passo que ele dá tá abrindo órgão, né?
-Renzen: vingá-lo com algum poder não funcionou no Alex não funcionou em mim o portal que
-Roque: jeito. Enquanto essa louca que você viu ela arremessando facas, você viu ela atirando inclusive na direção de vocês, mas por sorte ela não mirou em vocês, ela mirou numa sombra do arcano que apareceu ali de repente, desapareceu tão rápido quanto apareceu. Quando ela tentou voltar e sair da frente do portal, você em reação abriu outro e ela fintou e foi para o outro lado, só que o o que eu narrei errado na última sessão, é que o portal do Waleck não era pequeno. Se o portal do Waleck não fosse pequeno, ao Fintai ir para o outro lado, ela sumiria, mas ela não sumiu. O portal do Waleck é grande e no outro lado ela não tem deslocamento para deixar aquela área. E por isso, quando ela sai do portal do Waleck, você vê ela ainda dentro do portal, imagina que ela estava arremessando as facas da borda do portal e agora ela correu, ela correu não, ela ela deu umas piruetas deixa eu ver aqui a dificuldade quando eu lembro está estendendo tanto não deu ela deu piruetas dificuldade tá uma nova acrobatica ela movimentou grau sucesso estranho dificuldade não tá aqui mas eu lembro que tinha dificuldade até hoje eu acho que a dificuldade é o de acordo com a
+Renzen: vingá-lo com algum poder não funcionou no Alec não funcionou em mim o portal que
+Roque: jeito. Enquanto essa louca que você viu ela arremessando facas, você viu ela atirando inclusive na direção de vocês, mas por sorte ela não mirou em vocês, ela mirou numa sombra do arcano que apareceu ali de repente, desapareceu tão rápido quanto apareceu. Quando ela tentou voltar e sair da frente do portal, você em reação abriu outro e ela fintou e foi para o outro lado, só que o o que eu narrei errado na última sessão, é que o portal do Alck não era pequeno. Se o portal do Alck não fosse pequeno, ao Fintai ir para o outro lado, ela sumiria, mas ela não sumiu. O portal do Alck é grande e no outro lado ela não tem deslocamento para deixar aquela área. E por isso, quando ela sai do portal do Alck, você vê ela ainda dentro do portal, imagina que ela estava arremessando as facas da borda do portal e agora ela correu, ela correu não, ela ela deu umas piruetas deixa eu ver aqui a dificuldade quando eu lembro está estendendo tanto não deu ela deu piruetas dificuldade tá uma nova acrobatica ela movimentou grau sucesso estranho dificuldade não tá aqui mas eu lembro que tinha dificuldade até hoje eu acho que a dificuldade é o de acordo com a
 Bruno: O usuário que escolhe é de dificuldade? Eu lembro que tinha isso com o Carlos.
 Roque: de esquiva, não. Não, você só substitui mesmo. Exatamente isso, você ganha uma reação, você vai mandar o corbártico, você pode levantar, esquivar ou cair, substituindo a sua rapidez por acrobacia. Além disso, você pode se mover em qualquer direção e obstáculos com o método de graça e sucesso. Quero levantar. É, realmente não tem dificuldade não. Deixa eu vou botar aqui, automático. Ela tirou isso de... e a acrobacia dela fez ela não sair do portal, porque mesmo com 10 metros de deslocamento ela não sairia, ela só... ela iria até outra borda, na pirueta, piruetas incríveis ali, que ela vai dando assim, até se encostar com a mão no chão. Às vezes as pessoas que dão um mortal uma estrelinha, mas eu invisto para dizer uma estrelinha, a mão não vai no chão, é só a perna que faz um leque e pula e ela tá fazendo isso, enquanto ela
 Bruno: Uhum. A U sem mão é o nome disso.
@@ -148,7 +148,7 @@ Roque: ah sim deu rolei contra automática mas na prática é contra dificuldade
 Bruno: tá e aí o resultado que ele tirou nesse teste foi 23 isso tá rolou ataque dividido ele tirou 23
 Roque: dificuldade de 46 para atingi-la é e olha que eu rolei dois tiros é deu dois tiros
 Bruno: não eu não entendi eu tenho eu tentei a neon fabriu de volta e disse o pessoal tá lá ela vai matar
-Roque: ali e o ataque isso eu tô falando da rodada passada tá gente tô falando que no outro jogo e eu não rolei os dados, mas eu sabia que ia ser isso porque o resultado era meio que óbvio que ia ser assim. A questão para mim era o que vocês vão fazer em seguida, eu só estou narrando a cena com a mecânica para vocês decidirem o que fazer. Eu estou botando vocês duas juntas, mas dependendo da intenção que vocês querem fazer tudo, vocês podem rolar a iniciativa. E repare, a iniciativa não é só para esses de quem começa, a iniciativa determina qual tipo de ação vocês podem fazer como ação primária. Então por isso que eu tô perguntando realmente o que vocês fariam com essa atmosfera, com a intenção do personagem de vocês perante o que tá acontecendo. Ah, e claro, eu esqueci de narrar o evento mais importante, que foi a intriga falha do seu X pelos monitores ali, falando aquilo que eu falei com o Ed. O alvo é o Alec, fechem os portais. Isso, o Alia que fechou o portal que iria pra... Não, tá, tudo bem, Renzin, e você segurou ali,
+Roque: ali e o ataque isso eu tô falando da rodada passada tá gente tô falando que no outro jogo e eu não rolei os dados, mas eu sabia que ia ser isso porque o resultado era meio que óbvio que ia ser assim. A questão para mim era o que vocês vão fazer em seguida, eu só estou narrando a cena com a mecânica para vocês decidirem o que fazer. Eu estou botando vocês duas juntas, mas dependendo da intenção que vocês querem fazer tudo, vocês podem rolar a iniciativa. E repare, a iniciativa não é só para esses de quem começa, a iniciativa determina qual tipo de ação vocês podem fazer como ação primária. Então por isso que eu tô perguntando realmente o que vocês fariam com essa atmosfera, com a intenção do personagem de vocês perante o que tá acontecendo. Ah, e claro, eu esqueci de narrar o evento mais importante, que foi a intriga falha do seu X pelos monitores ali, falando aquilo que eu falei com o Ed. O alvo é o Alec, fechem os portais. Isso, o Alia que fechou o portal que iria pra... Não, tá, tudo bem, Renzen, e você segurou ali,
 Bruno: todo mundo aí eu desisti não concordei com a neon também a entrega da neon na verdade não precisa
 Renzen: estava na sala do senhor x fechou automaticamente que eu abri outro portal eu gasto uma reação para isso e tomei uma fadiga preciso que eu vou
 Roque: segurar o portal, eu considero ainda a ação do rolar da passada, tu não precisa fazer votação, você segurou o portal. Mas se você... Tá, mas a fala de quebrar a intriga do negócio, eu vou considerar uma ação agora. Se você quer fazer essa fala aí, seus amigos estão lá e tal, isso é de intriga, não, isso não é para sobrefechar a porta no Reis, acho que você não entendeu,
@@ -236,17 +236,17 @@ Roque: Então o personagem não teria essa precisão métrica.
 Renzen: faz com agilidade, oh, tá bugado o negócio, ela está mais de nove metros de mim?
 Bruno: O teste de acrobacia, ela desloca no máximo um metro por grau de sucesso.
 Roque: Sim! Eu estou deixando você pensar com sistema porque eu posso te dar
-Bruno: Ela não vai, ela não alcança 15 graus de sucesso. Entendeu, Renzin?
+Bruno: Ela não vai, ela não alcança 15 graus de sucesso. Entendeu, Renzen?
 Roque: respostas como narrador? Como a personagem saberia e a tua
-Bruno: O sistema é isso. Claro que tem um monte de coisa que pode mexer nisso, ela pode ter um superpoder sobre isso. Não tem como a gente prever a esse nível. Mas em sistema, o Renzin, é isso, ela tem uma qualidade que desloca ela que é essa porra acrobática aí, e que é um metro para o grau de sucesso.
-Roque: Mas olha só, Renzi. Espera aí agora que eu vi uma coisa. Não é só 21 dificuldade não tá? O portal Voraz considera a dificuldade do portal Longinco e você teria de fazer um portal curto. O portal curto dá mais três então... Então, mas é curto né?
+Bruno: O sistema é isso. Claro que tem um monte de coisa que pode mexer nisso, ela pode ter um superpoder sobre isso. Não tem como a gente prever a esse nível. Mas em sistema, o Renzen, é isso, ela tem uma qualidade que desloca ela que é essa porra acrobática aí, e que é um metro para o grau de sucesso.
+Roque: Mas olha só, Renzen. Espera aí agora que eu vi uma coisa. Não é só 21 dificuldade não tá? O portal Voraz considera a dificuldade do portal Longinco e você teria de fazer um portal curto. O portal curto dá mais três então... Então, mas é curto né?
 Renzen: Não, o normal, o mais três é o negócio, eu não preciso, oh, não precisa ser corpo
 Roque: Mais 3 é curto, mais 6 é médio E mais 12 é longa no portal Longinco Só seria mais zero se fosse corpo à corpo Se fosse na sua frente No curto dá mais três dificuldades Então é 21 mais 3, então vai fazer um teste super-heróico.
 Renzen: a corpo, é um metro de mim, não é, a dificuldade, é um metro normal, certo, então vai para
 Roque: Se você não tivesse o portal longínquo, o portal é na sua frente. É corpo a corpo! O portal Longínquo te dá com mais 3 dificuldades até 1 metro por ponto de vontade e 3 metros com mais 6 e 10 metros com mais 12. Como não existe 24 vai para 27. Super-heróico. Super-heróico sem inovar, tá? Super-heróico é só porque tu fez o portal enorme.
 Renzen: porque se eu tirar menos que 3, ela vai parar no meio da selas da X-Corp, onde ela pode
 Roque: Esse é o seu problema, entendeu?
-Bruno: Eu acho que vale a pena arriscar, né, Renzi? Tu pode pedir um portal para a Sela Next Corp, cara, para prendê-la, né? Porque tu quer que seja no deserto. Não, tem a ver com o teu desejo, o teu desejo é prendê-la.
+Bruno: Eu acho que vale a pena arriscar, né, Renzen? Tu pode pedir um portal para a Sela Next Corp, cara, para prendê-la, né? Porque tu quer que seja no deserto. Não, tem a ver com o teu desejo, o teu desejo é prendê-la.
 Renzen: matar pessoas.
 Roque: Não, o desejo dele era jogar ela no deserto que a gente falou.
 Renzen: Sim, mas se eu jogar ela, eu quero mandar ela para uma das selas da X-Corp, entendeu?
@@ -279,15 +279,15 @@ Roque: 15 metros, agora estão meleando em minha sala!
 Bruno: Vai se foder, o Bart estava na sala, quem foi falar com ela na porta do banheiro era eu.
 Roque: Calma aí, deixa eu fazer um teste porque realmente eu estava
 Bruno: O Bart cantava lá.
-Roque: desconhecendo o Bart até então. Eu vou fazer... Calma aí! Eu quero saber se o Bart foi corajoso de ajudar Tef. Ele
+Roque: desconhecendo o Bart até então. Eu vou fazer... Calma aí! Eu quero saber se o Bart foi corajoso de ajudar Teph. Ele
 Renzen: Não pera se o Bart estiver na sala eu aumento a dificuldade ali eu faço seletivo cai para dois graus cai para dois ou um grau seletivo ali.
-Roque: foi corajoso para ajudar Tef, então cara o Bart ele foi ali para buscar Tef
+Roque: foi corajoso para ajudar Teph, então cara o Bart ele foi ali para buscar Teph
 Renzen: Então eu mudo pra seletivo, por causa que ela tá ali na cena. Ele tá na cena, Roque.
 Roque: pra salvar ela
 Renzen: Você não tinha narrado ali na cena.
 Roque: Calma! Sim, mas você fez um portal muito grande. Não é que eu não arrei. Ele está ali no fundo. Você fez um portal enorme e 15 metros de alocamento... É quando o alocamento a pessoa precisa ter porque ela está no centro da parada.
 Renzen: Então eu quero fazer uma coisa diferente. Eu quero pôr filtro como reação.
-Roque: Quer dizer que o portal é 15 metros por os dois lados e vai engolir tudo isso. Como você abriu o segundo portal, fechou do Silas e como fechou do Silas, eu concordo que o Silas não foi levado. Mas todas essas coisas do Alick, inclusive os dois colegas vão sendo engolidos por aquilo ali... Mas calma!
+Roque: Quer dizer que o portal é 15 metros por os dois lados e vai engolir tudo isso. Como você abriu o segundo portal, fechou do Silas e como fechou do Silas, eu concordo que o Silas não foi levado. Mas todas essas coisas do Alck, inclusive os dois colegas vão sendo engolidos por aquilo ali... Mas calma!
 Renzen: Eu quero pôr como reação um filtro.
 Roque: O filtro é a regra do teu filtro? Membrana seletiva aumenta dificuldade. Não, tu já fez o teste, você quer aumentar a dificuldade depois que rolou? Não, não pode.
 Renzen: Eu quero fazer um poder novo que eu consiga colocar uma membrana depois que eu o coloco. Um poder novo.
@@ -342,7 +342,7 @@ Renzen: Se for para bloquear ela eu só abro outro portal. Não preciso nem faze
 Roque: Eu sei, é por isso que eu tô falando. Acho que essa ideia do Bruno aí não dá certo de mover o portal por causa da posição dos personagens e Bruno você já gastou reação qualquer coisa fazendo ela vai gastar fadiga posso passar e considera que vai engolir todo mundo? Ah tá eu ia falar
 Bruno: Eu vou gastar fadiga, eu sei disso cara, mas eu tenho que tentar ajudar, né?
 Renzen: Não, qual era o teste que eu ia fazer que você não falou até agora? Não, não precisa tomar essa fadiga ainda para ter
-Roque: do teste de você querer abrir o filtro perai tá Renzi estou seguindo se tu você tomando a diga pra ter reação e você gastou a reação para impedir com que ela...
+Roque: do teste de você querer abrir o filtro perai tá Renzen estou seguindo se tu você tomando a diga pra ter reação e você gastou a reação para impedir com que ela...
 Renzen: reação porque eu não gastei nada pra esse turno. Foi turno passado, mais do doze. Deixa eles irem Bruno, eu
 Roque: Ah não, tá certo. Você gasta a reação para abrir o
 Bruno: Tu começou declarando que isso foi no turno anterior.
@@ -379,7 +379,7 @@ Bruno: Uhum.
 Roque: sem nada ali... Foi tudo engolido!
 Bruno: Uhum. Eu vou... Ah, foda-se, cara. Eu tô preocupado com o parque. Eu olho pra Sofia e falo...
 Roque: Eu estou narra na cena.
-Bruno: E falo imediatamente ali, tipo... Sofia, você precisa trazer eles de volta. O Bart e a Theft, a Theft estava ferida. A gente precisa ajudar ela. O Alex está bem desesperado, ele bem controlado, mas você vê que ele não está ferido, tá?
+Bruno: E falo imediatamente ali, tipo... Sofia, você precisa trazer eles de volta. O Bart e a Theft, a Theft estava ferida. A gente precisa ajudar ela. O Alec está bem desesperado, ele bem controlado, mas você vê que ele não está ferido, tá?
 Renzen: Saímos de turno? Ok, eu vou trazer ele de volta. Rock, eu quero fazer um portal devorador invertido.
 Bruno: Nesse momento.
 Roque: Então é fora de chambate agora, gente.
@@ -463,15 +463,15 @@ Roque: 36 é lendário! 39. Tu rolou nada mais do teu teto, tu tem que tirar 7 d
 Renzen: Ah, merda. Passei ainda. Vai devorar o que aí, então?
 Roque: Tu tirou 40. Era 39 e tu tirou 40 e passou com 1 grau. Não, um grau é precisão pô! Não vai sair bem no seu lado. E você vai ter tomar 3 desgates só que não aguenta mais uma fadiga cara. Tu aguenta o quê? Uma fadiga?
 Renzen: Não diga.
-Roque: Tu quer tomar o resto como ferimento ou tu quer cair nos braços do Alex?
+Roque: Tu quer tomar o resto como ferimento ou tu quer cair nos braços do Alec?
 Renzen: Perimento porque eu preciso trazer outra pessoa.
 Roque: Então toma dois ferimentos e uma fadiga.
-Bruno: porra pera aí eu posso ajudar o hans agora na segunda tentativa eu posso
+Bruno: porra pera aí eu posso ajudar o Hansen agora na segunda tentativa eu posso
 Renzen: Não posso tomar uma frustração porque isso tá uma merda?
 Roque: Ah, tá eu aceito frustração porque você... Diga-me assim, você sente que fez uma cagada E está desfazendo a cagada Aceita até duas frustrações, tá de boa Então pode ser uma fadiga e duas frustrações
 Renzen: O 7 é certo.
 Roque: Porque tu...
-Bruno: Eu vou ajudar o Renzi. Tu quer passar a cena antes dele fazer a subnação pra ativa? Porque eu vou agir com ele.
+Bruno: Eu vou ajudar o Renzen. Tu quer passar a cena antes dele fazer a subnação pra ativa? Porque eu vou agir com ele.
 Roque: Ah, vou passar a cena pois já gastou muito tempo aqui
 Bruno: Então tá, passa a cena. Quer dizer, termina a dinahana, né? A gente trouxe o Bart de volta.
 Roque: Tá?
@@ -715,7 +715,7 @@ Kojiro: Eu peço para ela botar mais uma vez, tá? Eu falo assim, falo assim, M�
 Roque: Mas imagina que ele tenha deixado tudo preparado não é? Pra nossa chegada. Ah ótimo! Estaremos na
 Fernando: É... Ficou... Ficou... É o Olho Patrício. Ficou tudo preparado, sim. Tá. E eu tô ouvindo isso.
 Roque: era G4. Aí ela falou assim,
-Kojiro: E você ligou ele, não atendeu? Cadê a máquina dele? Mas na garagem 4 vai ter médico, o Alex vai ajudar?
+Kojiro: E você ligou ele, não atendeu? Cadê a máquina dele? Mas na garagem 4 vai ter médico, o Alec vai ajudar?
 Roque: É, eu sei. Mas... Eu sempre falo com ele mesmo quando não é ele, ela diz. É estranho, mas deve ter colocado a uneira de estagiária para treiná-la? Deve ser isso! Sim, sim! Ele tinha dito que ia preparar tudo.
 Fernando: Na verdade, ô Mímica, eu não sei dele não. Eu... Se ele combinou com você tá combinado, mas...
 Kojiro: Pergunta para o Guilherme. Eu falo baixo assim, a pior secretária do mundo.
@@ -757,7 +757,7 @@ Roque: ele é assim o a ala que foi atacado ele está lá com uma ele está lá 
 Kojiro: Eu não amareço. A Mímica cuida daqui e eu vou ajudar. Consegue me passar exatamente onde é e por onde eu devo entrar?
 Roque: ane um parece que é para as que estão tentando neutralizar que ele e a banda dele é o eles precisam apoio agora sim é só você subir o primeiro elevador que você vai saber é que você vai encontrar o caminho as portas vão te levar até lá. E tu corre pra lá também vai para lá, mas eu não sei
 Kojiro: Tudo bem? Eu puxo a máscara, eu empurro isso. Tô tocando? Tá bom. Não, um rei sem bruna. Tá confuso pra caralho.
-Roque: que vocês vão encontrar lá, tanto o Ed quanto o Kojiro vão chegar lá já. Mas eu não sei o que vocês vão encontrar, então tem que voltar para o Kojiro e Bruno. Kojiro e Bruno, é Renze e Bruno. Renze e Bruno! É gente pra caralho porra! Vamos lá, Renze e Bruno
+Roque: que vocês vão encontrar lá, tanto o Ed quanto o Kojiro vão chegar lá já. Mas eu não sei o que vocês vão encontrar, então tem que voltar para o Kojiro e Bruno. Kojiro e Bruno, é Renzen e Bruno. Renzen e Bruno! É gente pra caralho porra! Vamos lá, Renzen e Bruno
 Renzen: Oi, eu vou abrir outro portal pra pegar a menina.
 Roque: você faz um portal, você sente ali, você gasta a tua energia Você sente que tu abriu o portal é... você não sente que falhou porque tem uma sensação diferente quando você tenta abrir um portal e não abre O problema é que não apareceu nada na sua frente. E por mais que você sinta que você fez algo Na primeira ativa para buscar o Bart Ele não apareceu aí do teu lado Oque vocês vão fazer em seguida?
 Bruno: Cara, e eu, Roque, eu vou até um terminal,
@@ -895,20 +895,20 @@ Bruno: Eu vou até o BART, eu vou ficar frustrado ali, vou tirar a mão da máqu
 Roque: Não faria porque o seu X sabe que tem corpos também sabe que tem gente aí? Ele não quer que isso seja visto pelo pessoal o negócio. Então, nem isso ela faz. Ele nega os dois. Tem corpos... eu esqueci que tem corpos de guardas aí também e é ordem de contraditórias e você sabe que a tua não quebrou dele. Pode pedir pro mais oxígena, mas aí chega o Dante e o... quer dizer o Dante não chegou porque ele tá de pé pra baixo e ele se enrolou. Kojiro?
 Kojiro: Me descreve a cena aí, pra não fazer ideia. Mas eu falo, o invasor tá... eu pergunto em voz alta,
 Roque: Cara você chega lá na sala, ó, você saiu do elevador e tu viu corredores e coisas pro lado pro outro só que uma outra porta cê abre como assim tipo por aqui sabe? E ai você vai, é outra porta cê abre por aqui e você vai.
-Kojiro: provavelmente o Sir X vai responder. O invasor tá com ele? Alguém tá machucado?
-Roque: Aí eu falei assim, averigo e para mim. Eles estão na sala de segurança 2 E aí você vê a sala de segurança 2 na tua frente Averiga isso pra mim, Mariana
+Kojiro: provavelmente o Senhor X vai responder. O invasor tá com ele? Alguém tá machucado?
+Roque: Aí eu falei assim, averigo e para mim. Eles estão na sala de segurança 2 E aí você vê a sala de segurança 2 na tua frente Averiga isso pra mim, Mariane
 Kojiro: E as câmeras, filha da p***, tá bom.
-Roque: É que quando tu fala isso... Mas é as câmaras que sofreu da ponte Quando tu chega lá cara, tu vê os dois, a Mariana que era no chão. O Alex cheio de sangue na cara...
+Roque: É que quando tu fala isso... Mas é as câmaras que sofreu da ponte Quando tu chega lá cara, tu vê os dois, a Mariane que era no chão. O Alec cheio de sangue na cara...
 Kojiro: Sofía no chão. Sofía e...
-Roque: A Sofia está no chão, tem o Alex cheio de sangue na cara e tem três homens caídos ensanguentados com facas no pescoço. Então têm sangue pra todo lado, eles estão caindo E tu imagina quem olha pela câmera não sabe quem tá morto?
+Roque: A Sofia está no chão, tem o Alec cheio de sangue na cara e tem três homens caídos ensanguentados com facas no pescoço. Então têm sangue pra todo lado, eles estão caindo E tu imagina quem olha pela câmera não sabe quem tá morto?
 Kojiro: Não era essa a ideia que eu queria passar.
 Roque: Essa é a cena que você vê quando olha
 Bruno: Quando a porta abre, eu olho apreensivo, porque eu ainda estou tomado pela adrenalina.
 Roque: Tem sangue para todos lados, corpos no chão
 Bruno: Então eu olho apreensivo ali, aquela cara de pavor, de susto, e aí eu vejo a Marianne, eu relaxo os ombros e falo, eles precisam de ajuda.
-Kojiro: Eu falo em voz alta. Senhor X, temos três mortos, que é claramente que você me deixou que eles estão mortos. três mortos e Alex e Sofia feridos e não tô vendo o invasor aqui. Sofia, pra onde você
+Kojiro: Eu falo em voz alta. Senhor X, temos três mortos, que é claramente que você me deixou que eles estão mortos. três mortos e Alec e Sofia feridos e não tô vendo o invasor aqui. Sofia, pra onde você
 Roque: Pelo o que eu vi eles enviaram a... invasou por algum lugar pelo portal. Pergunte a eles onde estão, onde ele está?
-Kojiro: viu? E eu tô nem cagando pro Alex. Eu procuro, eu... Eu boto a mão no ombro dele pra longe
+Kojiro: viu? E eu tô nem cagando pro Alec. Eu procuro, eu... Eu boto a mão no ombro dele pra longe
 Roque: Pergunta pra Sofia e ela não responde porque ela tá inconsciente
 Bruno: Eu vou me aproximar ali da Marianne.
 Renzen: Tá indo cegar ali pelo ouvido da Sofia, pelo nariz.
@@ -916,7 +916,7 @@ Roque: tem sangue saindo do nariz, ela tá caída numa poça de sangue do guarda
 Bruno: Eu vou me aproximar da Marianne e vou dizer assim, a Sofia caiu em exaustão. Ela enviou a invasora pra longe, mas ela não me disse pra onde. E aí eu vou passar pela Marianne e vou até o Barte, cara. Eu tô preocupado com o Barte.
 Roque: Uhum.
 Bruno: Eu vou falar assim, o portal foi da Sofia, Marianne. Eu não sei como estimar, mas foi uma situação bastante emergente. Eu imagino que ela pensaria o mais longe quanto possível. A invasora não entrou na X-Corp. Eu já identifiquei pelas câmeras todos os portais e eu já identifiquei através das câmeras todos os portais que se abriram aqui no último minuto. E nenhum deles trouxe a invasora. Aí eu olho ali por uma caixa de som, câmera e... Vocês estão ouvindo? Precisamos da equipe de segurança, da equipe médica, Elias.
-Roque: Sim. Aí ele diz assim, não consegui entrar em contato com o Grease, mas o Silas está subindo agora
+Roque: Sim. Aí ele diz assim, não consegui entrar em contato com o Greeze, mas o Silas está subindo agora
 Bruno: é uma questão é uma questão de saúde não de segurança mas eu acho que sim
 Roque: com essa equipe. Aí ele diz assim, o Otto está na sua portaria pedindo para subir mas ninguém atende
 Kojiro: Eu falo, tem mais alguém que não quer se preocupar? Me explica a situação, como é que você veio,
@@ -938,12 +938,12 @@ Kojiro: A música é mutada, normal, normal.
 Edilson: Vixe, aí meu macho, eu acho que deve fazer uns 12 anos que meu RPG é silenciado, ó mano. É.
 Roque: Você escorreu.
 Edilson: Eu odeio o barulho do dado, ó mano.
-Roque: Não conseguiu subir muito rápido que na verdade é descer Mas quando você finalmente abre a porta da escada e chega no corredor você já está do lado de uma porta ali E daria pra parte de segurança, então você não o corredor, com uma outra porta aberta que leva pra sala de segurança. Só que no meio dessa porta aberta tá a Marianne e o Alex conversando. Você não ouviu o que eles estavam falando mas eles estavam conversando E vocês vão ver o arcana chegando passando pela porta só que ele está esquisito, ele ta tipo de cabeça pra baixo No teto
+Roque: Não conseguiu subir muito rápido que na verdade é descer Mas quando você finalmente abre a porta da escada e chega no corredor você já está do lado de uma porta ali E daria pra parte de segurança, então você não o corredor, com uma outra porta aberta que leva pra sala de segurança. Só que no meio dessa porta aberta tá a Marianne e o Alec conversando. Você não ouviu o que eles estavam falando mas eles estavam conversando E vocês vão ver o arcana chegando passando pela porta só que ele está esquisito, ele ta tipo de cabeça pra baixo No teto
 Bruno: Eu não me surpreenderia, eu conheço os poderes do Arcano. Ele tirou o incintório de incêndio do meu cú, cara.
 Kojiro: Tá grande.
 Bruno: Ele fez isso do meu lado. O que é ele andando no teto?
 Roque: Ele esta no teto cara, procura o motivo que ele esta no teto ele abre a porta, então ele não passa pela porta.
-Bruno: Eu ia me surpreender se fosse a Mariani andando no teto, o Arcano não.
+Bruno: Eu ia me surpreender se fosse a Mariane andando no teto, o Arcano não.
 Kojiro: Isso. Se você abrir o bolso, as quartelas saem pelo bolso.
 Roque: Ele não passa pela porta andando, ele tem tipo que pular um murinho, sabe? Ele pula um murinho assim para passar pela...
 Edilson: Igual aquele parkour, aquele parkour de tal bater.
@@ -967,7 +967,7 @@ Kojiro: Ou outra.
 Edilson: Olha ali pra Sofia, cara.
 Kojiro: Seu Piu está desmaiado, não pode nem dar uma esforrada nela.
 Roque: Tem braços nos braços dele. E ele tá abraçando aqueles braços chorando, cheio de sangue.
-Kojiro: Eu falo, Alex, eu entro para o Alex nesse momento e falo, eu sei que você não vai gostar disso, mas talvez você precisa ficar mais suave para poder conversar com seu amigo e acalmá-lo de algum jeito, não vai precisar, não vai, eu já tô puxando o branco, já lá, faz aí primeiro.
+Kojiro: Eu falo, Alec, eu entro para o Alec nesse momento e falo, eu sei que você não vai gostar disso, mas talvez você precisa ficar mais suave para poder conversar com seu amigo e acalmá-lo de algum jeito, não vai precisar, não vai, eu já tô puxando o branco, já lá, faz aí primeiro.
 Roque: Cara, Bruno, faça a testa de dedicação pra tu você também não ficar aqui nele. Vai! Faça o difícil aí. O difícil cara...
 Bruno: Mas não é contra minha dedicação, o poder dele?
 Roque: Não cara, é... eu quero saber o quanto naturalmente sua cabeça tá fudido antes dele consertar
@@ -989,7 +989,7 @@ Roque: Tu tem essa percepção né? Tô vendo aqui por aí... Deixa eu ver o que
 Renzen: Meu poder é o único que não dá habilidade passiva?
 Roque: Oniromancia... É que a dificuldade do testo, a dificuldade do teste dele tem a ver com frustração da pessoa.
 Kojiro: eu acho que nem preciso usar cor, eu posso tirar, que é mais... Bruno, você me fala, você quer ele
-Roque: É na morfogênese que você vê Achei aqui... O... Não, o... O Jiro!
+Roque: É na morfogênese que você vê Achei aqui... O... Não, o... O Kojiro!
 Kojiro: ou você quer ele mais suave, para poder te ajudar a você dialogar com ele e se
 Bruno: fazer alguma coisa? Não sei se deveria. Eu acho que a calma do verde musgo é melhor,
 Kojiro: acalmar um pouquinho. Eu também posso usar o branco para poder tornar ele mais apático,
@@ -1017,7 +1017,7 @@ Kojiro: Eu posso diminuir a idade? 5, então, só 5. 3 graus. Desacelhar a respi
 Roque: tu pode. Perfeito cara três graus na calma no charme deixa eu ler sistema de combate sistema de entrega se sente mais calmo se estava nervoso é muito
 Kojiro: É só isso. Aí eu tinha que ter rolado o charme? Não, tristeza pra lá. Eu vou passando a mão ali
 Roque: mais amigável a vocês podendo assim esquecer algumas ofensas que tenha feito contra ele até mesmo desistir um combate nada disso aqui pega é ele só vai Ele vai deixar de estar nervoso para ficar calmo, isso aí vai funcionar com certeza porque ele estava nervoso. Mas a a tristeza, né? A coisa ali... ele vai... quando você faz isso aí. Você faz o bicho e fala negócio... Ele só solta o choro! E o choque que ele tava ali, né? Ele começa chorar mas não o desespero mais porque tá calmo é um choro de consolação então na mesma hora que ele começa a chorar por estar mais calma ali pra ele não estar preocupado com a vida dele, preocupado de morrer e tudo mais, ele te abraça, ele está joelhado no sentado no chão, abraçando aqueles braços, ele abraça você e deita a cabeça ali como quem quer buchacón solo. E chorando assim, tipo, eu até fí... e começa a chorar ali
-Kojiro: pro Alex. Eu vou puxando o Alex. Alex é contigo, Alex é contigo. Vai lá. Eu dou um abraço inicial, mas eu vou passando pro Alec, porque ele é um amigo dele, né? Então, faria mais sentido ele consolar. É, é só dar bolacha pra ela ter coberto. Só uma pergunta, dá pra ouvir o Ed falando, né?
+Kojiro: pro Alec. Eu vou puxando o Alec. Alec é contigo, Alec é contigo. Vai lá. Eu dou um abraço inicial, mas eu vou passando pro Alec, porque ele é um amigo dele, né? Então, faria mais sentido ele consolar. É, é só dar bolacha pra ela ter coberto. Só uma pergunta, dá pra ouvir o Ed falando, né?
 Bruno: Cara, eu vou consolar ele ali. Vou continuar consolando ele, porque eu também não teria nenhuma explicação lógica, eu não conseguiria agir com muita lógica nesse momento, eu não teria uma palavra de consolo, entende? Eu não tenho como amenizar o sofrimento dele com palavras, vou fazer isso com gestos, vou acolher, eu posso reagir agora, cara.
 Roque: E eles estão ali, cara, chorando, abraçando. Ele falou o que aconteceu? O mesmo presidente de poder...
 Edilson: Eu me afastaria um pouquinho deles, que eu perguntaria no Hocumê, né? Ela era catalogada?
@@ -1192,7 +1192,7 @@ Roque: mudanças perceptíveis no cenário imediato. O mobiliário pode se trans
 Fernando: Uhum, uhum, tá, é, a traje também pode, ele falou, né?
 Roque: toda aquela tempestade, mas vocês duas sozinhas, você eu podia mudar, desde que fique aquele macamarim. Desde que fique só vocês duas. Sim e a roupa também?
 Fernando: É, então eu vou colocar os pijamas, nossa, que a gente usou, uhum.
-Roque: Ah, os pijamas... E aí, Renzi, você já começa a recobrar a consciência daquele dia não do ataque ou da briga mas lembra tudo ali de quando estavam juntas que ajudaram a... Inclusive, você sabe que Michael era só um sonho porque lembra do que aconteceu antes Não porque está traumatizado agora, você está calmo mas tu sabe o que aconteceu, você já foi apaziguada, as suas amigas te ajudaram. A tua memória recorda até o início daquele dia onde vocês estavam juntas lá na aula Juntos de Pijama, Girl Power, Friends Forever. Inclusive pode recuperar uma fruncação, Orrinha! Continue...
+Roque: Ah, os pijamas... E aí, Renzen, você já começa a recobrar a consciência daquele dia não do ataque ou da briga mas lembra tudo ali de quando estavam juntas que ajudaram a... Inclusive, você sabe que Michael era só um sonho porque lembra do que aconteceu antes Não porque está traumatizado agora, você está calmo mas tu sabe o que aconteceu, você já foi apaziguada, as suas amigas te ajudaram. A tua memória recorda até o início daquele dia onde vocês estavam juntas lá na aula Juntos de Pijama, Girl Power, Friends Forever. Inclusive pode recuperar uma fruncação, Orrinha! Continue...
 Fernando: Tá, aí eu falo, pode abrir o olho agora, tá melhor? Tá mais calma?
 Roque: Acabou a tempestade do deserto.
 Renzen: Está... Calmo. Eu machuquei o Michael e eu passei o portal nele. O portal machucou ele, cortando ele.
@@ -1214,15 +1214,15 @@ Renzen: Minha memória é passiva? Menos 8? Eu tenho pouca memória. Zero? Tenho
 Roque: não cara você tem 3 vai para 6 de memória passiva
 Renzen: Com menos 8. Ah, calculo automático.
 Roque: Não, não. 6 é a ficha com o colo automático, cara. A tua memória passiva é 12, né?
-Renzen: O que eu tô sonhando? Preciso ir lá salvar o Alick.
+Renzen: O que eu tô sonhando? Preciso ir lá salvar o Alck.
 Roque: É 6, tá? 6 mais 21 dá 27 27 é super-heróico só que agora você vai...
 Fernando: Meu Deus, mas foi de zero para... impossível.
-Roque: É porque você tava fazendo um poder novo cara tu tá querendo um poder novo de pegar as memórias da pessoa ali e fazer aparecer Super-Heroic E você vai tomar um desgaste depois Aí rola aí primeiro Um grau Você vai tomar ai cara uma fadiga Quando você toca ali no lago, cara, aparece as memórias dela brevemente. E nas memórias breves ali delas, ela lembra de sangue, ela lembra do Alick... Ela vê o rosto do Alik ali cheio de sangue e logo depois que aparece o rosto do Alec cheia de sangue e tudo mais, some. Não aparece mais nada. Só aí, Renzen você vai se recordar das coisas que tu vê ali vai ligar as coisas. Você lembra que tava com o Alec? Você lembra que estava na missão E você lembra Que ele tava sendo atacado ou você tinha que salvar ele Na verdade você acha que eu tenho que salvar agora Tu tá muito nervada pra... Tu começa a lembrar de que o Alec tava em apuros e você tem que salvar ele. E que tem uma doida que vai matar ele.
-Fernando: Sim, a gente vai ajudar o Alick, eu posso ajudar com isso. Eu só preciso saber para onde você mandou a pessoa perigosa e eu disse, você não vai.
+Roque: É porque você tava fazendo um poder novo cara tu tá querendo um poder novo de pegar as memórias da pessoa ali e fazer aparecer Super-Heroic E você vai tomar um desgaste depois Aí rola aí primeiro Um grau Você vai tomar ai cara uma fadiga Quando você toca ali no lago, cara, aparece as memórias dela brevemente. E nas memórias breves ali delas, ela lembra de sangue, ela lembra do Alck... Ela vê o rosto do Alck ali cheio de sangue e logo depois que aparece o rosto do Alec cheia de sangue e tudo mais, some. Não aparece mais nada. Só aí, Renzen você vai se recordar das coisas que tu vê ali vai ligar as coisas. Você lembra que tava com o Alec? Você lembra que estava na missão E você lembra Que ele tava sendo atacado ou você tinha que salvar ele Na verdade você acha que eu tenho que salvar agora Tu tá muito nervada pra... Tu começa a lembrar de que o Alec tava em apuros e você tem que salvar ele. E que tem uma doida que vai matar ele.
+Fernando: Sim, a gente vai ajudar o Alck, eu posso ajudar com isso. Eu só preciso saber para onde você mandou a pessoa perigosa e eu disse, você não vai.
 Roque: O Hanzen, naturalmente quando todo mundo cai no sistema de combate rola-se 2d6 para ver quantas horas ela ficaria apagada, joga 2d6. Você ficaria apagado normalmente por 8h, acordaria só no dia seguinte mas considerando que está perturbando o teu sono aí esse... isso não seria nem que fosse para me aumentar, seria 4h ainda seria muito tempo pra você acordar agora naturalmente quer dizer que esse sonho vai durar um tempo, continue gente
 Renzen: Ok, mas quem disse que eu preciso acordar naturalmente aqui? Mas não, a brincadeira é outra. Você me ensinou a sair daqui.
 Fernando: Hum, hum, sim, então me diga para onde você mandou a pessoa perigosa. Tá, ótimo, então ok.
-Renzen: Eu vou dizer ali pra você. Nós precisamos ir ajudar o Alick. Não sei, mas eu posso achá-la. Nada se esconde de mim.
+Renzen: Eu vou dizer ali pra você. Nós precisamos ir ajudar o Alck. Não sei, mas eu posso achá-la. Nada se esconde de mim.
 Fernando: É, então vamos, aliás, vamos não. Eu acho que você tá meio perturbada, talvez não seja uma boa você lidar com isso. Não parece. Eu vi no seu sonho que você não está bem, tinha
 Renzen: Não, eu estou bem, mas...
 Fernando: trovoadas, tinha coisas bem ruins. Você precisa ficar aqui, descansando, tá? Toma uma aguinha. Quando você tiver bem para acordar, eu vou vir aqui te buscar. Eu vou...
@@ -1238,7 +1238,7 @@ Roque: desse teste 12 porque tu botou mais três porque tu tava contando para el
 Renzen: Olha, falei certo. Isso. Ignora, ignora, ignora o teste, os dados estão certos. Ignora o teste, eu só expliquei no negócio recado.
 Roque: correto? tá mas porque que tu rolou com a agilidade? Tá, cara vai abrir um portal de novo no teto só que dessa vez no teto do hospital. Você tá vendo a Nala dormindo naquele sofazinho de acompanhante e você dormindo na maca ali, no hospital, na hora em que tu empurra o portal pra lá?
 Fernando: Mas eu posso... mas ela tá vendo, né? Porque eu não fiz minha ação ainda de... tá.
-Roque: Sim! Eu falei essa é a ação do Hansel mas não pode agir, Fernanda.
+Roque: Sim! Eu falei essa é a ação do Hansen mas não pode agir, Fernanda.
 Fernando: Porque ela abre o portal, mas eu vou levantar vinhas para segurar ela ao sonho antes que ela passe pelo portal
 Roque: Beleza... É o seu sonho, você levará pro seu sonho antes então teste automático.
 Renzen: E o portal vai descer e passar por mim. Contra mim? Eu gasto um destino, eu gasto um destino para ela falhar. Certo.
@@ -1247,7 +1247,7 @@ Roque: Pera! Deixa cada um fazer sua turma. Fernando, pode enrolar o teu som aut
 Fernando: rolar o que?
 Roque: Vinhas da Parésta, um tino pode queimar e anular outro sem problema. Vai não?
 Fernando: e eu gasto um destino para o gasto do destino dela falhar não, tô brincando, não vou não, pode ir embora só que eu ia ajudar, só que você não quer ser ajudado, hein, então fica difícil eu quero ir no negócio do menino lá para ajudar ele, destraumatizar e você já tá correndo, ganha uma desesperada Então não reclame.
-Renzen: Eu tô fugindo dos meus traumas. Exato. Você tem falado que o Alex estava bem também, eu não teria, eu não precisaria fazer isso.
+Renzen: Eu tô fugindo dos meus traumas. Exato. Você tem falado que o Alec estava bem também, eu não teria, eu não precisaria fazer isso.
 Fernando: Tá sim, você tá fugindo, eu tô falando pra você. O que eu falei pra você no meio? Eu falei assim, você tem que confiar. Agora você tá fugindo, então faz o que você quer. Então eu não vou mais ficar me...
 Roque: Vou queimar para eu falhar, falha onírica. Valeu, Bonirica.
 Renzen: Ah, pior que eu matar a menina não fica. Eu vou abrir um portal pro Alec? Eu acordei desesperado ali
@@ -1260,7 +1260,7 @@ Roque: Ou saiu né? Saia aquela sensação que é... quando você acorda Sabe aq
 Bruno: Uhum.
 Roque: Mas ela acordou É só aí
 Bruno: Ah, com certeza! Com certeza é o meu pior!
-Roque: Mas voltou a frustração Tu lembra de tudo Tu ainda vai abrir um portal pro Alik?
+Roque: Mas voltou a frustração Tu lembra de tudo Tu ainda vai abrir um portal pro Alck?
 Renzen: É, aqueles. Eu não recupero nenhum ponto de frustração pelas minhas personalidades?
 Roque: Deixa eu ver. Objetivo liberdade recupera. Cuidado, humilde e viver isso todo...
 Renzen: Pera, esse humilde tá certo? É humilde mesmo? Não tá errado isso?
@@ -1270,7 +1270,7 @@ Bruno: Como eu não sou um build?
 Roque: Humilde!
 Renzen: Humilde!
 Roque: Eu quero saber, cara. Eu quero passar a cena. Tu vai abrir o porta para ali e quer fazer o quê?
-Renzen: Não sei, agora eu tô em trauma, eu saí pra salvar o Alick, mas eu sei que o Alick agora tá salvo, então...
+Renzen: Não sei, agora eu tô em trauma, eu saí pra salvar o Alck, mas eu sei que o Alck agora tá salvo, então...
 Roque: É... eu te lembro de tudo!
 Bruno: Cara, eu vou te procurar de qualquer forma. Pode abrir um portal pra mim.
 Renzen: Eu não, tô... Pera, eu tenho um defeito. É, tá, eu vou abrir um portal pro Sr. X, do meu tamanho.
@@ -1363,7 +1363,7 @@ Edilson: Sim. Do Newark, sim.
 Roque: Entendeu?
 Edilson: Não, não é isso que eu queria, não. Eu queria saber se tinha tipo uns federais aí, entendeu? Mas se não como não tem, tem um monte de federal, todo mundo é um federal.
 Roque: Não... Na verdade, Federal é... Isso é uma cidade de estado cara, isso é uma cidade independente Federal é um agente... É essa cidade aí!
-Kojiro: Eu falo para o Artano ali, qual é o plano, é melhor falar com o Alex que está chamando ele?
+Kojiro: Eu falo para o Artano ali, qual é o plano, é melhor falar com o Alec que está chamando ele?
 Edilson: Isso, vão me identificar como um agente da excórpia.
 Kojiro: Mudança...
 Edilson: Isso.
@@ -1423,7 +1423,7 @@ Kojiro: Você me fala da edificação passiva deles a maior que tiver.
 Roque: aqui a maior dedicação passiva é 18 no acolhimento né, tá. O acolhimento sobe um grau de postura para
 Kojiro: Vou jogar com o rumo fazer um teto Então, treino teto Mas tem quarto grau de sucesso. Um Colimento.
 Roque: você quando ele viria ali estariam... Tá vai subir 4 graus mesmo que eles estivessem desgostosos subindo eles vão subir pra 1264. Eu subirei pro Amigável. Não, não subirei para o Fetuoso.
-Bruno: O Julian e o Otto... O Otto não, né? Mas o Julian conhece. O Mariani...
+Bruno: O Julian e o Otto... O Otto não, né? Mas o Julian conhece. O Mariane...
 Roque: Aham, e o Juliano aqui falou assim, ah você é aquela amiga do... É, você que é a amiguinha do Aleck, né? Ele não está no apartamento dele porque vocês nos trouxeram pra cá?
 Kojiro: Ah, a festa mudou para outro lugar!
 Roque: Ah então é uma festa agora.
@@ -1433,10 +1433,10 @@ Edilson: Entendeu? Tipo assim, ela estava dizendo que era uma festa,
 Kojiro: Vamos ver quando será lá.
 Edilson: Mas eu falei que era um problema de segurança.
 Kojiro: Eu falo assim, pode ser, vocês são artistas e fazem festes em qualquer lugar.
-Roque: Aí eles assim... O Otto... Vamos lá, Julia. Deve ser importante pro Alex ter convocado todo mundo assim. E aí eles vão com vocês cara
+Roque: Aí eles assim... O Otto... Vamos lá, Julia. Deve ser importante pro Alec ter convocado todo mundo assim. E aí eles vão com vocês cara
 Kojiro: Eu só estico por Santo Rútulo porque eu sou pôr no...
 Edilson: Esse senhor, esse senhor está com vocês? Eu perguntei.
-Roque: Ah sim! O Alex tá sabendo que é trazer ele Ele concordou
+Roque: Ah sim! O Alec tá sabendo que é trazer ele Ele concordou
 Kojiro: Ah mas ele não
 Roque: O Otto responde
 Kojiro: não falou nada sobre o Santorua. Eu estipava a mão e disse prazer, Santorua, croma!
@@ -1451,8 +1451,8 @@ Roque: Eu avisei pra ele e que ia trazer ele Eu avisei pro Alia que ia trazer o 
 Edilson: Eu me afasto um pouquinho ali e faço igual aquele segurança. Pronto, Toshichi, estamos saindo com eles aqui. Preciso que você estabeleça aí uma rota segura pro carro.
 Roque: É assim, podem vir e fiquem atentos no caminho
 Kojiro: Fala do Santorua. Pergunta se é para levar, se é pra ficar... eu falo pro arcano só que sei falar e até o próximo vídeo.
-Edilson: E eles estão pedindo para levar esse cara junto. Parece que o Alex tinha combinado. Acho que a gente pode levar e aí dar um chá de cadeira.
-Roque: Aham, aí... É Alex, você estava ali com ele, tu já chorou. Demorou muito tempo para ele indicar a rotelaria e tudo mais então você ou depois de muito choro de eu tomar um calmante o outro ver que o é finalmente ali o cara com a suação dele traumatizado baixista Barti o Bart e ele vai se lavar
+Edilson: E eles estão pedindo para levar esse cara junto. Parece que o Alec tinha combinado. Acho que a gente pode levar e aí dar um chá de cadeira.
+Roque: Aham, aí... É Alec, você estava ali com ele, tu já chorou. Demorou muito tempo para ele indicar a rotelaria e tudo mais então você ou depois de muito choro de eu tomar um calmante o outro ver que o é finalmente ali o cara com a suação dele traumatizado baixista Barti o Bart e ele vai se lavar
 Bruno: Tchau!
 Roque: ele não entendeu nada, você ainda não deu uma explicação plausível pra ele, mas também nem exigiu.
 Edilson: E existe?
@@ -1503,21 +1503,21 @@ Edilson: A mulher me roubou.
 Kojiro: que também são muito preciosos.
 Roque: Mas ela não vai deixar de existir não cara, ela existe, está contigo. E beleza!
 Edilson: Eu tô levando.
-Roque: e vocês vão voltar pro prédio. E aí cara, por mais que eles estejam mais amigáveis com vocês com a Marianne por causa do acolhimento o Julien continua brabo ele vai dizer assim... e ele vai dizendo ali no caminho, né? O Alick tá cada vez pior. Desde que entrou na X-Corp, agora o quê? Ele tem esses capangas com ele? Eu vou falar dos dois ali. A gente tem que botar ele na linha, ó. volta pra gente, senão ele vai se perder lá em cima e ainda vai arrastar a gente para lá. Aí o aioto que parece estar meio chapado ele fala assim... as henezes estão muito estranhas cara eu sinto coisa muito ruim aconteceu. Aí o Otto vira ali pra vocês, o Julian que reclamou no início fala com vocês dois ali. E quem é que vai estar lá nessa festa esperando a gente? A Teth e o Bart já deve ter chegado né pergunta para você.
+Roque: e vocês vão voltar pro prédio. E aí cara, por mais que eles estejam mais amigáveis com vocês com a Marianne por causa do acolhimento o Julien continua brabo ele vai dizer assim... e ele vai dizendo ali no caminho, né? O Alck tá cada vez pior. Desde que entrou na X-Corp, agora o quê? Ele tem esses capangas com ele? Eu vou falar dos dois ali. A gente tem que botar ele na linha, ó. volta pra gente, senão ele vai se perder lá em cima e ainda vai arrastar a gente para lá. Aí o aioto que parece estar meio chapado ele fala assim... as henezes estão muito estranhas cara eu sinto coisa muito ruim aconteceu. Aí o Otto vira ali pra vocês, o Julian que reclamou no início fala com vocês dois ali. E quem é que vai estar lá nessa festa esperando a gente? A Teth e o Bart já deve ter chegado né pergunta para você.
 Edilson: Os membros remanescentes já se encontram na X-Corp. Eu não tinha pensado nem nisso não, tinha pensado nos membros da banda mesmo,
 Kojiro: Se a palavra vem à polícia, muito bom usado.
-Roque: E a Vic, os membros estão todos lá.
+Roque: E a Vicky, os membros estão todos lá.
 Kojiro: Se não foi proposital tá corretíssimo.
 Bruno: Os membros são as mãos da testa.
 Kojiro: Não está mentido.
 Edilson: só os que estavam vivos.
 Kojiro: Eu vou estar com que?
-Roque: E a Vic?
-Kojiro: Vic. Eu...
-Edilson: Aí eu boto a mão no ponto aqui, e a Vic?
-Kojiro: Pera aí. Eu sei o quê é a Vic da banda, pera aí. é bem Viki.
+Roque: E a Vicky?
+Kojiro: Vicky. Eu...
+Edilson: Aí eu boto a mão no ponto aqui, e a Vicky?
+Kojiro: Pera aí. Eu sei o quê é a Vicky da banda, pera aí. é bem Viki.
 Roque: Não, cara. Você deduz inclusive a primeira coisa que vem à cabeça se não é namorada da Teth, essa tal assassina aí... Será que ela viu? E aí na hora que tu pergunta o xx responde prontamente
-Edilson: Não, pô, bota a mão, eu boto a mão no ponto aqui e pergunto o que é, e a Vic?
+Edilson: Não, pô, bota a mão, eu boto a mão no ponto aqui e pergunto o que é, e a Vicky?
 Kojiro: E é isso aí.
 Edilson: É o ponto, é o som que eu não vou ligar, pô. Eu preciso ficar até pra descobrir o que é que tem umas coisas.
 Roque: ele como GOM tivesse perguntado pro GPT, cara. A senhora Victoria Gallo está na sede da Next Corp não vai dar nes Corp. Não vai se juntar a nós agora da Nes Corp é outro
@@ -1531,7 +1531,7 @@ Edilson: Eu fico muito seguro da Lupa do Rei, pô.
 Kojiro: Eu tô descontraído.
 Roque: Ele diz assim, meu pau! O Julio falou.
 Kojiro: Porque o pau fica debaixo de um x, você tatua? Você está malto?
-Roque: Eu falo... Aí ele diz assim, a Vic tá com a gente desde o início Ela tem seus defeitos mas a gente não abandona ninguém no caminho Aí ele diz assim, o... como soldados. Eles dizem assim,
+Roque: Eu falo... Aí ele diz assim, a Vicky tá com a gente desde o início Ela tem seus defeitos mas a gente não abandona ninguém no caminho Aí ele diz assim, o... como soldados. Eles dizem assim,
 Kojiro: Não! Eu estou quase assim de louco. Como músicos raízes que voltando ao cerne da banda aí... Pô, vocês eram bom demais!
 Roque: É porque o modo da música é como a guerra, os instrumentos são como as armas e o som é como os tiros.
 Bruno: E os Jetski são como... vocês nunca viram aquela propaganda?
