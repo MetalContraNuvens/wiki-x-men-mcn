@@ -4,59 +4,58 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ## Índice
 
-- Alvo II
-- Amnésia Dissociativa III
-- Anão III
-- Animaníaco (apenas Wargs) III
-- Assombrado III
-- Cego III
-- Cicatriz Horrenda II
-- Claustrofobia II
-- Dependência de Vínculo II
-- DEPENDÊNCIA VITAL - LONGEVIDADE
-- DEPENDENTE DE TECNOLOGIA - CONTROLE DE PULSOS ELÉTRICOS
-- Desbalanceamento - Habilidade ou Especialidade (nível variável)
-- Despersonalização III
-- Dificuldade de Fala II
-- Escritor Aflito II
-- Esquisofrênico III
-- Exibido II
-- Fobia II
-- Frágil II
-- Fúria Assassina II
-- GENOMANCIA ELETROMAGNÉTICA
-- Guarda Baixa - Habilidade (nível variável)
-- Guarda Baixa - Astúcia, Percepção e Status (nível variável)
-- Guarda Baixa - Especialidade (nível variável)
-- Hábito Perturbador II
-- Honrado II
-- Impulsivo II
-- Inabilidade - Habilidade (nível variável)
-- Inimigo [nome do inimigo] I
-- INSTINTOS SUPRIMIDOS - SUPER INTELIGÊNCIA
-- Intolerante II
-- Invejado III
-- Limitação Física II
-- Maneta III
-- Medroso II
-- MENTE DESLOCADA - CONTROLE CEREBRAL
-- Mente Fraca II
-- Mudo III
-- Narcolepsia Reativa II
-- Odiado II
-- Opacidade Ocular III
-- Paranóico III
-- Perneta III
-- Peso da Responsabilidade II
-- Piromaníaco III
-- Protegido Indefeso I
-- Psicopatia III
-- Saúde Fraca II
-- Tímido II
-- Transtorno Obsessivo Compulsivo III
-- Vício II
-- Visado III
-
+- [[#Alvo: Desvantagem de Status de Nível II|Alvo II]]
+- [[#Amnésia Dissociativa: Desvantagem de Astúcia de Nível III|Amnésia Dissociativa III]]
+- [[#Anão: Desvantagem de Agilidade e Atletismo de Nível III|Anão III]]
+- [[#Animaníaco (apenas Wargs): Desvantagem de Vontade de Nível III|Animaníaco (apenas Wargs) III]]
+- [[#Assombrado: Desvantagem de Vontade de Nível III|Assombrado III]]
+- [[#Cego: Desvantagem de Percepção de Nível III|Cego III]]
+- [[#Cicatriz Horrenda: Desvantagem de Persuasão e Manipulação de Nível II|Cicatriz Horrenda II]]
+- [[#Claustrofobia: Desvantagem de Vontade de Nível II|Claustrofobia II]]
+- [[#Dependência de Vínculo: Desvantagem de Vontade de Nível II|Dependência de Vínculo II]]
+- [[#DEPENDÊNCIA VITAL - LONGEVIDADE|DEPENDÊNCIA VITAL - LONGEVIDADE]]
+- [[#DEPENDENTE DE TECNOLOGIA - CONTROLE DE PULSOS ELÉTRICOS|DEPENDENTE DE TECNOLOGIA - CONTROLE DE PULSOS ELÉTRICOS]]
+- [[#Desbalanceamento: Desvantagem de Habilidade ou Especialidade de Nível variável|Desbalanceamento - Habilidade ou Especialidade (nível variável)]]
+- [[#Despersonalização: Desvantagem de Astúcia de Nível III|Despersonalização III]]
+- [[#Dificuldade de Fala: Desvantagem de Persuasão e Enganação de Nível II|Dificuldade de Fala II]]
+- [[#Escritor Aflito: Desvantagem de Idiomas de Nível II|Escritor Aflito II]]
+- [[#Esquisofrênico: Desvantagem de Percepção de Nível III|Esquisofrênico III]]
+- [[#Exibido: Desvantagem de Vontade de Nível II|Exibido II]]
+- [[#Fobia: Desvantagem de Vigor de Nível II|Fobia II]]
+- [[#Frágil: Desvantagem de Vigor de Nível II|Frágil II]]
+- [[#Fúria Assassina: Desvantagem de Vontade de Nível II|Fúria Assassina II]]
+- [[#GENOMANCIA ELETROMAGNÉTICA|GENOMANCIA ELETROMAGNÉTICA]]
+- [[#Guarda Baixa: Desvantagem de Habilidade de Nível I|Guarda Baixa - Habilidade (nível variável)]]
+- [[#Guarda Baixa: Desvantagem de Astúcia, Percepção e Status de Nível II|Guarda Baixa - Astúcia, Percepção e Status (nível variável)]]
+- [[#Guarda Baixa: Desvantagem de Especialidade de Nível I ou II|Guarda Baixa - Especialidade (nível variável)]]
+- [[#Hábito Perturbador: Desvantagem de Vontade de Nível II|Hábito Perturbador II]]
+- [[#Honrado: Desvantagem de Persuasão e Manipulação de Nível II|Honrado II]]
+- [[#Impulsivo: Desvantagem de Persuasão e Manipulação de Nível II|Impulsivo II]]
+- [[#Inabilidade: Desvantagem de Habilidade de Nível I|Inabilidade - Habilidade (nível variável)]]
+- [[#Inimigo [nome do inimigo]: Desvantagem de Status de Nível I|Inimigo [nome do inimigo] I]]
+- [[#INSTINTOS SUPRIMIDOS - SUPER INTELIGÊNCIA|INSTINTOS SUPRIMIDOS - SUPER INTELIGÊNCIA]]
+- [[#Intolerante: Desvantagem de Vontade de Nível II|Intolerante II]]
+- [[#Invejado: Desvantagem de Status de Nível III|Invejado III]]
+- [[#Limitação Física: Desvantagem de Atletismo de Nível II|Limitação Física II]]
+- [[#Maneta: Desvantagem de Atletismo e Luta de Nível III|Maneta III]]
+- [[#Medroso: Desvantagem de Vontade de Nível II|Medroso II]]
+- [[#MENTE DESLOCADA - CONTROLE CEREBRAL|MENTE DESLOCADA - CONTROLE CEREBRAL]]
+- [[#Mente Fraca: Desvantagem de Vontade de Nível II|Mente Fraca II]]
+- [[#Mudo: Desvantagem de Persuasão de Nível III|Mudo III]]
+- [[#Narcolepsia Reativa: Desvantagem de Vigor de Nível II|Narcolepsia Reativa II]]
+- [[#Odiado: Desvantagem de Status de Nível II|Odiado II]]
+- [[#Opacidade Ocular: Desvantagem de Mesclar e Disfarse de Nível III|Opacidade Ocular III]]
+- [[#Paranóico: Desvantagem de Astúcia e Vontade de Nível III|Paranóico III]]
+- [[#Perneta: Desvantagem de Agilidade e Atletismo de Nível III|Perneta III]]
+- [[#Peso da Responsabilidade: Desvantagem de Persuasão, Manipulação e Status de Nível II|Peso da Responsabilidade II]]
+- [[#Piromaníaco: Desvantagem de Vontade de Nível III|Piromaníaco III]]
+- [[#Protegido Indefeso: Desvantagem de Vontade de Nível I|Protegido Indefeso I]]
+- [[#Psicopatia: Desvantagem de Percepção de Nível III|Psicopatia III]]
+- [[#Saúde Fraca: Desvantagem de Vigor de Nível II|Saúde Fraca II]]
+- [[#Tímido: Desvantagem de Persuasão de Nível II|Tímido II]]
+- [[#Transtorno Obsessivo Compulsivo: Desvantagem de Vontade de Nível III|Transtorno Obsessivo Compulsivo III]]
+- [[#Vício: Desvantagem de Vigor de Nível II|Vício II]]
+- [[#Visado: Desvantagem de Status de Nível III|Visado III]]
 ## Desvantagens de Nível I
 
 ### Inimigo [nome do inimigo]: Desvantagem de Status de Nível I

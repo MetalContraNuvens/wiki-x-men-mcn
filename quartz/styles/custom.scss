@@ -88,3 +88,22 @@ body[data-slug^="sessões/"] article p {
 body[data-slug="sessões/index"] td a.external img[src*="simpleicons.org"] + svg.external-icon {
   display: none;
 }
+
+/* Catálogo de Desvantagens: compacto dentro da entrada, espaçado entre entradas */
+body[data-slug="sistemas/lista-de-desvantagens"] article h3 {
+  margin-top: 2.75rem;
+  margin-bottom: 0.2rem;
+}
+
+body[data-slug="sistemas/lista-de-desvantagens"] article h3 + p,
+body[data-slug="sistemas/lista-de-desvantagens"] article h3 + ul {
+  margin-top: 0.2rem;
+}
+
+body[data-slug="sistemas/lista-de-desvantagens"] article h3 + p {
+  margin-bottom: 0.2rem;
+}
+
+body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
+  margin-top: 0.2rem;
+}
