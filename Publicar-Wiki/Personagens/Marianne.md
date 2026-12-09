@@ -38,3 +38,12 @@ Hoje, Marianne está na faculdade de artes visuais. Vive sozinha no estúdio her
 Ela ainda carrega culpa por influenciar emoções. Ainda teme que as pessoas nunca saibam se sentem algo por ela de verdade. Mas também aprendeu algo essencial: ninguém tem o direito de definir suas cores.
 
 Marianne não quer controlar o mundo. Ela só quer existir nele — sem ser distorcida pelo olhar dos outros.
+
+## Sessões em que aparece
+
+- [[S02E18 - Onde os Sonhos Escapam]]
+- [[S02E19 - Salto de Fé]]
+- [[S02E21 - Trégua nas Terras Baldias]]
+- [[S02E22 - Cacos de Realidade]]
+- [[S02E24 - Depois do Ataque]]
+- [[S02E26 - Prisioneiras de mundos distintos]]
