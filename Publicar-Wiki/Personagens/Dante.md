@@ -154,3 +154,12 @@ Não nele.
 Ao redor dele.
 
 E nesse momento, num apartamento de Heywood ou num corredor da Arasaka ou numa esquina qualquer da cidade que consumiu seus pais, Dante vai descobrir que carregava desde sempre algo que Coronado City não tem contrato para conter.
+
+## Sessões em que aparece
+
+- [[S02E18 - Onde os Sonhos Escapam]]
+- [[S02E19 - Salto de Fé]]
+- [[S02E20 - Sombra no Espelho]]
+- [[S02E22 - Cacos de Realidade]]
+- [[S02E25 - Tempos Diferentes]]
+- [[S02E26 - Prisioneiras de mundos distintos]]
