@@ -23,3 +23,9 @@ Hoje, em 1997, Mael tem dezesseis anos e vive no limite entre mundos. Imigrante,
 
 Mael Weyland ainda não sabe quem é.
 Mas o céu, lentamente, parece lembrar.
+
+## Sessões em que aparece
+
+- [[S02E19 - Salto de Fé]]
+- [[S02E21 - Trégua nas Terras Baldias]]
+- [[S02E23 - Fundações Invisíveis]]
