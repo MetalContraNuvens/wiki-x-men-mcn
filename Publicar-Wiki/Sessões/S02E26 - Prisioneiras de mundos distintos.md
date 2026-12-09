@@ -8,7 +8,9 @@ fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%
 
 [Assistir à sessão no YouTube](https://www.youtube.com/watch?v=QOIrru61Sb8)
 
-2026-12-02 — S02E26 — Prisioneiras de mundos distintos
+# S02E26 — Prisioneiras de mundos distintos
+
+Data: 2026-12-02
 
 <!-- INICIO_RESUMO_SESSAO -->
 
@@ -24,9 +26,23 @@ Jogadores: Caio, Kojiro, Bruno, Edilson, Renzen
 
 Ouvintes: Nao informados
 
-Resumo Rápido: O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante. No nivelamento conduzido por Lin Mei, Eva, a Mímica, mostra corpo elástico e regeneração rápida, e a sessão termina com Renzen abrindo um portal para um quarto sem computador, fora da NexCorp.
+## RESUMO RÁPIDO
 
-Resumo Completo: A sessão abre com Stephanie em estado crítico na Trauma Team, em coma e em cirurgia, com alto risco de morte. Julian Vane exige acesso para resgatá-la, e Alec usa tecnopatia para obter os relatórios médicos, enquanto Vicky, empresária dele, liga e circulam boatos de que a Arasaka quer apagar o grupo. Joane guia o grupo por um caminho escondido entre as casas até uma abadia improvisada, onde os inquisidores Pedro e Kevin mantêm registros de pagamentos e o sapato do garoto queimado. Renzen cai no escuro, ouve grilhões e chega às celas vazias. Na última cela está Eva, noviça dada como saída em missão, congelada no tempo, presa há mais de um mês. Joane não sabia que ela era mutante, e o grupo decide retirá-la dali na hora. No nivelamento conduzido por Lin Mei, Eva, a Mímica, revela uma única mutação, nível 1: corpo elástico, resistente a contusão, regenera cortes em turnos e sente dor. Criada para ser estrela de circo, foi vendida, resistiu, e os captores cortaram um dedo dela como punição, dedo que cresceu de volta. O grupo respeita o protocolo do Sr. X e não ultrapassa os limites éticos dos testes. Em paralelo, Alec treina a assimilação dos talentos da banda de Julião, Otto e Bart. A sessão termina no meio da ação: Renzen abre um portal para um quarto de menina arrumado e escuro, sem computador, ao contrário de todos os quartos da NexCorp, e tenta enviar Eva para lá.
+O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante. No nivelamento conduzido por Lin Mei, Eva, a Mímica, mostra corpo elástico e regeneração rápida, e a sessão termina com Renzen abrindo um portal para um quarto sem computador, fora da NexCorp.
+
+## RESUMO COMPLETO
+
+### 1. CONTEXTO E ABERTURA
+
+A sessão começa com Stephanie em estado crítico, em coma e sob cirurgia. Julian Vane busca acesso para resgatá-la, enquanto Alec obtém relatórios médicos por tecnopatia e o grupo recebe rumores de que a Arasaka pretende eliminá-los.
+
+### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
+A sessão abre com Stephanie em estado crítico na Trauma Team, em coma e em cirurgia, com alto risco de morte. Julian Vane exige acesso para resgatá-la, e Alec usa tecnopatia para obter os relatórios médicos, enquanto Vicky, empresária dele, liga e circulam boatos de que a Arasaka quer apagar o grupo. Joane guia o grupo por um caminho escondido entre as casas até uma abadia improvisada, onde os inquisidores Pedro e Kevin mantêm registros de pagamentos e o sapato do garoto queimado. Renzen cai no escuro, ouve grilhões e chega às celas vazias. Na última cela está Eva, noviça dada como saída em missão, congelada no tempo, presa há mais de um mês. Joane não sabia que ela era mutante, e o grupo decide retirá-la dali na hora. No nivelamento conduzido por Lin Mei, Eva, a Mímica, revela uma única mutação, nível 1: corpo elástico, resistente a contusão, regenera cortes em turnos e sente dor. Criada para ser estrela de circo, foi vendida, resistiu, e os captores cortaram um dedo dela como punição, dedo que cresceu de volta. O grupo respeita o protocolo do Sr. X e não ultrapassa os limites éticos dos testes. Em paralelo, Alec treina a assimilação dos talentos da banda de Julião, Otto e Bart. A sessão termina no meio da ação: Renzen abre um portal para um quarto de menina arrumado e escuro, sem computador, ao contrário de todos os quartos da NexCorp, e tenta enviar Eva para lá.
+
+### 3. DESFECHO E CONSEQUÊNCIAS
+
+O grupo resgata Eva e confirma sua condição mutante durante o nivelamento conduzido por Lin Mei. Em paralelo, Alec treina a assimilação de talentos. A sessão termina sem resolução: Renzen abre um portal para um quarto desconhecido e tenta enviar Eva para lá.
 
 <!-- FIM_RESUMO_SESSAO -->
 

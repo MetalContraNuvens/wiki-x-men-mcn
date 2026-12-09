@@ -8,7 +8,9 @@ fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%
 
 🎬 [Assistir à sessão no YouTube](https://www.youtube.com/watch?v=3n_fVXJ_vu0)
 
-2026-11-25 — S02E25 — Tempos Diferentes
+# S02E25 — Tempos Diferentes
+
+Data: 2026-11-25
 
 <!-- INICIO_RESUMO_SESSAO -->
 
@@ -21,15 +23,30 @@ Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Nala|Nala/Oneira]], [[
 Jogadores: Caio, Fernando, Edilson
 Ouvintes: Dota, Renzen
 
-Resumo Rápido: Greeze conduz Joane Aux por Heywood no tempo congelado do Dong-Jing para recuperar a câmera de Mag Mendoza e planejar a infiltração fotográfica no Mosteiro. Em paralelo, Nala/Oneira adentra o sonho do Senhor X e é designada para missão médica solo em Pacifica, onde enfrenta a resistência de Santorua e convence-o a visitar Bastien na X-Corp.
+## RESUMO RÁPIDO
 
-Resumo Completo: Dois eixos narrativos avançam simultaneamente na mesma manhã fria de Heywood.
+Greeze conduz Joane Aux por Heywood no tempo congelado do Dong-Jing para recuperar a câmera de Mag Mendoza e planejar a infiltração fotográfica no Mosteiro. Em paralelo, Nala/Oneira adentra o sonho do Senhor X e é designada para missão médica solo em Pacifica, onde enfrenta a resistência de Santorua e convence-o a visitar Bastien na X-Corp.
+
+## RESUMO COMPLETO
+
+### 1. CONTEXTO E ABERTURA
+
+Dois eixos narrativos avançam simultaneamente na mesma manhã fria de Heywood.
+
+### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
+Dois eixos narrativos avançam simultaneamente na mesma manhã fria de Heywood.
 
 **Greeze e Joane em Heywood — O Dong-Jing como Ferramenta (manhã, Heywood/Rústia Café):** Greeze e Joane Aux saem do Rústia Café com o tempo congelado. Enquanto caminham pelas ruas paralisadas de Heywood, Joane batiza o poder de Greeze de "Castelo Vazio" — tradução livre de Dong-Jing — e propõe usar a câmera de Mag Mendoza para fotografar documentos e evidências no Mosteiro do Vale do Arrependimento sem mover nada do lugar, eliminando o risco de destruição por inércia acumulada. Greeze identifica uma viatura do NCPD parada em posição de vigilância voltada para o prédio de Mag. Ao entrar no apartamento (Mag está nas aulas na X-College), Greeze observa indícios da identidade real de Mag: câmera X-Optic F900 (equivalente à Nikon F5 de 1997, exclusiva da X-Corp), notebook de alto custo, foto masculina rasgada com raiva, aliança de noivado cara no lixo e cadernos de estudo borrões de lágrima. Greeze deduz com 3 graus que Mag é filha de família rica ou famosa, está em processo de separação dolorosa e usa o apartamento como refúgio voluntário — Joane confirma: Mag é filha de Don Matteo Mendoza e estava casada com Bart Galvani. Um paparazzi no telhado oposto vigiava o prédio, provavelmente enviado por Bart. Joane pega a câmera emprestada (com filmes) e deixa bilhete para Mag. Greeze e Joane retomam o plano de infiltração fotográfica no Mosteiro.
 
 **Nala/Oneira — O Sonho do Senhor X e a Missão em Pacifica:** Nala, ainda sob efeito do sedativo no quinto andar, usa a canção materna em Okriolo para adormecer o Senhor X e puxá-lo para o seu campo onírico. No sonho, o escritório de monitores do Senhor X se forma ao redor delas; Nala transforma os assistentes-IA em robôs animados e o Senhor X materializa um robô-radar como âncora de localização de sonhadores, presente para treinos futuros. Senhor X designa Nala para missão médica solo em Pacifica com equipe da X-Corp (Mímica está retida para missão prioritária na Torre X), prometendo que o avô dela, Bastien Valois, estará reunindo pessoas no pátio do CET.
 
 **Nala em Pacifica — Raiz e Resistência (manhã, CET de Pacifica):** A equipe chega ao CET com ambulância médica. O avô Bastien organizou idosos e conhecidos da comunidade no pátio. Nala gerencia a multidão de conhecidos usando Charme para organizar filas e coletar informações: ouve falar de tiroteios dos Lefantones, descontentamento com a eleição, e ausência de jovens (alunos que deveriam estar no CET). Avista de longe Santorua/Flávio Araújo, que se recusa a se aproximar — está acompanhado de membros novos dos Lefantones. Nala pede a Camille que o traga. Embate de intriga entre Nala e Santorua: ele está raivoso pela prisão após o show da Praça de Tungstênio, pelo isolamento do Alec/The Echoes e pelo novo líder dos Lefantones que opera com violência diurna. Nala convence Santorua (4 graus de convencer) a ir à X-Corp falar com Bastien Valois. Camille aceita o convite de Nala para ir à Torre X. Dante (Edilson) participa brevemente — tentativa de cooperação com Greeze durante o Dong-Jing, mas impedido pela lógica do tempo congelado.
+
+### 3. DESFECHO E CONSEQUÊNCIAS
+
+Greeze e Joane retomam o plano de infiltração fotográfica no Mosteiro. Nala convence Santorua a procurar Bastien na X-Corp e convida Camille a acompanhá-la à Torre X. Dante participa brevemente, mas a lógica do tempo congelado impede a cooperação planejada com Greeze.
+
 <!-- FIM_RESUMO_SESSAO -->
 
 Fernando: viu esse é o nome da sessão já este é o nome da sessão tá bom a hora que tiver pronta aí me avisa lá tá
