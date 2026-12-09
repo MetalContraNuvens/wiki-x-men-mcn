@@ -41,6 +41,9 @@ Nos aposentos de Alec na Torre X, o popstar acolhe Bart em colapso pessoal e enf
 A assassina é encurralada temporariamente na área de segurança enquanto Stephanie recebe os primeiros socorros em estado grave. Sofia prepara a ampliação de seus portais para expelir a agressora da torre, preparando o cenário imediato para a crise dimensional de S02E22.
 <!-- FIM_RESUMO_SESSAO -->
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/w0vAz3EmVdU" title="Vídeo da sessão S02E20" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Roque: Renzen quer fazer honras
 Renzen: Jogo dia 21 do 10, Jogo do Caminhão dos Corações, Mutantes, Jogando, Narrando Rock, Jogando do Bruno, Fernando, Renzen, Eddie, Luiz não aparece, né?
 Roque: e Ed acabou, tá certo não, o Luiz ele não marcou aqui, não pode não

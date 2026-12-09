@@ -41,6 +41,9 @@ Após exaustivo plantão cirúrgico na Torre X, Doutor Greeze desloca-se com pre
 No ferro-velho de Charlie, Dante debate com Nobody as divergências filosóficas entre o isolacionismo Morlock, a beligerância revolucionária de Viktor Hale e o pragmatismo midiático de Elias Ward. Marianne e Dante retornam à superfície cientes das raízes familiares da jovem, enquanto Mael recolhe os espólios bélicos da emboscada nas Terras Baldias.
 <!-- FIM_RESUMO_SESSAO -->
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IFMLxigSg0I" title="Vídeo da sessão S02E19" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Caio: ó Celso, último jogo
 Roque: dia 13 de outubro sessão do Caio Kojiro Diogo e Ed se ele chegar deixa eu pegar teu roteirinho aqui o que tu dava no YouTube no jogo, Caio?
 Caio: eu conduzi uma operação através dos poderes da Onira fazendo com que

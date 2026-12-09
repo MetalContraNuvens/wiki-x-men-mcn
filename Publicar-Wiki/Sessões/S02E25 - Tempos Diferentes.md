@@ -49,6 +49,9 @@ Greeze e Joane retomam o plano de infiltração fotográfica no Mosteiro. Nala c
 
 <!-- FIM_RESUMO_SESSAO -->
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3n_fVXJ_vu0" title="Vídeo da sessão S02E25" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Fernando: viu esse é o nome da sessão já este é o nome da sessão tá bom a hora que tiver pronta aí me avisa lá tá
 Roque: Ah, dia 25 de novembro, faltou um mês pro Natal, caraca, jogando Caio, Fernando e Ed, jogos de mutantes, eu tô narrando, eu sou o Roque. Pronto que?
 Fernando: o que tiver na minha cena tá não vou ficar aqui mas mutado oi ah eu lembro que eu fui ajudar aquela
