@@ -33,3 +33,11 @@ No ápice dessa vulnerabilidade, ocorreu Mimetismo Bio-Empática — o verdadeir
 
 IV. O Retorno do Eco (The Echo's Return) | Maio de 1997
 Em maio de 1997, aos 21 anos, Alec retornou aos palcos com a banda. O show de comeback na Fundição Guilhotina não era apenas entretenimento, mas o manifesto de uma frequência viva prestes a abalar os alicerces de Coronado City. Alec respirou fundo, ajustou o figurino e caminhou em direção ao brilho do neon, pronto para soltar a primeira nota que mudaria a realidade para sempre.
+
+## Sessões em que aparece
+
+- [[S02E18 - Onde os Sonhos Escapam]]
+- [[S02E20 - Sombra no Espelho]]
+- [[S02E22 - Cacos de Realidade]]
+- [[S02E24 - Depois do Ataque]]
+- [[S02E26 - Prisioneiras de mundos distintos]]
