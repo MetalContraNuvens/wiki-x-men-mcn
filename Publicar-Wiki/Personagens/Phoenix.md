@@ -831,3 +831,7 @@ Sterling vai estar naquele simpósio. Eu sei por que estudei a agenda dele por m
 E quando ele me ouvir falar... ele vai querer me conhecer.
 Nash sorriu.
 — E aí, velho amigo — disse, para si mesmo — a segunda vida começa de verdade.
+
+## Sessões em que aparece
+
+- [[S02E23 - Fundações Invisíveis]]
