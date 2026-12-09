@@ -8,7 +8,9 @@ fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%
 
 [Assistir à sessão no YouTube](https://www.youtube.com/watch?v=tdxIYPJbiv8)
 
-2026-11-18 — S02E24 — Depois do Ataque
+# S02E24 — Depois do Ataque
+
+Data: 2026-11-18
 
 <!-- INICIO_RESUMO_SESSAO -->
 
@@ -21,9 +23,19 @@ Personagens: [[Personagens/Sofia|Sofia]], [[Personagens/Alec|Alec O'Neill]], [[P
 Jogadores: Renzen, Bruno, Kojiro
 Ouvintes: Não informados
 
-Resumo Rápido: Noite seguinte ao atentado de Yuriko Sato contra Alec. Senhor X debriefa Sofia sobre a assassina da Arasaka e o estado crítico de Stephanie. Alec revela os mutantes a Bart Galvani e realiza um show improvisado no refeitório da ala estudantil. Marianne extrai a tristeza de Alec como construto. Lin Mei inicia nivelamento com a Mímica.
+## RESUMO RÁPIDO
 
-Resumo Completo: Dois fios paralelos conduzem a sessão no dia seguinte ao atentado.
+Noite seguinte ao atentado de Yuriko Sato contra Alec. Senhor X debriefa Sofia sobre a assassina da Arasaka e o estado crítico de Stephanie. Alec revela os mutantes a Bart Galvani e realiza um show improvisado no refeitório da ala estudantil. Marianne extrai a tristeza de Alec como construto. Lin Mei inicia nivelamento com a Mímica.
+
+## RESUMO COMPLETO
+
+### 1. CONTEXTO E ABERTURA
+
+Dois fios paralelos conduzem a sessão no dia seguinte ao atentado contra Alec: Sofia busca esclarecimentos com o Senhor X, enquanto Alec e os integrantes de The Echoes lidam com as consequências do ataque.
+
+### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
+
+Dois fios paralelos conduzem a sessão no dia seguinte ao atentado.
 
 **Sofia / Senhor X — Briefing e Consequências (manhã, escritório do Senhor X):** Sofia acorda no hospital e abre portal direto para o escritório do Senhor X, ainda com hematomas do esforço do dia anterior. Ele revela a identidade completa de Yuriko Sato (codinome _Inkeyes_): assassina mutante delta treinada pelos ninjas da Arasaka, infiltrada na banda _The Echoes_ através de Stephanie semanas antes do atentado. Assim que Yuriko detectou a mutação de Alec ao tentar imitá-lo, pediu autorização via celular descartável do banheiro e iniciou o assassinato imediato. Senhor X confirma que Stephanie está viva — internada em estado grave na Traumatina Platinum, onde Silas interceptou o sinal de socorro e a encaminhou para o melhor tratamento disponível na cidade. Sofia questiona o risco da Arasaka agora que Yuriko a viu usar portais; Senhor X adverte que a assassina tem memória fotográfica e que um confronto direto com ela não é recomendado no momento.
 
@@ -32,6 +44,11 @@ Resumo Completo: Dois fios paralelos conduzem a sessão no dia seguinte ao atent
 **Show no Refeitório — Ressonância Límbica em Área (tarde, ala estudantil):** Após o almoço, Alec usa tecnopatia para ativar os alto-falantes da ala estudantil e, transformando o isqueiro em microfone via Reescrita do Arcano, realiza um show improvisado de _The Echoes_ para os mutantes da X-Corp. Marianne, recém-acordada, chega ao refeitório e Alec usa Ressonância Límbica dirigida a ela durante a música _Sem Permissão_. Marianne usa a Psicocromática para detectar as emoções de Alec — tristeza e orgulho — e extrai a tristeza como construto lagrimejante que chora por não ter protegido Stephanie. Alec tenta copiar o poder de Marianne e o arquiva (5 graus, cópia permanente). Discussão sobre visitar Stephanie na Traumatina: Julio insiste em ir presencialmente; Alec, preocupado com a segurança, quer primeiro obter informações pela tecnopatia.
 
 **Nivelamento de Lin Mei — Espelho Duplo (tarde, camarim da Mímica):** Sofia abre um portal para distinguir entre Valérie (Mímica) e Lin Mei, que se encontravam imitando mutuamente a aparência uma da outra durante exercícios de nivelamento. Com 4 graus de sucesso, o portal abre exatamente atrás de Valérie. Marianne propõe que Sofia e ela acompanhem o nivelamento; Sofia reluta em levar Trixie, que não é X-Force.
+
+### 3. DESFECHO E CONSEQUÊNCIAS
+
+Sofia e Marianne acompanham o nivelamento de Lin Mei e Valérie, enquanto Alec registra a cópia permanente do poder de Marianne e avalia como obter notícias de Stephanie sem expor a equipe a novos riscos.
+
 <!-- FIM_RESUMO_SESSAO -->
 
 Roque: Vá lá, Renzen, faça a abertura.
