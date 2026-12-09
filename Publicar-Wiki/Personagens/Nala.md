@@ -40,3 +40,11 @@ Ela entendeu, então, que sua influência não se limitava mais às pessoas.
 Havia algo no mundo que respondia à sua presença.
 Em Pacifica, 1997, isso era perigoso.
 Porque cidades caem por menos do que uma mulher que faz adormecer e sonhar aqueles que a cidade quer despertar.
+
+## Sessões em que aparece
+
+- [[S02E17 - Sob a Pele]]
+- [[S02E18 - Onde os Sonhos Escapam]]
+- [[S02E20 - Sombra no Espelho]]
+- [[S02E22 - Cacos de Realidade]]
+- [[S02E25 - Tempos Diferentes]]
