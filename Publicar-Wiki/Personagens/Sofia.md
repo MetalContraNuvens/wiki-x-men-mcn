@@ -76,3 +76,12 @@ A família Holloway continua comprando as obras de Marianne, e o apartamento est
 E Sofia? Sofia ainda está tentando descobrir quem ela é neste novo mundo onde é possível ser mais do que humana. Ela é teimosa o suficiente para não se deixar definir apenas por seus poderes, mas honesta o suficiente consigo mesma para saber que eles mudaram tudo. Ela é uma garota de quinze anos que rejeitou um futuro de privilégio corporativo, que carrega responsabilidades que não pediu, segredos que não pode compartilhar, vivendo em uma cidade dominada pelas mesmas corporações que ela despreza, e tendo como única confidente uma amiga que entende o impossível.
 Ela vê a hipocrisia de sua situação - vive confortavelmente graças ao sucesso corporativo de seu pai, protegida das duras realidades que a maioria dos cidadãos de Coronado City enfrenta, enquanto critica o sistema que lhe proporciona essa segurança. Mas ela está começando a entender que a mudança não vem de dentro do sistema - vem de pessoas dispostas a serem diferentes, a recusarem o caminho fácil, mesmo quando isso significa decepcionando aqueles que amam.
 Por enquanto, isso terá que ser suficiente.
+
+## Sessões em que aparece
+
+- [[S02E17 - Sob a Pele]]
+- [[S02E18 - Onde os Sonhos Escapam]]
+- [[S02E20 - Sombra no Espelho]]
+- [[S02E22 - Cacos de Realidade]]
+- [[S02E24 - Depois do Ataque]]
+- [[S02E26 - Prisioneiras de mundos distintos]]
