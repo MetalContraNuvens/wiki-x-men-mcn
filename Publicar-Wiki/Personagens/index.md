@@ -8,14 +8,14 @@ aliases: []
 
 As páginas abaixo reúnem as lores dos personagens jogadores, liberadas para leitura na wiki.
 
-- [[Personagens/Alec|Alexander “Alec” O’Neil]]
-- [[Personagens/Phoenix|Phoenix Wright Morgan]]
-- [[Personagens/Dante|Dante Alighieri]]
-- [[Personagens/Nala|Nala Weyland]]
-- [[Personagens/Marianne|Marianne Calder]]
-- [[Personagens/Sofia|Sofia Holloway]]
-- [[Personagens/Greeze|Greeze]]
-- [[Personagens/Mael|Mael Weyland]]
+- [[Personagens/Alec|Alexander “Alec” O’Neil]] — frontman de The Echoes, cujo magnetismo de palco encobre uma sensibilidade mutante às emoções.
+- [[Personagens/Phoenix|Phoenix Wright Morgan]] — herdeiro de uma dinastia financeira e veterano de guerra, com uma mente capaz de enxergar padrões e comandar eletricidade.
+- [[Personagens/Dante|Dante Alighieri]] — brasileiro de Heywood que vê na ascensão dos Drummond a prova de que é possível escapar da vida que lhe foi imposta.
+- [[Personagens/Nala|Nala Weyland]] — sobrevivente haitiana que aprendeu a transformar presença, leitura social e adaptação em ferramentas de sobrevivência.
+- [[Personagens/Marianne|Marianne Calder]] — artista que traduz emoções em cores e faz da própria identidade um ato de resistência.
+- [[Personagens/Sofia|Sofia Holloway]] — prodígio criada para o mundo corporativo que rompeu com o destino familiar e encontrou nos portais uma saída literal.
+- [[Personagens/Greeze|Greeze]] — cirurgião metódico que, diante de uma operação impossível, descobriu como trabalhar enquanto o tempo parava.
+- [[Personagens/Mael|Mael Weyland]] — gêmeo de Nala e refugiado haitiano que encontra no atletismo, na lógica e nos sinais da tempestade formas de organizar o caos.
 
 ## Navegação
 
