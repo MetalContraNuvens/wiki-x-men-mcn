@@ -79,3 +79,10 @@ Um mundo que ele pode parar.
 E outro que ele ainda não consegue consertar.
 No Castelo Vazio, ele tem controle
 Mas o Mundo fora de seu castelo... segue selvagem.
+
+## Sessões em que aparece
+
+- [[S02E17 - Sob a Pele]]
+- [[S02E19 - Salto de Fé]]
+- [[S02E25 - Tempos Diferentes]]
+- [[S02E26 - Prisioneiras de mundos distintos]]
