@@ -46,6 +46,9 @@ O grupo resgata Eva e confirma sua condição mutante durante o nivelamento cond
 
 <!-- FIM_RESUMO_SESSAO -->
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QOIrru61Sb8" title="Vídeo da sessão S02E26" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Roque: faz as honras em Renzen. Então, primeiro apareceu o Bruno. Bruno, o que que tu lembra aí do último jogo?
 Renzen: Jogo 2 do 12, jogando quem aparecer, mestrando o rock. O jogador ainda descobre quando vai aparecendo.
 Bruno: E aí cara, foi um jogo de saída do armário do Alec com os companheiros da The Eagles. Tem uma memória bem positiva dessa cena, acho que foi tudo bem legal, correu tudo muito bem. Teve a participação ali da Mariane junto, pintando e confundindo a cabeça do Julian, irritando ele, o que pra mim já é de grande utilidade. E aí depois a gente saiu pra conhecer a X-Corp e aí rolou um momento, como é que é o nome desse gênero musical, momento musical, né?

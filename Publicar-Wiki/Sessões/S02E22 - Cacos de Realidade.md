@@ -41,6 +41,9 @@ A sessão dá continuidade imediata à violenta invasão na sala de segurança d
 Nala estabiliza temporariamente o núcleo emocional de Sofia no plano dos sonhos, permitindo que a jovem recupere sinais vitais seguros, embora permaneça sob vigilância médica. Alec e Dante reconhecem a vulnerabilidade das defesas da Torre X e preparam operações de busca nas Terras Baldias para recuperar os membros desaparecidos da banda.
 <!-- FIM_RESUMO_SESSAO -->
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/84wf8HwMiAg" title="Vídeo da sessão S02E22" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Roque: Olá, Ed. Começando sessão de Mutantes, dia 4 de novembro, jogando o Ed, o Bruno, o Fernando, o Renzen e o Kojiro parece ser mais tarde. Olá, Ed. O que que tu lembra do teu último jogo, cara?
 Edilson: Cara, eu lembro que eu primeiro fiz uma pesquisa sobre a genealogia da minha família.
 Roque: Uhum. Sim.

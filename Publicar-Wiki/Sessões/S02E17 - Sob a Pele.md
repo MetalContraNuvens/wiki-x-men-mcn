@@ -41,6 +41,9 @@ Nas Terras Baldias, Sofia encontra Michael em surto de pânico paralisante provo
 Greeze assume o centro cirúrgico do quinto andar e lidera a equipe médica em procedimentos intensivos para estancar as hemorragias e estabilizar a pele de Michael. Sofia, coberta de sangue e tomada pela culpa, é recolhida por Maya (Mímica) para seus aposentos, recebendo suporte emocional e advertências sobre o perigo de agir isoladamente.
 <!-- FIM_RESUMO_SESSAO -->
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/88PR_u3ndr4" title="Vídeo da sessão S02E17" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Caio: nem do jogo fez mais sentido agora é sobre isso nem tenta nem tenta né às vezes é melhor não
 Roque: Faz uma rosa aí, Renzen. Você fica falando caminho do coração, provavelmente a sessão vai chamar caminho do coração por causa disso.
 Renzen: Jogo dia 28 do 9, Caminhos do Corações. Jogando Fernando, Caio e Heisen. Eu tô indo por um luau, pode acontecer qualquer coisa.

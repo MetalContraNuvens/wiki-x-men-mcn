@@ -42,6 +42,9 @@ A caminho de Coronado City, Viktor e Mael convencem a enlutada Jade a sepultar s
 Marianne aciona Maya (Mímica) e a logística da X-Corp para providenciar abrigo institucional e cuidados médicos a Lin Mei e às civis chinesas na Torre X. No refúgio do Estômago da Baleia, Viktor Hale expõe a Mael sua repulsa pela jogada política do prefeito Richard Night e articula o treinamento do jovem para condensar nuvens marítimas e desabar uma tempestade sabotadora sobre o festival na Praça Tungstênio.
 <!-- FIM_RESUMO_SESSAO -->
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wFFMsCO4t-4" title="Vídeo da sessão S02E21" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Roque: Vamos lá, dia 30 de outubro, jogo de X-Men, do Diogo e do Corjeiro. Tá, vamos lá. Diogo, o que que treinamos na tua última sessão? Quer que eu recapitule aqui? Você viu a tua última sessão? Como é que foi?
 Diogo: Não, eu não ouvi não, mas eu lembro porque foi uma coisa muito direta, porque foi basicamente o combate. O Viktor deu a estratégia dele de que ele ia paralisar a pessoa da frente e ia erguer ela.
 Roque: Uhum, que ele fez um... ele traçou um plano na areia ali com a água dele.

@@ -51,6 +51,9 @@ Sofia e Marianne acompanham o nivelamento de Lin Mei e Valérie, enquanto Alec r
 
 <!-- FIM_RESUMO_SESSAO -->
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tdxIYPJbiv8" title="Vídeo da sessão S02E24" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Roque: Vá lá, Renzen, faça a abertura.
 Renzen: dia 18 do 11, jogando eu, Kogiro, Roque, não, Roque é o narrador, Ed não vai jogar e Bruno.
 Roque: Isso. Ai é que se vire pra entender isso. Que que tu lembra do teu último jogo, Renzen?
