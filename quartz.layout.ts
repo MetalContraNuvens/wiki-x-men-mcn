@@ -5,7 +5,7 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [Component.ExpandAnchor()],
+  afterBody: [],
   footer: Component.Footer({
     links: {
       "YouTube Playlist": "https://www.youtube.com/playlist?list=PLJHuLdXCZK6QyPZufiWijERgNJFugmFdG",
@@ -22,6 +22,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.ContentMeta(),
     Component.TagList(),
     Component.CopySession(),
+    Component.ExpandAnchor(),
   ],
   left: [
     Component.PageTitle(),
