@@ -138,104 +138,104 @@ aliases: ["Intriga", "Sistemas/Sistema de Intriga"]
 > * **Teste:** `Persuasão ou Manipulação + Empatia` vs. Dificuldade Situacional de Sinergia (Rotineiro 6 a Muito Difícil 18).
 > * **Função:** Abre mão de agir para conceder bônus diretos a um aliado na cena.
 > * **Resultados por GS:**
->   * *Falha Crítica:* $-2B$ nas Manobras do aliado até o fim da intriga.
->   * *1 GS:* Soma metade da graduação em Persuasão/Manipulação (arredondado para baixo) por GS nas rolagens do aliado.
->   * *2 GS:* $+1B$ de Apoio para cada graduação que você possuir na especialidade utilizada pelo aliado.
->   * *3 GS:* O interlocutor passa a ser afetado pelo menor [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] da dupla.
->   * *4 GS:* O aliado pode utilizar a sua Influência na Manobra no lugar da dele.
+>   * <span class="gs-fc">Falha Crítica:</span> $-2B$ nas Manobras do aliado até o fim da intriga.
+>   * <span class="gs-1">1 GS:</span> Soma metade da graduação em Persuasão/Manipulação (arredondado para baixo) por GS nas rolagens do aliado.
+>   * <span class="gs-2">2 GS:</span> $+1B$ de Apoio para cada graduação que você possuir na especialidade utilizada pelo aliado.
+>   * <span class="gs-3">3 GS:</span> O interlocutor passa a ser afetado pelo menor [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] da dupla.
+>   * <span class="gs-4">4 GS:</span> O aliado pode utilizar a sua Influência na Manobra no lugar da dele.
 >
 > ### Coação
 > * **Teste:** `Atletismo + Força` vs. `Passivo de Coragem`.
 > * **Função:** Intimidação física ostensiva. Substitui atributos de Influência pelo **Dano da Arma** empunhada.
 > * **Resultados por GS:**
->   * *Falha Crítica:* $-1B$ até o fim da intriga.
->   * *1 GS:* Substitui a Influência da Manobra pelo Dano da Arma.
->   * *2 GS:* Soma o Dano da Arma nos testes de Persuasão/Manipulação ($-1$ por metro além do alcance).
->   * *3 GS:* Permite realizar uma *Intriga Rápida com Atletismo*.
->   * *4 GS:* Impõe $+1\text{ DI}$ no alvo para cada ponto de VP que você possuir.
+>   * <span class="gs-fc">Falha Crítica:</span> $-1B$ até o fim da intriga.
+>   * <span class="gs-1">1 GS:</span> Substitui a Influência da Manobra pelo Dano da Arma.
+>   * <span class="gs-2">2 GS:</span> Soma o Dano da Arma nos testes de Persuasão/Manipulação ($-1$ por metro além do alcance).
+>   * <span class="gs-3">3 GS:</span> Permite realizar uma *Intriga Rápida com Atletismo*.
+>   * <span class="gs-4">4 GS:</span> Impõe $+1\text{ DI}$ no alvo para cada ponto de VP que você possuir.
 >
 > ### Etiqueta
 > * **Teste:** `Status + Criação` vs. `Defesa de Intriga (DI)`.
 > * **Função:** Utiliza polidez e protocolo para anular o [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|Valor de Postura (VP)]] do alvo.
 > * **Resultados por GS:**
->   * *Falha Crítica:* $-1B$ até o fim da intriga.
->   * *1 GS:* Ignora 1 ponto de [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Permite *Intriga Rápida com Status*.
->   * *2 GS:* Ignora 2 pontos de [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Recebe [[Sistemas/Resolução de Cenas/Intriga#efeitos-de-idioma|Efeitos de Idioma]] no comum.
->   * *3 GS:* Ignora 3 pontos de [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Ignora a Astúcia na [[Sistemas/Resolução de Cenas/Intriga#defesa-de-intriga-di|DI]] do interlocutor.
->   * *4 GS:* Ignora 5 pontos de [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Converte dados Bônus de Idioma em Dados de Teste ($D$).
+>   * <span class="gs-fc">Falha Crítica:</span> $-1B$ até o fim da intriga.
+>   * <span class="gs-1">1 GS:</span> Ignora 1 ponto de [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Permite *Intriga Rápida com Status*.
+>   * <span class="gs-2">2 GS:</span> Ignora 2 pontos de [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Recebe [[Sistemas/Resolução de Cenas/Intriga#efeitos-de-idioma|Efeitos de Idioma]] no comum.
+>   * <span class="gs-3">3 GS:</span> Ignora 3 pontos de [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Ignora a Astúcia na [[Sistemas/Resolução de Cenas/Intriga#defesa-de-intriga-di|DI]] do interlocutor.
+>   * <span class="gs-4">4 GS:</span> Ignora 5 pontos de [[Sistemas/Resolução de Cenas/Intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Converte dados Bônus de Idioma em Dados de Teste ($D$).
 >
 > ### Escudo de Reputação
 > * **Teste:** `Status + Reputação` vs. `Passivo de Coragem`.
 > * **Função:** Alavanca títulos, posição social ou fama.
 > * **Resultados por GS:**
->   * *Falha Crítica:* $-1$ de Influência.
->   * *1 GS:* Permite realizar uma *Intriga Rápida com Status*.
->   * *2 GS:* Recebe [[Sistemas/Resolução de Cenas/Intriga#efeitos-de-idioma|Efeitos de Idioma]] aplicáveis à situação.
->   * *3 GS:* Ignora o Status na [[Sistemas/Resolução de Cenas/Intriga#defesa-de-intriga-di|DI]] do interlocutor.
->   * *4 GS:* Utiliza a graduação de Status inteira como Influência na Manobra.
+>   * <span class="gs-fc">Falha Crítica:</span> $-1$ de Influência.
+>   * <span class="gs-1">1 GS:</span> Permite realizar uma *Intriga Rápida com Status*.
+>   * <span class="gs-2">2 GS:</span> Recebe [[Sistemas/Resolução de Cenas/Intriga#efeitos-de-idioma|Efeitos de Idioma]] aplicáveis à situação.
+>   * <span class="gs-3">3 GS:</span> Ignora o Status na [[Sistemas/Resolução de Cenas/Intriga#defesa-de-intriga-di|DI]] do interlocutor.
+>   * <span class="gs-4">4 GS:</span> Utiliza a graduação de Status inteira como Influência na Manobra.
 >
 > ### Sentir Motivação
 > * **Teste:** `Percepção + Empatia` vs. `Passivo de Atuar`.
 > * **Função:** Leitura de microexpressões e linguagem não verbal.
 > * **Resultados por GS:**
->   * *Falha Crítica:* Interpreta exatamente o que o alvo deseja que você acredite.
->   * *1 GS:* $+1B$ em todos os testes; revela [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]] perdida e Frustrações acumuladas do alvo.
->   * *2 GS:* $+1$ de Influência; identifica as motivações imediatas aparentes do alvo.
->   * *3 GS:* $+1D$ em todos os testes (substitui o $+1B$); identifica se o alvo está usando Manipulação ou Persuasão.
->   * *4 GS:* Revela a [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]] máxima e Frustrações prévias do alvo; identifica motivações subconscientes e concede $+1$ de Influência para desconstruir intrigas pré-existentes.
+>   * <span class="gs-fc">Falha Crítica:</span> Interpreta exatamente o que o alvo deseja que você acredite.
+>   * <span class="gs-1">1 GS:</span> $+1B$ em todos os testes; revela [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]] perdida e Frustrações acumuladas do alvo.
+>   * <span class="gs-2">2 GS:</span> $+1$ de Influência; identifica as motivações imediatas aparentes do alvo.
+>   * <span class="gs-3">3 GS:</span> $+1D$ em todos os testes (substitui o $+1B$); identifica se o alvo está usando Manipulação ou Persuasão.
+>   * <span class="gs-4">4 GS:</span> Revela a [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]] máxima e Frustrações prévias do alvo; identifica motivações subconscientes e concede $+1$ de Influência para desconstruir intrigas pré-existentes.
 >
 > ### Imposição
 > * **Teste:** `Persuasão + Provocar` vs. `Passivo de Dedicação`.
 > * **Função:** Ditador de ritmo; dita as manobras e o tom do oponente no turno.
 > * **Resultados por GS:**
->   * *Falha Crítica:* Perde o primeiro turno da intriga.
->   * *1 GS:* Escolhe 1 Manobra do oponente na intriga.
->   * *2 GS:* Escolhe 2 Manobras do oponente na intriga.
->   * *3 GS:* Escolhe 2 opções entre Manobras ou Iniciativa do oponente.
->   * *4 GS:* Escolhe 3 opções entre Manobras ou Iniciativa do oponente.
+>   * <span class="gs-fc">Falha Crítica:</span> Perde o primeiro turno da intriga.
+>   * <span class="gs-1">1 GS:</span> Escolhe 1 Manobra do oponente na intriga.
+>   * <span class="gs-2">2 GS:</span> Escolhe 2 Manobras do oponente na intriga.
+>   * <span class="gs-3">3 GS:</span> Escolhe 2 opções entre Manobras ou Iniciativa do oponente.
+>   * <span class="gs-4">4 GS:</span> Escolhe 3 opções entre Manobras ou Iniciativa do oponente.
 >
 > ### Teimar
 > * **Teste:** `Vontade + Dedicação` vs. Dificuldade por Diferença de Tratamento (Automático 0 a Formidável 12).
 > * **Função:** Postura defensiva e irredutível; recusa ser influenciado.
 > * **Resultados por GS:**
->   * *Falha Crítica:* VP se torna 0 e [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]] se reduz a 1 imediato.
->   * *Falha:* Substitui a [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]] atual pelo resultado numérico do teste.
->   * *1 GS:* $+1\text{ DI}$ por Grau de Sucesso obtido.
->   * *2 GS:* Aceita 1 ponto de [[Sistemas/Resolução de Cenas/Intriga#frustração|Frustração]] desvinculado dos seus Traços de Personalidade.
->   * *3 GS:* Sempre que o interlocutor sofrer Falha Crítica ao tentar influenciá-lo, recupere toda a [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]].
->   * *4 GS:* Aceita [[Sistemas/Resolução de Cenas/Intriga#frustração|Frustração]] adicional sem relação com Traços de Personalidade.
+>   * <span class="gs-fc">Falha Crítica:</span> VP se torna 0 e [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]] se reduz a 1 imediato.
+>   * <span class="gs-f">Falha:</span> Substitui a [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]] atual pelo resultado numérico do teste.
+>   * <span class="gs-1">1 GS:</span> $+1\text{ DI}$ por Grau de Sucesso obtido.
+>   * <span class="gs-2">2 GS:</span> Aceita 1 ponto de [[Sistemas/Resolução de Cenas/Intriga#frustração|Frustração]] desvinculado dos seus Traços de Personalidade.
+>   * <span class="gs-3">3 GS:</span> Sempre que o interlocutor sofrer Falha Crítica ao tentar influenciá-lo, recupere toda a [[Sistemas/Resolução de Cenas/Intriga#compostura|Compostura]].
+>   * <span class="gs-4">4 GS:</span> Aceita [[Sistemas/Resolução de Cenas/Intriga#frustração|Frustração]] adicional sem relação com Traços de Personalidade.
 >
 > ### Ponderar
 > * **Teste:** `Astúcia + Lógica` vs. Dificuldade por Perturbação Ambiental (Desafiador 9 a Heroico 21).
 > * **Função:** Observação analítica prévia; age sempre por último na rodada.
 > * **Resultados por GS:**
->   * *Falha Crítica:* Perde o primeiro e o último turno da intriga.
->   * *Falha:* Perde apenas o primeiro turno da intriga.
->   * *1 GS:* Perde o primeiro turno; ganha $+2B$ em todos os testes de Manobras por GS.
->   * *2 GS:* Obtém sacadas lógicas sobre o Diálogo atual.
->   * *3 GS:* Não perde o turno de ação; os dados Bônus ganhos podem exceder o teto padrão.
->   * *4 GS:* Obtém sacadas lógicas abrangentes para além da cena; $+1D$ em todos os testes de Manobras.
+>   * <span class="gs-fc">Falha Crítica:</span> Perde o primeiro e o último turno da intriga.
+>   * <span class="gs-f">Falha:</span> Perde apenas o primeiro turno da intriga.
+>   * <span class="gs-1">1 GS:</span> Perde o primeiro turno; ganha $+2B$ em todos os testes de Manobras por GS.
+>   * <span class="gs-2">2 GS:</span> Obtém sacadas lógicas sobre o Diálogo atual.
+>   * <span class="gs-3">3 GS:</span> Não perde o turno de ação; os dados Bônus ganhos podem exceder o teto padrão.
+>   * <span class="gs-4">4 GS:</span> Obtém sacadas lógicas abrangentes para além da cena; $+1D$ em todos os testes de Manobras.
 >
 > ### Tagarelar
 > * **Teste:** `Manipulação + Charme` vs. `Passivo de Dedicação`.
 > * **Função:** Prolixidade e distração para estender a duração da intriga.
 > * **Resultados por GS:**
->   * *Falha Crítica:* Perde o primeiro turno da intriga.
->   * *1 GS:* $+1$ turno de duração na intriga; $+1$ de Influência para Charme.
->   * *2 GS:* $+2$ turnos na intriga; $+1B$ nos testes de Charme.
->   * *3 GS:* $+3$ turnos na intriga; converte todos os dados Bônus de Charme em Dados de Teste ($D$).
->   * *4 GS:* Ignora a Percepção na [[Sistemas/Resolução de Cenas/Intriga#defesa-de-intriga-di|DI]] do interlocutor.
+>   * <span class="gs-fc">Falha Crítica:</span> Perde o primeiro turno da intriga.
+>   * <span class="gs-1">1 GS:</span> $+1$ turno de duração na intriga; $+1$ de Influência para Charme.
+>   * <span class="gs-2">2 GS:</span> $+2$ turnos na intriga; $+1B$ nos testes de Charme.
+>   * <span class="gs-3">3 GS:</span> $+3$ turnos na intriga; converte todos os dados Bônus de Charme em Dados de Teste ($D$).
+>   * <span class="gs-4">4 GS:</span> Ignora a Percepção na [[Sistemas/Resolução de Cenas/Intriga#defesa-de-intriga-di|DI]] do interlocutor.
 >
 > ### Sair da Intriga / Iniciar Combate
 > * **Teste:** `Agilidade + Rapidez` vs. Dificuldade Situacional da Ação Física (Base: Automático 0).
 > * **Função:** Ruptura cênica; encerra a intriga abruptamente ou inicia um combate surpresa.
 > * **Resultados por GS:**
->   * *Falha Crítica:* Sem efeito.
->   * *Falha:* $-1$ Turno na duração da intriga.
->   * *1 GS:* $-1$ Turno na intriga.
->   * *2 GS:* $-2$ Turnos na intriga.
->   * *3 GS:* $-2$ Turnos na intriga.
->   * *4 GS:* $-3$ Turnos na intriga (encerra a intriga imediatamente se os turnos chegarem a 0).
+>   * <span class="gs-fc">Falha Crítica:</span> Sem efeito.
+>   * <span class="gs-f">Falha:</span> $-1$ Turno na duração da intriga.
+>   * <span class="gs-1">1 GS:</span> $-1$ Turno na intriga.
+>   * <span class="gs-2">2 GS:</span> $-2$ Turnos na intriga.
+>   * <span class="gs-3">3 GS:</span> $-2$ Turnos na intriga.
+>   * <span class="gs-4">4 GS:</span> $-3$ Turnos na intriga (encerra a intriga imediatamente se os turnos chegarem a 0).
 >
 > ---
 >
