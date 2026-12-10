@@ -22,9 +22,20 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 Sofia tenta desesperadamente purgar o pânico de Michael com um portal de filtragem extrema, provocando mutilações severas que exigem cirurgia de urgência do Doutor Greeze, enquanto Nala e o médico mergulham no plano dos sonhos para desbloquear a mente paralisada de Bastien.
 
+
+</details>
+
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -39,10 +50,19 @@ Nas Terras Baldias, Sofia encontra Michael em surto de pânico paralisante provo
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
 Greeze assume o centro cirúrgico do quinto andar e lidera a equipe médica em procedimentos intensivos para estancar as hemorragias e estabilizar a pele de Michael. Sofia, coberta de sangue e tomada pela culpa, é recolhida por Maya (Mímica) para seus aposentos, recebendo suporte emocional e advertências sobre o perigo de agir isoladamente.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/88PR_u3ndr4" title="Vídeo da sessão S02E17" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Caio: nem do jogo fez mais sentido agora é sobre isso nem tenta nem tenta né às vezes é melhor não
 Roque: Faz uma rosa aí, Renzen. Você fica falando caminho do coração, provavelmente a sessão vai chamar caminho do coração por causa disso.
@@ -1346,3 +1366,6 @@ Renzen: Qual é a nova versão? Update. Então, ela vai deixar eu ir lá visitar
 Caio: Tô vendo normal, que maravilha. Vai ter que pegar lá da ficha, lá da planilha, eu acho.
 Renzen: Espera aí, eu vou ali. Não sai da sala senão o bot sai. Espera aí. O Rock morreu. Não responde. Estou te ouvindo agora. Ah, está de sacanagem que minha ficha bugou. Meus atributos caíram tudo. Eu não sei quais são meus atributos. Zero. Vamos sair daqui? Provavelmente acabou a sessão.
 Caio: Grande mesmo.
+
+
+</details>
