@@ -61,7 +61,7 @@ O narrador pode exigir um grau específico para que uma ação seja bem-sucedida
 - **Teste Básico:** o teste padrão para quase qualquer ação. Se o jogo ou a situação não indica outro tipo, use um teste básico.
 - **Teste Básico Estendido:** ações elaboradas que exigem dois ou mais testes bem-sucedidos para serem completadas. Cada teste cobre uma quantidade de tempo específica.
 - **Teste de Competição:** dois personagens tentam alcançar o mesmo objetivo contra a mesma Dificuldade. Quem ultrapassar a Dificuldade pela maior margem vence.
-- **Teste de Conflito:** o atributo de um personagem diretamente contra o do oponente, usado sempre que se tenta "fazer" algo a outra pessoa (um ataque, esgueirar-se, seduzir). A Dificuldade é a **Defesa** do oponente, em geral 4 x a graduação dele no atributo usado para resistir. Em combate, a defesa é uma soma de graduações — veja [[Sistemas/Sistema de Combate|Sistema de Combate]]. Em intriga, a defesa é a [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] — veja [[Sistemas/Sistema de Intriga|Sistema de Intriga]].
+- **Teste de Conflito:** o atributo de um personagem diretamente contra o do oponente, usado sempre que se tenta "fazer" algo a outra pessoa (um ataque, esgueirar-se, seduzir). A Dificuldade é a **Defesa** do oponente, em geral 4 x a graduação dele no atributo usado para resistir. Em combate, a defesa é uma soma de graduações — veja [[Sistemas/Sistema de Combate|Sistema de Combate]]. Em intriga, a defesa é a [[Sistemas/Sistema de Intriga#defesa-de-intriga-di|DI]] — veja [[Sistemas/Sistema de Intriga|Sistema de Intriga]].
 
 ## Testes Passivos
 
@@ -69,6 +69,6 @@ Quando um personagem não está rolando ativamente, seu resultado passivo é **4
 
 **Exemplo:** Percepção 4 dá resultado passivo 16. Com Notar 2B, o passivo é 18. Um espião tentando passar despercebido rola Furtividade contra esse 18.
 
-As defesas passivas do sistema usam fórmulas próprias: a [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] na intriga e a DC no combate.
+As defesas passivas do sistema usam fórmulas próprias: a [[Sistemas/Sistema de Intriga#defesa-de-intriga-di|DI]] na intriga e a DC no combate.
 
 ---
