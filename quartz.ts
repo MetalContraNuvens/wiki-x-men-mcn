@@ -1,5 +1,6 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { CopySession, ExpandAnchor } from "./quartz/components"
+import DarkDefault from "./quartz/components/DarkDefault"
 import { QuartzComponent } from "./quartz/components/types"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes"
 
@@ -18,16 +19,33 @@ const withSharedBeforeBody = (components: QuartzComponent[] | undefined): Quartz
   ExpandAnchor(),
 ]
 
+// DarkDefault vai no `right`, NÃO no `beforeBody`: os scripts `beforeDOMLoaded`
+// são concatenados na ordem de coleta (`collectComponents`: head, header,
+// beforeBody, pageBody, afterBody, left, right, footer) e o script do plugin
+// de darkmode vive no `left` (grupo toolbar). No `right`, o IIFE do
+// DarkDefault roda DEPOIS do IIFE do plugin e o padrão escuro vence.
+// (No `beforeBody` ele rodava antes e o plugin sobrescrevia — verificado no
+// build local: prescript tinha o override em 1º e o plugin em 2º.)
+const withDarkDefaultRight = (components: QuartzComponent[] | undefined): QuartzComponent[] => [
+  ...(components ?? []),
+  DarkDefault(),
+]
+
 export const layout = {
   ...baseLayout,
   defaults: {
     ...baseLayout.defaults,
     beforeBody: withSharedBeforeBody(baseLayout.defaults.beforeBody),
+    right: withDarkDefaultRight(baseLayout.defaults.right),
   },
   byPageType: Object.fromEntries(
     Object.entries(baseLayout.byPageType).map(([pageType, pageLayout]) => [
       pageType,
-      { ...pageLayout, beforeBody: withSharedBeforeBody(pageLayout.beforeBody) },
+      {
+        ...pageLayout,
+        beforeBody: withSharedBeforeBody(pageLayout.beforeBody),
+        right: withDarkDefaultRight(pageLayout.right),
+      },
     ]),
   ),
 }
