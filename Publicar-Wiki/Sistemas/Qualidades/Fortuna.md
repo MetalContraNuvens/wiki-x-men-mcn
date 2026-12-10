@@ -71,11 +71,11 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### CASCA GROSSA
 >
-> _Exige_ **SINISTRO***, Atletismo 5 e Resistência 2B*
+> _Exige_ **[[#sinistro|SINISTRO]]***, Atletismo 5 e Resistência 2B*
 >
 > Você é um veterano das ruas ou de guerras corporativas. Quando olham para você, veem alguém que sobreviveu ao inferno e voltou.
 >
-> _Sistema:_ Você não perde a qualidade SINISTRO por [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|ferimentos leves]]. Além disso, receba +1R1 em Intimidação para cada graduação na perícia.
+> _Sistema:_ Você não perde a qualidade [[#sinistro|SINISTRO]] por [[Sistemas/Sistema de Combate#2-barra-de-ferimentos-1x-vigor|ferimentos leves]]. Além disso, receba +1R1 em Intimidação para cada graduação na perícia.
 >
 > _Perda:_ Ao ficar incapacitado permanentemente.
 >
@@ -126,7 +126,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### AMIGO FIEL
 >
-> _Exige_ **PARCEIRO PET** _e Encantar 2B_
+> _Exige_ **[[#parceiro|PARCEIRO]] PET** _e Encantar 2B_
 >
 > Sua ligação com seu animal é quase telepática (ou fruto de mutação).
 >
@@ -136,7 +136,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### SEGURANÇAS
 >
-> _Exige_ 2x **PARCEIRO GUARDA-COSTAS** e PV 8+
+> _Exige_ 2x **[[#parceiro|PARCEIRO]] GUARDA-COSTAS** e PV 8+
 >
 > Você tem uma equipe tática, gangue ou seguranças corporativos à disposição. Eles são leais, mas são funcionários/membros com turnos de trabalho e vidas próprias.
 >
@@ -169,7 +169,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### ARTISTA
 >
-> _Exige_ **OFÍCIO** _artístico e Reputação 2B_
+> _Exige_ **[[#ofício|OFÍCIO]]** _artístico e Reputação 2B_
 >
 > Você é músico, pintor ou ator. Sua arte abre portas que o dinheiro não abre.
 >
@@ -179,7 +179,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### ATLETA
 >
-> _Exige_ **OFÍCIO** _em Briga/Correr/Equilíbrio/Força/Nadar/Escalar… 2B_
+> _Exige_ **[[#ofício|OFÍCIO]]** _em Briga/Correr/Equilíbrio/Força/Nadar/Escalar… 2B_
 >
 > Você é lutador de MMA, piloto de racha ou estrela de esportes.
 >
@@ -189,27 +189,27 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### CAÇADOR DE RECOMPENSAS
 >
-> _Exige CONTATOS -_ SUBMUNDO (Canal) e **OFÍCIO** _com a especialidade de Luta ou Pontaria_
+> _Exige [[#contatos|CONTATOS]] -_ SUBMUNDO ([[#canal|Canal]]) e **[[#ofício|OFÍCIO]]** _com a especialidade de Luta ou Pontaria_
 >
 > Você tem acesso ao banco de dados da polícia e sabe quem é procurado, por quanto e por quem.
 >
 > _Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em especializações de Luta e/ou Pontaria (Máximo PV 7 - Elite Local).
 >
-> _Perda:_ Se perder seu Canal (Contato).
+> _Perda:_ Se perder seu [[#canal|Canal]] (Contato).
 >
 > ### CANAL
 >
-> _Exige (2x) **CONTATOS -**_ **SUBMUNDO**
+> _Exige (2x) **[[#contatos|CONTATOS]] -**_ **SUBMUNDO**
 >
 > Você sabe tudo o que acontece na cidade.
 >
-> _Sistema:_ Esta qualidade conta como uma compra extra de **CONTATOS**. Pode usar **Conhecimento com Manha** no lugar de **Status com Reputação** em intrigas. Receba **+1 Nível de PV** (Máximo PV 8 - Executivo).
+> _Sistema:_ Esta qualidade conta como uma compra extra de **[[#contatos|CONTATOS]]**. Pode usar **Conhecimento com Manha** no lugar de **Status com Reputação** em intrigas. Receba **+1 Nível de PV** (Máximo PV 8 - Executivo).
 >
 > _Perda:_ Se a sua rede de informantes for desmantelada ou se a sua reputação for arruinada.
 >
 > ### INVESTIDOR
 >
-> _Exige_ **CORP**, _Administração 2B_
+> _Exige_ **[[#corp|CORP]]**, _Administração 2B_
 >
 > Você vive de renda, ações da bolsa ou lavagem de dinheiro eficiente.
 >
@@ -219,7 +219,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### JURISTA
 >
-> _Exige_ **OFÍCIO** _em [[Sistemas/Sistema de Intriga#63-convencer|Convencer]] e Astúcia 5_
+> _Exige_ **[[#ofício|OFÍCIO]]** _em [[Sistemas/Sistema de Intriga#63-convencer|Convencer]] e Astúcia 5_
 >
 > Você é um mestre dos labirintos burocráticos e contratos predatórios de Coronado City.
 >
@@ -229,7 +229,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### MÉDICO
 >
-> _Exige_ **CURANDEIRO** _e_ **OFÍCIO** _com alguma especialidade de **CURA**_
+> _Exige_ **CURANDEIRO** _e_ **[[#ofício|OFÍCIO]]** _com alguma especialidade de **CURA**_
 >
 > Você é filiado a alguma corporação da Medical Row, como a TTI, Biotechnica para exercer legalmente a medicina.
 >
@@ -239,7 +239,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### MODELO
 >
-> _Exige_ **ATRAENTE** e **OFÍCIO** _em Criação, [[Sistemas/Sistema de Intriga#62-charme|Charme]] ou Seduzir_
+> _Exige_ **[[#atraente|ATRAENTE]]** e **[[#ofício|OFÍCIO]]** _em Criação, [[Sistemas/Sistema de Intriga#62-charme|Charme]] ou Seduzir_
 >
 > Você trabalha como modelo em Coronado City, com contratos de moda, publicidade e mídia.
 >
@@ -264,69 +264,69 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > - **TERRAS BALDIAS:** Fama consolidada entre clãs nômades e famílias itinerantes que operam nas rodovias.
 > - **PROFISSIONAIS:** Prestígio ou infâmia em uma categoria específica.
 > - **ARTISTAS:** Culto à personalidade na cena musical, cênica ou plástica .
-> - **RELIGIOSOS:** Influência entre fiéis de seitas, capelas da purificação ou movimentos de fé.
+> - **RELIGIOSOS:** [[Sistemas/Sistema de Intriga#6-manobras-de-intriga|Influência]] entre fiéis de seitas, capelas da purificação ou movimentos de fé.
 > - **LOCAL:** Sua fama percorre becos, ruas e bairros específicos.
 >
 > Perda: Se você for esquecido.
 >
 > ### INFLUENCIADOR
 >
-> _Exige_ **FAMOSO** e **OFÍCIO***.*
+> _Exige_ **[[#famoso|FAMOSO]]** e **[[#ofício|OFÍCIO]]***.*
 >
 > Você possui um público interessado no que você tem a dizer e que segue suas recomendações.
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO**. Você recebe +1R1 em **Reputação** para cada graduação em **Reputação**. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 7 - Elite Local).
+> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**. Você recebe +1R1 em **Reputação** para cada graduação em **Reputação**. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 7 - Elite Local).
 >
 > _Perda:_ Ser cancelado.
 >
 > ### PRODÍGIO
 >
-> _Exige_ **FAMOSO** _e Reputação 2B_
+> _Exige_ **[[#famoso|FAMOSO]]** _e Reputação 2B_
 >
 > Existe uma expectativa enorme sobre você (ex: "A Próxima Evolução" ou "O Herdeiro da Empresa").
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO.** Em situações de pressão pública, substitua **Astúcia com Memória** por **Status com Reputação** para ganhar bônus.
+> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]].** Em situações de pressão pública, substitua **Astúcia com Memória** por **Status com Reputação** para ganhar bônus.
 >
 > _Perda:_ Fracassar publicamente.
 >
 > ### AUTORIDADE
 >
-> _Exige_ **PRODÍGIO**
+> _Exige_ **[[#prodígio|PRODÍGIO]]**
 >
 > Você tem um distintivo, uma patente ou uma aura de comando inegável.
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO.** Nova iniciativa **Impor Respeito**. Quando impor sua autoridade com interlocutores com **Status** menor que o seu, utilizando Tratamento Solene ou Formal, faça um teste de **Status com Reputação** contra a Dedicação Passiva do interlocutor. Você recebe os mesmos benefícios de [[Sistemas/Sistema de Intriga#53-etiqueta|**Etiqueta**]] e [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] como resultado do teste.
+> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]].** Nova iniciativa **Impor Respeito**. Quando impor sua autoridade com interlocutores com **Status** menor que o seu, utilizando Tratamento Solene ou Formal, faça um teste de **Status com Reputação** contra a Dedicação Passiva do interlocutor. Você recebe os mesmos benefícios de [[Sistemas/Sistema de Intriga#53-etiqueta|**Etiqueta**]] e [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] como resultado do teste.
 >
 > Perda: Ser desautorizado.
 >
 > ### CELEBRIDADE
 >
-> _Exige_ **PRODÍGIO** e um dos (**CORP**, **MARGINAL**, **NÔMADE**)
+> _Exige_ **[[#prodígio|PRODÍGIO]]** e um dos (**[[#corp|CORP]]**, **[[#marginal|MARGINAL]]**, **[[#nômade|NÔMADE]]**)
 >
 > Sua presença aumenta o valor da sua Corporação/Facção/Família.
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO.** Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Reputação**. Além disso, você pode ter iniciativas de [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] em diálogos mesmo sem citar sua posição social, feitos ou títulos. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo).
+> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]].** Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Reputação**. Além disso, você pode ter iniciativas de [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] em diálogos mesmo sem citar sua posição social, feitos ou títulos. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo).
 >
 > _Perda_: Você perde esta qualidade quando sua reputação reduz a estima do seu grupo.
 >
 >
 > ### DIVA
 >
-> _Exige_ **ATRAENTE** e **INFLUENCIADOR**
+> _Exige_ **[[#atraente|ATRAENTE]]** e **[[#influenciador|INFLUENCIADOR]]**
 >
 > Você não é apenas bonito; você acumulou admiradores que se inspiram em você. As pessoas não apenas gostam de você; elas ficam obcecadas.
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO**. Você recebe uma nova iniciativa de intriga "**Divar**". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] e [[Sistemas/Sistema de Intriga#56-imposição|**Imposição**]]. Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|Escudo de Reputação]] e [[Sistemas/Sistema de Intriga#57-teimar|Teimar]]. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo)
+> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**. Você recebe uma nova iniciativa de intriga "**Divar**". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] e [[Sistemas/Sistema de Intriga#56-imposição|**Imposição**]]. Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|Escudo de Reputação]] e [[Sistemas/Sistema de Intriga#57-teimar|Teimar]]. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo)
 >
 > _Perda:_ Ser cancelado.
 >
 > ### ÍDOLO POP
 >
-> _Exige_ **DIVA** e **ARTISTA**
+> _Exige_ **[[#diva|DIVA]]** e **[[#artista|ARTISTA]]**
 >
 > Você é uma estrela do show business.
 >
-> _Sistema:_ Esta qualidade conta como uma compra extra de **FAMOSO**. Além disso, reduz para 2 a diferença entre seu **Status** e o de um interlocutor para uma [[Sistemas/Sistema de Intriga#511-mecânica-de-intriga-rápida|**Intriga Rápida**]] com um interlocutor que conhece a sua fama. Receba +1 PV para cada duas graduações em **Reputação** (Máximo PV 10 - Novo Rico).
+> _Sistema:_ Esta qualidade conta como uma compra extra de **[[#famoso|FAMOSO]]**. Além disso, reduz para 2 a diferença entre seu **Status** e o de um interlocutor para uma [[Sistemas/Sistema de Intriga#511-mecânica-de-intriga-rápida|**Intriga Rápida**]] com um interlocutor que conhece a sua fama. Receba +1 PV para cada duas graduações em **Reputação** (Máximo PV 10 - Novo Rico).
 >
 > _Perda:_ Ter menos de três nichos de fama.
 >
@@ -359,7 +359,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### SEGURANÇA PESSOAL
 >
-> _Exige_ **JURAMENTADO** e **PATRONO**
+> _Exige_ **[[#juramentado|JURAMENTADO]]** e **[[#patrono|PATRONO]]**
 >
 > Você protege um VIP.
 >
@@ -369,7 +369,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### SUCESSOR
 >
-> _Exige_ **PATRONO**
+> _Exige_ **[[#patrono|PATRONO]]**
 >
 > Seu patrono quer que você o substitua quando for a hora.
 >
@@ -379,7 +379,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### EXECUTIVO CHEFE / LÍDER DE GANGUE / LÍDER DE FAMÍLIA
 >
-> _Exige_ **AUTORIDADE** e **CORP / MARGINAL / NÔMADE**
+> _Exige_ **[[#autoridade|AUTORIDADE]]** e **[[#corp|CORP]] / [[#marginal|MARGINAL]] / [[#nômade|NÔMADE]]**
 >
 > Você manda no pedaço. Todos os membros do seu grupo escolheram/aceitaram te seguir.
 >
@@ -393,7 +393,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você é o topo da cadeia alimentar (Saburo, Presidente dos EUA).
 >
-> _Sistema:_ Influência global. Seus desejos viram leis. Receba **+1 Nível de Padrão de Vida** (Máximo PV 15 - Imperador). Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Criação**.
+> _Sistema:_ [[Sistemas/Sistema de Intriga#6-manobras-de-intriga|Influência]] global. Seus desejos viram leis. Receba **+1 Nível de Padrão de Vida** (Máximo PV 15 - Imperador). Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Criação**.
 >
 > _Perda:_ Se submeter a uma entidade superior.
 
