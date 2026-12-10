@@ -57,7 +57,7 @@ A passagem dimensional sofre uma sobrecarga desestabilizadora: em meio a um turb
 <details>
 <summary>Expandir / recolher</summary>
 
-Roque: Vamos lá, dia 7 de outubro, jogando Fernando, Bruno, Renzen, Ed e Kojiro. Começando contigo, Fernando, já que os outros estão ausentes só para registrar. O que tu lembra do teu último jogo? Foi o jogo que tu jogou com o Kyra.
+Roque: Vamos lá, dia 7 de outubro, jogando Fernando, Bruno, Renzen, Edilson e Kojiro. Começando contigo, Fernando, já que os outros estão ausentes só para registrar. O que tu lembra do teu último jogo? Foi o jogo que tu jogou com o Kyra.
 Fernando: Isso. Bom, após a situação lá do meu retorno, eu fui ver o bashing, e eu encontrei o personagem do...
 Roque: O Dr. Grizzly.
 Fernando: do Caio, que eu não lembro o nome, Greeze, acho que é. Dr. Greeze. E ele tinha um emblema ali do andar, da partição do hospital que era relacionada aos mutantes, então eu reconheci aquilo e eu entendi que ele queria saber mais ali sobre como eu tinha feito, tinha trazido ele de volta do coma, então eu expliquei um pouco sobre a minha mutação, como que eu consegui entrar no inconsciente dele, nos sonhos, e despertar. Ele ficou meio, o bashing ficou meio ressabiado ainda, mas eu consegui acalmar e falar que o Greeze tava ali pra ajudar e que a X-Corp iria, pra ele confiar em mim, que a X-Corp iria tentar fazer o máximo pra retornar os movimentos dele e tal. Eu e o Greeze conversamos um pouco sobre a questão do gene dele, que poderia ser ativado ali, né? E aí eu resolvi, eu sugeri mostrar pra ele na prática como ele se imaginava, então ele nos deu uma anestesia ali, um sonífero, e nós dormimos. Fomos por meu
@@ -96,7 +96,7 @@ Fernando: você quer voltar pra lá, pra continuar fazendo nada? Pra que? A gent
 Roque: Ele diz assim, você sabe como é nosso povo,
 Fernando: morrer com um tiro a qualquer momento? Eles não tinham gente de lá. A gente precisa mostrar pra
 Roque: eles não vão confiar nem na gente se nós não estivermos lá com eles, e como é que você acha que a gente pode levar essas coisas para, como é que você acha que a gente pode levar o que o nosso povo precisa para lá, se nem os figurões da X-Corp e da Night Corp conseguiram com o projeto Tucson, aí eles dizam assim, agora a gente tem que pensar na gente,
-Fernando: eles na prática tudo que eles podem perder se eles não quiserem entender a gente ou ajudar a gente, tudo que eles mesmo estão tirando deles, a oportunidade de ser alguém, mas se eles quiserem ficar lá, tudo bem também, ninguém vai obrigar ninguém a ser outro, a acreditar em alguma coisa, só que eu vou mostrar na prática. Eu vou fazer pelo meu povo independente se eles estão comigo ou não. É sobre a gente, Baixin, não é sobre eles. A gente vai voltar pra lá sim, Baixin, a gente
+Fernando: eles na prática tudo que eles podem perder se eles não quiserem entender a gente ou ajudar a gente, tudo que eles mesmo estão tirando deles, a oportunidade de ser alguém, mas se eles quiserem ficar lá, tudo bem também, ninguém vai obrigar ninguém a ser outro, a acreditar em alguma coisa, só que eu vou mostrar na prática. Eu vou fazer pelo meu povo independente se eles estão comigo ou não. É sobre a gente, Bastien, não é sobre eles. A gente vai voltar pra lá sim, Bastien, a gente
 Roque: a gente nem sabe se vai vê-lo de novo, a gente diz, como é que, aí ele fala, eu me lembro do, não me lembro agora,
 Fernando: vai ajudar todo mundo, a gente vai livrar eles de um cara como Arves. Eu tenho certeza que você quer
 Roque: na verdade eu não sei exatamente o que aconteceu e o que foi sonho, mas eu me lembro que foi ele que me deixou assim, mas e você Nella, como você veio para aqui? Foi o, quem?
@@ -104,24 +104,24 @@ Fernando: Eu tive a ajuda de uma amiga que era dos nossos também, mas ela veio 
 Roque: Você falou que ela é uma dos nossos?
 Fernando: fazendo as coisas, tentando enfiar a guela abaixo do outro povo daqui, dando certo, mas o que ela me mostrou dá certo. É que você não conheceu ainda, mas eu vou te apresentar ela, mas o que eu quero
 Roque: Quem ela? Ah cara, ele viu assim, depois que ele acordou, a Simone levou,
-Fernando: ver, que eu quero saber, Baixin. Ah tá, lembro. Mas ele não conhece tipo a pessoa, né? Então considera
-Roque: ele apareceu aí, a mímica apareceu, lembram que você, que ela veio contigo, ela veio falar com o Diogo, ele acordou e foi ela que trouxe o Ed, foi ela que trouxe o Ed. Ah não, tudo bem, você pode manter essa cena, só estou te lembrando, porque eu sei que o Fernando não é ela. Não, tudo bem.
+Fernando: ver, que eu quero saber, Bastien. Ah tá, lembro. Mas ele não conhece tipo a pessoa, né? Então considera
+Roque: ele apareceu aí, a mímica apareceu, lembram que você, que ela veio contigo, ela veio falar com o Diogo, ele acordou e foi ela que trouxe o Edilson, foi ela que trouxe o Edilson. Ah não, tudo bem, você pode manter essa cena, só estou te lembrando, porque eu sei que o Fernando não é ela. Não, tudo bem.
 Fernando: que eu falei no sentido de não conhece de conversa, enfim. Aí eu só termino assim, falo assim, mas dito
 Roque: Aí eles dizam assim, eu não posso fazer nada preso nessa cama, né?
-Fernando: com tudo que eu te falei e prometendo para você que eu vou fazer tudo que tiver o meu alcance para te ajudar a sair dessa cama, eu tenho uma pergunta para te fazer, Baixin. E certamente isso vai definir aonde a gente vai, se a gente vai estar junto, se vai estar separado e o que você quer? Você quer acreditar em mim e dar uma chance para esse caminho ou você quer voltar e fazer a justiça com as tuas mãos? Eu vou te ajudar de qualquer jeito, mas você decide. Não precisa agradecer não, eu vou ajudar
+Fernando: com tudo que eu te falei e prometendo para você que eu vou fazer tudo que tiver o meu alcance para te ajudar a sair dessa cama, eu tenho uma pergunta para te fazer, Bastien. E certamente isso vai definir aonde a gente vai, se a gente vai estar junto, se vai estar separado e o que você quer? Você quer acreditar em mim e dar uma chance para esse caminho ou você quer voltar e fazer a justiça com as tuas mãos? Eu vou te ajudar de qualquer jeito, mas você decide. Não precisa agradecer não, eu vou ajudar
 Roque: Mais o que eu, mais, mais respondendo a sua pergunta, bem, no momento, eu só queria agradecer a você pelo que está fazendo por mim. Não, eu faço questão, foi a ingratidão que me colocou nessa cama
 Fernando: eu vou ajudar crianças, eu vou ajudar o povo que precisa. Então tá combinado. E para começar,
 Roque: e eu preciso disso, é por mim. Te ajudar é uma forma de mostrar para mim mesmo que eu não sou igual o Yves. Ele diz, como é que ele está?
 Fernando: para começar, você podia fazer uma coisa bem mais simples e que você certamente pode fazer aí na sua cama. Eu queria trazer uma pessoa para você conversar e ele também gosta muito de moto, sabe? Então, se você puder ver o que, como ele tá hoje, você se lembra do meu irmão, né? Cada dia mais curado.
 Roque: Ele já fala assim, não estou assim meio que, esperando até algo ruim. Aí ele pensa assim, estou entendendo.
-Fernando: Ele respira agora, ele até brinca correndo, uma coisa que uma semana atrás era impossível imaginar, eu tava mendigando o remédio caro para ele, mas agora você precisa ver ele. E talvez você não precisa disso para realmente acreditar no que eu tô te falando, sabe? Não só fazer um favor, ter uma gratidão, mas quem disse que ele tá em pacífica? Ele tá aqui, ele é minha mãe.
-Roque: É claro, traz ele, traz ele quando puder, mas vai ser bem difícil trazer ele de pacífica para cá, né? No hospital? Então você trouxe toda a tua família para cá?
+Fernando: Ele respira agora, ele até brinca correndo, uma coisa que uma semana atrás era impossível imaginar, eu tava mendigando o remédio caro para ele, mas agora você precisa ver ele. E talvez você não precisa disso para realmente acreditar no que eu tô te falando, sabe? Não só fazer um favor, ter uma gratidão, mas quem disse que ele tá em Pacífica? Ele tá aqui, ele é minha mãe.
+Roque: É claro, traz ele, traz ele quando puder, mas vai ser bem difícil trazer ele de Pacífica para cá, né? No hospital? Então você trouxe toda a tua família para cá?
 Fernando: Eu consegui um lugar simples para eles aqui. Não, não, aqui, aqui no bairro. É um apartamento muito forminecido pela PellexCorp. É simples ainda, mas já é muito mais do que a gente tinha. A minha mãe tá fazendo roupa e, bem, fazendo mais tempo para ela. E o meu irmão, como eu falei, tá com educação melhor, com saúde melhor. Você precisa ver. Não. O Mael é um pouco mais teimoso.
 Roque: Imagino que ele tenha preferido ficar com o seu avô.
 Fernando: Ele tá fazendo, sabe lá o quê, com um povo diferente. Eu acho que ele também não tá com o meu vô.
 Roque: Pode fazer atrás de memória, cara, é rotineiro para tu.
 Fernando: Era alguma coisa, como é o nome? Eu não lembro o nome, mas eu lembro que da camiseta eu fiz o teste aqui. Ele tá com o tritão lá. Então, eu falo, ele tá lá com aquele sindicato da Orla e tá morando
-Roque: Eu não moderei o negócio, mas você tirou três graus de sucesso. Cara, ele está com o sindicato da Orla, não é em pacífica mesmo, é no porto ali. É no porto ali. E ele no cinturão industrial, no porto. E é um, tu sabe que ele está no sindicato, não é de pacífica. Tinha mais uma coisa que ele tinha que falar para você, peraí. Está no sindicato. E que ele está trabalhando lá com eles. Ele está morando trabalhando com eles. Deixa eu ver o que esse cara sabe.
+Roque: Eu não moderei o negócio, mas você tirou três graus de sucesso. Cara, ele está com o sindicato da Orla, não é em Pacífica mesmo, é no porto ali. É no porto ali. E ele no cinturão industrial, no porto. E é um, tu sabe que ele está no sindicato, não é de Pacífica. Tinha mais uma coisa que ele tinha que falar para você, peraí. Está no sindicato. E que ele está trabalhando lá com eles. Ele está morando trabalhando com eles. Deixa eu ver o que esse cara sabe.
 Fernando: por lá. Mas, enfim, o Mael tá bem. Ele veio visitar já a gente aqui, tá tudo certo. O que eu...
 Roque: Vamos ver o que esse cara sabe, né? Caralho. É, não, o cara não vai. Aí ele fala assim, é... Ah, porra, eles vão falar, eu não faço ideia do que você está falando.
 Fernando: Olha, eu talvez precise dar uma saída logo para dar uma satisfação até para a minha chefe, digamos assim. E se você quiser alguma coisa para passar o tempo, eu olho ao redor assim. Eu olho o meu
@@ -195,7 +195,7 @@ Bruno: Mandraquinho. Um mandraquinho.
 Roque: Cara,
 Bruno: Eu tinha que apresentar mais o baterista da minha banda, Fernando.
 Roque: eu não estou interpretando aqui, eu nem saberia interpretar uma patricinha assim. Mas ela é claramente
-Bruno: A piada vem pronta. A gente fez ela também quando o Rock apresentou esse NPC.
+Bruno: A piada vem pronta. A gente fez ela também quando o Roque apresentou esse NPC.
 Roque: o tipo de mim. Ela é claramente o tipo de patricinha que nunca viu um garoto assim, como o Bach. Aí ela diz, ah, vou gostar de ser sua amiga.
 Fernando: Ah, eu conheço uns caras, ó, bem mais legais que esses daqui. Hum, tá aberto? Hum hum. Ah, que lindo. Ah, você não sabe. Às vezes, mas, bem pronta.
 Roque: E ela te mostra ali, cara, a sala de computação que realmente tem muitos computadores. E também tem outro garoto da sua sala. Olha lá. Que é esse aqui. Ele é único, imagina se ela está vazia e ele está ali estudando sozinho. Que é esse cara aqui. Pode fazer o teste aí também para saber ele. Um grau. É, o que está na imagem ali, cara? O lagartixa, que é o apelido que o pessoal usou a ele, é aquele nerd que sofre bullying ali na escola. Ele basicamente é o poder dele, é essa língua dele que nem faz muita coisa assim.
@@ -208,7 +208,7 @@ Roque: É, não.
 Kojiro: a melão inteira o cara consegue
 Bruno: Uhum.
 Kojiro: here I am
-Roque: Mas ele está na escola e ainda precisa aprender muita coisa. Ele está ali sozinho, no canto dele, mexendo no computador. O barulho tecado eco ali naquela sala vazia e você chega ali na porta. Mas eu não vou continuar sendo contigo, eu vou passar para os outros trechos. Beleza. Então, Kojiro, Bruno e Ed.
+Roque: Mas ele está na escola e ainda precisa aprender muita coisa. Ele está ali sozinho, no canto dele, mexendo no computador. O barulho tecado eco ali naquela sala vazia e você chega ali na porta. Mas eu não vou continuar sendo contigo, eu vou passar para os outros trechos. Beleza. Então, Kojiro, Bruno e Edilson.
 Bruno: Eu tô por algum motivo saindo do meu RPG, mas já tô voltando.
 Kojiro: reduce
 Roque: Estalem a ficha na versão.
@@ -227,20 +227,20 @@ Bruno: Cara, a gente foi entregar o traje do...
 Roque: Mas eu quero recapitular com vocês o que vocês lembram da última sessão onde parou, o que vocês estão fazendo, por que vocês estão aí.
 Bruno: A gente teve muito roleplay lá na X-Corp, mas a gente viu a Sofia treinando. Teve o lance de eu pegar o poder do Guri de transformar em gato, de se transformar, ficar pelado. E teve aquelas zoeiras todas lá no pátio. Depois a gente encontrou a Marianne com Silas. Teve mais zoeiras sobre isso. Então foi uma sessão bem leve até o ponto em que a gente foi encontrar o Arto. Ele ganhou um traje.
 Roque: O que vocês estão fazendo?
-Bruno: Ele ficou frustrado porque ele achou que talvez a gente fosse conseguir suprimir o poder dele. Não. O traje dá controle, não supressão, né? Ajudava ele com o controle, não com a supressão. Ele começou a ficar frustrado com isso e começou a inflamar ali. E nesse momento a gente... Eu lembro de decidir coletivamente com os meninos que a gente ia só voltar pro portal. E eu expliquei o porquê. E eu lembro que o Ed concordou comigo.
+Bruno: Ele ficou frustrado porque ele achou que talvez a gente fosse conseguir suprimir o poder dele. Não. O traje dá controle, não supressão, né? Ajudava ele com o controle, não com a supressão. Ele começou a ficar frustrado com isso e começou a inflamar ali. E nesse momento a gente... Eu lembro de decidir coletivamente com os meninos que a gente ia só voltar pro portal. E eu expliquei o porquê. E eu lembro que o Edilson concordou comigo.
 Kojiro: a gente... a gente tinha uma nova ideia pra usar tá bom, então
 Bruno: Cara, ele precisa queimar o sentimento que tá queimando. Eu entendo o poder dele e eu dei esse toque pra vocês. A gente não quer que ele pare de queimar. A gente quer que ele queime. A gente só quer sair da frente.
 Kojiro: é e não?
 Bruno: Entendeu? E a gente tem como sair da frente através do portal da Sofia que tá ali atrás da gente, né?
 Kojiro: depende da iniciativa
 Bruno: Isso. Isso. A gente deu a iniciativa. O que vocês acham que vai resolver?
-Kojiro: eu tinha conversado com o Ed e não acho que isso vai resolver não, mas tudo bem
+Kojiro: eu tinha conversado com o Edilson e não acho que isso vai resolver não, mas tudo bem
 Bruno: Eu não vou tirar poder de ninguém, Rafael. Cura.
 Kojiro: não, não, não, calma
 Bruno: Cura mutante é igual a cura gay pra mim.
 Kojiro: calma, essa era a ideia cura gay eu já apresento, prazer, Rafael e tem o Léozinho, a gente pode chamar o Léozinho também a ideia é que a armadura vai funcionar, ok eu acho que vai funcionar porque vocês fizeram direitinho, mas eu acho que o problema é só o lógico dele e aí era tentar acalmar ele pra ele voltar assim pra ele ver que tá funcionando tá ligado? Enquanto eu
 Bruno: A gente tentou fazer isso. Ele tem que ter um combustível.
-Kojiro: cuidava do moleque, mas o Ed voltou aí, vamos ver
+Kojiro: cuidava do moleque, mas o Edilson voltou aí, vamos ver
 Edilson: Eu tô aqui.
 Kojiro: quer fazer a gente vai tranquilo
 Roque: O que vocês estão fazendo?
@@ -277,7 +277,7 @@ Roque: Confundi. É guardar a tua.
 Kojiro: eu me sinto menos mal até rolando já
 Roque: E os outros dois? Defender-se? Fugir? O que vocês estão...
 Kojiro: aí na
-Bruno: O que o Ed... O noitico que eu disse, cara, porque eu declarei isso já.
+Bruno: O que o Edilson... O noitico que eu disse, cara, porque eu declarei isso já.
 Roque: Intensão tática. Ao constatar que o Calou continuava em expansão e começava a comprometer a estabilidade do portal, declarou que a ação pré-inicial seria um recuo tático. Entendendo... É, seria fugir. Pode fazer fugir, então,
 Bruno: Eu falei pra eles. Inclusive, eu interpretei a fuga. E qual é a rolagem?
 Roque: com a tua iniciativa. É, com o atletismo.
@@ -400,7 +400,7 @@ Kojiro: eu tenho outro portal pra poder ir pra excorp
 Roque: leva pro ExCorp.
 Kojiro: sem
 Roque: Então, imagina que o teu estúdio,
-Bruno: Não, é o Ed.
+Bruno: Não, é o Edilson.
 Roque: que ele tem ali a cama, a cozinha, a cama, a cozinha, o banheiro e a parte do que você trabalhava. Na parte que tu trabalhava, que agora não tem mais as suas obras de arte, por sorte, tem três portas. Uma grande porta que leva pro ExCorp, uma pequena porta que leva pro esgoto e a porta normal de maneira que leva pro corredor.
 Kojiro: contar a saída de emergência é, Roque
 Roque: Pela janela. Certo.
@@ -453,18 +453,18 @@ Roque: tão longo, você só passa pelo primeiro, atravessa o do estúdio, passa
 Kojiro: mas o leaco tá do lado da X-Force, é isso que é o mais importante tá, tudo bem perfeito
 Roque: Essas dois, tu arrasta ele e tá tranquilo. Depois o Bruno. Bruno? Alec?
 Bruno: Não, o Neco tirou três.
-Roque: O Ed tirou três, não foi? Não!
+Roque: O Edilson tirou três, não foi? Não!
 Bruno: Não é.
-Roque: O Ed tirou onze.
+Roque: O Edilson tirou onze.
 Kojiro: vamos
-Roque: Ed, como eu falei, ele não ganhou o iniciativo, tu sabe que ele tá rolando a iniciativa ali, que é de foco, de concentrar, e por isso ele não tá rolando a iniciativa, o teste é passivo, ele ainda não fez nada, mas eu vou te dizer uma coisa, normalmente quando um jogador quer reagir, normalmente, quando um jogador quer reagir, e ele começa na iniciativa, eu recomendo usar ações de concentrar, preparar, só que tudo esse é ação de foco, e você não pode concentrar e preparar pra depois fazer outra ação de foco que é teu poder. Então a única coisa que eu digo é, se você vai usar teu poder, passa teu turno e age depois dele, se você não vai usar teu poder, vai reagir e tudo o mais, ou tu corre ou vai correr, tu não pode. Ou tu faz uma outra ação, ou se consenta pra tu reagir, esse tipo de coisa, entendeu? Não, ele pode correr também.
+Roque: Edilson, como eu falei, ele não ganhou o iniciativo, tu sabe que ele tá rolando a iniciativa ali, que é de foco, de concentrar, e por isso ele não tá rolando a iniciativa, o teste é passivo, ele ainda não fez nada, mas eu vou te dizer uma coisa, normalmente quando um jogador quer reagir, normalmente, quando um jogador quer reagir, e ele começa na iniciativa, eu recomendo usar ações de concentrar, preparar, só que tudo esse é ação de foco, e você não pode concentrar e preparar pra depois fazer outra ação de foco que é teu poder. Então a única coisa que eu digo é, se você vai usar teu poder, passa teu turno e age depois dele, se você não vai usar teu poder, vai reagir e tudo o mais, ou tu corre ou vai correr, tu não pode. Ou tu faz uma outra ação, ou se consenta pra tu reagir, esse tipo de coisa, entendeu? Não, ele pode correr também.
 Bruno: Ele pode se blocar com a ação secundária, né? Não pode correr só.
 Roque: Ele pode correr com uma ação primária, ele pode usar qualquer ação de foco também, ou usar os poderes dele, mas aquele poder que eu acho que é o que tu tá pensando, tu tem que esperar ele agir, tu vai ter que esperar o turno dele, passar a tua vez pra agir junto com ele. Tá, beleza?
 Edilson: Eu vou passar a mesma vez, então. Vou ficar ali olhando.
 Roque: Tá, então só vai passar mesmo, não vai fazer nenhuma ação de preparo, né? Porque nem recomendo porque...
 Edilson: É, acendo o cigarro ali. É, acendo o cigarro e boto o pé na parede ali.
 Roque: Sério que vai acender com a ação secundária? Aceito!
-Kojiro: você não precisa nem puxar o chiqueiro, Ed
+Kojiro: você não precisa nem puxar o chiqueiro, Edilson
 Edilson: Eu pago a máscara.
 Roque: Isso é uma ação de saque!
 Kojiro: é só botar um cigarro na boquina assim tá bom
@@ -474,7 +474,7 @@ Roque: viajei, cara, eu imaginei realmente uma máscara de gás, tu tá falando 
 Edilson: Ah, a pessoa que era uma máscara zona, aquela normal, né? Zona galáctica.
 Roque: É, exatamente. Então, só viagem minha. Bruno, é...
 Bruno: Uhum.
-Roque: Tu viu a Mariane e ela ganhou o seu iniciativo, ela puxou o moleque e atravessou o portal. O portal ali tá um pouco mais, tipo assim, ela tava aí bem em cima do portal pra você tá tipo, é... Um metro e meio, dois... Um quadradinho de um metro e meio, sabe? Pra chegar até o portal.
+Roque: Tu viu a Marianne e ela ganhou o seu iniciativo, ela puxou o moleque e atravessou o portal. O portal ali tá um pouco mais, tipo assim, ela tava aí bem em cima do portal pra você tá tipo, é... Um metro e meio, dois... Um quadradinho de um metro e meio, sabe? Pra chegar até o portal.
 Bruno: Não, o Alec não vai...
 Roque: Um quadrado de sino de DID. Cara, ele acende o cigarro de boa.
 Bruno: O Alec vai ficar um pouco apreensivo pela ação do arcano ali, né? De ficar confortavelmente ali pra trás. É. Mas ele imagina que ele tem um plano, ele conhece os poderes do arcano, então... Ele segue, mesmo apreensivo. E... Cara, eu tô correndo pra entrar no primeiro portal e eu vou sair da frente do portal. Eu não vou entrar no segundo portal, entendeu? E sair da frente é só.
@@ -621,9 +621,9 @@ Bruno: É a dica que eu não lembro. Ele...
 Edilson: Deixa eu olhar aqui.
 Roque: Quando...
 Bruno: Tipo assim, a gente tentou... A gente usou o poder, inclusive. Pra acalmar ele ali. Pra deixar claro pra ele que tava tudo bem.
-Roque: O Ed...
+Roque: O Edilson...
 Bruno: Que ia ficar tudo bem. Mas a frustração dele não era com a gente. Não era sobre a gente. A frustração dele era sobre ele mesmo. Não poder controlar. É um sentimento contra si próprio. Entendi.
-Roque: O Ed, qual que seria a sua defesa de combate? Vai no combate ali,
+Roque: O Edilson, qual que seria a sua defesa de combate? Vai no combate ali,
 Edilson: Mas deve ser muito alto, não.
 Roque: defesa de combate, DC igual a... Não, não é tão ruim, não, pô.
 Edilson: Tirei de combate. 11.
@@ -643,16 +643,16 @@ Roque: Esse ataque, né? Ele disparado direto ali, né? Se fosse a intenção al
 Bruno: Um gás.
 Roque: né? Isso é importante, né? Porque ele poderia atingir o quinto grau. Atingiu só quatro. Mas quer dizer que o fogo explode em volta dele com a força, digamos se natural, que o fogo explodiria de uma situação bem crítica. Uma situação, sei lá, de uma explosão de
 Bruno: Explosão de gás.
-Roque: encanamento ali, o mais grave possível, porque foi quatro graus. Então, a explosão é aquela que assume, né? Em todas as direções, então vai para um lado e vai para o outro. Vai entrar também no apartamento da Croma. Do apartamento não, né? Lá no estúdio dela. E você sabe, né? Que é um fogo ali que ele não está me vindo você a um golpe em área, um golpe como se fosse para todas as direções. Potencializar dessa forma. E do jeito que está aí o Ed, seria mortal para tu. Mas o que que tu vai fazer, então, na hora que tu percebe essa ação acontecendo dele ali? Oi?
+Roque: encanamento ali, o mais grave possível, porque foi quatro graus. Então, a explosão é aquela que assume, né? Em todas as direções, então vai para um lado e vai para o outro. Vai entrar também no apartamento da Croma. Do apartamento não, né? Lá no estúdio dela. E você sabe, né? Que é um fogo ali que ele não está me vindo você a um golpe em área, um golpe como se fosse para todas as direções. Potencializar dessa forma. E do jeito que está aí o Edilson, seria mortal para tu. Mas o que que tu vai fazer, então, na hora que tu percebe essa ação acontecendo dele ali? Oi?
 Edilson: Eu vou reduzir o poder dele.
 Roque: Pode fazer rolar a jeito. Tem dificuldade, faz as paradas que eu estou olhando aqui enquanto você rola.
 Edilson: Deixa eu abrir aqui meu drive.
-Bruno: O Roque, a explosão não... Claro, o Ed vai interferir, né? Mas a título de sistema. A explosão não quebraria o portal da Neo?
+Bruno: O Roque, a explosão não... Claro, o Edilson vai interferir, né? Mas a título de sistema. A explosão não quebraria o portal da Neo?
 Roque: Eu não sei nem se ela aconteceu ainda.
 Bruno: Uhum.
-Roque: Eu não estou narrando, só estou dando a ideia de intensidade da chama que explode, o que que esse número representa, pro Ed reduzir e eu falar o que
+Roque: Eu não estou narrando, só estou dando a ideia de intensidade da chama que explode, o que que esse número representa, pro Edilson reduzir e eu falar o que
 Bruno: Entendi.
-Roque: realmente aconteceu. Veto de propriedade, né, Ed? Você não agiu, você pode fazer com a ação primária, né?
+Roque: realmente aconteceu. Veto de propriedade, né, Edilson? Você não agiu, você pode fazer com a ação primária, né?
 Edilson: Uhum. Vou.
 Roque: Vai fazer isso? Pode fazer,
 Edilson: Então, é só desafiador?
@@ -710,11 +710,11 @@ Bruno: com o Roque que é geniozinho do mal, cara. Os caras tem uma falha críti
 Edilson: Mas quando eu tenho uma falha que ele joga nesse RPG, não acontece nada, pô. Só... Só não...
 Bruno: e tu tem uma falha crítica. Já aconteceu contigo? Tá boa a iniciativa, as iniciativas. Podemos voltar?
 Edilson: Ah, já era lutando, eu já tinha falha crítica lutando, não acontece nada. Porque a falha crítica aqui não é que aconteceu nada demais, só que tu não bateu.
-Roque: Cara, o Ed...
+Roque: Cara, o Edilson...
 Edilson: No mesmo jeito que o crítico aqui, tu não fez nada extraordinário, só... Bateu muito, bastante.
-Roque: Ed...
+Roque: Edilson...
 Edilson: Então é aquele golpe aí de vocês.
-Roque: Ed... Esse cara aí
+Roque: Edilson... Esse cara aí
 Edilson: Mas era que se fosse uma pessoa normal tinha morrido.
 Roque: não é um estudante de escola, não é um NECO. Ele é parrudo. Ele tomou cinco ferimentos, mas ele não tomou lesão. Ele caiu inconsciente, ele precisa de ajuda ali, mas ele poderia se curar sozinho, não precisa levar a emergência pra excorp. Ele tomou cinco ferimentos porque você viu que ele queimou por dentro. Ele não usou a veia dele, a roupa dele tá inteira, a pele ele queimou por dentro. De um jeito que você nem sabia que ele ia acontecer, mas ele cozinhou de alguma forma ali por dentro. Não de uma forma mortal, porque esse cara tem uma resistência muito alta.
 Edilson: Não, fico cagado ali, eu quase matei o cara.
@@ -793,15 +793,15 @@ Roque: estudando o portal ali.
 Bruno: Não, né?
 Roque: Vocês... e aí eu...
 Kojiro: eu comento assim tá tudo bem com Arthur agora? e eu tô indo atrás do Alec
-Roque: Ed, o que que tu responde?
+Roque: Edilson, o que que tu responde?
 Bruno: Eu tô com a Red acolhendo o Arthur ali,
 Roque: Não, você...
 Bruno: de forma confortável.
-Roque: Pelas tuas ações, Bruno, tu chega no quarto junto com o Kojiro, junto com a Mariane. Ed, como é que tu...
+Roque: Pelas tuas ações, Bruno, tu chega no quarto junto com o Kojiro, junto com a Marianne. Edilson, como é que tu...
 Bruno: Não, cara. Você que insistiu em eu ficar cuidando
 Roque: Então, eu tô falando,
 Bruno: o portal. Eu não tava preocupado do portal. Eu vou voltar e ver o que tava acontecendo lá. Uhum.
-Roque: você volta junto com o Kojiro, porque o Kojiro não fez nada além de falar com o gato, ele só fez isso. E vocês voltam juntos e o que que tu responde, Ed?
+Roque: você volta junto com o Kojiro, porque o Kojiro não fez nada além de falar com o gato, ele só fez isso. E vocês voltam juntos e o que que tu responde, Edilson?
 Edilson: Não, tá morto não. Só se feriu.
 Bruno: Eita.
 Kojiro: ele tá morto? eu não posso virar você
@@ -848,7 +848,7 @@ Roque: Sim, sim.
 Kojiro: eu já conversei
 Roque: Tu vai ligar pro seu X e tu vai ligar pra ele sem problemas. Enquanto isso, você... Alec e Dante. Vocês tão ali. Então, você tá falando ali
 Bruno: Eu tenho resposta do meu chamado.
-Roque: chamando ninguém e, Ed? O Alec começa a chamar por ninguém ali. Ninguém? Você tá aí. E você tem certo medo daquela mulher, alguma coisa. Só vai esperar, posso conseguir a cena.
+Roque: chamando ninguém e, Edilson? O Alec começa a chamar por ninguém ali. Ninguém? Você tá aí. E você tem certo medo daquela mulher, alguma coisa. Só vai esperar, posso conseguir a cena.
 Edilson: Eu não vou esperar nada, não. Eu vou... Eu vou... Tô ali do lado dele. Eu vou... Me ajuda a colocar ele aqui na máquina.
 Bruno: Na máquina.
 Edilson: É, e aí eu vou fazer uma máquina ali de cura ali, igual do Dragon Ball. Eu boto o cara dentro da água, ligo os eletrodos nele, ele fica lá se curando lá dentro.
@@ -864,7 +864,7 @@ Bruno: Próxima.
 Roque: Tá, cara, isso é algo... Isso é algo improvável. Então, tem mais nove dificuldades além da entropia da coisa. Esse lugar, né? Já foi narrado mais uma vez, não é só mais uma edição ponte textual. Já é uma contradição narrativa, porque dentro dos aposentos dele foi muito bem declarado que o lugar não tinha muitos recursos e agora vai ter uma parada de alto nível ali. Então, seria dificuldade, mas... Subversão é uma dificuldade fantástica, cara. 33. Sabe fazer fantástica no teste? É só clicar na hora de escolher a dificuldade, clica com o botão direito.
 Edilson: Que é quanto isso?
 Roque: Tô vendo. Mas se eu tiro pra... Tu deu um clique duplo, cara. Foi isso que aconteceu.
-Bruno: Talvez... Espera aí, Ed, já rolou.
+Bruno: Talvez... Espera aí, Edilson, já rolou.
 Edilson: O rolê foi duas vezes pelo que eu tô vendo aqui.
 Roque: É.
 Edilson: Mas nas duas vezes eu dei três graus.
@@ -1018,7 +1018,7 @@ Roque: eu só estou falando que eu vou adiantar.
 Bruno: Eu falei pra ele, né? Eu verbalizei na cena. O que que eu ia fazer?
 Edilson: É, não, mano.
 Roque: Eu só vou dizer que levou esse tempo todo de você colocar vocês dois juntos, fazerem força para colocar um homem adulto dentro de um tanque com roupa e tudo, correto? Vocês colocam ele lá
-Bruno: Eu acho que a melhor esta é a roupa, Ed.
+Bruno: Eu acho que a melhor esta é a roupa, Edilson.
 Roque: com a roupa e tudo. Dá um trabalho... Na verdade, a maior dificuldade que vocês têm é porque o tanque... Não, não...
 Bruno: A roupa é pesada. A roupa é pesada não. Mas ela é...
 Roque: Ó...
@@ -1108,7 +1108,7 @@ Roque: Só queria 10 dados. Mas não... Se eu tirar o último dado ali e tirar
 Bruno: Fica 41.
 Roque: os dois, tu vai tirar 41 daria 5 graus igual.
 Bruno: Daria 5 graus igual.
-Roque: Cara, é o seguinte, você sabe que essa máquina foi criada com uma intenção. E a intenção que você vê essa máquina é a do Ed. Primeira informação que tu pega é a intenção, o propósito dessa máquina. Essa máquina não só foi feita pra curar, ela foi feita pra curar o Arthur. E então ela foi construída entropicamente. Mas tu sabe que ela está... é... instável. Ela não vai durar muito. Você sabe que ela precisa de...
+Roque: Cara, é o seguinte, você sabe que essa máquina foi criada com uma intenção. E a intenção que você vê essa máquina é a do Edilson. Primeira informação que tu pega é a intenção, o propósito dessa máquina. Essa máquina não só foi feita pra curar, ela foi feita pra curar o Arthur. E então ela foi construída entropicamente. Mas tu sabe que ela está... é... instável. Ela não vai durar muito. Você sabe que ela precisa de...
 Bruno: Eu também domino o poder da escrita entrópica. Então eu entendo porque ela vai durar pouco.
 Roque: Tu percebe a instabilidade dela, tu sabe que o propósito dela é curar o Arthur. Ela foi feita pro tamanho dele e tudo mais. E ela precisa de tempo pra curá-lo. Você pode pedir pra ela fazer e ela vai fazer e você não precisa operá-la de verdade. Você não precisa apertar os botões. Mas tu sabe quais botões apertar, porque ela meio que te diz.
 Bruno: Uhum.
@@ -1166,7 +1166,7 @@ Bruno: Uhum.
 Roque: De novo, inclusive da máquina. É um... É... Piscar rapidamente, não interrompe o processo. Mas tu pensa ali que esse negócio que você faz de um no-break. Na hora que, veja no-break, chega nobody. Foi mal, não resisti, a perda. O Caio aprovaria.
 Kojiro: que merda de piada puta que pariu
 Roque: Ele...
-Bruno: Eu também, Rocky.
+Bruno: Eu também, Roque.
 Kojiro: caralho ainda é pior
 Roque: Não, cara, é porque ele adora
 Kojiro: chamou o cara de ultra pessoal pra isso
@@ -1211,7 +1211,7 @@ Kojiro: e falo acho que tem que bater no portal ai eu dou um frutinho de leve as
 Roque: Tu dá um toque, cara, mas ele não é tão frágil quanto tu imaginava. Tu sente ele rígido como vidro ali, mas um vidro frágil como um vidro de uma lâmpada.
 Kojiro: eu precisava daquilo porque eu não to com o taco de baseball agora eu vou tentar eu começo a rir
 Edilson: Não, só o taco pra ele quebrar ali sem se machucar a mão dele.
-Bruno: Eu adoro essas coisas do Ed. Esses pensamentos inclusivos do Ed.
+Bruno: Eu adoro essas coisas do Edilson. Esses pensamentos inclusivos do Edilson.
 Kojiro: eu pego o taco eu falo você é uma mão na roda a cana
 Roque: É...
 Bruno: Parece um...
@@ -1242,7 +1242,7 @@ Roque: Então vocês tiveram que deixá-lo inconsciente.
 Edilson: Isso foi uma falha do meu poder.
 Bruno: Uhum.
 Edilson: A manifestação do poder dele...
-Bruno: Eu falo assim. Tem a ver com a natureza da mutação de Arthur. Uhum. Ele... Rocky, eu vou usar as palavras do sistema aqui, tá? Porque o Alec vem estudando mutação, né? Então eu vou falar de forma mais técnica mesmo. Eu vou dizer assim... Há um gatilho... Há gatilhos emocionais associados à mutação dele. Uhum. Gatilhos que foram acionados. E aqui eu compartilho da culpa com... Da antiga. Gatilhos que não previmos que fossem ser acionados. Achamos que ele se sentiria grato
+Bruno: Eu falo assim. Tem a ver com a natureza da mutação de Arthur. Uhum. Ele... Roque, eu vou usar as palavras do sistema aqui, tá? Porque o Alec vem estudando mutação, né? Então eu vou falar de forma mais técnica mesmo. Eu vou dizer assim... Há um gatilho... Há gatilhos emocionais associados à mutação dele. Uhum. Gatilhos que foram acionados. E aqui eu compartilho da culpa com... Da antiga. Gatilhos que não previmos que fossem ser acionados. Achamos que ele se sentiria grato
 Kojiro: eu sei que o Arthur
 Bruno: que buscava de fato o controle de seu poder, de sua mutação, para que não machucasse pessoas. Uhum. Já que esse é um trauma muito forte pra ele. Uhum. Mas o que tivemos, aí eu olho pra ele pra ele dentro do tanque, né? Olho pra ela de novo. Mas o que tivemos foi uma... Uma reação de alto... De auto... De auto flagelação. Ele se odeia por ser um mutante. Ele não quer controlar o seu poder. Ele quer extirpá-lo. Uhum. E o fogo ajuda, e muito com isso. Uhum. Quando... Quando queimamos... Quando... Eu vou falar como sou seu e ele mesmo, tá? Agora. Até pra revelar um pouco ele da natureza do meu poder. Quando queimamos... Uhum. Quando queimamos, queimamos não apenas... Uhum. Não é apenas a combustão física. Mas fazemos isso com... Com os sentimentos que estamos associando ao momento. Bem. Uhum. Para suprimir o poder dele, e aí eu entrego de novo a palavra pro... Pro Dante ali, né? Eu faço com a cabeça assim. O que a gente faz com a cabeça pra ele continuar?
 Edilson: Provavelmente explodiria a grande parte do lugar. Eu estava atento pra conseguir controlá-la ao nível normal. Mas...
@@ -1255,9 +1255,9 @@ Bruno: Eu completo.
 Edilson: Mas ao emanar a energia escarlate, para reduzir os efeitos, parece que eu reduzi as suas capacidades de controle inferiores ao mínimo. E isso fez com que o fogo retrocedesse para dentro dele. Ele tem um corpo forte. E está com alguns ferimentos. Então por isso eu criei uma máquina própria pra ele. Que vai servir pra ele se curar sempre que se machucar. Se ela funcionar eu posso deixar ela aí. Eu até me espanto um pouco ali.
 Roque: Aí ela diz assim... É...
 Bruno: Ela vai funcionar, está perfeita.
-Roque: Aí ela fala assim... E você? Ela vira pra... Ela vira pra Mariane. Ele é... O... O arcano estava aqui para contê-lo e mantê-lo protegido, enquanto... Você se apresentou como Alec, né? O Bruno. Enquanto o Alec
+Roque: Aí ela fala assim... E você? Ela vira pra... Ela vira pra Marianne. Ele é... O... O arcano estava aqui para contê-lo e mantê-lo protegido, enquanto... Você se apresentou como Alec, né? O Bruno. Enquanto o Alec
 Bruno: Eu não me apresentei, mas eu complemento ali quando ela para enquanto oi, eu digo eu sou o Alec. Eu posso...
-Roque: parece... Parece conhecer profundamente a mutação de... A mutação de Arthur. É... Aí ela diz assim... Eu entendo porque o seu xixi mandou eles. Eu nunca achei que eles tinham alguma intenção de ferir ou machucar o Alec. O Alec não é o Arthur. Eu sei que a intenção dele é outra. E por isso ele precisa de... Um empata ou um telepata. É o seu caso, Mariane?
+Roque: parece... Parece conhecer profundamente a mutação de... A mutação de Arthur. É... Aí ela diz assim... Eu entendo porque o seu xixi mandou eles. Eu nunca achei que eles tinham alguma intenção de ferir ou machucar o Alec. O Alec não é o Arthur. Eu sei que a intenção dele é outra. E por isso ele precisa de... Um empata ou um telepata. É o seu caso, Marianne?
 Kojiro: precisa de ajuda não só no corpo mas também na mente eu consigo ajudar ele com coisas emocionantes mas eu
 Roque: Eu vi o que você fez da primeira vez que vi aqui. Você o manteve calmo, não foi? O... Ele diz assim... Então ele precisa de você mais do que dos outros.
 Kojiro: preciso dele primeiro com que a armadura o contenha suficientemente para que nesse lugar não propício para poder ajudar mentalmente ele eu consigo pelo menos diminuir esse sofrimento que ele tem
@@ -1362,7 +1362,7 @@ Bruno: Tu não é só um nome.
 Kojiro: então a nobody
 Edilson: Você não é o destruidor.
 Bruno: Tu resmunga muito também. O Rafael é assim. Uhum.
-Kojiro: tem que ser o Michelangelo porque o Ed é o Donatello tu é o Leonardo só sobrou o Michelangelo pra ela eu ia aceitar o papel do Michelangelo que é de boa
+Kojiro: tem que ser o Michelangelo porque o Edilson é o Donatello tu é o Leonardo só sobrou o Michelangelo pra ela eu ia aceitar o papel do Michelangelo que é de boa
 Edilson: Era muito piado naquele jogo Super Nintendo, mano.
 Kojiro: adorando o Rafael acho melhor ainda é que eu não posso nem pegar o meu Rafaelzinho pra poder tirar foto porque tá dormindo com o Lucas o Lucas dá um abraçadinho tá maneiro
 Bruno: Uhum.
@@ -1418,7 +1418,7 @@ Edilson: Eu?
 Kojiro: pensando, a gente criou várias imagens tem registro bosta ali de umas imagens só de piada que você perdeu já no tempo
 Edilson: Não, o Alain não, você mandou eu esperar.
 Kojiro: mas tem umas paradas maneiras no Pokémon tem a imagem de geral lá
-Roque: Ah não, eu vou testar, não? Ed?
+Roque: Ah não, eu vou testar, não? Edilson?
 Edilson: O Júlio Fernandes...
 Roque: Não, rola aí. Acresse a improvabilidade.
 Edilson: Aí a secretária...
@@ -1559,7 +1559,7 @@ Roque: Pode ser que ela arruma
 Kojiro: estamos com guia
 Roque: e não pode tomar tática de vocês. Relaxa.
 Bruno: É. Vocês estão indo aí ver a proposta da mulher. Ela vai. Tá de boa com vocês.
-Roque: Vocês obrigatoriamente jogam junto no próximo, né? Vocês dois. Ed e Kojiro. Os outros
+Roque: Vocês obrigatoriamente jogam junto no próximo, né? Vocês dois. Edilson e Kojiro. Os outros
 Edilson: Amém.
 Roque: eu não sei. Vamos ver como é que vai ser agora. Renzen? Eu te pergunto, tá? Chama o Fernando? Principalmente
 Renzen: Precisa? Não sei. Chamo Fernando então.
@@ -1582,7 +1582,7 @@ Renzen: O cara não vai querer nem ver a minha cara pintada de ouro.
 Roque: Depois dessas intrigas esse consolo antes de remover a fadiga que você tava, agora sob frustração. Tu tem frustração pra recuperar, né?
 Renzen: Eu tenho um ferimento para recuperar.
 Roque: Ferimento, é verdade. Você tá certo, cara.
-Renzen: Eu estou preocupado com o ferimento, de que frustração Rock.
+Renzen: Eu estou preocupado com o ferimento, de que frustração Roque.
 Roque: Tem ferimento pra recuperar, mas...
 Renzen: Minha ficha resetou, não voltou, eu não arrumei minha ficha.
 Roque: A ficha resetou?
@@ -1590,7 +1590,7 @@ Renzen: Eu não faço ideia como estão as minhas coisas. Minha ficha resetou na
 Roque: Pô, esse... Pô, eu com certeza bug do reset. Caralho, peraí.
 Renzen: Então eu não faço ideia quantas frustrações eu estou, eu só sei que eu estou com um ferimento.
 Roque: Realmente, a ficha tá resetada. Cara, pra arrumar a sua ficha é só ir no... naquele... O teu ponto está todo anotado no... no negócio de legados. Porra, peraí.
-Renzen: Coloca um botão para fazer backup da ficha Rock.
+Renzen: Coloca um botão para fazer backup da ficha Roque.
 Roque: Eu não lembro quando eu deixei o notebook decidir. Eu acho que foi duas frustrações e um ferimento que tu tomou. Porra,
 Renzen: Frustrações, lembre que eu tinha recuperado antes de terminar o jogo. Agilidade 2, agilidade 3, agilidade 3.
 Roque: o notebook LM tá rebelde aqui, cara. Eu não vou te responder, não. Pergunta pra outro. É porque
@@ -1611,7 +1611,7 @@ Renzen: Eu não ralo o teste não, eu vou no médico, pô. Você sabe que é por
 Roque: O teste do médico dá bônus pro teu, mas no final você sempre rola um teste de vigor. Faz um teste tranquilo, cara, relaxa. Ainda assim você... Eu sei. Mas ainda assim você só ganha um bônus do médico. O sistema de cura sempre tem um teste de vitalidade. Não importa que você tenha médico ou não. A diferença do médico é que ele te dá bônus. Entendeu?
 Renzen: É então eu estou morto.
 Roque: Tá não, cara.
-Renzen: Eu tenho um menos 8 Rock.
+Renzen: Eu tenho um menos 8 Roque.
 Roque: Mesmo com menos oito, cara, tu vai ganhar muito bônus do médico, relaxa. É porque tu inquieta, tu tem dificuldade de repousar. E até pra interpretar isso a tua primeira cena é a seguinte, cara. Você ficou em repouso. Você tentou dormir, você tomou calmante. Tu tomou um cházinho de camomila. Você não foi pra aula. Você descansou. Mas quando você recuperou toda a fadiga a tua inquietude veio à tona. Você dormiu por um tempo mas três fadigas recuperam rápido. Mais rápido do que uma noite de sono. Ainda mais no conforto que você está. O que significa que assim que você se cura vem a inquietude. Porque você ainda está com uma frustração. Você está melhor que antes. Mas você tem esse defeito do inquieto que eu estou interpretando aqui. Mais do que como o efeito mecânico. Mas como aquela que você não aguenta mais ficar no quarto sozinho. Você precisa ocupar a tua cabeça. E no silêncio do teu quarto você só vem na tua mente ele gritando. O grito dele. Os gritos dele vêm na tua cabeça. Aquilo te deixa inquieto. Você não consegue repousar. Você deveria dormir mais. Mas no momento que você cura toda a fadiga, você não quer mais ficar na cama. E você também não precisa ir pra aula. A aula está rolando. Ainda está na hora da aula. Mas você não está afim de ir pra aula e não estar com a cabeça. Mas também você não está afim de ficar no quarto com os seus pensamentos. Então o que que Sofia vai fazer? Ainda tem a opção de ficar no teu quarto.
 Renzen: Pois estou pensando.
 Roque: Se quiser botar uma música alta. Tentar fazer alguma coisa pra distrair a cabeça. Mas ficar em repouso você não consegue pelo problema do teu defeito e da interpretação da cena que você está jogando agora. Você está inquieto. Você está culpado.
@@ -1646,7 +1646,7 @@ Renzen: Eles entregam rápido? Como é isso?
 Roque: ah sim, levou um mês 1997
 Bruno: Sim, sim.
 Roque: sim, foi bem rápido foi um mês só
-Bruno: Rock achando que, o Rock, o Hazen
+Bruno: Roque achando que, o Roque, o Hazen
 Roque: porra
 Bruno: achando que tem Amazon.
 Roque: porra
@@ -1663,7 +1663,7 @@ Bruno: Uhum, super equivalente.
 Roque: notebook
 Bruno: A porra de um póton.
 Roque: cara, deu nenhum número de telefone pro cara cara, você vai dar um beijo no rosto dele
-Renzen: Oh Rock, raza choque.
+Renzen: Oh Roque, raza choque.
 Fernando: E aí, em agradecimento a ele, quando eu vou entregar o button, eu dou um beijo ali no rosto dele.
 Roque: tu vê que a Trixie fica chocada qual é a cor
 Fernando: Como é, gente? Lagartixas merecem amor também.
@@ -1686,7 +1686,7 @@ Bruno: Esse personagem vai se tornar um vilão nessa história. Escrevam o que e
 Roque: o passado do vilão, né, o lagá
 Bruno: Não!
 Fernando: O que que ele quer? Ele quer trazer um notebook novo?
-Renzen: Oh Rock.
+Renzen: Oh Roque.
 Roque: caralho
 Renzen: Eu quero um notebook novo ali, vou abrir um portal para um notebook.
 Roque: isso pode dar tão errado só rola, rinza
@@ -1822,7 +1822,7 @@ Roque: ah tá, mas você sabe que você pode me contar tudo né, minha amiga
 Renzen: Pois eu concordo com a cabeça ali.
 Roque: tá bom, depois quando a gente quando a gente estiver no nosso quarto e
 Fernando: Uhum. Ó.
-Roque: vocês vão nós três pra visitar o Baixin
+Roque: vocês vão nós três pra visitar o Bastien
 Fernando: Uhum.
 Roque: quando tu chega ali cara, tu vê que a enfermeira está saindo do quarto dele ele tem uma bandeja de comida ali, seria a hora da janta dele, mas ele não está jantando ele deixou a bandeja de lado ali
 Fernando: Então, eu entro ali, dou uma olhadinha, né?
@@ -1833,7 +1833,7 @@ Fernando: Ah. Pessoal, pode entrar. Para as pessoas entram rapidinho.
 Roque: ele já viu as duas xeretando
 Fernando: Bem, essas são minhas amigas. Essa é a Neon. E essa é a Trix. E esse é o Bashing. Ele é o meu...
 Roque: tu vê que a Trix
-Fernando: De pacífica.
+Fernando: De Pacífica.
 Roque: de uma gangue tu vê que ele dá um meio sorriso ali pra ela
 Renzen: Ele tem bastante tatuagem, né? Eu vim abrir a boca, mas eu deixo quieto.
 Fernando: Eu vou me aproximar dele e aí eu vou dar um beijo nele. De cumprimento.
@@ -1984,9 +1984,9 @@ Roque: chegou a participação especial do show sabe
 Fernando: Tá. Mas eu não vou cantar agora, não. Eu falo Trix.
 Roque: ela, gente aqui está comigo a oneira
 Fernando: Oh, meu Deus.
-Roque: essa é a projeção do Hansen
+Roque: essa é a projeção do Renzen
 Fernando: É... Tá, isso é ótimo.
-Roque: que o Hansen está interpretando
+Roque: que o Renzen está interpretando
 Fernando: Eu quero fazer chover pra todo mundo ir embora e deixar a gente.
 Roque: começa começa uma chuva cara começa uma chuva e todo mundo vai correndo
 Fernando: Ih, Trix, parece que a gente vai ter que deixar pro próximo dia.
@@ -2186,7 +2186,7 @@ Renzen: Está vendo? Fala o nome.
 Roque: quer um teslógico rotineiro
 Renzen: O cara não está achando lógica. Eu aceito.
 Roque: ou memória porra
-Renzen: Eu sei que eu tenho o poder, Rocky.
+Renzen: Eu sei que eu tenho o poder, Roque.
 Roque: precisa da teu poder cara
 Renzen: Eu sei que eu tenho o poder, mas eu não estou achando ele. Isso é o problema, que rotineiro.
 Roque: tu ta olhando no doc que eu te dei acesso
