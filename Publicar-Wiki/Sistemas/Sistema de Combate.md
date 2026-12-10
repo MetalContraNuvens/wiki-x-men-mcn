@@ -10,6 +10,10 @@ aliases: ["Combate"]
 
 ## 1. ESTRUTURA FUNDAMENTAL DO TURNO E ECONOMIA DE AÇÕES
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 O Sistema de Combate é estruturado em rodadas e turnos contínuos. Cada participante gerencia uma economia rígida de ações para atacar, defender, movimentar-se e executar manobras táticas.
 
 ### Economia de Ações por Rodada
@@ -44,7 +48,14 @@ As manobras dividem-se em 6 tipos funcionais:
 
 ---
 
+
+</details>
+
 ## 2. INTENÇÕES DE COMBATE E INICIATIVA
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### Iniciativa de Combate 🚦
 
@@ -84,7 +95,14 @@ A Intenção reflete a atitude mental e tática do personagem. Ela determina o t
 
 ---
 
+
+</details>
+
 ## 3. AÇÕES DE SAQUE ⚔ E GESTÃO DE EQUIPAMENTO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### Regras de Carga e Volume ⚔
 
@@ -164,7 +182,14 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 
 ---
 
+
+</details>
+
 ## 4. AÇÕES DE FOCO 🎯 E CONDIÇÕES TÁTICAS
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### Tabela de Manobras de Foco
 
@@ -264,7 +289,14 @@ A soma do Volume dos itens portados determina a penalidade de mobilidade e açõ
 
 ---
 
+
+</details>
+
 ## 5. ESCALA DE TAMANHO E PORTE (TP) 🐘🏋️‍♀️🐜 E COLETIVOS 👨‍👨‍👦‍👦
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### Tamanho e Porte (TP) Passivo Geral
 
@@ -317,7 +349,14 @@ Grandes massas de combatentes são tratadas como entidades únicas que operam so
 
 ---
 
+
+</details>
+
 ## 6. AÇÕES DE DESLOCAMENTO 🏃‍♂️ E MOBILIDADE AÉREA/AQUÁTICA
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### Movimento Passivo (MOV)
 
@@ -402,7 +441,14 @@ Na água, o corpo afunda 1m por turno (+1m por ponto de Volume). O deslocamento 
 
 ---
 
+
+</details>
+
 ## 7. AÇÕES DE DEFESA 🛡 E PARÂMETROS DE PROTEÇÃO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### Defesa de Combate (DC) Passiva
 
@@ -451,7 +497,14 @@ Quando um atacante tira uma **Falha Crítica** ao tentar superar a [[Sistemas/Si
 
 ---
 
+
+</details>
+
 ## 8. BARRAS DE VIDA, DANO E TIPOS DE LESÃO 🛡🗡
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### Estrutura das Barras de Vitalidade
 
@@ -505,7 +558,14 @@ Para cada [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] ac
 
 ---
 
+
+</details>
+
 ## 9. AÇÕES DE INTRIGA NO COMBATE 🎭
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### Tabela de Manobras de Intriga em Cena de Ação
 
@@ -536,7 +596,14 @@ Para cada [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] ac
 
 ---
 
+
+</details>
+
 ## 10. AÇÕES DE ATAQUE 🗡, RESOLUÇÃO DE DANO E ARMAMENTO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### A Equação Matriz de Dano 🗡
 
@@ -600,7 +667,14 @@ Where:
 
 ---
 
+
+</details>
+
 ## 11. MANOBRAS DE ATAQUE TÁTICO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### Tabela de Manobras de Ataque
 
@@ -688,3 +762,6 @@ Where:
   - Se causar 1 Ferimento, pode interromper uma ação adversária que NÃO seja Ação Primária.
   - Se causar 1 [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]], pode interromper QUALQUER ação adversária (inclusive Ação Primária).
   - Se o alvo estava em movimento, aplica o Dano Bônus de _Carga_.
+
+
+</details>
