@@ -1108,18 +1108,18 @@ Luiz: Entendeu
 Roque: que ele está falando, que é a enfermeira dele.
 Luiz: Isso, perfeito Obrigado, Roque
 Roque: Só eu que entenderia essa referência.
-Luiz: E aí Casado, né Exatamente E aí Aí eu peço pra Essa aí é a Meredith, né Ô Meredith Chame o garoto e Avo, por favor Ah, perfeito
+Luiz: E aí Casado, né Exatamente E aí Aí eu peço pra Essa aí é a Mary, né Ô Mary Chame o garoto e Avo, por favor Ah, perfeito
 Roque: Não, o alvo está na porta, ele está ouvindo. Ele não ficaria longe o suficiente pra você não falar com ele. Ele só não está falando, ele está
 Luiz: Chame o garoto
 Roque: quieto ali. Então é isso, cara.
-Luiz: Chame o garoto, Meredith, por favor Traga ele aqui
-Roque: A Meredith vai te chamar? Você estava numa salinha de espera ali, cara, com café top. A máquina de fazer café deles é aquela que moe na hora, tá ligado? Tem ali.
+Luiz: Chame o garoto, Mary, por favor Traga ele aqui
+Roque: A Mary vai te chamar? Você estava numa salinha de espera ali, cara, com café top. A máquina de fazer café deles é aquela que moe na hora, tá ligado? Tem ali.
 Edilson: tem tudo. Já comi.
 Luiz: Que tu quiser
 Roque: Não precisa nem pagar na maquininha, cara.
 Luiz: Nada, ele é gratuito
 Edilson: Eu já tô com a barriga cheia já, pô. Já comi por hoje pra ir pelo café de amanhã.
-Roque: Com a barriga cheia ali, cara, a Meredith te chama ali. Fala assim, o senhor Wright quer falar contigo. Tá, beleza.
+Roque: Com a barriga cheia ali, cara, a Mary te chama ali. Fala assim, o senhor Wright quer falar contigo. Tá, beleza.
 Edilson: Ou quando eu tava nessa sala aí, ó,
 Dota: tá.
 Edilson: quando eu percebi que a vibe mudou pra não ficar de maluco, eu tirei até meus 50 euro dólar de dentro do sapato e botei no bolso de novo pra comer na maquininha
