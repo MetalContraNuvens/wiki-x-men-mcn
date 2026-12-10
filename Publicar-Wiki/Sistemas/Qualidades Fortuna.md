@@ -4,7 +4,7 @@ description: "Lista pública de qualidades de Fortuna disponíveis para compra (
 aliases: ["Qualidades"]
 ---
 
-# [SISTEMA] 💎 Qualidades Fortuna (Adaptação 1997)
+# [SISTEMA] 💎 Qualidades Fortuna
 
 ---
 
