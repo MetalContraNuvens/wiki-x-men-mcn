@@ -29,7 +29,7 @@ aliases: ["Intriga"]
 > ---
 >
 
-> [!note]- TRATAMENTO E VALOR DE POSTURA (VP)
+> [!note]- <span id="tratamento-e-valor-de-postura-vp"></span>TRATAMENTO E VALOR DE POSTURA (VP)
 >
 >
 >
@@ -247,7 +247,7 @@ aliases: ["Intriga"]
 >
 >
 
-> [!note]- MANOBRAS DE INTRIGA
+> [!note]- <span id="manobras-de-intriga"></span>MANOBRAS DE INTRIGA
 >
 >
 >
