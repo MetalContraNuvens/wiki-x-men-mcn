@@ -1826,3 +1826,19 @@ Kojiro: Tchau, Sofia. E eu te ligo. Pronto. Agora pode ser. Caralho, um moleque 
 Renzen: Você me pergunta porque ele não tira dúvida mais importante.
 Kojiro: com todos os bifes. Porra, Ren.
 Roque: ...
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Julian Vane
+- Mímica
+
+### NPCs apenas citados
+
+- Ward
+- Helena (tia de Marianne)
+
+### Personagens de jogador que não participaram mas foram citados
+
+- Nenhum.

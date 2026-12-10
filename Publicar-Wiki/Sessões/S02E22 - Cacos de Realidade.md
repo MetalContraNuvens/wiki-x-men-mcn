@@ -1635,3 +1635,27 @@ Roque: entendi. Já entendi o que tu escreveu. Tranquilo. Então vou encerrar aq
 
 
 </details>
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Bart
+- Teth
+- Silas
+- Elias Ward (Senhor X)
+- Trixie
+- Mímica
+- a assassina infiltrada (sem nome nesta sessão)
+
+### NPCs apenas citados
+
+- Stephanie
+- Vicky
+- Julian Vane
+- Otto
+
+### Personagens de jogador que não participaram mas foram citados
+
+- [[Personagens/Greeze|Greeze]]
+- [[Personagens/Mael|Mael]]

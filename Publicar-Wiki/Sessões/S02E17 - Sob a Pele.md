@@ -1362,3 +1362,22 @@ Caio: Grande mesmo.
 
 
 </details>
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Michael
+- Bastien
+- Silas
+- Elias Ward
+- Maya (Mímica)
+
+### NPCs apenas citados
+
+- Ives
+
+### Personagens de jogador que não participaram mas foram citados
+
+- [[Personagens/Marianne|Marianne]]
+- [[Personagens/Alec|Alec]]

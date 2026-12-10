@@ -1714,3 +1714,26 @@ Renzen: Porque foi um buchido.
 
 
 </details>
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Bart
+- Vicky
+- Bastien
+- Elias Ward (Senhor X)
+- Stephanie
+- Inkeyes
+
+### NPCs apenas citados
+
+- Richard Night
+- Trixie
+- Mímica
+
+### Personagens de jogador que não participaram mas foram citados
+
+- [[Personagens/Greeze|Greeze]]
+- [[Personagens/Mael|Mael]]
+- [[Personagens/Marianne|Marianne]]

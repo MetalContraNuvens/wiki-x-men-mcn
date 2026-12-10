@@ -1068,3 +1068,21 @@ Roque: Tá, beleza! Vamos encerrar aqui agora...
 
 
 </details>
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Viktor Hale
+
+### NPCs apenas citados
+
+- Richard Night
+- Elias Ward (Senhor X)
+- Jade
+
+### Personagens de jogador que não participaram mas foram citados
+
+- [[Personagens/Alec|Alec]]
+- [[Personagens/Dante|Dante]]
+- [[Personagens/Greeze|Greeze]]

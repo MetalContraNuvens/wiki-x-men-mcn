@@ -1495,3 +1495,22 @@ Roque: essa torre, mas vai falar esse lixão aí especificamente, esse ferro vel
 
 
 </details>
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Joane Aux
+- Billy Wilson
+- Jade
+- Viktor Hale
+- Nobody (Nyx Calder)
+
+### NPCs apenas citados
+
+- Padre Kevin King
+- Woodrow
+
+### Personagens de jogador que não participaram mas foram citados
+
+- [[Personagens/Phoenix|Phoenix]]
