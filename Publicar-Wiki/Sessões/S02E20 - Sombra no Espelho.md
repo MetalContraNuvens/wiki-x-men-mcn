@@ -22,14 +22,7 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Enquanto Alec administra as pressões artísticas de sua banda e Sofia e Nala acompanham o despertar das habilidades umbracéticas de Bastien na Torre X, uma infiltrada corporativa executa guardas na sala de segurança e tenta assassinar o astro dos Echoes, deflagrando um confronto armado de emergência.
-
-
-</details>
 
 ## RESUMO COMPLETO
 

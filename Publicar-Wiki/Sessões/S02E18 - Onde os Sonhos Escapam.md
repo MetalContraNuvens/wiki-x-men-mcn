@@ -22,14 +22,7 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Dante e Alec forjam e operam uma câmara de contenção material para salvar Arthur nos esgotos, enquanto um experimento dimensional entre os sonhos de Nala e os portais de Sofia na Torre X provoca a misteriosa desintegração de Trixie.
-
-
-</details>
 
 ## RESUMO COMPLETO
 

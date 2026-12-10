@@ -164,16 +164,9 @@ E nesse momento, num apartamento de Heywood ou num corredor da Arasaka ou numa e
 
 ## Sessões em que aparece
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 - [[S02E18 - Onde os Sonhos Escapam]]
 - [[S02E19 - Salto de Fé]]
 - [[S02E20 - Sombra no Espelho]]
 - [[S02E22 - Cacos de Realidade]]
 - [[S02E25 - Tempos Diferentes]]
 - [[S02E26 - Prisioneiras de mundos distintos]]
-
-
-</details>

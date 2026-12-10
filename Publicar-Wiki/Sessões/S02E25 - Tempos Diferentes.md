@@ -25,14 +25,7 @@ Ouvintes: Dota, Renzen
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Greeze conduz Joane Aux por Heywood no tempo congelado do Dong-Jing para recuperar a câmera de Mag Mendoza e planejar a infiltração fotográfica no Mosteiro. Em paralelo, Nala/Oneira adentra o sonho do Senhor X e é designada para missão médica solo em Pacifica, onde enfrenta a resistência de Santorua e convence-o a visitar Bastien na X-Corp.
-
-
-</details>
 
 ## RESUMO COMPLETO
 
