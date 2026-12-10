@@ -14,5 +14,6 @@ title: Sessões
 | 13/10/2026 | [[S02E19 - Salto de Fé]] | <a href="https://www.youtube.com/watch?v=IFMLxigSg0I" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
 | 07/10/2026 | [[S02E18 - Onde os Sonhos Escapam]] | <a href="https://www.youtube.com/watch?v=uRv6JYSK6mU" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
 | 28/09/2026 | [[S02E17 - Sob a Pele]] | <a href="https://www.youtube.com/watch?v=88PR_u3ndr4" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
+| 18/06/2026 | [[S02E03 - Propostas Opostas]] | <a href="https://www.youtube.com/watch?v=feQKfnFR0UI" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
 | 10/06/2026 | [[S02E02 - O Acidente, o Hospital e a Oportunidade]] | <a href="https://www.youtube.com/watch?v=r6zHZkNUByY" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
 | 29/05/2026 | [[S02E01 - Renascimento]] | <a href="https://www.youtube.com/watch?v=_1LQuX-ikUc" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/youtube" alt="Assistir no YouTube" width="24"></a> |
