@@ -1227,3 +1227,18 @@ Roque: Mas eu vou preparar isso na próxima sessão. Mas na próxima sessão voc
 Luiz: fechado
 Roque: Vamos lá, bate-papo!
 Luiz: é isso ai cara, pra gente é isso ai
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Avo
+- Richard (motorista de Phoenix)
+
+### NPCs apenas citados
+
+- Nenhum.
+
+### Personagens de jogador que não participaram mas foram citados
+
+- Nenhum.

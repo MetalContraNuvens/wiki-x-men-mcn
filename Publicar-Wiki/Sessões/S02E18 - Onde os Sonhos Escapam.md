@@ -2284,3 +2284,23 @@ Roque: depois eu continuo sim a rosa está no teu cabelo vamos lá
 
 
 </details>
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Arthur
+- Bastien
+- Trixie
+- Nobody
+
+### NPCs apenas citados
+
+- Elias Ward (Senhor X)
+- Ives
+- Arkan
+
+### Personagens de jogador que não participaram mas foram citados
+
+- [[Personagens/Mael|Mael]]
+- [[Personagens/Greeze|Greeze]]

@@ -998,3 +998,25 @@ Kojiro: Pode ser, Rafa. Me puxa pra cima aí.
 
 
 </details>
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Jade
+- Viktor Hale
+- Lin Mei
+- Nobody
+
+### NPCs apenas citados
+
+- Maya (Mímica)
+- Richard Night
+- Elias Ward (Senhor X)
+- Helena (tia de Marianne)
+
+### Personagens de jogador que não participaram mas foram citados
+
+- [[Personagens/Alec|Alec]]
+- [[Personagens/Greeze|Greeze]]
+- [[Personagens/Sofia|Sofia]]

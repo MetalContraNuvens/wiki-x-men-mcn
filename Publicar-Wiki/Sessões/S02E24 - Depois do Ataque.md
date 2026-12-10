@@ -1282,3 +1282,25 @@ Kojiro: Porra, eu criei tanta expectativa.
 
 
 </details>
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Senhor X (Elias Ward)
+- Bart Galvani
+- Julio
+- Lin Mei
+- Valérie (Mímica)
+
+### NPCs apenas citados
+
+- Yuriko Sato (Inkeyes)
+- Stephanie
+- Silas
+- Trixie
+
+### Personagens de jogador que não participaram mas foram citados
+
+- [[Personagens/Greeze|Greeze]]
+- [[Personagens/Nala|Nala]]

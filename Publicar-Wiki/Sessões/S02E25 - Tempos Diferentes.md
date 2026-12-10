@@ -1209,3 +1209,26 @@ Fernando: Beleza.
 
 
 </details>
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Joane Aux
+- Senhor X (Elias Ward)
+- Santorua (Flávio Araújo)
+- Camille
+
+### NPCs apenas citados
+
+- Mag Mendoza
+- Don Matteo Mendoza
+- Bart Galvani
+- Mímica
+- Bastien Valois
+- Silas
+
+### Personagens de jogador que não participaram mas foram citados
+
+- [[Personagens/Alec|Alec]]
+- [[Personagens/Sofia|Sofia]]
