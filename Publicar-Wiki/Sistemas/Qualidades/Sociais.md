@@ -363,7 +363,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### ARGUMENTADOR
 >
-> _Exige [[Sistemas/Qualidades Habilidade|Astuto]] e Astúcia 5_
+> _Exige [[Sistemas/Qualidades/Habilidades|Astuto]] e Astúcia 5_
 >
 > _Você é sempre tem um argumento a mais ao seu favor, articulando os fatos ao seu favor._
 >
@@ -395,11 +395,11 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### ESCULTOR DE IDEIAS
 >
-> _Exige [[Sistemas/Qualidades Habilidade|Professor Nato]]_
+> _Exige [[Sistemas/Qualidades/Habilidades|Professor Nato]]_
 >
 > _Seus ensinamentos são atrelados de significados profundos, gerando admiração de seus alunos e tornando-os mais suscetíveis a sua influência._
 >
-> _Sistema:_ Você recebe uma nova iniciativa de intriga "Esculpir Mente". Em uma intriga onde você exerceu seus ensinamentos sobre um alvo (através da Qualidade "[[Sistemas/Qualidades Habilidade|Professor Nato]]" ou qualquer intriga que represente um aprendizado para ele, dando interpretação para o uso de Tagarelar ou Manipular) faça um teste de Persuasão ou Manipulação com Charme contra o passivo de Dedicação do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de Manipular e Tagarelar.
+> _Sistema:_ Você recebe uma nova iniciativa de intriga "Esculpir Mente". Em uma intriga onde você exerceu seus ensinamentos sobre um alvo (através da Qualidade "[[Sistemas/Qualidades/Habilidades|Professor Nato]]" ou qualquer intriga que represente um aprendizado para ele, dando interpretação para o uso de Tagarelar ou Manipular) faça um teste de Persuasão ou Manipulação com Charme contra o passivo de Dedicação do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de Manipular e Tagarelar.
 >
 > ### INCISIVO
 >
@@ -411,7 +411,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### PENSAMENTO CONTÍNUO
 >
-> _Exige [[Sistemas/Qualidades Habilidade|Palácio Mental]]_
+> _Exige [[Sistemas/Qualidades/Habilidades|Palácio Mental]]_
 >
 > _Tudo que falamos é escrito, tudo que fazemos descrito, nas paginas de livros chamados livros da vida. Essas paginas da historia de cada um e da sua própria sempre estão a sua vista, carregadas em sua mente seja quando acorda, seja quando vai dormir._
 >
