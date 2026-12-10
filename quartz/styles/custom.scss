@@ -110,28 +110,19 @@ body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
 
 /* Catálogos de qualidades (todas as páginas): compacto dentro da qualidade, espaçado entre qualidades.
    Padrão: título, Exige, descrição e Sistema "coladinhos"; o espaço fica só entre uma qualidade e a próxima.
-   Vale para Sociais, Fortuna, Habilidade e Marciais. */
-body[data-slug="sistemas/qualidades/sociais"] article h3,
-body[data-slug="sistemas/qualidades-fortuna"] article h3,
-body[data-slug="sistemas/qualidades-habilidade"] article h3,
-body[data-slug="sistemas/qualidades-marciais"] article h3 {
+   Vale para qualquer página que use callouts de categoria com qualidades em ### (Sociais, Fortuna, Habilidade, Marciais).
+   Não usa slug: o padrão segue a estrutura, não o caminho do arquivo. */
+.callout-content > h3 {
   margin-top: 1.75rem;
   margin-bottom: 0.15rem;
 }
 
-body[data-slug="sistemas/qualidades/sociais"] article .callout-content > h3:first-child,
-body[data-slug="sistemas/qualidades-habilidade"] article .callout-content > h3:first-child,
-body[data-slug="sistemas/qualidades-marciais"] article .callout-content > h3:first-child {
+.callout-content > h3:first-child {
   margin-top: 0;
 }
 
-body[data-slug="sistemas/qualidades/sociais"] article h3 + p,
-body[data-slug="sistemas/qualidades/sociais"] article p + p,
-body[data-slug="sistemas/qualidades-fortuna"] article p + p,
-body[data-slug="sistemas/qualidades-habilidade"] article h3 + p,
-body[data-slug="sistemas/qualidades-habilidade"] article p + p,
-body[data-slug="sistemas/qualidades-marciais"] article h3 + p,
-body[data-slug="sistemas/qualidades-marciais"] article p + p {
+.callout-content > h3 + p,
+.callout-content > p + p {
   margin-top: 0.15rem;
   margin-bottom: 0.15rem;
 }
