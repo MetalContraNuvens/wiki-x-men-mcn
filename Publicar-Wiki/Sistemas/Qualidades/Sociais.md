@@ -1,5 +1,5 @@
 ---
-title: "Qualidades Sociais (Adaptação 1997)"
+title: "Qualidades Sociais"
 description: "Catálogo de qualidades sociais — Persuasão, Manipulação, Lidar com Animais, Idioma, Sentir Motivação, Vontade e Status — adaptado para X-Men 97 / Coronado City 1997."
 aliases: ["Sistemas/Qualidades Social"]
 ---
