@@ -145,7 +145,7 @@ aliases: ["Combate", "Sistemas/Sistema de Combate"]
 > #### ⚔ REMOVER ARMA EMPALADA
 >
 > - **Custo:** Ação Primária.
-> - **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Tratar Ferimento** (Dificuldade $9 + \frac{1}{3}\text{[[Sistemas/Resolução de Cenas/Combate#a-equação-matriz-de-dano-|VA]]}$).
+> - **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Tratar Ferimento** (Dificuldade $9 + \frac{1}{3}$ [[Sistemas/Resolução de Cenas/Combate#a-equação-matriz-de-dano-|VA]]).
 >   - A tentativa bem-sucedida causa 1 Ferimento ou [[Sistemas/Resolução de Cenas/Combate#barra-de-lesões-vigor---1|Lesão]].
 >   - Uma **Falha Crítica** causa obrigatoriamente 1 **[[Sistemas/Resolução de Cenas/Combate#barra-de-lesões-vigor---1|Lesão]]**.
 >
@@ -360,26 +360,26 @@ aliases: ["Combate", "Sistemas/Sistema de Combate"]
 > #### 🏃‍♂️ CORRIDA
 >
 > - **Custo:** Ação Primária.
-> - **Efeito:** Projeta o maior deslocamento no turno, equivalente a **$3 \times \text{[[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]]}$** (multiplicação aplicada antes de penalidades de Volume ou Terreno).
->   - Qualquer ataque feito contra ou pelo personagem após se mover pelo menos $1 \times \text{[[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]]}$ sofre **-1D na rolagem de Ataque**.
->   - Soma $+1 \times \text{[[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]]}$ adicional ao deslocar-se para: _Fugir_ (afastar-se); _Matar/Conter_ (alcançar alvo); _Guardar_ (alcançar protegido).
+> - **Efeito:** Projeta o maior deslocamento no turno, equivalente a **$3 \times$ [[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]]** (multiplicação aplicada antes de penalidades de Volume ou Terreno).
+>   - Qualquer ataque feito contra ou pelo personagem após se mover pelo menos $1 \times$ [[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]] sofre **-1D na rolagem de Ataque**.
+>   - Soma $+1 \times$ [[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]] adicional ao deslocar-se para: _Fugir_ (afastar-se); _Matar/Conter_ (alcançar alvo); _Guardar_ (alcançar protegido).
 >
 > #### 🏃‍♂️ MOVIMENTO
 >
 > - **Custo:** Ação Secundária.
-> - **Efeito:** Deslocamento simples de até $1 \times \text{[[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]]}$ em terreno desobstruído. Terrenos complexos que exijam testes (Escalar, Salto, Equilíbrio) concedem apenas 1m de movimento por GS obtido no teste.
+> - **Efeito:** Deslocamento simples de até $1 \times$ [[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]] em terreno desobstruído. Terrenos complexos que exijam testes (Escalar, Salto, Equilíbrio) concedem apenas 1m de movimento por GS obtido no teste.
 >
 > #### 🏃‍♂️ ESQUIVAR / CAIR
 >
 > - **Custo:** Reação.
-> - **Efeito:** Caso não tenha realizado manobra de deslocamento na rodada, pode mover-se até $\frac{\text{[[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]]}}{2}$ ou jogar-se no chão para evitar um ataque.
+> - **Efeito:** Caso não tenha realizado manobra de deslocamento na rodada, pode mover-se até $\frac{1}{2} \times$ [[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]] ou jogar-se no chão para evitar um ataque.
 >   - Teste de **Agilidade com Rapidez** com modificadores de [[Sistemas/Resolução de Cenas/Combate#defesa-de-combate-dc-passiva|DC]]. O resultado substitui a [[Sistemas/Resolução de Cenas/Combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o ataque.
 >   - Se a esquiva não provocar uma Falha Crítica no atacante, o personagem deve aceitar 1 [[Sistemas/Resolução de Cenas/Combate#-fadiga|Fadiga]] ou cair no chão sofrendo 1 Ferimento/[[Sistemas/Resolução de Cenas/Combate#barra-de-lesões-vigor---1|Lesão]].
 >
 > #### 🏃‍♂️ PROTEGER
 >
 > - **Custo:** Reação.
-> - **Efeito:** Move-se até $\frac{\text{[[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]]}}{2}$ (ou $1 \times \text{[[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]]}$ se estiver na Intenção _Guardar_) para interceptar um ataque direcionado a um aliado, abrindo mão da Agilidade na sua própria [[Sistemas/Resolução de Cenas/Combate#defesa-de-combate-dc-passiva|DC]].
+> - **Efeito:** Move-se até $\frac{1}{2} \times$ [[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]] (ou $1 \times$ [[Sistemas/Resolução de Cenas/Combate#movimento-passivo-mov|MOV]] se estiver na Intenção _Guardar_) para interceptar um ataque direcionado a um aliado, abrindo mão da Agilidade na sua própria [[Sistemas/Resolução de Cenas/Combate#defesa-de-combate-dc-passiva|DC]].
 >   - Se o atacante não tiver alcance para ajustar o golpe, é obrigado a atacar o protetor.
 >   - Se o atacante mantiver o alvo original, o protetor atua como _Obstáculo Médio/Maior_. Se o ataque falhar no alvo original mas superar a [[Sistemas/Resolução de Cenas/Combate#defesa-de-combate-dc-passiva|DC]] do protetor, este sofre o dano.
 >
@@ -530,9 +530,9 @@ aliases: ["Combate", "Sistemas/Sistema de Combate"]
 >
 > ### Tabela de Capacidade de Absorção por Graduação em Vigor
 >
-> | Graduação em Vigor | Saúde (3x Vig) | [[Sistemas/Resolução de Cenas/Combate#barra-de-ferimentos-1x-vigor|Ferimentos]] (Max Vig) | [[Sistemas/Resolução de Cenas/Combate#barra-de-lesões-vigor---1|Lesões]] Máximas (Vig - 1) | Capacidade Máxima de Abs. de Dano |
+> | Graduação em Vigor | Saúde (3x Vig) | [Ferimentos](#barra-de-ferimentos-1x-vigor) (Max Vig) | [Lesões](#barra-de-lesões-vigor---1) Máximas (Vig - 1) | Capacidade Máxima de Abs. de Dano |
 > | :----------------: | :------------: | :------------------: | :----------------------: | :-------------------------------: |
-> | **Vigor 1** | 3 | 3 (1x3) | 0 (Morte na 1ª [[Sistemas/Resolução de Cenas/Combate#barra-de-lesões-vigor---1|Lesão]]) | **6 Dano** |
+> | **Vigor 1** | 3 | 3 (1x3) | 0 (Morte na 1ª [Lesão](#barra-de-lesões-vigor---1)) | **6 Dano** |
 > | **Vigor 2** | 6 | 6 (2x3) | 1 (1x2) | **14 Dano** |
 > | **Vigor 3** | 9 | 9 (3x3) | 2 (2x3) | **24 Dano** |
 > | **Vigor 4** | 12 | 12 (4x3) | 3 (3x4) | **36 Dano** |
@@ -602,7 +602,7 @@ aliases: ["Combate", "Sistemas/Sistema de Combate"]
 > | **Dano da Arma (A)**                                      |             -1             |                                     0                                      |    +1    |       +2       |
 > | **Modificador de Ataque**                                 |             -1             |                                     0                                      |    +1    |       +2       |
 > | **Volume**                                                |             +1             |                                     0                                      |    -1    |       -2       |
-> | **[[Sistemas/Resolução de Cenas/Combate#a-equação-matriz-de-dano- | Valor de Armadura (VA)]]** | $-\frac{1}{3}\text{[[Sistemas/Resolução de Cenas/Combate#a-equação-matriz-de-dano- |  VA]]}$  |       0        | $+\frac{1}{3}\text{[[Sistemas/Resolução de Cenas/Combate#a-equação-matriz-de-dano- | VA]]}$ | $+\frac{2}{3}\text{[[Sistemas/Resolução de Cenas/Combate#a-equação-matriz-de-dano- | VA]]}$ |
+> | **[Valor de Armadura (VA)](#a-equação-matriz-de-dano-)** | $-\frac{1}{3}$ [VA](#a-equação-matriz-de-dano-)  |       0        | $+\frac{1}{3}$ [VA](#a-equação-matriz-de-dano-) | $+\frac{2}{3}$ [VA](#a-equação-matriz-de-dano-) |
 > | **Penetrante**                                            |            -50%            |                                     0                                      |   +25%   |      +50%      |
 > | **Estilhaçar**                                            |            -50%            |                                     0                                      |   +25%   |      +50%      |
 > | **Alcance Máximo**                                        |            50m             |                                    100m                                    |   200m   |      400m      |
