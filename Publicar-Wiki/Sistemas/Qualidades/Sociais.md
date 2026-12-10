@@ -38,7 +38,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Quando você fizer uma iniciativa de Coação em um alvo preso e indefeso, você também acumula os benefícios de Tagarelar por grau de sucesso.
 >
-
 > ### ASSUSTADOR
 >
 > _Exige Carismático em Intimidar_
@@ -161,7 +160,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Incitar ou Provocar, você trata os dados de bônus como dados de teste.
 >
-
 > ### INTRIGA DIFUSA
 >
 > _Exige Impassível_
@@ -188,7 +186,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Seu animal recebe uma nova iniciativa de intriga "Mostrar os Dentes". Em uma intriga onde a fera está presente e faça parte da interação de forma ameaçadora como forma de apoio ao seu companheiro. Teste de Atletismo com Força contra Passivo de Coragem. Falha Crítica: -2B nas manobras de influência do aliado até o final da intriga. Falha: Sem Efeito. 1 grau de sucesso: Some metade da sua graduação em Atletismo arredondado para baixo por grau de sucesso de Mostrar os Dentes. 2 graus de sucesso: +1B de Apoio para cada graduação em Intimidar. 3 graus de sucesso: O interlocutor terá a menor VP, caso vocês estejam usando Tratamentos diferentes com ele. 4 graus de sucesso: Seu aliado pode usar a sua Influência naquela manobra no lugar da dele.
 >
-
 
 > [!note]- 🔤 Idioma
 > ### CONFUNDIR
@@ -231,7 +228,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Você pode ler qualquer idioma no qual possua pelo menos 1 graduação. Quando for exposto a um idioma com o qual não está familiarizado, você pode fazer um teste de Astúcia com Decifrar Formidável (9) para textos na qual você tem tempo para analisar ou Difícil (15) para compreender uma fala espontânea. Em caso de sucesso, você recebe 1 graduação no idioma durante a intriga para cada grau de sucesso no teste.
 >
-
 > ### LEITOR DINÂMICA
 >
 > _Exige Leitor Voraz, Decifrar 2B_
@@ -274,7 +270,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Você pode rolar Astúcia com Empatia no lugar da Percepção com Empatia para Sentir Motivação ou qualquer outra iniciativa de intriga com Percepção com Empatia que não houver dificuldade situacional por visibilidade do interlocutor.
 >
-
 > ### ANÁLISE DE PERFIL
 >
 > _Exige Diplomata Cauteloso, Astúcia 6, Empatia 2B_
@@ -309,7 +304,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Aumente sua Compostura em 2 para cada dado de bônus que você designou para Dedicação.
 >
-
 > ### INDOMÁVEL
 >
 > _Exige Valente, Coragem 2B_
@@ -439,10 +433,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Você pode aceitar uma frustração por turno de intriga para resistir a influências de intriga, mesmo quando não for contrário aos seus traços de personalidade (motivação/objetivo/vicio/virtude), quando você acreditar que o resultado é um sinal de fraqueza. Além disso você pode recuperar uma frustração sempre que reforçar o temor das pessoas em relação a você.
 >
-
----
-
-_Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-matria.travelrpg.com/p/qualidades-social.html), adaptado para X-Men 97 / Coronado City 1997._
 > ### OZYMANDIAS
 >
 > _Exige Argumentador e Astúcia 6_
@@ -451,3 +441,5 @@ _Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-ma
 >
 > _Sistema:_ Exibindo sua superioridade intelectual sobre seus oponentes, você pode fazer uma Intimidação rolando Astúcia com Intimidar.
 >
+---
+_Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-matria.travelrpg.com/p/qualidades-social.html)_
