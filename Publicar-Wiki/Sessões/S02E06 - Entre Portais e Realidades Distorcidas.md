@@ -1,6 +1,6 @@
 ---
 title: "S02E06 — Entre Portais e Realidades Distorcidas"
-description: "Nala e Mael se reencontram na Torre X enquanto Dante distorce a realidade no escritório de Phoenix, e Sofia abre um portal instável revelando uma boate em Japatown onde Bia pode estar."
+description: "Nala e Mael se reencontram na Torre X enquanto Sofia descobre pistas sobre a desaparecida Bia e o escritório de Phoenix é distorcido pelo poder caótico de Dante."
 aliases: ["S02E06"]
 youtube: "https://www.youtube.com/watch?v=z4kgIPASTgc"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-6"
@@ -21,31 +21,42 @@ Ouvintes: leoscra
 
 ## RESUMO RÁPIDO
 
-Nala passa por entrevista de nivelamento com Valerie Dupont na Torre X, revelando seus sonhos misteriosos e recebendo um pincel de maquiagem para tentar conexão onírica. Enquanto isso, Sofia presencia a aula de Elias Ward interrompida pela invasão do Tritão na Humanity First. No escritório de Phoenix, Greeze investiga arquivos e descobre que Phoenix herdou a fortuna do banqueiro Nash Morgan suspeitamente, além de andares secretos no prédio. Dante sofre um surto acreditando estar em um pesadelo, e sua instabilidade emocional ativa um poder caótico que distorce fisicamente o escritório. O avô de Nala e Mael chega no caos e sofre metamorfose involuntária que o rejuvenesce. Por fim, Sofia abre um portal instável que revela uma boate em Japatown onde a desaparecida Bia pode estar.
+Nala passa por entrevista de nivelamento com Valerie Dupont na Torre X e reencontra o irmão Mael no dormitório, onde ambos compartilham experiências oníricas e Mael demonstra controle sobre o vento. Paralelamente, Sofia recebe instruções de Elias Ward sobre responsabilidade mutante, espiona uma conversa sobre Nala e abre um portal instável que revela uma boate em Japatown onde a desaparecida Bia pode estar. No escritório de Phoenix, Greeze investiga enquanto o tempo está congelado e descobre indícios de que Phoenix herdou a fortuna do banqueiro Nash Morgan de forma suspeita, além de andares secretos no prédio. A situação se agrava quando Dante sofre um surto acreditando estar em um pesadelo; Phoenix tenta telepatia para controlá-lo, mas a instabilidade de Dante distorce fisicamente o escritório, transformando-o no quarto de Dante. O avô de Nala e Mael chega no caos e sofre uma metamorfose involuntária que o rejuvenesce, deixando todos diante de uma realidade imprevisível.
 
 ## RESUMO COMPLETO
 
 ### 1. CONTEXTO E ABERTURA
 
-A sessão retoma múltiplas tramas paralelas. Na Torre X, Nala (Fernando) finaliza sua entrevista de nivelamento com Valerie Dupont, onde compartilha detalhes sobre o confronto na Praça de Tungstênio, o desaparecimento do irmão Mael e seus sonhos — incluindo um onde "derrotou a doença" do irmão caçula Zuri e outro onde localizou um amigo baleado em um castelo no quinto andar. Valerie, revelando ter sofrido acidente que a deformou na juventude, aceita o pincel de maquiagem de Nala para tentar conexão onírica. Nala recebe orientações burocráticas e decide voltar para casa à noite.
-
-Em paralelo, Sofia (Renzen) tem aula particular com Elias Ward, que enfatiza a responsabilidade coletiva dos mutantes e revela a existência de uma equipe de contenção de danos (antiga, hoje reduzida a Mímica). A aula é interrompida quando o computador de Elias detecta o Tritão (Victor) causando confusão no saguão da Humanity First. Elias dispensa Sofia, que usa um portal para espionar a conversa entre Elias e Mímica — ouvindo ordens para vigiar Nala. Depois, Sofia liga para Marianne (Kojiro), faz um retrato-falado da mutante ômega "Julie/Felipa" e abre um portal para localizar Bia, revelando uma boate em Japatown.
+A sessão retoma com Nala na Torre X após burocracia corporativa. Ela é conduzida por Sofia Holloway e Valerie Dupont à Academia X, onde Valerie realiza entrevista de nivelamento em sala isolada e acolhedora. Valerie reforça que a vaga já é garantida e busca compreender as ambições de Nala. Nala relata sua trajetória em Pacífica, a segregação, o peso cultural, o avô Jean Batiste, a violência dos levantones e a discriminação no centro, mas omite o despertar mutante, o confronto na Praça de Tungstênio e o paradeiro do irmão Mael. Valerie insiste nos eventos da praça; Nala descreve o ataque policial, a fuga pelo metrô e a separação de Mael. Revela que Mael ligou, mas não conversaram sobre seu paradeiro; Valerie informa que ele está com o Sindicato da Orla no Porto e que a inscrição permanece aberta até o fim do ano. Nala menciona sonhos recentes: em um, foi levada por ventos a um castelo onde viu um amigo baleado em coma e soube sua localização hospitalar; em outro, lutou contra um monstro representando a doença do irmão caçula Zuri e, ao derrotá-lo, Zuri amanheceu melhor. Valerie compartilha seu próprio trauma — acidente que a deformou, sonhos de trocar de rosto — e aceita um pincel de maquiagem de Nala para tentar conexão onírica. Nala pergunta se pode indicar alguém; Valerie diz que sim. Nala recebe orientações sobre grade horária e segue para seus aposentos.
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
 
-**Investigação de Greeze no escritório de Phoenix**  
-Greeze (Caio) usa seu poder de parar o tempo ("castelo vazio") para investigar o escritório de Phoenix Morgan (Luiz) enquanto este recebe atendimento da Trauma Team. Com testes heroicos de astúcia, Greeze descobre: livros complexos sobre civilizações antigas, DNA, medicina, arqueologia e dessecamento de cadáveres — todos com marcas de leitura genuínas; arquivos digitais mostrando que Phoenix herdou a fortuna do banqueiro Nash Morgan (dono do Banco Morgan, maior que a Humanity First) e fundou a empresa este ano usando procuração antes da morte do avô; ausência total de itens pessoais (fotos, hobbies); uma academia com um leg press virado de cabeça para baixo com todos os pesos; apartamentos usados recentemente mas sem marcas pessoais; e andares secretos inacessíveis pelo elevador convencional (subsolo e cobertura).
+**Sofia e Elias Ward**  
+Sofia tem aula particular com Elias Ward, que enfatiza o uso natural de poderes dentro da X-Corp, mas a responsabilidade de não expô-los fora para evitar perseguição coletiva. Ward recebe ligação de Phoenix (CEO da Humanity First) sobre Tritão (Victor) causando confusão no saguão da Humanity First. Ward monitora por câmeras: vê Tritão e um jovem de cabelo branco na multidão, som de metal retorcendo vindo do subsolo, helicóptero da Trauma Team acionado pelo próprio Phoenix. Phoenix aparece no elevador com um jovem sem paletó. Ward dispensa Sofia, mencionando uma "equipe de contenção de danos" que já foi maior e hoje conta com Mímica como veterana. Sofia deixa o lápis cair sob a cadeira de Ward, abre portal para recuperá-lo, mas o portal vai para local fechado; ouve Ward pedindo a Mímica que vigie Nala e que ele falará com Tritão sozinho. Sofia tenta abrir portal para o "mundo branco" vivido antes, mas falha; decide ir ao dormitório encontrar Nala.
+
+**Mael e o Sindicato**  
+Diogo (Mael) sai do prédio da Humanity First com Tritão (Victor Constantini) em van rumo à X-Corp. Tritão explica que foi atrás de Nash Morgan (mutante, ex-banqueiro, avô de Phoenix), desconfia que foi morto ou traído por Arasaka, e vai cobrar explicações de Ward. Ensina Mael a fazer "retirada estratégica": se der merda em público, passar pela X-Corp para que Ward cubra os rastros. Na X-Corp, entram no elevador direto ao escritório de Ward. Ward confirma que Nash está vivo e rejuvenesceu; Tritão quer "arrancar o couro" dele, mas Ward impede, citando imunidade. Mael pede para ver a irmã; Ward e Tritão concordam. No elevador, Tritão avisa que Ward "ouve tudo" e diz a Mael: "não abaixe a cabeça, peito estufado, você tá comigo agora".
+
+**Reencontro dos irmãos**  
+Sofia chega aos aposentos de Nala; conversam sobre aulas, moradia, artes. Mael aparece; irmãos se abraçam. Nala questiona por que recusou a oferta; Mael diz que está seguro, o avô sabe, e entrega um colar para dar à mãe e a Zuri. Nala pede que durma para poderem conversar em sonho. Mael menciona que o chefe de Nala (Phoenix) é "diferente"; Nala não sabe que é mutante. Mael demonstra poder: abre a janela e impulsiona vento para dentro, bagunçando cortinas e papéis, olhos ficando brancos. Nala reconhece como sobrenatural. Conversam sobre sonhos compartilhados e confirmam que ambos são mutantes. Mael sugere conversar em local mais seguro, despede-se e volta para o Sindicato; Nala decide voltar para casa.
+
+**Sofia e Marianne**  
+Sofia abre portal para o banheiro do dormitório, chega antes de Mímica. Liga para Marianne à noite; conversam sobre aulas, exposição de arte adiada, e Marianne pede retrato falado de uma mutante "Epsilon" (Felipa/Julie) que a procurou no bar. Sofia descreve; Marianne desenha com auxílio de empatia, resultando em retrato fiel embora a aparência seja "esquisita". A mutante é nível ômega com poder de fazer esquecê-la. Sofia planeja usar o retrato para não esquecer ao abordá-la. Marianne revela que Bia está desaparecida há mais de um mês. Sofia abre portal para Bia a partir do quarto de Marianne; portal instável, brilhante, revela interior de boate em Japatown (China Town) com pessoas dançando. Marianne identifica estilo de decoração oriental. Decidem esperar até mais tarde para tentar portal menor apenas para visão. Marianne usa poder "Chroma" para extrair tristeza de Sofia (codinome Neon), transformando-a em tinta que cria forma e personalidade ("Leão") no chão; Sofia deixa de sentir tristeza instantaneamente.
+
+**Greeze no escritório de Phoenix**  
+Caio (Greeze) usa poder de parar tempo ("castelo vazio") para investigar escritório de Phoenix Morgan na Humanity First. Com testes heroicos de astúcia, vasculha gavetas (documentos administrativos, finanças, nenhum item pessoal), prateleiras (livros complexos sobre civilizações antigas, DNA, medicina, arqueologia, antropologia, com marcas de leitura real), computador (senha "Segundo", acesso parcial: arquivos mostram Phoenix como herdeiro de Nash Morgan, banqueiro, fundador da Humanity First este ano usando procuração antes da morte do avô). Greeze deduz que o escritório é de fachada; há andares secretos inacessíveis pelo elevador convencional. Explora pelo poço do elevador: encontra academia com aparelho (leg press) de cabeça para baixo e intacto, área médica, apartamentos usados recentemente mas sem itens pessoais (escova de dente, sem fotos), cheiro de concreto e tinta nova. Nota andares que o elevador não alcança (subsolo e topo). Retorna à posição exata junto a Phoenix (teste de memória difícil, 1 grau).
 
 **Surto de Dante e distorção da realidade**  
-Dante (Edilson), acreditando estar em um pesadelo, tenta "acordar" fechando os olhos com força. Phoenix tenta telepatia para ler Greeze e controlar Dante, mas a instabilidade emocional de Dante ativa um poder caótico que começa a distorcer fisicamente o escritório: papel de parede rasga, lâmpadas explodem mas continuam acesas, janela panorâmica vira parede de cimento com janela comum, mesa vira cama, o escritório encolhe e se transforma no quarto de Dante. Greeze (Luiz), com 5 graus em leitura neural, percebe que a bioeletricidade de Dante passou pela "linha do caos" (entropia cósmica), alterando o que já foi feito — não criando, mas modificando retroativamente. O poder está incontrolado: qualquer ação pode ter alvo ou efeito oposto.
-
-**Chegada do avô e metamorfose**  
-Avo (Dota) chega errando o botão do elevador. Ao entrar, vê Phoenix de braços abertos (posição de "lorde no trono") e Dante sentado, ambos confusos. Avo, abalado por trauma recente e pesando defeitos de orgulho/ação, entra em indecisão adolescente e sua metamorfose se ativa involuntariamente: rejuvenesce para forma adulta jovem, sangra pelo nariz e a pele ganha oleosidade/espinhas (2 ferimentos). Greeze, em overclock, analisa que o caos se espalhou pela sala e sai de Dante, mas não desaparece — a realidade continua se alterando.
+Edilson (Dante) e Luiz (Greeze) estão no escritório com Phoenix. Dante entra em pânico, acredita estar em sonho, tenta acordar. Luiz usa telepatia (indução bioelétrica, dificuldade 15, 5 graus) para ler Dante e controlar suas ações: faz Dante sentar, pedir desculpas, usar charme e convencimento. Dante resiste internamente; sua mente reflete as ondas de Luiz, prendendo Luiz no corpo de Dante por um momento. Phoenix tenta telepatia em Greeze; a instabilidade de Dante ativa poder caótico que distorce o escritório: papel de parede rasga, lâmpada explode mas continua acesa, janela de vidro vira cimento e encolhe, mesa vira cama, escritório encolhe e se transforma no quarto de Dante. O avô (Avo) chega, confuso, vê Phoenix de braços abertos, Dante sentado, Greeze de costas. Avo, metamorfo, entra em indecisão e ativa metamorfose involuntária: rejuvenesce, sangra pelo nariz, pele muda. Greeze (Luiz) analisa com overclock: o caos viajou pela "linha do caos" (entropia cósmica), é imprevisível, altera o que foi feito, não cria. O caos saiu de Greeze e se espalhou pela sala. Dante é a fonte, parado, não afetado. Greeze considera desligar a vontade de Dante via telepatia, ou pedir a Caio para parar o tempo e levar ele e o avô para espaço temporal. Edilson (Dante) fecha os olhos com força, faz teste de astúcia com memória difícil, reconstrói causalidade do dia e tem convicção de que não é sonho; ao abrir os olhos, o lugar será seu quarto. A sessão encerra com a realidade distorcendo-se, o avô rejuvenescido e todos diante de consequências imprevisíveis.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
-Greeze tenta telepatia superficial em Dante para "desligar a vontade dele" (causadora do caos), mas Roque alerta que o output é imprevisível. Greeze então envia comando telepático a si mesmo (Caio) para levar ele e Avo ao "espaço temporal" (parar o tempo) e ganhar margem de decisão. Edilson (Dante), com teste difícil de astúcia+memória, reconstrói a causalidade do dia e tem convicção de que não é sonho — percebe linha de causa-efeito conectando o médico estranho, o avô e Phoenix, e vislumbra ramificações futuras que pode mexer mas não prever. Avo, com empatia no Edge, percebe reação de pânico "normal" à sala mudando. A sessão encerra no clímax: escritório virando quarto, avô rejuvenescido, Dante imóvel no centro do caos, e Sofia prestes a tentar portal refinado para a boate em Japatown na próxima sessão.
-
+- Nala e Mael confirmam mutância e conexão onírica; Mael retorna ao Sindicato da Orla, Nala volta para casa em Nova Harbor.
+- Sofia obtém retrato falado de mutante ômega (Felipa/Julie) e localiza possível paradeiro de Bia em boate de Japatown via portal instável; planeja nova tentativa à noite.
+- Greeze descobre que Phoenix herdou fortuna de Nash Morgan (banqueiro) e fundou Humanity First recentemente; escritório é fachada, há andares secretos no prédio.
+- Poder caótico de Dante distorce fisicamente o escritório de Phoenix, transformando-o no quarto de Dante; a realidade torna-se instável e imprevisível.
+- Avô de Nala e Mael (Avo) sofre metamorfose involuntária, rejuvenescendo, sangrando pelo nariz.
+- Phoenix, Greeze, Dante e Avo estão no epicentro da distorção; próximos passos envolvem tentar conter o caos ou escapar para espaço temporal.
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/z4kgIPASTgc" title="Vídeo da sessão S02E06" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -334,7 +345,7 @@ Roque: junto.
 Luiz: Porra
 Roque: Eu tava junto contigo
 Luiz: quando vocês fizeram.
-Luiz: Acho que foi o Dota que fez, cara
+Luiz: Eu lembro de ter feito, acho que foi o Dota que fez, cara
 Roque: Sim, foi o Dota,
 Luiz: Ele não botou ali Depois eu monto cada área ali do prédio
 Roque: cara. Tá. Olha só. Eu vou pegar aqui algumas imagens.
@@ -380,7 +391,7 @@ Roque: tem um negócio ali que parece que usou e tal, né? A gente pensa, mas o 
 Caio: é,
 Roque: uma foto aí de parente, nada. O que você encontraria, cara? Ali era do Nash, do tal Nash Morgan, e do Phoenix, né? Mas era mais parecido com aquela coisa de mostrar quem manda, aquela foto grandona assim no meio ali, do corredor ali pra mostrar o estúdio ali e tudo. Não, não.
 Caio: é,
-Roque: Não é junto. E quando eu digo que você encontra assim, imagina que tu encontra um quadro antigo do Nash. Tu encontra uma foto mais recente dele, e assim, em corredores, como se fosse coisa do chefe. Não é no criado mudo, não é no... perto da cama, não é nas partes pessoais
+Roque: Não é junto. E quando eu digo que você encontra assim, imagina que tu encontra um quadro antigo do Nash. Tu encontra uma foto mais recente dele, e assim, em corredores, como se fosse coisa do chefe. Não é no creado mudo, não é no... perto da cama, não é nas partes pessoais
 Caio: é,
 Roque: do... tal qual não tem naquele escritório, entendeu?
 Caio: é,
@@ -679,7 +690,7 @@ Roque: tu só fala isso e vai, vai sair, vai querer ficar, vai falar mais uma co
 Renzen: Não acho que é uma coisa pra se pensar agora. Tira a volta.
 Roque: está muito cedo, de fato. É, e, e aí, cara, logo, logo depois que ele conversa com você, a Mímica volta, calma aí,
 Renzen: Porta.
-Roque: Mímica, ela aparece ali pela, vem pela porta, como deveria ser, e fala assim, é, ela vai, ela vai chegar ali, vai tocar, é, coisa assim, e ela chega realmente na hora que ela vai acabar, tá? A toalha foi interrompida várias vezes, mas ela parece que estava bem cronometrada ali, chega logo depois que a toalha iria acabar. E ela chega ali com uma paixinha ali com várias coisas, ela fala assim, é, sim, eu já tenho gelatórios. Aí ele diz assim, tem notícias da nova, é, eu falo assim, é, e quando a nossa nova aluna, ela ela deu sinais de atividade mutante, aí ela diz assim, bem, eu vou descobrir essa noite. É, talvez, é, ela disse, é, é, ela fez menções a sonhos, ah, eu gostaria de saber mais, é, é, você eh Sofia, você o, Sofia, você pode ir, e eles vão te dispensar ali, mas tu percebe que eles estão falando, né, do, da Nala que tu conversou, uhum,
+Roque: Mímica, ela aparece ali pela, vem pela porta, como deveria ser, e fala assim, é, ela vai, ela vai chegar ali, vai tocar, é, coisa assim, e ela chega realmente na hora que ela vai acabar, tá? A toalha foi interrompida várias vezes, mas ela parece que estava bem cronometrada ali, chega logo depois que a toalha iria acabar. E ela chega ali com uma paixinha ali com várias coisas, ela fala assim, é, sim, eu já tenho gelatórios. Aí ele diz assim, tem notícias da nova, é, eu falo assim, é, e quando a nossa nova aluna, ela ela deu sinais de atividade mutante, aí ela diz assim, bem, eu vou descobrir essa noite. É, tal, eh, ela disse, é, é, ela fez menções a sonhos, ah, eu gostaria de saber mais, é, é, você eh Sofia, você o, Sofia, você pode ir, e eles vão te dispensar ali, mas tu percebe que eles estão falando, né, do, da Nala que tu conversou, uhum,
 Renzen: Vou ali pegar a minha mochila. Eu imagino que eu tava com um lápis, um caderno na mão, ali já que era uma aula, né?
 Roque: uhum,
 Renzen: Quando eu estiver pegando ali a minha mochila, eu vou deixar meu lápis cair ali discretamente debaixo da cadeira da Produtrônia que eu tava, tá? E... Então, então até mais, senhor order. Até mais.
@@ -835,6 +846,9 @@ Diogo: Você só se faz de durão aí.
 Roque: Aí ele fala assim...
 Diogo: Sei que você tá acabado, mal vestido, anda que nem um mendigo de vez em quando. Mas não quer dizer que você seja burro. Eu sou adolescente, filho.
 Roque: Aí ele fala assim...
+Diogo: Não tenho papara língua não. Eu tenho 17 anos.
+Caio: é,
+Roque: Aí ele fala assim...
 Diogo: Paixão não é o correspondido?
 Roque: É... Aí ele diz assim... É na sua idade. Eu era na Fabeto. Eu trabalhava numa mina de carvão. Não. A gente não estudava junto. Aí...
 Diogo: Ué, ela tá aqui.
@@ -843,1593 +857,878 @@ Diogo: E aí eu murmuro assim só pra provocar e você não negou, né?
 Roque: Aí tu vê que ele...
 Diogo: Ó, já descobri aí.
 Roque: Ele dá um sorriso. Um sorriso sacana.
-Diogo: Aí eu que rio quando ele fala assim.
-Roque: Aí ele diz assim, eu sou a porra do Constantini. Aí ele diz assim,
-Diogo: Aí eu lembro... É como um bom adolescente que linha quadrinhos, né? Também. Constantine não era nenhum herói. Tanto que foi condenado ao inferno.
-Roque: eu pareço,
-Diogo: Depende de quem tá olhando.
-Roque: eu pareço um herói pra você.
-Diogo: Aí eu que rio quando ele fala assim.
-Roque: Aí ele diz assim, eu só, é, eu sou só aquele que o diabo tem medo. E aí vocês vão chegar ali no, pro escritório.
-Diogo: Tá.
-Roque: E vocês vão, vão pra lá. Mas, é, é, voltando, que eu falei que você ativar os outros, né, é,
+Diogo: Tá em treta aí.
+Roque: Ele se dá um sorriso sacana, assim. Mas ele não responde.
+Diogo: Eu fico o resto do caminho da descida quieto se ele não falar nada.
+Roque: Aí ele diz assim... Ele parece conceitir. Embora não tenha falado mais nada. E aí ele fala assim... Ele só te dá um último aviso quando vocês estiverem chegando lá. Quando a porta estiver abrindo já. Lembra que aquele tarado fica ouvindo tudo que... É... Fica ouvindo tudo. E ele faz uma menção pra câmera no elevador. Mas obviamente ele não tá falando do elevador só. Aí ele diz...
+Diogo: Eu falo, cara, você é chato igual a minha mãe, não vai pedir juízo também não? Isso é coisa de pai e de mãe.
+Roque: Eu tenho um cara que tem um juízo? Pra pedir juízo pra alguém?
+Diogo: Às vezes não tem também, mas fica enchendo o saco.
+Roque: Aí ele diz assim...
+Diogo: Tá, cara, tá.
+Roque: O que eu vou pedir pra você, Garota, é não abaixar a cabeça. Peito estufado. Você tá comigo agora. Só isso.
+Diogo: Fica na paz e aguenta aí.
+Roque: Eu vou ficar só olhando de longe. Não vou me meter não. Não quero assustar a tua irmãzinha. Mas não demora.
+Diogo: É, com essa cara é bem provável que ela ficaria preocupada mesmo. Vai começar já que eu faço parte de alguma gangue. Eu só faço uns cinco a cabeça e abri a porta ali. Eu procuro ela com o corvo.
+Luiz: Jogo, tu quer ligar pedindo uma pizza, fazer algum sinal com a mão, cara?
+Renzen: Eu acho que o Fernando não tá aí.
+Diogo: Um açaí, né?
+Luiz: Tá precisando de ajuda, qualquer coisa Tu me avisa, cara? Não tem problema, a gente chama a polícia, cara
+Diogo: Pode deixar.
+Roque: Fernando...
+Diogo: Vou dar outra barra aí.
+Roque: Antes do sermão eu te alcançar, Fernando. A... Você tava ali no seu... Seus aposentos. Organizando coisas que você recebeu material. É... Você pode ficar ali. Você viu que... Fernando, me vê? Não sei se tô falando sozinho.
+Luiz: Tô falando sozinho
+Roque: Eu tô falando sozinho.
+Renzen: Tudo bem?
+Roque: Porra, ele respondeu aquela hora. Tá, Fernando. Você tava naqueles aposentos que foram reservados pra você. Você pode ficar aí e dormir essa noite. Ou você pode ir embora. E dormir lá com a tua mãe. Tu tem que ir até a pacífica. Tá muito mais perto. Já tá quase no horário. Já acabou o teu expediente. Tô muito curiosíssimo pra saber o que tá rolando. É... Você... Ah, tem telefone pra casa dela. Caso você queira só ligar. Entendeu? Você tava ali decidindo se iria dormir ali. Ou se você iria voltar. Pra... Pro apartamento que tu arruma pra tua mãe. Quando... O... A Sofia chega ali nos seus aposentos. Fala aí, o Renzen. Tu chegou primeiro que a Mímica, como eu falei.
+Fernando: arrumando algumas coisas ali no dormitório, mas eu também tô com a minha mochila, tá, para sair. Eu respondi, oi, tudo bem. Porque ela não falou nada, só falou. Ah, já sim. A doutora
+Roque: Tá, e o que que tu vai te mandar pro... Pra Sofia? Ah tá, só oi. Continue. Assim que ela...
+Renzen: Já conseguiu resolver as suas aulas? Ah, então.
+Fernando: Valerly, Valerly Dupont, ela conversou comigo, foi bem simpática até. Ela falou que ia organizar isso para mim. Até a próxima aula, acho. Vou começar as aulas. Não sei exatamente, mas também
+Renzen: Então, você não sabe as suas matérias ainda. Se você precisar de ajuda, pode sempre me procurar.
+Fernando: não tem pressa. Até eu me organizar com as coisas aqui do estágio e conhecer tudo que eu preciso. Você mora aqui? Quem é a Mímica? Ah, eu não sabia. Ué, Valerly Dupont, eu vou para casa hoje e a minha
+Renzen: Eu fico mais... É, só me procura. Não, eu... Eu não duvido que essa é a Valéria.
+Roque: Assim que ela pergunta aí se a Mímica chega. Ela chega ali, só ver se tá tudo bem. Ela foi mal. Tô falando Mímica em off, porque tu sabe que a Mímica é off, mas é a velha ali, tá? Uhum. Ela chega ali e a... Vai passar ali e falar, ah menina, que bom que vocês tão se dando bem. O personagem errado é essa personagem.
+Renzen: Por causa que...
+Roque: E ela vai ali pra
+Renzen: Ela muda de... Cara?
+Roque: cumprimentar vocês ali, ah meninas, que bom que vocês tão bem. E ela, é, que bom que vocês tão se dando bem. E fala ali com você aí. Você decidiu ficar... Você decidiu se vai ficar aqui? Nala.
+Fernando: mãe deve estar louca querendo saber tudo. Ah, sim. É que aquele encontro pode ser de qualquer lugar,
+Roque: Ah, sim, mas ainda temos aquele encontro? Ah, entendi. Bem, esperanciosa.
+Fernando: claro, pode acelerar. Ah, você mora longe daqui? Ah, sim. E vocês saem aqui, tem alguma coisa para
+Roque: E... e vocês vão falar mais uma coisa? Ou eu posso acelerar até o idioma que chega aí? Dependente de tempo, tu pode falar
+Renzen: Eu só ia responder ela ali que... Eu não durmo aqui. Eu durmo na minha própria casa. 30 minutos? Nem isso, né? É, New Harbor.
+Roque: Cain e o Harbour.
+Renzen: Tem um monte de coisa.
+Fernando: fazer fora estudar, sabe? Se divertir. Então, qualquer dia, se vocês quiserem, a gente pode
+Renzen: Tem um monte de coisa. Versão. Normalmente eu costumo sair com uma amiga minha que faz faculdade de artes. Que mora lá em... Onde ela mora? Industrial Belt.
+Roque: Industrial Badge.
+Renzen: Eu acho que...
+Fernando: fazer alguma coisa. Eu gosto de escrever. Eu escrevo alguns contos. É mais fantasia,
+Renzen: Sim, sim. Podemos marcar. Ela é pintora. Ela gosta bastante de artes. Você gosta de artes? Gosta de escrever? Você escreveu algum romance? Eu começo a colocar a mão
+Fernando: não necessariamente romance. Mas, Mael, o que você está fazendo aqui? Ah, é porque, nossa, eu não te vejo
+Roque: Enquanto você tá falando de romance e fantasia, seu irmão chega. É... Realmente, teu irmão, tu não esperava. Podia se apresentar idioma. Do nada ele aparece ali também. E as... E tu vê que a própria velha dele se afasta ali, tipo, pra ele passar.
+Diogo: Aí eu chego a Nala e já vou pra dar um abraço nela. É, eu ouvi em TV, me falaram que você tava aqui.
+Fernando: todo dia, né? Eu mexo no seu cabelo, assim. Essa é a nova tendência? É impacífica? Você sabe
+Diogo: E eu tô feliz que você esteja muito bem, na verdade. Meu chefe veio conversar com seu chefe e aí aproveitei e vou pedir pra te ver. E é isso aí. Pra mim se você está tudo bem, se a mãe está bem, se o Zuri está bem, se o alvo está bem. Aí eu falo, estranho pra alguém que usa cabelo rosa querer ficar criticando meu cabelo branco. E o meu agora também.
+Fernando: que o cabelo rosa dela é natural. É, porque nos quadrinhos não tem. Tá bom. Então, acho que você
+Luiz: Plante, porra
+Roque: É isso.
+Diogo: Aí eu falo, digamos que o meu também é natural. Mas e aí, como é que está?
+Fernando: tá ficando meio velho. Ah, deve ser o seu problema de visão. Você deve estar precisando de óculos,
+Luiz: São 100%
+Diogo: Ou você também está. Tô vendo até umas rugas e você se pulando na sua cara aí.
+Luiz: Deixa, amor de velha
+Diogo: É o excesso de maquiagem.
+Luiz: Excelente
+Fernando: mas não tem problema. Olha, essa daqui, essa daqui é a minha colega Sofia. E esse daqui é o meu irmão,
+Diogo: Ou o seu excesso de maquiagem se maquiar igual uma velha.
+Luiz: Muito bom
+Renzen: ali no rosto pra esconder a risada.
+Luiz: Ah, puta que pariu, aí me fodeu
+Roque: Nada que a Sofia fez a mesma discussão com o irmão um tempo atrás.
+Luiz: Caralho
+Fernando: assim, vou puxando e falo, vem cá, vem, vem cá. Daí eu puxo ele para o canto e falo, Mael, o que você tá
+Luiz: Pera, o Roque, eu chamei o Ed porque ele falou O Ed não tá aí, não sei o quê, eu falei assim
+Renzen: Eu acho que é...
+Fernando: fazendo? Você tá me envergonhando. Para com isso. O que você tá fazendo aqui? É, você deve ter ido voar
+Luiz: Ah, vou chamar o Ed É que o Ed entrou agora, ele acabou...
+Diogo: Ué? Eu não queria ser chefe de gangue, agora é ser amigo das patis, velho.
+Luiz: Tá, então nessa cena eu queria que o Dota tivesse participando
+Diogo: Ah, tá bom. Eu falei, eu vim te ver, pô. Eu sei que tava morrendo de saudade de mim. Eu dou aquele sorriso bem sacana, né, pra ela. Bem debochado. É, se você soubesse eu como tá.
+Fernando: por aí e esqueceu da família, né? Por que você recusou? Por que você recusou entrar aqui? Eu falo,
+Diogo: É, mas vocês estão vivendo bem agora. Então, não é tão ruim assim. Eu tá... Ah, mana. Tem coisa... É complicado te explicar, mas... Eu... Digamos que o que aconteceu...
+Renzen: Eu acho que eu vou deixar vocês dois sozinhos. Imagine que eu abri um portal e estou saindo por aqui. Até mais.
+Diogo: Aí eu olho aqui... Why?
+Roque: Ela não fez. Ela falou.
+Diogo: Ah, tá. Ah, tá, entendi.
+Roque: Que eu abri o portal e estou saindo por aqui. Aí saiu, entendeu?
+Diogo: Entendi. Aí.
+Roque: Literalmente, ela só falou isso e saiu pela porta.
+Diogo: Entendi. Aí eu espero a Sofia sair. E eu mesmo vou lá e termino de fechar a porta.
+Roque: A própria velha
+Diogo: Ah, tá.
+Roque: ali, cara, vai ali
+Diogo: Ah, tá.
+Roque: contigo e fala, deixa ele. Deve ter muito o que falar.
+Diogo: Até esqueci que tinha uma adulta na sala, gente.
+Roque: Não, ela não tava na sala. Ela tava na porta.
+Diogo: Ah, tá.
+Roque: E quando você chegou, ela deixou você passar.
+Diogo: Entendi.
+Roque: E ela nem entrou. E agora ela...
+Diogo: Entendi.
+Roque: A Sofia que tava lá dentro e que saiu. Mas os dois saem, vocês ficam
+Diogo: Aí...
+Roque: sozinhos e não é uma sala. É um quarto.
+Diogo: Uhum. E eu...
+Fernando: Mael, eu sei bem como é. Eu acho que eu também tive, né? Eles me trataram igual um animal. Não
+Diogo: Eu mesmo termino de fechar a porta e falo... É... Muita coisa complicada aconteceu depois daquele dia na praça. E eu tive que me esconder por um tempo. E eles quem? Eu não sei o que aconteceu com você naquele dia. Uhum.
+Fernando: importa muito, mas olha, eu quero saber uma coisa. É muito importante. Você se lembra de ter sonhado
+Diogo: É, foi bem...
+Fernando: alguma coisa esses dias? Especificamente comigo? Aham. Eu pego a camiseta, assim, na perto do símbolo
+Diogo: Ferente. Mas sim, eu... Você tava lá. Tava toda... Menina passarinho, mas... Mas tava lá. E...
+Roque: Inclusive, o Fernando, essa blusa que ele tá, não é a mesma, porque essa é preta, outra era branca. Mas tem o mesmo símbolo do mesmo sindicato ali que você pegou, lembra? No sonho. Tipo, é uma prova ali também que você tá vivendo bem na tua cara. Esse cara aqui é o mesmo símbolo, entendeu?
+Fernando: ali. Eu falo, o que é isso? Sindicato? Nossa, eu não falei com ele mais. Eu não tive tempo mais de fazer
+Diogo: Digamos que é onde que eu tô morando e trabalhando. Cada um com seu estágio, minha querida. O meu só não é tão luxuoso assim, mas...
+Roque: Na mesma casa,
+Diogo: Mas tá seguro pra mim agora. O... O vô sabe... Que... Que eu tô seguro. E... Aí eu paro, dá certo uma melancolia assim, e o... O vô falou com vocês? Alguma coisa? Sobre... Sobre onde eu tô? Ele não tá morando com vocês?
+Fernando: nada. Não. Ele já não morava lá em Pacífica. E você deixou ele sozinho lá? Ah, então eu tô
+Diogo: Por que não? Morava assim, não. Morava na hora. Ah, tá.
+Roque: não. Eles moravam em Pacífico ali, próximo a um boto, mas ele tinha a própria casa dele.
+Diogo: Pô, mas...
+Roque: E é assim...
+Diogo: Mas não deu pra trazer ele com vocês também? Vocês deixaram ele sozinho lá? Eu deixei com vocês lá.
+Fernando: entendendo tudo agora. Olha, Mael, eu vim pra cá e eu trouxe eles porque o Zuri precisa. Você sabe
+Roque: Vocês dois conhecem muito seu avô, não fizem teste nenhum. Vocês sabem que seu avô não deixaria Pacífico ali só se for preso, que ele sai de lá.
 Diogo: Uhum.
-Roque: eu vou acabar ativando o Renzen primeiro. Hinensen,
-Diogo: oi. você tava ali no escritório do Ord e
-Roque: antes dele receber a notícia que o que o Víctor tá subindo no elevador para falar com ele, ele eh ele ele recebe outro
-Diogo: chamado do computador dizendo eh senhor
-Roque: o
-o eh o eh o o assim o o Phoenix ainda está
-Diogo: com ainda está com um dos médicos da
-com ainda está com um dos médicos da Traumatin.
-Traumatin. Ele eh o Victor ainda está com um dos
-Diogo: médicos da Traumatin e o
-médicos da Traumatin e o fal assim eh eh no escritório dele
-fal assim eh eh no escritório dele parece que aconteceu alguma coisa.
-parece que aconteceu alguma coisa. o
-o seu
-seu eh eh um um dos seus empregados parece
-eh eh um um dos seus empregados parece que eh eh um dos um dos seus empregados
-que eh eh um dos um dos seus empregados teve um surto, aí ele faz assim,
-teve um surto, aí ele faz assim, [risadas]
-[risadas] que se sabe lidar com isso e lidar com
-que se sabe lidar com isso e lidar com os problemas. Eh, mas eh mas e mas
-os problemas. Eh, mas eh mas e mas quanto ao
-quanto ao tritão tem notícias dele? Aí ele ainda
-tritão tem notícias dele? Aí ele ainda está eh ainda não, senhor. Aí ela vira
-está eh ainda não, senhor. Aí ela vira
-Diogo: para você e fala assim: "Bem, como bem,
-para você e fala assim: "Bem, como bem, eh, Sofia, como você tá vendo, eu tenho
-eh, Sofia, como você tá vendo, eu tenho muito trabalho para fazer. Eu vou pedir
-muito trabalho para fazer. Eu vou pedir para você e para você retornar as suas
-para você e para você retornar as suas aulas para resolver isso. Eu espero que
-aulas para resolver isso. Eu espero que você cresça bastante aqui e um dia possa
-você cresça bastante aqui e um dia possa se tornar parte da minha equipe se você
-se tornar parte da minha equipe se você quiser.
-quiser. >> É uma coisa a se pensar, mas
->> É uma coisa a se pensar, mas >> oi. Pode falar.
->> oi. Pode falar. >> Não, tu tu só fala isso e vai sair, vai
->> Não, tu tu só fala isso e vai sair, vai querer ficar, vai falar mais alguma
-querer ficar, vai falar mais alguma coisa com ele.
-coisa com ele. >> Eh, vou dizer, é uma coisa a se pensar,
->> Eh, vou dizer, é uma coisa a se pensar, mas não acho que é uma coisa para se
-mas não acho que é uma coisa para se pensar agora.
-pensar agora. Ah, não. Está muito cedo, de fato. Eh,
-Ah, não. Está muito cedo, de fato. Eh, e aí, cara, logo logo depois que ele
-e aí, cara, logo logo depois que ele concl conversa com você, a
-concl conversa com você, a mímica volta.
-mímica volta. >> A volta.
->> A volta. >> Calma aí. Mímica.
->> Calma aí. Mímica. Ela aparece ali pela vem pela porta como
-Ela aparece ali pela vem pela porta como deveria ser [risadas]
-deveria ser [risadas] e fala assim:
-e fala assim: >> "Porta,
->> "Porta, >> eh, ela vai, ela vai chegar ali, vai
->> eh, ela vai, ela vai chegar ali, vai tocar". É, vai dizer assim e e ela chega
-tocar". É, vai dizer assim e e ela chega realmente na hora que ela vai acabar,
-realmente na hora que ela vai acabar, tá? Então ela foi interrompida várias
-tá? Então ela foi interrompida várias vezes. É,
-vezes. É, >> mas ela parece que tava bem cronometrada
->> mas ela parece que tava bem cronometrada ali. Chega logo depois que eu tava iria
-ali. Chega logo depois que eu tava iria acabar. E ela chega ali com uma paixinha
-acabar. E ela chega ali com uma paixinha ali, com várias coisas. É, sim, eu já
-ali, com várias coisas. É, sim, eu já tenho os relatórios. Aí ele diz assim,
-tenho os relatórios. Aí ele diz assim, tem notícia da eh
-tem notícia da eh assim eh e quanto a a nossa nova aluna,
-assim eh e quanto a a nossa nova aluna, ela eh ela deu sinais de atividade
-ela eh ela deu sinais de atividade montante? Aí ela diz assim: "Bem, eu vou
-montante? Aí ela diz assim: "Bem, eu vou descobrir essa noite." Eh, tal, eh, ela
-descobrir essa noite." Eh, tal, eh, ela disse, eh, eh, ela fez menções a sonhos.
-disse, eh, eh, ela fez menções a sonhos. Ah, eu gostaria de saber mais. Eh, eh,
-Ah, eu gostaria de saber mais. Eh, eh, você eh Sofia, você o
-você eh Sofia, você o eh, eh, Sofia, você o você pode ir e
-eh, eh, Sofia, você o você pode ir e eles vão te dispensar ali, cara. Mas tu
-eles vão te dispensar ali, cara. Mas tu percebe que eles estão falando, né, do
-percebe que eles estão falando, né, do da Nala que tu conversou?
-da Nala que tu conversou? >> Sim. É,
->> Sim. É, eu vou ali pegar minha mochila. Eu
-eu vou ali pegar minha mochila. Eu imagino que eu tava com um lápis e um
-imagino que eu tava com um lápis e um caderno na mão ali, já que era uma aula,
-caderno na mão ali, já que era uma aula, né?
-né? >> Uhum.
->> Uhum. >> Eh, eu quando eu tiver pegando ali a
->> Eh, eu quando eu tiver pegando ali a minha mochila, eu vou deixar meu lápis
-minha mochila, eu vou deixar meu lápis cair ali discretamente debaixo da da
-cair ali discretamente debaixo da da cadeira da polutrona que eu tava, tá?
-cadeira da polutrona que eu tava, tá? >> Uhum.
->> Uhum. >> E então, então até mais, senhor Wider.
->> E então, então até mais, senhor Wider. Até mais.
-Até mais. Só pega a mochila, deixa ela sair e vai
-Só pega a mochila, deixa ela sair e vai sair.
-sair. >> É isso.
->> É isso. >> Uhum.
->> Uhum. >> E vou saindo,
->> E vou saindo, >> tá? E aí enquanto ele tá sendo, você vê
->> tá? E aí enquanto ele tá sendo, você vê que ele eles eles não parecem estar
-que ele eles eles não parecem estar escondendo algo de você, tanto que ele
-escondendo algo de você, tanto que ele vai falar assim: "Ah, não, eu tô muito
-vai falar assim: "Ah, não, eu tô muito interessado em saber se eh quais são o
-interessado em saber se eh quais são o eh eu eu tô muito interessado em saber o
-eh eu eu tô muito interessado em saber o relatório sobre essa
-relatório sobre essa eh eh so eh sobre o os o
-eh eh so eh sobre o os o mímica, mas o mas eu estava agora mesmo
-mímica, mas o mas eu estava agora mesmo falando com a eh eu estava agora mesmo
-falando com a eh eu estava agora mesmo falando com a Sofia sobre as atividades
-falando com a Sofia sobre as atividades do tritão e eu preciso rastreá-lo. E aí,
-do tritão e eu preciso rastreá-lo. E aí, logo depois que ele fala, você eh vai eh
-logo depois que ele fala, você eh vai eh você vê que o computador se manifesta de
-você vê que o computador se manifesta de novo, a mímica fala falando no diabo
-novo, a mímica fala falando no diabo [risadas]
-[risadas] e ele Mas ali a partir daí ficaria muito
-e ele Mas ali a partir daí ficaria muito estranho se você ficasse, tá ligado?
-estranho se você ficasse, tá ligado? Tipo, você estaria ali na porta ali,
-Tipo, você estaria ali na porta ali, eles vão fechar ali a porta para você
-eles vão fechar ali a porta para você sair. Ou tu vai forçar para ficar ou vai
-sair. Ou tu vai forçar para ficar ou vai sair mesmo.
-sair mesmo. >> Não, eu vou sair mesmo.
->> Não, eu vou sair mesmo. >> Aham.
->> Aham. >> Só que
->> Só que Ah, droga. Esse lugar é muito. Tem muita
-Ah, droga. Esse lugar é muito. Tem muita gente ali fora do escritório dele. Tem,
-gente ali fora do escritório dele. Tem, né?
-né? >> Não, na verdade, quando você descer ali,
->> Não, na verdade, quando você descer ali, tu é só pegar o elevador e sair. Não tem
-tu é só pegar o elevador e sair. Não tem outras coisas ali em volta, não.
-outras coisas ali em volta, não. >> Pode ir para um banheiro, pode ir pro É
->> Pode ir para um banheiro, pode ir pro É assim, então
-assim, então >> tem coisas ali. Pode ir pra escada, né?
->> tem coisas ali. Pode ir pra escada, né? Escada de de emergência. Eu vou ali para
-Escada de de emergência. Eu vou ali para escadar de emergência, que é o lugar que
-escadar de emergência, que é o lugar que pouco movimentado, né?
-pouco movimentado, né? >> Uhum. Não, no último andar.
->> Uhum. Não, no último andar. >> E vou abrir o portal pro meu lápis.
->> E vou abrir o portal pro meu lápis. >> Beleza. Um portal pequeno.
->> Beleza. Um portal pequeno. >> Portal pequeno pro meu lápis.
->> Portal pequeno pro meu lápis. >> Vai rola o teste fácil aí.
->> Vai rola o teste fácil aí. >> E
->> E miras anotações para ver quantos dados
-miras anotações para ver quantos dados eu tenho que roldar.
-eu tenho que roldar. 3 e qu Tá. Isso daqui deve ser o
-3 e qu Tá. Isso daqui deve ser o suficiente.
-suficiente. Teste fácil.
-Ainda bem, cara, porque embaixo da cadeira é muito chamativo, diferente da
-cadeira é muito chamativo, diferente da outra vez que você fez embaixo da mesa
-outra vez que você fez embaixo da mesa de mog no ali dele, que é muito mais
-de mog no ali dele, que é muito mais denso. Quando abre o portal, você vê que
-denso. Quando abre o portal, você vê que não tá embaixo da cadeira, mas ainda tá
-não tá embaixo da cadeira, mas ainda tá em algum lugar dentro do escritório,
-em algum lugar dentro do escritório, algum lugar mais discreto, algum lugar
-algum lugar mais discreto, algum lugar que não é exatamente onde você queria,
-que não é exatamente onde você queria, mas mas quando ele abre você não
-mas mas quando ele abre você não consegue ver nada.
-consegue ver nada. Mas ele, mas ele claramente ele pela
-Mas ele, mas ele claramente ele pela própria luz que o portal emite, ele tá
-própria luz que o portal emite, ele tá num lugar fechado.
-num lugar fechado. E você percebe que esse lugar fechado
-E você percebe que esse lugar fechado onde ele tá, eh, pode não deixar com que
-onde ele tá, eh, pode não deixar com que você enxergue, mas você ouve ela falando
-você enxergue, mas você ouve ela falando assim, eh, ele vai pegar o elevador,
-assim, eh, ele vai pegar o elevador, deixa o eh aí ela falou assim: "É, ele
-deixa o eh aí ela falou assim: "É, ele está com
-está com e e o e o e o outro irmão está com ele".
-e e o e o e o outro irmão está com ele". A a mímica responde aí ela aí ele fala
-A a mímica responde aí ela aí ele fala com que sim e ele pede para você ir
-com que sim e ele pede para você ir procurar pela Nala, fica perto dela,
-procurar pela Nala, fica perto dela, fica de olho nela e que eu
-fica de olho nela e que eu eu eh que eu vou falar com ele. Aí tu
-eu eh que eu vou falar com ele. Aí tu vê, você tem certeza e tu vê que a
-vê, você tem certeza e tu vê que a mímica se preocupa, ele fala: "Se você
-mímica se preocupa, ele fala: "Se você tem certeza eh X eh vai falar com ele
-tem certeza eh X eh vai falar com ele sozinho, é perigoso.
-sozinho, é perigoso. E ele e tu vê que ele dispensa ela mesmo
-E ele e tu vê que ele dispensa ela mesmo assim e ela vai provavelmente para pegar
-assim e ela vai provavelmente para pegar o elevador, sei lá, você tá na escada de
-o elevador, sei lá, você tá na escada de incêndio, tu acha que ela não vai descer
-incêndio, tu acha que ela não vai descer de escada até láo.
-de escada até láo. Eh,
-Eh, >> da porta tá se batendo, ele saindo tudo
->> da porta tá se batendo, ele saindo tudo mais, sabe? E tu vai continuar ouvindo?
-mais, sabe? E tu vai continuar ouvindo? >> Eu vou continuar ouvindo. Eu não consigo
->> Eu vou continuar ouvindo. Eu não consigo ver lá dentro, né?
-ver lá dentro, né? >> Não, você, o portal foi para algum lugar
->> Não, você, o portal foi para algum lugar que não dá visão para você. aparece um
-que não dá visão para você. aparece um lugar fechado, talvez seja embaixo da
-lugar fechado, talvez seja embaixo da mesa, talvez dentro da gaveta, talvez
-mesa, talvez dentro da gaveta, talvez atrás de alguma coisa, tu não sabe, mas
-atrás de alguma coisa, tu não sabe, mas tu ouve, embora seja um som abafado,
-tu ouve, embora seja um som abafado, como se tivesse, né, dentro de alguma
-como se tivesse, né, dentro de alguma coisa.
-coisa. >> Eh, eu vou começar a descer as escadas
->> Eh, eu vou começar a descer as escadas ali embaixo devagar. Eh, vou tentar
-ali embaixo devagar. Eh, vou tentar abafar o meu portal ali, colocando ele
-abafar o meu portal ali, colocando ele como escondendo, tentar esconder a luz
-como escondendo, tentar esconder a luz dele no com as minhas mãos ali para
-dele no com as minhas mãos ali para perto do meu ouvido, mas eu vou ficar
-perto do meu ouvido, mas eu vou ficar movendo o portal e descendo as escadas
-movendo o portal e descendo as escadas devagar,
-devagar, >> escutando o que tá acontecendo lá na
->> escutando o que tá acontecendo lá na sala.
-sala. >> Tu vai movendo o portal e levando ele.
->> Tu vai movendo o portal e levando ele. >> Sim.
->> Sim. >> Tá. Peste teste de notar e desafiador.
->> Tá. Peste teste de notar e desafiador. Só
-Só >> notar é para quê? M pergunte.
->> notar é para quê? M pergunte. >> Para te dar um para eu dizer o que que
->> Para te dar um para eu dizer o que que você vai anotar. Pô,
-você vai anotar. Pô, >> posso rolar memória? Mal lhe pergunte,
->> posso rolar memória? Mal lhe pergunte, narrador, para [risadas] que que tu quer
-narrador, para [risadas] que que tu quer esse teste? É isso aí mesmo, Rezen. Não
-esse teste? É isso aí mesmo, Rezen. Não dá confiança.
-dá confiança. >> Notar, rola.
->> Notar, rola. >> É rotineiro, né? Porque esse daqui já tá
->> É rotineiro, né? Porque esse daqui já tá virando rotina minha. Porque pi os
-virando rotina minha. Porque pi os outros pelo portal. Pegou muito, cara.
-outros pelo portal. Pegou muito, cara. Isso muito, cara.
-Isso muito, cara. >> Não é memória, cara. A memória é sobre
->> Não é memória, cara. A memória é sobre tal frequência. Anotar é sobre a
-tal frequência. Anotar é sobre a dificuldade de é para anotar o que eu
-dificuldade de é para anotar o que eu vou te falar, entendeu?
-vou te falar, entendeu? >> Então, a eu posso falar memória, isso já
->> Então, a eu posso falar memória, isso já tá virando rotineira.
-tá virando rotineira. >> Ah, tá. Tu quer memória para bufar o
->> Ah, tá. Tu quer memória para bufar o notar? Pode, cara.
-notar? Pode, cara. >> Pode.
->> Pode. Tem mais um. Um B.
-Tem mais um. Um B. >> É mais um D.
->> É mais um D. >> B de bola.
->> B de bola. >> Dois. Dois não dá um D ou é 3 graus que
->> Dois. Dois não dá um D ou é 3 graus que dá um D?
-dá um D? >> D.
->> Eh, desafiador, né? >> Sim. Com grau, cara. com grau tu vai
->> Sim. Com grau, cara. com grau tu vai perceber son abafados ali dele. Eh,
-perceber son abafados ali dele. Eh, embora não dê para entender bem do que
-embora não dê para entender bem do que eles estão falando, eh, uma coisa eu vou
-eles estão falando, eh, uma coisa eu vou deixar você notar quando já tá demais,
-deixar você notar quando já tá demais, porque tu só tira um grau. Quando você
-porque tu só tira um grau. Quando você tu desce as escadas ali levando, cara,
-tu desce as escadas ali levando, cara, tu tá de cara para uma câmera e
-tu tá de cara para uma câmera e provavelmente não é nem a primeira que
-provavelmente não é nem a primeira que tu passa. Tem câmeras ali naquele na
-tu passa. Tem câmeras ali naquele na parte de dentro do do elevador de
-parte de dentro do do elevador de incêndio de emergência. Ele tá vendo o
-incêndio de emergência. Ele tá vendo o que que eu tô fazendo.
-que que eu tô fazendo. >> É, ela inclusive ela tá andando assim,
->> É, ela inclusive ela tá andando assim, te acompanhando assim e provavelmente
-te acompanhando assim e provavelmente não é nem a primeira que tu passa,
-não é nem a primeira que tu passa, >> tá? Eh, testar uma coisa agora e eu vou
->> tá? Eh, testar uma coisa agora e eu vou me arrepender profundamente depois. Eu
-me arrepender profundamente depois. Eu quero abrir um portal para aquele mundo
-quero abrir um portal para aquele mundo branco.
-branco. >> Quer testar isso agora? Que aquele mundo
->> Quer testar isso agora? Que aquele mundo branco que você vivenciou aí. Tu que
-branco que você vivenciou aí. Tu que abre um portal aí agora.
-abre um portal aí agora. >> [risadas]
->> [risadas] >> Tu pode rolar um portal, uns
->> Tu pode rolar um portal, uns >> tu pode rolar outro port o portal.
->> tu pode rolar outro port o portal. >> Eh, ou mas tu vai fechar esse primeiro.
->> Eh, ou mas tu vai fechar esse primeiro. >> Eh,
->> Eh, >> eu não consigo nem aguentar, cara.
->> eu não consigo nem aguentar, cara. >> Não, não precisa fechar esse primeiro.
->> Não, não precisa fechar esse primeiro. Eu consigo manter ele aberto.
-Eu consigo manter ele aberto. >> Uhum. Pode abrir mais important
->> Uhum. Pode abrir mais important dividindo dados.
-dividindo dados. >> Sim, eu tenho dados suficiente para
->> Sim, eu tenho dados suficiente para abrir ele. Eu gastei só três ali.
-abrir ele. Eu gastei só três ali. >> Uhum. Tu gastou 3D com 3B, né? Não, tu
->> Uhum. Tu gastou 3D com 3B, né? Não, tu gastou 4D com 4D e 3B.
-gastou 4D com 4D e 3B. >> Só sobra quatro, só sobra quatro dados
->> Só sobra quatro, só sobra quatro dados agora.
-agora. >> Isso. Quantas vezes eu gastei?
->> Isso. Quantas vezes eu gastei? >> Três.
->> Três. >> Tá, então tá, eu tenho um B ainda para
->> Tá, então tá, eu tenho um B ainda para gastar. Não, não tenho B não.
-gastar. Não, não tenho B não. >> Ou tu joga quatro dados ou não joga. É
->> Ou tu joga quatro dados ou não joga. É só isso mesmo.
-só isso mesmo. >> É,
->> É, >> você já gastou R1, já gastou mais dois.
->> você já gastou R1, já gastou mais dois. >> Ah, então não, melhor eu fecho ali.
->> Ah, então não, melhor eu fecho ali. >> Tu vai fechar?
->> Tu vai fechar? Tá? E vou abrir um portal pro mundo
-Tá? E vou abrir um portal pro mundo branco lá dentro da sala dele,
-branco lá dentro da sala dele, >> tá? Escolhe a dificuldade e rola os
->> tá? Escolhe a dificuldade e rola os dados que você quiser. A dificuldade é a
-dados que você quiser. A dificuldade é a mesma. Não aumenta a dificuldade o o
-mesma. Não aumenta a dificuldade o o negócio lá de portal, né? Deixa eu ver.
-negócio lá de portal, né? Deixa eu ver. Abertura da membrana. Não, cadê nexos
-Abertura da membrana. Não, cadê nexos interpessoal?
-interpessoal? Movimento não. Eu posso abrir portais e
-Movimento não. Eu posso abrir portais e dimensões que eu já tive. Não aumenta
-dimensões que eu já tive. Não aumenta dificuldade nenhuma.
-dificuldade nenhuma. >> Não, tem que abrir um portal normalmente
->> Não, tem que abrir um portal normalmente e depois mover ele para lá.
-e depois mover ele para lá. >> Ah, tá. Tu não abre o portal lá.
->> Ah, tá. Tu não abre o portal lá. >> Não abre o portal lá direto. Tá. Não,
->> Não abre o portal lá direto. Tá. Não, >> tu não tem esse poder. Tu tem que pegar
->> tu não tem esse poder. Tu tem que pegar esse portal, abrir e depois empurrar ele
-esse portal, abrir e depois empurrar ele para lá.
-para lá. >> Desafiador. Desafiador.
->> Desafiador. Desafiador. >> Calma aí. O portal tô. A intenção é
->> Calma aí. O portal tô. A intenção é abrir pro lugar lá, né? Tá.
-abrir pro lugar lá, né? Tá. >> Ah, 20 um grau. Tá. Tu abre um portal e
->> Ah, 20 um grau. Tá. Tu abre um portal e tu fez desafiador do teu tamanho, tá?
-tu fez desafiador do teu tamanho, tá? E do outro lado você vê, cara, um
-E do outro lado você vê, cara, um eh uma sala, uma sala não, foi mal, é
-eh uma sala, uma sala não, foi mal, é uma sala que parece uma sala industrial,
-uma sala que parece uma sala industrial, uma sala que parece vazia e que não tem
-uma sala que parece vazia e que não tem muita coisa. Tu só percebe as paredes
-muita coisa. Tu só percebe as paredes meio industriais ali sem móveis. Na
-meio industriais ali sem móveis. Na verdade, tem uma mesa velha e suja, sem
-verdade, tem uma mesa velha e suja, sem cadeiras.
-cadeiras. E e é isso. Quando
-E e é isso. Quando >> não foi não foi pro mundo branco
->> não foi não foi pro mundo branco >> não. Tu falei, tu abre o portal e depois
->> não. Tu falei, tu abre o portal e depois empurra para lá. Você ainda não
-empurra para lá. Você ainda não empurrou, pô.
-empurrou, pô. >> Ah, tá. Então eu vou empurrar para lá,
->> Ah, tá. Então eu vou empurrar para lá, >> tá? Beleza. Aí tu empurra o portal para
->> tá? Beleza. Aí tu empurra o portal para lá e ele desaparece na sua frente.
-lá e ele desaparece na sua frente. >> Ah, eu não consigo fazer isso. Sério, o
->> Ah, eu não consigo fazer isso. Sério, o meu portal ele, o meu portal ele foi, eu
-meu portal ele, o meu portal ele foi, eu não. E
-não. E >> entendeu? Quando você empurrou ele para
->> entendeu? Quando você empurrou ele para outra dimensão, ele foi e você ficou.
-outra dimensão, ele foi e você ficou. Entendi. Eu fço uma cara meia de
-Entendi. Eu fço uma cara meia de desapontada ali.
-desapontada ali. >> Uhum.
->> Uhum. >> Tá sem graça.
->> Tá sem graça. [risadas]
-[risadas] >> Quem dera para você tivesse treinado
->> Quem dera para você tivesse treinado isso, né? Mas você não treinou também
-isso, né? Mas você não treinou também antes. [risadas]
-antes. [risadas] >> Posso passar para eles? Porque tu parou
->> Posso passar para eles? Porque tu parou de ouvir.
-de ouvir. >> Ai, pode. Eu só vou abrir um portal e
->> Ai, pode. Eu só vou abrir um portal e vou lá querer ver o irmão da Nala.
-vou lá querer ver o irmão da Nala. >> Tu vai?
->> Tu vai? >> Vou lá para Vou abrir um portal lá pro
->> Vou lá para Vou abrir um portal lá pro banheiro lá da onde eu vim aquela vez.
-banheiro lá da onde eu vim aquela vez. dormitório.
-dormitório. >> Ah, tu quer voltar pro banheiro de onde
->> Ah, tu quer voltar pro banheiro de onde você veio?
-você veio? >> Isso.
->> Isso. >> Vai procurar pela Nala?
->> Vai procurar pela Nala? >> Isso.
->> Isso. >> Ah, tu vai procurar pela Nala para onde?
->> Ah, tu vai procurar pela Nala para onde? Tu vai chegar na Nala antes da mímica,
-Tu vai chegar na Nala antes da mímica, inclusive. Tá, mas aí deixa eu voltar lá
-inclusive. Tá, mas aí deixa eu voltar lá pro Diogo. Diogo,
-pro Diogo. Diogo, >> pode voltar.
->> pode voltar. >> Oi. Como você viu, cara, na hora que o
->> Oi. Como você viu, cara, na hora que o elevador se abre, você eh a sala vai est
-elevador se abre, você eh a sala vai est vazia, com exceção de um corpe eh que tá
-vazia, com exceção de um corpe eh que tá atrás da mesa, sentado desse jeito,
-atrás da mesa, sentado desse jeito, exatamente como na imagem. Esse
-exatamente como na imagem. Esse sorrisinho sacana também
-sorrisinho sacana também >> com esse o sorrisinho sacana. E aí sai
->> com esse o sorrisinho sacana. E aí sai você e o Victor ali do elevador, um
-você e o Victor ali do elevador, um elevador que vai direto ali pra sala
-elevador que vai direto ali pra sala dele.
-dele. >> Eu olho até com certo impressionante
->> Eu olho até com certo impressionante porque eu nunca tinha visto as coisas
-porque eu nunca tinha visto as coisas tão tecnológicas assim, né?
-tão tecnológicas assim, né? Eu olho a parede do lado, em vez de ter
-Eu olho a parede do lado, em vez de ter uma estante de livros, uma parede de TVs
-uma estante de livros, uma parede de TVs com vários monitores
-com vários monitores >> que estão rodando o símbolo do X ali,
->> que estão rodando o símbolo do X ali, né? Em volta assim
-né? Em volta assim >> como aquele logo da empresa.
->> como aquele logo da empresa. >> Sim.
->> Sim. Eu olho ali admirando, é impressionado,
-Eu olho ali admirando, é impressionado, mas também não comento nada pro com
-mas também não comento nada pro com Victor, né?
-Victor, né? >> Ele cumprimenta o Victor ali, cara, na
->> Ele cumprimenta o Victor ali, cara, na como velho velhos conhecidos e fala
-como velho velhos conhecidos e fala assim: "E você deve ser Mael Wayland. É
-assim: "E você deve ser Mael Wayland. É um prazer conhecê-lo, meu jovem".
-um prazer conhecê-lo, meu jovem". >> Aí eu só falo, é só eu, sim, senhor.
->> Aí eu só falo, é só eu, sim, senhor. >> Aí ele diz assim, aí ele diz: "Tá, eh,
->> Aí ele diz assim, aí ele diz: "Tá, eh, eh, tu vê que o Victor fala assim: "Tá
-eh, tu vê que o Victor fala assim: "Tá bom, mas o Nest tá morto". Eh, ou pelo
-bom, mas o Nest tá morto". Eh, ou pelo menos foi isso que eu vi lá na Yum fost
-menos foi isso que eu vi lá na Yum fost fo aí o Elias morto. Não, ele tá mais
-fo aí o Elias morto. Não, ele tá mais vivo do que nós dois, eh, meu velho
-vivo do que nós dois, eh, meu velho amigo. Ele
-amigo. Ele ele conseguiu o que queria. Aí ele diz
-ele conseguiu o que queria. Aí ele diz assim, ter certeza que não é araçaca que
-assim, ter certeza que não é araçaca que não colocaram impostor no lugar dele, tá
-não colocaram impostor no lugar dele, tá com cara. Aí, aí ele diz assim: "Não,
-com cara. Aí, aí ele diz assim: "Não, não, não é. Você sabe que eles não me
-não, não é. Você sabe que eles não me enganariam.
-enganariam. A você é muito convencido, Elias.
-A você é muito convencido, Elias. >> Mas o que que eles queriam? Eu
->> Mas o que que eles queriam? Eu interrompo a conversa. Ah, ele disse
-interrompo a conversa. Ah, ele disse assim que e eles quem era saca?
-assim que e eles quem era saca? >> Não.
->> Não. >> Quem?
->> Quem? >> Quem? O que você falou? Ele conseguiu o
->> Quem? O que você falou? Ele conseguiu o que ele queria. O Aí eu perguntei o que
-que ele queria. O Aí eu perguntei o que que ele queria.
-que ele queria. >> Ah, o que que ele queria? Aí ele fala
->> Ah, o que que ele queria? Aí ele fala assim. Aí ele diz assim, ele
-assim. Aí ele diz assim, ele aí diz assim, eh, eu eh gostaria de
-aí diz assim, eh, eu eh gostaria de saber mais, mas para você não ficar
-saber mais, mas para você não ficar preocupado, ele tá vivo. Eh, aquele
-preocupado, ele tá vivo. Eh, aquele jovem que você estava falando, bem, é
-jovem que você estava falando, bem, é ele. Aí o, aí tu vê que o Victor dá uma
-ele. Aí o, aí tu vê que o Victor dá uma gargalhada assim, aí depois que ele
-gargalhada assim, aí depois que ele termina de rir assim, ele ah, teu cu,
-termina de rir assim, ele ah, teu cu, Elias, não é ele não.
-Elias, não é ele não. E aí eu tô ver com ele aí fala assim:
-E aí eu tô ver com ele aí fala assim: >> "Eu eh é eh o o teu r teu teu radar deve
->> "Eu eh é eh o o teu r teu teu radar deve tá dando problema". Aí ele diz assim:
-tá dando problema". Aí ele diz assim: "Eu vi os exames de DNA. É ele". Aí ele
-"Eu vi os exames de DNA. É ele". Aí ele falou assim: "A a eh de alguma forma ele
-falou assim: "A a eh de alguma forma ele rejuveneceu, embora eu não saiba
-rejuveneceu, embora eu não saiba exatamente como." Eh, aí fal você tá
-exatamente como." Eh, aí fal você tá falando que o Nash achou a da
-falando que o Nash achou a da fonte da juventude,
-fonte da juventude, eh, isso que ele queria.
-eh, isso que ele queria. Eh, no final das contas, aí ele diz
-Eh, no final das contas, aí ele diz assim: "Eh, então, eh, então o, então
-assim: "Eh, então, eh, então o, então aquele merda mentiu para mim, vou
-aquele merda mentiu para mim, vou arrancar o couro dele". Aí ele diz
-arrancar o couro dele". Aí ele diz assim, aí tu fala assim, ele tem eh eh
-assim, aí tu fala assim, ele tem eh eh ele tem imunidade,
-ele tem imunidade, nós eh não está no nosso não, ele não
-nós eh não está no nosso não, ele não está na nossa briga, não force ele a
-está na nossa briga, não force ele a entrar. Aí falou assim que quem fez um
-entrar. Aí falou assim que quem fez um acordo com ele foi você, Eh, e
-acordo com ele foi você, Eh, e desde quando acordo de corpo vale alguma
-desde quando acordo de corpo vale alguma merda? Vale nenhuma. Vocês mentem
-merda? Vale nenhuma. Vocês mentem uns pros outros e o tempo todo. Na
-uns pros outros e o tempo todo. Na verdade, você é o único que acredita em
-verdade, você é o único que acredita em acordos até hoje, Elias. Eh, só e eh aí
-acordos até hoje, Elias. Eh, só e eh aí tu vê que o Elias fala assim: "Eu pensei
-tu vê que o Elias fala assim: "Eu pensei que a palavra de um homem era o que
-que a palavra de um homem era o que importava".
-importava". Aí tu, o Víctor responde: "Isso vale
-Aí tu, o Víctor responde: "Isso vale paraas ruas, isso vale pros homens de
-paraas ruas, isso vale pros homens de verdade que estão lá embaixo com eh com
-verdade que estão lá embaixo com eh com as pessoas em eh aqui em cima ela não
-as pessoas em eh aqui em cima ela não vale nenhuma. Eh, você não vai me
-vale nenhuma. Eh, você não vai me convencer do contrário." Eh, é, e eu vou
-convencer do contrário." Eh, é, e eu vou ensinar uma lição para eh para aquele
-ensinar uma lição para eh para aquele bosta. Eh, quem ele pensa que é para me
-bosta. Eh, quem ele pensa que é para me tratar eh como um lixo. Aí tu vê que ele
-tratar eh como um lixo. Aí tu vê que ele já vai saindo ali querendo ir pro
-já vai saindo ali querendo ir pro elevador assim.
-elevador assim. >> Aí ele e tu
->> Aí ele e tu >> pode falar.
->> pode falar. >> Eu falo: "Não, não, pera." Eh, aí eu eu
->> Eu falo: "Não, não, pera." Eh, aí eu eu falo pro Vitor esperar, né? Aí eu viro
-falo pro Vitor esperar, né? Aí eu viro pro pro Elise e falo assim: "Eh, será
-pro pro Elise e falo assim: "Eh, será que eu posso ver minha irmã? Pelo menos
-que eu posso ver minha irmã? Pelo menos até antes de eu ir embora. Aí el aí tu
-até antes de eu ir embora. Aí el aí tu vê que o o Elias ainda fecha a porta do
-vê que o o Elias ainda fecha a porta do elevador ao mesmo tempo. Tu vê que o
-elevador ao mesmo tempo. Tu vê que o Víctor eh fala assim eh
-Víctor eh fala assim eh eh fala assim, é é bom você abrir essa
-eh fala assim, é é bom você abrir essa antes que eu bote seu prédio
-antes que eu bote seu prédio abaixo. Aí ele e você eh aí tu vê que o
-abaixo. Aí ele e você eh aí tu vê que o Elias fala assim: "E fique calmo, Victor
-Elias fala assim: "E fique calmo, Victor o agora não, agora já foi." Por que você
-o agora não, agora já foi." Por que você não faz isso de cabeça fria? Porque não
-não faz isso de cabeça fria? Porque não leva o seu garoto para conhecer eh para
-leva o seu garoto para conhecer eh para encontrar com a irmã dele lá embaixo. Aí
-encontrar com a irmã dele lá embaixo. Aí ele diz assim, para você conquistar ele
-ele diz assim, para você conquistar ele com doces. Aí aí ele fala assim, eu não
-com doces. Aí aí ele fala assim, eu não acredito em nada aqui e nesse prédio, ma
-acredito em nada aqui e nesse prédio, ma é tudo é é tudo fantasia e pornô.
-é tudo é é tudo fantasia e pornô. >> Aí eu falo: "Relaxa aí, cara". Eu falei:
->> Aí eu falo: "Relaxa aí, cara". Eu falei: "Só quero ver minha irmã".
-"Só quero ver minha irmã". Aí, aí tu vê que o Victor para assim, aí
-Aí, aí tu vê que o Victor para assim, aí tu vê que ele diz assim: "Eh,
-tu vê que ele diz assim: "Eh, está bem, mas vamos rápido. Eh, Elias,
-está bem, mas vamos rápido. Eh, Elias, deixa o moleque ver a irmã dele."
-deixa o moleque ver a irmã dele." Aí ele diz assim: "Eh, pode eh pode
-Aí ele diz assim: "Eh, pode eh pode deixar que eu não o eh eh pode eh pode
-deixar que eu não o eh eh pode eh pode deixar que eu não que eu que eu que eu
-deixar que eu não que eu que eu que eu não vou me eh eh que eu não vou roubar
-não vou me eh eh que eu não vou roubar ela, embora você eh faria isso." Aí tu
-ela, embora você eh faria isso." Aí tu vê que o Elias fala assim: "Eu não, ô eh
-vê que o Elias fala assim: "Eu não, ô eh eh eu eh eu acredito na tua palavra,
-eh eu eh eu acredito na tua palavra, Victor, mas você tem certeza que não
-Victor, mas você tem certeza que não quer ficar aqui e deixar os jovens lá
-quer ficar aqui e deixar os jovens lá falarem entre si. tomaram eh tomaram um
-falarem entre si. tomaram eh tomaram um café, talvez se acalmaram um pouco. Aí
-café, talvez se acalmaram um pouco. Aí tu vê que o Victor fala assim: "Eh eh
-tu vê que o Victor fala assim: "Eh eh ah, não,
-ah, não, é melhor ficar de olho nesse aqui. Ele
-é melhor ficar de olho nesse aqui. Ele tá verde ainda. Vai acabar eh eh vai
-tá verde ainda. Vai acabar eh eh vai acabar sendo seduzido pela pel aquelas
-acabar sendo seduzido pela pel aquelas suas prostitutas lá embaixo. E aí tu vê
-suas prostitutas lá embaixo. E aí tu vê que o
-que o Eli faz assim: "Eh, você pode ficar de
-Eli faz assim: "Eh, você pode ficar de olho nele se você quiser. É, mas é, mas
-olho nele se você quiser. É, mas é, mas não mexa com os meus alunos. É, é o É,
-não mexa com os meus alunos. É, é o É, é, é sério, Víctor. E aí tu vê que o ele
-é, é sério, Víctor. E aí tu vê que o ele abre o elevador ali para vocês.
-abre o elevador ali para vocês. >> E o que que tu vai fazer, J?
->> E o que que tu vai fazer, J? >> Eu entro no elevador mais
->> Eu entro no elevador mais um pouco mais disposto, né?
-um pouco mais disposto, né? Eh, ainda para mim isso tudo é uma
-Eh, ainda para mim isso tudo é uma confusão. Eu não entendi quem esse que
-confusão. Eu não entendi quem esse que tem de tão importante nesse Nash aí que
-tem de tão importante nesse Nash aí que o Victor quer, mas com a possibilidade
-o Victor quer, mas com a possibilidade de ver minha irmã, né, pelo menos eu
-de ver minha irmã, né, pelo menos eu fico um pouco mais eh animado nessa
-fico um pouco mais eh animado nessa nesse nesse vai e vem sem sentido para
-nesse nesse vai e vem sem sentido para mim e vou direto pro elevador sem
-mim e vou direto pro elevador sem esperar muito o Víctor tomar a frente,
-esperar muito o Víctor tomar a frente, não, entendeu?
-não, entendeu? >> Não, tu vai pro elevador e o Victor vai
->> Não, tu vai pro elevador e o Victor vai atrás, cara. Ele vai contigo.
-atrás, cara. Ele vai contigo. >> Deixa fazer uma outra pergunta. R
->> Deixa fazer uma outra pergunta. R >> e recusa o café do Elias.
->> e recusa o café do Elias. >> Deixa eu só ver um negócio aqui
->> Deixa eu só ver um negócio aqui rapidinho.
-rapidinho. >> Hum.
->> Hum. >> Ah, não é que olhando assim parece que
->> Ah, não é que olhando assim parece que há uma certa semelhança entre o Victor e
-há uma certa semelhança entre o Victor e o Elias. Eu diria até que esses dois
-o Elias. Eu diria até que esses dois seriam irmão se não fosse com sobrenome
-seriam irmão se não fosse com sobrenome diferente.
-diferente. >> É, o sobrenome é diferente.
->> É, o sobrenome é diferente. >> Mas isso não quer dizer nada também, né?
->> Mas isso não quer dizer nada também, né? Um pode tá subindo um sobrenome, outro
-Um pode tá subindo um sobrenome, outro tá sumido o outro sobrenome.
-tá sumido o outro sobrenome. >> É, um tá bem mais acabado que o outro,
->> É, um tá bem mais acabado que o outro, mas
-mas >> é, mas é porque a vida no, o trabalho no
->> é, mas é porque a vida no, o trabalho no sol acaba com a pele [risadas] do homem,
-sol acaba com a pele [risadas] do homem, né?
-né? Trabalho braçal acaba com a pele. Mas
-Trabalho braçal acaba com a pele. Mas enfim, é isso aí.
-enfim, é isso aí. >> Propaganda da L'Orial Paris, né, cara?
->> Propaganda da L'Orial Paris, né, cara? Aí quando a gente tá descendo o
-Aí quando a gente tá descendo o elevador, eu falo pro Victor assim: "Eh,
-elevador, eu falo pro Victor assim: "Eh, eu não tô entendendo nada dessa sua
-eu não tô entendendo nada dessa sua confusão com aquele tal de Nash e esse
-confusão com aquele tal de Nash e esse tal de Elias aí, mas eu achei que, mas
-tal de Elias aí, mas eu achei que, mas eu é um passado meio nebuloso aí de
-eu é um passado meio nebuloso aí de vocês dois, de vocês três. Vocês eram o
-vocês dois, de vocês três. Vocês eram o quê? Era parceiro no passado, um pegou a
-quê? Era parceiro no passado, um pegou a mulher do outro.
-mulher do outro. Que nebuloso,
-Que nebuloso, a de um desastre.
-a de um desastre. Eh, deixa eu ver. Você estudava com o
-Eh, deixa eu ver. Você estudava com o Víctor, com o Elias?
-Víctor, com o Elias? >> Tu acha? Eu tenho um cara que estudei
->> Tu acha? Eu tenho um cara que estudei alguma coisa. Você só se faz de durão.
-alguma coisa. Você só se faz de durão. Aí sei que você tá acabado, mal vestido,
-Aí sei que você tá acabado, mal vestido, anda que nem um mendigo de vez em
-anda que nem um mendigo de vez em quando, mas não quer dizer que você seja
-quando, mas não quer dizer que você seja burnicida.
->> Eu sou adolescente, filho. Não tenho papa na língua não. [risadas] Eu tenho
-papa na língua não. [risadas] Eu tenho 17 anos. Aí ele fala assim, era, eu eh
-17 anos. Aí ele fala assim, era, eu eh Aí ele falou assim, eh, na sua idade eu
-Aí ele falou assim, eh, na sua idade eu era analfabeto e eu trabalhava numa Eu
-era analfabeto e eu trabalhava numa Eu trabalhava numa mina de carvão. Não,
-trabalhava numa mina de carvão. Não, garoto, a gente não estudava junto.
-garoto, a gente não estudava junto. >> Paixão não correspondida.
->> Paixão não correspondida. >> Aí ele a diz assim: "Tu veio aqui para
->> Aí ele a diz assim: "Tu veio aqui para falar com a tua irmã para falar comigo".
-falar com a tua irmã para falar comigo".
->> ué, ela tá aqui. [risadas] E aí eu murmuro assim só para provocar e
-E aí eu murmuro assim só para provocar e você não negou. Aí tu vê que ele ele dá
-você não negou. Aí tu vê que ele ele dá um sorriso, sorriso
-um sorriso, sorriso >> sacana. Descobrir. Aí
->> sacana. Descobrir. Aí tem treta aí.
-tem treta aí. >> Ele te dá um sorriso sacando assim, mas
->> Ele te dá um sorriso sacando assim, mas ele não responde.
-ele não responde. >> Sim. Eu fico o resto do caminho da
->> Sim. Eu fico o resto do caminho da descida quieto se ele não falar nada.
-descida quieto se ele não falar nada. >> Não, vocês vão ali, cara. Tu vê que ele
->> Não, vocês vão ali, cara. Tu vê que ele parece conceitir ali, embora não tenha
-parece conceitir ali, embora não tenha falado mais nada. E ele fala assim, ó,
-falado mais nada. E ele fala assim, ó, ele só dá um ótimo aviso quando vocês
-ele só dá um ótimo aviso quando vocês estiverem chegando lá, quando a porta
-estiverem chegando lá, quando a porta tiver abrindo já, ó.
-tiver abrindo já, ó. >> Uhum. Lembra que aquele tarado fica
->> Uhum. Lembra que aquele tarado fica ouvindo tudo que você eh fica ouvindo
-ouvindo tudo que você eh fica ouvindo tudo e ele faz uma menção pra câmera no
-tudo e ele faz uma menção pra câmera no elevador, mas ele obviamente ele não tá
-elevador, mas ele obviamente ele não tá falando do elevador só.
-falando do elevador só. >> Sim.
->> Sim. >> Fala: "Cara, você é chato igual minha
->> Fala: "Cara, você é chato igual minha mãe, não vai pedir juízo também não?"
-mãe, não vai pedir juízo também não?" Eu tenho cara que tem juízo para pedir
-Eu tenho cara que tem juízo para pedir juízo para alguém.
-juízo para alguém. Ué, isso é coisa de pai e de mãe. Às
-Ué, isso é coisa de pai e de mãe. Às vezes não tem também, mas fica enchendo
-vezes não tem também, mas fica enchendo o saco.
-o saco. >> A única coisa que eu vou pedir para
->> A única coisa que eu vou pedir para você, garoto, é não abaixar a cabeça.
-você, garoto, é não abaixar a cabeça. Peito estufado. Você tá comigo agora. Só
-Peito estufado. Você tá comigo agora. Só isso.
-isso. >> Tá, cara. Tá. Fica na paz e aguenta aí.
->> Tá, cara. Tá. Fica na paz e aguenta aí. Eu vou ficar só olhando de longe. Não
-Eu vou ficar só olhando de longe. Não vou, não vou me meter não. Não quero
-vou, não vou me meter não. Não quero assustar, não quero assustar, assustar
-assustar, não quero assustar, assustar tua irmãzinha. É, com essa cara é bem
-tua irmãzinha. É, com essa cara é bem provável que ela ficaria preocupada
-provável que ela ficaria preocupada mesmo. Vai começar a achar que eu faço
-mesmo. Vai começar a achar que eu faço parte de alguma gang.
-parte de alguma gang. >> É, diz, mas não demora.
->> É, diz, mas não demora. >> Eu só faço um cinco a cabeça e abrir a
->> Eu só faço um cinco a cabeça e abrir a porta ali. Eu procuro ela com
-porta ali. Eu procuro ela com >> Diogo. Tu quer ligar pedindo uma pizza,
->> Diogo. Tu quer ligar pedindo uma pizza, fazer algum sinal com a mão, cara?
-fazer algum sinal com a mão, cara? [risadas]
-Açaí, né? Tá precisando de ajuda. Qualquer coisa
-Tá precisando de ajuda. Qualquer coisa tu me avisa, cara. Eu não tenho polícia,
-tu me avisa, cara. Eu não tenho polícia, cara. F. [risadas]
-cara. F. [risadas] antes do seu irmão te alcançar,
-antes do seu irmão te alcançar, Fernando, a
-Fernando, a você tava ali no seu aposentando coisas
-você tava ali no seu aposentando coisas que você recebeu, material. Eh, você
-que você recebeu, material. Eh, você pode ficar ali, você viu que Fernando,
-pode ficar ali, você viu que Fernando, tá me ouvindo? Eu tô falando. Vocês
-tá me ouvindo? Eu tô falando. Vocês estão falando sozinho.
-estão falando sozinho. >> Tá falando sozinho.
->> Tá falando sozinho. >> Mano,
->> Mano, >> eu acho que o Fernando não tá em
->> eu acho que o Fernando não tá em >> por ele respondeu aquela hora.
->> por ele respondeu aquela hora. >> Oi, tô aqui.
->> Oi, tô aqui. >> Tá, Fernando, você tava lá no naqueles
->> Tá, Fernando, você tava lá no naqueles aposentos que foram reservados para
-aposentos que foram reservados para você. Você pode ficar aí dormir essa
-você. Você pode ficar aí dormir essa noite ou você pode ir embora e dormir lá
-noite ou você pode ir embora e dormir lá com a tua mãe. É na tu tem o não, tu tem
-com a tua mãe. É na tu tem o não, tu tem que ir até pacífica, tá muito mais
-que ir até pacífica, tá muito mais perto, já tá quase no horário de acabar
-perto, já tá quase no horário de acabar teu expediente, tua mãe tá curiosíssima
-teu expediente, tua mãe tá curiosíssima para saber o que que tá rolando. Eh,
-para saber o que que tá rolando. Eh, você, ah, tem telefone paraa casa dela,
-você, ah, tem telefone paraa casa dela, caso você queira só ligar, entendeu?
-caso você queira só ligar, entendeu? Você tava ali decidindo se iria dormir
-Você tava ali decidindo se iria dormir ali no ou se você eh iria voltar.
-ali no ou se você eh iria voltar. Eh, para pro pro apartamento que tu
-Eh, para pro pro apartamento que tu arrumou para tua mãe, quando eh o a
-arrumou para tua mãe, quando eh o a Sofia chega ali nos seus aposentos. Fala
-Sofia chega ali nos seus aposentos. Fala aí, ô ô, Renza, chegou primeiro que a
-aí, ô ô, Renza, chegou primeiro que a mímica, como eu falei.
-mímica, como eu falei. >> Eh, oi, tudo bem?
->> Eh, oi, tudo bem? Foi tudo. Eu eu nesse momento eu tô
-Foi tudo. Eu eu nesse momento eu tô arrumando algumas coisas ali dormitório,
-arrumando algumas coisas ali dormitório, mas eu também tô com a minha mochila,
-mas eu também tô com a minha mochila, tá?
-tá? >> Uhum.
->> Uhum. >> Para para sair.
->> Para para sair. >> Tá. E o que que tu vai responder pro pro
->> Tá. E o que que tu vai responder pro pro >> Eu respondi oi. Tudo tudo bem. Oi.
->> Eu respondi oi. Tudo tudo bem. Oi. >> É, [risadas]
->> É, [risadas] >> continue.
->> continue. >> Por que ela não falou nada? Só falou
->> Por que ela não falou nada? Só falou >> continui.
->> continui. >> Eh,
->> Eh, resolveu. Já conseguiu resolver suas
-resolveu. Já conseguiu resolver suas aulas?
-aulas? Ah, já. Sim. A do
-Ah, já. Sim. A do eh Valery, é Valery do Pom. Isso. Ela
-eh Valery, é Valery do Pom. Isso. Ela conversou comigo, foi bem simpática até.
-conversou comigo, foi bem simpática até. Ela falou que ia organizar isso para mim
-Ela falou que ia organizar isso para mim até a próxima aula, acho. Começar as
-até a próxima aula, acho. Começar as aulas.
-aulas. Então você não sabe as suas matérias
-Então você não sabe as suas matérias ainda?
-ainda? >> Humum. Não sei exatamente, mas também
->> Humum. Não sei exatamente, mas também não tem pressa até eu me organizar com
-não tem pressa até eu me organizar com as coisas aqui do estágio e conhecer
-as coisas aqui do estágio e conhecer tudo que eu preciso.
-tudo que eu preciso. >> Ah, se você precisar de ajuda, pode
->> Ah, se você precisar de ajuda, pode sempre me procurar. Eu fale que eu mais,
-sempre me procurar. Eu fale que eu mais, né? É, só me procura.
-né? É, só me procura. >> Você mora aqui?
->> Você mora aqui? Assim que ela, assim que ela pergunta
-Assim que ela, assim que ela pergunta isso, a mímica chega, ela chega ali, só
-isso, a mímica chega, ela chega ali, só vê se tá tudo bem.
-vê se tá tudo bem. >> Mímica.
->> Mímica. >> Eh, ela foi mal, tô falando mímica em
->> Eh, ela foi mal, tô falando mímica em off, porque tu sabe que é mímica off,
-off, porque tu sabe que é mímica off, mas é a Valery, tá?
-mas é a Valery, tá? >> Ah, eu não sabia n.
->> Ah, eu não sabia n. >> Uhum. Ela chega ali e a
->> Uhum. Ela chega ali e a vai passar ali e fala: "Ah, meninas, que
-vai passar ali e fala: "Ah, meninas, que bom que vocês estão se dando bem."
-bom que vocês estão se dando bem." Personageada. essa personagem.
-Personageada. essa personagem. >> É, eu não duvido que essa é a Valéria,
->> É, eu não duvido que essa é a Valéria, por causa que,
-por causa que, >> ué,
->> ué, >> ela muda de ela muda de cara,
->> ela muda de ela muda de cara, >> e ela vai ali para cumprimentar vocês
->> e ela vai ali para cumprimentar vocês ali, ah, meninas, que vocês estão bem e
-ali, ah, meninas, que vocês estão bem e ela, é, que bom que vocês estão se dando
-ela, é, que bom que vocês estão se dando bem. E falo ali com você e você decidiu
-bem. E falo ali com você e você decidiu f eh eh, decidiu se vai ficar aqui na
-f eh eh, decidiu se vai ficar aqui na ala?
-ala? >> Ã, eu vou paraa casa da eh para casa
->> Ã, eu vou paraa casa da eh para casa hoje. A minha mãe deve est louca,
-hoje. A minha mãe deve est louca, querendo saber tudo.
-querendo saber tudo. >> Ah, sim. Mas ainda temos aquele
->> Ah, sim. Mas ainda temos aquele encontro?
-encontro? >> Ah, sim. É que aquele encontro pode pode
->> Ah, sim. É que aquele encontro pode pode ser de qualquer lugar, acho.
-ser de qualquer lugar, acho. >> Ah, entendi. Bem, espero ansiosa.
->> Ah, entendi. Bem, espero ansiosa. >> Uhum. Claro.
->> Uhum. Claro. >> E e vocês vão falar mais alguma coisa?
->> E e vocês vão falar mais alguma coisa? Posso acelerar até o dia que chega aí,
-Posso acelerar até o dia que chega aí, gente? Pode ir.
-gente? Pode ir. >> Eu só ia responder ela ali que eu não
->> Eu só ia responder ela ali que eu não durmo aqui. Eu durmo. Eu durmo na minha
-durmo aqui. Eu durmo. Eu durmo na minha própria casa.
-própria casa. >> Ah, você mora longe daqui?
->> Ah, você mora longe daqui? 30 minutos. Nem isso, né?
-30 minutos. Nem isso, né? >> É, independente de tempo, tu pode falar
->> É, independente de tempo, tu pode falar que é New Harbor.
-que é New Harbor. >> É New Harbor.
->> É New Harbor. >> E vocês saem aqui eh tem alguma coisa
->> E vocês saem aqui eh tem alguma coisa para fazer fora estudar? Sabe?
-para fazer fora estudar? Sabe? >> Tem um monte de coisa.
->> Tem um monte de coisa. >> Divertirão.
->> Divertirão. Normalmente eu costumo sair com uma
-Normalmente eu costumo sair com uma amiga minha que faz faculdade de artes,
-amiga minha que faz faculdade de artes, que mora lá em onde ela mora?
-que mora lá em onde ela mora? Industrial belt.
-Industrial belt. >> Industrial belt.
->> Industrial belt. >> Ah. Ah, então qualquer dia, se vocês
->> Ah. Ah, então qualquer dia, se vocês quiserem a gente pode fazer alguma
-quiserem a gente pode fazer alguma coisa.
-coisa. >> Eu acho que sim. Sim. Podemos marcar.
->> Eu acho que sim. Sim. Podemos marcar. Ela é ela é pintora. Ela gosta bastante
-Ela é ela é pintora. Ela gosta bastante de artes. Você gosta de artes?
-de artes. Você gosta de artes? >> Eu gosto de escrever.
->> Eu gosto de escrever. >> Gosta de ser?
->> Gosta de ser? >> Uhum. Eu escrevo alguns contos.
->> Uhum. Eu escrevo alguns contos. >> Romância.
->> Romância. >> É, é mais fantasia, não necessariamente
->> É, é mais fantasia, não necessariamente romance.
-romance. Enquanto você tá falando de romance e
-Enquanto você tá falando de romance e fantasias, seu irmão chega. Eh,
-fantasias, seu irmão chega. Eh, realmente teu irmão, tu não esperava.
-realmente teu irmão, tu não esperava. Pode se apresentar aí, Diogo. Do nada
-Pode se apresentar aí, Diogo. Do nada ele aparece ali também.
-ele aparece ali também. >> E a e tu vê que a própria velha se
->> E a e tu vê que a própria velha se afasta ali, tipo, para ele passar.
-afasta ali, tipo, para ele passar. >> Aí eu chego nela e já vou para dar um
->> Aí eu chego nela e já vou para dar um abraço nela. É, mas Mael, que que você
-abraço nela. É, mas Mael, que que você tá fazendo aqui?
-tá fazendo aqui? Ué, eu vim te ver, me falaram que você
-Ué, eu vim te ver, me falaram que você tava aqui.
-tava aqui. >> Ah, é porque, nossa, eu não te vejo
->> Ah, é porque, nossa, eu não te vejo desde aquele dia, né?
-desde aquele dia, né? >> É, e eu tô feliz que você esteja muito
->> É, e eu tô feliz que você esteja muito bem. Na verdade, meu chefe veio
-bem. Na verdade, meu chefe veio conversar com seu chefe, aí eu
-conversar com seu chefe, aí eu aproveitei, eu vou pedir para te ver e é
-aproveitei, eu vou pedir para te ver e é isso aí para ver se vocês estão tá tudo
-isso aí para ver se vocês estão tá tudo bem, se a mãe tá bem, se o Zuri tá bem,
-bem, se a mãe tá bem, se o Zuri tá bem, se o avô tá bem.
-se o avô tá bem. >> Uhum. Eu mexo no seu cabelo assim, falo
->> Uhum. Eu mexo no seu cabelo assim, falo assim: "Essa é a nova tendência". É.
-assim: "Essa é a nova tendência". É. >> [risadas]
->> [risadas] >> em pacífica.
->> em pacífica. >> Eu falo estranho para alguém que usa
->> Eu falo estranho para alguém que usa cabelo rosa querer ficar criticando meu
-cabelo rosa querer ficar criticando meu cabelo branco.
-cabelo branco. >> É que você sabe que o cabelo rosa dela é
->> É que você sabe que o cabelo rosa dela é natural.
-natural. >> E o meu agora também, [risadas]
->> E o meu agora também, [risadas] >> porque nos quadrinhos não tem.
->> porque nos quadrinhos não tem. >> Ai,
->> Ai, >> Aí eu falo, digamos que o meu também é
->> Aí eu falo, digamos que o meu também é natural.
-natural. >> Hum. Tá bom.
->> Hum. Tá bom. >> Mas e aí? Eu acho que você tá ficando
->> Mas e aí? Eu acho que você tá ficando meio velho,
-meio velho, Eles são irmãos mesmo. Com
-Eles são irmãos mesmo. Com certeza. Eles são irmãos
-certeza. Eles são irmãos >> 100%.
->> 100%. Se eu tô, você também tá. Tô vendo até
-Se eu tô, você também tá. Tô vendo até umas rugas essas pulando na sua cara aí.
-umas rugas essas pulando na sua cara aí. [risadas]
-[risadas] >> Deve ser o seu problema de visão. Você
->> Deve ser o seu problema de visão. Você deve est precisando de óculos, [risadas]
-deve est precisando de óculos, [risadas] mas não tem problema.
-mas não tem problema. >> De maquiagem. Se maquia igual uma velha.
->> De maquiagem. Se maquia igual uma velha. >> Eu começo a colocar a mão ali no rosto
->> Eu começo a colocar a mão ali no rosto para esconder a risada.
-para esconder a risada. Essa daqui é a
-Essa daqui é a >> Nada que a Sofia não fez mesma discussão
->> Nada que a Sofia não fez mesma discussão com o irmão tempia. [risadas]
-com o irmão tempia. [risadas] >> E esse daqui é o meu irmão Mel.
->> E esse daqui é o meu irmão Mel. >> Eu não. Pede o Ren para se apresentar
->> Eu não. Pede o Ren para se apresentar aí.
-aí. >> Sofia apresenta aí. E a Sofia já teve
->> Sofia apresenta aí. E a Sofia já teve discussões muito parecidas com o irmão
-discussões muito parecidas com o irmão dele. [risadas]
-dele. [risadas] >> É.
->> É. >> Aí aí eu olho assim. Ah, prazer e Mael.
->> Aí aí eu olho assim. Ah, prazer e Mael. E aí eu estendo a mão para ela.
-E aí eu estendo a mão para ela. [limpando a garganta]
-[limpando a garganta] >> Ah, prazer, Sofia. Oo você ali.
->> Ah, prazer, Sofia. Oo você ali. >> Quem diria, hein, mano? Tudo que você
->> Quem diria, hein, mano? Tudo que você queria era ser amigo das patas, hein?
-queria era ser amigo das patas, hein? Conseguiu. [risadas]
-Conseguiu. [risadas] que pariu. Aí me fodeu,
-que pariu. Aí me fodeu, Muito bom. Muito bom,
-Muito bom. Muito bom,
-Diogo, tu veio para dar nos pé no [risadas]
-[risadas] Diogo tá fiado hoje.
-Diogo tá fiado hoje. >> Eu dou um sorrisinho pra Sofia assim
->> Eu dou um sorrisinho pra Sofia assim meio daí eu pego o Mael assim pela mão
-meio daí eu pego o Mael assim pela mão assim, vou puxando. Vem cá, vem cá.
-assim, vou puxando. Vem cá, vem cá. [risadas]
-[risadas] Daí eu puxo ele pro cantinho e falando:
-Daí eu puxo ele pro cantinho e falando: "Mãe, o que que você tá fazendo?"
-"Mãe, o que que você tá fazendo?" >> Mãe, eu não queria ser chefe de gang,
->> Mãe, eu não queria ser chefe de gang, agora você é amiga.
-agora você é amiga. >> Você tá me envergonhando.
->> Você tá me envergonhando. [risadas] Isso
-[risadas] Isso
->> O que que você tá fazendo aqui? >> Eu falei, eu vim te ver, pô. Eu sei que
->> Eu falei, eu vim te ver, pô. Eu sei que tava morrendo de saudade de mim.
-tava morrendo de saudade de mim. >> Eu dou aquele sorriso bem sacana mesmo
->> Eu dou aquele sorriso bem sacana mesmo para ela.
-para ela. >> Bem debochado. Você deve ter ido voar
->> Bem debochado. Você deve ter ido voar por aí e esqueceu da família, né?
-por aí e esqueceu da família, né? É, se você soubesse como tá. Eh, mas
-É, se você soubesse como tá. Eh, mas vocês estão vivendo bem agora, então não
-vocês estão vivendo bem agora, então não é tão ruim assim.
-é tão ruim assim. >> Por que que você recusou? Por que que
->> Por que que você recusou? Por que que você recusou entrar aqui?
-você recusou entrar aqui? >> Ah, mana, tem coisa, tá, é complicado de
->> Ah, mana, tem coisa, tá, é complicado de explicar, mas
-explicar, mas >> eu acho que eu vou deixar vocês dois
->> eu acho que eu vou deixar vocês dois sozinhos. Imagine que eu abri um portal
-sozinhos. Imagine que eu abri um portal e estou saindo para aqui. Até mais.
-e estou saindo para aqui. Até mais. >> [risadas]
->> [risadas] >> Aí eu olho aqui, uai.
->> Aí eu olho aqui, uai. >> Não, ela falou, ela não fez, ela falou
->> Não, ela falou, ela não fez, ela falou que eu abri porta, tô saindo por aqui. É
-que eu abri porta, tô saindo por aqui. É isso aí, entendeu? Entendi. [risadas]
-isso aí, entendeu? Entendi. [risadas] >> Literalmente ela só falou isso e saiu
->> Literalmente ela só falou isso e saiu pela porta.
-pela porta. >> Entendi.
->> Entendi. Eu espero a Sofia sair e eu mesmo vou lá
-Eu espero a Sofia sair e eu mesmo vou lá e termino
-e termino >> a própria velha ali, cara. Vai, vai ali
->> a própria velha ali, cara. Vai, vai ali contigo. F. Deixa, deixa eles devem ter
-contigo. F. Deixa, deixa eles devem ter muito o que falar. [risadas]
-muito o que falar. [risadas] Es que tinha uma adulta na sala, gente.
-Es que tinha uma adulta na sala, gente. >> Não, ela não tava na sala. Ela tava na
->> Não, ela não tava na sala. Ela tava na porta e quando você chegou, ela deixou
-porta e quando você chegou, ela deixou você passar e ela entrou. E agora ela qu
-você passar e ela entrou. E agora ela qu a Sofia que tava lá dentro que saiu
-a Sofia que tava lá dentro que saiu >> e mas os dois saem e vocês ficam sozinho
->> e mas os dois saem e vocês ficam sozinho e não é uma sala, é um quarto.
-e não é uma sala, é um quarto. >> Uhum.
->> Uhum. >> Eu falo e maior
->> Eu falo e maior >> eu mesmo fez me fechar a porta e fal e
->> eu mesmo fez me fechar a porta e fal e muita coisa complicada aconteceu depois
-muita coisa complicada aconteceu depois daquele dia na praça e eu tive que me
-daquele dia na praça e eu tive que me esconder por um tempo.
-esconder por um tempo. >> É, eu sei bem como é. Eu acho que eu
->> É, eu sei bem como é. Eu acho que eu também tive, né? Eles me trataram igual
-também tive, né? Eles me trataram igual um animal.
-um animal. >> Eles quem? Eu eu não sei o que aconteceu
->> Eles quem? Eu eu não sei o que aconteceu com você naquele dia.
-com você naquele dia. >> Ah, não importa muito. Mas olha, eh, eu
->> Ah, não importa muito. Mas olha, eh, eu quero saber uma coisa, é muito
-quero saber uma coisa, é muito importante. Você se lembra de ter
-importante. Você se lembra de ter sonhado alguma coisa esses dias,
-sonhado alguma coisa esses dias, especificamente comigo? É, foi bem
-especificamente comigo? É, foi bem diferente, mas sim, eu você tava lá,
-diferente, mas sim, eu você tava lá, tava toda menina passarinho, mas mas
-tava toda menina passarinho, mas mas tava lá.
-tava lá. >> É, inclusive, Fernando, essa blusa que
->> É, inclusive, Fernando, essa blusa que ele tá não é a mesma, porque essa é
-ele tá não é a mesma, porque essa é preta, outra era branca, mas tem o mesmo
-preta, outra era branca, mas tem o mesmo símbolo do mesmo sindicato ali da que
-símbolo do mesmo sindicato ali da que você pegou, lembra?
-você pegou, lembra? >> Uhum.
->> Uhum. >> No sonho.
->> No sonho. >> Aham.
->> Aham. >> Tipo, é uma prova ali também que você tá
->> Tipo, é uma prova ali também que você tá vendo bem na tua cara, caraca, é o mesmo
-vendo bem na tua cara, caraca, é o mesmo símbolo, entendeu? pego a camiseta assim
-símbolo, entendeu? pego a camiseta assim na perto do símbolo ali, falou: "Que é
-na perto do símbolo ali, falou: "Que é isso?" Sindicato.
-isso?" Sindicato. Ah,
-Ah, >> digamos que é onde que eu tô morando e
->> digamos que é onde que eu tô morando e trabalhando. Cada um com seu estágio,
-trabalhando. Cada um com seu estágio, minha querida. [risadas]
-minha querida. [risadas] >> O meu só não é tão luxuoso assim, mas
->> O meu só não é tão luxuoso assim, mas mas tá seguro para mim agora. O o o vô
-mas tá seguro para mim agora. O o o vô sabe que que eu tô seguro. E aí eu paro,
-sabe que que eu tô seguro. E aí eu paro, dá dá certo uma melancolia assim. E o o
-dá dá certo uma melancolia assim. E o o vô falou com vocês alguma coisa sobre
-vô falou com vocês alguma coisa sobre onde eu tô?
-onde eu tô? >> Não, eu não falei com ele mais. Eu não
->> Não, eu não falei com ele mais. Eu não tive tempo mais de fazer nada.
-tive tempo mais de fazer nada. >> Ele Ele não tá morando com vocês?
->> Ele Ele não tá morando com vocês? >> Não.
->> Não. >> Por que não?
->> Por que não? >> Ele já não morava lá em Pacífica.
->> Ele já não morava lá em Pacífica. >> Morava sim. Não morava não. Rock.
->> Morava sim. Não morava não. Rock. >> Na mesma casa não. A gente morava em
->> Na mesma casa não. A gente morava em Pacífico, ali próximo do outro. Mas ele
-Pacífico, ali próximo do outro. Mas ele tinha o próprio casa dele e assim,
-tinha o próprio casa dele e assim, >> mas não não deu para trazer ele com
->> mas não não deu para trazer ele com vocês também? Vocês deixaram ele sozinho
-vocês também? Vocês deixaram ele sozinho lá.
-lá. >> E você deixou ele sozinho lá?
->> E você deixou ele sozinho lá? >> Eu deixei com vocês lá.
->> Eu deixei com vocês lá. >> Ah, então eu tô entendendo tudo agora.
->> Ah, então eu tô entendendo tudo agora. >> Vocês dois conhecem muito seu avô. Não
->> Vocês dois conhecem muito seu avô. Não per teste nenhum. Vocês sabem que seu
-per teste nenhum. Vocês sabem que seu avô não deixaria pacífica ali só se for
-avô não deixaria pacífica ali só se for preso que ele sai de lá. Ele ele tem uma
-preso que ele sai de lá. Ele ele tem uma ele tem um senso de responsabilidade
-ele tem um senso de responsabilidade muito grande com aquela comunidade, com
-muito grande com aquela comunidade, com aquelas pessoas, não só com vocês, são
-aquelas pessoas, não só com vocês, são familiares direto, mas com todo com todo
-familiares direto, mas com todo com todo mundo ali.
-mundo ali. >> Uhum. Eu falou: "Olha, Mael, eh, eu vim
->> Uhum. Eu falou: "Olha, Mael, eh, eu vim para cá e eu trouxe eles porque o Zuri
-para cá e eu trouxe eles porque o Zuri precisa. Você sabe disso.
-precisa. Você sabe disso. >> A mãe me contou na quando a gente quando
->> A mãe me contou na quando a gente quando ela quando a gente
-ela quando a gente >> E ele tá bem, inclusive, eu não sei se
->> E ele tá bem, inclusive, eu não sei se você percebeu, mas ele tá melhor um
-você percebeu, mas ele tá melhor um pouco, pelo menos.
-pouco, pelo menos. >> Ah, você não foi ver? Entendi. Eu não,
->> Ah, você não foi ver? Entendi. Eu não, eu não podia ver nela. Para de drama
-eu não podia ver nela. Para de drama também.
-também. >> A gente é do mesmo signo, sabe?
->> A gente é do mesmo signo, sabe? é muito bom.
-é muito bom. >> Mas quando der, eu eu vou eu vou vê-lo.
->> Mas quando der, eu eu vou eu vou vê-lo. E a mãe também, mas eu acho que hoje eu
-E a mãe também, mas eu acho que hoje eu não vou conseguir fazer mais isso.
-não vou conseguir fazer mais isso. >> Tá. Faz o seguinte, me dá me dá alguma
->> Tá. Faz o seguinte, me dá me dá alguma coisa sua. Ah, Rock, eu vou lá e tiro
-coisa sua. Ah, Rock, eu vou lá e tiro essa corrente que tá no meu pescoço.
-essa corrente que tá no meu pescoço. >> Uhum. aqui da imagem, entrego para ele,
->> Uhum. aqui da imagem, entrego para ele, falo: "Entrega, bom, mostra pra mãe que
-falo: "Entrega, bom, mostra pra mãe que eu tô bem e entrega pro Z. Diz que
-eu tô bem e entrega pro Z. Diz que quando eu puder eu volto para buscar com
-quando eu puder eu volto para buscar com ele.
-ele. >> Uhum. E vê se dorme.
->> Uhum. E vê se dorme. >> Muito mais do que você imagina, ainda
->> Muito mais do que você imagina, ainda mais nos últimos dias. Eu ando bem
-mais nos últimos dias. Eu ando bem cansado para falar a verdade.
-cansado para falar a verdade. >> Não, seu besta, não é isso que eu tô
->> Não, seu besta, não é isso que eu tô falando. Eh, você tem que dormir para
-falando. Eh, você tem que dormir para você conseguir falar comigo.
-você conseguir falar comigo. >> E eu não sei ainda que ela é mutante,
->> E eu não sei ainda que ela é mutante, né, Rock? Não tinha.
-né, Rock? Não tinha. >> Você não lembra bem do sonho. É uma
->> Você não lembra bem do sonho. É uma coisa que você teve dificuldade, mas ela
-coisa que você teve dificuldade, mas ela pode eh trazendo tua memória ali medida
-pode eh trazendo tua memória ali medida que vai conversando com você sem
-que vai conversando com você sem problema.
-problema. >> Uhum.
->> Uhum. É porque eu falei do passarinho, né, por
-É porque eu falei do passarinho, né, por causa que eu lembro que ela tinha asas
-causa que eu lembro que ela tinha asas na quando começou e aí ela
-na quando começou e aí ela >> tocou nesse assunto. Eh, Nala, você sabe
->> tocou nesse assunto. Eh, Nala, você sabe que o seu chefe é diferente, né?
-que o seu chefe é diferente, né? >> É, a doutora,
->> É, a doutora, eh, é meio, ela tem umas histórias meio
-eh, é meio, ela tem umas histórias meio estranhas também, porque não tem, né? E
-estranhas também, porque não tem, né? E >> eu falo, eu falo assim: "E você é
->> eu falo, eu falo assim: "E você é diferente também?"
-diferente também?" diferente não,
-diferente não, >> só te lembrando
->> só te lembrando >> mais bonita, eu acho,
->> mais bonita, eu acho, >> Diogo, só te lembrando que você tem uma
->> Diogo, só te lembrando que você tem uma memória ruim, [risadas]
-memória ruim, [risadas] >> mas o teu patrono te explicou que era
->> mas o teu patrono te explicou que era mutante, vocês eram mutante ou se você
-mutante, vocês eram mutante ou se você quiser assustar, mas eu não sei se ela é
-quiser assustar, mas eu não sei se ela é mutante, entendeu? Eu não quero assustar
-mutante, entendeu? Eu não quero assustar minha irmã do jeito que eu meu avô,
-minha irmã do jeito que eu meu avô, entendeu?
-entendeu? >> Entendi. Eu só fiquei na dúvida se você
->> Entendi. Eu só fiquei na dúvida se você lembrava ou não lembrava e tava
-lembrava ou não lembrava e tava interpretando.
-interpretando. >> Não, por isso que eu tô falando que eu
->> Não, por isso que eu tô falando que eu tô indo devagar, passo a passo.
-tô indo devagar, passo a passo. >> OK. Só continua. Nossa, você é tão
->> OK. Só continua. Nossa, você é tão idiota às vezes. Aí eu vou até a janela
-idiota às vezes. Aí eu vou até a janela do quarto dela. Que isso, gente?
-do quarto dela. Que isso, gente? Eh, eu vou até a janela do quarto dela,
-Eh, eu vou até a janela do quarto dela, abro a janela e rock, eu só dou uma
-abro a janela e rock, eu só dou uma impulsionada no vento para dentro. Falo
-impulsionada no vento para dentro. Falo diferente assim.
-diferente assim. >> Vai fazer impulsionada como? Eu quero
->> Vai fazer impulsionada como? Eu quero ver testes porque tu pode fazer mesmo.
-ver testes porque tu pode fazer mesmo. >> Ah, uma brisa mais forte, entendeu? A
->> Ah, uma brisa mais forte, entendeu? A ponto de levantar as janelas e fazer
-ponto de levantar as janelas e fazer folhas voando, entendeu? Entendi. Deixa
-folhas voando, entendeu? Entendi. Deixa eu ver aqui rapidão, porque isso é
-eu ver aqui rapidão, porque isso é divertido.
-divertido. Ah, tá.
-Ah, tá. Mas
-Mas tu quer usar o ventos da revolta, né?
-tu quer usar o ventos da revolta, né? >> E é claro, não dá para fazer isso com
->> E é claro, não dá para fazer isso com chuva, né, Rock?
-chuva, né, Rock? >> Não, não. Só tu quero ter certeza qual o
->> Não, não. Só tu quero ter certeza qual o sistema.
-sistema. >> É, ué.
->> É, ué. >> É, você sabe porque tu tá ali no prédio,
->> É, você sabe porque tu tá ali no prédio, no andar que você tá, que a dificuldade
-no andar que você tá, que a dificuldade para esse teste é formidável. Tu quer
-para esse teste é formidável. Tu quer rolar quantos dados?
-rolar quantos dados? >> Formidável. Aqui
->> Formidável. Aqui >> é por causa da brisa do vento ali, tá? É
->> é por causa da brisa do vento ali, tá? É 12.
-12. Tá, eu vou rolar três dados só.
-Tá, eu vou rolar três dados só. >> Três dados para tirar 12 com a sua
->> Três dados para tirar 12 com a sua sorte. Você tá me incentivando ou tá me
-sorte. Você tá me incentivando ou tá me desanimando? Eu não tô entendendo.
-desanimando? Eu não tô entendendo. >> Eu só tô perguntando se é isso mesmo que
->> Eu só tô perguntando se é isso mesmo que tu quer? Vou
-tu quer? Vou >> botar quatro para garantir.
->> botar quatro para garantir. O rock tá sendo rock. Ele te deixa dúvio
-O rock tá sendo rock. Ele te deixa dúvio para você ficar indeciso e fazer merda.
-para você ficar indeciso e fazer merda. >> É. Aí depois é, mas vai ser quatro
->> É. Aí depois é, mas vai ser quatro mesmo, porque acho que mais que isso
-mesmo, porque acho que mais que isso você não tira cinco sucesso não. Eu só
-você não tira cinco sucesso não. Eu só preciso de dois, três. Posso rolar?
-preciso de dois, três. Posso rolar? >> Pois é, cara.
->> Pois é, cara. 2 graus. Perfeito, cara. Quer dizer que
-2 graus. Perfeito, cara. Quer dizer que a ventania ali so dois ventos
-a ventania ali so dois ventos considerados pode até é tu consegue ali,
-considerados pode até é tu consegue ali, cara, com o vento que você vai trazer
-cara, com o vento que você vai trazer ali, tipo, é distrair, né? Tu conseguirá
-ali, tipo, é distrair, né? Tu conseguirá levantar as coisas, levantar papel,
-levantar as coisas, levantar papel, levantar o lençol,
-levantar o lençol, bagunçar o cabelo dela, esse tipo de
-bagunçar o cabelo dela, esse tipo de coisa.
-coisa. >> Uhum. Aí é só para realmente balançar as
->> Uhum. Aí é só para realmente balançar as cortinas e levantar a folha. Também não
-cortinas e levantar a folha. Também não vou fazer uma bagunça no quarto, né? Mas
-vou fazer uma bagunça no quarto, né? Mas >> não, você fez, não é opção. [risadas]
->> não, você fez, não é opção. [risadas] >> Claro que é. Você falou que entre dois e
->> Claro que é. Você falou que entre dois e três é o é é o limite do meu controle e
-três é o é é o limite do meu controle e eu controlo. Eu quero que seja assim.
-eu controlo. Eu quero que seja assim. >> Não entendi. No limite dois e três
->> Não entendi. No limite dois e três limit. Ele
-limit. Ele >> falou que entre dois e três sucessos é
->> falou que entre dois e três sucessos é onde eu posso controlar a intensidade do
-onde eu posso controlar a intensidade do meu poder no cinco que eu não tenho
-meu poder no cinco que eu não tenho controle nenhum sobre ele. E
-controle nenhum sobre ele. E >> não, eu tô falando de ser um ventinho
->> não, eu tô falando de ser um ventinho que não deixa rastro, tu teria que se
-que não deixa rastro, tu teria que se tirar.
-tirar. >> Não, não tô falando isso, Rock. Eu tô
->> Não, não tô falando isso, Rock. Eu tô falando que eu não vou fazer um
-falando que eu não vou fazer um redemoinho no quarto dela, entendeu? Já
-redemoinho no quarto dela, entendeu? Já com folha. vai derrubar lá. Só falando
-com folha. vai derrubar lá. Só falando que a bagunça vai acontecer com certeza.
-que a bagunça vai acontecer com certeza. >> É sim. Só não tô falando, só que não vou
->> É sim. Só não tô falando, só que não vou tipo assim desvirar cama, travesseir,
-tipo assim desvirar cama, travesseir, >> tem que ser mais graus para isso,
->> tem que ser mais graus para isso, >> entendeu? Mas é só para poder dar uma
->> entendeu? Mas é só para poder dar uma bagunçada. Falei assim,
-bagunçada. Falei assim, >> assim, o o que ele fez foi
->> assim, o o que ele fez foi impressionante, mas também não,
-impressionante, mas também não, obviamente sobrenatural. Poderia ter
-obviamente sobrenatural. Poderia ter sido uma sorte dele abrir a o negócio
-sido uma sorte dele abrir a o negócio bem na hora que d fada de vento, mas
-bem na hora que d fada de vento, mas foi meio mágico assim. Ô,
-foi meio mágico assim. Ô, Fernando,
-Fernando, >> foi muita coincidência, né?
->> foi muita coincidência, né? É tipo, ele abriu, ele fez assim com o o
-É tipo, ele abriu, ele fez assim com o o vento e com o braço e o vento entrou e
-vento e com o braço e o vento entrou e fez aquilo a mesma hora.
-fez aquilo a mesma hora. >> Hora que meu olho ficar branco.
->> Hora que meu olho ficar branco. >> Ah, é verdade. Possível que isso aí não
->> Ah, é verdade. Possível que isso aí não é possível que isso daí seja
-é possível que isso daí seja coincidência também.
-coincidência também. >> Não, não esquece. É obviamente
->> Não, não esquece. É obviamente sobrenatural.
-sobrenatural. >> É, poderia ser um derrame, mas acho que
->> É, poderia ser um derrame, mas acho que não é [risadas]
-não é [risadas] >> um ataque ecilético, né?
->> um ataque ecilético, né? >> Pode ser.
->> Pode ser. >> O Ed saiu, né? É, o Ed saiu. Vou passar
->> O Ed saiu, né? É, o Ed saiu. Vou passar pro Cogiro depois.
-pro Cogiro depois. >> O Ed falou para chamar ele quando
->> O Ed falou para chamar ele quando >> Tá. É, ô Rock, só para deixar declarado
->> Tá. É, ô Rock, só para deixar declarado ali, quando eu sair, eu quero ver se se
-ali, quando eu sair, eu quero ver se se eu consigo ver o Ah, o tritão, tá?
-eu consigo ver o Ah, o tritão, tá? >> Sim, sim. Vai vai acontecer isso, só que
->> Sim, sim. Vai vai acontecer isso, só que não é meio uma cena que eu iria
-não é meio uma cena que eu iria interpretar. Só te contar que quando
-interpretar. Só te contar que quando você sai pelo corredor, tá o tritão ali
-você sai pelo corredor, tá o tritão ali de braço cruzado, você vai passar por
-de braço cruzado, você vai passar por ele, um cara assustador, com cheiro de
-ele, um cara assustador, com cheiro de mariz e óleo e óleo diesel. E a a a
-mariz e óleo e óleo diesel. E a a a mímica ela tá do teu lado e na hora que
-mímica ela tá do teu lado e na hora que ela passa por ele, inclusive ela bota a
-ela passa por ele, inclusive ela bota a mão no teu ombro ali, sabe? como quem tá
-mão no teu ombro ali, sabe? como quem tá te mantendo perto dela para vocês
-te mantendo perto dela para vocês passarem direto no corredor, olhando pra
-passarem direto no corredor, olhando pra frente, sem olhar pro lado e não e nem
-frente, sem olhar pro lado e não e nem cumprimenta ele, só passa direto. É um
-cumprimenta ele, só passa direto. É um cara muito sinistro que tá com uma roupa
-cara muito sinistro que tá com uma roupa molhada, um cabelo molhado ali olhando
-molhada, um cabelo molhado ali olhando para vocês. É um cara esquisito, com
-para vocês. É um cara esquisito, com braço cruzado bem na frente da porta
-braço cruzado bem na frente da porta onde tá o Anala e o Mael.
-onde tá o Anala e o Mael. >> Eu dou uma encarada nele ali, mas eu não
->> Eu dou uma encarada nele ali, mas eu não falo nada, mas eu só quero deixar de
-falo nada, mas eu só quero deixar de claro que eu tô numa bela encarada nele,
-claro que eu tô numa bela encarada nele, >> tá? Eu vou deixar os irmãos brincando.
->> tá? Eu vou deixar os irmãos brincando. Quer dizer, não vou deixar os irmãos
-Quer dizer, não vou deixar os irmãos brincando, não. Eu quero saber se vocês
-brincando, não. Eu quero saber se vocês vão continuar conversando por mais
-vão continuar conversando por mais tempo, se vocês vão querer voltar ainda
-tempo, se vocês vão querer voltar ainda para conversar ou já vai declarar que
-para conversar ou já vai declarar que vão vão separar alguma coisa assim.
-vão vão separar alguma coisa assim. >> Vou eu só vou eu já vou encerrar mesmo e
->> Vou eu só vou eu já vou encerrar mesmo e eu vou voltar, tá? Eu só quero ver o que
-eu vou voltar, tá? Eu só quero ver o que que o Fernando vai dizer,
-que o Fernando vai dizer, >> tá? Fernando, tu mais alguma coisa? Tu
->> tá? Fernando, tu mais alguma coisa? Tu quer declarar para ele? Tal pra gente?
-quer declarar para ele? Tal pra gente? >> Bom, nesse momento nem precisa
->> Bom, nesse momento nem precisa interpretar, mas e eu faria várias
-interpretar, mas e eu faria várias perguntas para ele sobre sobre aquilo.
-perguntas para ele sobre sobre aquilo. >> Aquilo o quê? sobre son
->> Aquilo o quê? sobre son >> sobre aquilo que ele fez ali.
->> sobre aquilo que ele fez ali. >> Ah, sobre o vento e tal.
->> Ah, sobre o vento e tal. >> É, e como é que ele se sente e, enfim.
->> É, e como é que ele se sente e, enfim. >> OK.
->> OK. >> E é isso. Então, aí se ele me
->> E é isso. Então, aí se ele me esclareceria, tal, eu conversaria com
-esclareceria, tal, eu conversaria com ele sobre a questão dos sonhos também.
-ele sobre a questão dos sonhos também. >> Uhum.
->> Uhum. >> Mas que eu não tenho certeza se isso é a
->> Mas que eu não tenho certeza se isso é a mesma coisa que ele, né?
-mesma coisa que ele, né? Então vocês vão, vocês já tinham tido
-Então vocês vão, vocês já tinham tido essa conversa em sonho, vocês só repetem
-essa conversa em sonho, vocês só repetem ela na vida real, no caso que vocês têm
-ela na vida real, no caso que vocês têm certeza que o sonho foi real. Os dois
-certeza que o sonho foi real. Os dois têm essa certeza, porque o eu já declaro
-têm essa certeza, porque o eu já declaro que o Mael lembrou do sonho
-que o Mael lembrou do sonho >> e que vocês vão lembrar que tiveram essa
->> e que vocês vão lembrar que tiveram essa experiência juntos e que o
-experiência juntos e que o >> e que o o que a Manala fez também foi
->> e que o o que a Manala fez também foi sobrenatural,
-sobrenatural, >> certo?
->> certo? >> Eh, o Diogo, você falou também sobre o
->> Eh, o Diogo, você falou também sobre o sobre o chefe dela, né? Isso.
-sobre o chefe dela, né? Isso. >> Então, o Fernando, ele deixou mais claro
->> Então, o Fernando, ele deixou mais claro ali que ele sabe que ele que o teu chefe
-ali que ele sabe que ele que o teu chefe ali tudo é mutante também. E vocês vão
-ali tudo é mutante também. E vocês vão começar a usar essa palavra já entre si.
-começar a usar essa palavra já entre si. >> Eu usaria porque eles já já usaram
->> Eu usaria porque eles já já usaram comigo. Eu não sei se usaram com ela,
-comigo. Eu não sei se usaram com ela, mas agora que eu sei que ela
-mas agora que eu sei que ela >> agora que eu sei que ela é mutante, né?
->> agora que eu sei que ela é mutante, né? Eu aí eu explico que que ao que parece
-Eu aí eu explico que que ao que parece nós somos mutantes, né? Pelo menos é
-nós somos mutantes, né? Pelo menos é como eles nos chamam,
-como eles nos chamam, >> tá? Então vocês vão falar sobre ser
->> tá? Então vocês vão falar sobre ser mutante e tudo mais. E eu quero saber,
-mutante e tudo mais. E eu quero saber, vocês querem depois ter cena ainda entre
-vocês querem depois ter cena ainda entre vocês dois aí ou já posso considerar que
-vocês dois aí ou já posso considerar que cada um for pro seu lado?
-cada um for pro seu lado? >> Como ela falou do sonho, eu falo com ela
->> Como ela falou do sonho, eu falo com ela assim, é melhor a gente conversar
-assim, é melhor a gente conversar onde sobre isso, onde onde é mais
-onde sobre isso, onde onde é mais seguro.
-seguro. >> E aí eu dou um abraço nela e falo assim:
->> E aí eu dou um abraço nela e falo assim: "É, fica bem, irmã, e confia em mim, tá
-"É, fica bem, irmã, e confia em mim, tá bom? Eu preciso ir agora".
-bom? Eu preciso ir agora". >> Ah, uma coisa, Fernando, ele fala sobre
->> Ah, uma coisa, Fernando, ele fala sobre o lugar mais seguro para você. Seu lugar
-o lugar mais seguro para você. Seu lugar é seguro até, então. O que que tu vai
-é seguro até, então. O que que tu vai dizer? Alguma coisa para ele sobre isso?
-dizer? Alguma coisa para ele sobre isso? Não, para mim eu tô segura, então tá
-Não, para mim eu tô segura, então tá tudo bem.
-tudo bem. >> Tá. Então ele vai voltar, você vai
->> Tá. Então ele vai voltar, você vai voltar pro sindicato e outra vai vai
-voltar pro sindicato e outra vai vai voltar para casa. É isso?
-voltar para casa. É isso? >> E eu vou voltar pro sindicato.
->> E eu vou voltar pro sindicato. >> É, vou voltar para casa.
->> É, vou voltar para casa. >> Uhum.
->> Uhum. >> Beleza. Cada um vai pro seu lado. Ações
->> Beleza. Cada um vai pro seu lado. Ações declaradas.
-declaradas. O o Hein também vai ter o o Ren mais
-O o Hein também vai ter o o Ren mais alguma coisa na XCOP possoar que tu já
-alguma coisa na XCOP possoar que tu já volta para casa e vida que segue
-volta para casa e vida que segue >> pode
->> pode eh eu não iria voltar para casa e não.
-eh eu não iria voltar para casa e não. Que horas são mais ou menos? É até de
-Que horas são mais ou menos? É até de tarde. Eu voltaria para casa, mas eu
-tarde. Eu voltaria para casa, mas eu ligaria para Mariane. Ela falou para eu
-ligaria para Mariane. Ela falou para eu não abrir mais portal pra casa dela.
-não abrir mais portal pra casa dela. >> Tá. Eu já ia passar pro Coj de qualquer
->> Tá. Eu já ia passar pro Coj de qualquer jeito, mas eu ia passar um tempo depois
-jeito, mas eu ia passar um tempo depois e com vocês também. Só que eu vou
-e com vocês também. Só que eu vou adiantar, eu vou parar então ali para
-adiantar, eu vou parar então ali para quando você voltou para casa no mesmo
-quando você voltou para casa no mesmo dia à noite você ligou pra Mariane. É
-dia à noite você ligou pra Mariane. É isso.
-isso. >> Isso.
->> Isso. >> Tá coriro.
->> Tá coriro. >> Não, pera. Ô, ô Rock, eu chamei o Ed
->> Não, pera. Ô, ô Rock, eu chamei o Ed porque ele falou: "O Ed não tá aí, não
-porque ele falou: "O Ed não tá aí, não sei o quê". Eu falei assim: "Ah, vou
-sei o quê". Eu falei assim: "Ah, vou chamar o Ed."
-chamar o Ed." >> Ah, eu falei o Ed não tá aí, então vou
->> Ah, eu falei o Ed não tá aí, então vou vou passar.
-vou passar. >> É que o Ed entrou agora agora.
->> É que o Ed entrou agora agora. >> [risadas]
->> [risadas] >> Não, deixa eu passar pro Cojiro, depois
->> Não, deixa eu passar pro Cojiro, depois eu vou, quer dizer, não sei. Eh, é muita
-eu vou, quer dizer, não sei. Eh, é muita gente, o outro Cojiro tá sozinho. Não,
-gente, o outro Cojiro tá sozinho. Não, eu vou encerrar com vocês primeiro,
-eu vou encerrar com vocês primeiro, depois eu volto pro Cojiro. Então, vou
-depois eu volto pro Cojiro. Então, vou fazer a última cena de vocês,
-fazer a última cena de vocês, >> tá? Então, nessa cena, eu queria que o
->> tá? Então, nessa cena, eu queria que o Dota tivesse participando porque eu
-Dota tivesse participando porque eu teria chamado ele também. Ele tá
-teria chamado ele também. Ele tá chegando.
-chegando. >> Eu não, eu eu não sei, gente. Calma, eu
->> Eu não, eu eu não sei, gente. Calma, eu tô perdido. Muita gente. Então, vou
-tô perdido. Muita gente. Então, vou botar o Dota também. Dota é de eh Caio e
-botar o Dota também. Dota é de eh Caio e Luiz. A última cena, então. Tá,
-Luiz. A última cena, então. Tá, >> tá,
->> tá, >> tá. Ciro, você tá, você tá sozinho, vai
->> tá. Ciro, você tá, você tá sozinho, vai ser por último mesmo. Eh, beleza. O que
-ser por último mesmo. Eh, beleza. O que que aconteceu ali? Eh, você já você já
-que aconteceu ali? Eh, você já você já sabe o que que tu vai fazer quanto ao
-sabe o que que tu vai fazer quanto ao controle do Luiz antes de eu narrar a
-controle do Luiz antes de eu narrar a chegada Dota. Ô, Luiz, o controle do Ed.
-chegada Dota. Ô, Luiz, o controle do Ed. Eu já, já sei,
-Eu já, já sei, >> tá, então declaração primeiro e depois
->> tá, então declaração primeiro e depois eu narro,
-eu narro, >> tá? Então eu tive 5 graus de sucesso,
->> tá? Então eu tive 5 graus de sucesso, quer dizer que eu posso
-quer dizer que eu posso >> controlar um turno de combate dele.
->> controlar um turno de combate dele. >> Eu isso vai ser o a última coisa que eu
->> Eu isso vai ser o a última coisa que eu ele não vai ele o turno de combate dele
-ele não vai ele o turno de combate dele vai ser só movimentação e sentar.
-vai ser só movimentação e sentar. >> Mas isso é o final, né? Mas o que que
->> Mas isso é o final, né? Mas o que que ele vai fazer na manobra de intriga no
-ele vai fazer na manobra de intriga no primeiro grau? Eu posso escolher, se eu
-primeiro grau? Eu posso escolher, se eu não me engano, três eh três. Eu posso
-não me engano, três eh três. Eu posso manobras e iniciativa. Então eu tenho,
-manobras e iniciativa. Então eu tenho, tu pode é a as manobras de intriga e
-tu pode é a as manobras de intriga e iniciativa de intriga. Tu vai escolher
-iniciativa de intriga. Tu vai escolher como é que ele vai fazer. E como tu teve
-como é que ele vai fazer. E como tu teve 5 graus, tu pode escolher detalhe,
-5 graus, tu pode escolher detalhe, >> você pode escolher as palavras que ele
->> você pode escolher as palavras que ele vai usar na intriga, literalmente, ou
-vai usar na intriga, literalmente, ou não, né? É uma opção.
-não, né? É uma opção. >> É sim. Não, eu vou eu vou fazer no
->> É sim. Não, eu vou eu vou fazer no sentido de que ele vai escolher primeiro
-sentido de que ele vai escolher primeiro um sentir motivação para saber se eu tô
-um sentir motivação para saber se eu tô mentindo ou não
-mentindo ou não >> sobre ele não está num sonho, né?
->> sobre ele não está num sonho, né? >> Depois ele vai usar ponderar para ficar
->> Depois ele vai usar ponderar para ficar me escutando.
-me escutando. >> Não, calma aí. Não tem duas iniciativas.
->> Não, calma aí. Não tem duas iniciativas. Essa agora ele vai
-Essa agora ele vai >> Eu posso fazer ele então, mas eu posso
->> Eu posso fazer ele então, mas eu posso fazer ele trocar o tipo de manobra
-fazer ele trocar o tipo de manobra trocando iniciativa. Não posso.
-trocando iniciativa. Não posso. >> Mas não, não. Uma cena tem uma tem uma
->> Mas não, não. Uma cena tem uma tem uma iniciativa e e manobras. manobras é
-iniciativa e e manobras. manobras é convencer.
-convencer. >> Eu entendi. Sim, sim. É que eu achei que
->> Eu entendi. Sim, sim. É que eu achei que assim como no combate que eu posso mudar
-assim como no combate que eu posso mudar a intenção, eu poderia fazer isso na
-a intenção, eu poderia fazer isso na intriga. Não,
-intriga. Não, >> não. A intriga você, eu considero a
->> não. A intriga você, eu considero a manobra predominante e para você
-manobra predominante e para você conseguir fazer mais uma, tem que ter
-conseguir fazer mais uma, tem que ter qualidades para isso,
-qualidades para isso, >> tá? Então ele vai fazer ponderação. É a
->> tá? Então ele vai fazer ponderação. É a iniciativa dele.
-iniciativa dele. >> A iniciativa dele é ponderar. Então,
->> A iniciativa dele é ponderar. Então, >> ponderar.
->> ponderar. >> OK.
->> OK. >> Tá. nas manobras. Ele depois que eu
->> Tá. nas manobras. Ele depois que eu falei assim: "Olha, se isso aqui não
-falei assim: "Olha, se isso aqui não funciona, tu tá lidando muito mal com o
-funciona, tu tá lidando muito mal com o teu superior, com teu com teu chefe,
-teu superior, com teu com teu chefe, né?" Então ele vai começar fazendo um
-né?" Então ele vai começar fazendo um charme.
-charme. >> Uhum.
->> Uhum. >> Faz sentido, né? Eh, ele vai continuar
->> Faz sentido, né? Eh, ele vai continuar no segundo eh, fazendo um outro charme e
-no segundo eh, fazendo um outro charme e depois fazendo um
-depois fazendo um >> Tu pode fazer mais do que falar um
->> Tu pode fazer mais do que falar um charme. Tu pode dizer qual é o charme
-charme. Tu pode dizer qual é o charme dele. É pedido.
-dele. É pedido. >> Ele vai falar assim, ele é, ele vai
->> Ele vai falar assim, ele é, ele vai falar assim, eh, ele fala assim, eh, no
-falar assim, eh, ele fala assim, eh, no sentido de e ele vai fazer um charme,
-sentido de e ele vai fazer um charme, depois fazer um conhecimento e depois
-depois fazer um conhecimento e depois vai fazer mais charme. Ele vai, ele vai
-vai fazer mais charme. Ele vai, ele vai começar dizendo assim, ó, eh, quer
-começar dizendo assim, ó, eh, quer tentar fazer o teu charme ou eu vou ter
-tentar fazer o teu charme ou eu vou ter que
-que >> Ah, pode fazer aí tá for trollando, tá?
->> Ah, pode fazer aí tá for trollando, tá? [risadas]
-[risadas] Controla, pô, tu tá com a ficha dele.
-Controla, pô, tu tá com a ficha dele. >> Não, beleza. Aí ele vai falar assim:
->> Não, beleza. Aí ele vai falar assim: "Não, eh, não, desculpa, eh, senhor
-"Não, eh, não, desculpa, eh, senhor Fênix, eu não eh é que o dia tinha tinha
-Fênix, eu não eh é que o dia tinha tinha sido realmente muito eh eh muito cheio,
-sido realmente muito eh eh muito cheio, foi um dia extremamente incomum e
-foi um dia extremamente incomum e realmente eu acho que eu tô sonhando,
-realmente eu acho que eu tô sonhando, mas e se não for um sonho, eu eu eu não
-mas e se não for um sonho, eu eu eu não queria te afetar eh e nem nem a forma
-queria te afetar eh e nem nem a forma como a o senhor está eh me vendo e toda
-como a o senhor está eh me vendo e toda oportunidade, ele tá dando aquela coisa
-oportunidade, ele tá dando aquela coisa assim, obrigado pela oportunidade". Isso
-assim, obrigado pela oportunidade". Isso aí que ele fez o charme, certo?
-aí que ele fez o charme, certo? Nesse sentido,
-Nesse sentido, eu caí, né? Não é possível. Caiu não,
-eu caí, né? Não é possível. Caiu não, não, não caiu não.
-não, não caiu não. >> Não tá aí ainda.
->> Não tá aí ainda. Falando mudo igual idiota. É de vontade
-Falando mudo igual idiota. É de vontade com dedicação heroico.
-com dedicação heroico. [limpando a garganta]
-[limpando a garganta] >> Uhum.
->> Uhum. >> Heróico. Tá. Me dá a voz aí na mesma. Tô
->> Heróico. Tá. Me dá a voz aí na mesma. Tô sem voz.
-sem voz. Falar em chat moderado. Permitir
-Falar em chat moderado. Permitir falar em chat moderado.
-falar em chat moderado. >> Deixa falar.
->> Deixa falar. Ah, jogar vontade com de herói.
-Ah, jogar vontade com de herói. >> Pode jogar memória. Não sabe o que é.
->> Pode jogar memória. Não sabe o que é. >> É que bosta, hein.
->> É que bosta, hein. >> Uhum.
->> Uhum. >> Pelo menos foi sucesso.
->> Pelo menos foi sucesso. >> Foi
->> Foi >> foi sucesso.
->> foi sucesso. >> Pelo menos sucesso.
->> Pelo menos sucesso. Que esse um grau vai ser difícil de
-Que esse um grau vai ser difícil de interpretar. Deixa eu pensar aqui que eu
-interpretar. Deixa eu pensar aqui que eu vou fazer a narração do que aconteceu
-vou fazer a narração do que aconteceu para na tua perspectiva, tá?
-para na tua perspectiva, tá? >> Aham.
->> Aham. Tem uma coisa que gosto. Pera aí.
-Tem uma coisa que gosto. Pera aí. >> Hum. Eu tô esquecendo uma coisa.
->> Hum. Eu tô esquecendo uma coisa. >> Já sei, Ed.
->> Já sei, Ed. >> Cara, eu tenho dois R1
->> Cara, eu tenho dois R1 >> de dedicação.
->> de dedicação. >> É, determinação obstinada.
->> É, determinação obstinada. >> É possível você aumentar esse teste aí.
->> É possível você aumentar esse teste aí. Rola, rola 2 D6.
-Rola, rola 2 D6. >> Aumentou,
->> Aumentou, >> aumentou mais
->> aumentou mais >> tr
->> tr >> 3 4 mais 4 não dá 26. Deu 2º.
->> 3 4 mais 4 não dá 26. Deu 2º. >> Aham.
->> Aham. >> 2º.
->> 2º. Ver o bichinho ainda tá. Hum.
-Ver o bichinho ainda tá. Hum. que eu tô olhando as desvantagens dele
-que eu tô olhando as desvantagens dele aqui.
-aqui. >> Eu tenho desvantagem de de realmente ele
->> Eu tenho desvantagem de de realmente ele escolheu uma nova porque eu tenho a
-escolheu uma nova porque eu tenho a desvantagem de sempre fazer charme.
-desvantagem de sempre fazer charme. >> Uhum. Tu não tomou frustração porque tu
->> Uhum. Tu não tomou frustração porque tu tomaria, tá?
-tomaria, tá? >> Sim,
->> Sim, >> meu irmão ele escolar. Ele já ele já é
->> meu irmão ele escolar. Ele já ele já é calejado. CLT, pô.
-calejado. CLT, pô. >> Não, a vantagem que eu tô olhando, na
->> Não, a vantagem que eu tô olhando, na verdade, é dele. Uhum.
-verdade, é dele. Uhum. Tá.
-Tá. Uhum.
-Uhum. Não, nada que afeto aqui. Tá seguinte, ô
-Não, nada que afeto aqui. Tá seguinte, ô Ed, o teu personagem ele já tava
-Ed, o teu personagem ele já tava apavorado socando parede e do nada ele
-apavorado socando parede e do nada ele sente primeiro um arrepio estático. É,
-sente primeiro um arrepio estático. É, passando pelo corpo dele e como se a
-passando pelo corpo dele e como se a mente dele passasse como um filme e você
-mente dele passasse como um filme e você começa a assistir você mesmo nesse
-começa a assistir você mesmo nesse filme, um filme VHS velho, onde
-filme, um filme VHS velho, onde onde a imagem não tá muito clara.
-onde a imagem não tá muito clara. Mas você ouve e você vê, mesmo que mesmo
-Mas você ouve e você vê, mesmo que mesmo que um som um estéreo que não que não
-que um som um estéreo que não que não fique muito nítido como a vida real, eh
-fique muito nítido como a vida real, eh você faz exatamente o que ele falou,
-você faz exatamente o que ele falou, você anda até a cadeira, se senta, pede
-você anda até a cadeira, se senta, pede desculpas e segue todo, exatamente todo
-desculpas e segue todo, exatamente todo o roteiro que ele fez, que ele fez para
-o roteiro que ele fez, que ele fez para você. você não consegue resistir. E olha
-você. você não consegue resistir. E olha que você tenta, você se esforça, mas
-que você tenta, você se esforça, mas você não impede, mas por algum motivo,
-você não impede, mas por algum motivo, eh, você que parece que saiu de si mesmo
-eh, você que parece que saiu de si mesmo para assistir você agir, você
-para assistir você agir, você eh tenta agir, tenta não fazer, tenta se
-eh tenta agir, tenta não fazer, tenta se revoltar, tenta correr, tenta gritar e
-revoltar, tenta correr, tenta gritar e bater na parede como ele queria.
-bater na parede como ele queria. Só que quem faz isso é o Neste. O Nceita
-Só que quem faz isso é o Neste. O Nceita suas desculpas. Ele se vira, vira pra
-suas desculpas. Ele se vira, vira pra parede. Não, isso é um sonho. Vocês
-parede. Não, isso é um sonho. Vocês estão me possuindo. Eu sou um e o que
-estão me possuindo. Eu sou um e o que que tá acontecendo aqui? Me tira aqui.
-que tá acontecendo aqui? Me tira aqui. Eu quero acordar. E o Nes começa a agir
-Eu quero acordar. E o Nes começa a agir como você estava agindo, Ed, por algum
-como você estava agindo, Ed, por algum motivo. E você pode agir. O
-motivo. E você pode agir. O >> N ou Fênix,
->> N ou Fênix, >> não sei. Fala aí e depois você descobre.
->> não sei. Fala aí e depois você descobre. Eu
-Eu eu posso agir
-eu posso agir >> os dois, Ed e Luiz. Levanto uma cadeira
->> os dois, Ed e Luiz. Levanto uma cadeira ali, cara, me afastando para trás.
-ali, cara, me afastando para trás. >> Eu faria automaticamente um uma análise
->> Eu faria automaticamente um uma análise mental de mim mesmo, no sentido do que
-mental de mim mesmo, no sentido do que que tá acontecendo. Eu faria um um
-que tá acontecendo. Eu faria um um checkup, um verificando logs, entendeu?
-checkup, um verificando logs, entendeu? >> Eh, a na cena tá eles dois, eu e o avô,
->> Eh, a na cena tá eles dois, eu e o avô, ele já chegou, já voltou. Eu ia narrar a
-ele já chegou, já voltou. Eu ia narrar a chegada do avô, mas eu quero narrar tu o
-chegada do avô, mas eu quero narrar tu o o o médico vendo que um surortou aí
-o o médico vendo que um surortou aí depois.
-depois. >> É ex é isso. É exatamente. Eu quero
->> É ex é isso. É exatamente. Eu quero saber quem tá na cena para poder Cara,
-saber quem tá na cena para poder Cara, eu falaria assim meio baixo assim como
-eu falaria assim meio baixo assim como quem tá fazendo, sabe? Gravando assim e
-quem tá fazendo, sabe? Gravando assim e registro. Eu boto a mão no perto do
-registro. Eu boto a mão no perto do rosto assim, eu me afasto dos dois, tô
-rosto assim, eu me afasto dos dois, tô vendo ali a situação esquisita dos dois,
-vendo ali a situação esquisita dos dois, dou uma afastada para dar distância para
-dou uma afastada para dar distância para eles e falo assim: "Eh, privação de sono
-eles e falo assim: "Eh, privação de sono somado a uma situação de estresse e uma
-somado a uma situação de estresse e uma experiência de um ataque recente,
-experiência de um ataque recente, hum, gerar emoções de luta ou fuga
-hum, gerar emoções de luta ou fuga totalmente compreensível nesse caso pro
-totalmente compreensível nesse caso pro senhor Morgan, mas para o senhor, qual é
-senhor Morgan, mas para o senhor, qual é mesmo o nome que ele disse?" Dante e eu
-mesmo o nome que ele disse?" Dante e eu fico esperando para ver se eles reagem
-fico esperando para ver se eles reagem ao que eu tô falando.
-ao que eu tô falando. >> Uhum.
->> Uhum. Cara, o Dante tá na cadeira travado,
-Cara, o Dante tá na cadeira travado, pensando o que que aconteceu, tentando
-pensando o que que aconteceu, tentando entender o que aconteceu, mas ao mesmo
-entender o que aconteceu, mas ao mesmo tempo eh
-tempo eh o o outro que tava ali eh batendo ali na
-o o outro que tava ali eh batendo ali na parede, querendo, ele para e e fica ali
-parede, querendo, ele para e e fica ali tentando entend
-e se afasta da parede. e até estica mais assim, como se esticasse os pés assim,
-assim, como se esticasse os pés assim, tentasse ficar mais alto. Ele parece tá
-tentasse ficar mais alto. Ele parece tá tonto e
-tonto e os dois estão claramente confusos. Só
-os dois estão claramente confusos. Só que Luí, você tem uma mente muito rápida
-que Luí, você tem uma mente muito rápida e você esteve na mente dele, esteve na
-e você esteve na mente dele, esteve na sua.
-sua. >> Sim.
->> Sim. >> E você percebe que de alguma forma e ele
->> E você percebe que de alguma forma e ele >> eu despertei o poder dele.
->> eu despertei o poder dele. >> Ele refletiu as suas ondas afetando o
->> Ele refletiu as suas ondas afetando o seu corpo.
-seu corpo. >> Uhum. e te prendeu no corpo dele por um
->> Uhum. e te prendeu no corpo dele por um momento de forma que você estava no
-momento de forma que você estava no corpo dele, mas não estava mais no seu.
-corpo dele, mas não estava mais no seu. >> Perfeito. Eu quero, Rock, o que eu quero
->> Perfeito. Eu quero, Rock, o que eu quero fazer? Eu quero gastar uma fadiga,
-fazer? Eu quero gastar uma fadiga, ativar o meu a minha meu overclock para
-ativar o meu a minha meu overclock para destrinchar isso, porque como eu já
-destrinchar isso, porque como eu já tinha entrado nas nos passados dele na
-tinha entrado nas nos passados dele na última sessão e a minha ideia era
-última sessão e a minha ideia era juntamente com AVO eh despertar o poder
-juntamente com AVO eh despertar o poder dele sem querer, eu provavelmente tô
-dele sem querer, eu provavelmente tô fazendo isso nesse exato momento. Mas se
-fazendo isso nesse exato momento. Mas se eu tô fazendo nesse exato momento sem
-eu tô fazendo nesse exato momento sem querer, eu quero fazer por querer e
-querer, eu quero fazer por querer e fazer bem feito para que ele tenha um
-fazer bem feito para que ele tenha um negócio fenomenal agora, entendeu? Tá,
-negócio fenomenal agora, entendeu? Tá, mas eu
-mas eu >> já como.
->> já como. >> Então, primeiro eu quero usar o
->> Então, primeiro eu quero usar o overclock. Então, tô considerado,
-overclock. Então, tô considerado, a análise do que que tá acontecendo,
-a análise do que que tá acontecendo, entender o que tá acontecendo e bolar um
-entender o que tá acontecendo e bolar um plano para eh conduzir ele a esse
-plano para eh conduzir ele a esse despertar consciente do poder dele,
-despertar consciente do poder dele, >> tá? A primeira coisa que tu analisa é
->> tá? A primeira coisa que tu analisa é que alguém tá chegando alguém chega ali
-que alguém tá chegando alguém chega ali pela porta puto porque errou o botão do
-pela porta puto porque errou o botão do elevador várias vezes e não sabe chegar
-elevador várias vezes e não sabe chegar até ali.
-até ali. [risadas]
-[risadas] E mas a simples presença do avô já deixa
-E mas a simples presença do avô já deixa as coisas mais críticas, porque tu sabe
-as coisas mais críticas, porque tu sabe se ele entender uma coisa errada, ele
-se ele entender uma coisa errada, ele pode matar alguém com um único
-pode matar alguém com um único movimento. Eu
-movimento. Eu >> eu deixaria então um OK dizer um um pin
->> eu deixaria então um OK dizer um um pin mental que tá tudo certo.
-mental que tá tudo certo. >> Não, eu tô te dando ainda a informação
->> Não, eu tô te dando ainda a informação do que que tá acontecendo, tá? Bele.
-do que que tá acontecendo, tá? Bele. >> Faça o teste aí. heróico,
->> Faça o teste aí. heróico, >> de astúcia com lógica.
->> de astúcia com lógica. >> Nós heróico
->> Nós heróico joguei para
-joguei para >> Você entende o que aconteceu ali quando
->> Você entende o que aconteceu ali quando o salão da cerebral foi até ele? Foi
-o salão da cerebral foi até ele? Foi absolutamente caótico e essa é a
-absolutamente caótico e essa é a palavra. É caos na sentido mais
-palavra. É caos na sentido mais científico
-científico e
-e >> falou caos
->> falou caos >> e preciso da palavra.
->> e preciso da palavra. o caos, eh, a a sua bioeletricidade
-o caos, eh, a a sua bioeletricidade passou não por fios, não por eh mentes,
-passou não por fios, não por eh mentes, passou pelo pela própria linha do caos,
-passou pelo pela própria linha do caos, eh uma coisa cósmica, uma coisa
-eh uma coisa cósmica, uma coisa entrópica da própria formação do
-entrópica da própria formação do universo.
-universo. E não funcionou como você esperava, mas
-E não funcionou como você esperava, mas de uma forma inesperável,
-de uma forma inesperável, >> que agora que você tá analisando em
->> que agora que você tá analisando em retrocesso com a sua mente, você entende
-retrocesso com a sua mente, você entende o que aconteceu, mas é absolutamente
-o que aconteceu, mas é absolutamente imprevisível
-imprevisível antes.
-antes. >> Uhum.
->> Uhum. >> É como tentar prever coisa, tipo efeito
->> É como tentar prever coisa, tipo efeito borboleta, tá ligado? você tentar prever
-borboleta, tá ligado? você tentar prever antes de acontecer o que vai eh o o
-antes de acontecer o que vai eh o o gatilho, é como você tentar fazer a
-gatilho, é como você tentar fazer a previsão do tempo para que a 2 anos e
-previsão do tempo para que a 2 anos e saber se daqui a do anos vai chover.
-saber se daqui a do anos vai chover. >> Tá, entendi.
->> Tá, entendi. >> Não, não, não é questão de capacidade
->> Não, não, não é questão de capacidade cerebral, é que não dá.
-cerebral, é que não dá. >> Como? Tá, entendi. E aí, que que eu
->> Como? Tá, entendi. E aí, que que eu ouvi?
-ouvi? >> E o problema é que aquilo ali já afetou
->> E o problema é que aquilo ali já afetou o teu corpo, afetou a sua mente e a dele
-o teu corpo, afetou a sua mente e a dele e vocês agiram.
-e vocês agiram. Só que eh aquilo ali tá incontrolado. Tu
-Só que eh aquilo ali tá incontrolado. Tu não sabe se aquilo vai ativar ou
-não sabe se aquilo vai ativar ou desativar de novo. Então a questão não é
-desativar de novo. Então a questão não é ação que você vai tomar, é se aquilo ali
-ação que você vai tomar, é se aquilo ali vai deixar você agir como tu queria,
-vai deixar você agir como tu queria, >> tá?
->> tá? Porque o que você agir, a ordem que você
-Porque o que você agir, a ordem que você dá, pode não ter o mesmo alvo ou pode
-dá, pode não ter o mesmo alvo ou pode fazer um efeito oposto no alvo que você
-fazer um efeito oposto no alvo que você queria, porque a questão não é sobre a
-queria, porque a questão não é sobre a escolha que você vai tomar, é a escolha,
-escolha que você vai tomar, é a escolha, é sobre a probabilidade se vai acontecer
-é sobre a probabilidade se vai acontecer aquilo mesmo ou vai acontecer outra
-aquilo mesmo ou vai acontecer outra coisa. Então, considerando isso, tá, 5
-coisa. Então, considerando isso, tá, 5 gra é muita coisa não pode ter sido só
-gra é muita coisa não pode ter sido só isso, né? Que que mais eu descubro?
-isso, né? Que que mais eu descubro? >> Hum.
->> Hum. Tu tá desvendando a das linhas do
-Tu tá desvendando a das linhas do causa da entropia do universo. É pouca
-causa da entropia do universo. É pouca coisa. Sim, eu não sei se é pouca coisa,
-coisa. Sim, eu não sei se é pouca coisa, mas primeira coisa que eu vou fazer é
-mas primeira coisa que eu vou fazer é não fazer nada, claramente. Então, eh,
-não fazer nada, claramente. Então, eh, >> né? Então, a ausência de de
->> né? Então, a ausência de de >> OK, isso isso parece seguro nos teus
->> OK, isso isso parece seguro nos teus cálculos.
-cálculos. >> É, então o primeiro passo vai ser não
->> É, então o primeiro passo vai ser não fazer nada, ou seja, não tomar nada para
-fazer nada, ou seja, não tomar nada para que a entropia da escolha não escolha
-que a entropia da escolha não escolha errado,
-errado, >> tá? OK. Isso, isso aí parece funcionar,
->> tá? OK. Isso, isso aí parece funcionar, até porque você não viu esse poder se
-até porque você não viu esse poder se manifestar de outra forma.
-manifestar de outra forma. >> Esse poder até então ele tá se
->> Esse poder até então ele tá se manifestando e você entende isso como
-manifestando e você entende isso como uma alteração do que é feito. Ele não
-uma alteração do que é feito. Ele não cria, ele não inicia.
-cria, ele não inicia. Isso você tem ciência.
-Isso você tem ciência. >> Perfeito. Eu entendi.
->> Perfeito. Eu entendi. >> Não significa que não possa começar a
->> Não significa que não possa começar a fazer isso
+Roque: Ele tem um senso de responsabilidade muito grande com aquela comunidade, com aquelas pessoas, não só com vocês, que são familiares direto, mas com todo mundo ali.
+Diogo: É, a mãe... A mãe me contou quando a gente ligou pra ela.
+Fernando: disso. E ele tá bem, inclusive. Eu não sei se você percebeu, mas ele tá melhor. Um pouco, pelo menos.
+Diogo: Quando eu liguei pra ela. Eu não vi ele. Eu não...
+Fernando: Ah, você não foi ver. Entendi. A gente é do mesmo signo, sabe? Tá. Faz o seguinte, me dá alguma coisa sua.
+Diogo: Eu não podia ver nada. Ela parou de drama também. Mas... Quando der, eu vou vê-lo. E a mãe também. Mas eu acho que hoje eu não vou conseguir fazer mais isso. Ah... Roque, eu vou lá e tiro essa corrente que tá no meu pescoço. Da imagem, entrego pra ele e falo... Entrega... Bom, mostra pra mãe que eu tô bem e entrega pro Zuri. Diz que quando eu puder eu volto pra buscar com ele.
+Fernando: Tá bom. E vê se dorme. Não, seu besta, não é isso que eu tô falando. É, você tem que dormir pra você
+Diogo: Muito mais do que você imagina. Ainda mais nos últimos dias. Eu ando bem cansado pra falar a verdade.
+Fernando: conseguir falar comigo. É, a doutora é meio... Ela tem umas histórias meio estranhas também. O que não tem, né?
+Diogo: Eu não sei ainda que ela é mutante, né Roque? Eu não tive essa conversa.
+Roque: Você não lembra bem do sonho, é uma coisa que você teve dificuldade,
+Diogo: Sim. É, porque eu falei do passarinho, né?
+Roque: mas ela pode estar trazendo tua memória ali ao medida que você vai conversando com você sem problema.
+Diogo: Uhum. É porque eu falei do passarinho, né, por
+Diogo: causa que eu lembro que ela tinha asas quando ele começou.
+Roque: Só te lembrando, Diogo...
+Diogo: E aí ela tocou nesse assunto. É... Nala. Você sabe que seu chefe é... Diferente, né?
+Fernando: Aqui. Diferente. Não. Sou mais bonita, eu acho. Como o vento pra dentro.
+Diogo: E eu falo assim... E você é diferente também?
+Roque: Diogo, só te lembrando que você tem uma memória ruim,
+Diogo: Aham.
+Roque: mas o teu patrono
+Diogo: Aham.
+Roque: te explicou que era mutante, vocês eram mutantes. Se você quiser essa palavra...
+Diogo: Sim, mas eu não sei se ela é mutante, entendeu?
+Roque: Ah, tá.
+Diogo: Eu não quero assustar minha irmã do jeito que eu assustei meu avô, entendeu?
+Roque: Entendi. Eu só fiquei na dúvida se você lembrava ou não lembrava e estava interpretando as línguas.
+Diogo: Não, né?
+Roque: Continue. Ok, só continue.
+Diogo: Por isso que eu tô falando aqui. Eu tô indo devagar, passo a passo. Aí eu falo... Nossa, você é tão idiota. Aí eu vou até a janela do quarto dela. Isso, gente. É, eu vou até a janela do quarto dela.
+Roque: Tu vai fazer uma personalidade como?
+Diogo: Abro a janela e... Roque, eu só dou uma impulsionada no vento pra dentro. Eu falo diferente assim.
+Roque: Eu que testes, porque tu pode fazer merda.
+Fernando: Pode ser. É. Bom, nesse momento, não precisa interpretar, mas eu faria várias perguntas pra ele
+Diogo: Ah, uma brisa mais forte, entendeu?
+Roque: Entendi.
+Diogo: A ponto de levantar as janelas e fazer folhas voando, entendeu?
+Roque: Deixa eu ver aqui, rapidão, porque isso é divertido. Tu quer usar o vento da revolta, né?
+Diogo: Claro, não dá pra fazer isso com chuva, né Roque?
+Roque: Quero ter certeza com o sistema. Você sabe
+Diogo: É, o vento também é bom.
+Roque: porque tu está ali no prédio, no andar que você está, que a dificuldade para esse teste é formidável. Tu quer rolar quantos dados?
+Diogo: Deixa eu ver o que é formidável aqui.
+Roque: É por causa da brisa do vento ali, tá?
+Diogo: Doze.
+Roque: Doze. Três dados?
+Diogo: Tá, eu vou rolar... Três dados só.
+Roque: Vai tirar doze? Gostou a sorte?
+Diogo: Aham.
+Roque: Eu só estou perguntando.
+Diogo: Tá me incentivando ou tá me desanimando? Não tô entendendo.
+Roque: Não sei se é isso mesmo que tu quer fazer.
+Diogo: Vou botar quatro pra garantir. É, aí depois...
+Kojiro: É a segunda vez, já é a segunda vez, só te avisando.
+Diogo: Mas vai ser quatro mesmo. Acho que mais que isso eu não tiro os cinco sucessos, não. Só preciso de dois, três. Posso rolar? Dois, nossa, na lá.
+Roque: Dois graus, perfeito. Quer dizer que a ventania ali sobre dois ventos que estão considerados... Tu consegue ali, cara, com o vento que você vai trazer ali, tipo... É distrair, né? Tu conseguiria levantar as coisas, levantar papel, levantar o lençol, bagunçar o cabelo dela, esse tipo de coisa.
+Diogo: Aí é só pra realmente balançar as cortinas e levantar a folha. Também não vou fazer uma bagunça no quarto, né? Mas...
+Roque: Não, você fez, não é opcional.
+Diogo: Claro que é.
+Roque: Faça no mais fraco na próxima.
+Diogo: Você falou que entre dois e três é o limite do meu controle.
+Roque: Não entendi. Dois e dez
+Diogo: E eu controlo, eu quero que seja assim. Você falou que entre dois e três sucessos é onde eu posso controlar a intensidade do meu poder.
+Roque: na medida da contagem. Não, eu estou falando
+Diogo: No cinco que eu não tenho controle nenhum sobre ele. E como eu tirei o sinal dois sucessos...
+Roque: de ser um ventinho que não deixa rastro, tu teria que tirar um.
+Diogo: Não, eu não tô falando isso, Roque. Eu só estou falando que eu não vou fazer um redemoinho no quarto dela, entendeu?
+Roque: Ah, não, nem poderia também.
+Diogo: Vai escojar com folha, vai derrubar lá, essas coisas, entendeu?
+Roque: Eu estou falando que a bagunça vai acontecer, com certeza.
+Diogo: É assim, só tô falando que não vou desvirar a cama, travesseiro, coberto, nada disso.
+Roque: Não, não, tem que ser mais graus pra isso.
+Diogo: Entendeu? Mas é só pra poder dar uma bagunçada. Eu falei assim. Foi muita coincidência, né?
+Roque: O que ele fez foi impressionante, mas também não obviamente sobrenatural. Poderia ter sido uma sorte dele abrir o negócio bem na hora que dava o faro de vento, mas foi meio mágico assim o Fernando.
+Diogo: Meio coincidência demais. Fora que meu olho fica branco.
+Roque: Ele abriu, ele fez assim com o vento e o braço e o vento entrou e fez aquilo a mesma hora.
+Diogo: Não é possível que isso aí...
+Roque: Ah, é verdade, nem isso também.
+Diogo: Não é possível que isso daí seja coincidência também, né?
+Roque: Não, não, esquece, é obviamente sobrenatural. O Ed saiu, né?
+Diogo: Um ataque epilético, né? Eu só vou...
+Roque: É o Ed saiu, vou passar pro Kojiro depois.
+Luiz: Porque o Dota não tá aí
+Caio: é,
+Luiz: O Ed não tá aí, não sei o quê, eu falei assim
+Renzen: O Roque, só pra deixar declarado ali quando eu sair, eu quero ver se eu consigo ver o... O Tritão, tá?
+Roque: Sim, sim, vai acontecer isso, só que
+Renzen: Se ele tá ali. Eu dou uma encarada nele ali
+Roque: não é meio uma cena que eu iria interpretar, só ia te contar que quando você sai pelo corredor, está O Tritão ali de braço cruzado, você vai passar por ele um cara assustador, com cheiro de marisei e óleo, e óleo em diesel. A mímica está do teu lado e na hora que ela passa por ele, inclusive ela bota a mão no teu ombro ali, sabe como quem está te mantendo perto dela, pra vocês passarem direto no corredor olhando pra frente sem olhar pro lado e nem cumprimenta ele, só passa direto. É um cara muito sinistro que está com uma roupa molhada, um cabelo molhado ali olhando pra vocês, é um cara esquisito, com o braço cruzado bem na frente da porta onde está o Anala e o Mael.
+Renzen: mas eu não falo nada, mas eu só quero deixar declarado que eu tô dando uma bela encarada nele.
+Roque: Tá, eu vou deixar os irmãos brincando, não vou deixar os irmãos brincando, eu quero saber se vocês vão continuar conversando por mais tempo se vocês vão querer voltar indo pra conversar ou já vai declarar que vão separar alguma coisa.
+Diogo: Eu já vou encerrar mesmo e eu vou voltar, tá? Eu só quero ver o que o Fernando vai dizer.
+Roque: Tá, Fernando, estou mais uma coisa, estou querendo declarar pra ele, ou pode ser, aquilo que é?
+Fernando: sobre aquilo. Sobre o que ele fez ali. Como é que ele se sente, enfim. E é isso. Então, aí se ele
+Roque: Sobre o sonho? Ah, sobre o vento e tal. Ok Ed.
+Fernando: me esclareceria, eu conversaria com ele sobre a questão dos sonhos também. Mas que eu não tenho
+Roque: Então vocês vão,
+Fernando: certeza se isso é a mesma coisa que ele, né? Por sonho. Não, por mim eu tô seguro, então tá tudo bem.
+Roque: vocês já tinham tido essa conversa em sonho, vocês só repetem ela na vida real no caso que vocês têm certeza que o sonho foi real. Os dois têm essa certeza porque eu já declaro que o Mael lembrou do sonho e que vocês vão lembrar que tiveram
+Diogo: Certo.
+Roque: essa experiência juntos e que o... e que o que a Anala fez também foi sobrenatural. Diogo, você falou também sobre o chefe dela, né?
+Diogo: Isso. Eu usaria porque eles já usaram comigo.
+Roque: Então o Fernando, ele deixou mais claro ali que ele sabe que que o teu chefe ali tudo é mutante também. E vocês vão começar a usar essa palavra já entre si? Não, não usaram com ela até agora.
+Diogo: Não sei se usaram com ela, mas agora que eu sei que ela também é mutante, né?
+Roque: Tá, então vocês vão falar
+Diogo: Aí eu explico que, ao que parece, nós somos mutantes, né? Pelo menos é como eles nos chamam.
+Roque: sobre ser mutante e tudo mais e eu quero saber, vocês querem depois ter cena ainda entre vocês dois aí, ou já posso considerar que cada um foi pro seu lado? Ah, uma coisa, Fernando,
+Diogo: Como ela falou do sonho, eu falo com ela assim. É melhor a gente conversar sobre isso, onde é mais seguro. E aí eu dou um abraço nela e falo assim. Fica bem, irmã, e confie em mim. Tá bom? Eu preciso ir agora.
+Roque: ele fala sobre um lugar mais seguro pra você, esse lugar é seguro até... Então, o que tu vai dizer alguma coisa pra ele sobre isso? Tá, então
+Fernando: É, eu vou voltar pra casa. Não, não caiu não.
+Roque: ele vai voltar, você vai voltar pro sindicato e outra vai voltar pra casa, é isso? Beleza, cada um vai pro seu
+Diogo: E eu vou voltar pro sindicato.
+Roque: lado, ações declaradas, o... o Renzen também vai... vai ter o... o Renzen mais alguma coisa na XCOP, eu posso considerar que tu já voltou pra casa e vida que segue. Tá, eu já ia passar
+Renzen: Pode... Eu não iria voltar pra casa e não. Que horas são mais ou menos? É tarde e tarde? Eu voltaria pra casa, mas eu ligaria para a Marianne. Ela falou pra eu não abrir uma exportar pra casa dela. Mutado, eu tô falando mutado, oi.
+Roque: pro conjuro de qualquer jeito, mas eu ia passar um tempo depois e com vocês também, só que eu vou adiantar... eu vou parar então ali pra... quando você voltou pra casa, no mesmo dia à noite, você ligou pra cojeiro, é isso? Tá, cojeiro? Ah, eu falei, o adianto
+Luiz: Ah, vou chamar o Ed É que o Ed entrou agora, ele acabou...
+Roque: aí, então vou passar pro cojeiro,
+Luiz: Tá, então nessa cena eu queria que o Dota tivesse participando
+Roque: depois que eu falei, porra. Não, deixa eu passar pro cojeiro, depois eu vou... quer dizer, eu não sei, é muita gente e o outro cojeiro tá sozinho. Não, eu vou encerrar com vocês primeiro, depois eu volto pro cojeiro então. Eu vou fazer a última cena de vocês.
+Luiz: Eu queria que o Dota tivesse participando Porque o Ed teria chamado ele também, ele devia estar chegando
+Roque: Ah, o Dota 3 também? Eu não sei, gente,
+Luiz: Eu?
+Roque: calma, eu tô perdido, muita gente. Então, eu vou botar o Dota também. Dota, Edge, Caio e Luís a última cena, então, tá? Tá, cojeiro, você tá sozinho, vai ser por último. É, beleza. O que que aconteceu ali? Você já sabe o que que tu vai fazer quanto ao controle do Luís, antes de eu narrar a chegada do Dota? O Luís, o controle do Edge.
+Luiz: Já, já sei
+Roque: Tá, então declaração primeiro e depois eu narro. Controlar
+Luiz: Tá, então, eu tive 5 graus de sucesso Quer dizer que eu posso...
+Roque: o curro de combate dele.
+Luiz: Isso vai ser a última coisa O turno de combate dele vai ser só movimentação e sentar Isso é o final, né?
+Roque: Tu pode...
+Luiz: Mas o que ele vai fazer na manobra de intriga no primeiro grau? Eu posso escolher, se eu não me engano, 3... 3... Eu posso manobras e iniciativa Então eu tenho... Assim não, eu vou fazer no sentido de que ele vai escolher primeiro
+Roque: as manobras de intriga e iniciativa de intriga. Tu vai escolher como é que ele vai fazer. E como tu teve cinco graus, tu pode escolher detalhadamente.
+Edilson: Você também. Não, pode fazer aí, tá controlando.
+Roque: Você pode escolher as palavras que ele vai usar na intriga, literalmente, ou não, né? É uma opção.
+Luiz: Um senti motivação pra saber se eu tô mentindo ou não Sobre ele não estar num sonho, né?
+Roque: Uhum. Não, calma aí,
+Luiz: Depois ele vai usar ponderar Pra ficar me escutando Eu posso fazer ele...
+Roque: não tem duas iniciativas. Essa, agora,
+Luiz: Então, mas eu posso fazer ele trocar o tipo de manobra
+Roque: ele vai fazer ou quando era...
+Luiz: Trocando iniciativa, não posso? Não?
+Roque: Mas não, não. Uma
+Luiz: Não? Eu entendi, sim, sim
+Roque: cena tem uma manobra, tem uma iniciativa e manobras. Manobras é convencer, charme. Não,
+Luiz: É que eu achei que, assim como no combate, que eu posso mudar a intenção Eu poderia fazer isso na intriga, não? Tá, então ele vai fazer ponderação
+Roque: a intriga eu considero a manobra predominante e pra você conseguir fazer mais uma, tem que ter qualidades pra isso.
+Luiz: É a iniciativa dele
+Roque: Tá. A iniciativa dele é ponderar, então.
+Luiz: Ponderar
+Roque: Ok.
+Luiz: Tá Nas manobras, ele... Depois que eu falei assim, olha, se isso aqui não funciona E tu tá lidando muito mal com teu chefe, né? Então ele vai começar fazendo um charme Faz sentido, né?
+Roque: Uhum. Tu pode
+Luiz: Ele vai continuar no segundo Fazendo um outro charme E depois fazendo um... Um conv...
+Roque: fazer mais do que falar um charme. Tu pode dizer
+Luiz: Ele vai falar assim...
+Roque: qual o charme dele. É pedir desculpa. Controla, pô.
+Luiz: É, ele vai falar assim... Não, desculpa, senhor Fênix Eu não... É que o dia tinha sido realmente muito... Muito cheio Foi um dia extremamente incomum E realmente, eu acho que eu tô sonhando, mas... E se não for um sonho Eu não queria te afetar Nem a forma como o senhor está me vendo E toda oportunidade Ele tá dando aquela coisa assim... Obrigado pela oportunidade Isso aí que ele fez o charme, certo? Nesse sentido Que? Eu caí, né? Não é possível Se tivesse sido muito ruim...
+Edilson: Cario não, pô. Cario foi o Roque.
+Caio: é,
+Roque: Fala no mundo igual o Dota. É, de vontade com dedicação heroico. Permitir
+Edilson: Uhum. Heróico. Me dá a voz aí na mesa, eu tô sem voz.
+Roque: falar em chat moderada. Permitir falar em chat moderada. Pode ir. Uhum.
+Edilson: Jogado. Vamos. Heróico. Pode jogar memória, não? Sabem o que é?
+Roque: Não. Que dá do bosta, hein? Uhum. Foi. Pelo menos sucesso.
+Luiz: O National Fênix
+Roque: Como é que esse um grau vai ser difícil de interpretar? Deixa eu pensar aqui. Que eu vou fazer a narração do que aconteceu na tua perspectiva, tá? Já sei.
+Edilson: Uhum. Pô, eu tô esquecendo uma coisa.
+Roque: Edge, de dedicação.
+Edilson: Cara, eu tenho dois R1.
+Roque: É possível você aumentar esse teste aí.
+Edilson: É. Tô com determinação obstinada.
+Roque: Rola dois e dez e seis. Não aumentou.
+Edilson: Não, não.
+Roque: Aumentou mais três, quatro, mais quatro. Não, deu vinte e seis. Deu dois graus.
+Edilson: Uhum.
+Roque: Dois graus.
+Edilson: Eu tenho a desvantagem de fazer, de realmente, eu escolhi o mesmo ou não,
+Roque: Tá vendo? Um bichinho aí tá. Que eu tô olhando as desvantagens dele aqui. Uhum.
+Edilson: porque eu tenho a desvantagem de sempre fazer chá.
+Roque: Tu não tomou frustração, porque tu tomaria, tá?
+Edilson: Sim.
+Roque: Mesmo eles escolhendo teu turno, você tomaria.
+Caio: é,
+Roque: Não, as desvantagens que eu tô olhando na verdade é dele. Uhum. Tá. Não, nada que afeta aqui. Tá. Seguinte, o Edge, o teu personagem, ele já tava apavorado, socando parede. E do nada, ele sente primeiro um arrepio estático. Paié, passando pelo corpo dele. E como se a mente dele passasse como um filme. E você começa a assistir você mesmo nesse filme. Um filme VHS velho, onde onde a imagem não tá muito clara. Mas você ouve e você vê. Mesmo que é um estereo que não fique muito nítido como a vida real. Você faz exatamente o que ele falou. Você anda até a cadeira, se senta. Pede desculpas. E segue todo, exatamente todo o roteiro que ele fez. Que ele fez pra você. Você não consegue resistir. E olha que você tenta, você se esforça. Mas você não impede. Mas por algum motivo você que parece que saiu de si mesmo pra assistir você agir. Você tenta agir, tenta não fazer. Tenta se revoltar. Tenta correr. Tenta gritar e bater na parede como ele queria. Só que quem faz isso é o Nash. O Nash não aceita suas desculpas. Ele se vira, vira pra parede. Não! Isso é um sonho! Vocês estão me possuindo! Eu sou um... O que tá acontecendo aqui? Me tira daqui! Eu quero acordar! E o Nash começa a agir como você estava agindo, Ed. Por algum motivo. Você pode agir. Não sei. Fala aí.
+Luiz: Eu, eu posso agir
+Roque: Depois vocês descobrem. Os dois.
+Luiz: É...
+Roque: Ed e Luiz. Eu ia narrar a chegada do avô, mas
+Edilson: Cara, eu levanto da cadeira ali, cara, me afastando pra trás.
+Luiz: Eu faria automaticamente um... Uma análise mental de mim mesmo No sentido do que que tá acontecendo Eu faria um check-up Um... Verificando logs, entendeu? Uhum
+Caio: é,
+Roque: eu quero narrar o médico vendo que um sortou e depois o outro
+Caio: é,
+Roque: sortou.
+Caio: é,
+Roque: Cara, o Dante tá na cadeira, travado, pensando o que aconteceu. Tentando entender o que aconteceu. Mas ao mesmo tempo o outro que tava ali batendo ali na parede querendo, ele para e fica ali tentando entender. Ele para o que tá fazendo e se afasta da parede. Ele até chica mais assim como se chicasse os pés, assim, tentasse ficar mais alto. Ele parece estar tonto. E os dois estão claramente confusos. Só que, Luiz, você tem uma mente muito rápida. E você esteve na mente
+Luiz: Sim
+Roque: dele. E esteve na sua.
+Luiz: Eu despertei o poder dele
+Roque: E você percebe que de alguma forma ele
+Luiz: Uhum
+Roque: refletiu as suas ondas afetando o seu corpo. E que te prendeu no corpo
+Luiz: Uhum
+Roque: dele por um momento. De forma que
+Luiz: Perfeito
+Roque: você estava no corpo dele, mas não estava mais no seu. Tá, mas eu...
+Luiz: Eu quero... Roque, o que eu quero fazer? Eu quero gastar uma fadiga Ativar o meu overclock Pra destrinchar isso Porque como eu já tinha entrado nos passados dele na última sessão E a minha ideia era, juntamente com o Lavo Despertar o poder dele Sem querer Eu provavelmente tô fazendo isso nesse exato momento Mas se eu tô fazendo isso exatamente sem querer Eu quero fazer por querer e fazer bem feito Pra que ele tenha um negócio fenomenal agora em verão Eu vou...
+Roque: Quero saber como.
+Luiz: Então, primeiro eu quero usar o overclock Então eu tô gastando uma fadiga Agora eu vou bolar primeiro a análise Do que que tá acontecendo Entender o que tá acontecendo E bolar um plano para conduzir ele A esse despertar consciente do poder dele Eu deixaria então um ok
+Roque: A primeira coisa que tu analisa é que alguém tá chegando ali, alguém chega ali pela porta. Puto, porque errou o botão do elevador várias vezes. Ele não sabe chegar até ali. Mas a simples presença do avô já deixa as coisas mais críticas. Porque tu sabe se ele entender uma coisa errada, ele pode matar alguém com um único movimento.
+Luiz: Um pin mental que tá tudo certo
+Roque: Calma. Não, eu tô te dando ainda a informação
+Luiz: Ah tá, vai, vai
+Roque: do que é que tá acontecendo.
+Luiz: Tá, beleza
+Roque: Faça o teste aí, heroico,
+Luiz: Tá Sim
+Roque: de estruça com lógica.
+Luiz: Vamos nós
+Roque: Beleza.
+Luiz: Heróico Joguei pra caralho
+Roque: Você entende o que aconteceu ali quando o sarzão desceu bem forte foi absolutamente caótico. E essa é a palavra. É caos na sentido mais científico e preciso
+leoscra: Falou caos? Posso fazer só um adendo aqui, rapidão.
+Roque: da palavra. O caos a sua bioletricidade passou não por fios, não por mentes. Passou pela própria linha do caos. Uma coisa cósmica, uma coisa entrópica da própria formação do universo. E não funcionou como você esperava. Mas de uma forma inesperável. Que agora que você está analisando em retrocesso com a sua mente, você entende o que aconteceu. Mas é absolutamente imprevisível antes.
+Luiz: Tá, entendi
+Roque: É como tentar prever o efeito borboleta. Você tentar prever antes de acontecer o que vai acontecer, o gatilho, é como você tentar fazer a previsão do tempo para que há dois anos você sabe se daqui a dois anos vai chover. Não é questão de capacidade
+Luiz: Não tinha como
+Roque: cerebral, é que não dá.
+Luiz: Tá, entendi
+Roque: E o
+Luiz: E aí, o que que eu vi? Então, considerando isso
+Roque: problema é que aquilo ali já afetou o teu corpo, afetou a sua mente e a dele. E você exagerou. Só que aquilo ali está incontrolado. Tu não sabe se aquilo vai ativar ou desativar de novo. Então a questão não é a ação que você vai tomar. É se aquilo ali vai deixar você agir quanto queria. Porque o que você agir, a ordem que você dá pode não ter o mesmo alvo. Ou pode fazer o efeito oposto no alvo que você queria. Porque a questão não é sobre a escolha que você vai tomar. É sobre a probabilidade de você vai acontecer aquilo mesmo ou vai acontecer outra coisa.
+Luiz: Tá, cinco graus é muita coisa Isso ainda pode ser só isso O que mais eu descubro? Eu não sei se é pouca coisa
+Roque: Tu está desvendando a porra das linhas do caos da entropia do universo. Não vai acontecer qualquer coisa.
+Luiz: Mas a primeira coisa que eu vou fazer é não fazer nada Claramente Então A ausência de... Então o primeiro passo vai ser não fazer nada
+Roque: Isso parece seguro nos teus cálculos.
+Luiz: Ou seja, não tomar nada pra que a entropia da escolha não escolha errado Perfeito, entendi
+Roque: Isso aí parece funcionar. Até porque você não viu esse poder se manifestar de outra forma. Esse poder até então ele está se manifestando e você entende isso. Como uma alteração do que é feito. Ele não cria, ele não inicia. Isso você tem ciência.
+Luiz: Tá Agora que tu já falou o que é
+Roque: Não significa que não possa começar a fazer isso. Mas ainda não está fazendo.
+Luiz: Tu consegue me dar o exemplo de um personagem que faz isso só pra associar? Tipo uma espirito secalate? Mas... Perfeito, entendi
+Roque: Continuando, avô. Você abre a porta e vê
+Dota: Sim, bem perdido, aí ele passou por uma cena bem traumática há pouco tempo, então embora esteja tudo acontecendo isso, os pensamentos dele ainda estão lá embaixo,
+Roque: o Phoenix parado com os braços abertos assim. Tentando com o pé meio esticado. Ele parece meio confuso. E o Dante também com as duas mãos na cadeira, ele está sentado. Ele está sentado na cadeira. Por que o Dante está sentado na cadeira? Quem tem pé é o outro. Não parece a etiqueta que você está acostumado. Entendeu? Onde o Lorde estaria no trono. E essa sala, tipo a sala do trono do Ness. E o guarda estaria de pé. Só que além de eles estarem em posição invertida, eles estão aflitos. E tem um cara estranho com olhos brancos, que você nunca viu. Um cara que virou de costa da hora que você entrou. Que você nunca viu nessa sala. E aí?
+Luiz: Vendo a merda que tá dando
+Caio: é,
+Roque: Uhum.
+Dota: os pensamentos dele ainda estão no momento onde ele foi paralisado, o avô está humilhado, ele está abalado, então eu vou entrar no automático, eu vou entrar, embora esteja acontecendo várias coisas aí e que sejam fora do padrão, aconteceram coisas fora do padrão comigo lá em cima, entendeu? Vários, vários.
+Roque: E eu vou te falar um pouco mais, cara, porque você tem defeitos relacionados a essa conjuntura aí. Faça um teste de astúcia ecológica desafiador. Não, desculpa, é rotineiro, rotineiro. Astúcia ecológica é rotineiro. Um grau.
+Dota: Vou pensar.
+Roque: Cara, eu vou te dar uma desconfiança que ele vai ter de você já ouviu falar na sua época de maldições, de assombração. Você começa a achar que talvez aquele cara ali embaixo fosse um bruxo. E que da mesma forma que ele afetou você, de uma forma que você sentiu na pele, talvez talvez ele tenha amaldiçoado, afetado todo mundo aí. E é só isso, como foi um grau.
+Dota: Muito embora eu tenha ouvido falar esse tipo de coisa etc, todos esses contos sempre pareceram fantasia, geralmente explicação dos fracos para poder explicar a força de alguém,
+Roque: Uhum.
+Dota: o que me deixa em dúvida, então eu realmente estou em silêncio, realmente estou tentando entender o que é que eu tenho que fazer, eu estou pesando os defeitos de orgulho, de ação, eu deveria tomar alguma ação, eu deveria fazer alguma coisa, eu estou em uma indecisão que eu não tenho há muito tempo,
+Roque: Para que forma?
+Dota: uma decisão, um tipo de indecisão a respeito do futuro e das coisas que talvez eu não tivesse desde a minha adolescência, cara. E frente a isso, Avo, que é um metamorfo, não se vê mais dessa forma como ele se vê agora, ele se vê mais jovem, ele se vê mais despreparado. E ativando a minha metamorfose, talvez mesmo sem querer, eu começo a mudar ali a minha forma, descontroladamente, por uma forma mais jovem.
+Roque: Simplesmente você é mais jovem. Isso não é uma questão de
+Dota: Então, Janus, bota a mão na parede, bota a mão na parede, vejo esse negócio que está acontecendo, ela pega, envolve alguma parte, eu tiro a mão na parede, mas ela se quebra ou ela mantém a forma?
+Caio: é,
+Roque: ferimentos. Deixa eu pensar, não precisa de uma mudança de órgãos, não precisa de negócio, é uma questão de negócio, não vai mudar muito a estatura. Cara, mais jovem você não quer fazer em sentido de criança, você vai manter o nível adulto, você quer manter jovem, fala em nível de sistema. Tá, então é jovem. Tá, dois ferimentos, você vai sangrar o nariz ali, como o seu cérebro ali retrocedendo um pouco o córnex pré-frontal dele, ao mesmo tempo que a sua essa pele ali também vai ser afetada, então dois ferimentos é o suficiente. Uhum.
+leoscra: Engraçado, um cara que é um metamorfo não acredita em fantasma. Só um detalhe aqui que me pegou.
+Roque: Uhum. Então como ele ficou inétil, a declaração dele foi não saber o que fazer, o Caio deve ter um vírus foda aí, porque não é possível. Começou a
+Caio: é,
+Roque: sangrar o cara do nariz ali do nada, a pele dele ali reagindo ali de uma forma esquisita, ganhando elusidade, ganhando espinha. Não, com certeza é um segurança,
+Caio: é,
+Roque: olha o tamanho desse cara. Uhum.
+Caio: é,
+Roque: Dota outro bruxo,
+Caio: é,
+Roque: fala no bruxaria, mas é, G, eu quero saber
+Caio: é,
+Roque: o que você vai fazer, cara, porque você
+Luiz: Muito bom
+Roque: foi ao que levantar, você se agarrou na cadeira.
+Edilson: Pra mim deu.
+Roque: Uhum.
+Edilson: Pra mim deu, Roque. Eu fecho os olhos com toda força que eu tenho. Cara, eu tô no, eu tô no meu quarto.
+Roque: Uhum.
+Edilson: Quando eu abrir meus olhos, eu vou levantar da minha cama. Eu acordei, eu tô no meu quarto, esse lugar é o meu quarto e eu vou acordar agora.
+Roque: Beleza, cara. Eu vou pedir, nesse caso, astúcio com memória, mas a coisa de não estar no meu quarto,
+Edilson: Joga aqui.
+Roque: estar no meu quarto, uhum,
+Edilson: Você tá entendendo por que eu acho que eu tô no meu quarto? Porque é um sonho.
+Roque: é...
+Edilson: Qual é a dificuldade?
+Roque: porra, difícil. Cara, excelente. Eu não sei nem se isso é bom, mas tu tira um ótimo dado pra esse momento que você tá visualizando exatamente o que aconteceu, e tu tem certeza que não é um sonho. No teu personagem, ele consegue traçar cada momento que ele fez no dia de hoje, desde a hora que ele recebeu o pessoal do concessionário, quando ele acordou, foi tomar café, já no lugar novo que ele tá morando, que ele foi pra lá. Toda essa realidade nova pra ele era o que ele sempre almejava, então o teste não foi heróico. Olha só, seria rotineiro se você tivesse fazendo tua rotina, mas recentemente você saiu da sua rotina.
+Edilson: Sim.
+Roque: Mas ao mesmo tempo que recentemente você saiu da sua rotina, foi uma coisa muito importante pro teu personagem. Então, eu equilibrei a dificuldade em fazer isso, da memória, e você reconstrói todo esse momento, e você tem convicção, o personagem raciocina, ele tem a lucidez de que não é um sonho, que tem algo acontecendo, que tão fazendo algo com você, mas que você tá fazendo algo de volta. Você se lembra, olha só, você se lembra do que acabou de acontecer, e do que aconteceu ao longo do dia. De maneira que você percebe que tudo isso tá conectado numa linha de causa e efeito que você não enxergava, mas por algum motivo agora você enxerga. Onde, ah, então eu cheguei tal hora, e porque eu cheguei nessa hora aconteceu não sei o quê, e tudo mais, até que chegou na parte que você jogou, onde eu fui descer pro, eu me tira em entrevista, aí eu tive que descer lá pra ver o negócio do carro, pra treinar, e aí chegou aquele cara, e aquele cara estranho fez alguma coisa que mudou eles, eles estão até agora abalados com isso, você vê, você percebe essa linha de causalidade passando pra aquele cara esquisito, envolvendo a mente e os corações do avô e do Phoenix, e como é que cada uma dessas coisas levaram ao aparecimento desse médico aí, esquisito, a hora que ele deu erro, parece que esse médico ele tá de alguma forma entrando e saindo nessa linha de causalidade, e depois que você enxerga todo esse traçado do que que tava, do que que era, o que que aconteceu, você percebe que essa linha continua pra frente, por coisas que ainda não aconteceram, mas de alguma forma você consegue mexer nelas, tu só não sabe o que que vai acontecer quando você mexer, porque diferente do passado, que você ligou a causa e o efeito, o futuro, quando você mexe, ele ainda vai ser construído em volta dessa linha, entendeu?
+Edilson: Uhum.
+Roque: É complexo, mas eu sei que tu gosta disso.
+Edilson: Entendi. E tipo assim, eu acho que foi bom, foi bom pra mim, porque ter essa situação e ter essa linha vai muito sobre a motivação do meu personagem. Sobre ele querer ter o controle, né? E mexer uma coisa, mexer em uma coisa onde ele não vai conseguir controlar, parece ser uma coisa que ele se negaria a aceitar, por mais que fosse a decisão lógica. E ele tem sempre esse balanço muito forte nele, né? Sobre, além de raciocínio que ele consegue chegar e sobre a convicção que ele tem das coisas, entendeu?
+Roque: Que agora tá muito fora do comando.
+Edilson: E sobre ele, a realidade, o paradoxo pesa muito forte, entendeu? Ele é uma pessoa muito pragmática, uma pessoa ligada ao mundo dos negócios, uma pessoa que quer trabalhar, que quer vencer na vida, uma pessoa do mundo normal, entendeu? Das pessoas comuns. Isso que pra ele, não tem, não tem, por mais que ele consiga retroceder tudo, é muito mais fácil ele acreditar que a mente dele é muito boa e criou tudo isso, do que simplesmente aceitar isso. E por isso que ele vai acordar. Ele fechou os olhos e quando ele abrir os olhos aquele lugar vai ser igual ao quarto dele.
+Roque: Beleza. Luiz, você tá de volta no seu corpo, você tem certeza que agora você é o Nash, você tava nas pontas dos pés, embora você não queria fazer isso, mas você é meio desengonçado, só que você tem certeza que você calcula cada passo que você dá, e aquele passo, aquele movimento não foi você que fez. Você percebe que aquilo ali que você agiu até então, não era você agindo, mas era efeito daquele caos.
+Luiz: Do caos
+Roque: Só que esse caos agora não tá mais em você, você voltou, o problema é que o caos ele não sumiu, ele só saiu de você, e se espalhou pela sala, e a sala tá mudando, ela tá alterando, o papel de parede vai rasgando, a luz quebra, explode ali, estoura a lâmpada, só que continua acesa, iluminando.
+Luiz: Eu consigo...
+Roque: Ao mesmo tempo que a janela vai quebrando, vai encolhendo, só que em vez de cacos de vidro, vai virando cacos de cimento, em vez daquela paredão de vidro que tinha uma vista panorâmica e capacidade, os cacos de vidro vão virando cimento e vão fechando em uma parede, e aquela janela grandona vira uma janela comum de apartamento qualquer. E aos poucos, todo esse lugar, todo esse escritório, a tua mesa de madeira, de mogno, de carvalho, sei lá, porra é essa, vai ficando, vai virando um acochoado, coberto por um lençol comum, e vai virando uma cama ali, e o lugar tá ficando menor, e todos vocês tem certeza que estão numa espécie, enquanto os outros só acham que o lugar tá, vocês estão sendo movidos para outra dimensão, o Neste sabe o que que tá causando aquilo, e aquilo ali tá saindo do Dante, que é o único parado, sentado numa cadeira,
+Luiz: Eu tentaria
+Roque: e não tá sendo apretado por isso.
+Luiz: Eu tentaria claramente
+Roque: Ah, não diga o que, como?
+Luiz: Ainda que correndo algum risco Tentar mostrar pro Dante Que não é um sonho Que ele não precisa querer estar lá
+Roque: Espera,
+Luiz: Então Eu ainda consigo fazer Esse... Essa ligação com ele Eu tentaria daí agora Se a telepatia Ou seja Controlar as ações deu errado Do ponto de vista O caos ele pode devolver pra mim O foco dele Tá sendo Claramente, acho que eu tenho inteligência suficiente pra isso Ainda mais em overclock Saber o que ele tá pensando E saber o que ele tá querendo fazer
+Roque: como eu falei, atualmente ele relacionou sobre o negócio, que é isso, essa coisa altera, ah, lembra que eu tinha te dito uma informação agora há pouco, sobre que essa coisa não cria, ela altera, ela altera o que
+Luiz: Ela altera?
+Roque: alguém fez?
+Luiz: Isso
+Roque: Mas agora ela tá alterando o cenário estático. Isso é encontro, ó, Luís, você tem plena certeza que isso é imprevisível, porque você previu e falhou com cinco graus, e você tem plena certeza que tu não faz ideia do que que vai acontecer em seguida, você só consegue ver com mais clareza do que o avô e o Grise o que aconteceu, mas o que vai acontecer você não consegue ver, e você sabe que não é falha sua, é porque o que vai acontecer não existe, e não é calculável, como?
+Luiz: Por isso que eu não posso O output disso tá vindo do Dante Portanto, eu tenho que cortar o output Eu vou imaginar que isso tem a ver Com o que o Dante está querendo Querendo tem a ver com vontade Eu vou então desligar a vontade dele
+Roque: Tá, então eu vou usar a telepatia nele.
+Luiz: Entrando na mente dele e tentando desligar a vontade dele Sou obrigado É o que eu tenho que fazer
+Roque: Eu sou brincando,
+Luiz: Deus sabe, cara, porque
+Luiz: O Deus sabe o que vai acontecer O avô também pode tentar desligar o Dante
+Roque: pode,
+Luiz: Socão na nuca
+Roque: mas embora você esteja fazendo essa ação aí, os outros vão ter de eleitação também, eu entendi que a atuação é a mente, pode rolar o teste, mas eu quero saber o que que o avô e o que que o Grise vão fazer com a sala, vocês não têm essa clareza, você só tem certeza que a sala tá encolhendo
+Luiz: Ah não, pera aí Eu tenho uma coisa melhor pra fazer
+Roque: e tá quebrando, e é isso.
+Luiz: Eu vou mudar
+Roque: Pô, depois fala então,
+Luiz: Eu vou fazer um negócio diferente
+Roque: deixa eu falar com ele primeiro. Não sei.
+Luiz: A minha ação vai influenciar do Caio
+Roque: Sim, eu falei que
+Luiz: Eu vou mandar um comando telepático pro Caio Pra que ele me leve junto pro tempo Pra parar o tempo Porque ele, obviamente eu já sei que ele faz isso Porque eu já li todo
+Roque: tu sabia. Tá, primeiro
+Luiz: Eu e o avô pra que a gente tenha tempo pra Decidir o que a gente faz Pra não sumindo talvez numa realidade eventual Que tá querendo agora Como eu não preciso entrar muito fundo
+Roque: faz o teste pra ver se tu vai entrar na mente dele e falar isso pra ele. 9 não é supostão,
+Luiz: É só no superficial Eu vou fazer contra dificuldade 9 Não, não, não, automática é zero, né
+Roque: é automático, mas tudo bem. É fácil, é 3, né?
+Luiz: É, é que é mais pra garantir, né
+Roque: Pode fazer, cara.
+Luiz: Astúcia com memória
+Roque: Vai, vai, vai.
+Luiz: Desafiador, né
+Roque: Perfeito. É... Dota e... e Caio. Alguma reação com relação à sala mudando?
+Caio: é,
+Roque: Não.
+Caio: é,
+Luiz: Faz em mim que é mais fácil
+Caio: é,
+Roque: Eu deixo você fazer empatia em um dos dois, e se você quiser fazer nos dois ao mesmo tempo, tu tem que dividir o dado. Com o...
+Caio: é,
+Roque: um dos dois, ou dividir o dado pra fazer nos dois ao mesmo tempo. Percepção com empatia.
+Caio: é,
+Roque: É o 13.
+Luiz: Me faz intriga, né
+Roque: Não, não, é a atuação passiva.
+Luiz: Não?
+Roque: Não, não é no Dota que eles queriam.
+Luiz: Ah não, então não Então faz no DOTA que é bem mais fácil
+Roque: É, 12.
+Luiz: Então faz no EDGE Isso
+Caio: é,
+Edilson: A atuação passiva é contra o quê? Contra manipulação, né? Minha manipulação é de olho fechado.
+Roque: 12.
+Caio: é,
+Roque: Cara, ele tá com os olhos fechados, em pânico, que é... Ele tá regindo muito normal com relação ao que tá acontecendo com a sala. Com relação ao que tá acontecendo com a sala, assim, é o que você percebe. Porque você tá vendo o que tá acontecendo com a sala.
+Caio: é,
+Roque: O olho fechado, agarrado, desesperado, é isso que você percebe, o que você vê. Não, pera, aí, aí
+Caio: é,
+Roque: ele vai entrar na tua cabeça, mas eu quero saber se não dourou.
+Caio: é,
+Roque: Uhum. Dota. Quando tu coloca a mão na parede... Quando tu coloca a mão na parede, cara, tu vê que a parede vai reagindo a sua mão, ela vai entrando. E de maneira que ela tá te... Ela não tá te empurrando, ela tá te envolvendo. Aquilo não é líquido, aquilo é sólido, só que é granulado, como se você tivesse enfiado uma mão num cesto de grãos. Mas só que o problema é que... Mas aquilo não continua como grãos, porque logo depois que ela vai indo pro teu pulso, ela vai solidificando de novo, à medida que a sala vai ficando maior, menor. Uhum. Tu não tem dificuldade, ela não te segura, ela quebra
+Dota: Ok, eu olho para a minha mão, eu olho, eu estou perdido, está tudo mágico, eu só vou tomar cuidado para o Ash não ser envolvido por algum desses obilhetos que estão crescendo como se fosse, se possa, cara.
+Roque: e ela volta pra uma forma nova, que não é a forma que tava antes. Tu tá completamente
+Caio: é,
+Roque: perdido. O Dante parece que tá perdido. O próprio... O Grizzi que tá tentando entender o que tá acontecendo, Luiz, quando tu entra na mente dele, você percebe que o Grizzi tá achando que tá todo mundo perdido, porque ele olhou pro Dante e você sabe quando tu entra na mente dele que ele tá acreditando que o Dante é só mais uma vítima da situação. Ele não entende que o Dante é o causador disso.
+Luiz: É, como o pensamento é velocidade da luz
+Roque: Oi? Ah não, isso só
+Luiz: Na telepatia, imagino que é muito rápido
+Roque: aconteceu contigo porque tu meteu a mão. Não tá indo neles, não. Não, não sei.
+Dota: Eu só vou tomar cuidado para isso não acontecer com o Ash.
+Luiz: A questão da comunicação Eu daria esse comando e explicaria o que tá acontecendo, né
+Roque: Tu tem que falar mesmo.
+Luiz: Ah, então eu vou falar É, então caiu, vamos lá É só Ele sabe, eu diria assim, ó Aqui é o Phoenix Eu sei que tu para o tempo Leve eu e o avô Pro espaço temporal Porque o Dante tá alterando a realidade E se a gente ficar aqui e não fizer nada Vai todo mundo A gente tem uma grande chance de deixar de existir É isso que eu falei
+Roque: Gente,
+Edilson: Mas eu, assim, pelo o que eu entendo, né?
+Luiz: Não, eu acho que parece
+Edilson: Parar o tempo enquanto o caos está rodando não parece uma boa...
+Luiz: Porque o
+Edilson: Porra, tá bom então. E parece não, irmão.
+Luiz: Peraí, calma
+Caio: é,
+Luiz: Calma, calma, calma Me explica porque que não Porque me parece que o caiu para tudo Inclusive o caos, não?
+Edilson: Não, existe um conceito de caos que é chamado entropia livre, certo?
+Luiz: Tá, vai Explica pra mim o teu poder
+Edilson: Certo. Não, não o meu poder não, tô explicando física.
+Luiz: Tá, tá, tá, beleza
+Roque: olha só. Olha só. Eu adoraria conversar por muito tempo, mas eu não tenho tempo. Eh, eu vou encerrar mesmo com vocês pra vocês decidirem fazer isso depois, porque senão não narra o Pocogiro, gente.
+Luiz: Tá, beleza
+Roque: Mas vai ser esse caos absurdo com o risco de deixar de existir. Que eu encerro a cena de vocês. E aí sim, na próxima semana, vocês vão jogar juntos, separar os outros e vice-versa. Tá, mas...
+Luiz: Eu achei que parar o tempo seria uma boa Mas não sei se é mais agora
+Edilson: Eu acho que não, eu acho que não vai parar, pô. Vai acontecer alguma merda lá.
+Caio: é,
+Roque: Depois debate isso, porque realmente não tem uma resposta certa. Pocogiro, Pocogiro,
+Edilson: Vai parar, pode pausar.
+Roque: eu ia. Foi mal primeiro. Tá começando essa hora. Desculpe. Perdi o controle.
+Luiz: Perdi o gol, galera
+Roque: Tá foda.
+Kojiro: É porque você tinha falado que tinha mais uma cena para rar ali, então eu não sei, cara.
+Luiz: A parte feliz ia ser a prostituta
+Roque: Mas é o seguinte, cara. Antes de eu falar o que eu preparei pra tu, porque eu acredito que não o preparei, você tem alguma coisa que eu quero declarar considerando como o jogo acabou? Porque eu não queria começar o jogo de onde parou. Eu queria começar uns dias depois. Eu vou explicar melhor
+Kojiro: Declarações que eu iria fazer. Provavelmente em algum momento eu iria tentar... se você vai passar dias... Eu provavelmente...
+Roque: depois que você declarar. Declara o primeiro que eu explico.
+Kojiro: eu provavelmente tentaria falar com a Sofia para poder saber se ela conhece essa Julie... pedir só para ela dar uma verificada se é real, se ela existe...
+Roque: Tudo bem.
+Kojiro: se ela tem uma irmã...
+Roque: Antes de eu declarar o que eu tenho pra declarar,
+Kojiro: Já vai botar o resso...
+Roque: Renzen tá aí? Você falou que vai ligar pra ele?
+Kojiro: Eu falei o que eu ia falar, mas tudo bem, você quer interpretar e não interpreta.
+Roque: Não, não precisa nem interpretar.
+Kojiro: Eu entendo que você não me mande um som com sono, tá tudo bem.
+Roque: Eu quero a resposta do Renzen. Renzen?
+Kojiro: Oi, Sofia.
+Roque: Renzen? Não, tá bom, declara, porque Renzen não tem não. Ah, tá.
+Renzen: Sim.
+Roque: Então, você queria ligar pra Marianne, né? Tanto faz, se você chegou em casa e ligou pra ela, quando você chegou e viu uma ligação dela, mas vocês vão se falar logo depois daquilo tudo que aconteceu. Podem se falar.
+Renzen: Alô, Marianne? Tudo bem?
+Kojiro: Tudo bem, tudo bem, meio caótico, meio asfixador ao redor, mas... eu gostaria de falar com você e ver que você está bem... e a gente for mais feliz. Não, não, não, me diz aí, como é que foi o seu primeiro dia de aula?
+Renzen: Aconteceu alguma coisa?
+Kojiro: Conheceu pessoas novas de lá?
+Roque: Já tá uma semana lá, mas continua. Não.
+Kojiro: Então, como é que foram as suas primeiras semanas? Você começou a estudar lá?
+Renzen: Uma sala de aula macela?
+Kojiro: Ficou trancada numa cela ou não?
+Renzen: Sim, fiquei trancada numa cela com um único... Com um único carcereiro, sem outros alunos por enquanto. Julis?
+Kojiro: Mas tinha ar-condicionado? Ah, então é uma cela de luz. Então, pô, você sempre foi uma garota mais popular, Sofia. Você sempre foi uma pessoa muito querida por todos ao redor. Você conheceu uma tal de Julie?
+Renzen: Julis? Julis? Julis? Eu conheço alguma tal de Julis? Ouvi.
+Roque: E eu tô considerando os NPCs que eu não te apresentei pra ir pro Renzen, mas eu apresentei pra tua personagem, a personagem que você conheceu. E a Sofia não conheceu nenhuma Julis.
+Kojiro: Qual o nome que a mulher falou que era?
+Roque: Por quê?
+Kojiro: Porque você falou um nome difícil, cara. Eu gravei o Julius, o nome da menina que eu conheci, eu não lembro.
+Roque: Julis? Tá certo?
+Kojiro: E qual o nome da irmã dela? Então, um eu esqueci, vamos saber que eu esqueci.
+Roque: Porra, peraí.
+Kojiro: A irmã da Felipe, a Julie, encontrou comigo num bar ontem.
+Roque: Sim, a outra conhece o Renzen, mas eu vou procurar o nome aqui. Viu? Tu conhece a outra?
+Renzen: A outra eu conheço, aqueles.
+Roque: Sim, cara, a outra
+Renzen: Epsilon aqui não controla
+Roque: é uma aluna, ela é mutante, daí. E ela é uma aluna, ela é mutante, mas ela é daquelas mutantes Epson, aquelas que tu lembra, né, a diferença? Ok, pode. Não, Epson é
+Renzen: os poderes.
+Roque: mais uma maldição do que um poder, ela não tem poder de verdade, ela só é uma mutante que sofre com a mutação dela. Não, não, ela não é
+Renzen: Ela tá lá embaixo junto com a menina?
+Roque: perigosa como a outra. Ela só é mais fraca, mas ela tem os poderes de um gato, só que ela é tão forte quanto um gato e não tem garras. E ela vê no escuro, mas ela é mais monstruosa, e ela não é habilidosa como um gato, é tipo isso, entendeu? Ela é a Lex Corp total.
+Renzen: Conheço ela. Por quê? Conhecida sua? Eu não diria se ela é
+Kojiro: E, bom, ela era amiga nova da Roxy e chegou muito cheia de perguntas. Parecia muito as pessoas que normalmente andavam atrás de você. E pode-se dizer que a Julie falou sobre a irmã, a Filipe, pra mim, falou que estudava e tal, no mesmo colégio que você. E a Julie teve uma leve vontade de sair correndo da onde a gente estava. Mas tá tudo bem, era só pra saber se era o pessoal dessa galera ou não.
+Renzen: uma pessoa da minha galera. Mas eu acho que ela estaria
+Kojiro: Bom, estuda, né?
+Renzen: mais pros muloques. Mas ok. Não sei, a minha mãe
+Kojiro: Estuda no mesmo colégio que você, é da mesma galera.
+Roque: Os Murlocs acolheriam ela, é, mas quem acolher foi a Lex Corp.
+Kojiro: É... Eu, na verdade, eu só queria te perguntar isso, Sofia, mas eu devo te falar porque provavelmente se a mãe não falou, você soube que a exposição da minha arte foi adiada para quem sabe quando e se vai ter. Então, ela me deu essa notícia aí, eu não sei quando vai ser, se vai existir em algum momento.
+Renzen: tem me evitado na última semana. Oi.
+Kojiro: Mas...
+Roque: A Lex Corp,
+Renzen: Ecológica
+Roque: a Lex Corp,
+Renzen: rotineira. Eu vou dizer ali, então.
+Roque: a Lex Corp,
+Kojiro: Não precisa, não, Sofia.
+Roque: e tu sabe que é independente da qualidade da das obras dela. E o... Só rola o dado interpreta.
+Renzen: Mas... Você quer fazer uma exposição? Posso tentar conseguir uma coisa pra você.
+Kojiro: Eu só queria que você soubesse, já que sua mãe às vezes não fala muito direto com você e pra você achar que não perdeu qualquer coisa do gênero. Mas fica em paz, fica em paz, Sofia.
+Renzen: Eu tava achando que eu tinha perdido porque ela não tinha me deixado ir. Você é tão boa.
+Kojiro: Eu acho que vou dar uma pausa na arte por um tempo. Eu já tranquei a faculdade, respiro fundo, bafo, ali no telefone,
+Renzen: Pera, eu queria pedir um favor pra você.
+Kojiro: como se não soubesse falar no celular. Afasta o celular, volta. Que coisa é isso da minha cabeça? Depois a gente conversa sobre isso, não tem problema, Sofia. Aproveita... Tem um momento nas aulas, qualquer dia a gente sai junto.
+Renzen: É sobre artes.
+Kojiro: Na minha cabeça já? Eu só liguei pra falar a notícia e já me pediu favor? Tudo bem.
+Renzen: Posso ir aí?
+Kojiro: Eu falo, claro, Sofia, o que você precisa? Agora? Você tá usando isso a torto é direito, né?
+Renzen: É? Você tá muito ocupada? Como assim?
+Kojiro: Tá, Sofia. Tá. Bem.
+Renzen: Eu abro o portal pra frente de você. Cadê o rotineiro?
+Roque: Cinco gramas.
+Renzen: 5 dados. Gente, eu acho que eu rolei demais.
+Kojiro: Demais.
+Roque: Você nem imaginaria que queria ir tal. Tu queria ir pro quadro... Ah cara, tu tem criatividade,
+Kojiro: Põe pro boizinho lixo dela.
+Roque: se você vai no quadro dela vai continuar. Não, não, vai pro quadro dela,
+Kojiro: Põe pro boizinho lixo dela, deixa ela ir pro boizinho lixo dela.
+Roque: continua.
+Kojiro: Zé Dragão.
+Roque: Putsa droguinha. Não, ela que não tem
+Kojiro: Porra.
+Roque: isso mais do que... Só vai, vai pro quadro dela, aceito, quatro gramas, foda-se.
+Renzen: Eu chego lá? Eu te abraço?
+Kojiro: Tá, eu retribuo um abraço. E eu falo, a gente continua falando pelo telefone, ainda com o telefone no rosto.
+Renzen: Pode ser, nunca fiz isso antes.
+Roque: Fecha o portal.
+Renzen: Eu pego o jogo celular
+Kojiro: Eu desligo o celular e guardo.
+Renzen: na minha cama lá pelo portal. Não
+Kojiro: Você sabe que você tem que andar com o celular, com você, né?
+Renzen: foi isso que eu descobri hoje. Eu fecho o portal.
+Roque: Você joga o quadro, joga o celular, fecha o portal aqui. Uhum.
+Renzen: Você pode fazer um retrato falado pra mim?
+Kojiro: Posso? Tá caçando aqui em bandidos? Ninguém.
+Renzen: Não, é pra eu não esquecer da ninguém.
+Kojiro: Eu vou ali até... Provavelmente eu tenho uma escrivaninha do lado da cama ali. Eu abro, puxo o meu caderninho, o lapizinho. E falo... Tá. Ninguém. Aí eu boto o lápis no papel e falo... Me diz...
+Renzen: Eu começo a descrever ela ali pra eles. Não preciso interpretar isso, né?
+Roque: É, não precisa interpretar, de ser descrevendo, mas você vai ter que pensar que a vantagem de memória é difícil.
+Renzen: Meu Deus do céu.
+Kojiro: Calma aí, calma aí, antes de rolar. Roque, com a minha experiência de arte, provavelmente eu já estudei boas partes dessas coisas.
+Roque: Uhum.
+Kojiro: Eu posso ter algum background conectado, sei lá, de alguma maneira. Tendo ajudado, até pra fazer um par de memória, podendo ter ajudado ele a reportar.
+Roque: Cara, vai ter que ser o melhor artista do mundo
+Kojiro: Calma.
+Roque: se ela não saber
+Kojiro: Calma. Eu sei.
+Roque: descrever a pessoa.
+Kojiro: Só que existe uma coisa no retrato falado que ajuda bastante. O cara que tá desenhando às vezes faz questionamentos sobre algo específico. É tipo... A cara dele era de raiva, tipo a sombranceira mais arqueada pra baixo, pra cima. Tipo como se fosse auxiliando ele, ajudando a buscar a memória dela, entendeu?
+Roque: Uhum. Entendi.
+Kojiro: Eu quero dar um auxiliar, essa é a minha ideia. Tá, ok.
+Roque: É, tu vai ter que fazer uma... astúcia com empatia e ele vai fazer a astúcia com memória. Não dá, tu vai ter que jogar cinco com cinco.
+Kojiro: Não sei nem como rolar isso, mas tudo bem.
+Roque: É só clicar em empatia.
+Kojiro: Mas tem que mudar, porque a minha empatia tem uns modificadores aqui que eu vou ter que adicionar.
+Roque: Não, clica em empatia, como se fosse rolar percepção com empatia, aí tira um dado
+Kojiro: Eu vou tirar um D, tá?
+Roque: e tira um B também. Porque você não pode rolar mais B que D.
+Kojiro: Tirou um B também. A época não pode ser a mais, tô ligado.
+Roque: Uhum.
+Renzen: É difícil, né?
+Kojiro: Qual é a minha dificuldade?
+Roque: É, dos dois é difícil.
+Renzen: Uma falha.
+Roque: Compensa e eu...
+Kojiro: Ah, ocultado, você esqueceu me dar a voz.
+Roque: ...permitir.
+Kojiro: Eu tirei 4 sucessos, deu 36.
+Renzen: Eu vou queimar um destino pra ficar tão sucesso.
+Kojiro: Peraí, filho, eu tirei 36, eu fiz 4 sucessos.
+Renzen: É uma pessoa esquisita.
+Kojiro: Ômega, aí eu desenho o símbolo de ômega pra ele, ômega.
+Renzen: Existe? Eu dou uma explicação rápida
+Kojiro: Eu viro. Hã?
+Renzen: ali sobre o
+Roque: Tu vê que ela tá aprendendo as coisas muito loucas
+Renzen: sistema de
+Roque: na escola, cara.
+Renzen: diferenciamento de alfa, ômega, gama. Pra você.
+Roque: Veta...
+Kojiro: Achei que era álgebra linear, algum tipo de matemática maluco, porque eu não sou muito boa.
+Renzen: A diferença é dos X-Men, né? Eu não preciso explicar pra você.
+Kojiro: Não, não, eu prestei atenção quando o Roque tava falando.
+Roque: Tu quieta, sabe?
+Kojiro: A diferação, eu nunca me recordo, mas eu prestei atenção.
+Roque: Então é isso.
+Kojiro: Ela te explica ali sobre isso.
+Kojiro: Qual foi a última vez que você viu ela? Isso já faz, o quê, um mês? Faz muito tempo. E você só esqueceu agora? Só ia esquecer agora, mesmo você não conseguiu fazer o desenho dela? E você ainda acha que tá perfeito isso?
+Renzen: É porque...
+Kojiro: Essa rasura que eu fiz?
+Renzen: Eu acho que você consegue fazer melhor. Porque eu
+Kojiro: Se eu visse ela, provavelmente, mas pra que você quer lembrar dela? E ter algo que prove o rosto dela? Parece um paradoxo muito complexo, Sofia, porque se você não lembra quem é ela na hora que você abordar,
+Renzen: quero ir falar com ela em algum momento e se ela fazer eu esquecer dela, eu vou ter a capa dela, a foto dela pra continuar me lembrando dela caso eu esqueça que eu fui ver ela.
+Kojiro: você também não vai lembrar de olhar o papel, vai saber que é ela. Tudo bem, tudo bem.
+Renzen: Não...
+Kojiro: Então, você tá na escola, você é um menino estudar, você deve ter alguma carta na mão que eu não sei e não quer revelar.
+Roque: Claramente ela não pensou muito bem nesse plano, cara. Já vai fazer um mês
+Kojiro: Você não quer revelar. Mas assim, eu ia até assinar pra deixar pra você, mas já que é coisas aí de pessoal desgosto, de visitas estranhas, eu não vou assinar não, tá? Fica com você, fica à vontade.
+Renzen: Se você quiser, eu te apresento a ela. Você falou que você consegue fazer um desenho
+Kojiro: Pra que?
+Renzen: melhor se você ver ela pessoalmente? É complicado.
+Kojiro: Vai que ela não gosta do desenho e me arrasta pro desgoto? Não, obrigado. Lá eu teria muito lugar pra pichar, mas ao mesmo tempo todo lugar que eu pichasse seria fedido e horrível, cheio de rato. Não sei nem como é que você conseguiria ficar dez minutos lá, como é que você ia me visitar se eu tivesse nos desgoto?
+Renzen: Ah não, somente isso.
+Kojiro: Você precisa de mais alguma coisa, Sofia?
+Renzen: Então, se você precisar de qualquer coisa, você sabe que você sempre pode contar comigo, né?
+Kojiro: Uhum, qualquer coisa, agora eu tenho o celular do meu irmão pra você poder ligar. E aí eu faço um joinha pra ela assim, e parabéns por hoje, você ligou antes de eu teleportar e perguntou ainda.
+Renzen: Quando você vai sair de novo com as garotas,
+Kojiro: Tá de parabéns, merece a estrela de bom menino.
+Renzen: posso ir junto? Próxima vez? Como assim a Bia tá desaparecida?
+Kojiro: Pode, dessa última foi só porque a gente não se viu há muito tempo, mas em teoria eu vi que a Bia ainda tá desaparecida. Já tá mais de quatro dias, um mês, já faz um mês que ela tá desaparecida.
+Renzen: Ninguém sabe nada dela?
+Roque: já, cara.
+Kojiro: Você podia perguntar?
+Renzen: Antes dela terminar de falar, eu abro
+Kojiro: Não, você podia. Eu fico olhando, pensando. Eu não falei isso.
+Renzen: um portal pra Bia.
+Kojiro: O Roque, o meu reflexo é pular pro lado como se eu saísse de frente do portal.
+Roque: Do quarto da Marianne, vai abrir um portal até onde a Bia se tiver, porque ela não lembra da Bia.
+Renzen: Qual é a dificuldade pra Bia?
+Roque: É, eu tô aí.
+Renzen: Âncora interpersonal.
+Roque: É, familiar.
+Renzen: Ela é familiar? É familiar, né? Então é mais 3 de dificuldade.
+Kojiro: Você já viu a Bia? Não, ele viu uma vez ninguém, mas um background ali, eu apresentei ele.
+Renzen: Tá,
+Roque: Eu vi uma vez, mas viu. A verdade. Tá certo, tá certo.
+Kojiro: E no meu dia a dia você pode ver que eu sempre levava ele pra ficar com as meninas quando eu ia. Não sempre, mas eu levava.
+Roque: Eu lembrei, do background justifica.
+Kojiro: Um, dois graus é bom, um, dois graus é bom.
+Roque: Tá certo?
+Renzen: desafiador, é 5 dados aqui de novo, menos 3 que é a dificuldade. Então, menos 1. Certo. Eu rolei quantos dados a última vez? Deixa eu confirmar. Em lugar familiar.
+Roque: Dois graus. Dois graus.
+Kojiro: Só tem um desejo.
+Roque: Tá certo?
+Renzen: Dava pra ter rolado mais B.
+Roque: Deixa eu ver o teu poder, porque eu tenho uma pensança aqui, olha. Vento e Ismael, não. Gabriza e Brandy, Fênix e Sofia. Portal. Um lugar familiar, abrindo um local conhecido que atenda ao desejo, mas que... Esse apartamento, mas não necessariamente para um quarto. Tá. O desejo é Bia.
+Kojiro: E aí?
+Roque: Tô pensando aqui, pô.
+Kojiro: E teleportava até só.
+Roque: Deixa eu ler ali a parte
+Kojiro: Porque esse poder parece ser tão direto que não tem perfil. Só se ele tirar, tem como falar.
+Roque: do Next Painter pessoal.
+Kojiro: Leia, leia.
+Roque: A percepção é sofriar permitindo o que é um core a partir das mesmas pessoas.
+Kojiro: Heinz?
+Roque: Peraí. Aumenta em três as dificuldades, cara. Você tinha que ter jogado no caso, porque era uma pessoa familiar.
+Renzen: Eu coloquei menos um
+Roque: Ah, tu deu menos três. Era só aumentar a dificuldade para 12, cara. Da ano mesmo. Eu entendi o que você fez, tá certo. Porque ela é uma pessoa familiar e tem um Next Painter pessoal. Não, é que é mais fácil aumentar a dificuldade para 12. Tá, independente do canal de geográfico, a manifestação saída por semana é de imediata. Cara, quando
+Renzen: Dava pra ter rolado mais B.
+Roque: o aquele som de caco de vidro, aquela bola nenhuma vai se formando na tua frente e vai se abrindo, é diferente das outras vezes que a gente tem aquela borda brilhante, dessa vez, quando ela vai se abrindo, ela continua brilhante mesmo depois que ela vai crescendo. E aqueles brilhos vão saindo em formato de luz e laser e piscando. E você não entende bem, parece que você fez um portal diferente que você nunca fez antes, com muito brilho, luz, e ao mesmo tempo é escuro. É um lugar escuro, mas que tem flashes de luz, mas a Maria não entende. Parece dentro de um abote, com várias luzes piscando e tal. E aquele, pô, já tá abrindo meio de abote. E aquelas coisas escuras e aquelas manchas escuras são pessoas, que parecem que estão dançando. E o portal dela tá sendo aberto no meio dessa bote. E vocês vão ouvindo aqui o barulho de batidão.
+Kojiro: Cara, eu tinha pulado pro lado, eu só boto a cabeça e vou procurando.
+Roque: Porra, percepção com notar.
+Kojiro: Informações da Boat.
+Roque: Consigo.
+Kojiro: Consegue falar pra mim, Roque?
+Roque: Seis dados, hein?
+Kojiro: Obrigado. Eu tenho o reroll, tenho uma porra de coisa.
+Roque: De notar?
+Kojiro: Ah não, de notar não.
+Roque: Ah, tem dois Bs, é verdade, deixa eu ver aqui.
+Kojiro: Eu tenho o notar 2B.
+Roque: Comandos dois Bs. Tem mais, tem 25. Cara, tu consegue. Tu percebe, cara, embora tu não identifique exatamente qual bote é, tu percebe que ela tem um estilo de bote... Como é que eu vou explicar? Por mais que seja tuti-tuti-tuti e aquela coisa genérica que pode ser de qualquer bote, parte da decoração do fundo, das luzes que vêm, você reconhece como sendo de um estilo meio oriental. Como uma bote estilizada de japa-tau. O problema é que tem mais de uma bote em japa-tau. Tá ligado? China-tau.
+Kojiro: Sim, sim.
+Roque: Aqui é japa-tau. É a parte japonesa da cidade.
+Kojiro: Eu falo, fecha o portal, Sofia. Eu só botei pra olhar, não botei a cabeça lá dentro pra olhar.
+Renzen: Acho portal. Tira a cabeça.
+Kojiro: Imagina? Aí eu pera, eu pego o celular, que horas são, Roque?
+Renzen: Eu acho que eu posso fazer melhor. Nada.
+Roque: Ah, de noite ele foi depois do... Seria tipo,
+Kojiro: Do alvorecer da coruja.
+Roque: umas oito horas da noite.
+Kojiro: 8 horas da noite.
+Roque: Não, umas oito horas da noite. Não. Mas tu sabe
+Kojiro: Boat, 8 horas da noite. Você gostou da Boat? Vai terminar. Eu olho pra Sofia. O que você vai fazer até meia noite? Então você vai ficar comigo. Vamos tentar fazer de novo quando for mais tarde. Talvez ela não esteja mais na Boat. Porque se a gente atravessar, você chama muita atenção. E eu tenho certeza que eu não ia conseguir desenrolar falando que era um urto pirotécnico no meio da Multidão. Mas o Roque, eu tento pensar, eu vi a Bia ali? Não. Sofia, eu falo, Sofia, seu portal leva diretamente pra pessoa em si?
+Roque: que o portal da Sofia nem sempre é preciso, né? Japa-tau.
+Renzen: Quando eu me concentro direito, sim.
+Kojiro: Agora?
+Renzen: Às vezes sai perto da pessoa.
+Kojiro: Quer dizer que você não se concentrou tão direito? Tá.
+Renzen: Tipo, ela pode estar no andar de baixo, na esquina, no banheiro daquela boate.
+Kojiro: Eu lembro que você consegue também mudar o tamanho, né? Perfeito.
+Renzen: Sim, eu consigo fazer ele menor.
+Kojiro: Então mais tarde a gente vai fazer só pros seus olhos poderem passar, ou os meus pra gente poder ver. Mas o que ela estaria fazendo numa Boat? China. Japa tava muito mais fácil de falar. Eu puxo o celular, cara. Eu ligo pra Roque. Pera aí, que eu vou passar o celular.
+Roque: Beleza. Conhecimento com manha? Eu posso falar, cara?
+Kojiro: Às vezes não.
+Roque: Eu esqueci que você não pode.
+Kojiro: Às vezes eu acabei de desvendar o cigarro. Mas agora já apaguei e já tô voltando, então dá.
+Roque: 4D, 4D mais dois Bs. Cara, realmente não é o lugar que vocês costumam ir, mas embora tenha festa por lá, quando você ligar pra ela, você já tem consciência ali que não é um lugar que vocês costumam ir. Ela pode estar com um namorado novo, coisa assim, pra lá, mas não é algo habitual pra vocês. Até porque lá é uma área barra pesada no sentido que se você não tiver grana, como ela não tem, os lugares que você pode ir é tudo controlado por uma gangue perigosa chamada os garros de tigre. E então vocês não vão muito nesse lugar por causa disso, porque ou você tem dinheiro pra ir num lugar bom, ou você não tem dinheiro e tu tá nas garras dos garros de tigre. E esses caras são perigosos, ainda mais pra vocês. Especialmente pra vocês. Porque
+Kojiro: Especialmente pra gente? Como assim, pra gente?
+Roque: parte do que esses caras são conhecidos é da parte de prostituição e eles não são legais com garotas. Então você não é criminoso, tipo vender droga. Entendeu?
+Kojiro: Não, é de tráfico humano, por extensão.
+Roque: Por isso que vocês não vão pra lá. Uhum.
+Kojiro: É um perrengue grande.
+Renzen: E a Bia tá ferrada.
+Kojiro: É... Tá. Eu falo pra Sofia ali pra matar o tempo até chegar o horário pra poder tentar fazer de novo. Eu falo, você não conheceu a Neon, né? Deixa eu ver se eu consigo trazer ela. Eu não sei. Eu lembrar do momento? O que te faz ficar triste, Sofia? E aí eu olho pra ela assim, tipo... Eu falo, ser uma prostituta pobre. Cara, eu vou tentar
+Renzen: É triste, mas por que você tá falando de neon? Eu não preciso nem chegar na parte de prostituta.
+Kojiro: só ser pobre.
+Luiz: A tristeza será a pobre É foda, né
+Kojiro: Então, imagina, Sofia,
+Roque: O problema é pobre.
+Luiz: Que foda
+Roque: Ai ai.
+Renzen: Só de ser pobre já me deixa triste. Chegamos nessa conversa.
+Kojiro: você muito pobre,
+Luiz: Vai tirar um divertida mente
+Kojiro: sem dinheiro, andando nas ruas, tendo, não conseguindo pegar o o seu... Eu ia falar Uber. Pegar o seu taxizinho pra poder ir pra lá, ir pra cá. Pusso a limousine, não ter só comidinha todos os dias. Vivia praticamente como a tia Fabi sobrevive. E aí eu tô... E aí eu tô fazendo a leitura nela, porque provavelmente ela vai ficar triste. E aí eu vou tentar puxar, né?
+Renzen: Atualmente...
+Roque: Beleza, tu vai querer rolar intriga pra ela fazer um incitar, pra que ela fique triste. Depois que ela ficar triste tu vai fazer a parada. Você não é boa de incitar, tu vai levar um tempo fazendo isso, só pra deixar claro. Mas eu não vou sistematizar, porque já tá tarde e eu quero encerrar. O que eu vou declarar? Você demorou pra deixar ela triste, manipular ela dessa forma.
+Kojiro: Eu uso o azul. Eu vou tentando
+Roque: Tu pode usar o poder nela, concorda?
+Kojiro: puxar a tristeza dela.
+Roque: Tu pode usar. Só que eu tava pensando em sua intriga mesmo. Tu vai usar o poder pra gênero?
+Kojiro: Eu uso o poder
+Roque: Tá, então vai usar.
+Kojiro: pra dar agilizado, assim. Eu falo, foca aqui no azul.
+Roque: Tu vai usar teu poder nela.
+Kojiro: Rola o dado então, essa agora eu quero ver.
+Kojiro: Renzen demora pra...
+Roque: Ah, ele tem a dedicação passiva muito alta, tu não vai conseguir. Dedicação passiva.
+Kojiro: É não, demora pra caralho. Qual é a dificuldade, Renzen, que tu tem? É 20...
+Renzen: Não, agora aumentou.
+Roque: Rola ai, porra.
+Kojiro: 27?
+Renzen: Espera aí.
+Roque: Tu não fez 38 não, cara.
+Renzen: 38.
+Kojiro: 38? É difícil pra caralho. Eu lembro que eu tentei usar uma vez.
+Roque: É, eu já consegui dar um grau nela, mas não mais que isso.
+Roque: Tu fez 2.
+Kojiro: Eu já consegui dar um draw nela, mas não mais que isso.
+Roque: 38? Então não falhou.
+Kojiro: Não, porque foi dois...
+Roque: Depois de tempo. Mas assim,
+Kojiro: Não. Eu botei 38, deu erro, então. A fórmula tá aí.
+Roque: tu faz a rolagem, tu não consegue deixar ela triste, tu leva um tempo pra deixar ela triste, mas eu vou deixar acontecer
+Kojiro: O codinome?
+Roque: por favor da Lore e tudo mais, né? Aham.
+Renzen: Por tempo que nós temos aqui, eu não vou
+Roque: Uma hora tu vai deixar ela triste,
+Renzen: fugir dela?
+Roque: depois de muita insistência, difícil, essa garota tá tão boa, é muito cabeçadora, e quando você consegue deixar ela triste ali, tu vai tirar o divertido da mente dela ali, cara. Tu vai puxar a tristeza. Só que,
+Renzen: Você deu meu codinome de neon pra ela?
+Luiz: Divertida mente é ótimo, galera
+Kojiro: Essa é a Neon.
+Luiz: Parabéns, Cogiu Tem esse poder da depressão Excelente
+Renzen: Na X-Corp, todo mundo
+Roque: mas o Ramsay,
+Renzen: tem codinomes.
+Roque: depois, ela demorou pra te deixar triste, mas te deixou. E quando ela conseguiu tirar, quando ela conseguiu gerar esse divertimento, você não se sentiu mais triste. Na mesma hora que tu olhou pra ela, toda aquela tristeza saiu de você, virou uma tinta que escorreu pelo chão, se juntou e criou forma, olho, personalidade, e você se sentiu bem, você parou de se sentir triste. Na mesma hora.
+Renzen: Eu pensei que você tava falando de mim um momento atrás, só por saber. Codinome é neon.
+Kojiro: Mas peraí, eu uso Chroma como artista? Você usava Neon pra quê?
+Renzen: Na X-Corp, todos os alunos tem um codinome. Até os professores têm.
+Kojiro: Eu te dou o... Eu te dou o melhor agora.
+Renzen: Quem mais não ia abrir o portal?
+Kojiro: Locomotiva. Ninguém te para, Sofia.
+Roque: Bem, gente, vai dar menos de 40, e eu já quero começar o próximo jogo de vocês naquela quest, ou vocês querem declarar alguma coisa antes de vocês abrir o portal pra lá.
+Kojiro: Só que eu quero te matar.
+Renzen: É só espionar antes
+Kojiro: Não, eu imagino
+Renzen: de abrir o portal?
+Roque: Tudo bem, mas isso aí já é quest, abrir o portal pra espionar é uma quest. Antes disso,
+Renzen: Kojiro, desculpa
+Roque: querem fazer alguma coisa?
+Renzen: ter estragado seu jogo e ter atrapalhado por que o Coque cortou tudo.
+Roque: Não, pô, foi marinheiro, pô. O Kojiro,
+Kojiro: que o Roque não ia planejar
+Roque: o Kojiro
+Kojiro: nem 10 minutos pra mim, pelo jeito que ele veio embora. Não, eu só ia deixar de lado
+Roque: perdeu essa personagem um tempão, e você achou num estalo de dedo, cara. Tu ajudou o jogo dele.
+Kojiro: e esquecer ela e foda-se.
+Roque: Deixar ela foda-se.
+Luiz: Isso é ajudar, né, o filho da puta
+Roque: Mas assim, tu também pode fazer isso
+Luiz: Ingrata Essa gravação
+Kojiro: Lógico, o Renzen é
+Roque: e fazerem outra coisa após uma sessão. E assim, como o Kojiro? Eu nem vou catabilizar o jogo teu. Como todo mundo joga junto, teoricamente estaria todo mundo empatado, com a sessão do Bruno. Mas você eu também vou considerar que não jogou. De maneira que semana que vem o grupo que vai jogar primeiro é o teu, e consequentemente o Heisen, e o grupo e o Luiz
+Kojiro: locomotiva, ninguém para ele. Ele tá em todas as sessões. Filha da puta.
+Roque: e os outros eu vou anar na outra semana porque eles jogaram mais esses dois dias, ok? Beleza?
+Kojiro: Tá bom. Tem que me confundar com isso. Para a gravatura.
+Roque: Vamos ensinar aqui.
