@@ -58,6 +58,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > ### FASCINANTE
 >
 > _Exige Carismático_
+>
 > _A força de sua personalidade é tamanha que as outras pessoas têm dificuldade de resistir a suas ordens._
 >
 > _Sistema:_ Aumente em +1 a Influência de todas as especialidades na qual você possua a qualidade [Carismático](#carismático).
@@ -105,6 +106,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > ### INFLUÊNCIA DURADOURA
 >
 > _Exige Fascinante_
+>
 > _Aqueles que são influenciados por você, sentem o peso de suas palavras a todo momento._
 >
 > _Sistema:_ Sempre que o alvo de uma intriga sua sofrer uma intriga contrária (que tem como consequência desfazer a sua intriga), a intriga contrária sofre -1 grau de sucesso em cada rolagem. Além disso, suas intrigas temporárias (como charme, provocar e sedução), duram o dobro do tempo.
@@ -122,6 +124,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > ### ARDILOSO
 >
 > _Exige Dissimulado_
+>
 > _Você usa sua astúcia e duplicidade para fazer seus inimigos fecharem acordos que nunca serão pagos._
 >
 > _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Convencer ou Barganhar, você trata os dados de bônus como dados de teste.
@@ -129,6 +132,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > ### DESAFIADOR
 >
 > _Exige Dissimulado_
+>
 > _Sua presença e palavras carregam um peso ameaçador que desafia qualquer adversário._
 >
 > _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Intimidação ou Provocar, você trata os dados de bônus como dados de teste.
@@ -136,6 +140,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > ### IMPASSÍVEL
 >
 > _Exige Dissimulado_
+>
 > _Enterrando fundo seus sentimentos, você esconde suas verdadeiras motivações de seus oponentes._
 >
 > _Sistema:_ Você pode influenciar com Manipulação mesmo quando estiver Afável com o Interlocutor. Além disso, sempre que seu interlocutor sofrer uma Falha em Sentir Motivação sofre os efeitos de uma Falha Crítica e você recebe +1B nos testes de Manipulação naquela intriga.
@@ -143,6 +148,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > ### SOFISTA
 >
 > _Exige Dissimulado_
+>
 > _Você usa sua retórica para induzir ao erro, apresentada com aparente lógica e sentido, mas com fundamentos contraditórios e com a intenção de enganar._
 >
 > _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Convencer ou Intimidar, você trata os dados de bônus como dados de teste.
@@ -150,6 +156,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > ### TRAIÇOEIRO
 >
 > _Exige Dissimulado_
+>
 > _Você usa sua astúcia e duplicidade para ludibriar seus inimigos._
 >
 > _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Incitar ou Provocar, você trata os dados de bônus como dados de teste.
@@ -158,6 +165,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > ### INTRIGA DIFUSA
 >
 > _Exige Impassível_
+>
 > _Você conduz artimanhas sem deixar rastros, costurando pistas verdadeiras e falsas para manter seus aliados e inimigos na sombra._
 >
 > _Sistema:_ Se alguém usar Lógica para desvendar uma trama que você está envolvido e não superar também sua Atuação Passiva, mesmo quando bem sucedido contra a dificuldade padrão para entender a trama, jamais ligará o esquema a você. Além disso, caso um jogador queime 1PD para passar neste teste, você pode fazer um teste Entrópico de Manipulação com Atuar para Negar os efeitos queima de um Ponto de Destino de outro personagem.
@@ -253,6 +261,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > ### INTUIÇÃO
 >
 > _Exige Empático_
+>
 > _Você é guiado pelo seu subconsciente ao lidar com as pessoas. O que lhe da a clareza de prestar atenção a suas motivações e naturezas._
 >
 > _Sistema:_ Transforme todos os dados bônus de Percepção com Empatia em dados de teste.
