@@ -58,7 +58,7 @@ No ferro-velho de Charlie, Dante debate com Nobody as divergências filosóficas
 <summary>Expandir / recolher</summary>
 
 Caio: ó Celso, último jogo
-Roque: dia 13 de outubro sessão do Caio Kojiro Diogo e Ed se ele chegar deixa eu pegar teu roteirinho aqui o que tu dava no YouTube no jogo, Caio?
+Roque: dia 13 de outubro sessão do Caio Kojiro Diogo e Edilson se ele chegar deixa eu pegar teu roteirinho aqui o que tu dava no YouTube no jogo, Caio?
 Caio: eu conduzi uma operação através dos poderes da Onira fazendo com que
 Roque: hum é, porque tu tinha, pra conseguir dormir
 Caio: ela utilizasse o poder dela pra tentar dar uma qualidade lá na recuperação do crush dela a gente teve um rolê muito doido deu pra visualizar muito bem o que aconteceu com ele só que numa ótica mais fantasiosa que é a visão mais Jovial da Onira quando eu tava lá operando a gente tava já na conclusão praticamente o Sr. X hackeou meu page isso, foi isso aí mesmo
@@ -326,11 +326,11 @@ Roque: aí tu vê que o cara dá duas opções pra ela, ela escolhe a primeira e
 Caio: pode acelerar, pode acelerar eu interpreto depois, eu preciso de mais munição ele complementa, ele fala
 Roque: Ok. Ela vai trazer umas coisas ali, vocês vão comer, tu vê que ela vai ficar ali um pouco mais à vontade e justamente por o assunto ter digamos assim ficado um pouco mais leve, né? Chegou, pediu negócio pra comer e tudo ela precisava ficar sem graça e tal mas aí ela pega, vai comer, ela elogia ali, ela falou que não tomou desse há muito tempo embora o café lá também é fresco ela fala que lá no Vale do Recompreendimento a comida é toda fresca e comida fresca assim, feita na hora é mais caro o coração que já vem pronto ou qualquer coisa embalada, industrializada onde você está em Heywood ou no centro da cidade é mais barato e mais abundante. Qualquer coisa que o cara vai ali pegar ovos e fazer o beco ovos ali na hora é bem mais caro. E ela diz que, por mais que esteja bom ali, ela diz que lá a comida é mais fresca. E faz sentido, pelo que tu viu. Você, quando foi lá na última vez, você viu que lá era meio que uma fazendinha ali que alimentava a cidade.
 Caio: eu vi as plantações e os animais vocês tem de tudo um pouco lá, com certeza é bem mais fresco do que a comida da cidade, não tenho dúvidas ele fala, fornecendo
-Roque: Aí tu vê que o assunto muda, aí ela começa a falar desse ponto e ela vai dizendo assim, ah, sim, o subúrbio sul, ele é o principal cinturão agrícola da cidade e lá tem uma forte presença das fazendas e das estufas da biotécnica também mas o pessoal do monastério acaba plantando a própria comida no quintal e nas hortas comunitárias e até a criação de animais aí ela diz ovos frescos e ovos frescos e também criamos animal de abate como porco e até cabra para leite e para carne mas com a biotecnica eu fornecendo a ração eu nem sei dizer se eu posso chamar isso de fresco mais de comida fresca a mais ela é
+Roque: Aí tu vê que o assunto muda, aí ela começa a falar desse ponto e ela vai dizendo assim, ah, sim, o subúrbio sul, ele é o principal cinturão agrícola da cidade e lá tem uma forte presença das fazendas e das estufas da Biotechnica também mas o pessoal do monastério acaba plantando a própria comida no quintal e nas hortas comunitárias e até a criação de animais aí ela diz ovos frescos e ovos frescos e também criamos animal de abate como porco e até cabra para leite e para carne mas com a Biotechnica eu fornecendo a ração eu nem sei dizer se eu posso chamar isso de fresco mais de comida fresca a mais ela é
 Caio: a ração ele bota a mão no queixo, ele é pensativo
-Roque: ele, Aris assim quando quando eu cheguei lá eu até achava que era algo era algo mais humanitário, sabe, uma coisa até de resistência contra as corporações e que a biotécnica não gostava de que o subor produzia ali a própria comida e até vendia para lugares como esse aqui em Heywood mas Mas a verdade, depois de um tempo lá, eu acabei descobrindo que eles até oferecem sementes e animais para o povo de lá, sabe? E eu estava investigando que alguns animais têm nascido deformados. Outro dia nasceu um bezerro com duas cabeças. e não é a primeira vez e não uma ou duas, mas várias vezes eu vi galinhas nascendo com asas e perna a mais aí ela fala assim é, eu não sei
+Roque: ele, Aris assim quando quando eu cheguei lá eu até achava que era algo era algo mais humanitário, sabe, uma coisa até de resistência contra as corporações e que a Biotechnica não gostava de que o subor produzia ali a própria comida e até vendia para lugares como esse aqui em Heywood mas Mas a verdade, depois de um tempo lá, eu acabei descobrindo que eles até oferecem sementes e animais para o povo de lá, sabe? E eu estava investigando que alguns animais têm nascido deformados. Outro dia nasceu um bezerro com duas cabeças. e não é a primeira vez e não uma ou duas, mas várias vezes eu vi galinhas nascendo com asas e perna a mais aí ela fala assim é, eu não sei
 Caio: ele fala, você está se referindo a mutação?
-Roque: pode ser, ou alguma experiência esquisita eu achava que era tudo ali da comunidade, sabe, mas deve ter algum acordo por trás entre a biotécnica e o e o templo porque quem porque todos esses recursos o celeiro da comunidade é centralizado no no monastério e é distribuído a partir de lá
+Roque: pode ser, ou alguma experiência esquisita eu achava que era tudo ali da comunidade, sabe, mas deve ter algum acordo por trás entre a Biotechnica e o e o templo porque quem porque todos esses recursos o celeiro da comunidade é centralizado no no monastério e é distribuído a partir de lá
 Caio: aí ele acho que me recordo de padre, é Kevin né é Kevin ou Kelvin
 Roque: é Kevin
 Caio: Kevin
@@ -394,7 +394,7 @@ Roque: ela suspira um pouco aliviada
 Caio: Eu não vou rir de você, nem achar que você tá ficando maluca. Na verdade, dadas as últimas coisas que eu tenho visto e vivido, é bem provável que o que você viu seja... É bem provável que não vai ser a última vez que você vai ver algo esquisito assim.
 Roque: mas ao mesmo tempo ela fica nervosa porque por mais que é uma mistura ela não se decidiu se você concordar e acreditar é bom ou ruim e ela diz
 Caio: Aham, claro, claro.
-Roque: Grizz, você é médico o único médico que eu conheço você estudou do outro lado do mundo conhece muito mais do que eu jamais tive a chance de conhecer me diz por favor existe uma explicação me diz que isso é algum tipo de experimento da biotécnica alguma substância que eles jogaram na água, um surto coletivo sei lá, me diz qualquer coisa lógica mas não me deixa acreditar que o padre está certo sobre demônios aí ela diz
+Roque: Grizz, você é médico o único médico que eu conheço você estudou do outro lado do mundo conhece muito mais do que eu jamais tive a chance de conhecer me diz por favor existe uma explicação me diz que isso é algum tipo de experimento da Biotechnica alguma substância que eles jogaram na água, um surto coletivo sei lá, me diz qualquer coisa lógica mas não me deixa acreditar que o padre está certo sobre demônios aí ela diz
 Caio: Ele dá uma risada assim, seco, olhando pra baixo. e ele vai subindo o olho na direção dela e ele tira o óculos e fica ali sem óculos, olhando pra ela aí ele fala assim, antes de mais nada os olhos assim você acha que dá pra se acostumar mas
 Roque: eu ainda me lembro dos seus olhos como eram antes ela diz
 Caio: aí ele olha pra baixo
@@ -429,7 +429,7 @@ Caio: e ele olha com o contorno meio como se ele estivesse gerindo alguma coisa
 Roque: ele é, eu sou uma noviça
 Caio: aí ele fala, eu atravessei
 Roque: é, Grise pra ele nós não podemos andar sozinhas é que eu fiz amizades lá dentro bem, eu tenho que voltar com uma outra noviça que veio comigo, pra eles eu tô distribuindo panfletos e evangelizando aqui, mas a gente precisa andar sempre em duplas, sabe o que que houve
-Caio: meio mundo pra encontrar você e Mariane e e ambas estão verdadeiramente soterradas de complicações É uma sensação É uma sensação interessante estar de volta em casa Ela, não, na verdade ela tá ótima
+Caio: meio mundo pra encontrar você e Marianne e e ambas estão verdadeiramente soterradas de complicações É uma sensação É uma sensação interessante estar de volta em casa Ela, não, na verdade ela tá ótima
 Roque: com a Marianne? não tá bem? o que que houve? aí ela diz
 Caio: Assim como você parece estar ótima também Mas Ambas com complicações Bem, e pouco tempo Aí ele olha
 Roque: aí ela diz
@@ -687,7 +687,7 @@ Diogo: Sim
 Roque: lá para o estômago da baleia e lá os peticionários começaram a falar deles e um peticionário chamado César falou lá do Vale do Arrependimento, essa mesma história
 Diogo: Estava assim
 Roque: que a Joane contou aí não sei se você estava ouvindo o jogo do Caio mas aí percebeu
-Diogo: E aí O Viktor falou que ele se importava Muito porque Dentre muitos o que aconteceu ele se importava muito Pelo fato de ser um humano Ele não estava lá para proteger o Mami Estava lá para proteger os mutantes E o Mael ficou revoltado com aquilo Por causa do que ele já tinha passado Lá em Pacifica De também ser Deixado para lá Por ser pobre Por ser de uma região mais afastada E ele questiona o Victor Sobre isso O Victor pouco dá Interesse ao que o Mael fala O Mael volta para o prédio Aí ele começa a investigar onde é que fica esse lugar Por causa que ele ia fugir de madrugada Pra poder ir lá Que era um lugar difícil de ir e tal
+Diogo: E aí O Viktor falou que ele se importava Muito porque Dentre muitos o que aconteceu ele se importava muito Pelo fato de ser um humano Ele não estava lá para proteger o Mami Estava lá para proteger os mutantes E o Mael ficou revoltado com aquilo Por causa do que ele já tinha passado Lá em Pacífica De também ser Deixado para lá Por ser pobre Por ser de uma região mais afastada E ele questiona o Viktor Sobre isso O Viktor pouco dá Interesse ao que o Mael fala O Mael volta para o prédio Aí ele começa a investigar onde é que fica esse lugar Por causa que ele ia fugir de madrugada Pra poder ir lá Que era um lugar difícil de ir e tal
 Roque: que é o maior rolê e teria problema para chegar lá mas ele esmurra a tua porta
 Diogo: Ele meio que desiste No meio da madrugada o Viktor acorda ele Dizendo que eles vão pra algum lugar E aí é isso
 Roque: lá pra te acordar e fala que vocês vão pra lá sim e aparentemente ele descobriu que tem um mutante na parada ele já conheceu ela adiante
@@ -771,7 +771,7 @@ Roque: é, uma só, mas ela é bem grande mesmo, daria pra levar uma galera ali 
 Diogo: Não, não. Só pra CCT.
 Roque: o, mas é uma
 Diogo: Aham.
-Roque: caminhonete só e cara, como eu falei, né, do alto daquele paredão ali, né, você tá vendo as terras baldias aquele calor de rachar a oeste ali, quando você olha para a sua esquerda, você vê lá, depois do deserto e das planícies empoeiradas ali das terras do Baldi, você vê as fazendas industriais da biotécnica, você vê o Vale do Arrependimento e aí virando um pouco
+Roque: caminhonete só e cara, como eu falei, né, do alto daquele paredão ali, né, você tá vendo as terras baldias aquele calor de rachar a oeste ali, quando você olha para a sua esquerda, você vê lá, depois do deserto e das planícies empoeiradas ali das terras do Baldi, você vê as fazendas industriais da Biotechnica, você vê o Vale do Arrependimento e aí virando um pouco
 Diogo: Aham.
 Roque: mais a noroeste agora você vê ali na linha do horizonte a silhueta da cidade ali de Coronado aqueles grandes prédios e tudo o céu está claro o céu azul então você está vendo ali até o horizonte e você vê aquela cidade, só que tem esse deserto estão no meio do deserto mesmo que a bala vá comer pode ter tiro à vontade e ninguém vai ouvir vocês estão no meio do nada embora seja visível a cidade quando você olha para as outras direções
 Diogo: Aham.
@@ -896,13 +896,13 @@ Diogo: hum, né, acendido
 Roque: Porque o tritão apontou onde eles estão. Mas logo depois ele levanta a mão dele assim, né? Ele faz como se estivesse segurando um objeto e levantando um objeto invisível. E levanta ele assim da altura da cintura até a altura da cabeça, a mão. E quando ele faz isso, você começa a ouvir gritos ali dentro. Não um grito de dor, grito de que merda é essa, caralho, olha isso, porra. Meu Deus, ele está possuindo. Gritos de pessoas ali gritando o que está acontecendo.
 Diogo: hum, tá, peraí que eu vou botar meu tema aqui
 Roque: Até que você começa a ouvir um grito mesmo. E aí ele faz um sinal para você, cara.
-Diogo: porque eu preciso dele pra me inspirar Rock, não há necessidade de fazer da forma como eu vou fazer, mas o Mael, ele gosta, ele gostou de como ele se sentiu quando isso aconteceu, então ele vai continuar usando vontade com coragem,
+Diogo: porque eu preciso dele pra me inspirar Roque, não há necessidade de fazer da forma como eu vou fazer, mas o Mael, ele gosta, ele gostou de como ele se sentiu quando isso aconteceu, então ele vai continuar usando vontade com coragem,
 Roque: Aí eu te pergunto o que você vai fazer, com qual poder, com que forma.
 Diogo: Mas apenas por questão estética
 Roque: ele fazer a poesia
 Diogo: Ele resolve continuar usando as frases Porque de alguma forma isso parece aproximá-lo Da loa da família dele Ele se sentiu bem fazendo isso Então não é por uma questão de necessidade Mas porque esteticamente ele acha Que é mais bacana de ver Mael está ali flutuando
 Roque: a invocação o chamado poderia ter rolado
-Diogo: Ele ergue as mãos para o céu E à medida que vai erguendo Os olhos dele vão esbranquiçando Ó ventos indomáveis Filhos da tormenta Erguei as areias dessa terra esquecida Rodopiai em fúria Obscurecei os céus E fazei tremer aqueles que ousam desafiar A tempestade Que o deserto conheça As forças dos meus ventos E aí, peraí, deixa eu abaixar aqui Porque eu vou botar alto demais E aí, Rock, eu poderia ter rolado o quê?
+Diogo: Ele ergue as mãos para o céu E à medida que vai erguendo Os olhos dele vão esbranquiçando Ó ventos indomáveis Filhos da tormenta Erguei as areias dessa terra esquecida Rodopiai em fúria Obscurecei os céus E fazei tremer aqueles que ousam desafiar A tempestade Que o deserto conheça As forças dos meus ventos E aí, peraí, deixa eu abaixar aqui Porque eu vou botar alto demais E aí, Roque, eu poderia ter rolado o quê?
 Roque: mas não vai poderia ter rolado com incitar como está fazendo pode
 Diogo: Não, porque rolagem é menor
 Roque: mas tu quer fazer o que?
@@ -942,7 +942,7 @@ Diogo: Sim
 Roque: Você desce e fica do lado do Viktor. Só no tempo de você descer, você vê que ele fala assim, pronto, agora vai. E aí a mulher desce como um bicho, entra na fresta ali, rapidamente e pode ser o cara ou pode não ser eu vou jogar aqui um D10 só que pela lógica do Viktor e deixa eu fazer uma coisa aqui repara como é que eu estou tratando normalmente seria um D10, o cara poderia estar em qualquer lugar só que o Viktor fez um plano ele fez uma estratégia eu vou fazer um teste de astúcia
 Diogo: Pelo menos tá vivo
 Roque: com estratégia é um teste cruzado aqui vou botar aqui astúcia com memória mas eu vou mudar aqui pro modificador de estratégia dele, hum, grau teve azar com grau, cara, eu vou jogar um D10 né e aí com 9 ou 10 é o cara não é e o que acontece o primeiro ali, ela desce e tu e ah, deixa eu ver se ela vai se conter o teste dela, se ela não vai matar esse cara também, né vontade com dedicação dela pra seguir o plano falha ela não vai matar o cara porque não foi uma falha crítica mas tu vê que ela agarra o cara quer dizer, tu não vê, né ela começa a fazer uma coisa com o cara e aí tu vê que o Viktor vai até a borda e fala já chega, Jade vai pro próximo aí ela olha assim quer dizer, ela responde alguma coisa lá de baixo assim, do tipo não deixa esse babaca fugir é Viktor. E ele diz, vai pro próximo, porra. Aí ela deve ter ido, porque ele para de olhar pra fresta, vira pra você, aí ele fala, não deixa esse cara fugir, esse cara nunca mais vai andar.
-Diogo: Enfim O Rock, o que eu começo a fazer agora?
+Diogo: Enfim O Roque, o que eu começo a fazer agora?
 Roque: Aí ele... Aí... Ah, pode falar.
 Diogo: Agora que a lufada de vento já veio Sabe, eu vou fazendo tipo o efeito vassoura Com vento Empurrando pra lá e pra cá pra sempre manter a poeira Se levantando Deu pra entender?
 Roque: Tu quer fazer outra soprada pra lá?
@@ -1112,9 +1112,9 @@ Diogo: vou lá, boa noite
 Kojiro: né, Roque eu juro
 Roque: Valeu
 Kojiro: tu foi salvo pela terceira senão eu ia ir te matar o moleque levantou na hora que você falou eu vou passar, quero passar pro moleque, só que a terceira falou vou cobrir, tá tudo bem, você ainda não jogou Deu sorte A flecha chega a distância
-Roque: E o Ed tá aí também? Pode jogar também?
-Kojiro: Você nem vai ver eu chegando Ah, eu falei com o Ed
-Roque: Ed? Tá, vamos lá
+Roque: E o Edilson tá aí também? Pode jogar também?
+Kojiro: Você nem vai ver eu chegando Ah, eu falei com o Edilson
+Roque: Edilson? Tá, vamos lá
 Kojiro: Isso, aí no máximo
 Edilson: Eu estou aqui.
 Roque: O que você lembra da última sessão? Que vocês...
@@ -1147,7 +1147,7 @@ Roque: e aí cara, ela vai levar vocês ali
 Kojiro: descansava e se recuperava na máquina do Dragon Ball, TV tá muito alta
 Roque: pelos corredores inicialmente ela vai até um pouco quieta não vai falando na verdade vocês perceberam que diferente do Elias ela não é muito de falar mas ela está conduzindo
 Edilson: Deixa eu montar aqui, que meu pai está assistindo sério.
-Roque: vocês ali para os corredores por um caminho meio labiríntico, escuro mas que está iluminado ali somente naquela parte do... porque o Ed tinha providenciado, mas em outros locais não estão necessariamente, só que vocês não vão parar por ali e por isso Ed, o Dante nem vê ali porque fica iluminando cada lugar que vocês passam porque claramente ele é só uma série de caminhos que vocês vão passar, e ela diz ali, que em algum momento depois que vocês fazem algumas curvas que tipo que tipo assim ao contrário do que vocês possam ter ouvido, eu não sou a senhora dos esgotos há caminhos lugares aqui que eu não considero que eu não sou considerado território dos Morlocks mas quando vocês estão nele vocês, porra, está muito barulho, não consigo TV está alta aí
+Roque: vocês ali para os corredores por um caminho meio labiríntico, escuro mas que está iluminado ali somente naquela parte do... porque o Edilson tinha providenciado, mas em outros locais não estão necessariamente, só que vocês não vão parar por ali e por isso Edilson, o Dante nem vê ali porque fica iluminando cada lugar que vocês passam porque claramente ele é só uma série de caminhos que vocês vão passar, e ela diz ali, que em algum momento depois que vocês fazem algumas curvas que tipo que tipo assim ao contrário do que vocês possam ter ouvido, eu não sou a senhora dos esgotos há caminhos lugares aqui que eu não considero que eu não sou considerado território dos Morlocks mas quando vocês estão nele vocês, porra, está muito barulho, não consigo TV está alta aí
 Kojiro: eu só pergunto
 Roque: tranquilo
 Edilson: Eu pergunto para ele.
@@ -1185,7 +1185,7 @@ Roque: assente e ela vai seguir vai perguntar mais uma coisa tu fica quieto ali 
 Edilson: Eu faço uma pergunta também. Você também conheceu
 Roque: pode não, tá?
 Edilson: Phoenix?
-Roque: a ela, não você não, mas o Ed sabe
+Roque: a ela, não você não, mas o Edilson sabe
 Kojiro: não sabia?
 Edilson: Eu sei
 Roque: eu ia fazer o teste de memória
@@ -1250,7 +1250,7 @@ Roque: eu também já era invisível muito antes dos meus poderes eu não existo
 Kojiro: Essa invisibilidade não precisa ser pra sempre. Você não pode viver invisível pra sempre. E eu penso nos meus 15 anos de vida.
 Roque: não somos nós
 Kojiro: Em algum momento você tem que aparecer. Se sentir livre e bem com o que você é. Eu conheço bem isso
-Roque: que não nos sentimos bem com o que nós somos a verdade Mariane, que lá fora aparecer não é só não é só existência aparecer é confrontar e os
+Roque: que não nos sentimos bem com o que nós somos a verdade Marianne, que lá fora aparecer não é só não é só existência aparecer é confrontar e os
 Kojiro: Eu conheço bem isso
 Roque: morloques evitam o confronto que bom que ela estava com você
 Kojiro: Eu posso não ter chifres ou esporos no rosto Mas por 15 anos Eu vivi sem ser eu mesmo E uma pessoa somente Me abraçou E eu consegui viver como eu quero agora Mesmo que a sociedade Diga o contrário Com lógica
@@ -1359,7 +1359,7 @@ Kojiro: Mas você falou que não
 Roque: tira a riqueza não, e aí você entendeu que o cara, até então chamava ela de ninguém, aí você chegou de braço dado com ela e chamava ela de senhora é isso que ela tá explicando pra vocês, sabe aí ele fala aí tu vê que ela pede ali pra mostrar ela fala assim Aí ela vira ele para vocês e diz assim, bem, o Chalice, ele é um dos poucos de nós que tem um negócio aqui fora, sabe? Ele recebe boa parte dos equipamentos. Nem tudo que os Morlocks têm é roubado. Tudo que nós temos de dinheiro, nós deixamos com ele. porque ele adquire muita coisa boa para a gente lá embaixo então esse lugar aqui também é onde cultivamos alguns alimentos é também nossos depósitos de materiais e também é o nosso banco aí tu vê que aí tu vê que ele ele fala assim quer que eu mostre o cofre para ele, senhora? aí ele diz, ah não eles não precisam de dinheiro conosco, aí tu vê que ele vai e se senta de novo ali e volta a talhar na madeira dele, não, os moloques
 Kojiro: não usavam dinheiro, mas ele
 Roque: não usam entre nós, por isso que todo dinheiro que nós reunimos nós deixamos com o Charles ele, todos nós confiamos no Charles ele guarda todos os recursos que nós temos quando alguém encontra algum e quando ele precisa comprar alguma coisa do pessoal lá fora aqui no Ferro Velho ele compra pra gente aí ele diz assim
-Kojiro: é um... pode falar, Ed, pode falar, você está quieto no tempo, pode falar.
+Kojiro: é um... pode falar, Edilson, pode falar, você está quieto no tempo, pode falar.
 Roque: aí ela vai como é que tá aqui? Charles aí ela não, mas pra gente ela prefere falar ela não é de espetáculo aí ele diz assim aí ele diz aí ele fala assim ah, é rádio aí ela só fala assim como se fosse óbvio a rádio aí quando você fala assim aí tu vê que ele dá dois toques na orelha aí ele bota assim pega a MFM e ele fala
 Edilson: Interessante Eu achava que
 Roque: pega a MFM
@@ -1410,7 +1410,7 @@ Roque: eu não entendo
 Edilson: Não. Você deve ficar ouvindo tudo agora ao mesmo tempo. Certo?
 Roque: os filmes é longo e aí quando tu começa a explicar
 Edilson: Isso. Aí, eu tava pensando que talvez se você tivesse um investimento que pudesse separar as ondas em instâncias, e você pudesse ouvir uma de cada vez, do jeito que desejasse. Entendeu? Tipo um filtro. E o que faz pensar que seria do Sr. X?
-Roque: como é que vai ser um vestido e tudo mais aí tu vê que a Nobore fala a gente não quer nada do Senhor X arcano ele diz assim
+Roque: como é que vai ser um vestido e tudo mais aí tu vê que a Nobody fala a gente não quer nada do Senhor X arcano ele diz assim
 Edilson: Não, acho que você ainda não entendeu.
 Roque: porque ele já ofereceu muito tipo de coisas pra muito tipo de mutante eu sei como é que é mas nada que vem dele é de graça isso vale pra vocês também fica o aviso nada que vem do senhor X é de graça aí ele diz
 Edilson: Eu posso fazer o que eu quiser agora.
