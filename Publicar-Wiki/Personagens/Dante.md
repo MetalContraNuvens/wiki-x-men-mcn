@@ -9,6 +9,10 @@ aliases:
 
 ## O Homem do Outdoor
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### A história de Dante
 
 ---
@@ -155,7 +159,14 @@ Ao redor dele.
 
 E nesse momento, num apartamento de Heywood ou num corredor da Arasaka ou numa esquina qualquer da cidade que consumiu seus pais, Dante vai descobrir que carregava desde sempre algo que Coronado City não tem contrato para conter.
 
+
+</details>
+
 ## Sessões em que aparece
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 - [[S02E18 - Onde os Sonhos Escapam]]
 - [[S02E19 - Salto de Fé]]
@@ -163,3 +174,6 @@ E nesse momento, num apartamento de Heywood ou num corredor da Arasaka ou numa e
 - [[S02E22 - Cacos de Realidade]]
 - [[S02E25 - Tempos Diferentes]]
 - [[S02E26 - Prisioneiras de mundos distintos]]
+
+
+</details>
