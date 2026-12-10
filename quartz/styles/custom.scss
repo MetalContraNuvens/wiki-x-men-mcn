@@ -136,3 +136,23 @@ body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
 .callout[data-callout="note"] > .callout-title > .callout-icon {
   display: none;
 }
+
+/* Degradê GS (issue #157): cores por nível de resultado — Falha Crítica, Falha,
+   1 GS a 5 GS. Conceito do sistema, não da página: vale para Intriga, Testes e
+   Combate. Base = tema escuro (padrão); variantes claras sob [saved-theme="light"]. */
+.gs-fc { color: #D92D20; font-weight: 700; }
+.gs-f { color: #EC6E2B; font-weight: 700; }
+.gs-1 { color: #BBF7D0; font-weight: 700; }
+.gs-2 { color: #84CC16; font-weight: 700; }
+.gs-3 { color: #22C55E; font-weight: 700; }
+.gs-4 { color: #16A34A; font-weight: 700; }
+.gs-5 { color: #EAB308; font-weight: 700; }
+
+[saved-theme="light"] {
+  .gs-f { color: #C2410C; }
+  .gs-1 { color: #15803D; }
+  .gs-2 { color: #4D7C0F; }
+  .gs-3 { color: #166534; }
+  .gs-4 { color: #14532D; }
+  .gs-5 { color: #A16207; }
+}
