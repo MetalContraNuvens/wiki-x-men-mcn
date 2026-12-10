@@ -1,5 +1,5 @@
 ---
-title: "Qualidades Habilidade (Adaptação 1997)"
+title: "Qualidades Habilidade"
 description: "Lista pública de qualidades de Habilidade disponíveis para compra (sem poderes mutantes)."
 aliases: []
 ---
