@@ -48,7 +48,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 >
 
-
 > [!note]- 😎 Aparência & Presença
 >
 > ### ATRAENTE
@@ -81,7 +80,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > _Perda:_ Ao ficar incapacitado permanentemente.
 >
 >
-
 
 > [!note]- 🤝 Vínculos & Rede
 >
@@ -148,7 +146,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 >
 
-
 > [!note]- 💎 Meios de Vida & Renda
 >
 > ### OFÍCIO
@@ -170,7 +167,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > _Perda:_ Se perder sua oficina ou ferramentas.
 >
 >
-
 > ### ARTISTA
 >
 > _Exige_ **OFÍCIO** _artístico e Reputação 2B_
@@ -314,7 +310,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > _Perda_: Você perde esta qualidade quando sua reputação reduz a estima do seu grupo.
 >
 >
-
 > ### DIVA
 >
 > _Exige_ **ATRAENTE** e **INFLUENCIADOR**
@@ -360,7 +355,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 >
 
-
 > [!note]- 👑 Facções & Corporações (Casas)
 >
 > ### SEGURANÇA PESSOAL
@@ -402,3 +396,4 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > _Sistema:_ Influência global. Seus desejos viram leis. Receba **+1 Nível de Padrão de Vida** (Máximo PV 15 - Imperador). Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Criação**.
 >
 > _Perda:_ Se submeter a uma entidade superior.
+
