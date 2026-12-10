@@ -16,16 +16,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Qualidades de fortuna que representam a imersão total em um estrato social de **Coronado City**. Estas qualidades são orgânicas: caso o personagem mude seu estilo de vida ou passe anos(tempo de jogo) afastado da rotina do seu meio, a qualidade é perdida, representando o distanciamento dos códigos e contatos daquela realidade.
 >
-> ### MARGINAL
->
-> _Exige Intimidar 2B_
->
-> Você conhece o idioma do asfalto sujo e as regras invisíveis de quem a cidade decidiu esquecer, onde o respeito é conquistado pela postura e não pelo título.
->
-> _Sistema:_ Pode realizar a iniciativa de [[Sistemas/Sistema de Intriga#53-etiqueta|Etiqueta]] utilizando um teste de **Persuasão com Intimidar** ao lidar com outros marginais ou gangues. Você substitui a polidez social pela "moral" e imposição de rua para ser aceito ou ouvido no ambiente. Pode se comunicar como se tivesse o idioma **Gírias de Rua** já com 1 graduação para cada duas graduações em **Ladinagem**.
->
-> _Perda:_ Ficar muito tempo longe das ruas.
->
 > ### CORP
 >
 > _Exige Criação 2B_
@@ -35,6 +25,16 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > _Sistema:_ Você faz parte de uma das grandes corporações. Pode somar sua graduação em **Criação** em todas as suas rolagens de **Manha** sobre as grandes corporações. Pode fazer um teste de **Status com Criação** em vez de Atletismo com Força quando fizer uma [[Sistemas/Sistema de Intriga#52-coação|Coação]] em alguém com **PV** menor que o seu. Considerando o **PV** como Dano da Arma. Recebe +1 **PV** para cada duas graduações em **Criação** (Máximo PV 9 - Novo Rico).
 >
 > _Perda:_ Ficar muito tempo longe do ambiente corporativo.
+>
+> ### MARGINAL
+>
+> _Exige Intimidar 2B_
+>
+> Você conhece o idioma do asfalto sujo e as regras invisíveis de quem a cidade decidiu esquecer, onde o respeito é conquistado pela postura e não pelo título.
+>
+> _Sistema:_ Pode realizar a iniciativa de [[Sistemas/Sistema de Intriga#53-etiqueta|Etiqueta]] utilizando um teste de **Persuasão com Intimidar** ao lidar com outros marginais ou gangues. Você substitui a polidez social pela "moral" e imposição de rua para ser aceito ou ouvido no ambiente. Pode se comunicar como se tivesse o idioma **Gírias de Rua** já com 1 graduação para cada duas graduações em **Ladinagem**.
+>
+> _Perda:_ Ficar muito tempo longe das ruas.
 >
 > ### NÔMADE
 >
@@ -47,6 +47,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > _Perda_: Ficar muito tempo longe das estradas e dos comboios
 >
 >
+
 
 > [!note]- 😎 Aparência & Presença
 >
@@ -81,6 +82,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 >
 
+
 > [!note]- 🤝 Vínculos & Rede
 >
 > ### CONTATOS
@@ -114,16 +116,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Perda:_ Morte ou rompimento da relação.
 >
-> ### AMIGO FIEL
->
-> _Exige_ **PARCEIRO PET** _e Encantar 2B_
->
-> Sua ligação com seu animal é quase telepática (ou fruto de mutação).
->
-> _Sistema:_ Teste entrópico de **Lidar c/ Animais com Encantar** para o animal encontrar você.
->
-> _Perda:_ Morte do animal.
->
 > ### PATRONO
 >
 > _Exige_ **PV** menor que o do **Patrono**
@@ -133,6 +125,16 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > _Sistema:_ Pode queimar 1 PD para usar o Status do seu Patrono em uma intriga onde invoca o nome dele. Receba **+1 Nível de PV** (menor que o PV do Patrono, Máximo PV 9).
 >
 > _Perda:_ Se o Patrono morrer ou te demitir/renegar.
+>
+> ### AMIGO FIEL
+>
+> _Exige_ **PARCEIRO PET** _e Encantar 2B_
+>
+> Sua ligação com seu animal é quase telepática (ou fruto de mutação).
+>
+> _Sistema:_ Teste entrópico de **Lidar c/ Animais com Encantar** para o animal encontrar você.
+>
+> _Perda:_ Morte do animal.
 >
 > ### SEGURANÇAS
 >
@@ -146,6 +148,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 >
 
+
 > [!note]- 💎 Meios de Vida & Renda
 >
 > ### OFÍCIO
@@ -156,6 +159,18 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Sistema:_ Você possui um empreendimento e alguns clientes que lhe garantem renda para sustentar seu padrão de vida. Receba **+1 Nível de PV para cada duas graduações na especialidade do Ofício** (Máximo PV 6 - Classe Média Alta).
 >
+> ### TÉCNICO
+>
+> _Exige Ofício com Conduzir e Sobrevivência 5_
+>
+> Você cria, conserta e modifica. De carros a bombas, armas e todo tipo de equipamento mecatrônico.
+>
+> _Sistema:_ Com acesso a uma oficina, produz itens de qualidade Superior pelo custo Comum. Receba **+1 Nível de PV** para cada duas graduações em Arrombar (Máximo PV 7 - Elite Local).
+>
+> _Perda:_ Se perder sua oficina ou ferramentas.
+>
+>
+
 > ### ARTISTA
 >
 > _Exige_ **OFÍCIO** _artístico e Reputação 2B_
@@ -196,16 +211,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Perda:_ Se a sua rede de informantes for desmantelada ou se a sua reputação for arruinada.
 >
-> ### JURISTA
->
-> _Exige_ **OFÍCIO** _em [[Sistemas/Sistema de Intriga#63-convencer|Convencer]] e Astúcia 5_
->
-> Você é um mestre dos labirintos burocráticos e contratos predatórios de Coronado City.
->
-> _Sistema_: Pode utilizar **Astúcia com Lógica** no lugar de **Status com Criação** ao lidar com agentes da Lei. Além disso, ao realizar as manobras [[Sistemas/Sistema de Intriga#63-convencer|**Convencer**]] ou [[Sistemas/Sistema de Intriga#61-barganha|**Barganha**]] fundamentadas em documentos físicos com assinatura, transforme todos os seus **B**s em **D**s. Receba +1 Nível de PV para cada duas graduações em especializações de **Astúcia** (Máximo PV 7 - Elite Local)
->
-> _Perda_: Se tiver sua licença profissional cassada.
->
 > ### INVESTIDOR
 >
 > _Exige_ **CORP**, _Administração 2B_
@@ -215,6 +220,16 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > _Sistema:_ Receba **+1 Nível de PV** (Máximo PV 10 - Magnata).
 >
 > _Perda:_ Crash da bolsa ou confisco de bens.
+>
+> ### JURISTA
+>
+> _Exige_ **OFÍCIO** _em [[Sistemas/Sistema de Intriga#63-convencer|Convencer]] e Astúcia 5_
+>
+> Você é um mestre dos labirintos burocráticos e contratos predatórios de Coronado City.
+>
+> _Sistema_: Pode utilizar **Astúcia com Lógica** no lugar de **Status com Criação** ao lidar com agentes da Lei. Além disso, ao realizar as manobras [[Sistemas/Sistema de Intriga#63-convencer|**Convencer**]] ou [[Sistemas/Sistema de Intriga#61-barganha|**Barganha**]] fundamentadas em documentos físicos com assinatura, transforme todos os seus **B**s em **D**s. Receba +1 Nível de PV para cada duas graduações em especializações de **Astúcia** (Máximo PV 7 - Elite Local)
+>
+> _Perda_: Se tiver sua licença profissional cassada.
 >
 > ### MÉDICO
 >
@@ -235,17 +250,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > _Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em especializações de Criação, Charme ou Seduzir (Máximo PV 7 - Elite Local).
 >
 > _Perda:_ Se for desacreditado como modelo ou perder seu contrato com a agência.
->
-> ### TÉCNICO
->
-> _Exige Ofício com Conduzir e Sobrevivência 5_
->
-> Você cria, conserta e modifica. De carros a bombas, armas e todo tipo de equipamento mecatrônico.
->
-> _Sistema:_ Com acesso a uma oficina, produz itens de qualidade Superior pelo custo Comum. Receba **+1 Nível de PV** para cada duas graduações em Arrombar (Máximo PV 7 - Elite Local).
->
-> _Perda:_ Se perder sua oficina ou ferramentas.
->
 >
 
 > [!note]- 🏅 Famoso
@@ -279,26 +283,6 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Perda:_ Ser cancelado.
 >
-> ### DIVA
->
-> _Exige_ **ATRAENTE** e **INFLUENCIADOR**
->
-> Você não é apenas bonito; você acumulou admiradores que se inspiram em você. As pessoas não apenas gostam de você; elas ficam obcecadas.
->
-> _Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO**. Você recebe uma nova iniciativa de intriga "**Divar**". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] e [[Sistemas/Sistema de Intriga#56-imposição|**Imposição**]]. Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|Escudo de Reputação]] e [[Sistemas/Sistema de Intriga#57-teimar|Teimar]]. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo)
->
-> _Perda:_ Ser cancelado.
->
-> ### ÍDOLO POP
->
-> _Exige_ **DIVA** e **ARTISTA**
->
-> Você é uma estrela do show business.
->
-> _Sistema:_ Esta qualidade conta como uma compra extra de **FAMOSO**. Além disso, reduz para 2 a diferença entre seu **Status** e o de um interlocutor para uma [[Sistemas/Sistema de Intriga#511-mecânica-de-intriga-rápida|**Intriga Rápida**]] com um interlocutor que conhece a sua fama. Receba +1 PV para cada duas graduações em **Reputação** (Máximo PV 10 - Novo Rico).
->
-> _Perda:_ Ter menos de três nichos de fama.
->
 > ### PRODÍGIO
 >
 > _Exige_ **FAMOSO** _e Reputação 2B_
@@ -331,6 +315,27 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 >
 
+> ### DIVA
+>
+> _Exige_ **ATRAENTE** e **INFLUENCIADOR**
+>
+> Você não é apenas bonito; você acumulou admiradores que se inspiram em você. As pessoas não apenas gostam de você; elas ficam obcecadas.
+>
+> _Sistema:_ Esta qualidade conta como uma nova compra de **FAMOSO**. Você recebe uma nova iniciativa de intriga "**Divar**". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|**Escudo de Reputação**]] e [[Sistemas/Sistema de Intriga#56-imposição|**Imposição**]]. Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de [[Sistemas/Sistema de Intriga#54-escudo-de-reputação|Escudo de Reputação]] e [[Sistemas/Sistema de Intriga#57-teimar|Teimar]]. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo)
+>
+> _Perda:_ Ser cancelado.
+>
+> ### ÍDOLO POP
+>
+> _Exige_ **DIVA** e **ARTISTA**
+>
+> Você é uma estrela do show business.
+>
+> _Sistema:_ Esta qualidade conta como uma compra extra de **FAMOSO**. Além disso, reduz para 2 a diferença entre seu **Status** e o de um interlocutor para uma [[Sistemas/Sistema de Intriga#511-mecânica-de-intriga-rápida|**Intriga Rápida**]] com um interlocutor que conhece a sua fama. Receba +1 PV para cada duas graduações em **Reputação** (Máximo PV 10 - Novo Rico).
+>
+> _Perda:_ Ter menos de três nichos de fama.
+>
+
 > [!note]- ⛪ Ideologia (Fé/Causa)
 >
 > ### DEVOTO
@@ -354,6 +359,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 > Perda: Falhar em seu Juramento.
 >
 >
+
 
 > [!note]- 👑 Facções & Corporações (Casas)
 >
