@@ -120,7 +120,7 @@ Renzen: Que eu que vou entrar em pânico daqui a pouco. Alexa, para.
 Roque: Normalmente eu cobraria rotineiro pra esse tipo de coisa, só que, né, foda-se, tá muito fora da caixa pra conseguir assinar, foi tudo muito tranquilo.
 Renzen: Não, eu passo.
 Roque: Muito no improviso, então faz um teste difícil de lógica, cara.
-Renzen: Eu tô com menos dois, Rocky.
+Renzen: Eu tô com menos dois, Roque.
 Roque: É, realmente, tu não consegue fazer isso. Quer dizer, consegue, com muita sorte.
 Renzen: E eu tenho só três dados. Eu tenho que tirar três seis ali.
 Roque: Tu não tem ficha pra eu te ajudar, então, cara, se ajuda sozinho aí.
@@ -164,17 +164,17 @@ Renzen: Meu Deus do céu.
 Roque: É divino esse teste que você quer fazer.
 Renzen: A parte boa é que eu vou criar um poder... A parte boa é que eu vou criar um poder de purificação.
 Roque: Henze, eu vou deixar essa fantasia de memória. Tu rolou mesmo. Tu é maluco, Henze. Agora tu vai ter que aceitar isso, cara. Eu ainda tentei te salvar com outras memórias, mas tu falhou e foi o crítico, tá?
-Renzen: Espera aí. Eu não falho, não, Rocky. Eu não falho.
+Renzen: Espera aí. Eu não falho, não, Roque. Eu não falho.
 Roque: Diz... cara, ou queima destino. E lembrando que a queima destino é só pra tu passar com grau, tá?
 Renzen: Sim.
 Roque: Ou tu queima esse destino ou esse cara no mínimo vai perder as pernas. Assim... eu acho que eu vou... assim, perder as pernas vai ser o pior... vai ser o menos pior que vai acontecer.
-Renzen: Eu queimo o destino, Rocky. Eu tenho destino pra isso, Rocky. Pra quando eu fizer essas merdas. Espera.
+Renzen: Eu queimo o destino, Roque. Eu tenho destino pra isso, Roque. Pra quando eu fizer essas merdas. Espera.
 Roque: Tu não tem sorte, só se tiver sortudo.
 Renzen: Deixa eu ver aqui como foi a minha rolagem. Se a minha rolagem foi muito merda, eu posso tentar rerolar. Não, eu não posso tentar rerolar, porque eu não tenho sorte. Eu não tenho sorte.
 Roque: Cara, queimar pra... um grau e ainda vai... ó, a queima é pra passar com... um grau. Todo o resto vai acontecer normalmente como se você tivesse tirado exatamente 45 aí. Ou seja, vai tomar quatro desgastes. Tu tem o quê? Uma fadiga pra tomar? O que tu vai fazer com o ferimento? Vai tomar três ferimentos? Uma fadiga e três ferimentos?
 Renzen: Uma ferida.
 Roque: Tá, pode tomar uma fadiga e três ferimentos.
-Renzen: Rocky, posso rolar uma memória?
+Renzen: Roque, posso rolar uma memória?
 Roque: Uma opção, só pra deixar claro, né, porque você não tá acostumado com esse sistema, só por isso que eu tô te contando, é que existe uma opção de desgaste que eu não tô conselhando, só tô dizendo que ela existe, que é você zerar a tua saúde. Que é quando você dá aquela desmaiada, tá ligado? Mas eu acho que você não é bom desmaiar sozinho aí nessa situação, né? Eu ia pedir isso, mas tu saiu rolando?
 Renzen: Ah, mas normalmente você deixa rolar memória depois que faz a rolagem.
 Roque: Rola mesmo... cara, mas a memória não vai deixar você passar mesmo que você tire isso aí, não importa. Mas se quiser fazer a memória, cara, a memória... não adianta, cara, é 45 a dificuldade, é divino, cara.
@@ -184,7 +184,7 @@ Renzen: E consegui. Consegui.
 Roque: Vai queimar pra ter um grau?
 Renzen: Eu consegui. Eu consegui fazer. Eu vou queimar pra tão grau.
 Roque: Tá, então deixa... não, essa queima é pra salvar as pernas do pau garoto, tá?
-Renzen: É que meus dados foi muito merda, Rocky. Se meus dados fossem um pouquinho, o melhor eu tinha conseguido. Eu sei, eu sei, eu sei.
+Renzen: É que meus dados foi muito merda, Roque. Se meus dados fossem um pouquinho, o melhor eu tinha conseguido. Eu sei, eu sei, eu sei.
 Roque: Mas deixando claro, você tem um legado que é da abertura desse portal que tem a ver com essa queima, tá? Só pra deixar claro. Então você já tem um menos PD aí, tu não vai conseguir comprar um portal com isso aí. Pera aí, caralho, o maluco quer fazer triagem de almas no portal.
 Renzen: Mas eu sei que é possível com uma queima de destino sempre.
 Roque: Deixa eu anotar isso aqui e pensar o que é que eu vou dar pra tu, cara. Pera aí, cara, você não tem ideia que é...
@@ -193,9 +193,9 @@ Roque: Feito extraordinário, não tem outro nome pra dar pra isso. Filtro de ti
 Renzen: Eu vou criar um constructor de medo perto da Marianne. Não, não vai ser perto da Marianne porque foi um grau.
 Roque: O nome desse legado, pra deixar claro, é filtro de tinta preta.
 Renzen: Mas...
-Roque: Uma queima de PD de feito extraordinário de filtro de tinta preta. É o seguinte, cara, você conhece o poder da Mariane, você sabe o que ela faz e como ela faz. E você sabe que ela causou esse medo dele e esse medo dentro dele funciona como uma tinta preta. E você faz o portal com esse filtro, arrancando toda a tinta preta dele. E aí quando passa o portal, o portal voraz, acontece uma coisa de fato que você nunca viu. Que é passar o portal pra uma pessoa e a pessoa continuar. O portal passou e a pessoa não foi. Mas ela não foi totalmente, mas ela foi parcialmente. Começando pelo mais leve, ele foi sem botas.
+Roque: Uma queima de PD de feito extraordinário de filtro de tinta preta. É o seguinte, cara, você conhece o poder da Marianne, você sabe o que ela faz e como ela faz. E você sabe que ela causou esse medo dele e esse medo dentro dele funciona como uma tinta preta. E você faz o portal com esse filtro, arrancando toda a tinta preta dele. E aí quando passa o portal, o portal voraz, acontece uma coisa de fato que você nunca viu. Que é passar o portal pra uma pessoa e a pessoa continuar. O portal passou e a pessoa não foi. Mas ela não foi totalmente, mas ela foi parcialmente. Começando pelo mais leve, ele foi sem botas.
 Renzen: Sim. E eu tiro com dor agora.
-Roque: Esse casaco dele preto e vermelho também foi levado. E tudo que ele tem de preto, inclusive a tatuagem. E parte da pele dele é rasgada. Então, por mais que você talvez tenha tirado essa tinta preta que causa o pânico e o medo sobrenatural que a Mariane tenha causado, à medida que o teu portal vai passando, você ouve o som da pele dele rasgando e ele gritando. E Renza, ele não está mais com medo. Ele está apavorado, ele está gritando, ele tem muitas tatuagens no corpo.
+Roque: Esse casaco dele preto e vermelho também foi levado. E tudo que ele tem de preto, inclusive a tatuagem. E parte da pele dele é rasgada. Então, por mais que você talvez tenha tirado essa tinta preta que causa o pânico e o medo sobrenatural que a Marianne tenha causado, à medida que o teu portal vai passando, você ouve o som da pele dele rasgando e ele gritando. E Renza, ele não está mais com medo. Ele está apavorado, ele está gritando, ele tem muitas tatuagens no corpo.
 Renzen: O Lassi foi meu luar, eu estou levando a gente para X-Corp.
 Roque: E a pele dele foi esfolada e ele começa a gritar, gritar e sangrar. E você está com esse homem gritando e sangrando e voa sangue em você e ele começa a entrar em desespero. Parece que ele está queimando.
 Renzen: Eu tomei um ferimento, né? Isso, ó.
@@ -307,7 +307,7 @@ Roque: Como o Luís não joga esses dias... eu tinha falado no final que você i
 Caio: lembro disso que ele deveria literar ali sim sim sim sim sim sim não na verdade eu sei pouco eu
 Roque: Ele não tava ali fechado com elas. Na verdade, você sabe pelo teu vínculo empático, empático não, né? Lógico com ele, quando você viu... é que ele cagou pra tarefa de liderar, que ele sabia que tinha. Ele não quis assumir essa bem-aula. Ele viu que ele não ia ser professor delas porque ele estava sendo testado pra ser professor. Ele estava sendo testado não pra ser aluno da X-Corp, mas pra ser docente. E ele falou, não quero assumir essa aula, entendeu? Não sou de campo, eu sou de laboratório, eu não vou dar aula pra X-Force, entendeu? E aí ele... tipo, na tua cabeça, ele prefere ir lá atuar com o professor ali, por exemplo, do arcano lá no laboratório. E não no meio de um incêndio, por exemplo. E aí ele saiu, né? E você sabe que ele... e ele entendeu que elas também tinham desistido porque o cara já tinha metido o pé. Só que aí, quando você chega lá, cara, você vai descobrir o que tu já sabe em off sobre a missão deles lá no... o que aconteceu, porque eles abriram o portal pra onde eles foram. O que tu já sabe em off sobre isso, por não ter que me repetir por muito tempo aqui.
 Caio: não tenho estado muito enterado no morlock é o demolidor demolidor porra caralho se se meteram
-Roque: Tá, então é o seguinte, quando tu volta, quando o Gris volta, ele procura pela irmã dele. E aí eu falei, não, Mariane, tá lá ainda. Aí o próprio Elias, o seu X, te recebe e ele fala, não, ela está lá ainda na missão, mas está tudo bem. O Alec que estava aqui contigo antes de você sair, ele abriu um portal pra lá e ele levou o arcano. E eles estão com elas, os dois estão lá com elas, lá no território dos Murdoch. Dos Murdoch. Murdoch é do Morloc. Morloc, ele está lá no... está lá no território de vocacia nele. Não, não, eles estão nos gotos lá com os Morlocs e...
+Roque: Tá, então é o seguinte, quando tu volta, quando o Gris volta, ele procura pela irmã dele. E aí eu falei, não, Marianne, tá lá ainda. Aí o próprio Elias, o seu X, te recebe e ele fala, não, ela está lá ainda na missão, mas está tudo bem. O Alec que estava aqui contigo antes de você sair, ele abriu um portal pra lá e ele levou o arcano. E eles estão com elas, os dois estão lá com elas, lá no território dos Murdoch. Dos Murdoch. Murdoch é do Morloc. Morloc, ele está lá no... está lá no território de vocacia nele. Não, não, eles estão nos gotos lá com os Morlocs e...
 Caio: uma merda grande mesmo que o demolidor vai ter que eu só acredito que quando ele passa para cara
 Renzen: Ele é meu advogado. Tenho que ter um poder que você não envelhece dentro dele.
 Roque: Mas o Elias, eles já entram em contato com a Mímica que está lá, está tudo bem.
@@ -422,7 +422,7 @@ Caio: assim com a caneta assim a ele fala de fato mas eu não tô tateando a tel
 Roque: Quando tu fala isso, cara, ele diz assim... Um... Ai, ele fala assim... Um pé de catorzeado, nova geração, tem acessibilidade. E tu vê que ele fala com propriedade, com quem conhece o modelo, entendeu? Ai, ele diz assim...
 Caio: o casal aí eu arrasto tablet ele anota alguma coisa é é o que constava sempre bom sempre bom
 Fernando: É... É, eu fico olhando... Dou uma gaguejada ali pra falar com ele.
-Roque: Ai, ele diz assim... Somos de pacífica. Lá a gente cuida um do outro. Nosso povo cuida um dos outros. Ai, ele diz assim... É... Ai, ele diz assim...
+Roque: Ai, ele diz assim... Somos de Pacífica. Lá a gente cuida um do outro. Nosso povo cuida um dos outros. Ai, ele diz assim... É... Ai, ele diz assim...
 Caio: você se lembra de alguma coisa antes disso aí quando ele tava enquanto ele tá falando essa
 Roque: Me lembrei, depois... Ai, ele diz assim... Me lembrei, depois, espingarda de cano serrada. Bem... Estava bem aqui. E aí tu vê que ele bota a mão para frente assim, mostrando que tipo... Fala lá, estava a vinte centímetros da barriga dele quando o cara... Estava bem aqui quando ele puxou o gatilho. Uhum. Pouco o galera ia achar que ele fosse atirou nele.
 Caio: parte vou ali pega um estetoscópio ali eu começo a examinar ele enquanto ele tava gesticulando é primeiro ele faz uma cara de dúvida aí depois que você fala eu que resgatei aí você vê que
@@ -463,7 +463,7 @@ Roque: Mas no momento que você escreve alguma coisa sobre ela... Aí nesse teu 
 Caio: aí ele abre um sorriso assim fala é você parece entender como as coisas funcionam baixe mas talvez se esqueça que se existe uma etiqueta para ser colocada nela ou em mim ou em você ela já foi colocada ou você não sabe como funciona coronado assim eu tô aqui há pouco tempo mas vocês
 Roque: Ai, ele diz assim...
 Caio: estão aqui eu não preciso te explicar o óbvio né aí ele fala eu não preciso saber mais informações
-Roque: A maior parte dos... A maior parte dos jovens de pacífica crescem fora do sistema. Ai, ele diz assim... E como eu disse, nós cuidamos um dos outros. Por que você não apaga os registros que você fez dela... E deixa aqui só entre eu e você. Eu te passo o que você quiser sobre mim.
+Roque: A maior parte dos... A maior parte dos jovens de Pacífica crescem fora do sistema. Ai, ele diz assim... E como eu disse, nós cuidamos um dos outros. Por que você não apaga os registros que você fez dela... E deixa aqui só entre eu e você. Eu te passo o que você quiser sobre mim.
 Caio: de você baixe só preciso que você melhore fique bem e de preferência corra corra para onde você quiser de preferência não na direção de quem apontou uma arma para você ali sim também tá
 Roque: Quando... Quando tu fala a corra, cara... Tu vê que ele dá... Tu vê que ele dá uma porrada assim, na cama assim, sabe, do lado... Ai, ele diz assim... Mas eu sei o que significa. Eu não sou médico, mas eu não sou idiota. Eu sei que eu não vou andar mais. Ai, tu vê que ele só fica puto, assim...
 Caio: escrito que você tava em coma e você não tá mais aí ele fala e eu o seu diagnóstico vem
@@ -551,7 +551,7 @@ Fernando: Não tá carregando, não.
 Caio: pouco tava carregando deixa eu fechar a ficha abrir de novo sei lá o personagem eu não sei
 Roque: Ah, tudo bem.
 Caio: tá carregando eu no meu próprio sonho vai mais gente embaixo vou mandar também aham então mas
-Roque: Eu vou conversar então, quando você procura aí, o Fernando, porque quando você entra no sonho, você é o único, por enquanto, que sabe que tá sonhando. E como você já teve interesse com o Baixin, cara, tu já pode, tu sabe, ele já pode sonhar e já ir direto pro sonho dele. Então você tem noção que você tá no sonho do Baixin, que no sonho dele, ele tá... Ele tá na moto dele. Só que ele não tá como... Ele tá como Lelido dos Lefantones, ele tá ali armado, ele tá com a galera dele. E ele tá fugindo. Ele tá tentando fugir da cidade. Você chega ali no sonho dele, você olha ali de cima dos prédios ali e tal, você tá com o teu uniforme de oneiro ali, do... Da X-Corp. E o... E lá, quando tu olha pra baixo, tu vê essa moto fugindo e ele tá fugindo dos prédios, ele tá fugindo dos corpes. Não é que a polícia tá indo atrás dele. É como se os ricos estivessem indo atrás dele. Carros de... Carro esporte. São... São motos como essa aí que o Gris botou ali, né? E tem todos os engravatados que vão atrás do Baixin. E o Baixin tá com a galera dele ali, fugindo, indo pra Pacifica. Só que Pacifica parece ser longe, cara. Pacifica tá depois de um longo viaduto, uma autoestrada, e parece que ele tem que andar quilômetros e quilômetros pra chegar até lá. Não tem engarrafamento, não tem aquele trânsito fechado. O que tem é essa corrida. E ele com a galera dele tentando fugir dos corpes ali que tão indo atrás. E ele liderando a galera ali na frente. Todo mundo junto. Ninguém se separa. Por aqui. E ele conduzindo a galera por uma rua e você tá vendo isso lá de cima do prédio, igual a uma super heroína mesmo, vendo essa corrida acontecendo. O que que tu faz?
+Roque: Eu vou conversar então, quando você procura aí, o Fernando, porque quando você entra no sonho, você é o único, por enquanto, que sabe que tá sonhando. E como você já teve interesse com o Bastien, cara, tu já pode, tu sabe, ele já pode sonhar e já ir direto pro sonho dele. Então você tem noção que você tá no sonho do Bastien, que no sonho dele, ele tá... Ele tá na moto dele. Só que ele não tá como... Ele tá como Lelido dos Lefantones, ele tá ali armado, ele tá com a galera dele. E ele tá fugindo. Ele tá tentando fugir da cidade. Você chega ali no sonho dele, você olha ali de cima dos prédios ali e tal, você tá com o teu uniforme de oneiro ali, do... Da X-Corp. E o... E lá, quando tu olha pra baixo, tu vê essa moto fugindo e ele tá fugindo dos prédios, ele tá fugindo dos corpes. Não é que a polícia tá indo atrás dele. É como se os ricos estivessem indo atrás dele. Carros de... Carro esporte. São... São motos como essa aí que o Gris botou ali, né? E tem todos os engravatados que vão atrás do Bastien. E o Bastien tá com a galera dele ali, fugindo, indo pra Pacífica. Só que Pacífica parece ser longe, cara. Pacífica tá depois de um longo viaduto, uma autoestrada, e parece que ele tem que andar quilômetros e quilômetros pra chegar até lá. Não tem engarrafamento, não tem aquele trânsito fechado. O que tem é essa corrida. E ele com a galera dele tentando fugir dos corpes ali que tão indo atrás. E ele liderando a galera ali na frente. Todo mundo junto. Ninguém se separa. Por aqui. E ele conduzindo a galera por uma rua e você tá vendo isso lá de cima do prédio, igual a uma super heroína mesmo, vendo essa corrida acontecendo. O que que tu faz?
 Fernando: Bom, eu vou...
 Roque: Tu sabe que tu tá no sonho dele, obviamente. E tu sabe também ali que o Gris não tá ali ainda. Ele tá no próprio sonho. Você pode insonar essas imagens na ficha, né?
 Fernando: Tá. Deixa eu só ver qual que é o grau da meu...
@@ -560,7 +560,7 @@ Fernando: Negócio que eu preciso.
 Roque: Tu quer levar o baixinho, o quando ele tá indo, assim,
 Caio: essa da foto tava lá mas não sei porque agora agora carregou porra boa feia boa feia inclusive
 Fernando: Eu quero... Tentar ali... Moldar o caminho dele... Pra... Que traga pro meu sonho. Não.
-Roque: ele sair de Pacifica e ir pro teu sonho, ou teu sonho tá em Pacifica. Sim, mas eu acho que tu não entendeu minha pergunta.
+Roque: ele sair de Pacífica e ir pro teu sonho, ou teu sonho tá em Pacífica. Sim, mas eu acho que tu não entendeu minha pergunta.
 Fernando: É para ir pro meu. Como se a estrada mudasse ali. O caminho mudasse o...
 Roque: Onde é o seu sonho? Onde eu caminho pro seu sonho?
 Fernando: Onde é o meu sonho?
@@ -568,13 +568,13 @@ Roque: É.
 Fernando: Aquela estrada...
 Roque: É em Paci...
 Fernando: Sim.
-Roque: É que ele já tá indo pra Pacifica. Tu pode falar que teu sonho não é em Pacifica.
+Roque: É que ele já tá indo pra Pacífica. Tu pode falar que teu sonho não é em Pacífica.
 Fernando: Não. O meu sonho é naquele lugar que... Naquele lugar inicial.
 Roque: Hum. Tá.
 Fernando: Essa estrada vai se tornar ali... Uma estrada de terra. E aquele campo mais... De contos lá de... Que tem o castelo, tem as minhas coisas lá. Isso.
 Roque: Tu vai levar praquele cão de fada lá mesmo, no estado de terra, tá?
 Fernando: Isso.
-Roque: Aí, tu vê que ele tá fugindo, mas como ele tá mais olhando pra trás ali, né? Por causa dos caras que tão seguindo atrás. Todo mundo junto. É. Só que à medida que a outra galera que não é sonhador, são só constructos de sonhos, não são sonhadores de fato, à medida que eles vão entrando ali, a galera dos elefantônios que tão seguindo eles, eles vão se transformando. Quando ele olha pro lado, é assim, vamos, todo mundo junto. Quando ele olha pro lado, não é mais um motoqueiro ali dos elefantônios. É um príncipe a cavalo. O outro ali vira um unicórnio correndo. E quando ele vê, ele é um único motoqueiro ali, que não tem nada a ver com aqueles príncipes e unicórnios ali correndo juntos. E ele... E quando ele percebe aquele estrelho, olha pra frente, ele vê que ele não tá indo pra Pacifica. E ele dá aquele freadão, sabe? Ele dá aquela freada de moto assim, derrapando a moto de lado. E ele fica olhando pro teu castelo, parece aquele castelo da Disney bonito, depois de um lago brilhante. Ele tá olhando pra aquilo ali, tipo... Merda, que lugar que eu tô, né? Ele tá confuso. E ele para bem ali, no meio desse caminho. Só que atrás dele, aqueles corpos estão vindo, cara, eles vão se transformando. Eles vão virando bárbaros. Bárbaros ali, trolls, orques, que vão se transformando ali e vão correndo atrás e vão indo na direção dele. Só que ele tá tão... Encantado ali com o negócio que ele nem se toca. Ele nem liga pros orques ou pros monstros. Aquele cavaleiro que tava correndo com ele, vira ali com o cavalo, empina ele, ele tem uma armadura brilhante, é claramente um herói, e ele vai defender o... O Bastien dos orques e dos trolls ali que tão vindo na direção dele. Mas o baixo é mesmo estar olhando pro lado, olhando pro outro, ele parece confuso. Por não estar no próprio sonho.
+Roque: Aí, tu vê que ele tá fugindo, mas como ele tá mais olhando pra trás ali, né? Por causa dos caras que tão seguindo atrás. Todo mundo junto. É. Só que à medida que a outra galera que não é sonhador, são só constructos de sonhos, não são sonhadores de fato, à medida que eles vão entrando ali, a galera dos elefantônios que tão seguindo eles, eles vão se transformando. Quando ele olha pro lado, é assim, vamos, todo mundo junto. Quando ele olha pro lado, não é mais um motoqueiro ali dos elefantônios. É um príncipe a cavalo. O outro ali vira um unicórnio correndo. E quando ele vê, ele é um único motoqueiro ali, que não tem nada a ver com aqueles príncipes e unicórnios ali correndo juntos. E ele... E quando ele percebe aquele estrelho, olha pra frente, ele vê que ele não tá indo pra Pacífica. E ele dá aquele freadão, sabe? Ele dá aquela freada de moto assim, derrapando a moto de lado. E ele fica olhando pro teu castelo, parece aquele castelo da Disney bonito, depois de um lago brilhante. Ele tá olhando pra aquilo ali, tipo... Merda, que lugar que eu tô, né? Ele tá confuso. E ele para bem ali, no meio desse caminho. Só que atrás dele, aqueles corpos estão vindo, cara, eles vão se transformando. Eles vão virando bárbaros. Bárbaros ali, trolls, orques, que vão se transformando ali e vão correndo atrás e vão indo na direção dele. Só que ele tá tão... Encantado ali com o negócio que ele nem se toca. Ele nem liga pros orques ou pros monstros. Aquele cavaleiro que tava correndo com ele, vira ali com o cavalo, empina ele, ele tem uma armadura brilhante, é claramente um herói, e ele vai defender o... O Bastien dos orques e dos trolls ali que tão vindo na direção dele. Mas o baixo é mesmo estar olhando pro lado, olhando pro outro, ele parece confuso. Por não estar no próprio sonho.
 Fernando: Tá.
 Roque: Uhum.
 Fernando: É... Bom, eu... Eu tô... Deixa eu ver onde. Eu tô com as minhas asas, tá? E... Eu vou voar ali. Na verdade, em direção a ele.
@@ -976,7 +976,7 @@ Fernando: Menino. Ah, tá. Entendi. Daí tem uma... Ali na frente tem portas. Eu
 Roque: O tempo pra.
 Fernando: que tenham traumas dele. E daí eu olho pro doutor e falo assim.
 Roque: O tempo pra.
-Fernando: Isso. E aí eu vou olhar pro doutor e falo assim. Agora... Acho que é aqui que... Esse é o destino que estávamos procurando. Mas você deve... Baixin, você deve... É... Abrir a porta. E confrontar, Ayves.
+Fernando: Isso. E aí eu vou olhar pro doutor e falo assim. Agora... Acho que é aqui que... Esse é o destino que estávamos procurando. Mas você deve... Bastien, você deve... É... Abrir a porta. E confrontar, Ayves.
 Roque: O tempo pra.
 Fernando: Você treinou. Mas aqui, dentro do seu... Seu consciente é que você vai enfrentar ele, de fato. Mas não se esqueça. Esse lugar é seu. Esse domínio é seu.
 Roque: O tempo pra.
@@ -1050,9 +1050,9 @@ Fernando: Não. Nem continua a fala. E olha pra ele e fala assim... Então, a es
 Roque: O tempo pra.
 Caio: dor que virá vai eu falo sério eu olha ali para onir ali foi o npc seu o balão de parar a bala
 Roque: O tempo pra.
-Fernando: Nós vamos respeitar a sua vontade, Baschim. Mas... Eu não fui... Eu não vim buscar você aqui pra ser só mais um em Pacifica. Eu vim buscar você aqui porque eu sempre imaginei que dentre todos que eu conheci lá, você fosse o único capaz de ser um herói pra eles. E estando...
+Fernando: Nós vamos respeitar a sua vontade, Baschim. Mas... Eu não fui... Eu não vim buscar você aqui pra ser só mais um em Pacífica. Eu vim buscar você aqui porque eu sempre imaginei que dentre todos que eu conheci lá, você fosse o único capaz de ser um herói pra eles. E estando...
 Roque: O tempo pra.
-Fernando: E estando como você sempre esteve, talvez venha outro tiro e outro, e você não sobreviva mais em algum deles. Você vai ser só mais um. Ivy, se não for Ivy, será outro. E você nunca sairá de lá pra libertar eles. E nem pra ajudar eles. E você me pergunta porque eu estou na ExCorp hoje. Eu falei pra você que do outro lado do mar havia algo mais. E se eu estivesse lá eu poderia ajudar. E tudo que eu faço estando na ExCorp, ou naquele prédio, é pensando no como eu vou ajudar o meu povo que ficou em Pacifica. Eu ajudo muito menos estando lá do que estando na ExCorp. Então assim, a escolha é sua. Mas não se lembre que quando você levar outro tiro ou morrer terá sido uma escolha sua não ser o herói do seu povo.
+Fernando: E estando como você sempre esteve, talvez venha outro tiro e outro, e você não sobreviva mais em algum deles. Você vai ser só mais um. Ivy, se não for Ivy, será outro. E você nunca sairá de lá pra libertar eles. E nem pra ajudar eles. E você me pergunta porque eu estou na ExCorp hoje. Eu falei pra você que do outro lado do mar havia algo mais. E se eu estivesse lá eu poderia ajudar. E tudo que eu faço estando na ExCorp, ou naquele prédio, é pensando no como eu vou ajudar o meu povo que ficou em Pacífica. Eu ajudo muito menos estando lá do que estando na ExCorp. Então assim, a escolha é sua. Mas não se lembre que quando você levar outro tiro ou morrer terá sido uma escolha sua não ser o herói do seu povo.
 Roque: O tempo pra.
 Fernando: Elas vão continuar sendo disparadas
 Roque: O tempo pra.
@@ -1120,7 +1120,7 @@ Fernando: Eu não entendi ou caiu. Nesse caso, por que ele tem que... O enfrenta
 Caio: e isso daí é a possibilidade é uma possibilidade de trauma que ele tá vivendo ele enfrentar um trauma é exatamente o que dá trigger para a gente despertar o poder né o que aconteceu com com o background de todo mundo então esse pode ser o pilar que vai fazer ele conseguir ter algum
 Fernando: Entendi.
 Caio: superpoder a menos que o poder mutante dele não tenha qualquer correlação com esse medo com esse trauma que ele tá aqui agora vai ver a personalidade dele indica a personalidade de os poderes dele não tem com que outra coisa ele vai ser necessário outro episódio outro trauma totalmente diferente deles só que a gente não tem como saber entendeu é o ed eu tô aqui eu tô aqui impecávelmente
-Fernando: Então, mas só que tecnicamente ele... Eu acho que ele já despertou alguma coisa. Porque teve uma cena que ele... Não sei quem joga com a canção, o Ed ou o Luis, não me lembro. O Ed. Que o Rock pediu um teste de observação, de, sei lá, percepção. E o Luis não passou. O Ed não passou.
+Fernando: Então, mas só que tecnicamente ele... Eu acho que ele já despertou alguma coisa. Porque teve uma cena que ele... Não sei quem joga com a canção, o Edilson ou o Luis, não me lembro. O Edilson. Que o Roque pediu um teste de observação, de, sei lá, percepção. E o Luis não passou. O Edilson não passou.
 Roque: Voltei. Vamos lá. Deixa eu narrar primeiro essa cena na perspectiva do Grizzly. Tá. Diferente da uneira que entende os sonhos, tá aí, Caio? Você tá vendo aquele cenário de tronco maravilhoso ali, cheio de easter eggs pra você, que até te distrai um pouco, é difícil manter a atenção. Mas é um lugar maravilhoso, cara. É um lugar que não tem uma mancha...
 Caio: limpo lugar maravilhoso isso aqui eu não estou surpreso eu só faço em filha da puta eu e eu
 Roque: É, cara. Tu morava aí, tu nem queria acordar mais. E ele entra em outro lugar. Em um lugar diferente, um lugar mais escuro, um lugar mais sombrio, mais interno na mente dele. Enquanto aí você tá na parte divertida, na parte também de um nerd, um cara da informática, um cara dos games que tá ali na parte que ele gosta, ele começa a entrar em uma área mais sombria, mais fria. Na hora que ele abre a porta, você sente até um vento frio vindo de baixo. Um lugar que parece onde ele não gostaria de estar, mas ele foi mesmo assim, ele foi convencido aí. E logo quando ele entra, você ouve aquele som de uma arma engatilhando, sabe? E logo a pesquisa engatilha, ela parece travar, parece bugar, porque aquele barulho de gatilho, ao ficar travado ali daquele ervo travado, e parece uma vibração, uma vibração, um toque, e você acorda. Você é acordado. Você não acorda naturalmente. Você é acordado pelo teu pager ali, bem na hora que tava rolando, sei lá o que, lá com o Greeze no Mundo dos Sonhos. Você acordado, você percebe ali, tu também, o quê? Aí tu já da caderneta, tu sabe, ele quer teu pager de trabalho ali, aquele pager que o médico usa pra avisar dos pacientes pra ver se tem alguma coisa acontecendo. Só que você desligou o teu pager, não é que tu botou no silêncio, tu desligou ele pra essa operação e tu não queria ser incomodado. Então só pelo fato dele funcionar sozinho, ele ligar, conta mesmo você tendo desligado ele, e tu vê que tu foi acordado por ele, não tem ninguém, entrou ali, a Nala tá dormindo na poltrona dela, ela tá ali naquele sofá assim, o outro tá na maca também dormindo, você que tava na poltrona ali, tu acorda, tu olha pro pager, ele vibrando, que normalmente, onde geralmente aparece o número do quarto do paciente que você tem que ir pra alguma emergência e tal, ele tá aparecendo só um X. E tu entende que essa emergência que tá tocando é outra, não é aí embaixo no quinto andar, é lá em cima na cobertura. E de alguma forma que ele foi da puta, de alguma forma que ele foi da puta ligou o teu pager pra te chamar, cara. Vai acordar na Nala aí embaixo? Então você, Fernando,
@@ -1348,16 +1348,16 @@ Roque: Tu mente...
 Renzen: Eu estou com três...
 Roque: É, um ferimento e
 Renzen: À vez de sete era seis. Mas não faz muita diferença. Eu só fiz um teste. Espera aí que eu vou entrar e sair. Está lagando para mim.
-Renzen: Está lagando. O Rock está lagando para você, Caio? Ou só para mim? Está melhor? Meus traços de personalidades é liberdade, curiosidade, corajoso e tolo.
+Renzen: Está lagando. O Roque está lagando para você, Caio? Ou só para mim? Está melhor? Meus traços de personalidades é liberdade, curiosidade, corajoso e tolo.
 Roque: Uhum. Tá, cara. Pelo "Tolo" dá pra recuperar um... Já não, se bem que todas as tolices que você fez foram depois da treta. Foi antes da treta? Foi antes de você ter feito o negócio divino lá e tal. O próprio não pode te curar, tem que ser qualquer coisa que você fez depois. Coragem, tá? Tu chegou e falou a verdade para todos do que aconteceu? Não, pela "Coragem" eu vou te deixar recuperar uma frustração. É coragem chegar e falar tudo o que aconteceu.
 Renzen: Eu quero ver como eu vou recuperar esse ferimento ainda.
 Roque: O seu ferimento? Eu quero ver é como é que seu namorado vai se recuperar do ferimento dele. Eu tô fazendo até as imagens dele aqui, mas ele não tá Frankenstein suficiente ainda.
 Renzen: Minha ficha tá certa... Minha ficha bugou. Cadê? Por que eu só estou com...
 Caio: Ferimento eu tô fazendo até as... imagina ele aqui, mas ele não tá Frankenstein suficiente ainda, eu...
 Renzen: Cadê atributo? Ah, não. Minha ficha bugou. Vou fechar o RPG. Meus atributos... Meus atributos caíram tudo para... zero meus atributos, sabe?
-Renzen: Qual é a nova versão? Update. Então, ela vai deixar eu ir lá visitar o cara? Ou vai me obrigar a ir para o quarto e descansar? Rock? Caio? O Rock caiu, não voltou mais.
+Renzen: Qual é a nova versão? Update. Então, ela vai deixar eu ir lá visitar o cara? Ou vai me obrigar a ir para o quarto e descansar? Roque? Caio? O Roque caiu, não voltou mais.
 Caio: Tô vendo normal, que maravilha. Vai ter que pegar lá da ficha, lá da planilha, eu acho.
-Renzen: Espera aí, eu vou ali. Não sai da sala senão o bot sai. Espera aí. O Rock morreu. Não responde. Estou te ouvindo agora. Ah, está de sacanagem que minha ficha bugou. Meus atributos caíram tudo. Eu não sei quais são meus atributos. Zero. Vamos sair daqui? Provavelmente acabou a sessão.
+Renzen: Espera aí, eu vou ali. Não sai da sala senão o bot sai. Espera aí. O Roque morreu. Não responde. Estou te ouvindo agora. Ah, está de sacanagem que minha ficha bugou. Meus atributos caíram tudo. Eu não sei quais são meus atributos. Zero. Vamos sair daqui? Provavelmente acabou a sessão.
 Caio: Grande mesmo.
 
 
