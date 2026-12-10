@@ -494,7 +494,7 @@ Roque: vai botar a mão no teu peito e vai falar pra você esperar, enquanto o o
 Dota: botando a mão na na cabeça dela e pelo cabelo e dando um empurrãozinho pro lado enquanto eu passo. Muito bem, cara, eu passo, eu não tô preocupado em botar a mão nela, eu tô preocupado em passar.
 Roque: Tu vai um negócio assim e ela tira a mão de mim, ela fala. E aí ela... E aí o...
 Dota: E entrando, conceito com rico, tá ligado?
-Roque: Edilson, você ouve a mulher gritando lá assim, segurança! Você ouve isso aí, você vai fazer alguma coisa?
+Roque: Ed, você ouve a mulher gritando lá assim, segurança! Você ouve isso aí, você vai fazer alguma coisa?
 Edilson: Me levanta ali, cara,
 Roque: Tu vê que as seguranças que estavam lá na porta inclusive ouviram assim como você.
 Edilson: já é indignado já. Igual aquela pessoa que já tá muito tempo no hospital, vou na porta lá olhar,
@@ -592,10 +592,10 @@ Dota: eu considero que eu tô podendo usar 2 TPS a mais, o que aumenta o dano da
 Roque: Não, só vai fazer se você tivesse diminuído a tua força no poderoso. Tu rolou atletismo com força. É, tanto faz. Você não tem o tempo todo, você tem que querer usar. Você tem que tirar a B da tua rolagem de iniciativa pra poder considerar isso. Porque tu rolou atletismo com força. Tô falando, não vale a pena. É melhor só somar umas três na precisão e acabou. Dá dois graus. Dois graus quanto a tua vontade. A tua vontade é 4, dá 8. É, 4 dá 8 de dano, ele com 3 VP deu 5. Você não...
 Dota: 4, minha vontade é 3, mas eu tenho mais um de dano pra intimidar. Aham, então aí fica 4. Só tô querendo acompanhar o cara, eles vão puxar a briga? Pode rolar. Então o fato de eu ter poderoso, de eu ganhar crítico, de eu fazer todas essas coisas na arma não conta pro dano da arma. Tá, ele rolou com a ação, tirou uma falha, move de defesa de entregando.
 Roque: Ah, mas... Porque você tenha parado, entendi. Entendi, não, tá certo, é isso mesmo. Então, é 8 de dano, com 3 VP, vai bater 5, tu não derruba ele numa pancada, quer dizer que ele vai insistir. Mas, na insistência dele, por mais que ele... Olha aí. Iniciativa... Deixa eu fazer um teste aqui, cara. De ponderado amigo dele. Ponderado amigo dele. Só deu 13. Ele deu 2 graus. Eu precisava ter tirado... Pô, eu precisava ter tirado 14. Tá, o amigo dele não faz nada, ele só tá olhando ali, ele não interage. Mas, esse mesmo que você tá colocando a mão, ele também vai fazer aqui a equação. Uhum. Eu tô rolando ele mesmo, eu tenho que rolar em você. Avô, ancestral, coaginha. Quando você usar, quando você abrir pra aumentar o teu TP. Mas isso aí até mudaria interpretativamente, né? Porque você estaria usando poderoso, estaria usando super força e teoria real cara ali. Uhum. Falha e a intimidação dele. Tive a ação? Deixa eu ver aqui, ele tá sendo... É, ele não vai ter dano pra pegar você porque ele tá sendo formal. Ele não consegue... Não consegue, eu sei que é possível, mas porque você tem um defeito de intriga muito baixo. Eu acho que é menos, né? Porque você também tem um defeito de não contabilizar. Cadê? Caralho. Fecha, abre. Muita coisa aqui na fixe, peraí. Ah não, não é pra tudo,
-Dota: Um guarda-baixa de status pra resistir a provocar. Não, o melhor é só provocar. Se ele quiser me provocar pra poder cair na porrada com ele, então aí você me fala que só aceita a entrega. Relaxa, Luiz, vou te salvar do que você salva. Cada um que tentar me impedir aqui, Edilson, vai ser mais um pra poder entrar na fila na tua frente, cara.
+Dota: Um guarda-baixa de status pra resistir a provocar. Não, o melhor é só provocar. Se ele quiser me provocar pra poder cair na porrada com ele, então aí você me fala que só aceita a entrega. Relaxa, Luiz, vou te salvar do que você salva. Cada um que tentar me impedir aqui, Ed, vai ser mais um pra poder entrar na fila na tua frente, cara.
 Roque: não, o que é pra tudo é o... É, eu me enganei. Guarda baixa. Quem tem pra tudo é o Dante, o Dante não, é o Alec. Uhum, não tá certo. Não. Não é o caso. Rolagem não encontrada, porra.
 Luiz: Eu quero que tu me salve da minha salvação
-Renzen: Edilson, você pensou que você ia passar no médico ainda hoje?
+Renzen: Ed, você pensou que você ia passar no médico ainda hoje?
 Roque: É pra representar a demora do serviço público que eu tô demorando.
 Luiz: Eu susto
 Roque: Entendeu?
@@ -603,7 +603,7 @@ Luiz: Pegou Rico
 Edilson: Eles vão matar o médico. Efeito de dano colateral.
 Luiz: Eu não sei quem que é esse tal de policia
 Edilson: Pois dá primeiro em mim, Dota, por favor, pra você estar atendido logo.
-Renzen: Edilson, eu descobri hoje que tinha a fila pro médico, eu não sabia disso, não.
+Renzen: Ed, eu descobri hoje que tinha a fila pro médico, eu não sabia disso, não.
 Dota: Ai, cara, é só chegar perto, chega perto, chega perto que você vai ver o que é fila prioritária, cara. Eu rio. Eu não sei quem é esse tal de polícia, mas se ele não tiver 2 metros e meio, mas se ele não tiver mais de 2 metros, não vai dar nem pro gasto. Eu falo pra ele isso em um, tá? Representado no anacronismo.
 Edilson: Tempo.
 Roque: Cara, ele não vai ter dano pra te intimidar, pelo que eu botei aqui, por causa que ele tá usando formal contigo, ele falando formalmente contigo é impossível. Ele vai trazer a... Ele vai lhe gritar pra você sair, e assim, tu já mostrou, eu já sei quanto de influência você dá nele, eu não vou pedir pra ficar rolando mais. Você vai continuar batendo boca com ele, ou tu vai fazer outra coisa, porque ele fala assim, você tem que sair daqui agora, ou você sai por conta própria, ou a gente chama polícia. Uhum.
@@ -757,7 +757,7 @@ Roque: Não, ela curou, ela está cuidando, mas não removiu instantaneamente. A
 Dota: é um milhares beleza libertar uma ação beleza eu vou usar uma reação é para exclamação falando
 Edilson: É. Ela não me deu
 Roque: Ela é mutante, né? Sim,
-Edilson: nem um Tandrilax, não, um Edilson Pirona?
+Edilson: nem um Tandrilax, não, um Ed Pirona?
 Roque: mas não deu tempo de fazer a feita. Ela está cuidando de você. Ela está passando o carotido ali enquanto você está fazendo o teste.
 Edilson: Tá bom, tá bom, cara, tá bom.
 Roque: Difícil. Acho isso como lógico.
@@ -806,7 +806,7 @@ Roque: Faltou... Faltou nada, foi 2 graus, foi bom. Tá com esse menos 2 aí, po
 Dota: primária libertar-se beleza então eu posso fazer agora uma ação primária é ação primária eu posso fazer o levantar então eu vou fazer o levantar tá vou ou levantar eu falei que cansei
 Roque: não pode ser de ataque, então só pode ser de movimento. Ou seja, não pode fazer voo. Pode fazer levantar também.
 Dota: então cara é eu vou fazer um voo para poder bater ali na parede com eles cara eu falei que
-Roque: Beleza, Edilson, prepare pra testemunhar o primeiro
+Roque: Beleza, Ed, prepare pra testemunhar o primeiro
 Luiz: Que se foda, Dota
 Roque: verso natural ali da parada. Com...
 Luiz: É isso aí, agora que eu já fui até mim
@@ -817,7 +817,7 @@ Roque: Tá, arrastar que é esse sistema aqui, é quando você só faz o teu de 
 Dota: dessa descrição não é vou bem é o eu vou pegar vou fazer um arrastar ali é e cara eu vou tentar
 Roque: você esteja impedido ou impedindo o movimento com a manobra agarrada, você pode fazer um teste de atletismo com força contra o passivo de força do oponente para movê-lo junto contigo, forçando uma ação de movimento de ambos, um metro por grau de sucesso. Eu deixo você trocar por voo, ou tu faz com força, se for pra andar, ou com voo pra... Pra... Você vai tirar os pés do chão e eles vão... Entendeu? Arrastar. Vai lá.
 Dota: fazer a cara do do cara no chão a beleza eu posso eu posso mas eu escolho responder depois
-Roque: Pode fazer, cara, por cada grau de sucesso é um metro. É um teste de atletismo com voar, dificuldade 20, porque tu vai arrastar os dois, né? Um grau, então tu arrasta eles por um metro, é o suficiente, você tá no corredor. Tá aí o... Edilson? Então cara,
+Roque: Pode fazer, cara, por cada grau de sucesso é um metro. É um teste de atletismo com voar, dificuldade 20, porque tu vai arrastar os dois, né? Um grau, então tu arrasta eles por um metro, é o suficiente, você tá no corredor. Tá aí o... Ed? Então cara,
 Edilson: Tô aqui. Tô aqui.
 Roque: esse cara, o negão ali,
 Edilson: Aham.
@@ -860,7 +860,7 @@ Roque: por você falar o nome.
 Renzen: Tá vendo?
 Roque: Ele só tá entendendo ali, o que você tá entendendo ali
 Renzen: Só tá entendendo aqui.
-Roque: do que ele tá falando, é que ele tá falando assim, olha, esse cara é... Esse cara tá junto com o senhor dele, com o senhor, entendeu? Ele tá junto com o senhor dele, como se você fosse o Lorde, você fosse só o cavaleiro, é só isso que você entende, entendeu? E, Edilson, você só faz essa intriga porque até então é só uma intercomplexa, é uma ação primária. Aproxima mais?
+Roque: do que ele tá falando, é que ele tá falando assim, olha, esse cara é... Esse cara tá junto com o senhor dele, com o senhor, entendeu? Ele tá junto com o senhor dele, como se você fosse o Lorde, você fosse só o cavaleiro, é só isso que você entende, entendeu? E, Ed, você só faz essa intriga porque até então é só uma intercomplexa, é uma ação primária. Aproxima mais?
 Edilson: Não, aí eu, eu vejo ali que ele, eu vejo que ele não falou nada
 Roque: Não, não.
 Edilson: ali, né? Eu falo. Provavelmente ele está sobre, sobre uma grande situação de estresse. E seria melhor se a gente deixasse isso aqui numa, numa boa, né, pra evitar envolver um conflito com as corporações. Aí eu mostro ali o meu crachá.
@@ -943,9 +943,9 @@ Roque: Ok. É, exatamente. Não teve 4 graus, não contou. Então é isso mesmo.
 Renzen: Ele ficou só a pele na ponta.
 Roque: Eu sei. Aí deu... Mais 3 de dano, por causa do dano da arma. E mais 2 por causa que você é muito tamanho maior. Então dá mais 5. E 5 deu 30 de dano. Entendeu? Posso continuar?
 Dota: tá.
-Roque: Cara, 30 de dano é muito dano. Eles estão fodidos. Tá, mesmo que esses caras tiverem 5 de vigor, é bem provável. Eles só terem 15 de saúde. Tá? Então quer dizer que vocês tomarem 5 ferimentos e... eles ainda caem. O cara ainda cai. E ele não vai querer tomar lesão. Pra ele é melhor cair. Até porque você intimidou. Então é o seguinte, cara. Você vai causar 5 ferimentos e vai zerar a saúde do cara. Com essa... Com essa ajoelhada. Não, ele não vai tomar lesão. Mas ele vai... Ele prefere cair? Porra. Esse cara é salariado, porra. Esse é salário. Tu acha que ele vai querer tomar lesão pela empresa? Ele prefere cair na saúde, porra. Ele, caralho, com 30 de dano ele vai tomar 5 ferimentos e vai perder 15 de saúde. Aí reduziu tudo. Tá aí o Edilson? Edilson, Edilson, Edilson, Edilson.
+Roque: Cara, 30 de dano é muito dano. Eles estão fodidos. Tá, mesmo que esses caras tiverem 5 de vigor, é bem provável. Eles só terem 15 de saúde. Tá? Então quer dizer que vocês tomarem 5 ferimentos e... eles ainda caem. O cara ainda cai. E ele não vai querer tomar lesão. Pra ele é melhor cair. Até porque você intimidou. Então é o seguinte, cara. Você vai causar 5 ferimentos e vai zerar a saúde do cara. Com essa... Com essa ajoelhada. Não, ele não vai tomar lesão. Mas ele vai... Ele prefere cair? Porra. Esse cara é salariado, porra. Esse é salário. Tu acha que ele vai querer tomar lesão pela empresa? Ele prefere cair na saúde, porra. Ele, caralho, com 30 de dano ele vai tomar 5 ferimentos e vai perder 15 de saúde. Aí reduziu tudo. Tá aí o Ed? Ed, Ed, Ed, Ed.
 Edilson: Tô aqui. Eu afasto,
-Roque: Edilson, vai ser seu turno, mas repara. Esse... O jogador da NBA ali, cara levanta na ajoelhada e dá uma ajoelhada violenta bem no peito de um dos caras que tava agarrando ele. Ele tem a perna muito grande então mesmo que o cara segurar no braço dele ele consegue manter o joelho lá no peito. Tu ouve um impacto seco batendo ali o cara... 2 passos para trás caindo no chão desacordado. Tu vê que isso é o... Tu viu que ele cuspiu sangue. Ele... Cuspiu sangue assim e caiu no chão. Tá a descrição do teu poder,
+Roque: Ed, vai ser seu turno, mas repara. Esse... O jogador da NBA ali, cara levanta na ajoelhada e dá uma ajoelhada violenta bem no peito de um dos caras que tava agarrando ele. Ele tem a perna muito grande então mesmo que o cara segurar no braço dele ele consegue manter o joelho lá no peito. Tu ouve um impacto seco batendo ali o cara... 2 passos para trás caindo no chão desacordado. Tu vê que isso é o... Tu viu que ele cuspiu sangue. Ele... Cuspiu sangue assim e caiu no chão. Tá a descrição do teu poder,
 Dota: tá.
 Roque: verdade. Não é o caso, você não se esforçou. O que acontece ali é que ele... o cara caiu, cuspiu no sangue desacordado do teu lado depois de tomar ajoelhada. O outro só regalou o olho, ele ainda não teve tempo de agir. O que que tu vai fazer?
 Edilson: eu afasto o outro assim, cara. Tá maluco, cara? Eu puxo,
@@ -1037,9 +1037,9 @@ Dota: tá.
 Luiz: Humanity first
 Roque: Copia e cola aí
 Luiz: Humanity primeiro
-Roque: na mesa, pô, bota o logo pra o Edilson ver.
+Roque: na mesa, pô, bota o logo pra o Ed ver.
 Luiz: Deixa eu pegar aqui Que...
-Roque: E Edilson, tu pode fazer um teste de conhecimento com educação. Uhum.
+Roque: E Ed, tu pode fazer um teste de conhecimento com educação. Uhum.
 Edilson: Conhecimento com educação? Pode jogar a estresse com memória?
 Roque: Estátua com memória?
 Edilson: Aham.
@@ -1128,7 +1128,7 @@ Edilson: da minha carteira.
 Roque: pouco aí.
 Edilson: Aham.
 Luiz: Aí eu
-Roque: Hum, dizendo. Edilson,
+Roque: Hum, dizendo. Ed,
 Dota: né.
 Roque: faz o teste de percepção com o notar que eu vou falar em qual momento que tu entrou. Faz o teste de notar aí.
 Luiz: Aí eu vou falar assim pro Na maior cara de pau Fingindo pra caralho E eu vou falar assim Foi tudo calculado, Avo Não, naquele momento
@@ -1169,7 +1169,7 @@ Roque: pô.
 Edilson: É? Obrigado, senhor.
 Luiz: Eu tô meio mal ainda E aí Eu falo assim Olhando Pro Dante Sobe que foi você Que Fez com que a minha equipe Fosse me buscar Só tenho a lhe agradecer
 Edilson: É... Acho que no momento do seu acidente, vocês estavam próximos daquela emergência. E acho que pelo nervosismo, o senhor, apontando assim pro Avo, não conseguiu comunicar claramente com os demais seguranças. Eu estava muito preocupado com você e acabou acontecendo uma confusão. Eu estava lá por acaso, mas cedo eu estive em Fortuna e acabei precisando ir ao hospital. Mas... não foi bem assim.
-Roque: Tem um corativo na testa dele. E você, o Edilson... Luiz, pode fazer um teste heroico de astúcia psicológica. 3 graus aí
+Roque: Tem um corativo na testa dele. E você, o Ed... Luiz, pode fazer um teste heroico de astúcia psicológica. 3 graus aí
 Luiz: Tá, aí
 Edilson: Aham. Não, eu falo, né?
 Roque: no heroico. Cara, você não só percebeu o ferimento ali, que ele é um garoto que tava no hospital por acaso, tu percebe que ele tá ali meio perdido, que ele realmente foi... Como você conhece o avô e sabe que ele... Pelo anacronismo dele, né? Ele não soube te ajudar. Mas uma coisa fica claro pra você. O avô foi discreto. Com 3 graus, você sabe que não foi amadorismo do avô muito. Pelo contrário, ele foi muito mais cauteloso do que você esperava. Entendeu? Porque ele foi tão cauteloso que ele não saiu do teu lado. E ao mesmo tempo, ele... Você foi para aí. Ele não soube te informar, informar os outros pra te levar até aí. Ele não foi esperto pra isso, mas ele foi discreto. Mas quem foi esperto é esse garoto na tua frente, que com certeza percebeu e já tá tentando apontar a falha do teu assistente aí. Pra pegar o lugar dele.
@@ -1219,15 +1219,15 @@ Roque: conversar, qual é a intenção.
 Luiz: Eu vou explicar isso, ele falou isso e eu explico pra ele
 Roque: Então, explica por causa do
 Luiz: Aí eu falo
-Roque: anacronismo dele e porque o Edilson quer interpretar. Explica na moral. Acontece
+Roque: anacronismo dele e porque o Ed quer interpretar. Explica na moral. Acontece
 Luiz: Ah, perfeito Eu falo, avô, você é Muito novo nesse país É natural que Guardas de trânsito venham quando deem um acidente A tempestade Que você acha que era eles Andando, não Vindo na nossa direção, não era, era só tempestade de areia mesmo E enquanto eu cumprimento
 Roque: rotineiramente aqui no... Tem tempestade de areia como essa, acontece rotineiramente nessa...
 Luiz: O Dante
 Roque: Tá, continua aí, gente. Só tem jogador, não posso fazer nada. Eu vou procurar, né? Porque não passou o turno,
 Dota: o favor agora agora eu fiquei interessado eu pego chego próximo do ed e digo te acertaram com uma arma na cabeça e você ainda está bem eu pergunto e você sabe cavar lugar cavalo de metal eu eu olho pro
-Luiz: Acho que é o Edilson que fala alguma coisa Eu tenho que rolar o meu teste pra fazer o teste
+Luiz: Acho que é o Ed que fala alguma coisa Eu tenho que rolar o meu teste pra fazer o teste
 Roque: tem rodar.
-Luiz: Ah tá, agora é o Edilson então, acho
+Luiz: Ah tá, agora é o Ed então, acho
 Roque: Porque é uma ação primária de procurar, entendeu? Tu tem que ter um turno inteiro pra isso. Desses negócios acordados,
 Edilson: É. E... Acho que pelo nervosismo, denvosismo, talvez alguma dificuldade da língua, ele acabou não conseguindo explicar as seguranças do hospital. E você sabe como esses conflitos acontecem muito rápido nas camadas mais simples da sociedade. Mas deu tudo certo. Apenas um segurança desacordado, mas eu acredito que não teremos maiores... O senhor não terá nenhuma complicação com isso, que ficou tudo bem resolvido. Eu olho pra ele ali.
 Roque: tu não teria como deduzir, não. Tu não faz ideia do que ele tá falando, tá? Fala, pô, interpreta.
@@ -1262,7 +1262,7 @@ Luiz: Ahahah Sim
 Dota: e digo deu o cargo pra ele então você insiste eu chamo de deus cara é deuses é o que eu sempre chamei cara é o que me chamaram é deuses me bota cinco minutos com ele que a gente desperta
 Renzen: Ele vai furar intriga, pô.
 Roque: Tu fez um aperto de mão longa ali nele, cara? Tu percebeu que o cara não largou a tua mão, cara? Ficou apertando a tua mão o tempo todo enquanto eu tava falando contigo. Faz o teste de desafiador aí, cara. Astúcia com nota. Astúcia com notar.
-Luiz: Tem algum Eu transformo bem, Edilson é uma coisa assim? Não, né? Deixa eu ver
+Luiz: Tem algum Eu transformo bem, Ed é uma coisa assim? Não, né? Deixa eu ver
 Roque: Astúcia com notar, não.
 Luiz: Eu não sei, Roque, eu tô lendo
 Edilson: Eu acho que só para passar o limite, se for
@@ -1318,7 +1318,7 @@ Luiz: Aí eu falo, é... Eu tenho uma vaga aberta Mas Só tem um requisito Você
 Roque: Beleza, cara.
 Luiz: Bem-vindo ao time Jarbas e aperta 1 de novo Tá contratado, cara, é isso aí
 Edilson: Aperta a mão dele de novo aí.
-Luiz: Cara, o Edilson agora, se ele quiser fazer
+Luiz: Cara, o Ed agora, se ele quiser fazer
 Roque: Ele deu novos arbos. E assim, não precisa continuar... Essa passa vocês podem adiantar e me dizerem o que vocês vão fazer a partir do momento que contratam a gente.
 Luiz: O que ele quiser fazer
 Roque: Ou já.
@@ -1328,7 +1328,7 @@ Luiz: Ele pegou o mar Ele tem um quartinho lá embaixo do prédio
 Roque: Não, vocês vão
 Luiz: Se ele quiser, né?
 Roque: continuar interagindo, ou só vão acelerar e falar o que vocês vão fazer daqui pra frente.
-Luiz: Eu vou no meu laboratório pessoal Porque eu tenho coisas pra fazer Agora o Avo, ele tá livre Se ele quiser sair com o Jarbas e Dante Assim, qual que é o temporada de vida, Edilson?
+Luiz: Eu vou no meu laboratório pessoal Porque eu tenho coisas pra fazer Agora o Avo, ele tá livre Se ele quiser sair com o Jarbas e Dante Assim, qual que é o temporada de vida, Ed?
 Edilson: Eu?
 Dota: é pra eu te eu te falo o que então eu te falo o que eu vou fazer eu vou chamar o cavaleiro é pra poder ver as capacidades dele e eu estou sem eu estou pouco treinado então vai ser bom ter alguém
 Luiz: Personagem? É
