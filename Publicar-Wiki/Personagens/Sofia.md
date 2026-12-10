@@ -20,13 +20,24 @@ Daniel e Sofia sempre tiveram aquela dinâmica clássica de irmãos: ele a provo
 
 ## A Noite que Mudou Tudo
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 Era março de 1997, alguns meses depois de Sofia completar quinze anos. Ela estava voltando da aula de tênis - uma atividade que os pais insistiam que ela fizesse, mas que ela odiava, mais um símbolo de tudo que ela rejeitava sobre a vida corporativa - quando dois homens a abordaram na rua. Tudo aconteceu tão rápido que ela mal teve tempo de gritar antes de ser empurrada para dentro de uma van.
 Sofia acordou em um lugar escuro, minúsculo, que cheirava a mofo e umidade. Suas mãos estavam amarradas, e ela conseguia ouvir vozes abafadas do lado de fora discutindo valores, prazos, contas bancárias. Os sequestradores sabiam exatamente quem ela era - filha de Ricardo Holloway, CEO da Petrochem, o homem que movimentava milhões em negócios internacionais.
 Um dia inteiro se passou naquele espaço claustrofóbico. Sofia não sabia se era um armário, um porão ou o porta-malas de um carro abandonado. A escuridão era absoluta, sufocante. Ela gritou até a garganta doer, chutou as paredes até os pés ficarem dormentes, chorou até não ter mais lágrimas. O pânico tomou conta dela em ondas cada vez mais intensas. Seu coração batia tão forte que ela tinha certeza de que ia morrer ali, sozinha, esquecida.
 A ironia não passou despercebida por ela, mesmo em seu estado de terror. Ela tinha rejeitado o mundo corporativo, mas agora era exatamente sua conexão com esse mundo - seu sobrenome, a posição de seu pai - que a colocara nessa situação.
 Foi durante um desses ataques de pânico, quando Sofia já não conseguia mais respirar direito e sentia as paredes se fechando ao seu redor, que algo impossível aconteceu. O ar ao seu redor começou a vibrar, distorcer, como se a realidade estivesse sendo rasgada. E então, com um som que lembrava vidro quebrando em câmera lenta, um rasgo luminoso se abriu na parede à sua frente - suas bordas pulsavam em tons de rosa neon e roxo elétrico, cintilando como as luzes das megacorporações que dominavam o horizonte de Coronado City.
 
+
+</details>
+
 ## O Encontro com Marianne
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Do outro lado do portal, Sofia viu um beco sujo de Coronado City, iluminado pela luz alaranjada dos postes de rua e pelo brilho neon distante dos arranha-céus corporativos. Sem pensar, ainda com as mãos amarradas, ela se jogou através da abertura luminosa e caiu de joelhos no asfalto úmido. O portal se fechou atrás dela com um estalo, deixando apenas o ar frio da noite e o cheiro de tinta spray.
 — Caralho! — uma voz feminina exclamou.
@@ -38,7 +49,14 @@ Levou alguns minutos até Sofia conseguir controlar a respiração. Quando final
 Marianne ouviu tudo em silêncio, e então sorriu de um jeito que era ao mesmo tempo triste e compreensivo.
 — Você é especial, Sofia — ela disse simplesmente. — Assim como eu. Pessoas como nós... a gente tem habilidades que os outros não têm.
 
+
+</details>
+
 ## Redescobrindo a Realidade
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Marianne levou Sofia até uma lanchonete 24 horas a algumas quadras dali, em uma área que claramente não era tão protegida quanto o bairro dos Holloway. Enquanto Sofia devorava um sanduíche (ela não comia há mais de um dia), Marianne explicou o básico. Ela mesma tinha habilidades e contou vagamente sobre como tinha descoberto seus próprios poderes, sem entrar em muitos detalhes pessoais. O importante era que Sofia entendesse que não estava sozinha.
 — Essas habilidades geralmente despertam em momentos de estresse extremo — Marianne explicou. — O seu... parece que você criou algum tipo de portal. E aquelas bordas luminosas? Rosa e roxo neon? Linda, garota. Tipo, sério, era quase artístico.
@@ -50,7 +68,14 @@ Quando chegaram ao prédio dos Holloway, já era quase meia-noite. A lambreta pa
 A cena que se seguiu foi caótica. Helena abriu a porta e imediatamente começou a chorar, puxando Sofia para um abraço desesperado. Ricardo estava ao telefone com a segurança corporativa da Petrochem, informando que a filha tinha voltado. Daniel apareceu correndo do corredor, pálido e com olhos vermelhos. Marianne ficou na porta, meio desconfortável com a intensidade emocional da família e claramente fora de lugar no ambiente corporativo luxuoso, mas Sofia a puxou para dentro.
 — Ela me salvou — Sofia disse simplesmente, e aquilo foi suficiente.
 
+
+</details>
+
 ## Os Novos Laços
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Nos dias que se seguiram, enquanto a segurança da Petrochem investigava o sequestro (os criminosos tinham abandonado seu esconderijo assim que perceberam que Sofia tinha desaparecido, provavelmente temendo represálias corporativas), os Holloway tentavam descobrir como agradecer adequadamente a jovem que tinha salvado sua filha. Marianne tinha contado uma versão editada da história - que tinha encontrado Sofia desorientada em um beco e a tinha ajudado.
 Ricardo insistiu em pagar a Marianne, oferecendo quantias que a fariam rica para os padrões de alguém de fora do mundo corporativo. Mas ela recusou qualquer dinheiro. O que ela aceitou foi um convite para jantar. E então outro. E mais outro.
@@ -58,13 +83,27 @@ Aos poucos, Marianne se tornou uma presença constante na vida dos Holloway, cri
 Para Sofia, Marianne se tornou algo entre uma irmã mais velha e uma mentora. Elas se encontravam regularmente, sempre com a desculpa de "ir tomar um café" ou "fazer compras", mas na verdade Sofia estava aprendendo sobre seus poderes. Marianne a ajudava a entender os limites e possibilidades de sua habilidade.
 Os portais de Sofia funcionavam através da intenção. Se ela precisava estar segura, um portal se abria para sua casa. Se precisava de ajuda, um portal podia levá-la à delegacia mais próxima. Ela não precisava saber exatamente onde ficavam os lugares - seu poder parecia entender conceitos e necessidades em vez de coordenadas geográficas. E aquelas bordas luminosas? Sempre nas mesmas cores vibrantes, como uma assinatura visual impossível de ignorar.
 
+
+</details>
+
 ## O Peso do Segredo
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Mas com o conhecimento veio o fardo. Sofia não conseguia contar aos pais sobre seus poderes. Toda vez que pensava em fazer isso, lembrava-se das palavras de Marianne sobre como o mundo não estava pronto para aceitar pessoas como elas. E em Coronado City, onde corporações como a Petrochem tinham recursos imensos e moralidade questionável? E se seus pais ficassem com medo dela? E se Ricardo, mesmo sem querer, deixasse algo escapar no trabalho? E se a Petrochem decidisse que ela era um ativo valioso demais para ser deixada livre? E se Daniel começasse a evitá-la?
 A ironia era palpável. Sofia tinha rejeitado o mundo corporativo porque via como ele transformava tudo em commodity, em algo a ser explorado e lucrado. Agora ela tinha um segredo que, se descoberto, poderia torná-la exatamente isso - um recurso corporativo.
 O trauma do sequestro também deixou cicatrizes profundas. Sofia desenvolveu claustrofobia severa. Elevadores lotados, armários fechados, ou banheiros sem janelas - tudo isso podia desencadear um ataque de pânico. E quando ela entrava em pânico em um espaço confinado sem ter como sair normalmente, seus poderes agiam por instinto. Mais de uma vez ela teve que inventar desculpas esfarrapadas sobre como tinha "conseguido sair" de um elevador travado ou de um banheiro com a porta emperrada.
 
+
+</details>
+
 ## A Sofia de Hoje
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Seis meses depois do sequestro, Sofia ainda é a mesma garota teimosa e cabeça-dura de sempre - talvez até mais. Ela discute mais com os professores, questiona mais as regras, e se recusa a se conformar com as expectativas de seus pais sobre quem ela deveria ser. Mas agora há camadas adicionais de complexidade.
 Ela ainda tem aquele dom natural com números e análise que a tornava tão promissora como futura executiva corporativa. Às vezes, quase sem querer, ela se pega fazendo cálculos complexos ou identificando padrões em dados. Mas ela deliberadamente sufoca essas habilidades, como se usá-las fosse uma traição aos seus princípios. Suas notas permanecem medíocres não por falta de capacidade, mas por escolha consciente.
@@ -77,7 +116,14 @@ E Sofia? Sofia ainda está tentando descobrir quem ela é neste novo mundo onde 
 Ela vê a hipocrisia de sua situação - vive confortavelmente graças ao sucesso corporativo de seu pai, protegida das duras realidades que a maioria dos cidadãos de Coronado City enfrenta, enquanto critica o sistema que lhe proporciona essa segurança. Mas ela está começando a entender que a mudança não vem de dentro do sistema - vem de pessoas dispostas a serem diferentes, a recusarem o caminho fácil, mesmo quando isso significa decepcionando aqueles que amam.
 Por enquanto, isso terá que ser suficiente.
 
+
+</details>
+
 ## Sessões em que aparece
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 - [[S02E17 - Sob a Pele]]
 - [[S02E18 - Onde os Sonhos Escapam]]
@@ -85,3 +131,6 @@ Por enquanto, isso terá que ser suficiente.
 - [[S02E22 - Cacos de Realidade]]
 - [[S02E24 - Depois do Ataque]]
 - [[S02E26 - Prisioneiras de mundos distintos]]
+
+
+</details>
