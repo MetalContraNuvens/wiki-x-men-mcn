@@ -20,5 +20,6 @@ Esta é a wiki da minha mesa de RPG **X-Men**. A história começa em **1997**, 
 - [[Personagens/index|Personagens de Jogador]] — índice de protagonistas.
 - [[NPCs|NPCs]] — índice de personagens não jogadores.
 - [[Sistemas/index|Sistemas]] — regras e feitos aprovados para divulgação.
+- [[Glossário|Glossário]] — termos da campanha e do sistema, com definição curta e link para a página de origem.
 
 > **Estado dos registros:** as páginas individuais incluem as lores dos personagens jogadores liberadas para leitura. Fichas mecânicas e material reservado permanecem fora desta wiki.
