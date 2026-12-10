@@ -105,7 +105,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você usa sua crueldade e presença esmagadora para oprimir suas vítimas, ferindo e torturando sua com as próprias mãos._
 >
 > _Sistema:_ Quando você fizer uma iniciativa de Coação em um alvo preso e indefeso, você também acumula os benefícios de Tagarelar por grau de sucesso.
-> ---
 >
 
 > [!note]- 🕸 Manipulação
@@ -140,7 +139,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você conduz artimanhas sem deixar rastros, costurando pistas verdadeiras e falsas para manter seus aliados e inimigos na sombra._
 >
 > _Sistema:_ Se alguém usar Lógica para desvendar uma trama que você está envolvido e não superar também sua Atuação Passiva, mesmo quando bem sucedido contra a dificuldade padrão para entender a trama, jamais ligará o esquema a você. Além disso, caso um jogador queime 1PD para passar neste teste, você pode fazer um teste Entrópico de Manipulação com Atuar para Negar os efeitos queima de um Ponto de Destino de outro personagem.
-> ---
 >
 > ### SOFISTA
 >
@@ -171,7 +169,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Seu companheiro animal não é só um guardião mas também uma arma._
 >
 > _Sistema:_ Seu animal recebe uma nova iniciativa de intriga "Mostrar os Dentes". Em uma intriga onde a fera está presente e faça parte da interação de forma ameaçadora como forma de apoio ao seu companheiro. Teste de Atletismo com Força contra Passivo de Coragem. Falha Crítica: -2B nas manobras de influência do aliado até o final da intriga. Falha: Sem Efeito. 1 grau de sucesso: Some metade da sua graduação em Atletismo arredondado para baixo por grau de sucesso de Mostrar os Dentes. 2 graus de sucesso: +1B de Apoio para cada graduação em Intimidar. 3 graus de sucesso: O interlocutor terá a menor VP, caso vocês estejam usando Tratamentos diferentes com ele. 4 graus de sucesso: Seu aliado pode usar a sua Influência naquela manobra no lugar da dele.
-> ---
 >
 
 > [!note]- 🔤 Idioma
@@ -198,7 +195,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você consegue extrair as informações que você quer em um texto sem ler ele completamente._
 >
 > _Sistema:_ Você pode reduzir o tempo de leitura de livros para 1h por dia ou 3 horas contínuas durante um único dia para reduzir a Dificuldade do teste de Pesquisa para 15, 9 ou 3.
-> ---
 >
 > ### LEITOR VORAZ
 >
@@ -233,7 +229,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você consegue determinar a personalidade de uma pessoa com base em suas ações._
 >
 > _Sistema:_ Você desvenda um traço de personalidade (motivação/objetivo/vicio/virtude) do interlocutor por grau de sucesso na iniciativa de Diplomata Cauteloso. A ordem que é revelado é a característica mais proeminente do interlocutor no Diálogo. Além disso, sempre que o oponente aceitar frustrações em uma intriga, você descobre o traço de personalidade que usado mesmo se ainda não havia sido revelado. Sempre que você souber todos os traços de personalidade de um interlocutor em uma intriga favorável a estes traços, ignore as Astúcia na DI do interlocutor.
-> ---
 >
 > ### DIPLOMATA CAUTELOSO
 >
@@ -282,7 +277,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você enfrentou perigos inimagináveis e desafios que dobrariam a vontade de muitos, mas sua determinação e bravura são inabaláveis. Sua presença em si é um ato de desafio e inspiração para aqueles que valorizam a liberdade e a resistência contra a adversidade._
 >
 > _Sistema:_ Você pode aceitar uma frustração por turno de intriga para resistir a influências de intriga, mesmo quando não for contrário aos seus traços de personalidade (motivação/objetivo/vicio/virtude), contra para resistir a intimidação ou qualquer outra manobra que receba bônus por uma iniciativa de intriga contra a sua Coragem Passiva.
-> ---
 >
 > ### NERVOS DE AÇO
 >
@@ -419,7 +413,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Exige Agilidade 4_
 >
 > _Sistema:_ Você pode substituir seu teste de Atletismo com Força por Agilidade com Rapidez ao Coagir alguém utilizando sua agilidade ao manipular objetos cortantes. Além disso, com 3 Graus de sucesso você pode fazer Intriga Rápida com Agilidade.
-> ---
 > _Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-matria.travelrpg.com/p/qualidades-social.html), adaptado para X-Men 97 / Coronado City 1997._
 >
 > ### TEMIDO
