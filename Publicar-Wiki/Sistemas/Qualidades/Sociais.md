@@ -22,14 +22,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Sempre que você rolar um teste de Persuasão, receba +1R1 para cada graduação em Charme. Além disso, você pode influenciar com Persuasão mesmo quando estiver Desgostoso com o Interlocutor.
 >
-> ### ASSUSTADOR
->
-> _Exige em Intimidar_
->
-> _Você assusta as pessoas._
->
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Atletismo nas suas manobras de Intimidar. Além disso receba +1R1 para cada duas graduações em Atletismo em todos os testes de Intimidar.
->
 > ### CARISMÁTICO
 >
 > _Exige Persuasão 3 e Manipulação 3_
@@ -37,66 +29,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você sabe usar sua personalidade forte do melhor modo possível._
 >
 > _Sistema:_ Escolha três especialidades de Persuasão. Adicione +2 ao resultado de qualquer teste envolvendo estas especialidades.
->
-> ### CONVINCENTE
->
-> _Exige em Convencer_
->
-> _Você passa confiança em suas palavras._
->
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Vontade nas suas manobras de Convencer. Além disso receba +1R1 para cada duas graduações em Vontade em todos os testes de Convencer.
->
-> ### FASCINANTE
->
-> _A força de sua personalidade é tamanha que as outras pessoas têm dificuldade de resistir a suas ordens._
->
-> _Sistema:_ Aumente em +1 a Influência de todas as especialidades na qual você possua a qualidade [Carismático](#carismático).
->
-> ### INFLUÊNCIA DURADOURA
->
-> _Aqueles que são influenciados por você, sentem o peso de suas palavras a todo momento._
->
-> _Sistema:_ Sempre que o alvo de uma intriga sua sofrer uma intriga contrária (que tem como consequência desfazer a sua intriga), a intriga contrária sofre -1 grau de sucesso em cada rolagem. Além disso, suas intrigas temporárias (como charme, provocar e sedução), duram o dobro do tempo.
->
-> ### MAGNÉTICO
->
-> _Exige em Charme_
->
-> _Você cultiva alianças e amizades rapidamente._
->
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Status nas suas manobras de Charme. Além disso receba +1R1 para cada duas graduações em Status em todos os testes de Charme.
->
-> ### MEXERIQUEIRO
->
-> _Exige em Incitar_
->
-> _Você é um fofoqueiro e intrigueiro perigoso._
->
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Conhecimento nas suas manobras de Incitar. Além disso receba +1R1 para cada duas graduações em Conhecimento em todos os testes de Incitar.
->
-> ### NEGOCIADOR
->
-> _Exige em Barganha_
->
-> _Você negocia com maestria._
->
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Percepção nas suas manobras de Barganha. Além disso receba +1R1 para cada duas graduações em Percepção em todos os testes de Barganha.
->
-> ### OFENSIVO
->
-> _Exige em Provocar_
->
-> _Você é uma máquina de proferir insultos._
->
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Manipulação nas suas manobras de Provocar. Além disso receba +1R1 para cada duas graduações em Manipulação em todos os testes de Provocar.
->
-> ### SEDUTOR
->
-> _Exige em Seduzir_
->
-> _Você sabe excitar as pessoas._
->
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Persuasão nas suas manobras de Seduzir. Além disso receba +1R1 para cada duas graduações em Persuasão em todos os testes de Seduzir.
 >
 > ### TORTURADOR
 >
@@ -107,19 +39,78 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Sistema:_ Quando você fizer uma iniciativa de Coação em um alvo preso e indefeso, você também acumula os benefícios de Tagarelar por grau de sucesso.
 >
 
+> ### ASSUSTADOR
+>
+> _Exige Carismático em Intimidar_
+>
+> _Você assusta as pessoas._
+>
+> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Atletismo nas suas manobras de Intimidar. Além disso receba +1R1 para cada duas graduações em Atletismo em todos os testes de Intimidar.
+>
+> ### CONVINCENTE
+>
+> _Exige Carismático em Convencer_
+>
+> _Você passa confiança em suas palavras._
+>
+> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Vontade nas suas manobras de Convencer. Além disso receba +1R1 para cada duas graduações em Vontade em todos os testes de Convencer.
+>
+> ### FASCINANTE
+>
+> _Exige Carismático_
+> _A força de sua personalidade é tamanha que as outras pessoas têm dificuldade de resistir a suas ordens._
+>
+> _Sistema:_ Aumente em +1 a Influência de todas as especialidades na qual você possua a qualidade [Carismático](#carismático).
+>
+> ### MAGNÉTICO
+>
+> _Exige Carismático em Charme_
+>
+> _Você cultiva alianças e amizades rapidamente._
+>
+> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Status nas suas manobras de Charme. Além disso receba +1R1 para cada duas graduações em Status em todos os testes de Charme.
+>
+> ### MEXERIQUEIRO
+>
+> _Exige Carismático em Incitar_
+>
+> _Você é um fofoqueiro e intrigueiro perigoso._
+>
+> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Conhecimento nas suas manobras de Incitar. Além disso receba +1R1 para cada duas graduações em Conhecimento em todos os testes de Incitar.
+>
+> ### NEGOCIADOR
+>
+> _Exige Carismático em Barganha_
+>
+> _Você negocia com maestria._
+>
+> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Percepção nas suas manobras de Barganha. Além disso receba +1R1 para cada duas graduações em Percepção em todos os testes de Barganha.
+>
+> ### OFENSIVO
+>
+> _Exige Carismático em Provocar_
+>
+> _Você é uma máquina de proferir insultos._
+>
+> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Manipulação nas suas manobras de Provocar. Além disso receba +1R1 para cada duas graduações em Manipulação em todos os testes de Provocar.
+>
+> ### SEDUTOR
+>
+> _Exige Carismático em Seduzir_
+>
+> _Você sabe excitar as pessoas._
+>
+> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Persuasão nas suas manobras de Seduzir. Além disso receba +1R1 para cada duas graduações em Persuasão em todos os testes de Seduzir.
+>
+> ### INFLUÊNCIA DURADOURA
+>
+> _Exige Fascinante_
+> _Aqueles que são influenciados por você, sentem o peso de suas palavras a todo momento._
+>
+> _Sistema:_ Sempre que o alvo de uma intriga sua sofrer uma intriga contrária (que tem como consequência desfazer a sua intriga), a intriga contrária sofre -1 grau de sucesso em cada rolagem. Além disso, suas intrigas temporárias (como charme, provocar e sedução), duram o dobro do tempo.
+>
+
 > [!note]- 🕸 Manipulação
-> ### ARDILOSO
->
-> _Você usa sua astúcia e duplicidade para fazer seus inimigos fecharem acordos que nunca serão pagos._
->
-> _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Convencer ou Barganhar, você trata os dados de bônus como dados de teste.
->
-> ### DESAFIADOR
->
-> _Sua presença e palavras carregam um peso ameaçador que desafia qualquer adversário._
->
-> _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Intimidação ou Provocar, você trata os dados de bônus como dados de teste.
->
 > ### DISSIMULADO
 >
 > _Exige Atuar 1B_
@@ -128,29 +119,48 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Sempre que você rolar um teste de Manipulação, receba +1R1 para cada graduação em Atuar. Além disso, aumente seu resultado passivo de Atuar em um valor igual a sua graduação em Astúcia.
 >
+> ### ARDILOSO
+>
+> _Exige Dissimulado_
+> _Você usa sua astúcia e duplicidade para fazer seus inimigos fecharem acordos que nunca serão pagos._
+>
+> _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Convencer ou Barganhar, você trata os dados de bônus como dados de teste.
+>
+> ### DESAFIADOR
+>
+> _Exige Dissimulado_
+> _Sua presença e palavras carregam um peso ameaçador que desafia qualquer adversário._
+>
+> _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Intimidação ou Provocar, você trata os dados de bônus como dados de teste.
+>
 > ### IMPASSÍVEL
 >
+> _Exige Dissimulado_
 > _Enterrando fundo seus sentimentos, você esconde suas verdadeiras motivações de seus oponentes._
 >
 > _Sistema:_ Você pode influenciar com Manipulação mesmo quando estiver Afável com o Interlocutor. Além disso, sempre que seu interlocutor sofrer uma Falha em Sentir Motivação sofre os efeitos de uma Falha Crítica e você recebe +1B nos testes de Manipulação naquela intriga.
 >
-> ### INTRIGA DIFUSA
->
-> _Você conduz artimanhas sem deixar rastros, costurando pistas verdadeiras e falsas para manter seus aliados e inimigos na sombra._
->
-> _Sistema:_ Se alguém usar Lógica para desvendar uma trama que você está envolvido e não superar também sua Atuação Passiva, mesmo quando bem sucedido contra a dificuldade padrão para entender a trama, jamais ligará o esquema a você. Além disso, caso um jogador queime 1PD para passar neste teste, você pode fazer um teste Entrópico de Manipulação com Atuar para Negar os efeitos queima de um Ponto de Destino de outro personagem.
->
 > ### SOFISTA
 >
+> _Exige Dissimulado_
 > _Você usa sua retórica para induzir ao erro, apresentada com aparente lógica e sentido, mas com fundamentos contraditórios e com a intenção de enganar._
 >
 > _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Convencer ou Intimidar, você trata os dados de bônus como dados de teste.
 >
 > ### TRAIÇOEIRO
 >
+> _Exige Dissimulado_
 > _Você usa sua astúcia e duplicidade para ludibriar seus inimigos._
 >
 > _Sistema:_ Durante uma intriga, quando você fizer um teste de Manipulação para usar Incitar ou Provocar, você trata os dados de bônus como dados de teste.
+>
+
+> ### INTRIGA DIFUSA
+>
+> _Exige Impassível_
+> _Você conduz artimanhas sem deixar rastros, costurando pistas verdadeiras e falsas para manter seus aliados e inimigos na sombra._
+>
+> _Sistema:_ Se alguém usar Lógica para desvendar uma trama que você está envolvido e não superar também sua Atuação Passiva, mesmo quando bem sucedido contra a dificuldade padrão para entender a trama, jamais ligará o esquema a você. Além disso, caso um jogador queime 1PD para passar neste teste, você pode fazer um teste Entrópico de Manipulação com Atuar para Negar os efeitos queima de um Ponto de Destino de outro personagem.
 >
 
 > [!note]- 🏇 Lidar com Animais
@@ -171,6 +181,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Sistema:_ Seu animal recebe uma nova iniciativa de intriga "Mostrar os Dentes". Em uma intriga onde a fera está presente e faça parte da interação de forma ameaçadora como forma de apoio ao seu companheiro. Teste de Atletismo com Força contra Passivo de Coragem. Falha Crítica: -2B nas manobras de influência do aliado até o final da intriga. Falha: Sem Efeito. 1 grau de sucesso: Some metade da sua graduação em Atletismo arredondado para baixo por grau de sucesso de Mostrar os Dentes. 2 graus de sucesso: +1B de Apoio para cada graduação em Intimidar. 3 graus de sucesso: O interlocutor terá a menor VP, caso vocês estejam usando Tratamentos diferentes com ele. 4 graus de sucesso: Seu aliado pode usar a sua Influência naquela manobra no lugar da dele.
 >
 
+
 > [!note]- 🔤 Idioma
 > ### CONFUNDIR
 >
@@ -187,14 +198,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você é rápido com as palavras._
 >
 > _Sistema:_ Receba os Efeitos de Idioma em qualquer Iniciativa de Intriga no mesmo grau de sucesso da iniciativa de Etiqueta.
->
-> ### LEITOR DINÂMICA
->
-> _Exige Decifrar 2B_
->
-> _Você consegue extrair as informações que você quer em um texto sem ler ele completamente._
->
-> _Sistema:_ Você pode reduzir o tempo de leitura de livros para 1h por dia ou 3 horas contínuas durante um único dia para reduzir a Dificuldade do teste de Pesquisa para 15, 9 ou 3.
 >
 > ### LEITOR VORAZ
 >
@@ -221,23 +224,16 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Sistema:_ Você pode ler qualquer idioma no qual possua pelo menos 1 graduação. Quando for exposto a um idioma com o qual não está familiarizado, você pode fazer um teste de Astúcia com Decifrar Formidável (9) para textos na qual você tem tempo para analisar ou Difícil (15) para compreender uma fala espontânea. Em caso de sucesso, você recebe 1 graduação no idioma durante a intriga para cada grau de sucesso no teste.
 >
 
+> ### LEITOR DINÂMICA
+>
+> _Exige Leitor Voraz, Decifrar 2B_
+>
+> _Você consegue extrair as informações que você quer em um texto sem ler ele completamente._
+>
+> _Sistema:_ Você pode reduzir o tempo de leitura de livros para 1h por dia ou 3 horas contínuas durante um único dia para reduzir a Dificuldade do teste de Pesquisa para 15, 9 ou 3.
+>
+
 > [!note]- 💡 Sentir Motivação
-> ### ANÁLISE DE PERFIL
->
-> _Exige Astúcia 6, Empatia 2B_
->
-> _Você consegue determinar a personalidade de uma pessoa com base em suas ações._
->
-> _Sistema:_ Você desvenda um traço de personalidade (motivação/objetivo/vicio/virtude) do interlocutor por grau de sucesso na iniciativa de Diplomata Cauteloso. A ordem que é revelado é a característica mais proeminente do interlocutor no Diálogo. Além disso, sempre que o oponente aceitar frustrações em uma intriga, você descobre o traço de personalidade que usado mesmo se ainda não havia sido revelado. Sempre que você souber todos os traços de personalidade de um interlocutor em uma intriga favorável a estes traços, ignore as Astúcia na DI do interlocutor.
->
-> ### DIPLOMATA CAUTELOSO
->
-> _Exige Astúcia 5_
->
-> _Extensa experiência com negociações lhe concede uma vantagem quando você analisa seu oponente antes de agir._
->
-> _Sistema:_ Em um diálogo onde há interpretação para usar tanto Sentir Motivação quanto Ponderar, você pode fazer um teste de Astúcia com Empatia contra o Passivo de Atuar do oponente. Para cada grau de sucesso você pode acumular os efeitos de Sentir Motivação e Ponderar.
->
 > ### EMPÁTICO
 >
 > _Exige Empatia 1B_
@@ -246,19 +242,37 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Receba +1R1 para cada graduação em Empatia nos testes de Empatia. Além disso os dados bônus ou dados de testes recebidos por Sentir Motivação podem ultrapassar seu limite de dados.
 >
+> ### DIPLOMATA CAUTELOSO
+>
+> _Exige Empático, Astúcia 5_
+>
+> _Extensa experiência com negociações lhe concede uma vantagem quando você analisa seu oponente antes de agir._
+>
+> _Sistema:_ Em um diálogo onde há interpretação para usar tanto Sentir Motivação quanto Ponderar, você pode fazer um teste de Astúcia com Empatia contra o Passivo de Atuar do oponente. Para cada grau de sucesso você pode acumular os efeitos de Sentir Motivação e Ponderar.
+>
 > ### INTUIÇÃO
 >
+> _Exige Empático_
 > _Você é guiado pelo seu subconsciente ao lidar com as pessoas. O que lhe da a clareza de prestar atenção a suas motivações e naturezas._
 >
 > _Sistema:_ Transforme todos os dados bônus de Percepção com Empatia em dados de teste.
 >
 > ### LEITURA FRIA
 >
-> _Exige Astúcia 5_
+> _Exige Empático, Astúcia 5_
 >
 > _Você é guiado pela sua lógica e não pela suas emoções ao lidar com as pessoas. O que lhe da a clareza de prestar atenção a suas motivações e naturezas._
 >
 > _Sistema:_ Você pode rolar Astúcia com Empatia no lugar da Percepção com Empatia para Sentir Motivação ou qualquer outra iniciativa de intriga com Percepção com Empatia que não houver dificuldade situacional por visibilidade do interlocutor.
+>
+
+> ### ANÁLISE DE PERFIL
+>
+> _Exige Diplomata Cauteloso, Astúcia 6, Empatia 2B_
+>
+> _Você consegue determinar a personalidade de uma pessoa com base em suas ações._
+>
+> _Sistema:_ Você desvenda um traço de personalidade (motivação/objetivo/vicio/virtude) do interlocutor por grau de sucesso na iniciativa de Diplomata Cauteloso. A ordem que é revelado é a característica mais proeminente do interlocutor no Diálogo. Além disso, sempre que o oponente aceitar frustrações em uma intriga, você descobre o traço de personalidade que usado mesmo se ainda não havia sido revelado. Sempre que você souber todos os traços de personalidade de um interlocutor em uma intriga favorável a estes traços, ignore as Astúcia na DI do interlocutor.
 >
 
 > [!note]- 🔥 Vontade
@@ -270,14 +284,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Você pode aceitar uma frustração por turno de intriga para resistir a influências de intriga, mesmo quando não for contrário aos seus traços de personalidade (motivação/objetivo/vicio/virtude), quando você sabe que o resultado da intriga fizer você trair sua fé. Além disso você pode recuperar uma frustração sempre que reforçar sua fé.
 >
-> ### INDOMÁVEL
->
-> _Exige Valente, Coragem 2B_
->
-> _Você enfrentou perigos inimagináveis e desafios que dobrariam a vontade de muitos, mas sua determinação e bravura são inabaláveis. Sua presença em si é um ato de desafio e inspiração para aqueles que valorizam a liberdade e a resistência contra a adversidade._
->
-> _Sistema:_ Você pode aceitar uma frustração por turno de intriga para resistir a influências de intriga, mesmo quando não for contrário aos seus traços de personalidade (motivação/objetivo/vicio/virtude), contra para resistir a intimidação ou qualquer outra manobra que receba bônus por uma iniciativa de intriga contra a sua Coragem Passiva.
->
 > ### NERVOS DE AÇO
 >
 > _Exige Vontade 4_
@@ -285,14 +291,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você não se deixa afetar por gritaria, exaltação ou emoções afloradas._
 >
 > _Sistema:_ Você sempre terá ao mínimo 3 VP, mesmo quando tratado de forma emocional ou animalesca.
->
-> ### OBSTINADO
->
-> _Exige Vontade 5_
->
-> _Você não se deixa levar por retórica._
->
-> _Sistema:_ Sua VP não pode ser reduzida por Etiqueta ou qualquer outra forma.
 >
 > ### TEIMOSO
 >
@@ -303,7 +301,63 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Sistema:_ Aumente sua Compostura em 2 para cada dado de bônus que você designou para Dedicação.
 >
 
+> ### INDOMÁVEL
+>
+> _Exige Valente, Coragem 2B_
+>
+> _Você enfrentou perigos inimagináveis e desafios que dobrariam a vontade de muitos, mas sua determinação e bravura são inabaláveis. Sua presença em si é um ato de desafio e inspiração para aqueles que valorizam a liberdade e a resistência contra a adversidade._
+>
+> _Sistema:_ Você pode aceitar uma frustração por turno de intriga para resistir a influências de intriga, mesmo quando não for contrário aos seus traços de personalidade (motivação/objetivo/vicio/virtude), contra para resistir a intimidação ou qualquer outra manobra que receba bônus por uma iniciativa de intriga contra a sua Coragem Passiva.
+>
+> ### OBSTINADO
+>
+> _Exige Nervos de Aço, Vontade 5_
+>
+> _Você não se deixa levar por retórica._
+>
+> _Sistema:_ Sua VP não pode ser reduzida por Etiqueta ou qualquer outra forma.
+>
+
 > [!note]- 👑 Status
+> ### CORTÊS
+>
+> _Exige Criação 2B_
+>
+> _Você tem modos impecáveis._
+>
+> _Sistema:_ Sempre que você efetuar um teste Etiqueta sem aumento de dificuldade situacional por traje, cheio e sujeira, receba +1B para cada dado Bônus recebido por efeitos de Idioma, os dados Bônus recebidos desta forma podem ultrapassar o limite de dados Bônus de uma rolagem.
+>
+> ### COSMOPOLITA
+>
+> _Exige Conhecimento 4_
+>
+> _Você é familiarizado com pessoas de várias regiões e culturas distintas._
+>
+> _Sistema:_ Você recebe +1B em todos os testes de Persuasão ou Manipulação para interagir com pessoas que não sejam nativas da mesma região que você. Em uma intriga, você pode ignorar qualquer aumento de dificuldade situacional por diferenças culturais.
+>
+> ### MÃE ZELOSA
+>
+> _Exige ser Mãe_
+>
+> _Você é uma mãe raiz, preocupada com o desenvolvimento correto de seus filhos;_
+>
+> _Sistema:_ Receba +1B em testes de intriga com seus filhos. Você pode substituir seu teste de Atletismo com Força por Persuasão com Intimidar sempre que utilizar a manobra Coagir em seus filhos, caso tenha 3 graus de sucesso ou em Coagir, você pode fazer uma intriga Rápida com Persuasão.
+>
+> ### RESPEITADO
+>
+> _Exige Reputação 2B_
+>
+> _Você se orgulha de como é visto e não aceita que sua reputação seja manchada._
+>
+> _Sistema:_ Você pode aceitar uma frustração por turno de intriga para resistir a influências de intriga, mesmo quando não for contrário aos seus traços de personalidade (motivação/objetivo/vicio/virtude), quando você acreditar que o resultado da intriga manchará sua reputação. Além disso você pode recuperar uma frustração sempre que reforçar sua reputação.
+>
+> ### SHOW DE FACAS
+>
+> _Exige Agilidade 4_
+>
+> _Sistema:_ Você pode substituir seu teste de Atletismo com Força por Agilidade com Rapidez ao Coagir alguém utilizando sua agilidade ao manipular objetos cortantes. Além disso, com 3 Graus de sucesso você pode fazer Intriga Rápida com Agilidade.
+> _Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-matria.travelrpg.com/p/qualidades-social.html), adaptado para X-Men 97 / Coronado City 1997._
+>
 > ### ARGUMENTADOR
 >
 > _Exige [[Sistemas/Qualidades Habilidade|Astuto]] e Astúcia 5_
@@ -328,25 +382,9 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Você pode utilizar sua iniciativa de Escudo de Reputação e Tagarelar com um teste de Status com Reputação contra a Dedicação passiva do alvo. Se passar acumule os efeitos de Escudo de Reputação e Tagarelar.
 >
-> ### CORTÊS
->
-> _Exige Criação 2B_
->
-> _Você tem modos impecáveis._
->
-> _Sistema:_ Sempre que você efetuar um teste Etiqueta sem aumento de dificuldade situacional por traje, cheio e sujeira, receba +1B para cada dado Bônus recebido por efeitos de Idioma, os dados Bônus recebidos desta forma podem ultrapassar o limite de dados Bônus de uma rolagem.
->
-> ### COSMOPOLITA
->
-> _Exige Conhecimento 4_
->
-> _Você é familiarizado com pessoas de várias regiões e culturas distintas._
->
-> _Sistema:_ Você recebe +1B em todos os testes de Persuasão ou Manipulação para interagir com pessoas que não sejam nativas da mesma região que você. Em uma intriga, você pode ignorar qualquer aumento de dificuldade situacional por diferenças culturais.
->
 > ### EMINÊNCIA
 >
-> _Exige Reputação 3B_
+> _Exige Respeitado, Reputação 3B_
 >
 > _Você possui uma postura e modo de falar único trazendo confiança e força em suas palavras. Pessoas tendem a seguir as suas ordens e temer o seu julgo._
 >
@@ -368,22 +406,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Durante uma intriga, quando você fizer um teste de Persuasão para usar Intimidar ou Convencer, você trata os dados de bônus como dados de teste.
 >
-> ### MÃE ZELOSA
->
-> _Exige ser Mãe_
->
-> _Você é uma mãe raiz, preocupada com o desenvolvimento correto de seus filhos;_
->
-> _Sistema:_ Receba +1B em testes de intriga com seus filhos. Você pode substituir seu teste de Atletismo com Força por Persuasão com Intimidar sempre que utilizar a manobra Coagir em seus filhos, caso tenha 3 graus de sucesso ou em Coagir, você pode fazer uma intriga Rápida com Persuasão.
->
-> ### OZYMANDIAS
->
-> _Exige Astúcia 6_
->
-> _Meu nome é Ozymandias, rei dos reis: Contemplai as minhas obras, o poderosos e desesperai-vos!_
->
-> _Sistema:_ Exibindo sua superioridade intelectual sobre seus oponentes, você pode fazer uma Intimidação rolando Astúcia com Intimidar.
->
 > ### PENSAMENTO CONTÍNUO
 >
 > _Exige [[Sistemas/Qualidades Habilidade|Palácio Mental]]_
@@ -400,24 +422,9 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Você ganha uma nova Iniciativa de Intriga chamada Estupefazer: Faça a iniciativa de Impor, mas ao invés de alterar Manobras ou Iniciativa, você anular os efeitos da mesma quantidade de Manobra/Iniciativa.
 >
-> ### RESPEITADO
->
-> _Exige Reputação 2B_
->
-> _Você se orgulha de como é visto e não aceita que sua reputação seja manchada._
->
-> _Sistema:_ Você pode aceitar uma frustração por turno de intriga para resistir a influências de intriga, mesmo quando não for contrário aos seus traços de personalidade (motivação/objetivo/vicio/virtude), quando você acreditar que o resultado da intriga manchará sua reputação. Além disso você pode recuperar uma frustração sempre que reforçar sua reputação.
->
-> ### SHOW DE FACAS
->
-> _Exige Agilidade 4_
->
-> _Sistema:_ Você pode substituir seu teste de Atletismo com Força por Agilidade com Rapidez ao Coagir alguém utilizando sua agilidade ao manipular objetos cortantes. Além disso, com 3 Graus de sucesso você pode fazer Intriga Rápida com Agilidade.
-> _Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-matria.travelrpg.com/p/qualidades-social.html), adaptado para X-Men 97 / Coronado City 1997._
->
 > ### TEMIDO
 >
-> _Exige Reputação 3B_
+> _Exige Respeitado, Reputação 3B_
 >
 > _Você se orgulha de sua força e não aceita ser visto como um fraco._
 >
@@ -427,3 +434,11 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 ---
 
 _Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-matria.travelrpg.com/p/qualidades-social.html), adaptado para X-Men 97 / Coronado City 1997._
+> ### OZYMANDIAS
+>
+> _Exige Argumentador e Astúcia 6_
+>
+> _Meu nome é Ozymandias, rei dos reis: Contemplai as minhas obras, o poderosos e desesperai-vos!_
+>
+> _Sistema:_ Exibindo sua superioridade intelectual sobre seus oponentes, você pode fazer uma Intimidação rolando Astúcia com Intimidar.
+>
