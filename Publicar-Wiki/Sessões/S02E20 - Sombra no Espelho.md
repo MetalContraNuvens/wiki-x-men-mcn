@@ -36,7 +36,7 @@ Nos aposentos de Alec na Torre X, o popstar acolhe Bart em colapso pessoal e enf
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
 
-- **O Despertar de Bastien e Consulta ao Senhor X:** Sofia e Nala buscam audiência com Elias Ward para compreender a mutação latente de Bastien manifestada após o atentado em Pacifica. Ward discute as nuances do Gene X e aponta projetos sociais no distrito. Paralelamente, Dante pesquisa arquivos confidenciais na biblioteca da Torre X sobre as conexões entre mutantes e megacorporações como Arasaka e Biotechnica.
+- **O Despertar de Bastien e Consulta ao Senhor X:** Sofia e Nala buscam audiência com Elias Ward para compreender a mutação latente de Bastien manifestada após o atentado em Pacífica. Ward discute as nuances do Gene X e aponta projetos sociais no distrito. Paralelamente, Dante pesquisa arquivos confidenciais na biblioteca da Torre X sobre as conexões entre mutantes e megacorporações como Arasaka e Biotechnica.
 - **A Infiltração Corporativa:** Stephanie visita Alec acompanhada por sua namorada Inkeyes. Ao utilizar ressonância empática, Alec identifica uma assinatura biológica letal e hostil camuflada na visitante.
 - **Massacre na Sala de Segurança:** Inkeyes desvencilha-se do disfarce, invade o centro de vigilância da Torre X, abate guardas de plantão e atira contra Stephanie. Alec, Dante e Sofia intervêm coordenadamente: Dante ergue barreiras e manipula o ambiente, Alec utiliza pressão acústica e Sofia abre portais dimensionais táticos para isolar a assassina e estancar os disparos.
 
@@ -58,8 +58,8 @@ A assassina é encurralada temporariamente na área de segurança enquanto Steph
 <summary>Expandir / recolher</summary>
 
 Roque: Renzen quer fazer honras
-Renzen: Jogo dia 21 do 10, Jogo do Caminhão dos Corações, Mutantes, Jogando, Narrando Rock, Jogando do Bruno, Fernando, Renzen, Eddie, Luiz não aparece, né?
-Roque: e Ed acabou, tá certo não, o Luiz ele não marcou aqui, não pode não
+Renzen: Jogo dia 21 do 10, Jogo do Caminhão dos Corações, Mutantes, Jogando, Narrando Roque, Jogando do Bruno, Fernando, Renzen, Eddie, Luiz não aparece, né?
+Roque: e Edilson acabou, tá certo não, o Luiz ele não marcou aqui, não pode não
 Renzen: é isso aí nome da sessão em 92 já tinha um pouco um celular com câmera porra acho que o primeiro
 Roque: tá, beleza, Bruno, o que que tu lembra
 Fernando: E o nome da sessão é Enfim, uma sessão tranquila
@@ -75,8 +75,8 @@ Roque: foi, isso
 Bruno: Aí teve toda a gente vindo lá de combate, né, pra não ser afetado lá pela chama,
 Roque: o último
 Bruno: de sair pelo portal, ali pelos portais do Haines e tal.
-Roque: isso o Ed quase matou o camarada lá
-Bruno: O Ed quase matou o cara, mas criou lá a câmara dos saedins pra recuperar ele. Eu lembro da minha participação pegando o poder do Elias e conseguindo operar a câmara para salvar o cara e nisso chegou a ninguém questionou sobre o que estava acontecendo a gente trocou uma ideia com ela ela convidou a galera para conhecer o o clubinho dela isso
+Roque: isso o Edilson quase matou o camarada lá
+Bruno: O Edilson quase matou o cara, mas criou lá a câmara dos saedins pra recuperar ele. Eu lembro da minha participação pegando o poder do Elias e conseguindo operar a câmara para salvar o cara e nisso chegou a ninguém questionou sobre o que estava acontecendo a gente trocou uma ideia com ela ela convidou a galera para conhecer o o clubinho dela isso
 Roque: mas ao invés de ficar lá e conhecer você preferiu abrir um portal e voltar pra voltar pra Torre X aí eu até já narrei um jogo lá com eles mas o teu jogo acabou quando a Ninguém foi levar os outros a Marianne e o Dante lá pra conhecer os Morlocks, você não foi conhecer os Morlocks você só abriu um portal e retornou pra o teu alojamento. Vai lá pra Turre X, que tu falou, pro teu alojamento, né? Tá. Então, a cena começa exatamente daí, tá? Eu não quero avançar o tempo, não. Vou começar exatamente de onde parou. A fenda neon colapsando assim que o Alec pisa nos seus aposentos lá no alojamento da área X. E no mesmo instante que você passa pela aquela membrana de energia do portal, o teu sinal ali do celular começa a receber, volta a rede do teu celular e ele vibra com várias mensagens represadas que estavam ali. Ao mesmo tempo você repara quando, assim que a luz do Portal Neon desaparece, que a tua secretária eletrônica, estamos em 1997 ainda, a tua secretária eletrônica tem uma luz vermelha piscando, indicando mensagens.
 Bruno: sim ok cara vou dar atenção para isso então eu assim como o Bruno assim como o Bruno Alec
 Roque: O que primeiro? O celular?
@@ -146,7 +146,7 @@ Roque: E aí, olha só, não importa a ordem que tu dá para ele. você só tem 
 Bruno: É aquela mensagem ali que eu tinha definido. Segura a onda. Eu vou pra casa logo mais e a gente
 Roque: entendeu? Tá. Ok, cara, mas tu só precisava de um grau mesmo, porque ela só precisava de um turno para fazer isso. O celular. E deu certo. Ele vai fazer e acabou, e não tem importância mais, e o toca-fita continua tocando.
 Bruno: Continua vai. Gostoso. Não parece prioritário, segue. Tá, tá. Lá vem. Acabou? Cara, eu
-Roque: A segunda mensagem, cara, que tem gravada ali, é o Otto. O Otto diz assim, ele fala Paz, Alec Estive na feira noturna Em Pacifica, com uma galera muito elevada Eles estão sofrendo Com tanta energia Negativa Descarregada ali pelos obsessores Do sistema, tá me entendendo? Eu falei com um griot deles Que me apresentou um poeta Chamado Santorua E conversamos profundamente E eu entendi uma coisa Se a gente vai tocar naquele mesmo chão, manchado de sangue, o Santorua tem que abrir o show com a gente, naquele palco, e mandar o som dele. É a única forma da gente limpar as energias daquele lugar, não concorda? Alec, alô, caiu? Ah, é a secretária eletrônica. Mau aí, gastando a sua fita toda. Vou levar ele no ensaio para apresentar para a galera, espero que me apoie. paz aí toca ali de novo, né, e começa um próximo ali com o Julian, cara e ele fala assim olha aqui, eu não quero saber de prefeitura e tô pouco me lixando pro Japão mas o meu problema é com você você tá agindo estranho há semanas fazendo jogo duplo nos bastidores primeiro você desaparece e depois toma decisão pela banda sem nem olhar a gente nos olhos que porra que tá acontecendo? desliga e acabou ali cara ainda bora tem SMS que aparece que a fita acabou ela para do isso tem um
+Roque: A segunda mensagem, cara, que tem gravada ali, é o Otto. O Otto diz assim, ele fala Paz, Alec Estive na feira noturna Em Pacífica, com uma galera muito elevada Eles estão sofrendo Com tanta energia Negativa Descarregada ali pelos obsessores Do sistema, tá me entendendo? Eu falei com um griot deles Que me apresentou um poeta Chamado Santorua E conversamos profundamente E eu entendi uma coisa Se a gente vai tocar naquele mesmo chão, manchado de sangue, o Santorua tem que abrir o show com a gente, naquele palco, e mandar o som dele. É a única forma da gente limpar as energias daquele lugar, não concorda? Alec, alô, caiu? Ah, é a secretária eletrônica. Mau aí, gastando a sua fita toda. Vou levar ele no ensaio para apresentar para a galera, espero que me apoie. paz aí toca ali de novo, né, e começa um próximo ali com o Julian, cara e ele fala assim olha aqui, eu não quero saber de prefeitura e tô pouco me lixando pro Japão mas o meu problema é com você você tá agindo estranho há semanas fazendo jogo duplo nos bastidores primeiro você desaparece e depois toma decisão pela banda sem nem olhar a gente nos olhos que porra que tá acontecendo? desliga e acabou ali cara ainda bora tem SMS que aparece que a fita acabou ela para do isso tem um
 Bruno: falou que tem um terminal de um terminal, tem um monitor né junto. Beleza. Eu vou eu vou tocar
 Roque: terminal ali em cima não é do da do aparelho ele tá na parede ele é outro aparelho que parece que é integrado o sistema do prédio entendeu tá isso que você quer qual o propósito que que tu vai dar
 Bruno: no terminal e quero, cara, quero olhar e falar e me comunicar visualmente com o Elias Ward.
@@ -324,7 +324,7 @@ Bruno: Apresentar o Bart, cara. Ah não, apresentar assim, desculpa.
 Roque: o código dele até funcionou aqui
 Bruno: Apresentar o apresentar assim.
 Roque: que eu testei. Aceito também
-Bruno: Uhum, Bart Galvani. Me ajuda aí, eu preciso relembrar da intriga. O que você acha que vale mais a pena pra mim?
+Bruno: Uhum, Bartholomeu Galvani. Me ajuda aí, eu preciso relembrar da intriga. O que você acha que vale mais a pena pra mim?
 Roque: reputação, porque eu sou o queridinho e tal se quiser fazer como iniciativa reputação reputação teu teste é melhor
 Bruno: É, a reputação da minha testa é bem boa, mas quais são os efeitos disso na intriga?
 Roque: vou ler detalhadamente aqui pra não falar merda falar merda é propriedade
@@ -465,7 +465,7 @@ Renzen: E eu fecho o portal quando o travesseiro passa. É, Oneira, é... Depois
 Fernando: Tá bom.
 Renzen: Se for o travesseiro que eu tiver escrito, o que eu escrevi, quer dizer que ele existe em todos os seus sonhos, não só naquele sonho. Você está entendendo o que eu quero dizer? Que os seus sonhos são todos iguais, é tudo o mesmo sonho, é tudo o mesmo lugar, ou cada sonho é um lugar diferente?
 Roque: Jogar um travesseiro pra cima Por mais que seja fácil E uma criança faça isso Eu vou pedir um teste de pontaria com arremesso
-Renzen: Se tiver muito alto, eu abaixo o portal, Rock. Não seja por isso.
+Renzen: Se tiver muito alto, eu abaixo o portal, Roque. Não seja por isso.
 Roque: Então tu abaixa o portal e passa o portal com a mão Me declara que vai fazer isso
 Renzen: Eu tenho que falar, porque eu baixo um pouco o portal, mas eu não passo com a mão porque
 Roque: Tá
@@ -525,7 +525,7 @@ Fernando: Porque elas são minhas amigas E é o tipo de coisa que ela faria
 Roque: não, não, apoiar elas é legal
 Fernando: Ah, isso é o tipo de coisa
 Roque: mas você se expor ali com pijama, negócio, você ainda tem 16 anos Fernando eu vou pedir um teste difícil de coragem
-Fernando: Que se vê num filme de adolescente Rock
+Fernando: Que se vê num filme de adolescente Roque
 Roque: então, pô, faz o teste difícil
 Fernando: Mas enfim, claro que sim
 Roque: não é alguém com pouca vontade faz uma pessoa com bastante vontade faz teste difícil de coragem eu não pedi heróico, pedi difícil aí, conseguiu você pode fazer isso só pra deixar claro, você não tá fazendo os cabos serguidos, quando você faz você fica, ai meu Deus, o que eu tô fazendo aqui? eu sou maluca, mas tu fez, tá?
@@ -607,7 +607,7 @@ Roque: Aí tu viu que ele... Caraca, Nalu, o que aconteceu? Como é que foi? Aí
 Fernando: Parece que você anda bem entretido e faz sentido.
 Roque: Aí ele diz assim, não, eu não confio neles. Eu imagino que seja tudo mentira. Eu estava para te pedir um celular para ligar para a galera lá para saber o que aconteceu.
 Fernando: Que galera...
-Roque: aí ele diz pra Pacifica pros Lefantones pros meus chums
+Roque: aí ele diz pra Pacífica pros Lefantones pros meus chums
 Fernando: Que elefantones baixem. Você já não sabe que eles estão junto com com o outro? Você acha que eles vão
 Roque: aí ele diz
 Fernando: falar alguma coisa pra você, sendo que você tá aqui numa maca e eles estão lá com o outro mandando neles?
@@ -628,7 +628,7 @@ Fernando: Eu falo, bom, a ideia
 Roque: o Santorua
 Fernando: que o meu irmão teve junto com o... Como é mesmo o nome daquele menino que canta no Santorua?
 Roque: o teu irmão é o
-Fernando: Isso. Eles queriam fazer um show pra divulgar, um show de rua pra divulgar, enfim pacífica e falar, uma forma de também falar sobre os problemas daqui enfim, eles organizaram
+Fernando: Isso. Eles queriam fazer um show pra divulgar, um show de rua pra divulgar, enfim Pacífica e falar, uma forma de também falar sobre os problemas daqui enfim, eles organizaram
 Roque: então o Mael também tava lá, ele tá bem
 Fernando: tá, ele tá bem eles foram pra lá e... se acalma
 Roque: alguém
@@ -643,7 +643,7 @@ Roque: é um buff, tu vai fazer intriga normal mas tu tem esse buff aí tu faz s
 Fernando: E tranquilizando. Então, assim, nós fomos lá, fizemos a apresentação, mas, como você sabe, do lado de cá, eles têm algumas leis mais rígidas, talvez, não sei. E também não é como se...
 Roque: eles são os filhos da puta não precisa amenizar
 Fernando: É, de certa forma, sim. E, bom, eles acharam que a gente estava infringindo alguma lei e houve um confronto entre nós e eles. virou um tumulto, correria, muita bomba de fumaça, muito, enfim, tudo, e as pessoas correram, e não sei muito bem quantos se machucaram do lado de cá ou do lado de lá, é, eu sei, claro que eu voltei, eu fui parar num, se acalma, tá, respira,
-Roque: você não voltou mais pra Pacifica depois disso e o que tu ficou sabendo?
+Roque: você não voltou mais pra Pacífica depois disso e o que tu ficou sabendo?
 Fernando: eu fui parar em um banheiro do metrô e não foi muito agradável, sabe? porque aquilo ficou me dando um sentimento muito ruim de não poder fazer nada de impotência enfim, conto tudo isso e falo assim, em algum momento eu não sei como, mas eu dormi só que eu não dormi eu fui parar em outro lugar E esse lugar, eu conseguia fazer coisas. E eu descobri que esse lugar estava ligado aqui. A realidade é isso. A eu e você agora, por exemplo. E foi através disso que eu soube que você tinha tomado um tiro. Então, eu pedi para te resgatarem depois.
 Roque: Aí, pediu pra quem?
 Fernando: Para a dona... Como é o nome dela? Deixa eu achar aqui ela aqui em cima, porque é...
@@ -746,7 +746,7 @@ Fernando: Pra ele, tratamento informal
 Roque: O teu tratamento informal
 Fernando: Tá, isso mesmo
 Roque: e isso. Aí tu rola quatro vezes. Ele não tem chance, cara. Tá tranquilo. Ele... Tu vai acalmar ele. Tu fez isso. Ele deixou você pegar o notebook e ele vai... E tu falou ali e ele... Tá, vou tentar descansar. Eu acho que eu tô... Eu não tô pensando direito.
-Fernando: Rock tá aí, caiu?
+Fernando: Roque tá aí, caiu?
 Roque: Porra, tô... Tô vendo aqui. Tu dá
 Fernando: Não, e nada de brincar com essa sombra
 Roque: três nays nele. tá tranquilo, cara ele permitiu, ele deixou você botar o notebook dele um pouco afastado dele ali no quarto ele vai tentar descansar um pouco a luz já tá apagada, é só você fechar a percepção e ir embora
@@ -847,19 +847,19 @@ Fernando: Sofia! O que é isso?
 Roque: mas aqui senhor X é como para ele ser tratado, já que eu não vejo esse trabalho como um trabalho sabe, essa parte não é como um trabalho ali diz assim
 Fernando: Senhor X Eu tenho algum sonho, sabe, Senhor X?
 Roque: o seu, como eu dizia no seu nivelamento eu percebi que que seus seu GNX lhe permitiria uma capacidade telepática profunda de afetar a psique das pessoas até mesmo em nível subconsciente. Era algo que eu imaginava que você desenvolveria com algum tempo de treinamento, já que os sonhos podem acessar a camada da nossa mente que nós não controlamos. E já foi estudado como o GNX, e já foi vastamente estudado aqui na X-Corp como o GNX está atrelado às nossas experiências aos nossos traumas à nossa vivência e ao nosso subconsciente aí ele diz assim então então eu esperava algo assim de você eu esperava mesmo algo assim de você, Oneira aí ela é gostaria de trabalhar mais esses seus donos
-Fernando: Entre eles, ajudar mais o povo de Pacifica.
+Fernando: Entre eles, ajudar mais o povo de Pacífica.
 Roque: tem sonho aí ele diz, nossa
 Fernando: É claro que eu tenho vontade de desenvolver mais e trabalhar aqui, por exemplo, ajudando a curar as pessoas, sabe? Na clínica. Mas eu também, como eu falei, tenho esse sonho de ajudar E pra isso eu gostaria de saber se o senhor também pode ajudar o meu povo De alguma forma, enquanto eu ajudo aqui, basicamente o seu povo também Uma clínica, senhor X
 Roque: você também é você faz parte dessa você faz parte disso tudo você também é é o seu povo também, os mutantes
-Fernando: Uma clínica em Pacifica, pra atender as pessoas com mais qualidade E mais, ajudar até que elas tenham mais saúde Se o senhor fizer isso, então eu adoraria ajudar aqui também.
-Roque: aí ele assente ele fez assim, é claro mas uma clínica em Pacifica transcende a questão de simplesmente ter dinheiro eu já tenho conversado com o Richard com relação às eleições dele ajudado ele na campanha e como você sabe a situação da maioria das propriedades que existem em Pacifica é ilegal então mesmo que então para adquirir um local ou mesmo começar um novo empreendimento em Pacífico passa pelos direitos dos antigos proprietários antes das ocupações ilegais.
+Fernando: Uma clínica em Pacífica, pra atender as pessoas com mais qualidade E mais, ajudar até que elas tenham mais saúde Se o senhor fizer isso, então eu adoraria ajudar aqui também.
+Roque: aí ele assente ele fez assim, é claro mas uma clínica em Pacífica transcende a questão de simplesmente ter dinheiro eu já tenho conversado com o Richard com relação às eleições dele ajudado ele na campanha e como você sabe a situação da maioria das propriedades que existem em Pacífica é ilegal então mesmo que então para adquirir um local ou mesmo começar um novo empreendimento em Pacífico passa pelos direitos dos antigos proprietários antes das ocupações ilegais.
 Renzen: Faça uma clínica móvel então.
-Roque: É algo que tem que ser feito com apoio do jurídico e da prefeitura. Então, assim que ele for reeleito, ano que vem, quando ele já assumiu o terceiro mandato, eu vou solicitar para ele essas permissões e certamente eu ajudarei pacífica muito mais do que somente com uma clínica eu gostaria até mesmo de retomar o processo o projeto Tulsan que você conhece bem de perto
-Fernando: Eu conheço, mas eu não quero que limpem Pacifica como se fosse um bairro sujo e tirem o povo de lá. Eu quero que eles tenham qualidade de vida. Eu sei que é ilegal, mas o senhor tem muitos amigos na política e também sabe que podemos fazer isso, como a Sofia falou, talvez uma clínica móvel, por enquanto, mostrando os planos para o futuro. Não dá para esperar, não dá para esperar as pessoas terem boa vontade de fazer as coisas, esperar ele ser reeleito, nada disso, as pessoas precisam de saúde hoje. Então, o senhor pode ajudar com isso?
+Roque: É algo que tem que ser feito com apoio do jurídico e da prefeitura. Então, assim que ele for reeleito, ano que vem, quando ele já assumiu o terceiro mandato, eu vou solicitar para ele essas permissões e certamente eu ajudarei Pacífica muito mais do que somente com uma clínica eu gostaria até mesmo de retomar o processo o projeto Tulsan que você conhece bem de perto
+Fernando: Eu conheço, mas eu não quero que limpem Pacífica como se fosse um bairro sujo e tirem o povo de lá. Eu quero que eles tenham qualidade de vida. Eu sei que é ilegal, mas o senhor tem muitos amigos na política e também sabe que podemos fazer isso, como a Sofia falou, talvez uma clínica móvel, por enquanto, mostrando os planos para o futuro. Não dá para esperar, não dá para esperar as pessoas terem boa vontade de fazer as coisas, esperar ele ser reeleito, nada disso, as pessoas precisam de saúde hoje. Então, o senhor pode ajudar com isso?
 Roque: ele diz que afirma que sim que ele está trabalhando nisso como como estamos há duas semanas das eleições e já estamos em dezembro eleição dos Estados Unidos é em dezembro
 Renzen: Lembro, né?
 Roque: no caso o jogo que eu narrei para vocês foi em novembro até agora e eu estou fazendo a votação em dezembro, porque eu vou mudar agora o jogo para dezembro assim que já em janeiro eu pretendo começar a já em janeiro eu pretendo começar, retomar esse projeto e eu vou adicionar uma clínica aos seus pedidos aos seus pedidos não a planta do projeto
-Fernando: Então, permita que a gente vá com uma clínica móvel. Eu falarei com o meu vô, que tem muita influência pacífica, ele pode ajudar. E se a Sofia e a Trix quiserem também, enfim, ajudar nisso, não é fácil. O povo de lá é meio fechado, sabe? Mas se eu tiver e o meu vô também estiver junto, eu tenho certeza que a gente pode fazer alguma coisa antes. Da eleição.
+Fernando: Então, permita que a gente vá com uma clínica móvel. Eu falarei com o meu vô, que tem muita influência Pacífica, ele pode ajudar. E se a Sofia e a Trix quiserem também, enfim, ajudar nisso, não é fácil. O povo de lá é meio fechado, sabe? Mas se eu tiver e o meu vô também estiver junto, eu tenho certeza que a gente pode fazer alguma coisa antes. Da eleição.
 Roque: aí ele diz
 Fernando: Eu só preciso que o senhor confie em mim.
 Roque: assim eu confio nela confio em você eu posso mandar alguma coisa pra lá agora contigo, mas eu poderia até mandar uma coisa com você agora mas eu preferia que a Mímica liderasse ou então liderasse essa missão ou então a Marianne como ela solicitou
@@ -875,7 +875,7 @@ Roque: aí ele diz ah, claro o trabalho humanitário faz parte do currículo esc
 Fernando: A gente vai precisar de médico e enfermeiros. E também materiais. E remédios. Remédios é muito bom. e talvez um caminhão pra gente fazer a clínica móvel então vai ser ótimo um caminhão se der pra estilizar ele vai ficar bem bom eu gostaria que tivesse algum tom de rosa só pra, sabe
 Renzen: Precisamos fazer uma festa de caridade pra recordar benefícios.
 Fernando: combinar
-Roque: aí tu vê que ele diz, conhecendo o Pacifica eu sugeri que você ligasse para o seu avô e contasse para ele antes de chegarmos lá com o caminhão, sabe?
+Roque: aí tu vê que ele diz, conhecendo o Pacífica eu sugeri que você ligasse para o seu avô e contasse para ele antes de chegarmos lá com o caminhão, sabe?
 Fernando: ah, sim, sim eu vou fazer isso bom, aí eu levanto e falo muito obrigada, senhor X e eu estendo a mão pra ele
 Renzen: E a festa é pro benefício, pros recursos.
 Fernando: a festa?
@@ -886,12 +886,12 @@ Fernando: eles tem dinheiro pra isso
 Renzen: Eu sei, mas eu quero dar uma festa.
 Roque: Ah, diz uma...
 Fernando: aqui é uma festa a festa de final de ano do Dex Corp vai rolar?
-Renzen: Pô, ia pedir pro Bruno cantar nela, pô. Esqueci o nome do pô. Pedi pro Alck. O Alck
+Renzen: Pô, ia pedir pro Bruno cantar nela, pô. Esqueci o nome do pô. Pedi pro Aux. O Aux
 Fernando: é, a gente já junta todo mundo numa festa
 Roque: É verdade, vocês são novos, a gente não sabe...
 Fernando: de final de ano o que?
 Roque: É verdade, vocês são novos aqui, não sabem disso. Trix, por que você não fala pra ela da festa de Natal, pras duas, sobre a festa de Natal que fazemos aqui todo ano? Ah, e a atriz... Ah, é claro! eu já encomendei com minha mãe a roupa que eu vou usar
-Renzen: vai cantar sem roupa? O Alck. Pô, você já viu? O Alck sem roupa é uma coisa linda.
+Renzen: vai cantar sem roupa? O Aux. Pô, você já viu? O Aux sem roupa é uma coisa linda.
 Fernando: Sofia, é o senhor X acho melhor a gente, sabe e voltar pra aula eu tô com a mão estendida ali no caso ele
 Roque: e beleza
 Fernando: tem um eu olho na mesa dele ele tá com aquelas coisas ali, tem essa caneta, eu falo, é, doutor, é, doutor, é doutor X, como é que é o nome?
@@ -912,7 +912,7 @@ Fernando: Ai, meu Deus, meu Deus.
 Roque: tem algo que gostaria de me contar, Sofim
 Renzen: Não, não, só tô curiosa mesmo.
 Fernando: Pois bem, por mim
-Roque: aí ele tu vê, cara, que ele vai ali até o computador, mas ele não digita nada, ele só toca ali, né e ele ainda fala assim eu verifique faça uma revisão completa no inventário do X-Corp e o computador começa a trabalhar ali Ed, você está aí, né? Pergunta para o Ed porque está mutado e já vou passar para você
+Roque: aí ele tu vê, cara, que ele vai ali até o computador, mas ele não digita nada, ele só toca ali, né e ele ainda fala assim eu verifique faça uma revisão completa no inventário do X-Corp e o computador começa a trabalhar ali Edilson, você está aí, né? Pergunta para o Edilson porque está mutado e já vou passar para você
 Edilson: Foi. Eu acompanhei o Rafael ali pelos esgoto enquanto ele descobria lá os parentes dos dois.
 Roque: e tu vê que ele ele olha para a tela a tela aparece várias coisas assim escrita, rápido e ele olha para você e diz assim ah, é um longo acervo, Sofia tem algo específico que eu quero me falar para eu procurar aqui porque é
 Renzen: Um notebook, ele é desse tamanho, e tem esse símbolo assim. Eu não vou falar modelo porque a Sofia não vai saber modelo, então eu faço isso.
@@ -926,7 +926,7 @@ Fernando: Tudo bem, tudo bem
 Roque: uma reunião agora.
 Fernando: Não sei
 Renzen: Eu abro o portal pra onde nós vamos.
-Roque: Só declaro o que vocês vão fazer depois que eu vou passar para o Ed. Para onde vocês vão, o que vocês vão fazer.
+Roque: Só declaro o que vocês vão fazer depois que eu vou passar para o Edilson. Para onde vocês vão, o que vocês vão fazer.
 Renzen: Pra onde nós vamos. Que horas são, mais ou menos?
 Roque: Vocês estudaram, passaram no negócio. É o início da noite.
 Fernando: Eu acho que a gente pode Não sei Vocês têm alguma prioridade?
@@ -938,7 +938,7 @@ Fernando: Tá, isso
 Renzen: É, Fê.
 Roque: embora o Fernando vá para o quarto dela e ligar para o avô dela.
 Renzen: Sim.
-Roque: Ok. Ed, Recapitulação, último jogo Seu último jogo Foi só uma conversa com o Nobody Uma longa conversa com o Nobody
+Roque: Ok. Edilson, Recapitulação, último jogo Seu último jogo Foi só uma conversa com o Nobody Uma longa conversa com o Nobody
 Edilson: Conversei com ela sobre as guerras mutantes e os eventos que deram origem aí às cidades, né?
 Roque: Uhum
 Edilson: Aí, no final, a gente encontrou aquele cara lá que sintonizava frequência de rádio,
@@ -958,7 +958,7 @@ Roque: hum beleza, você faz essa pesquisa e leva algum tempo primeiro que tua f
 Edilson: Mas eles estão classificados?
 Roque: então, pelo que você viu ali todos eles estão dados como mortos ou desaparecidos e é dados históricos, inclusive não é como se fosse algum atual nativo você percebe inclusive quando você acessa essa questão de mortos e desaparecidos que eles têm às vezes esses dados e tudo mais não só por influência de que eles serem caçados ou mortos por serem mutantes mas também por eles serem por eles terem participado de eventos como as guerras existe ali por exemplo você encontra um caso curioso sobre o Brasil durante a Segunda Guerra Mundial onde o exército brasileiro matou um mutante brasileiro que ele era basicamente um homem, ele era um aquaman, digamos assim, um homem golfinho. Você já ouviu falar
 Edilson: Sim.
-Roque: da história, você, Ed, já ouviu falar da história do navio brasileiro que metralhou um cardume, não é cardume a palavra, um grupo de golfinhos na Segunda Guerra Mundial? Isso aconteceu.
+Roque: da história, você, Edilson, já ouviu falar da história do navio brasileiro que metralhou um cardume, não é cardume a palavra, um grupo de golfinhos na Segunda Guerra Mundial? Isso aconteceu.
 Edilson: Não.
 Roque: Eles acharam que era submarino. e eles viram o radar, viram movimentação na água, eles atiraram e apareceram vários golfinhos mortos no caso aí não foram só um grupo de golfinhos, havia um aquaman brasileiro e que ele foi atacado pela própria marinha no sentido que inclusive você acaba percebendo isso como não só o governo brasileiro, mas outros governos e tal, agindo, outros governos agindo contra os mutantes, por influência da Gangue dos Quatro, que é CIA, NSA e essas agências americanas. Tu começa a viajar ali, cara, em coisas com relação ao golpe que ele está no Brasil e coisas desse tipo que tem a ver, tem influência dessas agências, inclusive na caça por mutantes. E aí tu pode fazer um teste de conhecimento com educação para ver se eu vou mais a fundo sobre a história ali que eu estou contando conhecimento com educação, o teste seria desafiador
 Edilson: Conhecimento com educação. Como passou um tempo aqui? Eu posso tirar as fadigas e a
@@ -979,8 +979,8 @@ Edilson: Eu estou falando sobre as coisas que comandam a cidade aí no edifício
 Roque: sobre Coronado existe mais do que quatro, bem mais existe a Nightcorp
 Edilson: que é a prefeitura ou não.
 Roque: não, é uma corporação ela é privada ela é uma corporação, é privada essa cidade é privada mas ela parte do que ela faz é meio que o papel de prefeitura, esse papel de infraestrutura de polícia e esse tipo de coisa, entendeu? então está misturada as coisas
-Edilson: Eu sei que tem Arasaka tem bio como é a outra biotecnica como é
-Roque: biotécnica
+Edilson: Eu sei que tem Arasaka tem bio como é a outra Biotechnica como é
+Roque: Biotechnica
 Edilson: e tem outra não tem ExCorp e a outra era ExCorp.
 Roque: também tem a Petrochem também tem a estou listando aqui para não esquecer tudo, também tem a Humanity Mas Megacorp Seria Petrochem, Biotechnica Arasaka Militec e X-Corp Que teria esse
 Edilson: Então são seis né. Claro. Então baseado aí, aproveitando o AI dele aí, cara, eu iria buscar por essas empresas,
@@ -988,7 +988,7 @@ Roque: Porte Esse porte de Megacorp Mas existem corporações menores Das 6 Das 
 Edilson: pelas seis, retirando das seis, ou empresas que são ali com relatas delas, né, no balanço da bolsa delas, naqueles relatórios trimestrais, tal, não sei o quê, entendeu? Para procurar as extensões de atividades delas no Brasil, entendeu?
 Roque: Certo Beleza Pode fazer um teste de novo de educação Tá E aí repara de novo, é sobre o que você sabe paralelamente, mas eu vou te falar o que a IA vai te contar de qualquer maneira
 Edilson: Te deu um grau de novo. Isso é que dá, quando você pega hiperfoco numa coisa, ou mesmo se você está no morto, você continua pesquisando.
-Roque: tá dessas megacorporações, há duas que tem relação com isso, ó, tô falando o que a IA te conta, tá tem duas que são as que mais tem relação com o Brasil que é a Arasaka e a Petrochem a Arasaka tem relação com, inclusive influência no que foi a imigração japonesa no Brasil e, por isso, eles têm mais influência na parte de São Paulo e, principalmente, na questão de Bolsa de Valores e, como é que é o nome? Imobiliário. Agora, a Petrochem tem uma relação combativa com o Brasil, com relação à Petrobras. Inclusive, vocês estão na era FHC, onde a Petrobras foi privatizada, lembra? Parcialmente, né? A Petrochem está adquirindo, está tentando adquirir toda a Petrobras e aí eu estou relacionando um pouco do teu conhecimento tu sabe que existe uma certa resistência, mas o governo brasileiro atual está com aliança com essa Petrochem e está com essa questão de aquisição de pós-petróleo e tudo por causa do que a Petrochem é focada nessa questão de combustível só que tem uma coisa relevante existe existe uma questão do biocombustível que nessa época o Brasil não tem não tinha essa questão do etanol com soja como é hoje embora já estivesse começando ao ponto de concorrer só que é o seguinte, você não está no mesmo mundo do nosso mundo real esse mundo é diferente e esse ter um grau de sucesso, você sabe que existe um combustível um combustível que ele, digamos assim apareceu recentemente concorrendo com o petróleo. Só que esse combustível não veio da Petroxen. Esse combustível, ele veio da biotécnica, é um biocombustível. E existe uma certa briga entre a biotécnica e a Petroxen, porque a Petroxen quer que o mundo queime petróleo, e a biotécnica está entrando no ramo, está invadindo o ramo da Petroxen com esse biocombustível, entendeu? E nesse sentido, A questão do produzir esse biocombustível que a biotécnica precisa, ela precisa de área, de plantio, entendeu? E por isso existe o interesse da biotécnica no Brasil no sentido de utilizar esse biocombustível utilizar o agro do Brasil para a produção desse biocombustível que eles criaram que não é o etanol, ele é diferente nesse mundo tem detalhes sobre isso mas aí você vai querer se aprofundar nesse assunto
+Roque: tá dessas megacorporações, há duas que tem relação com isso, ó, tô falando o que a IA te conta, tá tem duas que são as que mais tem relação com o Brasil que é a Arasaka e a Petrochem a Arasaka tem relação com, inclusive influência no que foi a imigração japonesa no Brasil e, por isso, eles têm mais influência na parte de São Paulo e, principalmente, na questão de Bolsa de Valores e, como é que é o nome? Imobiliário. Agora, a Petrochem tem uma relação combativa com o Brasil, com relação à Petrobras. Inclusive, vocês estão na era FHC, onde a Petrobras foi privatizada, lembra? Parcialmente, né? A Petrochem está adquirindo, está tentando adquirir toda a Petrobras e aí eu estou relacionando um pouco do teu conhecimento tu sabe que existe uma certa resistência, mas o governo brasileiro atual está com aliança com essa Petrochem e está com essa questão de aquisição de pós-petróleo e tudo por causa do que a Petrochem é focada nessa questão de combustível só que tem uma coisa relevante existe existe uma questão do biocombustível que nessa época o Brasil não tem não tinha essa questão do etanol com soja como é hoje embora já estivesse começando ao ponto de concorrer só que é o seguinte, você não está no mesmo mundo do nosso mundo real esse mundo é diferente e esse ter um grau de sucesso, você sabe que existe um combustível um combustível que ele, digamos assim apareceu recentemente concorrendo com o petróleo. Só que esse combustível não veio da Petroxen. Esse combustível, ele veio da Biotechnica, é um biocombustível. E existe uma certa briga entre a Biotechnica e a Petroxen, porque a Petroxen quer que o mundo queime petróleo, e a Biotechnica está entrando no ramo, está invadindo o ramo da Petroxen com esse biocombustível, entendeu? E nesse sentido, A questão do produzir esse biocombustível que a Biotechnica precisa, ela precisa de área, de plantio, entendeu? E por isso existe o interesse da Biotechnica no Brasil no sentido de utilizar esse biocombustível utilizar o agro do Brasil para a produção desse biocombustível que eles criaram que não é o etanol, ele é diferente nesse mundo tem detalhes sobre isso mas aí você vai querer se aprofundar nesse assunto
 Edilson: Não, beleza, por mim tranquilo. A minha única ação de sair, cara, provavelmente eu vou pedir ali para ir a selecionar alguns corretores de carteira, entendeu? Tipo ali aqueles investidores contratados, tá entendendo?
 Roque: sei
 Edilson: E eu vou querer ali pegar tipo, sei lá, uma parte do dinheiro que eu peguei lá da porta, entendeu? E vou, que eu tinha pedido para ele limpar, lavar para mim, botar em conta, essas paradas assim. E eu vou jogar na mão desse cara, e não, no cara que ela vai indicar, o corretor.
@@ -1020,17 +1020,17 @@ Roque: Treinamento ali, tu tá falando tipo ciclope, né? Por mais que ele tenha
 Edilson: Uhum, uhum.
 Roque: deixa eu só pensar nas coisas que estão acontecendo aqui paralelo pra ver como é que eu vou fazer a tua próxima cena. Tá, beleza. Cara, você percebe que tu só consegue um treinamento com Silas ali, tu consegue tua agenda, tu conseguiu. Mas tu conseguiu pra, como se fosse pra janeiro. Então, tipo assim, mais de um mês. Aí tu, porra, que porra é essa, tá ligado? Tipo, agora não dá, tá ligado? Não tem. E tu tá agora no início de dezembro, conseguiu um treinamento Tu marcou a legenda do outro, está tudo certo Mas para janeiro vai começar a tua aula Aí tu falou, porra, que merda, né Mas aí, depois que tu foi descansar Tu fez essa agenda, foi descansar, foi dormir Pensando depois se você fez outra coisa ou não Tanto for que você decide Quando você se recupera de tudo E tem a E acorda ali nos seus aposentos Ali na Torre X Você Recebe ali uma uma mensagem peraí pensando como é que eu faço isso sem bugar o tempo, só um segundo
 Edilson: E é isso aí.
-Roque: tá, o Ed faça um teste de astúcia com memória difícil, você tá aí Bruno?
+Roque: tá, o Edilson faça um teste de astúcia com memória difícil, você tá aí Bruno?
 Edilson: Eu preciso de uma memória difícil, beleza? Eu não inventei, eu não inventei, é isso mesmo, tá certo aqui já?
 Bruno: A ideia não é ser bem guarda-costas, é tipo os chefes da segurança.
-Roque: aquele dia que você tava no laboratório do Ed, o Ed foi pra ele e pro Caio, pra ser guarda-costas no teu negócio eu sei
+Roque: aquele dia que você tava no laboratório do Edilson, o Edilson foi pra ele e pro Caio, pra ser guarda-costas no teu negócio eu sei
 Edilson: Ah, deixa eu tirar as coisas aqui, ar-merda.
 Bruno: Galera que coordena a segurança.
 Edilson: Posso tirar minha frustração também, né?
 Roque: não sei qual personalidade você interpretou
 Edilson: Pô, fiquei até tarde pesquisando aí, trabalhando as coisas, organizando minhas coisas aí.
 Roque: e tu tem qual traço
-Edilson: Eu tem um poder, tem um controle, tem um ganância. Olha, ele tá pra ter feito tudo, Rock, todos.
+Edilson: Eu tem um poder, tem um controle, tem um ganância. Olha, ele tá pra ter feito tudo, Roque, todos.
 Roque: pode retirar aí
 Edilson: Porra, o que eu devia me dar era mais um aqui, extra de frustração.
 Roque: eu só pedi um eu não tô negando eu só queria saber
@@ -1083,7 +1083,7 @@ Roque: assim como ela não desabilitou e vocês estão vendo aí agora o olho de
 Bruno: Não, cara, eu fecharia os olhos quase que em reação imediata.
 Roque: convenientemente nessa hora que todo mundo que tipo, que que foi? Aí tu vê que a tu vê que a a Teph, que que foi a Eurico? Aí tu vê que ela olha pra Eurico, olha pra você e aí teu telefone toca
 Bruno: Ficaria de olhos fechados, esfregaria os olhos para disfarçar e assim que o telefone toque eu viro de costas para todos eles para atender.
-Roque: aham um negócio claramente desconfortável e constrangedor, elas estão falando entre si ali, o Bart tá morgando ou não, depois eu faço um teste pra ver se ele percebeu, e Ed ele atende ali o telefone, ele falando o que vocês falam
+Roque: aham um negócio claramente desconfortável e constrangedor, elas estão falando entre si ali, o Bart tá morgando ou não, depois eu faço um teste pra ver se ele percebeu, e Edilson ele atende ali o telefone, ele falando o que vocês falam
 Edilson: Ali!
 Bruno: Eu vou falar que a sua ligação foi providencial, meu amigo.
 Roque: parece que o destino
@@ -1101,7 +1101,7 @@ Bruno: Isso é jogo rápido pra resolver e acho que o Elias vai concordar com a 
 Edilson: Ah, você disse que o prove desse ó, precisa de alguma coisa?
 Bruno: ajudou. Eu coestar o que o Dante entenda, o que eu quero dizer com isso, porque eu não vou falar na dentro dos outros. Estão ouvindo a minha conversa, né? Tô na foto. Qual que vai ser
 Edilson: Uhum.
-Roque: é, você não tá na frente dos outros, você virou, né tá de costas, vira ele falando e tal mas, é vocês tão na mesma sala, embora seja uma sala imensa mas aí, cara, tu inclusive, tu tá ouvindo ali, né eles também, embora você tá concentrando pra ouvir o Ed, por isso você não prestar tanta atenção tu também tá ouvindo eles ali, ela tá falando não, espere, Ulrich, vem aqui e tu vê que elas estão falando tu vê que a Teph fala em tom alto, mas ela sempre fala em tom alto e mas aí tu tá de costas e se você quiser fazer o teste pra copiar o do Ed o poder de dedicação dele
+Roque: é, você não tá na frente dos outros, você virou, né tá de costas, vira ele falando e tal mas, é vocês tão na mesma sala, embora seja uma sala imensa mas aí, cara, tu inclusive, tu tá ouvindo ali, né eles também, embora você tá concentrando pra ouvir o Edilson, por isso você não prestar tanta atenção tu também tá ouvindo eles ali, ela tá falando não, espere, Ulrich, vem aqui e tu vê que elas estão falando tu vê que a Teph fala em tom alto, mas ela sempre fala em tom alto e mas aí tu tá de costas e se você quiser fazer o teste pra copiar o do Edilson o poder de dedicação dele
 Bruno: a dificuldade por ter sido pelo telefone? A gente não definiu isso especificamente no
 Roque: eu vou ver isso agora aumenta, né quando você tenta ler é o bônus
 Bruno: poder, mas a gente pode definir. Eu entendo que aumenta.
@@ -1112,7 +1112,7 @@ Bruno: Não.
 Roque: se você não tem nenhuma você já tem o requisito teste automático só que aí com o aumento de dificuldade de plataforma para o telefone sobre isso e tal eu vou considerar mais seis, então é rotineiro. Ah, ele não está usando nesse momento. É doze. Formidável.
 Bruno: Cara... Qual que é a qualidade?
 Roque: É aquele dedicado, eu acho.
-Bruno: É dedicado? Que é... Eu só tô estimando aqui se vale a Pena pra tentar pegar isso permanente porque eu acho que eu acho que vale, só me lê o que ela faz Ed, por favor.
+Bruno: É dedicado? Que é... Eu só tô estimando aqui se vale a Pena pra tentar pegar isso permanente porque eu acho que eu acho que vale, só me lê o que ela faz Edilson, por favor.
 Roque: Não, foi mal. O nível um é fé racional. Dedicado nível dois. Se você quiser o dedicado, já o de cima, né?
 Bruno: E o que...
 Roque: Fé racional é o que dá R1, pô.
@@ -1133,12 +1133,12 @@ Bruno: Sim, foi racional e permanente. Esse sim.
 Roque: Uhum.
 Bruno: Pode botar lá nos legados, se quiser.
 Roque: Falei.
-Bruno: E tu vai continuar assistindo a minha cena ou a do Ed?
+Bruno: E tu vai continuar assistindo a minha cena ou a do Edilson?
 Roque: Calma aí.
 Bruno: Ah, não. Outra coisa que tu pode considerar que eu tava fazendo ali, ou se tu permitir eu faço agora no final, é justamente usar a Tecnopatia pra mandar mensagem pro Elias ali sobre a participação do Breeze e do Dante na segurança do show.
 Roque: Calma aí. Pera, é que eu me perdi aqui. Você copiou, falou com ele e tu já dirigou o telefone, né?
-Bruno: Como... Desliguei o telefone, mas com o telefone na mão ainda, usando a minha Tecnopatia, eu vou mandar mensagem para o Elias sobre essa situação do que o Ed me pediu.
-Roque: Tá, pera aí. Eu vou continuar contigo, Bruno, mas espera aí, Ed, tá? Bruno, você vira ali e está acontecendo alguma coisa.
+Bruno: Como... Desliguei o telefone, mas com o telefone na mão ainda, usando a minha Tecnopatia, eu vou mandar mensagem para o Elias sobre essa situação do que o Edilson me pediu.
+Roque: Tá, pera aí. Eu vou continuar contigo, Bruno, mas espera aí, Edilson, tá? Bruno, você vira ali e está acontecendo alguma coisa.
 Edilson: Ele é isso.
 Roque: A Teph levantou, foi atrás da Yuki, foi na direção ali do banheiro. ela entrou no banheiro ali, fechou a outra tá pedindo pra entrar, tá batendo na porta deixa eu entrar a Yuki querendo falar com ela, entendeu e parece que aconteceu alguma coisa, como se ela tivesse saído ali aí tu vê que ela ainda vira caralho, olha, o que você fez ela tá puto contigo tá ligado, porque ela
 Bruno: Ah não foi nada, eu também não entendi o que aconteceu com ela.
@@ -1188,11 +1188,11 @@ Roque: tipo, é na...
 Renzen: Ela é uma assassina essa daí, hein?
 Roque: É uma navalha no pescoço. Tu tem nove de dano e você só pode reduzir com lesão. O que que tu faz? Uhum. Cara, você queima destino, mas é o primeiro destino queimado na sessão. E tem consequência grave. Você, é quando você ela abre a porta pra atacar, a Teph vai na frente, assim, do tipo é... É tipo, Yuri, o que que você tá fazendo? E ela meio que se mete no meio. E ela que toma a navalhada. E voa sangue na tua cara, inclusive. vem um espirro de sangue na tua cara e você queima o destino ali pra que o golpe quase pegue em você, inclusive passou muito perto e o sangue da Teph vai na tua cara e na verdade você por um segundo até acha que o sangue é teu o Bruno sabe que não mas interprete que o cara que nem tem certeza se o sangue é teu ou é dela
 Bruno: Cara, eu tô apavorado ali olhando aquela situação.
-Roque: é e você e você não deixou o Ed vir até você do cara que vê
+Roque: é e você e você não deixou o Edilson vir até você do cara que vê
 Edilson: Ele acabou de receber uma ligação dizendo que ele precisava de um treinamento paramilital.
 Roque: as probabilidades do destino do universo.
 Edilson: Pô, isso voa pica mesmo, hein?
-Renzen: Já criou um poderer de previsão, Ed.
+Renzen: Já criou um poderer de previsão, Edilson.
 Edilson: See?
 Renzen: Não faço ainda.
 Roque: Bruno,
@@ -1205,10 +1205,10 @@ Edilson: é um mato sem remorso, eu sou pragmático.
 Bruno: portal pro ed pra sala da ed lá de onde a gente costuma tá aquilo lá que aquela sala tem um sistema
 Roque: tá, você vai passar
 Bruno: segurança. Eu não tenho eu não tenho poder.
-Roque: tá, pro Ed ou pra sala do Ed? o Ed não falou onde ele tava
+Roque: tá, pro Edilson ou pra sala do Edilson? o Edilson não falou onde ele tava
 Edilson: Eu não sei onde eu... Eu não sei onde eu tô, homem. Nossa, é bem sincero.
 Bruno: É. Mas eu não transformo o B em D, meu teto não é tão alto assim, pra mim é difícil.
-Roque: nem o Ed sabe onde ele tava eu sei onde ele tá mas você quer tentar pro Ed ou tu quer tentar, porque faz sentido tá, você não pensa na sala, tu pensa no Ed eu quero arcano, mas aí vai ser mais 21 na dificuldade porque tu não tem esse nível
+Roque: nem o Edilson sabe onde ele tava eu sei onde ele tá mas você quer tentar pro Edilson ou tu quer tentar, porque faz sentido tá, você não pensa na sala, tu pensa no Edilson eu quero arcano, mas aí vai ser mais 21 na dificuldade porque tu não tem esse nível
 Edilson: Mas tu tá joga... Vai jogar com a minha vontade, ganha o poder do Ginza e de vontade também.
 Roque: tu tem 7 de vontade e 4 de dedicação nesse momento, cara
 Edilson: Valeu!
@@ -1239,7 +1239,7 @@ Bruno: Isso. E eu tenho, quantos R1 eu tenho pra isso, porque eu anotei aqui a 3
 Roque: É... 1R1 pra cada, é 4, 4R1 Pra cada graduação Tem 4 de graduação nesse momento 3 graus Tá, 3 graus
 Bruno: a memória pode ser aplicável aqui?
 Roque: Mimitismo Não porque você Segurança da X4 você nunca esteve Poderia ter sido se você tivesse o laboratório do AED Hum... É um local familiar
-Bruno: Eu treinei semanas com o Scorpio Rock, como que não sei onde é? Pra mim eu tô super familiarizado com aquele lugar.
+Bruno: Eu treinei semanas com o Scorpio Roque, como que não sei onde é? Pra mim eu tô super familiarizado com aquele lugar.
 Roque: É um local familiar com precisão O próximo é um lugar que ele precisa mesmo que ele nunca tenha estado lá 3 graus é o suficiente para o que tu quer beleza, vai abrir um portal bem ali do lado na hora que você abre com a sua primária tu vê que o portal vai se abrindo ele vai revelando ali uma sala que tem monitores, armários e guardas porém, é no mesmo turno enquanto o portal se abre e tu já atravessa tu vai fazer o que exatamente com as outras duas ações
 Bruno: Já, já atravesso correndo pedindo socorro ali.
 Roque: correndo tu não pode tu pode fazer um deslocamento, tá tranquilo teu deslocamento inclusive tu
@@ -1258,9 +1258,9 @@ Roque: sim, como reação tu pode exclamar exclamação, que é tipo, socorro is
 Bruno: Isso. Isso aí. Apontando ali pro portal, né?
 Roque: e... beleza é...
 Bruno: É bem desnecessário sair correndo de um portal. Eles sabem que eu tô correndo de algo dali. Mas é isso. A minha ação é essa.
-Roque: Ed Ed, Renzen também, Renzen, a Renzen você também tá, vocês recebem ali tipo um sinal de emergência, vocês dois sabem que tem uma emergência acontecendo, não sabem qual emergência é, mas sabem que tem um sinal de emergência chamando por vocês, ali pelo relógio, pelo monitor na parede, alguma coisa, chamam vocês ali tipo X-Force, piscando vermelho, vocês dois, onde seja lá onde vocês estão, no teu caso, no teu caso, Renzen,
+Roque: Edilson Edilson, Renzen também, Renzen, a Renzen você também tá, vocês recebem ali tipo um sinal de emergência, vocês dois sabem que tem uma emergência acontecendo, não sabem qual emergência é, mas sabem que tem um sinal de emergência chamando por vocês, ali pelo relógio, pelo monitor na parede, alguma coisa, chamam vocês ali tipo X-Force, piscando vermelho, vocês dois, onde seja lá onde vocês estão, no teu caso, no teu caso, Renzen,
 Edilson: Tô aqui! Tô aqui!
-Roque: Você está do lado de fora do portão, do quarto da Nala, porque a Nala pediu para a universidade, ele está falando com o avô dele, e você estava ali conversando com a Trixie de boa, só para te explicar onde você está. Conversando com a Trixie do lado de fora do quarto da Nala, enquanto a Nala está lá conversando porque o Fernando não está aí, então ela está lá no telefone nesse momento. E você, Ed, você estava no seu alojamento, você ligou para o Bruno de lá mesmo, e você chegou a se arrumar ali, lavou a cara e tudo mais e aí de repente, no teu quarto ali o monitor toca piscando ali avisando que tem uma emergência então, emergência é o esforço
+Roque: Você está do lado de fora do portão, do quarto da Nala, porque a Nala pediu para a universidade, ele está falando com o avô dele, e você estava ali conversando com a Trixie de boa, só para te explicar onde você está. Conversando com a Trixie do lado de fora do quarto da Nala, enquanto a Nala está lá conversando porque o Fernando não está aí, então ela está lá no telefone nesse momento. E você, Edilson, você estava no seu alojamento, você ligou para o Bruno de lá mesmo, e você chegou a se arrumar ali, lavou a cara e tudo mais e aí de repente, no teu quarto ali o monitor toca piscando ali avisando que tem uma emergência então, emergência é o esforço
 Edilson: Cara, onde é que está? Eu já eu já olho ali para onde é que o Munital está apontando para o local da emergência.
 Roque: você intui, porque eles não falaram onde, né
 Edilson: Não entendeu não.
@@ -1288,20 +1288,20 @@ Edilson: para rogar merda.
 Roque: tecnologia tecnologia ali que seria inusitado apenas, é mais três dificuldades. Então, nove mais três é desafiador. É formidável, Cadê?
 Edilson: O show gay foi difícil, eu contei errado, mas deu 5 para o mesmo jeito.
 Renzen: Eu já sei qual é o meu problema, eu não posso apertar enter pra rolar o dado, é isso.
-Roque: Uhum. Tá, você altera a parede, a energia escarlate, ele altera a parede do teu quarto pra criar um computador com um terminal que é ligado ao sistema de segurança como se tivesse um outro terminal do central de segurança, só que vai pro teu quarto. E aquilo se conecta aos fios, à rede do próprio prédio para aquilo ali e vai funcionar exatamente desse jeito, então Ed, você está vendo que ele está na sala de segurança ali, enquanto você ou Renzen, você abre um portal lá para aquela parte lá do seu X, que fica atrás do que fica atrás daquela parede de televisores só que você chega ali antes dele vocês dois estão vendo os seus respectivos monitores, uma outra sala de segurança menor, que é uma salinha do prédio, do prédio lá embaixo, da Torre X, onde tem os empregados ali da X-Corp protegendo o lugar que ficam vendo as camas de segurança e tudo mais
+Roque: Uhum. Tá, você altera a parede, a energia escarlate, ele altera a parede do teu quarto pra criar um computador com um terminal que é ligado ao sistema de segurança como se tivesse um outro terminal do central de segurança, só que vai pro teu quarto. E aquilo se conecta aos fios, à rede do próprio prédio para aquilo ali e vai funcionar exatamente desse jeito, então Edilson, você está vendo que ele está na sala de segurança ali, enquanto você ou Renzen, você abre um portal lá para aquela parte lá do seu X, que fica atrás do que fica atrás daquela parede de televisores só que você chega ali antes dele vocês dois estão vendo os seus respectivos monitores, uma outra sala de segurança menor, que é uma salinha do prédio, do prédio lá embaixo, da Torre X, onde tem os empregados ali da X-Corp protegendo o lugar que ficam vendo as camas de segurança e tudo mais
 Bruno: Tchau, tchau.
 Roque: é o lugar onde tem os guardas ali comum e só que no teu caso, Renzen, você não está sozinho no momento que você chega ali, você vê esse lugar, você passa pelo portal, você vê que aqueles monitores aquela parede de televisores vai se abrindo e o senhor X vai chegar ali apressado ou seja, você tá vendo primeiro que ele porque ele ainda vai chegar, entendeu? o alerta tocou
 Edilson: Eu já vou pra lá também, tá?
 Roque: até pra avisar ele, entendeu?
 Renzen: Daí, eu tô vendo que a emergência tá naquela sala pequena.
-Roque: Ed, você não... é, mas vocês dois não sabem onde é essa sala pequena vocês nunca foram pra ela, mas você, Ed
+Roque: Edilson, você não... é, mas vocês dois não sabem onde é essa sala pequena vocês nunca foram pra ela, mas você, Edilson
 Renzen: Eu não preciso saber.
 Roque: você já trabalhou em outro prédio na segurança tu até reconhece o estilo de sala assim, sabe?
 Edilson: Oh... sim.
 Roque: só que nesse prédio especificamente, tu nunca foi pra essa sala de segurança, tu sabe como é que funciona e o que que tu percebe essa galera que tá aí, como falei é empregado da X-Corp pra onde apareceu o Alec ali tropeçando, correndo fugindo de uma doida é uma sala ali de segurança pessoas comuns que no momento que a mulher passa, vocês veem essa mulher aqui atravessando a parada cadê a imagem dela?
 Edilson: Eu vou para lá, tá?
 Renzen: Eu abri outro portal pra essa sala, e falo pra Trix ficar junto com o Professor X.
-Roque: tô ligado? então você foi sem ver o que aconteceu, Ed ou eu narro
+Roque: tô ligado? então você foi sem ver o que aconteceu, Edilson ou eu narro
 Edilson: Ah, eu vou assistir, vou assistir.
 Roque: tá, eu vi, cara
 Renzen: Eu abri o portal. Alô?
@@ -1391,7 +1391,7 @@ Roque: Uhum. Tá, então é o seguinte, cara. Você percebe que ela tem outra in
 Bruno: Uhum.
 Roque: uma intriga nela. ela não tem raiva de você, ela estaria indiferente de você, talvez com o resultado do teu teste ela esteja até melhor que indiferente ela esteja afável, ela até vai com a tua cara só que isso é indiferente pra ela ela enterra os sentimentos dela e age como uma máquina que tem que fazer o que tem que ser feito ela está numa missão você talvez estivesse convencido ela, fazendo convencer lógica com os argumentos corretos, mas ela está fazendo algo porque ela foi ordenada ela não tem nada contra você na verdade ela nunca teve você sabe disso e por isso o teu charme
 Edilson: Então mandaram ela aí para te pegar.
-Roque: o teu charme, cara não fez esse efeito que tu queria o teu charme, a tua assinança límpica e ela vai atacar mas aí, antes do turno do ataque dela o turno do Renzen abre um portal ali atrás e Ed, você viu isso tudo você viu até o portal do Renzen se abrindo começando a se abrir embora eu não vou perguntar a ação do Renzen porque eu vou perguntar pra você você falou que foi pra lá, depois tu voltou atrás falando que ia ver tudo você foi pra lá correndo, procurando onde ia ser lugar ou de outra forma
+Roque: o teu charme, cara não fez esse efeito que tu queria o teu charme, a tua assinança límpica e ela vai atacar mas aí, antes do turno do ataque dela o turno do Renzen abre um portal ali atrás e Edilson, você viu isso tudo você viu até o portal do Renzen se abrindo começando a se abrir embora eu não vou perguntar a ação do Renzen porque eu vou perguntar pra você você falou que foi pra lá, depois tu voltou atrás falando que ia ver tudo você foi pra lá correndo, procurando onde ia ser lugar ou de outra forma
 Edilson: cara, eu tive uma ideia aqui, eu vou utilizar a minha energia escarlate para influenciar
 Roque: é, mas você tá vendo um portal
 Edilson: o portal do rim pra ir pra lá junto, pelo portal que eu tô vendo ali abrindo, entendeu?
@@ -1407,7 +1407,7 @@ Edilson: Quer fazer seu turno logo, Renes?
 Renzen: Posso fazer.
 Bruno: Vem ser minha heroína, vem.
 Edilson: Pode ir.
-Renzen: Então, Rocky, ela tá dentro do... ela tá no meio dos portais, ela tá no... como?
+Renzen: Então, Roque, ela tá dentro do... ela tá no meio dos portais, ela tá no... como?
 Roque: Então, você continua assistindo o negócio ali enquanto o portal do Renzen se abre. tu viu o portal do RDS tu vai continuar vendo
 Edilson: Eu vou ver o que é que o Renes vai fazer ali.
 Roque: ok, Renzen o portal se abre, você já jogou esse teste a tua ação primária de saque foi a ação de abrir o portal ali dentro da área de segurança, então tem um portal na frente do outro, tem um espaço ali de uns 5 metros entre os portais e no meio desse espaço tá o Alec virar de costas pra você e de frente pra ela e ela tá lá atrás do outro portal que dá direto pro apartamento do Alec não, não, quem está entre os portais é o Alec
@@ -1456,7 +1456,7 @@ Bruno: Usa o metajogo, cara!
 Roque: tu já tirou 5 graus, tu não pode copiar ela permanente, mas tu pode rolar o teste pra copiar ela
 Renzen: ação é isso meu turno aqui fazer uma qualidade que eu posso usar mais de portais por turno ele
 Roque: tá
-Bruno: Rock, o que eu quero copiar dela? Ela demonstrou uma pontaria absturda, né?
+Bruno: Roque, o que eu quero copiar dela? Ela demonstrou uma pontaria absturda, né?
 Roque: não, como aí, ela vai ela atacou
 Edilson: Não, peraí, eu vou agir, pô.
 Roque: ela atacou
@@ -1500,7 +1500,7 @@ Roque: sim
 Bruno: Uhum, ok.
 Edilson: Tu tinha dúvida que ela tinha agilidade alta? Ela tirou grau de sucesso o suficiente para o Bruno só puder absorver com lesão e ainda deu nove de dano, mano. Ela tirou uns 40 na rolar de rede, 45.
 Renzen: pode ser um problema pra mim, eu não falei que vai ser. Calma. Ela tem lavar cerebral
-Roque: agora sim, Ed que o Hansen reagiu e o Bruno reagiu e ela já fez o tom dela próxima da rodada, você você não fez nada, você só viu pelo monitor quer fazer uma projeção sua lá
+Roque: agora sim, Edilson que o Renzen reagiu e o Bruno reagiu e ela já fez o tom dela próxima da rodada, você você não fez nada, você só viu pelo monitor quer fazer uma projeção sua lá
 Edilson: Cara, ali pelo monitor eu vou fazer uma projeção minha lá, é, isso, igual aquelas viagens
 Roque: quer projetar a tua presença lá tá
 Edilson: astrálias da banda, lá vem um 40, 33.
@@ -1513,7 +1513,7 @@ Edilson: Que tipo?
 Roque: espacial.
 Bruno: Porra, mesmo o meu poder dizendo explicitamente que o combatente desiste do combate, o cara desiste do combate, fez ela parar de lutar. Obrigado.
 Renzen: nela, pô. Heróico? Meu Deus do céu, que azar. Mas usa o seu poder aí pra manipular
-Roque: Ô, Ed, isso que você falou é importante o que eu vou falar, tá? Isso muda tudo. Muda o teste que você vai rolar, muda até a qualidade que eu vou fazer se você for bem sucedido, tá? Isso que você falou, eu já entendi. Eu já entendi o efeito do teu poder. Na hora que eu for escrever esse poder e fazer efeito, eu entendi. Mas eu quero saber a descrição. qual é a interpretação do teu poder, pelo que tu conhece do seu poder, que o Alec usou que o Dante usou o que ele tentou fazer, o que ele sentiu qual é a força quais atributos o que ele exatamente, como ele se forçou a sua presença a ser projetada até lá, como é que foi isso interpretativo é o como
+Roque: Ô, Edilson, isso que você falou é importante o que eu vou falar, tá? Isso muda tudo. Muda o teste que você vai rolar, muda até a qualidade que eu vou fazer se você for bem sucedido, tá? Isso que você falou, eu já entendi. Eu já entendi o efeito do teu poder. Na hora que eu for escrever esse poder e fazer efeito, eu entendi. Mas eu quero saber a descrição. qual é a interpretação do teu poder, pelo que tu conhece do seu poder, que o Alec usou que o Dante usou o que ele tentou fazer, o que ele sentiu qual é a força quais atributos o que ele exatamente, como ele se forçou a sua presença a ser projetada até lá, como é que foi isso interpretativo é o como
 Edilson: Ele simplesmente percebeu que, assim como o Elias consegue ajudar muitas pessoas porque ele está em muitos lugares ao mesmo tempo, entendeu? Ele se sentiu extremamente frustrado por não conseguir estar naquele lugar.
 Roque: teve a frustração de eu não estou lá quando precisam de mim
 Edilson: Tipo assim, está ali meu amigo para ser morto, entendeu? Um assassino treinado e é basicamente dessa frustração aí, essa vontade.
@@ -1543,7 +1543,7 @@ Roque: o segundo quer dizer que é um revés pequeno primeiro, pelo super herói
 Edilson: Uhum. Ustras... Pronto, vou tirar aqui.
 Roque: Duas frustrações e o sucesso de um grau.
 Edilson: Um grau. E...
-Bruno: Cara, um grau eu acho que seria... Um grau, Ed, eu acho que vai ser a... Um turno, né?
+Bruno: Cara, um grau eu acho que seria... Um grau, Edilson, eu acho que vai ser a... Um turno, né?
 Edilson: Por quê?
 Renzen: Porque desse destino que você fez o poder, você gastou um destino.
 Bruno: Vai ser algo... Eu acho que não tem como o de social esse poder de turno.
@@ -1565,7 +1565,7 @@ Edilson: Eu ouvi Obrigado por assistir!
 Roque: Elias que na mesma hora ali vocês percebem que todos os você vê que os monitores e tudo que está ali que estava já no sinal de alerta ele muda a mensagem ali, aparecendo assim é uma intriga que ele está fazendo DEF com 4
 Bruno: Uhum, uhum.
 Roque: fechar todas as portas e quando ele vai fechar todas as portas, vocês ouvem ele gritando ali para o pra vocês é tipo Sofia, Alec, fechem os portais ele dá essa ordem ele dá essa intriga que eu não vou rolar agora porque vocês podem realmente fazer isso no turno de vocês, né? A menos que vocês não façam rolar intriga. Mas ele tá fazendo intriga ali do tipo, fechem os portais agora entendeu?
-Renzen: Mas se fechar os portais, ela vai ficar presa no negócio do Alck.
+Renzen: Mas se fechar os portais, ela vai ficar presa no negócio do Aux.
 Roque: É, se tu quiser responder depois no teu turno, tu responde mas no turno dele, ele deu essa ordem fechem os portais essa foi a ação primária e você não sabe o que ele fez ou fará com a reação mas aí o turno dela, ela atacou e depois que ela faz o ataque, ela sai de frente do portal ela não fica
 Renzen: Não, ela não sai. Ela não sai.
 Roque: ela vai sair de frente do portal ela fez uma ação de movimento o que você vai fazer?
@@ -1641,7 +1641,7 @@ Bruno: Isso? Eu já tinha entendido o que está...
 Roque: vocês dois já estão lado a lado. Na sala de segurança,
 Renzen: quero saber? Essa é do... Então, mas eu quero estar no apartamento dele. Mas eu não
 Roque: vai na próxima sessão. na próxima sessão você vai pra lá
-Renzen: quero gastar turno abrindo portal, Rock. Eu quero passar agora. Eu posso fazer isso. Sim, mas eu posso gastar uma reação para fazer isso, tomando uma fadiga.
+Renzen: quero gastar turno abrindo portal, Roque. Eu quero passar agora. Eu posso fazer isso. Sim, mas eu posso gastar uma reação para fazer isso, tomando uma fadiga.
 Roque: o Bruno já declarou que ele fecha o turno dele antes do teu tu teria que a sua reação não tem deslocamento pra atravessar 3 metros porque ele andou 4 então você teria que ter uma reação de 3 metros pra conseguir passar pro portal
 Renzen: Tá, então eu faço uma reação, tomando uma fadiga, para impedir o fechamento do portal dele.
 Roque: tá, então tu só pode impedir se você não tomou intriga de fechar os portais e tu pode não tomar essa intriga
@@ -1674,7 +1674,7 @@ Bruno: Pra mim na hora que ela atacou, eu não tinha imaginado nem por um moment
 Renzen: eu não estaria reclamando disso, por isso que eu tava falando com o Roque ali que eu abri o portal
 Roque: Aham.
 Bruno: Pra mim ela entrou e fez aquilo depois que entrou.
-Renzen: para fechar o caminho dela para ela não ter como sair do seu apartamento a única saída dela fosse passar pelo portal para entrar na sala de segurança. Mas o Rock falou que mesmo abrindo um portal grande ela ainda conseguiu um ângulo para passar pelo por ele entendeu? Eu só não quero que você feche o portal porque se você fechar o portal vou ter que gastar um turno para abrir o portal para ela e isso não é legal.
+Renzen: para fechar o caminho dela para ela não ter como sair do seu apartamento a única saída dela fosse passar pelo portal para entrar na sala de segurança. Mas o Roque falou que mesmo abrindo um portal grande ela ainda conseguiu um ângulo para passar pelo por ele entendeu? Eu só não quero que você feche o portal porque se você fechar o portal vou ter que gastar um turno para abrir o portal para ela e isso não é legal.
 Bruno: É, mas eu... Cara, isso é mais... Isso que é atrás do rastro dela, vai atrás do rastro dela. Mas a gente precisa de segurança nesse momento? Eu tenho um NPC importante lá que vai morrer e eu preciso fazer alguma coisa para ele morrer.
 Renzen: Assim ela está fugindo. Então mas você está deixando você está deixando ela sozinha com ele. Eu tô indo lá para salvar o cara.
 Roque: Cara, o Renzen. Eu rolei escudo de reputação
@@ -1702,7 +1702,7 @@ Edilson: Ah, eu perdi minha vez.
 Roque: não, não, eu posso começar contigo na próxima dada, sem problema, na próxima sessão
 Edilson: Tá bom.
 Renzen: Mas então eu peço para o Alec de fechar o portal dele.
-Roque: sim, você impediu você impediu, o negócio não fechou o portal a cena não parou, vocês ainda tão vendo os tiros, é o turno do Ed mas eu vou parar por aqui porque já tá muito tarde
+Roque: sim, você impediu você impediu, o negócio não fechou o portal a cena não parou, vocês ainda tão vendo os tiros, é o turno do Edilson mas eu vou parar por aqui porque já tá muito tarde
 Renzen: Eu tomo uma fadiga por eu gastar uma reação a mais, né?
 Roque: sim uma fadiga por uma reação mais o portal não se fecha porque a Sofia segura
 Renzen: Eu falo, não ainda, Alec.
