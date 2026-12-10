@@ -111,18 +111,20 @@ body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
 /* Catálogos de qualidades (todas as páginas): compacto dentro da qualidade, espaçado entre qualidades.
    Padrão: título, Exige, descrição e Sistema "coladinhos"; o espaço fica só entre uma qualidade e a próxima.
    Vale para qualquer página que use callouts de categoria com qualidades em ### (Sociais, Fortuna, Habilidade, Marciais).
-   Não usa slug: o padrão segue a estrutura, não o caminho do arquivo. */
-.callout-content > h3 {
+   Não usa slug: o padrão segue a estrutura, não o caminho do arquivo.
+   Só vale com o callout EXPANDIDO (:not(.is-collapsed)): quando recolhido, as margens
+   não podem segurar a altura da caixa — o recolhido deve ficar pequeno, só a barra do título. */
+.callout:not(.is-collapsed) .callout-content > h3 {
   margin-top: 1.75rem;
   margin-bottom: 0.15rem;
 }
 
-.callout-content > h3:first-child {
+.callout:not(.is-collapsed) .callout-content > h3:first-child {
   margin-top: 0;
 }
 
-.callout-content > h3 + p,
-.callout-content > p + p {
+.callout:not(.is-collapsed) .callout-content > h3 + p,
+.callout:not(.is-collapsed) .callout-content > p + p {
   margin-top: 0.15rem;
   margin-bottom: 0.15rem;
 }
