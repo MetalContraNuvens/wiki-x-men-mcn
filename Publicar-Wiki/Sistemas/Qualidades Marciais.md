@@ -1,5 +1,5 @@
 ---
-title: "Qualidades Marciais (Adaptação 1997)"
+title: "Qualidades Marciais"
 description: "Lista pública de qualidades marciais disponíveis para compra — vantagens em manobras, táticas, uso de armas e resistência física em combate."
 aliases: []
 ---
