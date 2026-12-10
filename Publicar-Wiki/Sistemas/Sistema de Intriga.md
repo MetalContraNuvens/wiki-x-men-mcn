@@ -10,6 +10,10 @@ aliases: ["Intriga"]
 
 ## 1. ESTRUTURA GERAL E FLUXO DA CENA
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 Toda cena de interação interpessoal, conflito político ou negociação entre personagens possui uma dimensão narrativa/interpretativa e uma dimensão mecânica/sistêmica. A aplicação das regras visa resolver os impasses operacionais mantendo a imersão do jogo.
 
 ```
@@ -28,7 +32,14 @@ Toda cena de interação interpessoal, conflito político ou negociação entre 
 
 ---
 
+
+</details>
+
 ## 2. TRATAMENTO E VALOR DE POSTURA (VP)
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 O tom percebido durante a fase de Diálogo converte-se no **Tratamento** mecânico da intriga. Ele estabelece o **Valor de Postura (VP)** do personagem, atuando como uma proteção passiva (análoga à armadura física em combate) derivada do grau de cortesia e formalidade da interação.
 
@@ -50,7 +61,14 @@ Qualquer **Influência** (dano psíquico) aplicada por uma Manobra só reduz a *
 
 ---
 
+
+</details>
+
 ## 3. DEFESAS DA INTRIGA E TOLERÂNCIA PSÍQUICA
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 3.1. Defesa de Intriga (DI)
 
@@ -98,7 +116,14 @@ Ao ser derrotado, o personagem deve aceitar Níveis de Efetividade da Intriga (N
 
 ---
 
+
+</details>
+
 ## 4. PROXIMIDADE EMOCIONAL E ESCOLHA DE PERÍCIA
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 A **Proximidade Emocional** equivale ao "deslocamento" em intriga. Ela dita se o teste da Manobra utilizará a perícia **Persuasão** ou **Manipulação**.
 
@@ -116,7 +141,14 @@ A **Proximidade Emocional** equivale ao "deslocamento" em intriga. Ela dita se o
 
 ---
 
+
+</details>
+
 ## 5. TIPOS DE INICIATIVA
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultado do teste e a Dificuldade superada concedem bônus ou efeitos táticos adicionais.
 
@@ -230,7 +262,14 @@ Quando a superioridade de um Atributo entre os interlocutores for igual ou super
 
 ---
 
+
+</details>
+
 ## 6. MANOBRAS DE INTRIGA
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
  As Manobras representam os ataques dialéticos direcionados à [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] do oponente. A Influência básica é calculada multiplicando a graduação do **Atributo de Influência** da Manobra pelos **Graus de Sucesso (GS)** obtidos no teste.
 
@@ -358,7 +397,14 @@ $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 
 ---
 
+
+</details>
+
 ## 7. MODALIDADES ESPECIAIS DE INTRIGA
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 7.1. Intriga com Animais
 Aplicam-se integralmente as regras do sistema padrão, efetuando a substituição dos Atributos e Perícias:
@@ -414,7 +460,14 @@ Ocorre quando um personagem estuda uma fonte escrita (livro, artigo, site, revis
 
 ---
 
+
+</details>
+
 ## 8. REGRAS COMPLEMENTARES E IDIOMAS
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 8.1. Efeitos de Idioma
 * **Barreira Linguística:** Se o interlocutor não compreender o idioma utilizado pelo atacante, o atacante sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação e fica impedido de participar de intrigas por Texto ou Fontes Escritas.
@@ -430,7 +483,14 @@ Quando o personagem realiza um teste de **Memória** durante a fase de Diálogo 
 
 ---
 
+
+</details>
+
 ## 9. MATRIZ DE TRAÇOS DE PERSONALIDADE
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 9.1. Objetivos e Motivações
 
@@ -464,3 +524,6 @@ Quando o personagem realiza um teste de **Memória** durante a fase de Diálogo 
 | **Impiedoso** | Crueldade e ausência total de compaixão. | **Piedoso** | Misericórdia e facilidade em oferecer o perdão. |
 | **Traiçoeiro** | Propenso a violar a confiança alheia por ganho. | **Devoto** | Lealdade inabalável a uma causa ou pessoa. |
 | **Tolo** | Imprudência, inocência ou julgamento falho. | **Sábio** | Discernimento, prudência e vasto julgamento. |
+
+
+</details>
