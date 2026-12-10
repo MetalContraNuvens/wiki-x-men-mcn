@@ -14,7 +14,7 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 - [[Sistemas/Sistema de Combate|Sistema de Combate]] — estrutura de turnos, economia de ações, iniciativa, intenções e manobras.
 - [[Sistemas/Sistema de Intriga|Sistema de Intriga]] — fluxo de cena social, tratamento, valor de postura e manobras de influência.
 - [[Sistemas/Qualidades Fortuna|Qualidades Fortuna (Adaptação 1997)]] — qualidades sociais, de vivência, aparência, contatos, recursos e fama disponíveis no sistema (sem poderes).
-- [[Sistemas/Qualidades Social|Qualidades Social (Adaptação 1997)]] — qualidades sociais: persuasão, manipulação, lidar com animais, idioma, sentir motivação, vontade e status.
+- [[Sistemas/Qualidades/Sociais|Qualidades Sociais (Adaptação 1997)]] — qualidades sociais: persuasão, manipulação, lidar com animais, idioma, sentir motivação, vontade e status.
 - [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]] — conjuntos de defeitos que representam limitações mecânicas e narrativas do personagem.
 
 ## Navegação
