@@ -88,16 +88,9 @@ Os portais de Sofia funcionavam através da intenção. Se ela precisava estar s
 
 ## O Peso do Segredo
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Mas com o conhecimento veio o fardo. Sofia não conseguia contar aos pais sobre seus poderes. Toda vez que pensava em fazer isso, lembrava-se das palavras de Marianne sobre como o mundo não estava pronto para aceitar pessoas como elas. E em Coronado City, onde corporações como a Petrochem tinham recursos imensos e moralidade questionável? E se seus pais ficassem com medo dela? E se Ricardo, mesmo sem querer, deixasse algo escapar no trabalho? E se a Petrochem decidisse que ela era um ativo valioso demais para ser deixada livre? E se Daniel começasse a evitá-la?
 A ironia era palpável. Sofia tinha rejeitado o mundo corporativo porque via como ele transformava tudo em commodity, em algo a ser explorado e lucrado. Agora ela tinha um segredo que, se descoberto, poderia torná-la exatamente isso - um recurso corporativo.
 O trauma do sequestro também deixou cicatrizes profundas. Sofia desenvolveu claustrofobia severa. Elevadores lotados, armários fechados, ou banheiros sem janelas - tudo isso podia desencadear um ataque de pânico. E quando ela entrava em pânico em um espaço confinado sem ter como sair normalmente, seus poderes agiam por instinto. Mais de uma vez ela teve que inventar desculpas esfarrapadas sobre como tinha "conseguido sair" de um elevador travado ou de um banheiro com a porta emperrada.
-
-
-</details>
 
 ## A Sofia de Hoje
 
@@ -121,16 +114,9 @@ Por enquanto, isso terá que ser suficiente.
 
 ## Sessões em que aparece
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 - [[S02E17 - Sob a Pele]]
 - [[S02E18 - Onde os Sonhos Escapam]]
 - [[S02E20 - Sombra no Espelho]]
 - [[S02E22 - Cacos de Realidade]]
 - [[S02E24 - Depois do Ataque]]
 - [[S02E26 - Prisioneiras de mundos distintos]]
-
-
-</details>

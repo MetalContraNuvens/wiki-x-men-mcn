@@ -25,14 +25,7 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Noite seguinte ao atentado de Yuriko Sato contra Alec. Senhor X debriefa Sofia sobre a assassina da Arasaka e o estado crítico de Stephanie. Alec revela os mutantes a Bart Galvani e realiza um show improvisado no refeitório da ala estudantil. Marianne extrai a tristeza de Alec como construto. Lin Mei inicia nivelamento com a Mímica.
-
-
-</details>
 
 ## RESUMO COMPLETO
 

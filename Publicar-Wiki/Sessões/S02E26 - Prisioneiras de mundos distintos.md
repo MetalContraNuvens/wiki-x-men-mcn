@@ -28,14 +28,7 @@ Ouvintes: Nao informados
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante. No nivelamento conduzido por Lin Mei, Eva, a Mímica, mostra corpo elástico e regeneração rápida, e a sessão termina com Renzen abrindo um portal para um quarto sem computador, fora da NexCorp.
-
-
-</details>
 
 ## RESUMO COMPLETO
 

@@ -563,10 +563,6 @@ Para cada [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] ac
 
 ## 9. AÇÕES DE INTRIGA NO COMBATE 🎭
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 ### Tabela de Manobras de Intriga em Cena de Ação
 
 #### 🎭 COORDENAR CAMPO DE BATALHA
@@ -595,9 +591,6 @@ Para cada [[Sistemas/Sistema de Combate#3-barra-de-lesões-vigor---1|Lesão]] ac
 - **Efeito:** Comunicado de uma única palavra ou grito de alerta (ex: "Corra!", "Cuidado!", "Lute!").
 
 ---
-
-
-</details>
 
 ## 10. AÇÕES DE ATAQUE 🗡, RESOLUÇÃO DE DANO E ARMAMENTO
 

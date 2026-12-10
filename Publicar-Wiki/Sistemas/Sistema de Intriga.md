@@ -10,10 +10,6 @@ aliases: ["Intriga"]
 
 ## 1. ESTRUTURA GERAL E FLUXO DA CENA
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Toda cena de interação interpessoal, conflito político ou negociação entre personagens possui uma dimensão narrativa/interpretativa e uma dimensão mecânica/sistêmica. A aplicação das regras visa resolver os impasses operacionais mantendo a imersão do jogo.
 
 ```
@@ -31,9 +27,6 @@ Toda cena de interação interpessoal, conflito político ou negociação entre 
 > **Impasse:** Ocorre quando se torna inviável prosseguir com a interpretação pura sem antes definir sistematicamente as consequências de influência e impacto psicológico entre as partes.
 
 ---
-
-
-</details>
 
 ## 2. TRATAMENTO E VALOR DE POSTURA (VP)
 
@@ -121,10 +114,6 @@ Ao ser derrotado, o personagem deve aceitar Níveis de Efetividade da Intriga (N
 
 ## 4. PROXIMIDADE EMOCIONAL E ESCOLHA DE PERÍCIA
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 A **Proximidade Emocional** equivale ao "deslocamento" em intriga. Ela dita se o teste da Manobra utilizará a perícia **Persuasão** ou **Manipulação**.
 
 | Passo | Estado Emocional | Perícia Exigida | Descrição da Proximidade |
@@ -140,9 +129,6 @@ A **Proximidade Emocional** equivale ao "deslocamento" em intriga. Ela dita se o
 > **Nota de Sistema:** A perícia **Manipulação** representa o uso de distância psíquica e manobras indiretas, não se limitando a mentiras ou desonestidade.
 
 ---
-
-
-</details>
 
 ## 5. TIPOS DE INICIATIVA
 
@@ -465,10 +451,6 @@ Ocorre quando um personagem estuda uma fonte escrita (livro, artigo, site, revis
 
 ## 8. REGRAS COMPLEMENTARES E IDIOMAS
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 ### 8.1. Efeitos de Idioma
 * **Barreira Linguística:** Se o interlocutor não compreender o idioma utilizado pelo atacante, o atacante sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação e fica impedido de participar de intrigas por Texto ou Fontes Escritas.
 * **Idioma Natal:** A graduação no idioma natal do personagem equivale à sua graduação total na perícia `Idioma - 1`.
@@ -482,9 +464,6 @@ Quando o personagem realiza um teste de **Memória** durante a fase de Diálogo 
 * **3+ GS em Memória:** Concede $+1D$ na Iniciativa ou nas Manobras aplicáveis.
 
 ---
-
-
-</details>
 
 ## 9. MATRIZ DE TRAÇOS DE PERSONALIDADE
 

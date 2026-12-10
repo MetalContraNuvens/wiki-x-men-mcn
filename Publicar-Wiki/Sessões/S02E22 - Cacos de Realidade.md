@@ -22,14 +22,7 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Sofia ultrapassa os limites seguros de sua mutação ao abrir um colossal Portal Devorador para neutralizar a assassina corporativa na Torre X, desencadeando um colapso espacial que suga aliados e a mergulha em coma. Enquanto Nala mergulha no plano dos sonhos para resgatar a consciência de Sofia, Alec, Dante e Marianne mobilizam esforços para conter as fraturas deixadas pelo ataque aos membros de The Echoes.
-
-
-</details>
 
 ## RESUMO COMPLETO
 

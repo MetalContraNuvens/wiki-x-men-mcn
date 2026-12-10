@@ -22,14 +22,7 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Sofia tenta desesperadamente purgar o pânico de Michael com um portal de filtragem extrema, provocando mutilações severas que exigem cirurgia de urgência do Doutor Greeze, enquanto Nala e o médico mergulham no plano dos sonhos para desbloquear a mente paralisada de Bastien.
-
-
-</details>
 
 ## RESUMO COMPLETO
 

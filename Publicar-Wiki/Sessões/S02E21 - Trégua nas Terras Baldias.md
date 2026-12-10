@@ -22,14 +22,7 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Enquanto Mael e os Salvadores interceptam violentamente um comboio armado nas Terras Baldias após o sepultamento do filho de Jade, Marianne e Nobody infiltram-se nos mesmos veículos para resgatar vítimas de tráfico humano e a jovem mutante Lin Mei. O confronto inesperado culmina no recuo tenso de Viktor Hale diante da autoridade histórica de Nobody e na revelação da natureza espectral da matriarca dos Morlocks.
-
-
-</details>
 
 ## RESUMO COMPLETO
 

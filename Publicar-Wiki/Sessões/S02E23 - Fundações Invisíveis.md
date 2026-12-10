@@ -22,14 +22,7 @@ Ouvintes: nunesjaun
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 A sessão se divide em duas frentes de consolidação estratégica e política em Coronado City. Na primeira metade, Viktor Hale instrui Mael Weyland nas fronteiras litorâneas das Terras Baldias a transcender a liberação emocional de seus dons e dominar a retenção e estocagem de umidade atmosférica, alinhando uma conspiração para sabotar o festival de rock com o qual o prefeito Richard Night pretende apagar a memória da repressão popular em Pacifica. Na segunda metade, Phoenix Wright Morgan avança na estruturação de sua inteligência artificial (NIA) e no planejamento de sua inserção política institucional, inspecionando o canteiro de obras de sua nova residência de alto padrão. Ao sondar telepaticamente a mente do mestre de obras, Phoenix desenterra segredos sobre o envolvimento histórico da máfia italiana na infraestrutura subterrânea da cidade e o sepultamento de resíduos contaminantes, definindo como próximo passo um alinhamento direto com Elias Ward na Torre X.
-
-
-</details>
 
 ## RESUMO COMPLETO
 

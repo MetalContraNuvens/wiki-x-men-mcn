@@ -22,14 +22,7 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
-<details>
-<summary>Expandir / recolher</summary>
-
-
 Greeze paralisa o tempo para revelar sua mutação à noviça Joane Aux e investigar os crimes do clero em Heywood, enquanto Mael e Viktor apoiam a vingança de Jade contra os inquisidores nas Terras Baldias. Paralelamente, nos esgotos de Coronado City, Dante e Marianne descobrem o Mercado Cinza e a identidade da líder dos Morlocks como avó de Marianne.
-
-
-</details>
 
 ## RESUMO COMPLETO
 
