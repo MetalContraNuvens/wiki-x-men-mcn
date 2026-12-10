@@ -44,7 +44,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você assusta as pessoas._
 >
-> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Atletismo nas suas manobras de Intimidar. Além disso receba +1R1 para cada duas graduações em Atletismo em todos os testes de Intimidar.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Atletismo nas suas manobras de Intimidar. Além disso receba +1R1 para cada duas graduações em Atletismo em todos os testes de Intimidar.
 >
 > ### CONVINCENTE
 >
@@ -52,7 +52,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você passa confiança em suas palavras._
 >
-> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Vontade nas suas manobras de Convencer. Além disso receba +1R1 para cada duas graduações em Vontade em todos os testes de Convencer.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Vontade nas suas manobras de Convencer. Além disso receba +1R1 para cada duas graduações em Vontade em todos os testes de Convencer.
 >
 > ### FASCINANTE
 >
@@ -60,7 +60,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _A força de sua personalidade é tamanha que as outras pessoas têm dificuldade de resistir a suas ordens._
 >
-> _Sistema:_ Aumente em +1 a [[Sistemas/Sistema de Intriga#6-manobras-de-intriga|Influência]] de todas as especialidades na qual você possua a qualidade [[#carismático|Carismático]].
+> _Sistema:_ Aumente em +1 a [[Sistemas/Sistema de Intriga#manobras-de-intriga|Influência]] de todas as especialidades na qual você possua a qualidade [[#carismático|Carismático]].
 >
 > ### MAGNÉTICO
 >
@@ -68,7 +68,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você cultiva alianças e amizades rapidamente._
 >
-> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Status nas suas manobras de Charme. Além disso receba +1R1 para cada duas graduações em Status em todos os testes de Charme.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Status nas suas manobras de Charme. Além disso receba +1R1 para cada duas graduações em Status em todos os testes de Charme.
 >
 > ### MEXERIQUEIRO
 >
@@ -76,7 +76,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você é um fofoqueiro e intrigueiro perigoso._
 >
-> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Conhecimento nas suas manobras de Incitar. Além disso receba +1R1 para cada duas graduações em Conhecimento em todos os testes de Incitar.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Conhecimento nas suas manobras de Incitar. Além disso receba +1R1 para cada duas graduações em Conhecimento em todos os testes de Incitar.
 >
 > ### NEGOCIADOR
 >
@@ -84,7 +84,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você negocia com maestria._
 >
-> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Percepção nas suas manobras de Barganha. Além disso receba +1R1 para cada duas graduações em Percepção em todos os testes de Barganha.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Percepção nas suas manobras de Barganha. Além disso receba +1R1 para cada duas graduações em Percepção em todos os testes de Barganha.
 >
 > ### OFENSIVO
 >
@@ -92,7 +92,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você é uma máquina de proferir insultos._
 >
-> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Manipulação nas suas manobras de Provocar. Além disso receba +1R1 para cada duas graduações em Manipulação em todos os testes de Provocar.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Manipulação nas suas manobras de Provocar. Além disso receba +1R1 para cada duas graduações em Manipulação em todos os testes de Provocar.
 >
 > ### SEDUTOR
 >
@@ -100,7 +100,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você sabe excitar as pessoas._
 >
-> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Persuasão nas suas manobras de Seduzir. Além disso receba +1R1 para cada duas graduações em Persuasão em todos os testes de Seduzir.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Persuasão nas suas manobras de Seduzir. Além disso receba +1R1 para cada duas graduações em Persuasão em todos os testes de Seduzir.
 >
 > ### INFLUÊNCIA DURADOURA
 >
@@ -184,7 +184,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Seu companheiro animal não é só um guardião mas também uma arma._
 >
-> _Sistema:_ Seu animal recebe uma nova iniciativa de intriga "Mostrar os Dentes". Em uma intriga onde a fera está presente e faça parte da interação de forma ameaçadora como forma de apoio ao seu companheiro. Teste de Atletismo com Força contra Passivo de Coragem. Falha Crítica: -2B nas manobras de influência do aliado até o final da intriga. Falha: Sem Efeito. 1 grau de sucesso: Some metade da sua graduação em Atletismo arredondado para baixo por grau de sucesso de Mostrar os Dentes. 2 graus de sucesso: +1B de Apoio para cada graduação em Intimidar. 3 graus de sucesso: O interlocutor terá a menor [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]], caso vocês estejam usando Tratamentos diferentes com ele. 4 graus de sucesso: Seu aliado pode usar a sua [[Sistemas/Sistema de Intriga#6-manobras-de-intriga|Influência]] naquela manobra no lugar da dele.
+> _Sistema:_ Seu animal recebe uma nova iniciativa de intriga "Mostrar os Dentes". Em uma intriga onde a fera está presente e faça parte da interação de forma ameaçadora como forma de apoio ao seu companheiro. Teste de Atletismo com Força contra Passivo de Coragem. Falha Crítica: -2B nas manobras de influência do aliado até o final da intriga. Falha: Sem Efeito. 1 grau de sucesso: Some metade da sua graduação em Atletismo arredondado para baixo por grau de sucesso de Mostrar os Dentes. 2 graus de sucesso: +1B de Apoio para cada graduação em Intimidar. 3 graus de sucesso: O interlocutor terá a menor [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]], caso vocês estejam usando Tratamentos diferentes com ele. 4 graus de sucesso: Seu aliado pode usar a sua [[Sistemas/Sistema de Intriga#manobras-de-intriga|Influência]] naquela manobra no lugar da dele.
 >
 
 > [!note]- 🔤 Idioma
@@ -276,7 +276,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você consegue determinar a personalidade de uma pessoa com base em suas ações._
 >
-> _Sistema:_ Você desvenda um traço de personalidade (motivação/objetivo/vicio/virtude) do interlocutor por grau de sucesso na iniciativa de [[#diplomata-cauteloso|Diplomata Cauteloso]]. A ordem que é revelado é a característica mais proeminente do interlocutor no Diálogo. Além disso, sempre que o oponente aceitar frustrações em uma intriga, você descobre o traço de personalidade que usado mesmo se ainda não havia sido revelado. Sempre que você souber todos os traços de personalidade de um interlocutor em uma intriga favorável a estes traços, ignore as Astúcia na [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] do interlocutor.
+> _Sistema:_ Você desvenda um traço de personalidade (motivação/objetivo/vicio/virtude) do interlocutor por grau de sucesso na iniciativa de [[#diplomata-cauteloso|Diplomata Cauteloso]]. A ordem que é revelado é a característica mais proeminente do interlocutor no Diálogo. Além disso, sempre que o oponente aceitar frustrações em uma intriga, você descobre o traço de personalidade que usado mesmo se ainda não havia sido revelado. Sempre que você souber todos os traços de personalidade de um interlocutor em uma intriga favorável a estes traços, ignore as Astúcia na [[Sistemas/Sistema de Intriga#defesa-de-intriga-di|DI]] do interlocutor.
 >
 
 > [!note]- 🔥 Vontade
@@ -294,7 +294,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você não se deixa afetar por gritaria, exaltação ou emoções afloradas._
 >
-> _Sistema:_ Você sempre terá ao mínimo 3 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]], mesmo quando tratado de forma emocional ou animalesca.
+> _Sistema:_ Você sempre terá ao mínimo 3 [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]], mesmo quando tratado de forma emocional ou animalesca.
 >
 > ### TEIMOSO
 >
@@ -302,7 +302,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _É difícil persuadi-lo._
 >
-> _Sistema:_ Aumente sua [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] em 2 para cada dado de bônus que você designou para Dedicação.
+> _Sistema:_ Aumente sua [[Sistemas/Sistema de Intriga#compostura|Compostura]] em 2 para cada dado de bônus que você designou para Dedicação.
 >
 > ### INDOMÁVEL
 >
@@ -318,7 +318,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você não se deixa levar por retórica._
 >
-> _Sistema:_ Sua [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] não pode ser reduzida por Etiqueta ou qualquer outra forma.
+> _Sistema:_ Sua [[Sistemas/Sistema de Intriga#tratamento-e-valor-de-postura-vp|VP]] não pode ser reduzida por Etiqueta ou qualquer outra forma.
 >
 
 > [!note]- 👑 Status
