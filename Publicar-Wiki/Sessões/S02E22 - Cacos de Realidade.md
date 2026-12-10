@@ -22,9 +22,20 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 Sofia ultrapassa os limites seguros de sua mutação ao abrir um colossal Portal Devorador para neutralizar a assassina corporativa na Torre X, desencadeando um colapso espacial que suga aliados e a mergulha em coma. Enquanto Nala mergulha no plano dos sonhos para resgatar a consciência de Sofia, Alec, Dante e Marianne mobilizam esforços para conter as fraturas deixadas pelo ataque aos membros de The Echoes.
 
+
+</details>
+
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -39,10 +50,19 @@ A sessão dá continuidade imediata à violenta invasão na sala de segurança d
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
 Nala estabiliza temporariamente o núcleo emocional de Sofia no plano dos sonhos, permitindo que a jovem recupere sinais vitais seguros, embora permaneça sob vigilância médica. Alec e Dante reconhecem a vulnerabilidade das defesas da Torre X e preparam operações de busca nas Terras Baldias para recuperar os membros desaparecidos da banda.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/84wf8HwMiAg" title="Vídeo da sessão S02E22" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Olá, Ed. Começando sessão de Mutantes, dia 4 de novembro, jogando o Ed, o Bruno, o Fernando, o Renzen e o Kojiro parece ser mais tarde. Olá, Ed. O que que tu lembra do teu último jogo, cara?
 Edilson: Cara, eu lembro que eu primeiro fiz uma pesquisa sobre a genealogia da minha família.
@@ -1619,3 +1639,6 @@ Bruno: Não não dispensa o cara disse que foi uma falha de segurança infelizme
 Roque: Renz em paralelos E depois que o terminar os outros dois chegar vocês chegam junto tá tranquilo então vou encerrar assim é assim que eu vou preparar sessão ou para jogo aqui porque já batalha. Sim, a gente... Mas aí ele não é... Sim,
 Bruno: tranquilo eu quero só deixar declarado rock é que eu quero participar da cena e não é do jogo todo eu quero participar daquela cena entendeu depois eu lito com a banda eu quero ter a cena com a banda falar com eles todos eu quero isso só que sempre faz a gente escolher eu to escolhendo entender o cenário entender o que está acontecendo.
 Roque: entendi. Já entendi o que tu escreveu. Tranquilo. Então vou encerrar aqui. Deixa eu pular lá pra cima.
+
+
+</details>
