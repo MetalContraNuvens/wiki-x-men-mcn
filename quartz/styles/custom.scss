@@ -128,3 +128,11 @@ body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
   margin-top: 0.15rem;
   margin-bottom: 0.15rem;
 }
+
+/* Remove o ícone de lápis do callout tipo "note": o título da categoria fica só
+   com o emoji + nome, e o chevron de recolher/expandir à direita. O lápis é o
+   ícone padrão do tipo note (--callout-icon-note em callouts.scss); escondê-lo
+   aqui vale para todas as páginas, sem mexer no Markdown. */
+.callout[data-callout="note"] > .callout-title > .callout-icon {
+  display: none;
+}
