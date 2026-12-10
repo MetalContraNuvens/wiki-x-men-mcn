@@ -40,71 +40,71 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### ASSUSTADOR
 >
-> _Exige Carismático em Intimidar_
+> _Exige [[#carismático|Carismático]] em Intimidar_
 >
 > _Você assusta as pessoas._
 >
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Atletismo nas suas manobras de Intimidar. Além disso receba +1R1 para cada duas graduações em Atletismo em todos os testes de Intimidar.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Atletismo nas suas manobras de Intimidar. Além disso receba +1R1 para cada duas graduações em Atletismo em todos os testes de Intimidar.
 >
 > ### CONVINCENTE
 >
-> _Exige Carismático em Convencer_
+> _Exige [[#carismático|Carismático]] em Convencer_
 >
 > _Você passa confiança em suas palavras._
 >
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Vontade nas suas manobras de Convencer. Além disso receba +1R1 para cada duas graduações em Vontade em todos os testes de Convencer.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Vontade nas suas manobras de Convencer. Além disso receba +1R1 para cada duas graduações em Vontade em todos os testes de Convencer.
 >
 > ### FASCINANTE
 >
-> _Exige Carismático_
+> _Exige [[#carismático|Carismático]]_
 >
 > _A força de sua personalidade é tamanha que as outras pessoas têm dificuldade de resistir a suas ordens._
 >
-> _Sistema:_ Aumente em +1 a Influência de todas as especialidades na qual você possua a qualidade [Carismático](#carismático).
+> _Sistema:_ Aumente em +1 a [[Sistemas/Sistema de Intriga#6-manobras-de-intriga|Influência]] de todas as especialidades na qual você possua a qualidade [[#carismático|Carismático]].
 >
 > ### MAGNÉTICO
 >
-> _Exige Carismático em Charme_
+> _Exige [[#carismático|Carismático]] em Charme_
 >
 > _Você cultiva alianças e amizades rapidamente._
 >
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Status nas suas manobras de Charme. Além disso receba +1R1 para cada duas graduações em Status em todos os testes de Charme.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Status nas suas manobras de Charme. Além disso receba +1R1 para cada duas graduações em Status em todos os testes de Charme.
 >
 > ### MEXERIQUEIRO
 >
-> _Exige Carismático em Incitar_
+> _Exige [[#carismático|Carismático]] em Incitar_
 >
 > _Você é um fofoqueiro e intrigueiro perigoso._
 >
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Conhecimento nas suas manobras de Incitar. Além disso receba +1R1 para cada duas graduações em Conhecimento em todos os testes de Incitar.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Conhecimento nas suas manobras de Incitar. Além disso receba +1R1 para cada duas graduações em Conhecimento em todos os testes de Incitar.
 >
 > ### NEGOCIADOR
 >
-> _Exige Carismático em Barganha_
+> _Exige [[#carismático|Carismático]] em Barganha_
 >
 > _Você negocia com maestria._
 >
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Percepção nas suas manobras de Barganha. Além disso receba +1R1 para cada duas graduações em Percepção em todos os testes de Barganha.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Percepção nas suas manobras de Barganha. Além disso receba +1R1 para cada duas graduações em Percepção em todos os testes de Barganha.
 >
 > ### OFENSIVO
 >
-> _Exige Carismático em Provocar_
+> _Exige [[#carismático|Carismático]] em Provocar_
 >
 > _Você é uma máquina de proferir insultos._
 >
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Manipulação nas suas manobras de Provocar. Além disso receba +1R1 para cada duas graduações em Manipulação em todos os testes de Provocar.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Manipulação nas suas manobras de Provocar. Além disso receba +1R1 para cada duas graduações em Manipulação em todos os testes de Provocar.
 >
 > ### SEDUTOR
 >
-> _Exige Carismático em Seduzir_
+> _Exige [[#carismático|Carismático]] em Seduzir_
 >
 > _Você sabe excitar as pessoas._
 >
-> _Sistema:_ Ignore 1 VP (inclusive na redução por NEI) para cada duas graduações em Persuasão nas suas manobras de Seduzir. Além disso receba +1R1 para cada duas graduações em Persuasão em todos os testes de Seduzir.
+> _Sistema:_ Ignore 1 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] (inclusive na redução por [[Sistemas/Sistema de Intriga#34-níveis-de-efetividade-da-intriga-nei|NEI]]) para cada duas graduações em Persuasão nas suas manobras de Seduzir. Além disso receba +1R1 para cada duas graduações em Persuasão em todos os testes de Seduzir.
 >
 > ### INFLUÊNCIA DURADOURA
 >
-> _Exige Fascinante_
+> _Exige [[#fascinante|Fascinante]]_
 >
 > _Aqueles que são influenciados por você, sentem o peso de suas palavras a todo momento._
 >
@@ -122,7 +122,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### ARDILOSO
 >
-> _Exige Dissimulado_
+> _Exige [[#dissimulado|Dissimulado]]_
 >
 > _Você usa sua astúcia e duplicidade para fazer seus inimigos fecharem acordos que nunca serão pagos._
 >
@@ -130,7 +130,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### DESAFIADOR
 >
-> _Exige Dissimulado_
+> _Exige [[#dissimulado|Dissimulado]]_
 >
 > _Sua presença e palavras carregam um peso ameaçador que desafia qualquer adversário._
 >
@@ -138,7 +138,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### IMPASSÍVEL
 >
-> _Exige Dissimulado_
+> _Exige [[#dissimulado|Dissimulado]]_
 >
 > _Enterrando fundo seus sentimentos, você esconde suas verdadeiras motivações de seus oponentes._
 >
@@ -146,7 +146,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### SOFISTA
 >
-> _Exige Dissimulado_
+> _Exige [[#dissimulado|Dissimulado]]_
 >
 > _Você usa sua retórica para induzir ao erro, apresentada com aparente lógica e sentido, mas com fundamentos contraditórios e com a intenção de enganar._
 >
@@ -154,7 +154,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### TRAIÇOEIRO
 >
-> _Exige Dissimulado_
+> _Exige [[#dissimulado|Dissimulado]]_
 >
 > _Você usa sua astúcia e duplicidade para ludibriar seus inimigos._
 >
@@ -162,7 +162,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### INTRIGA DIFUSA
 >
-> _Exige Impassível_
+> _Exige [[#impassível|Impassível]]_
 >
 > _Você conduz artimanhas sem deixar rastros, costurando pistas verdadeiras e falsas para manter seus aliados e inimigos na sombra._
 >
@@ -184,7 +184,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Seu companheiro animal não é só um guardião mas também uma arma._
 >
-> _Sistema:_ Seu animal recebe uma nova iniciativa de intriga "Mostrar os Dentes". Em uma intriga onde a fera está presente e faça parte da interação de forma ameaçadora como forma de apoio ao seu companheiro. Teste de Atletismo com Força contra Passivo de Coragem. Falha Crítica: -2B nas manobras de influência do aliado até o final da intriga. Falha: Sem Efeito. 1 grau de sucesso: Some metade da sua graduação em Atletismo arredondado para baixo por grau de sucesso de Mostrar os Dentes. 2 graus de sucesso: +1B de Apoio para cada graduação em Intimidar. 3 graus de sucesso: O interlocutor terá a menor VP, caso vocês estejam usando Tratamentos diferentes com ele. 4 graus de sucesso: Seu aliado pode usar a sua Influência naquela manobra no lugar da dele.
+> _Sistema:_ Seu animal recebe uma nova iniciativa de intriga "Mostrar os Dentes". Em uma intriga onde a fera está presente e faça parte da interação de forma ameaçadora como forma de apoio ao seu companheiro. Teste de Atletismo com Força contra Passivo de Coragem. Falha Crítica: -2B nas manobras de influência do aliado até o final da intriga. Falha: Sem Efeito. 1 grau de sucesso: Some metade da sua graduação em Atletismo arredondado para baixo por grau de sucesso de Mostrar os Dentes. 2 graus de sucesso: +1B de Apoio para cada graduação em Intimidar. 3 graus de sucesso: O interlocutor terá a menor [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]], caso vocês estejam usando Tratamentos diferentes com ele. 4 graus de sucesso: Seu aliado pode usar a sua [[Sistemas/Sistema de Intriga#6-manobras-de-intriga|Influência]] naquela manobra no lugar da dele.
 >
 
 > [!note]- 🔤 Idioma
@@ -230,7 +230,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### LEITOR DINÂMICA
 >
-> _Exige Leitor Voraz, Decifrar 2B_
+> _Exige [[#leitor-voraz|Leitor Voraz]], Decifrar 2B_
 >
 > _Você consegue extrair as informações que você quer em um texto sem ler ele completamente._
 >
@@ -248,7 +248,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### DIPLOMATA CAUTELOSO
 >
-> _Exige Empático, Astúcia 5_
+> _Exige [[#empático|Empático]], Astúcia 5_
 >
 > _Extensa experiência com negociações lhe concede uma vantagem quando você analisa seu oponente antes de agir._
 >
@@ -256,7 +256,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### INTUIÇÃO
 >
-> _Exige Empático_
+> _Exige [[#empático|Empático]]_
 >
 > _Você é guiado pelo seu subconsciente ao lidar com as pessoas. O que lhe da a clareza de prestar atenção a suas motivações e naturezas._
 >
@@ -264,7 +264,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### LEITURA FRIA
 >
-> _Exige Empático, Astúcia 5_
+> _Exige [[#empático|Empático]], Astúcia 5_
 >
 > _Você é guiado pela sua lógica e não pela suas emoções ao lidar com as pessoas. O que lhe da a clareza de prestar atenção a suas motivações e naturezas._
 >
@@ -272,11 +272,11 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### ANÁLISE DE PERFIL
 >
-> _Exige Diplomata Cauteloso, Astúcia 6, Empatia 2B_
+> _Exige [[#diplomata-cauteloso|Diplomata Cauteloso]], Astúcia 6, Empatia 2B_
 >
 > _Você consegue determinar a personalidade de uma pessoa com base em suas ações._
 >
-> _Sistema:_ Você desvenda um traço de personalidade (motivação/objetivo/vicio/virtude) do interlocutor por grau de sucesso na iniciativa de Diplomata Cauteloso. A ordem que é revelado é a característica mais proeminente do interlocutor no Diálogo. Além disso, sempre que o oponente aceitar frustrações em uma intriga, você descobre o traço de personalidade que usado mesmo se ainda não havia sido revelado. Sempre que você souber todos os traços de personalidade de um interlocutor em uma intriga favorável a estes traços, ignore as Astúcia na DI do interlocutor.
+> _Sistema:_ Você desvenda um traço de personalidade (motivação/objetivo/vicio/virtude) do interlocutor por grau de sucesso na iniciativa de [[#diplomata-cauteloso|Diplomata Cauteloso]]. A ordem que é revelado é a característica mais proeminente do interlocutor no Diálogo. Além disso, sempre que o oponente aceitar frustrações em uma intriga, você descobre o traço de personalidade que usado mesmo se ainda não havia sido revelado. Sempre que você souber todos os traços de personalidade de um interlocutor em uma intriga favorável a estes traços, ignore as Astúcia na [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] do interlocutor.
 >
 
 > [!note]- 🔥 Vontade
@@ -294,7 +294,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você não se deixa afetar por gritaria, exaltação ou emoções afloradas._
 >
-> _Sistema:_ Você sempre terá ao mínimo 3 VP, mesmo quando tratado de forma emocional ou animalesca.
+> _Sistema:_ Você sempre terá ao mínimo 3 [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]], mesmo quando tratado de forma emocional ou animalesca.
 >
 > ### TEIMOSO
 >
@@ -302,7 +302,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _É difícil persuadi-lo._
 >
-> _Sistema:_ Aumente sua Compostura em 2 para cada dado de bônus que você designou para Dedicação.
+> _Sistema:_ Aumente sua [[Sistemas/Sistema de Intriga#32-compostura|Compostura]] em 2 para cada dado de bônus que você designou para Dedicação.
 >
 > ### INDOMÁVEL
 >
@@ -314,11 +314,11 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### OBSTINADO
 >
-> _Exige Nervos de Aço, Vontade 5_
+> _Exige [[#nervos-de-aço|Nervos de Aço]], Vontade 5_
 >
 > _Você não se deixa levar por retórica._
 >
-> _Sistema:_ Sua VP não pode ser reduzida por Etiqueta ou qualquer outra forma.
+> _Sistema:_ Sua [[Sistemas/Sistema de Intriga#2-tratamento-e-valor-de-postura-vp|VP]] não pode ser reduzida por Etiqueta ou qualquer outra forma.
 >
 
 > [!note]- 👑 Status
@@ -387,7 +387,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### EMINÊNCIA
 >
-> _Exige Respeitado, Reputação 3B_
+> _Exige [[#respeitado|Respeitado]], Reputação 3B_
 >
 > _Você possui uma postura e modo de falar único trazendo confiança e força em suas palavras. Pessoas tendem a seguir as suas ordens e temer o seu julgo._
 >
@@ -427,7 +427,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### TEMIDO
 >
-> _Exige Respeitado, Reputação 3B_
+> _Exige [[#respeitado|Respeitado]], Reputação 3B_
 >
 > _Você se orgulha de sua força e não aceita ser visto como um fraco._
 >
@@ -435,7 +435,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### OZYMANDIAS
 >
-> _Exige Argumentador e Astúcia 6_
+> _Exige [[#argumentador|Argumentador]] e Astúcia 6_
 >
 > _Meu nome é Ozymandias, rei dos reis: Contemplai as minhas obras, o poderosos e desesperai-vos!_
 >
