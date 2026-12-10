@@ -1,5 +1,5 @@
 ---
-title: "Qualidades Fortuna (Adaptação 1997)"
+title: "Qualidades Fortuna"
 description: "Lista pública de qualidades de Fortuna disponíveis para compra (sem poderes mutantes)."
 aliases: ["Qualidades"]
 ---
