@@ -45,7 +45,18 @@ function setupCopySession() {
 
   const onClick = async () => {
     const article = document.querySelector<HTMLElement>("article")
+    // Seções colapsáveis (#51): innerText ignora <details> fechado.
+    // Abre tudo para copiar o texto completo e restaura depois.
+    const closedDetails = article
+      ? Array.from(article.querySelectorAll("details")).filter((d) => !d.open)
+      : []
+    closedDetails.forEach((d) => {
+      d.open = true
+    })
     const rawText = article?.innerText ?? ""
+    closedDetails.forEach((d) => {
+      d.open = false
+    })
     if (!rawText.trim()) return
 
     const lines = rawText.split(/\r?\n/)

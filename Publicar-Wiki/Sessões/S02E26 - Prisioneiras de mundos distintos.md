@@ -28,9 +28,20 @@ Ouvintes: Nao informados
 
 ## RESUMO RÁPIDO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante. No nivelamento conduzido por Lin Mei, Eva, a Mímica, mostra corpo elástico e regeneração rápida, e a sessão termina com Renzen abrindo um portal para um quarto sem computador, fora da NexCorp.
 
+
+</details>
+
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -44,10 +55,19 @@ A sessão abre com Stephanie em estado crítico na Trauma Team, em coma e em cir
 
 O grupo resgata Eva e confirma sua condição mutante durante o nivelamento conduzido por Lin Mei. Em paralelo, Alec treina a assimilação de talentos. A sessão termina sem resolução: Renzen abre um portal para um quarto desconhecido e tenta enviar Eva para lá.
 
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/QOIrru61Sb8" title="Vídeo da sessão S02E26" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: faz as honras em Renzen. Então, primeiro apareceu o Bruno. Bruno, o que que tu lembra aí do último jogo?
 Renzen: Jogo 2 do 12, jogando quem aparecer, mestrando o rock. O jogador ainda descobre quando vai aparecendo.
@@ -1077,3 +1097,6 @@ Roque: mais a frente e aparecer na frente dela. Não, peraí, porra, é o minuto
 Kojiro: Tchau.
 Renzen: Eu não tô abrindo pro Guiice porque ele não tá aqui, pô.
 Roque: se o gris vai tá ou não vai tá vamos encerrar aqui
+
+
+</details>

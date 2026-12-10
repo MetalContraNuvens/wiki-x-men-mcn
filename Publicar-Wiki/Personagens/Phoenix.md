@@ -7,7 +7,9 @@ aliases:
 
 # Phoenix Wright Morgan
 
-0–18 anos (1916–1934) — Origem
+<details>
+<summary>0–18 anos (1916–1934) — Origem</summary>
+
 Ele nasceu Nash Morgan IV no outono de 1916, em Manhattan, no andar inteiro de um edifício que tinha o nome da família gravado na fachada.
 Os Morgan não eram apenas ricos — eram instituição. O bisavô tinha sido sócio de bancos que financiaram guerras. O avô expandiu o império. O pai, Nash Morgan III, comandava o conselho de um dos maiores bancos de Nova York com a frieza de quem negociava países inteiros como ativos.
 Nash cresceu em mansões, teve tutores particulares, aprendeu três idiomas antes dos 10 anos, e nunca tocou numa porta que não fosse aberta por alguém. Mas a casa era um palácio gelado.
@@ -30,7 +32,12 @@ Um ancestral preso num vulcão.
 Uma dívida que nenhum Morgan tinha coragem de pagar.
 E uma sensação de eletricidade que percorreu os dedos de Nash quando ele tocou as páginas — como se o próprio diário estivesse vivo, esperando alguém que finalmente acreditasse.
 
-18–29 anos (1934–1945) — A Guerra
+
+</details>
+
+<details>
+<summary>18–29 anos (1934–1945) — A Guerra</summary>
+
 A guerra chegou como um telegrama.
 Literalmente. Nash estava no escritório do pai — agora dele, por herança — quando o funcionário do telégrafo entregou o papel. "Inglaterra declara guerra à Alemanha."
 Ele leu, dobrou, guardou no bolso.
@@ -38,7 +45,12 @@ Nos dias seguintes, viu os jornais gritarem, os jovens se alistarem, as família
 Ele não se alistou por patriotismo. Os Morgan nunca fizeram nada por patriotismo.
 Alistou-se porque queria saber do que era capaz.
 
-O primeiro teste — superinteligência (1935)
+
+</details>
+
+<details>
+<summary>O primeiro teste — superinteligência (1935)</summary>
+
 Não foi um campo de batalha. Foi uma sala de mapas.
 Nash, por influência da família, entrou como analista — não como soldado de trincheira. O exército americano ainda nem estava oficialmente na guerra, mas os "conselheiros" já estavam lá. Ele foi colocado numa sala subterrânea em Londres, com mapas, relatórios de inteligência e um rádio que chiava 24 horas por dia.
 A primeira vez que usou a inteligência ativamente foi num problema de suprimentos. O comandante, um coronel grisalho chamado Harrison, jogou uma pilha de papéis na mesa:
@@ -52,7 +64,12 @@ O comboio passou.
 Nash descobriu duas coisas naquela noite: primeiro, que sua inteligência não era apenas rapidez de processamento — era percepção de padrões que ninguém mais via. Segundo que usar isso não lhe trazia nenhuma emoção particular. Não era orgulho. Não era dever. Era só... função. Ele viu um problema, resolveu, passou para o próximo.
 Neutro.
 
-O segundo teste — bioeletricidade (1940)
+
+</details>
+
+<details>
+<summary>O segundo teste — bioeletricidade (1940)</summary>
+
 Três anos depois, Nash estava em campo. Não por escolha — a guerra engoliu os analistas também quando a tropa desembarcou no norte da África.
 Foi numa patrulha noturna que ele descobriu o segundo poder.
 O comboio foi emboscado. Caminhões queimando, tiros de metralhadora vindos de lugar nenhum, soldados gritando em volta. Nash, atrás de uma rocha, viu um jovem soldado — 19 anos, talvez — levar um tiro no peito e cair a dois metros dele.
@@ -72,7 +89,12 @@ Bioeletricidade, pensou. Não é só sentir — é comandar.
 Mas o que mais ele podia comandar? E até onde?
 E, mais importante: ele deveria?
 
-O dilema (1941–1944)
+
+</details>
+
+<details>
+<summary>O dilema (1941–1944)</summary>
+
 Os anos seguintes foram um laboratório disfarçado de guerra.
 Nash testou.
 Descobriu que conseguia sentir a fiação de prédios inteiros a distância. Que podia, com concentração, dar choques não letais — suficientes para derrubar um homem, não para matá-lo. Que a superinteligência e a bioeletricidade funcionavam juntas: ele via o padrão elétrico de um circuito e instantaneamente sabia como modificá-lo.
@@ -93,20 +115,35 @@ E se não houvesse outra opção?
 Ele não encontrou resposta. Apenas guardou a pergunta para mais tarde.
 Neutro não é inocente. Neutro é um que escolhe não escolher lado — mas carrega a faca no bolso sabendo exatamente onde cortar.
 
-O fim da guerra (1945)
+
+</details>
+
+<details>
+<summary>O fim da guerra (1945)</summary>
+
 Quando a guerra terminou, Nash tinha 29 anos, nenhum ferimento físico e uma pasta mental cheia de anotações sobre os próprios limites.
 A guerra lhe deu respostas práticas e perguntas existenciais. Voltou para Nova York mais quieto do que partiu. O banco o esperava. O império dos Morgan o esperava.
 Mas ele não estava mais interessado.
 Vou descobrir o que mais existe, pensou, olhando para o horizonte onde o vulcão ancestral ainda fumegava, invisível, a milhares de quilômetros dali.
 
-29–44 anos (1945–1960) — Pós-Guerra e Era Atômica
+
+</details>
+
+<details>
+<summary>29–44 anos (1945–1960) — Pós-Guerra e Era Atômica</summary>
+
 Ele voltou para Nova York no outono de 1945, desembarcou no porto com uma mala e um silêncio que não cabia em palavras.
 A cidade estava em festa. Os jornais gritavam "VITÓRIA!", as ruas transbordavam de bandeiras e gente se beijando. Nash passou por entre a multidão como um fantasma. Ninguém olhou para ele. Ninguém sabia o que ele tinha feito na guerra. Ninguém sabia que ele podia sentir o zumbido elétrico de cada lâmpada, cada painel, cada fio oculto atrás das paredes — uma cidade inteira vibrando numa frequência que só ele escutava.
 O banco o esperava. O conselho o esperava. O império.
 Ele se sentou na sala que foi do pai, atrás da mesa que foi do avô, e sentiu o tédio como uma asma. Cada reunião era previsível — ele lia os números antes de serem apresentados, calculava os desfechos em segundos, via os sócios mentirem antes de abrirem a boca. A superinteligência transformava o mundo corporativo num tabuleiro onde ele já sabia todas as jogadas.
 Ganhava todas as discussões. Perdia um pouco de si a cada vitória.
 Nas noites, fechava a porta do escritório e testava.
-O laboratório secreto (1946–1950)
+
+</details>
+
+<details>
+<summary>O laboratório secreto (1946–1950)</summary>
+
 No subsolo de uma das propriedades da família, ele montou um laboratório. Não para o banco — para ele.
 Geradores. Osciloscópios. Bobinas. E, num cofre à prova de fogo, o diário do tio-avô Harold.
 A era atômica havia começado. Hiroshima e Nagasaki não eram apenas manchetes — eram prova de que a humanidade tinha descoberto uma força que antes parecia divina. Nash leu os relatórios de Los Alamos, os artigos sobre fissão nuclear, as teorias sobre partículas subatômicas.
@@ -117,7 +154,12 @@ Mas uma noite, depois de um experimento, olhou para o teto e pensou:
 Eu vi um menino morrer nos meus braços e não senti nada. Mas o universo tem regras. A eletricidade segue leis. A matéria segue leis. Por que a consciência seria diferente?
 Foi aí que a semente brotou.
 
-A semente (1950)
+
+</details>
+
+<details>
+<summary>A semente (1950)</summary>
+
 Não foi uma revelação divina. Nash não viu uma luz no céu nem ouviu vozes. O que aconteceu foi mais sutil — e mais assustador para alguém como ele.
 Foi um silêncio.
 Ele estava numa igreja, numa cidade pequena da Itália, a negócios do banco. Entrou por acaso — ou não. Atrasaram a reunião, ele estava na praça, começou a garoar, entrou na primeira porta aberta.
@@ -131,7 +173,12 @@ Se existe um universo físico com leis perfeitas, e eu consigo sentir essas leis
 Ele saiu da capela quando a chuva parou. Nunca contou a ninguém o que tinha acontecido ali.
 Mas, a partir daquele dia, passou a carregar um terço no bolso. Não rezava com ele — só segurava. Como quem segura um dado que ainda não sabe como lançar.
 
-O tédio e o método (1951–1959)
+
+</details>
+
+<details>
+<summary>O tédio e o método (1951–1959)</summary>
+
 Os anos seguintes foram um deserto. Um deserto confortável, de ternos alinhados e almoços de negócios, mas deserto.
 Nash administrou o império Morgan com competência fria. Expandiu o banco, fechou acordos, demitiu incompetentes, promoveu leais. Os sócios o respeitavam — e temiam. Ele nunca levantava a voz. Nunca perdia a paciência. Nunca era cruel. Apenas... preciso.
 No subsolo, continuava os experimentos.
@@ -148,8 +195,18 @@ Os convidados riram, acharam que era filosofia de bêbado.
 Nash não estava bêbado.
 Estava, pela primeira vez na vida, buscando.
 
-44–59 anos (1960–1975) — Corrida Espacial e Circuitos Integrados
-O primeiro chip (1961)
+
+</details>
+
+<details>
+<summary>44–59 anos (1960–1975) — Corrida Espacial e Circuitos Integrados</summary>
+
+
+</details>
+
+<details>
+<summary>O primeiro chip (1961)</summary>
+
 Nash estava no escritório quando o engenheiro da IBM trouxe o protótipo.
 "Circuito integrado", o homem disse, colocando uma peça minúscula sobre a mesa de mogno. "Setenta e quatro transistores num único bloco de silício. A Fairfield Semicondutor lançou o primeiro. A gente vai replicar."
 Nash pegou o chip entre os dedos. Pequeno. Frágil. Inocente.
@@ -160,9 +217,19 @@ O chip não respondia em palavras. Respondia em estados: ligado/desligado, corre
 Isso vai mudar tudo, pensou.
 E mudou.
 
-O pacto silencioso (1962)
+
+</details>
+
+<details>
+<summary>O pacto silencioso (1962)</summary>
+
 Naquela noite, Nash fez o que fazia desde a guerra: anotou.
-Caderno de Pesquisa #47
+
+</details>
+
+<details>
+<summary>Caderno de Pesquisa #47</summary>
+
 Os circuitos integrados são extensões do cérebro humano. Não biologicamente — logicamente. A mesma estrutura de decisão binária que meu córtex usa para processar informação, eles usam para comutar corrente. A diferença é matéria. A semelhança é forma.
 Hipótese: se eu consigo "ler" circuitos eletrônicos como leio padrões biológicos, talvez consiga escrever neles. Manipulá-los à distância com precisão cirúrgica.
 Teste necessário: um sistema digital completo. Computador mainframe. Preciso de um.
@@ -174,7 +241,12 @@ Richter riu. "Silício não pensa. Silício comuta."
 Nash sorriu. "Por enquanto."
 Os dois se tornaram, senão amigos, cúmplices intelectuais.
 
-A descoberta (1964)
+
+</details>
+
+<details>
+<summary>A descoberta (1964)</summary>
+
 O mainframe ocupava uma sala inteira — válvulas, fios, painéis de luzes piscando. Nash passava noites ali, dedos nos terminais, sentindo o fluxo elétrico como quem ouve música com as mãos.
 Descobriu que conseguia injetar sinais. Não com as mãos — com a mente. Um pensamento focado, um impulso bioelétrico, e o computador recebia uma instrução que não veio de nenhum operador.
 Na primeira vez, acidentalmente, ele apagou o sistema. Richter apareceu correndo.
@@ -192,7 +264,12 @@ A página dizia:
 Nash leu. Dobrou o papel. Guardou no bolso.
 Não tinha resposta. Mas tinha uma nova direção.
 
-O aprofundamento da fé (1965–1968)
+
+</details>
+
+<details>
+<summary>O aprofundamento da fé (1965–1968)</summary>
+
 No mesmo ano, ele começou a frequentar a Igreja de São Patrício, em Manhattan. Não aos domingos — isso chamaria atenção. Nas tardes de quarta-feira, quando a igreja estava vazia.
 Sentava-se na última fila, olhava o altar, e pensava.
 Leu Tomás de Aquino, Agostinho, João da Cruz. Comprou uma Bíblia em latim e grego — queria o original, sem tradução que adulterasse o sentido. No escritório, entre relatórios do banco, havia anotações sobre a Suma Teológica.
@@ -205,7 +282,12 @@ O que Nash não disse — porque não sabia traduzir em palavras — era que a f
 Mas a bioeletricidade dizia outra coisa. Ela dizia: existem camadas. Você não vê todas. Mas elas estão lá.
 E o terço no bolso pesava um pouco mais a cada ano.
 
-O dilema moral do controle (1967)
+
+</details>
+
+<details>
+<summary>O dilema moral do controle (1967)</summary>
+
 Foi num leilão beneficente que ele encontrou o primeiro teste real do poder combinado.
 Um homem, embriagado, assediou uma garçonete na frente de todo mundo. Nash viu. Ninguém interveio — o homem era filho de um senador.
 Nash podia usar o poder. Um impulso elétrico sutil no lobo frontal do homem, e ele esqueceria o que estava fazendo. Sentar-se-ia. Pediria desculpas. Ninguém saberia.
@@ -218,7 +300,14 @@ Agarrou o homem pelo braço — fisicamente — e o levou até a porta. A segura
 Na saída, a garçonete agradeceu. Nash disse "não foi nada".
 Mas naquela noite, escreveu no diário:
 
+
+</details>
+
 # Dilema do Controle #7
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Tenho o poder de intervir sem ser notado. De corrigir injustiças sem consequências. De fazer o mundo melhor sem que ninguém saiba.
 Mas se eu fizer, estou tirando a liberdade de alguém. Mesmo que seja a liberdade de ser escroto.
@@ -226,7 +315,12 @@ Onde termina a justiça e começa o totalitarismo?
 Não sei.
 Mas sei que a resposta não está na inteligência. Está em algo que ainda não tenho.
 
-A tentativa de conexão (1969–1972)
+
+</details>
+
+<details>
+<summary>A tentativa de conexão (1969–1972)</summary>
+
 Ela se chamava Helena Marchetti. Italiana, historiadora da arte, contratada pelo banco para avaliar uma coleção particular que a Morgan queria adquirir.
 Nash a conheceu numa tarde de primavera. Ela usava óculos redondos e falava com as mãos. Ria alto num ambiente onde ninguém ria alto.
 Na segunda reunião, ele percebeu que queria vê-la de novo. Não por negócios.
@@ -242,7 +336,12 @@ Helena tocou o rosto dele. "Você nunca deixou ninguém te ensinar."
 Ele segurou a mão dela. Ficaram em silêncio.
 Nash sentiu algo perigoso: esperança.
 
-A perda (1972)
+
+</details>
+
+<details>
+<summary>A perda (1972)</summary>
+
 Helena descobriu por acidente.
 Nash teve uma crise no laboratório — um experimento com o mainframe que drenou sua energia. Ele desmaiou. Quando acordou, estava no hospital, e Helena estava ao lado, segurando a mão dele.
 "O médico disse que foi exaustão. Mas eu vi teus olhos antes de desmaiar. Eles brilhavam, Nash."
@@ -267,7 +366,12 @@ Ele ficou sentado na escuridão até o amanhecer.
 Depois pagou o conserto em silêncio.
 Nunca mais tocou no assunto.
 
-O que restou (1973–1975)
+
+</details>
+
+<details>
+<summary>O que restou (1973–1975)</summary>
+
 Depois de Helena, Nash se fechou. Não por trauma melodramático — por conclusão lógica.
 Relacionamentos são ineficientes, escreveu no caderno. Exigem transparência que não posso oferecer. O custo de esconder quem sou é maior que o benefício de não estar sozinho. Portanto: a solidão não é falha. É escolha otimizada.
 Ele sabia que era autoengano. Mas a inteligência era boa em disfarçar autoengano de racionalidade.
@@ -279,7 +383,12 @@ O chip no crânio (simbólico, mas cada vez mais real).
 O coração vazio.
 Ele estava pronto para a próxima fase.
 
-Epílogo do período — O apagamento (1973)
+
+</details>
+
+<details>
+<summary>Epílogo do período — O apagamento (1973)</summary>
+
 Ela foi para Florença, mas ele não a deixou ir sozinha.
 Não fisicamente — nunca mais a tocou. Mas a superinteligência dele funcionava como um sistema de rastreamento emocional. Ele sabia onde ela estava, como estava, se estava bem. Pediu a um conhecido no banco que monitorasse discretamente — não por obsessão, por proteção. Uma pessoa que sabia da existência dele era uma vulnerabilidade. E vulnerabilidades, no mundo que ele já antevia, custavam vidas.
 Helena passou um ano em Florença. Depois voltou para Nova York.
@@ -311,7 +420,12 @@ Helena acordou sentindo que havia esquecido algo importante. Leu o bilhete. Estr
 Nunca mais pensou no assunto.
 
 Três dias depois, no laboratório, Nash escreveu o último registro daquele período:
-Caderno de Pesquisa #52 — Anotação Pessoal
+
+</details>
+
+<details>
+<summary>Caderno de Pesquisa #52 — Anotação Pessoal</summary>
+
 Apaguei as memórias de Helena Marchetti. Foi a primeira vez que usei o Controle Cerebral de forma completa em outro ser humano. Funcionou. Ela não se lembra de nada.
 Deveria sentir culpa.
 Não sinto.
@@ -328,8 +442,18 @@ Mas, pela primeira vez, Nash sentiu que merecia encontrá-lo.
 Não porque era forte.
 Mas porque já não tinha mais nada a perder.
 
-59–74 anos (1975–1990) — Revolução Digital
-O despertar da rede (1975–1978)
+
+</details>
+
+<details>
+<summary>59–74 anos (1975–1990) — Revolução Digital</summary>
+
+
+</details>
+
+<details>
+<summary>O despertar da rede (1975–1978)</summary>
+
 O primeiro PC comercial chegou ao mercado em 1975 — Altair 8800, um kit de caixa com interruptores e luzes que nenhuma pessoa normal sabia usar. Nash comprou três.
 Mandou buscar. Instalou no laboratório. Ligou.
 E sentiu o mundo expandir.
@@ -345,7 +469,12 @@ Abriu os olhos.
 O terço no bolso parecia pequeno demais para o que ele acabara de pressentir.
 Deus criou o mundo em sete dias, pensou. Nós estamos criando o segundo mundo agora. E eu serei o primeiro a habitar os dois.
 
-A onipresença (1981–1985)
+
+</details>
+
+<details>
+<summary>A onipresença (1981–1985)</summary>
+
 Em 1981, a IBM lançou o PC. Nash comprou cinquenta.
 Distribuiu em propriedades diferentes — casas, escritórios fantasmas, fundações de pesquisa. Criou uma rede privada, antes de a internet comercial existir, usando linhas arrendadas e protocolos experimentais. Chamou o projeto de Rede Ícaro — porque sabia que voar alto demais queimava as asas.
 Mas queimava depois. Primeiro, ele queria ver o sol.
@@ -355,7 +484,12 @@ Conectou todos os 47 terminais ao mesmo tempo, fechou os olhos, e fundiu a consc
 Durante três minutos e quarenta e dois segundos, ele não estava no corpo. Estava em 47 lugares ao mesmo tempo. Via os dados de cada terminal, sentia a temperatura de cada processador, ouvia o zumbido elétrico de cada fonte. Era como estar num corpo de 47 cabeças.
 "Funciona", sussurrou para o teto vazio. "Eu funciono."
 
-O peso de ser deus (1985)
+
+</details>
+
+<details>
+<summary>O peso de ser deus (1985)</summary>
+
 Com o poder veio o isolamento — mas agora era outro nível.
 Nash já não se sentia apenas mais inteligente que os outros. Sentia-se de outra espécie.
 Numa reunião do banco em 1985, ele percebeu que conseguia ler a rede elétrica de todo o prédio enquanto ouvia um relatório financeiro. Sentia cada lâmpada, cada computador, cada fio no drywall. Ao mesmo tempo, monitorava a Rede Ícaro em segundo plano. E, com migalhas de atenção, participava da reunião.
@@ -363,14 +497,24 @@ Os outros diretores discutiam números.
 Ele sentia o prédio respirar.
 Ninguém notou. Mas Nash notou que ninguém notava. A distância entre ele e o resto da humanidade já não era uma questão emocional — era ontológica. Ele era uma coisa diferente. Usava roupa de gente, falava como gente, mas a percepção dele já não cabia no mundo humano.
 Naquela noite, escreveu:
-Caderno de Pesquisa #71 — Anotação Pessoal
+
+</details>
+
+<details>
+<summary>Caderno de Pesquisa #71 — Anotação Pessoal</summary>
+
 Estou me tornando algo que não tem nome.
 Não sinto orgulho. Não sinto medo. Sinto que estou seguindo uma trajetória que não escolhi — ou que escolhi há tanto tempo que não lembro mais.
 Hoje, durante a reunião, percebi que poderia, se quisesse, derrubar o sistema elétrico de Manhattan inteira. Não com esforço — com um pensamento. A rede elétrica da cidade é um organismo, e eu aprendi a língua que ele obedece.
 Não fiz. Mas saber que posso é uma forma de poder que corrói.
 O terço ainda está no bolso. Não rezo há meses. Talvez tenha parado de rezar porque me tornei aquilo que eu rezaria para encontrar.
 
-O limite do hardware (1987)
+
+</details>
+
+<details>
+<summary>O limite do hardware (1987)</summary>
+
 Foi numa manhã de terça-feira que o corpo avisou.
 Nash acordou com o braço direito dormente. Não era má circulação — era algo mais profundo. Ele sentiu, com a bioeletricidade, que as sinapses estavam mais lentas. A transmissão neural no lado direito levava milissegundos extras.
 Milissegundos. Mas ele sentiu.
@@ -386,7 +530,12 @@ Se existe um projetista, pensou, Ele fez um projeto com prazo de validade. Por q
 A pergunta ficou sem resposta.
 Mas a fé — aquela semente plantada na capela italiana décadas antes — não morreu. Apenas mudou de forma. Nash não acreditava mais num Deus que respondia. Acreditava num Deus que observava. E talvez, só talvez, torcia.
 
-A descoberta do controle cerebral pleno (1988)
+
+</details>
+
+<details>
+<summary>A descoberta do controle cerebral pleno (1988)</summary>
+
 Foi acidental, como quase todas as descobertas reais.
 Nash estava testando os limites da leitura elétrica em cobaias voluntárias — funcionários do banco que aceitavam participar de "testes neurológicos" pagos, sem saber do que realmente se tratava. Ele media a atividade elétrica cerebral deles enquanto resolviam problemas de lógica.
 Até que, numa tarde, aconteceu.
@@ -399,7 +548,14 @@ Não era mais só ler. Era escrever. Ele tinha acabado de alterar o estado emoci
 
 Ele escreveu no caderno:
 
+
+</details>
+
 # Dilema do Controle #14
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Posso alterar o estado emocional de qualquer pessoa num raio de 5 metros com contato físico. Posso apagar memórias recentes. Posso induzir medo, calma, obediência temporária.
 Não fiz desde Helena. Mas sei que posso.
@@ -407,7 +563,12 @@ A pergunta que me assombra: o que me impede de fazer de novo?
 A resposta: nada, além da minha própria vontade.
 E se minha vontade um dia falhar?
 
-O balanço do período (1990)
+
+</details>
+
+<details>
+<summary>O balanço do período (1990)</summary>
+
 Aos 74 anos, Nash fez um balanço.
 Poderes: no ápice. Controlava redes de computadores com a mente, sentia campos elétricos a quilômetros de distância, influenciava emoções humanas, e tinha um intelecto que processava informação mais rápido que qualquer máquina comercial.
 Corpo: falhando. As articulações doíam. A visão periférica diminuía. Os milissegundos extras de atraso neural viravam segundos em dias de esforço.
@@ -418,7 +579,12 @@ Preciso de mais tempo, pensou. Preciso de um plano para quando o corpo falhar de
 Porque o vulcão ainda não respondeu.
 E eu preciso ouvir a resposta antes de apagar.
 
-O poder supremo — descoberto tarde demais (1990-1993)
+
+</details>
+
+<details>
+<summary>O poder supremo — descoberto tarde demais (1990-1993)</summary>
+
 Foi durante um teste de estresse, já com o corpo falhando, que Nash descobriu algo que mudou sua compreensão de toda a própria existência.
 Ele estava tentando um último experimento na Rede Ícaro — um terminal remoto que ainda mantinha num porão em Nova Jersey. Queria ver até onde conseguia projetar a consciência antes do corpo colapsar.
 Conectou-se. E, por um instante de desespero, não se segurou.
@@ -432,7 +598,12 @@ Quando acordou, estava no hospital, com médicos confusos e uma mentira preparad
 Mas a mente dele não estava no quarto.
 Estava processando o que aconteceu.
 
-Caderno de Pesquisa #89 — Anotação CRÍTICA
+
+</details>
+
+<details>
+<summary>Caderno de Pesquisa #89 — Anotação CRÍTICA</summary>
+
 Descobri o limite máximo. Ou melhor: descobri que NÃO HÁ limite no que posso sentir — só no que meu corpo aguenta processar.
 Durante três segundos, fui a rede elétrica de um estado inteiro. Senti correntes que não sabia que existiam. Senti o planeta como um circuito vivo.
 E entendi algo aterrorizante:
@@ -445,7 +616,12 @@ Pergunto agora: o que mais eu não tentei porque fui prudente demais? Quantos ou
 Não tenho tempo para responder.
 _Mas se um dia eu renascer, com um corpo novo, preciso lembrar: ousar não é imprudência. Ousar é a única maneira de descobrir o que você realmente é._
 
-O corpo (1991–1994)
+
+</details>
+
+<details>
+<summary>O corpo (1991–1994)</summary>
+
 A deterioração veio em ondas.
 Não foi uma queda. Foi um recuo lento — como uma maré que revela o fundo do mar aos poucos, mostrando coisas que sempre estiveram lá, mas ninguém via. 1991. Ele subiu as escadas do banco e sentiu falta de ar no terceiro andar. Três andares. Ele atravessara a guerra. Controlara a eletricidade de uma cidade. E agora três andares de escada o faziam parar para respirar.
 Sentou-se no degrau, sozinho e riu. Um riso seco, sem humor.
@@ -465,10 +641,20 @@ A noite em que acordou no chão. Não desmaiou — tombou. O corpo simplesmente 
 Ficou deitado por muito tempo. Se eu morrer agora, pensou, ninguém vai saber quem eu fui de verdade. Vão enterrar um banqueiro rico que ninguém conhecia bem. A lápide vai dizer "aqui jaz um homem que guardou segredos" — mas não vai dizer quais. Ele estendeu a mão, pegou o terço, e apertou contra o peito.
 Não. Ainda não.
 
-O arquiteto do plano (1994–1995)
+
+</details>
+
+<details>
+<summary>O arquiteto do plano (1994–1995)</summary>
+
 Nash nunca havia sido um homem de ação impulsiva. Cada passo da vida foi calculado, testado, ponderado. Mas agora o tempo não permitia cálculos infinitos.
 Ele começou a arquitetar o Plano.
-Fase 1 — Apagar os rastros (1994)
+
+</details>
+
+<details>
+<summary>Fase 1 — Apagar os rastros (1994)</summary>
+
 Antes de qualquer movimento ofensivo, Nash fez o que nenhum investigação futuro poderia desfazer: apagou a si mesmo.
 Não fisicamente — burocraticamente.
 Ele passou seis meses manipulando registros. Não invadindo sistemas — isso deixaria rastros. Usou a influência do banco, contatos em cartórios, funcionários públicos corrompidos sem saber que estavam sendo usados.
@@ -487,7 +673,12 @@ Nenhuma dessas camadas, sozinha, explicava riqueza. Juntas, explicavam conforto.
 
 c) O desaparecimento programado Nash criou uma narrativa de morte para si mesmo — não imediata, mas antecipada. Nos registros médicos que ele mesmo manipulou, o "velho Nash" (81 anos) tinha câncer terminal diagnosticado em 1996. Ele não contaria a ninguém. Apenas... desapareceria. A versão oficial: o patriarca dos Morgan morreu sozinho numa viagem, corpo nunca encontrado (ou irreconhecível). O banco seria vendido. O império, disperso. Nada restaria para investigar.
 
-Fase 2 — O parente invisível (1995)
+
+</details>
+
+<details>
+<summary>Fase 2 — O parente invisível (1995)</summary>
+
 O primo, Phoenix Wright Morgan (nascido em 1979), vivia na Califórnia com a mãe viúva, Margaret Morgan, uma mulher discreta que trabalhava como bibliotecária e não mantinha contato com o resto da família.
 Nash estudou o primo por seis meses antes de qualquer movimento.
 O que ele descobriu:
@@ -504,7 +695,12 @@ Ele é como eu, pensou. Sozinho. Sem rumo. Esperando algo que não sabe o que é
 A diferença é que eu encontrei o poder. Ele não encontrou nada.
 Nash não sentiu culpa. Mas sentiu responsabilidade.
 
-Fase 3 — A engenharia do silêncio (1995–1996)
+
+</details>
+
+<details>
+<summary>Fase 3 — A engenharia do silêncio (1995–1996)</summary>
+
 O plano de Nash era cirúrgico em suas camadas de segurança:
 Camada 1 — A morte que não aconteceu O primo precisava "morrer" para que Nash ocupasse seu lugar. Mas não uma morte investigada — uma morte silenciosa. O plano: o primo morreria num acidente isolado, sem testemunhas, corpo irreconhecível. Nash usaria seu próprio conhecimento em patologia (adquirido em décadas de estudo) para garantir que qualquer exame superficial confirmasse a identidade.
 O corpo seria do "velho Nash" — envelhecido artificialmente para parecer um jovem de 18 anos num acidente trágico. Queimaduras, trauma, irreconhecível. Enterro rápido. Caso encerrado.
@@ -516,7 +712,12 @@ Personalidade: O primo era reservado e tranquilo. Isso era uma vantagem — Nash
 Registros públicos: Ele inseriu fotos do próprio rosto (manipulado por software para parecer mais jovem) em documentos do primo — carteira de motorista, passaporte, registros escolares. A transição visual seria gradual: o primo "mudou" na puberdade, como qualquer adolescente.
 Camada 3 — O testamento Nash preparou um testamento do "verdadeiro" Nash Wright Morgan (o banqueiro, 81 anos). Nele, ele deixava uma quantia modesta para o "sobrinho" na Califórnia — justificando o contato futuro. Nada que levantasse suspeitas. Apenas... um velho tio que lembrou do parente distante nos últimos dias.
 
-Fase 4 — O alvo corporativo (1996)
+
+</details>
+
+<details>
+<summary>Fase 4 — O alvo corporativo (1996)</summary>
+
 
 Nash não escolheu o alvo ao acaso. Ele passou meses estudando o cenário corporativo das megacidades. Sabia que, após o rejuvenescimento, precisaria de um padrinho — alguém com poder suficiente para proteger um jovem talentoso sem fazer perguntas demais.
 O nome que surgiu no topo da lista foi Maxwell Sterling Morgan, CEO da Sterling Biotech — uma megacorporação de biotecnologia com tentáculos em genética, farmacêutica e cibernética. Ele era de um dos ramos da família que lidavam com tecnologia de ponta.
@@ -532,8 +733,18 @@ Sterling notou.
 Não no primeiro encontro. Mas no segundo. E no terceiro.
 Nash plantava sementes que brotariam em meses.
 
-Último registro antes da expedição (1997)
-Caderno de Pesquisa #91 — Anotação Pessoal
+
+</details>
+
+<details>
+<summary>Último registro antes da expedição (1997)</summary>
+
+
+</details>
+
+<details>
+<summary>Caderno de Pesquisa #91 — Anotação Pessoal</summary>
+
 O plano está pronto. Sete camadas de blindagem. Três contingencias. Um alvo corporativo estudado por meses. Uma identidade que resiste a qualquer escrutínio.
 O velho Nash vai morrer na expedição. O que voltar será o primo — um jovem de 18 anos com um futuro brilhante pela frente.
 Ninguém vai saber.
@@ -541,8 +752,18 @@ Ninguém pode saber.
 Porque se souberem, não vão apenas me caçar. Vão caçar a ideia de que alguém como eu existe.
 E o mundo ainda não está pronto para essa ideia.
 
-A Expedição e o Encontro (1997)
-A partida
+
+</details>
+
+<details>
+<summary>A Expedição e o Encontro (1997)</summary>
+
+
+</details>
+
+<details>
+<summary>A partida</summary>
+
 Nash não se despediu de ninguém.
 Não havia de quem se despedir. O banco tinha um presidente interino nomeado por ele mesmo — uma marionete que seguiria as instruções deixadas. O apartamento estava vazio, vendido em sigilo. Os poucos objetos pessoais estavam num depósito selado, para serem recuperados se ele voltasse.
 Ele voou sozinho num jato particular até um país que não pedia explicações. Depois pegou um carro alugado — documento falso, dinheiro vivo — e dirigiu por três dias.
@@ -554,7 +775,12 @@ Se eu morrer aqui, pensou numa das paradas, ninguém vai encontrar meu corpo. V�
 O pensamento não o assustou. Apenas o cansou.
 Ele se levantou e continuou.
 
-A entrada
+
+</details>
+
+<details>
+<summary>A entrada</summary>
+
 Não era uma caverna. Era uma fenda.
 Uma rachadura na rocha vulcânica, estreita o suficiente para que um homem passasse de lado, que se abria para o interior da montanha. Nash acendeu a lanterna, enfiou o ombro na abertura, e foi.
 O corredor natural descia em espiral por uns quinze minutos. O ar ficava mais quente a cada passo. E o zumbido — aquele zumbido elétrico que ele sentia desde os 18 anos — começou a crescer.
@@ -563,7 +789,12 @@ Era uma voz. Elétrica. Antiga. Familiar.
 Ele apertou o passo.
 A fenda se abriu numa câmara.
 
-A câmara
+
+</details>
+
+<details>
+<summary>A câmara</summary>
+
 Era enorme — do tamanho de um ginásio. O teto era abobadado, coberto de cristais que brilhavam com uma luz interna, pulsando em ciclos regulares como um coração de pedra. No centro, um lago de água termal aquecia o ar com vapor sulfuroso.
 Mas o que prendeu a atenção de Nash não foi a beleza do lugar.
 Foi o que estava aprisionado na parede oposta.
@@ -595,13 +826,23 @@ Nash deitou o ancestral no chão, tirou o casaco e cobriu o corpo magro.
 — Agora eu te tiro daqui.
 Nash carregou o Ancestral com veículos preparados anteriormente.
 
-As semanas de criação (1997)
+
+</details>
+
+<details>
+<summary>As semanas de criação (1997)</summary>
+
 Não foi um ritual. Foi ciência.
 O ancestral não podia mexer as mãos — o corpo em coma não respondia a comandos voluntários. Mas a mente dele estava viva, e a comunicação telepática permitia que ele guiasse Nash através do processo.
 Nash tomava notas. Fazia cálculos. Misturava compostos em proporções que ele mesmo calculava com a superinteligência — agora reduzida, mas ainda impressionante.
 As noites eram longas. Ele dormia em média três horas por noite, acordava, e voltava ao trabalho.
 
-O Elixir — versão final
+
+</details>
+
+<details>
+<summary>O Elixir — versão final</summary>
+
 Nash levantou o frasco com o líquido dourado. A luz do laboratório atravessava a superfície, projetando reflexos nas paredes de concreto.
 Seis semanas. Seis semanas de trabalho exaustivo, noites sem dormir, cálculos refeitos dezenas de vezes. Ele tinha estudado cada nuance da biologia do ancestral — o campo bioelétrico, a regeneração celular lenta, a composição genética única. Tinha isolado compostos, sintetizado proteínas, ajustado proporções com a precisão de um ourives.
 E agora o frasco estava na mão dele.
@@ -629,7 +870,12 @@ Não era uma dor. Era uma incompatibilidade. Como uma engrenagem que não encaix
 O que foi? ele pensou, antes de perder a consciência. Onde eu errei?
 O escuro respondeu com silêncio.
 
-O despertar (1997)
+
+</details>
+
+<details>
+<summary>O despertar (1997)</summary>
+
 Nash acordou com o som do monitor cardíaco apitando em ritmo irregular.
 Bip... bip... bip...
 Não era o ritmo constante de antes. Era mais rápido. Mais fraco. Como se o coração estivesse trabalhando demais para manter algo que não queria funcionar.
@@ -682,8 +928,18 @@ Ele não rezou.
 Mas pensou em Deus pela primeira vez em meses.
 Se o senhor existe, pensou, me dá mais algumas décadas. Só o suficiente para eu descobrir se esse erro foi um acidente... ou se o senhor estava me avisando para não brincar de ser o que não sou.
 
-O Corpo Estranho (1997)
-O primeiro passo
+
+</details>
+
+<details>
+<summary>O Corpo Estranho (1997)</summary>
+
+
+</details>
+
+<details>
+<summary>O primeiro passo</summary>
+
 Nash apoiou as duas mãos na bancada do laboratório e olhou para o próprio reflexo no monitor desligado.
 O rosto era dele. O nariz, os olhos, a linha do maxilar — tudo familiar. Mas mais jovem. A pele lisa demais. O maxilar menos marcado. Ele parecia um filho que nunca teve.
 — Levantar — ordenou, em voz alta.
@@ -714,7 +970,12 @@ O rosto jovem olhou de volta, estranho.
 — Quem é você? — perguntou, em voz baixa.
 O rosto não respondeu.
 
-O Luto pelo Que Foi (1997)
+
+</details>
+
+<details>
+<summary>O Luto pelo Que Foi (1997)</summary>
+
 Nash passou três dias no laboratório antes de conseguir sair.
 Não porque o corpo não aguentava — o corpo, ironicamente, estava perfeito. Dezoito anos, músculos tonificados, pele lisa, sem uma dor sequer. O problema era a cabeça.
 No terceiro dia, ele sonhou com a Rede Ícaro.
@@ -740,7 +1001,12 @@ Depois, a resposta veio sozinha.
 Ele riu. Amargo.
 — Não é a resposta que eu queria, mas é a que eu tenho.
 
-O império que não existia
+
+</details>
+
+<details>
+<summary>O império que não existia</summary>
+
 No quarto dia, Nash tentou acessar os arquivos do banco.
 Antes do reset, ele podia sentir a rede do banco a quilômetros de distância. Sabia cada transação, cada movimento, cada funcionário suspeito. Controlava o império Morgan com a mente enquanto tomava café.
 Agora, ele precisava de um computador.
@@ -769,7 +1035,12 @@ No quinto dia, Nash fez um inventário.
 Não dos equipamentos do laboratório — de si mesmo.
 Nash ficou em silêncio, ouvindo.
 
-O último adeus a si mesmo
+
+</details>
+
+<details>
+<summary>O último adeus a si mesmo</summary>
+
 Na noite do sexto dia, Nash fez uma coisa que não fazia desde o apagamento de Helena.
 Ele escreveu uma carta.
 Não para enviar — para existir.
@@ -789,8 +1060,18 @@ Ficou olhando as cinzas se espalharem no ar, levadas pela ventilação do labora
 — Adeus — disse em voz alta.
 E sentiu, pela primeira vez em dias, que tinha enterrado o homem que foi.
 
-O Plano Logístico — A Saída (1997)
-O corpo do primo
+
+</details>
+
+<details>
+<summary>O Plano Logístico — A Saída (1997)</summary>
+
+
+</details>
+
+<details>
+<summary>O corpo do primo</summary>
+
 Phoenix Wright Morgan, o primo, morreu numa estrada secundária da Califórnia em 12 de março de 1997.
 Acidente de carro. Capotamento simples. O rapaz de 18 anos voltava da casa de um amigo quando perdeu o controle numa curva molhada. O carro capotou três vezes e parou contra uma árvore. Morte instantânea, segundo o laudo do legista.
 O laudo estava correto.
@@ -800,7 +1081,12 @@ Nash — tirou o corpo do primo do carro destruído, e se colocou no acidente. C
 O primo verdadeiro foi levado para o laboratório, preservado em estase criogênica, para que Nash pudesse estudar cada detalhe do corpo — curva da coluna, assinatura genética, cicatrizes, particularidades anatômicas.
 Uma semana depois, recebeu o convite para se mudar para Coronado City, um convite enviado por ele mesmo, gatilhos que foram deixados precisos para que pudesse lentamente recuperar tudo que era seu. Seu império bancário.
 
-A primeira noite no mundo
+
+</details>
+
+<details>
+<summary>A primeira noite no mundo</summary>
+
 Nash dirigiu por seis horas até chegar a um hotel barato perto da faculdade onde o primo tinha sido aceito.
 Não o banco Morgan. Não uma suíte presidencial. Um hotel de beira de estrada, com carpete manchado e cheiro de cigarro velho.
 Ele pagou em dinheiro. Registrou com o nome do primo: Phoenix Wright Morgan.
@@ -832,6 +1118,16 @@ E quando ele me ouvir falar... ele vai querer me conhecer.
 Nash sorriu.
 — E aí, velho amigo — disse, para si mesmo — a segunda vida começa de verdade.
 
+
+</details>
+
 ## Sessões em que aparece
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 - [[S02E23 - Fundações Invisíveis]]
+
+
+</details>

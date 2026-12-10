@@ -22,9 +22,20 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 Greeze paralisa o tempo para revelar sua mutação à noviça Joane Aux e investigar os crimes do clero em Heywood, enquanto Mael e Viktor apoiam a vingança de Jade contra os inquisidores nas Terras Baldias. Paralelamente, nos esgotos de Coronado City, Dante e Marianne descobrem o Mercado Cinza e a identidade da líder dos Morlocks como avó de Marianne.
 
+
+</details>
+
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -39,10 +50,19 @@ Após exaustivo plantão cirúrgico na Torre X, Doutor Greeze desloca-se com pre
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
 No ferro-velho de Charlie, Dante debate com Nobody as divergências filosóficas entre o isolacionismo Morlock, a beligerância revolucionária de Viktor Hale e o pragmatismo midiático de Elias Ward. Marianne e Dante retornam à superfície cientes das raízes familiares da jovem, enquanto Mael recolhe os espólios bélicos da emboscada nas Terras Baldias.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/IFMLxigSg0I" title="Vídeo da sessão S02E19" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Caio: ó Celso, último jogo
 Roque: dia 13 de outubro sessão do Caio Kojiro Diogo e Ed se ele chegar deixa eu pegar teu roteirinho aqui o que tu dava no YouTube no jogo, Caio?
@@ -1479,3 +1499,6 @@ Edilson: Não deixaria ele aí não Nessa torre
 Roque: até porque ele tem um convite, ele pode voltar ele não foi vocês não foram banidos ao ponto que vocês vão se lembrar desse encontro vocês vão conseguir voltar quando quiserem, ele conhece duas pessoas que abrem o portal e você vai vir de casa, você consegue encontrar esse você consegue encontrar esse lixo, não
 Edilson: Beleza
 Roque: essa torre, mas vai falar esse lixão aí especificamente, esse ferro velho e aí vocês voltam pra torre X, então vocês dois juntos que aí eu já considero que vocês estão no mesmo grupo na próxima sessão tá, beleza, vou encerrar a gravação aqui
+
+
+</details>

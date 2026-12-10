@@ -22,9 +22,20 @@ Ouvintes: nunesjaun
 
 ## RESUMO RÁPIDO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 A sessão se divide em duas frentes de consolidação estratégica e política em Coronado City. Na primeira metade, Viktor Hale instrui Mael Weyland nas fronteiras litorâneas das Terras Baldias a transcender a liberação emocional de seus dons e dominar a retenção e estocagem de umidade atmosférica, alinhando uma conspiração para sabotar o festival de rock com o qual o prefeito Richard Night pretende apagar a memória da repressão popular em Pacifica. Na segunda metade, Phoenix Wright Morgan avança na estruturação de sua inteligência artificial (NIA) e no planejamento de sua inserção política institucional, inspecionando o canteiro de obras de sua nova residência de alto padrão. Ao sondar telepaticamente a mente do mestre de obras, Phoenix desenterra segredos sobre o envolvimento histórico da máfia italiana na infraestrutura subterrânea da cidade e o sepultamento de resíduos contaminantes, definindo como próximo passo um alinhamento direto com Elias Ward na Torre X.
 
+
+</details>
+
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -39,10 +50,19 @@ A sessão dá continuidade imediata ao rescaldo das operações nas Terras Baldi
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
 Mael atinge estabilidade no armazenamento de umidade e assume a missão tática de intervir no festival de Pacifica contra a propaganda da prefeitura. Phoenix assegura o andamento de sua base física sem inconformidades aparentes na superfície, colhe inteligência crítica sobre as entranhas subterrâneas de Coronado City e determina que seu próximo passo imediato será uma reunião estratégica de alinhamento com Elias Ward.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/E3sE7WPVaBw" title="Vídeo da sessão S02E23" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: dia 13 de novembro, sexta-feira 13, jogo do Diogo e do Luís, e vamos lá, é a jogo de mutantes na Ano Rock. Diogo, o que tu lembra do teu último jogo? Isso foi o penúltimo jogo, o Viktor. Sim, ela pula e
 Diogo: Bom, eu lembro as coisas mais aleatórias assim, eu acho, né? Eu lembro que a gente, né, matou, né, o líder dos fanáticos lá que tava vocação no Jade. Sim, e aí o que aconteceu, porque isso foi meio que o finalzinho, né? E aí finalmente, né, o Tobias convenceu o Jade a acompanhá-lo até o estômago da baleia, né? Uma coisa assim. Isso. Não, o nome do lugar é estômago da baleia, não é? Isso. E aí que acontece, só que ela falou que ela não iria, né? Sem estar com o filho, sem dar o enterro digno ao filho dela. E aí o Viktor fez uma proposta de enterrar-lo ali como uma questão de símbolo, né? Pela simbologia do lugar. E aí ela foi, pegou o corpo do filho dela, que era enrolado até nas teias e tal. E que, por sinal, você até narrou que é o que impressionou o Mael, por causa que ele é menor do que o próprio Mael poderia imaginar. E aí, o Viktor faz ali uma lápide em homenagem a ele, e aí é onde o Mael também dá aquela, tenta reconfortar um pouco a Jade com uma frase, com uma fala, que é muito uma fala que o que ele aprende com o avô, com os ensinamentos do avô, né, não especificamente o avô dele que possa ter falado com aquelas palavras para ele, mas os ensinamentos levaram a isso, né, de que os demônios são criados pela religião e pelo falatismo daquele povo e por causa disso eles acabam nos colocando como se fosse como eles, mas para mim que sou yorubá, para ela que é cigana, isso não faz diferença, não existe isso pra nós. Somos chamados de coisas que pra gente nem existem, por coisas que pra gente nem existem. E aí ela vai em terra e aí a gente segue, ela segue meio que em silêncio, mas aí acontece que no meio do caminho a gente encontra um grupo de mercenários que estavam carregando algum carregamento E aí isso incomoda bastante o Mael, porque é um tipo de carregamento que, mesmo que indiretamente, afeta o povo dele, os traz para o vício e tudo mais, e ele propõe dar um jeito de pelo menos atrapalhar esse carregamento e fazer com que esse grupo se dê mal. E aí o Viktor propõe que ele use que mate essa galera, porque senão essa galera pode, quando voltar com carregamento vazio ou não voltar sem carregamento algum, isso pode acabar levando a prejudicar a própria família dele. Então, de qualquer forma, eles vão morrer, seja pelas nossas mãos, ou seja pelas mãos dos compradores, dos investidores dele. E a própria Jade, como é que diz, se se interessa por isso, pelo fato de ela ainda está com uma sede de sangue ainda pelo que aconteceu e era uma forma também de aplacar bastante da do desejo da fúria dela né e aí esbola um plano ali é imediato onde uma é o pobre aquele grupo todo com com uma tempestade de areia pra dificultar a velocidade deles né pra reduzir a velocidade deles e com E isso é fazer com que o Viktor tenha condição de atrapalhar a continuidade dos veículos. E aí isso acontece, né? A Jade vai pra cima deles, quando dificulta bem a própria visão ela vai pra cima se eu não me engano acho que ela destrói um carro ou alguma coisa assim né? Sim.
@@ -1052,3 +1072,6 @@ Luiz: Isso aí
 Roque: coloca pode jogar semana que vem mas aí a gente vai falar em óbvio que eu já vou encerrar aqui.
 Luiz: Tá, fechado
 Roque: Tá, beleza! Vamos encerrar aqui agora...
+
+
+</details>

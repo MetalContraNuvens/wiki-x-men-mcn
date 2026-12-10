@@ -22,9 +22,20 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 Enquanto Mael e os Salvadores interceptam violentamente um comboio armado nas Terras Baldias após o sepultamento do filho de Jade, Marianne e Nobody infiltram-se nos mesmos veículos para resgatar vítimas de tráfico humano e a jovem mutante Lin Mei. O confronto inesperado culmina no recuo tenso de Viktor Hale diante da autoridade histórica de Nobody e na revelação da natureza espectral da matriarca dos Morlocks.
 
+
+</details>
+
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -40,10 +51,19 @@ A caminho de Coronado City, Viktor e Mael convencem a enlutada Jade a sepultar s
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
 Marianne aciona Maya (Mímica) e a logística da X-Corp para providenciar abrigo institucional e cuidados médicos a Lin Mei e às civis chinesas na Torre X. No refúgio do Estômago da Baleia, Viktor Hale expõe a Mael sua repulsa pela jogada política do prefeito Richard Night e articula o treinamento do jovem para condensar nuvens marítimas e desabar uma tempestade sabotadora sobre o festival na Praça Tungstênio.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/wFFMsCO4t-4" title="Vídeo da sessão S02E21" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Vamos lá, dia 30 de outubro, jogo de X-Men, do Diogo e do Corjeiro. Tá, vamos lá. Diogo, o que que treinamos na tua última sessão? Quer que eu recapitule aqui? Você viu a tua última sessão? Como é que foi?
 Diogo: Não, eu não ouvi não, mas eu lembro porque foi uma coisa muito direta, porque foi basicamente o combate. O Viktor deu a estratégia dele de que ele ia paralisar a pessoa da frente e ia erguer ela.
@@ -982,3 +1002,6 @@ Roque: são mais importantes do que aquilo. Aí ela fala assim, eu tô olhando p
 Kojiro: Eu faço um sim, olho para ele e mei, o que você gosta de ouvir? E aí eu começo a procurar tocar a fita ali, a rádio, pra poder botar alguma coisa pra ela ouvir, tá ligado? Tipo, pra relaxar as meninas e tentar distrair.
 Roque: E vai ser isso, vamos ver se você vai conseguir relaxar ela quando ela chegar lá e estiver tocando emergência, porque vou encerrar o jogo aqui.
 Kojiro: Pode ser, Rafa. Me puxa pra cima aí.
+
+
+</details>
