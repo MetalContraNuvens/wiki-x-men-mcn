@@ -1,7 +1,7 @@
 ---
 title: Linha do tempo
 description: Acontecimentos da campanha em ordem cronológica dentro da história, a partir das sessões publicadas.
-aliases: ["Linha do Tempo", "Cronologia"]
+aliases: ["Cronologia"]
 ---
 
 # Linha do tempo
