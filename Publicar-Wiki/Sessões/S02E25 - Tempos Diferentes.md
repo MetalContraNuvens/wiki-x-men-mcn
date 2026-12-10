@@ -25,9 +25,20 @@ Ouvintes: Dota, Renzen
 
 ## RESUMO RÁPIDO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 Greeze conduz Joane Aux por Heywood no tempo congelado do Dong-Jing para recuperar a câmera de Mag Mendoza e planejar a infiltração fotográfica no Mosteiro. Em paralelo, Nala/Oneira adentra o sonho do Senhor X e é designada para missão médica solo em Pacifica, onde enfrenta a resistência de Santorua e convence-o a visitar Bastien na X-Corp.
 
+
+</details>
+
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -47,10 +58,19 @@ Dois eixos narrativos avançam simultaneamente na mesma manhã fria de Heywood.
 
 Greeze e Joane retomam o plano de infiltração fotográfica no Mosteiro. Nala convence Santorua a procurar Bastien na X-Corp e convida Camille a acompanhá-la à Torre X. Dante participa brevemente, mas a lógica do tempo congelado impede a cooperação planejada com Greeze.
 
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/3n_fVXJ_vu0" title="Vídeo da sessão S02E25" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Fernando: viu esse é o nome da sessão já este é o nome da sessão tá bom a hora que tiver pronta aí me avisa lá tá
 Roque: Ah, dia 25 de novembro, faltou um mês pro Natal, caraca, jogando Caio, Fernando e Ed, jogos de mutantes, eu tô narrando, eu sou o Roque. Pronto que?
@@ -1193,3 +1213,6 @@ Roque: espera... vou avançar o tempo até que a Camille volte e você volta par
 Fernando: Tá... Não, já voltando com ela.
 Roque: é isso cara, vou encerrar aqui mesmo.
 Fernando: Beleza.
+
+
+</details>
