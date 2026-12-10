@@ -25,9 +25,20 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 Noite seguinte ao atentado de Yuriko Sato contra Alec. Senhor X debriefa Sofia sobre a assassina da Arasaka e o estado crítico de Stephanie. Alec revela os mutantes a Bart Galvani e realiza um show improvisado no refeitório da ala estudantil. Marianne extrai a tristeza de Alec como construto. Lin Mei inicia nivelamento com a Mímica.
 
+
+</details>
+
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -49,10 +60,19 @@ Dois fios paralelos conduzem a sessão no dia seguinte ao atentado.
 
 Sofia e Marianne acompanham o nivelamento de Lin Mei e Valérie, enquanto Alec registra a cópia permanente do poder de Marianne e avalia como obter notícias de Stephanie sem expor a equipe a novos riscos.
 
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/tdxIYPJbiv8" title="Vídeo da sessão S02E24" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Vá lá, Renzen, faça a abertura.
 Renzen: dia 18 do 11, jogando eu, Kogiro, Roque, não, Roque é o narrador, Ed não vai jogar e Bruno.
@@ -1266,3 +1286,6 @@ Kojiro: Ah, vai tomar no cu! Me explica só porra que você não faz isso como e
 Bruno: É bem simples, cara, não é nenhum poder.
 Renzen: Ela é difícil de conter, acho que ela copia, ela tem uma habilidade de mimicar o poder, talvez?
 Kojiro: Porra, eu criei tanta expectativa.
+
+
+</details>
