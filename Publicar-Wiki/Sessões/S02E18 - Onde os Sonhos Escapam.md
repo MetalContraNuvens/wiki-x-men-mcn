@@ -22,9 +22,20 @@ Ouvintes: Não informados
 
 ## RESUMO RÁPIDO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 Dante e Alec forjam e operam uma câmara de contenção material para salvar Arthur nos esgotos, enquanto um experimento dimensional entre os sonhos de Nala e os portais de Sofia na Torre X provoca a misteriosa desintegração de Trixie.
 
+
+</details>
+
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -39,10 +50,19 @@ Nos subterrâneos de Coronado City, o descontrole pirocinético de Arthur ameaç
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
 A passagem dimensional sofre uma sobrecarga desestabilizadora: em meio a um turbilhão de borboletas de energia, Trixie dissipa-se completamente e desaparece do plano físico e do plano onírico. Sofia e Nala despertam apavoradas ao lado da rosa tangível, contemplando uma fenda neon estática que permanece emanando energia no teto do dormitório.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/uRv6JYSK6mU" title="Vídeo da sessão S02E18" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Vamos lá, dia 7 de outubro, jogando Fernando, Bruno, Renzen, Ed e Kojiro. Começando contigo, Fernando, já que os outros estão ausentes só para registrar. O que tu lembra do teu último jogo? Foi o jogo que tu jogou com o Kyra.
 Fernando: Isso. Bom, após a situação lá do meu retorno, eu fui ver o bashing, e eu encontrei o personagem do...
@@ -2268,3 +2288,6 @@ Fernando: É.
 Roque: depois vocês usam vou encerrar aqui
 Renzen: Mas a pergunta importante, a Rosa está do meu lado? Certo.
 Roque: depois eu continuo sim a rosa está no teu cabelo vamos lá
+
+
+</details>
