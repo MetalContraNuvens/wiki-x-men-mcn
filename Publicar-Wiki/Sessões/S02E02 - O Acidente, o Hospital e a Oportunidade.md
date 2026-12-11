@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=r6zHZkNUByY"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-2"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=r6zHZkNUByY)
-
-# S02E02 — O Acidente, o Hospital e a Oportunidade
+<iframe width="560" height="315" src="https://www.youtube.com/embed/r6zHZkNUByY" title="Vídeo da sessão S02E02" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-06-10
-Nome da Sessão: O Acidente, o Hospital e a Oportunidade
-Narrador: Roque
-Personagens: [[Personagens/Avo|Avo]], [[Personagens/Phoenix|Phoenix]], [[Personagens/Dante|Dante]]
-Jogadores: Dota, Luiz, Edilson
-Ouvintes: Não informados
+
+Personagens: [[Personagens/Avo|Avo(Dota)]], [[Personagens/Phoenix|Phoenix(Luiz)]], [[Personagens/Dante|Dante(Edilson)]]
 
 ## RESUMO RÁPIDO
 
@@ -45,8 +38,6 @@ A sessão começa com a recapitulação do final da sessão anterior: Dante, exa
 
 **Encerramento:** Os jogadores combinam em off como será a cena do despertar de Dante na próxima sessão, decidindo não apressar o momento por ser crucial para a qualidade do legado e do poder.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/r6zHZkNUByY" title="Vídeo da sessão S02E02" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Dota: dia 10 de 6 de 2026, jogo narrado pelo Roque, Mutantes Coronado City.
 Edilson: Achei, mudaram até o nome.
@@ -2031,17 +2022,10 @@ tem que ser uma cena forte. >> Não, imagina, com certeza.
 >> Não, imagina, com certeza. >> Então, vamos lá. Vou encerrar aqui.
 >> Então, vamos lá. Vou encerrar aqui. [limpando a garganta]
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Avo
-- Marcos Sampino
-
-### NPCs apenas citados
-
-- James (mordomo de Phoenix)
-
-### Personagens de jogador que não participaram mas foram citados
-
-- Nenhum.
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Avo, Marcos Sampino
+>
+> **NPCs apenas citados:** James (mordomo de Phoenix)
+>
+> **Personagens de jogador que não participaram mas foram citados:** Nenhum.
