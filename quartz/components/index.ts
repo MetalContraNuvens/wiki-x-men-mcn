@@ -13,4 +13,5 @@ export type { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps 
 
 export { Head, Spacer, DesktopOnly, MobileOnly, NotFound, Flex, ConditionalRender }
 export { default as CopySession } from "./CopySession"
+export { default as DetailsToggle } from "./DetailsToggle"
 export { default as ExpandAnchor } from "./ExpandAnchor"
