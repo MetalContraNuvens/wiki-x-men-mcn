@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=-R7xm12e23A"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-4"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=-R7xm12e23A)
-
-# S02E04 — Entre as Ruínas da Normalidade
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-R7xm12e23A" title="Vídeo da sessão S02E04" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-06-23
-Nome da Sessão: Entre as Ruínas da Normalidade
-Narrador: Roque
-Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Alec|Alec]], [[Personagens/Marianne|Marianne]], [[Personagens/Sofia|Sofia]]
-Jogadores: Caio, Bruno, Kojiro, Renzen
-Ouvintes: Não informados
+
+Personagens: [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Alec|Alec(Bruno)]], [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Sofia|Sofia(Renzen)]]
 
 ## RESUMO RÁPIDO
 
@@ -43,8 +36,6 @@ Marianne liga para Sofia (que não atende), deixa recado pedindo desculpas. Sofi
 
 O grupo se separa: Alec volta ao camarim e planeja ir ao Compeque Plaza discretamente (testa portal para sala de reuniões, vê câmeras, desiste e vai de táxi). Greeze volta para o apartamento de Marianne, conversam sobre o futuro, ele promete ajudar a arrumar roupa para o evento. Marianne decide ligar para Sofia no mesmo dia. A sessão encerra com os personagens ponderando os desafios futuros e a crescente necessidade de união diante da ameaça de exposição.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-R7xm12e23A" title="Vídeo da sessão S02E04" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Renzen: Seção dia 23 do 6, jogo de Mutantes Caminho do Coração, Roque mestrando, jogando Kojiro, Caio, Bruno e Renzen. Kojiro é opcional, ele aparece se puder. Física, o que que é isso?
 Roque: Beleza. Tá, eu vou recordar aqui, né, o primeiro, né, recordar quando o jogo parou, porque tem muito tempo que vocês não jogam, e porque eu já tenho uma ideia até do nome desse capítulo, o Ayaki me ajudou e colocou esse roteiro como entre as ruínas da normalidade, porque o jogo de hoje vai celebrar justamente isso, vocês estão já nas ruínas do que era a vida normal de vocês.
@@ -1827,18 +1818,10 @@ Renzen: Você me pergunta porque ele não tira dúvida mais importante.
 Kojiro: com todos os bifes. Porra, Ren.
 Roque: ...
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Julian Vane
-- Mímica
-
-### NPCs apenas citados
-
-- Ward
-- Helena (tia de Marianne)
-
-### Personagens de jogador que não participaram mas foram citados
-
-- Nenhum.
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Julian Vane, Mímica
+>
+> **NPCs apenas citados:** Ward, Helena (tia de Marianne)
+>
+> **Personagens de jogador que não participaram mas foram citados:** Nenhum.
