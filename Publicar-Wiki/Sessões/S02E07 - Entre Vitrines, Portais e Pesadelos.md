@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=Ng2_SsiSvrE"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-7"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=Ng2_SsiSvrE)
-
-# S02E07 — Entre Vitrines, Portais e Pesadelos
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ng2_SsiSvrE" title="Vídeo da sessão S02E07" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-07-15
-Nome da Sessão: Entre Vitrines, Portais e Pesadelos
-Narrador: Roque
-Personagens: [[Personagens/Marianne|Marianne]], [[Personagens/Sofia|Sofia]], [[Personagens/Alec|Alec]], [[Personagens/Nala|Nala]]
-Jogadores: Kojiro, Renzen, Bruno, Fernando
-Ouvintes: Não informados
+
+Personagens: [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Sofia|Sofia(Renzen)]], [[Personagens/Alec|Alec(Bruno)]], [[Personagens/Nala|Nala(Fernando)]]
 
 ## RESUMO RÁPIDO
 
@@ -48,8 +41,6 @@ Nala entra no mundo dos sonhos; seu castelo expandiu com a mudança de apartamen
 
 Alec permanece no Compeq Plaza para falar com a jornalista a pedido de Vicky. Marianne e Sofia continuam no cativeiro; três garotas resgatadas, Shadow como aliado, mas dezenas de Garras de Tigre no bairro e mais prisioneiras. Combate iminente com novos inimigos armados. Nala acorda no dia seguinte, abalada pela descoberta da duplicidade de Simone/Valerie, mas segue para refeitório e rotina de trabalho/estudo na X-Corp.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Ng2_SsiSvrE" title="Vídeo da sessão S02E07" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: Vamos lá. Renzen, faça as zonas. Bruno, Fernando e Renzen, Kojiro, é isso. Tá. Vamos começar contigo, Bruno, porque tu ficou mais para trás.
 Renzen: é dia 15 do 7, jogando X-Men, narrando o Roque eu não faço ideia de quem tá jogando realmente hoje, por isso que eu falei X-Men, pode continuar hahaha
