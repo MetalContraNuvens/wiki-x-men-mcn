@@ -16,8 +16,8 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Courier Prime
-      body: Space Mono
+      header: Barlow Condensed
+      body: Newsreader
       code: JetBrains Mono
     colors:
       lightMode:
@@ -31,15 +31,15 @@ configuration:
         highlight: rgba(0, 127, 139, 0.12)
         textHighlight: "#ffc85788"
       darkMode:
-        light: "#0c1014"
-        lightgray: "#171e25"
-        gray: "#8191a1"
-        darkgray: "#dce6ef"
-        dark: "#f5f8fa"
-        secondary: "#00d4e6"
-        tertiary: "#a51c52"
-        highlight: rgba(0, 127, 139, 0.12)
-        textHighlight: "#9bff6088"
+        light: "#0E1012"
+        lightgray: "#171B1F"
+        gray: "#9A938A"
+        darkgray: "#D8D3C8"
+        dark: "#EDE8DC"
+        secondary: "#6BA7AA"
+        tertiary: "#D99B43"
+        highlight: rgba(217, 155, 67, 0.15)
+        textHighlight: "#d99b4388"
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
