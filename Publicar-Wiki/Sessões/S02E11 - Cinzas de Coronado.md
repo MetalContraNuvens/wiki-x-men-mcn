@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=dAXSxAbvB28"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-11"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=dAXSxAbvB28)
-
-# S02E11 — Cinzas de Coronado
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dAXSxAbvB28" title="Vídeo da sessão S02E11" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-08-14
-Nome da Sessão: Cinzas de Coronado
-Narrador: Roque
-Personagens: [[Personagens/Phoenix|Phoenix]], [[Personagens/Marianne|Marianne]], [[Personagens/Sofia|Sofia]], [[Personagens/Nala|Nala]]
-Jogadores: Luiz, Kojiro, Renzen, Fernando
-Ouvintes: Não informados
+
+Personagens: [[Personagens/Phoenix|Phoenix(Luiz)]], [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Sofia|Sofia(Renzen)]], [[Personagens/Nala|Nala(Fernando)]]
 
 ## RESUMO RÁPIDO
 
@@ -34,8 +27,6 @@ O treinamento é interrompido por um alerta de emergência emitido pelo satélit
 
 No ferro velho, Sofia usa seus portais de forma seletiva para salvar três pessoas feridas, enviando-as para um local seguro. No entanto, a misteriosa mutante Nobody surge no local reivindicando a proteção de Arthur Miller e ordenando que o grupo retorne à torre. Phoenix lê a mente de Nobody e descobre sua profunda desconfiança em relação a Ward, mas, antes que possam agir, Nobody e Miller desaparecem misteriosamente, deixando para trás apenas chamas residuais e uma sensação de estranheza na percepção e memória dos personagens.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/dAXSxAbvB28" title="Vídeo da sessão S02E11" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: lá dia 14 do 8, sessão de mutantes, jogando Renzen, Fernando, Luiz e Kojiro, se a criança dormir. Vamos lá. Recapitulando aqui o Luiz, lá depois que você teve uma reunião no escritório do senhor onde você conversou com alguém que você conhece há décadas, mas que nunca se aprofundou direito nos negócios deles e vice-versa. Você deu início a uma nova relação que você nunca teve com esse cara que você já conhece há muito tempo, ou melhor, o Nash conhece há muito tempo. Se você quiser interagir com o Nash, com relação ao Ward, quanto você quiser, antes até de você se encontrar com ele novamente, isso é possível. Mas por ora, só vou recapitular aqui que o seu X, primeiro, mostrou que o Nash, que a sua bioelectricidade não é invisível para ele, demonstrou que ele te conhece muito bem, está preparado para você. E nesse encontro marcado de atenção, além de ter mostrado a questão do poder, ele veio botando as cartas na mesa, os contratos na mesa para integrar você e teu time, teu grupo todo. Ou melhor, ele quer integrar a tua empresa inteira, ele quer integrar você inteiro ali, porque como eu falei, por mais que antes a narração era dividida entre a tua perspectiva e a dos outros dois que estão contigo. Mas agora, na tua perspectiva, você nunca teve ali de igual para igual, não era um CEO com o CEO, porque o nível de empresa é completamente diferente. E você sabia disso. Não só porque a queda do banco Morgan afetou os negócios, mas porque essa empresa dele atingiu patamares que a sua você não atingiu, parte porque o Nash não queria. Digamos que ele tinha poder o suficiente para o Nash, ele acumulou o poder o suficiente para a empreitada dele e não mais do que o necessário para não criar inimigos e rivalidades necessárias. Então, por mais que o Nash até tinha potencial de ser até mais rico e poderoso do que ele foi no auge, ele só foi até o suficiente para ter influência política e econômica necessária para alcançar o objetivo dele. Mais do que isso, ele não foi. Só que Ward nunca operou dessa forma, até porque o plano dele era muito mais ambicioso que o teu e você acabou de conversar com ele sobre os planos dele. Como ele quer uma integração da raça mutante no mundo, o que ele quer é uma construção, é uma mudança completamente dos paradigmas da sociedade, que até então enxerga a terra como tendo uma única raça dominante, os humanos, que vão ter que agora dividir espaço com os mutantes. É uma mudança de paradigma que ele está orquestrando. Esse cara, até onde você sabe, é o líder deste movimento, que é, até onde você sabe, pequeno em números, mas não significa que ele é pequeno em poder e influência. Mas o que vocês falaram sobre ele? Ele fez a proposta, não só para você como para o Gris, como para o Dante, para todo mundo, né? E a proposta dele para você, teve um momento lá de virada, que eu acho que você não tinha, estava esperando, que ele não te chamou para ser um aluno na academia dele, como foi, por exemplo, o Dante. Ele te chamou para ser do corpo docente da academia, uma coisa que você ainda não respondeu para ele, uma coisa que vocês falaram para conversar melhor depois, a só e só vocês. E quando concluiu essa, quando concluiu essa negociação, vocês iriam retornar para a Humanity First, se reunir, falar sobre esse assunto, só que por mais que eu possa considerar que você ainda vai interagir com os outros jogadores, para falar sobre o assunto e tal, tem um outro assunto que é uma proposta que é só sua, que não tem nada a ver com a proposta que eles receberam. E é sobre ela que a gente vai falar na sessão de hoje, entendeu? Teve mais um detalhe que eu narrei para você, que foi a tua tentativa e rápida invasão da mente do guarda-coxa dele, você lembra disso? Isso, e o que que você lembra disso aí? Ele nem
 Luiz: Silas lembrou? Lembro que ele até pode ter um poder abundante, eu não cheguei a ver, mas a reação, se ele tivesse um poder ofensivo ou defensivo, ele nem pensou.
