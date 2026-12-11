@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=gy1e5LgRgeI"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-5"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=gy1e5LgRgeI)
-
-# S02E05 — Entre Portais, Máquinas e o Mar
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gy1e5LgRgeI" title="Vídeo da sessão S02E05" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-07-07
-Nome da Sessão: Entre Portais, Máquinas e o Mar
-Narrador: Roque
-Personagens: [[Personagens/Phoenix|Phoenix]], [[Personagens/Marianne|Marianne]], Avo, [[Personagens/Sofia|Sofia]], [[Personagens/Mael|Mael]], [[Personagens/Greeze|Greeze]], [[Personagens/Dante|Dante]], [[Personagens/Nala|Nala]]
-Jogadores: Luiz, Kojiro, Dota, Renzen, Diogo, Caio, Edilson, Fernando
-Ouvintes: Não informados
+
+Personagens: [[Personagens/Phoenix|Phoenix(Luiz)]], [[Personagens/Marianne|Marianne(Kojiro)]], Avo(Dota), [[Personagens/Sofia|Sofia(Renzen)]], [[Personagens/Mael|Mael(Diogo)]], [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Dante|Dante(Edilson)]], [[Personagens/Nala|Nala(Fernando)]]
 
 ## RESUMO RÁPIDO
 
@@ -40,8 +33,6 @@ A sessão inicia com oito jogadores. Sofia (Renzen) está em seus primeiros dias
 ### 3. DESFECHO E CONSEQUÊNCIAS
 Phoenix sobe com Dante e Greeze ao escritório; durante cumprimento longo, Phoenix verbaliza necessidade de um "exército particular" e propõe emprego a Greeze. Greeze diagnostica apenas fadiga. Phoenix para o tempo e investiga o escritório de Ward (com 2 graus em teste difícil, acessa gavetas e pastas principais). A sessão encerra com a promessa de continuidade na próxima sexta-feira.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/gy1e5LgRgeI" title="Vídeo da sessão S02E05" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: Renzen, tá aí? Renzen, tu não pode jogar não? Ah, tô bom, tô bom, tô andando pra jogar. Ah, tá, entendi.
 Dota: Sai e entra. Sai Roque. Dia 7, 26. Jogo de todo mundo. Narrado pelo Roque.
