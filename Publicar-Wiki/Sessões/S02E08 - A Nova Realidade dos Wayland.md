@@ -6,18 +6,13 @@ youtube: "https://www.youtube.com/watch?v=YIJX5JEnEWg"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-8"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=YIJX5JEnEWg)
-
-# S02E08 — A Nova Realidade dos Wayland
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YIJX5JEnEWg" title="Vídeo da sessão S02E08" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-07-24
-Nome da Sessão: A Nova Realidade dos Wayland
-Narrador: Roque
-Personagens: [[Personagens/Mael|Mael]], [[Personagens/Nala|Nala]]
-Jogadores: Diogo, Fernando
-Ouvintes: Dota
+
+Personagens: [[Personagens/Mael|Mael(Diogo)]], [[Personagens/Nala|Nala(Fernando)]]
+
+Espectadores Participantes: Dota
 
 ## RESUMO RÁPIDO
 
@@ -36,8 +31,6 @@ Enquanto isso, no porto offshore de Coronado, Mael encontra seu mentor Viktor, O
 
 Para treinar os poderes de Mael longe dos satélites corporativos, Viktor o leva ao mar em um pequeno barco de pesca. Mael testa seus limites ao levitar a mais de trezentos metros de altura, convocando uma forte tempestade e manipulando as nuvens para criar um nevoeiro de ocultação. O treinamento reforça a conexão de Mael com suas habilidades climáticas e a filosofia de sobrevivência transmitida por seu mentor.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/YIJX5JEnEWg" title="Vídeo da sessão S02E08" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: No dia 24 dos 7, jogo do Diogo do Fernando, de mutantes. O nome da sessão, pra IA facilitar o trabalho da IA e não botar um nome maluco, o nome da sessão é a nova realidade dos Wayland, já que só tem o Wayland jogando hoje. Vamos lá, Fernanda?
 Fernando: e é muito melhor. Eu vou me arrumar, mas eu não vou com
