@@ -6,19 +6,11 @@ youtube: "https://www.youtube.com/watch?v=84wf8HwMiAg"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-22"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=84wf8HwMiAg)
-
-# S02E22 — Cacos de Realidade
+<iframe width="560" height="315" src="https://www.youtube.com/embed/84wf8HwMiAg" title="Vídeo da sessão S02E22" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
 
-Campanha: Mutantes Coronado City
-Data: 2026-11-04
-Nome da Sessão: Cacos de Realidade
-Narrador: Roque
-Personagens: [[Personagens/Nala|Nala]], [[Personagens/Sofia|Sofia]], [[Personagens/Alec|Alec]], [[Personagens/Marianne|Marianne]], [[Personagens/Dante|Dante]]
-Jogadores: Fernando, Renzen, Bruno, Kojiro, Edilson
-Ouvintes: Não informados
+Personagens: [[Personagens/Nala|Nala(Fernando)]], [[Personagens/Sofia|Sofia(Renzen)]], [[Personagens/Alec|Alec(Bruno)]], [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Dante|Dante(Edilson)]]
 
 ## RESUMO RÁPIDO
 
@@ -47,10 +39,6 @@ Nala estabiliza temporariamente o núcleo emocional de Sofia no plano dos sonhos
 </details>
 
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/84wf8HwMiAg" title="Vídeo da sessão S02E22" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 
 ## Transcrição
 
@@ -1636,26 +1624,10 @@ Roque: entendi. Já entendi o que tu escreveu. Tranquilo. Então vou encerrar aq
 
 </details>
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Bart
-- Teph
-- Silas
-- Elias Ward (Senhor X)
-- Trixie
-- Mímica
-- a assassina infiltrada (sem nome nesta sessão)
-
-### NPCs apenas citados
-
-- Stephanie
-- Vicky
-- Julian Vane
-- Otto
-
-### Personagens de jogador que não participaram mas foram citados
-
-- [[Personagens/Greeze|Greeze]]
-- [[Personagens/Mael|Mael]]
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Bart, Teph, Silas, Elias Ward (Senhor X), Trixie, Mímica, a assassina infiltrada (sem nome nesta sessão)
+>
+> **NPCs apenas citados:** Stephanie, Vicky, Julian Vane, Otto
+>
+> **Personagens de jogador que não participaram mas foram citados:** [[Personagens/Greeze|Greeze]], [[Personagens/Mael|Mael]]
