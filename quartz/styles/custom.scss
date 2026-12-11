@@ -8,6 +8,14 @@
   --fotolito-crimson: #ce5e67;
 }
 
+/* Fotolito de Chuva — etapa 2 (tema claro, "edição em papel").
+   Fundos #EFECE4 / #E2DDD2 / #D7D0C3, texto #262421 / #121110 vivem em
+   quartz.config.yaml (lightMode); aqui ficam só os tokens sem papel no tema. */
+[saved-theme="light"] {
+  --fotolito-surface-2: #d7d0c3;
+  --fotolito-crimson: #8c2d36;
+}
+
 /* Atmosfera do tema escuro: micro-grão SVG estático fora da coluna de
    leitura + vinheta leve. Nada de glitch, scanlines, flicker ou glassmorphism.
    A máscara deixa o centro (~840px, a coluna de leitura) limpo: grão só nas margens. */
@@ -71,8 +79,26 @@ a {
   transition: color 140ms ease;
 }
 
+/* Links visitados (etapa 2): levemente dessaturados, sem perder AA
+   (escuro #95A9AA 7.8:1, claro #496060 5.7:1). Antes do :hover para o hover
+   continuar vencendo na ordem LVHA. */
+[saved-theme="dark"] a:visited {
+  color: #95a9aa;
+}
+
+[saved-theme="light"] a:visited {
+  color: #496060;
+}
+
 [saved-theme="dark"] a:hover {
   color: var(--tertiary);
+}
+
+/* Foco visível (etapa 2): contorno sólido de 2px em âmbar — var(--tertiary)
+   já é #D99B43 no escuro e #82490B no claro. */
+:focus-visible {
+  outline: 2px solid var(--tertiary);
+  outline-offset: 2px;
 }
 
 blockquote {
@@ -90,6 +116,15 @@ blockquote {
   background-color: var(--fotolito-surface-2);
 }
 
+/* Superfície elevada (#D7D0C3): cabeçalho de tabela e blocos de código no tema claro. */
+[saved-theme="light"] thead {
+  background-color: var(--fotolito-surface-2);
+}
+
+[saved-theme="light"] pre {
+  background-color: var(--fotolito-surface-2);
+}
+
 /* Alertas (carmesim #CE5E67): só bordas, filetes e ícones em superfícies
    elevadas — nunca texto corrido. Vale para os callouts de alerta no tema escuro. */
 [saved-theme="dark"] .callout[data-callout="failure"],
@@ -98,6 +133,29 @@ blockquote {
   --color: var(--fotolito-crimson);
   --border: #ce5e6744;
   --bg: #ce5e6710;
+}
+
+/* Alertas (carmesim #8C2D36): mesmo papel no tema claro. */
+[saved-theme="light"] .callout[data-callout="failure"],
+[saved-theme="light"] .callout[data-callout="danger"],
+[saved-theme="light"] .callout[data-callout="bug"] {
+  --color: var(--fotolito-crimson);
+  --border: #8c2d3644;
+  --bg: #8c2d3610;
+}
+
+/* Teste A/B (etapa 2) — Newsreader venceu para a prosa (transcrição longa de
+   sessão e resumo): serifada com melhor rastreamento de linha e voz editorial
+   própria; IBM Plex Sans é legível, mas genérica e mais plana para texto longo.
+   A serifada não serve para dado denso nem controle de UI: células de tabela,
+   botão "Copiar sessão" e itens do sumário usam JetBrains Mono — sem serifada
+   apertada em tabela de sistema ou controle de UI. */
+article table td {
+  font-family: var(--codeFont);
+}
+
+.toc {
+  font-family: var(--codeFont);
 }
 
 /* Transcrições de sessão: preserva as quebras de linha do Markdown */
@@ -117,7 +175,7 @@ body[data-slug^="sessões/"] article p {
 }
 
 .copy-session-button {
-  font-family: inherit;
+  font-family: var(--codeFont);
   font-size: 0.85rem;
   padding: 0.35rem 0.9rem;
   border: 1px solid color-mix(in srgb, var(--secondary) 50%, transparent);
