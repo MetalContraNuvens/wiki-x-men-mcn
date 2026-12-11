@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=Hi0pfhbJmFg"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-9"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=Hi0pfhbJmFg)
-
-# S02E09 — Nas Garras do Tigre
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Hi0pfhbJmFg" title="Vídeo da sessão S02E09" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-07-31
-Nome da Sessão: Nas Garras do Tigre
-Narrador: Roque
-Personagens: [[Personagens/Marianne|Marianne]], [[Personagens/Sofia|Sofia]]
-Jogadores: Kojiro, Renzen
-Ouvintes: Não informados
+
+Personagens: [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Sofia|Sofia(Renzen)]]
 
 ## RESUMO RÁPIDO
 
@@ -44,8 +37,6 @@ A sessão começa com a recapitulação da sessão anterior: Marianne e Sofia de
 - **Treinamento e equipe:** Marianne e Sofia farão treinamento de identidade secreta com Mímica. Formarão equipe com ela (veterana) e, futuramente, Nala (mutante oniromântica/psíquica confirmada). Clara (filha de Silas) será apresentada.
 - **Próximos passos:** Sofia faltará à aula (história dos EUA); Marianne dormirá em seu quarto na Torre X. Próxima sessão alinhará conhecimentos sobre X-Corp, localizações, mutantes e ideologia.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Hi0pfhbJmFg" title="Vídeo da sessão S02E09" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: Olá, Renzen, quer fazer a abertura?
 Renzen: jogando no dia 31 do 7, um ano depois da última sessão, com o Giri e o Renzen e no
