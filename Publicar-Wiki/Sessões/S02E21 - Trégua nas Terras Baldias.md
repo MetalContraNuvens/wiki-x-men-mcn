@@ -6,19 +6,11 @@ youtube: "https://www.youtube.com/watch?v=wFFMsCO4t-4"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-21"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=wFFMsCO4t-4)
-
-# S02E21 — Trégua nas Terras Baldias
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wFFMsCO4t-4" title="Vídeo da sessão S02E21" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
 
-Campanha: Mutantes Coronado City
-Data: 2026-10-30
-Nome da Sessão: Trégua nas Terras Baldias
-Narrador: Roque
-Personagens: [[Personagens/Marianne|Marianne]], [[Personagens/Mael|Mael]]
-Jogadores: Kojiro, Diogo
-Ouvintes: Não informados
+Personagens: [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Mael|Mael(Diogo)]]
 
 ## RESUMO RÁPIDO
 
@@ -48,10 +40,6 @@ Marianne aciona Maya (Mímica) e a logística da X-Corp para providenciar abrigo
 </details>
 
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wFFMsCO4t-4" title="Vídeo da sessão S02E21" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 
 ## Transcrição
 
@@ -999,24 +987,10 @@ Kojiro: Pode ser, Rafa. Me puxa pra cima aí.
 
 </details>
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Jade
-- Viktor Hale
-- Lin Mei
-- Nobody
-
-### NPCs apenas citados
-
-- Maya (Mímica)
-- Richard Night
-- Elias Ward (Senhor X)
-- Helena (tia de Marianne)
-
-### Personagens de jogador que não participaram mas foram citados
-
-- [[Personagens/Alec|Alec]]
-- [[Personagens/Greeze|Greeze]]
-- [[Personagens/Sofia|Sofia]]
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Jade, Viktor Hale, Lin Mei, Nobody
+>
+> **NPCs apenas citados:** Maya (Mímica), Richard Night, Elias Ward (Senhor X), Helena (tia de Marianne)
+>
+> **Personagens de jogador que não participaram mas foram citados:** [[Personagens/Alec|Alec]], [[Personagens/Greeze|Greeze]], [[Personagens/Sofia|Sofia]]
