@@ -26,6 +26,8 @@ Hoje, em 1997, Mael tem dezesseis anos e vive no limite entre mundos. Imigrante,
 Mael Wayland ainda não sabe quem é.
 Mas o céu, lentamente, parece lembrar.
 
+![Sonho da fúria ancestral de Mael](../imagens/mael-sonho-furia-ancestral.png)
+
 ## Sessões em que aparece
 
 - [[S02E19 - Salto de Fé]]
