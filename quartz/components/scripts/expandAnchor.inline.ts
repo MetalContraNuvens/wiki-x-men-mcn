@@ -1,8 +1,12 @@
 /**
- * Expande automaticamente seções colapsadas ao navegar para uma âncora interna.
+ * Expande automaticamente seções colapsadas ao navegar para uma âncora interna,
+ * e rola até o alvo depois de expandir.
  * Ao clicar num link interno (ex.: #carismático) ou ao abrir uma URL com hash,
  * se o alvo estiver dentro de um callout recolhido ou de um <details> fechado,
- * a seção é expandida antes/depois da rolagem, para o destino ficar visível.
+ * a seção é expandida e a página rola até o destino, para ele ficar visível.
+ * Sem a rolagem, o navegador (carga direta) ou o roteador SPA rola antes da
+ * expansão, quando o alvo ainda está recolhido (altura 0), e a página termina
+ * no lugar errado.
  */
 function expandAncestorsForId(id: string) {
   if (!id) return
@@ -23,6 +27,12 @@ function expandAncestorsForId(id: string) {
     }
     el = el.parentElement
   }
+  // Rola até o alvo depois de expandir: na carga direta o navegador já rolou
+  // quando o alvo estava recolhido, e na navegação SPA o roteador pode rolar
+  // antes da expansão. Rolar aqui garante que a página termine no heading,
+  // em todos os caminhos (carga direta, hashchange, nav e clique). Quando o
+  // alvo já estava visível, é um no-op (mesmo destino da rolagem nativa).
+  target.scrollIntoView()
 }
 
 function expandForCurrentHash() {
