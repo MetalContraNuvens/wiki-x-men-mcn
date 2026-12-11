@@ -6,18 +6,13 @@ youtube: "https://www.youtube.com/watch?v=xA6bHu5i_Ck"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-10"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=xA6bHu5i_Ck)
-
-# S02E10 — Uma Nova Realidade
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xA6bHu5i_Ck" title="Vídeo da sessão S02E10" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-08-05
-Nome da Sessão: Uma Nova Realidade
-Narrador: Roque
-Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Phoenix|Phoenix]], [[Personagens/Dante|Dante]], Avo
-Jogadores: Caio, Luiz, Edilson
-Ouvintes: Renzen
+
+Personagens: [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Phoenix|Phoenix(Luiz)]], [[Personagens/Dante|Dante(Edilson)]], Avo(Dota)
+
+Espectadores Participantes: Renzen
 
 ## RESUMO RÁPIDO
 
@@ -52,8 +47,6 @@ O grupo (Phoenix, Greeze, Dante, Avo) voa de helicóptero à Torre X. São receb
 - **X-Corp (Ward)**: oferece santuário, treinamento, apagamento de registros históricos; busca embaixadores mutantes para diplomacia com governos/corporações humanas.
 - **Conflito latente**: Tritão (Viktor) considera o nome "Humanity First" uma afronta; Ward e Tritão têm trégua frágil desde a fundação de Coronado; diplomacia mutante é essencial para evitar guerra desastrosa.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xA6bHu5i_Ck" title="Vídeo da sessão S02E10" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: Rensei, quer fazer as honras? Ok, nem pego.
 Renzen: Jogo, não sei que dia que é hoje, não sei que horas é hoje, jogando Caio, Ed, Luiz provavelmente se ele vier, Jogo do Roque, Mutantes do Coração, Mutantes Caminho do Coração.
