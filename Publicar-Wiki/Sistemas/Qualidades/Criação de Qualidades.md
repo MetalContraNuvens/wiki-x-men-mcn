@@ -38,6 +38,7 @@ Toda Raiz de Poder concede, para uma Especialidade central associada à sua mani
 - **Expansão de Limite de Dados:** +3 Dados adicionados ao limite de dados de idade para rolagens na especialidade-chave.
 - **Quebra de Teto (5º GS):** Permissão explícita para alcançar e aplicar os benefícios do 5º Grau de Sucesso (GS) em testes ativos da especialidade-chave.
 - **Bônus Fixo:** Bônus numérico fixo de +2 no resultado final de todas as rolagens ativas da especialidade-chave.
+- **Exclusividade dos Poderes:** apenas qualidades de Poderes concedem estes benefícios — o 5º GS e a expansão do teto de dados (+3, +7 ou +15). Nenhuma outra categoria de qualidade concede 5º GS ou expande o teto de dados.
 
 #### 3. Mecânica de Execução Base
 
@@ -149,6 +150,8 @@ Quando um personagem atinge patamares elevados de maestria ou canalização ener
 - **Teto Expandido Nível I (+7 no Teto):** Exige Nível 2 ou 3 do Poder + Atributo Requisito 6. O limite de dados de idade para rolagens com a especialidade-chave é ampliado de +3 para **+7 Dados**.
 - **Teto Expandido Nível II (+15 no Teto):** Exige Nível 3 ou 4 do Poder + Atributo Requisito 7. O limite de dados de idade atinge o patamar extraordinário de **+15 Dados**, reservado para manifestações de impacto geográfico ou cósmico.
 
+A expansão do teto de dados é exclusiva de qualidades de Poderes: nenhuma outra categoria de qualidade expande o teto de dados.
+
 ---
 
 #### 3. Expansão do Bônus Numérico (Sinergia de Atributos)
@@ -156,6 +159,8 @@ Quando um personagem atinge patamares elevados de maestria ou canalização ener
 Em estágios avançados de controle, o bônus fixo inato de +2 no resultado final do teste pode ser substituído ou potencializado pela **Sinergia Dinâmica de Atributos/Especialidades**.
 
 - **Mecânica de Sinergia:** O bônus numérico fixo de +2 é convertido em **+X**, onde **X** equivale à graduação inteira de outro Atributo ou Especialidade correlata ao feito (ex: somar a graduação inteira de _Vigor_ no resultado final de um teste de _Força_, ou somar _Astúcia_ em testes ativos de _Dedicação_).
+- **+2 ou +X:** qualquer categoria de qualidade pode conceder +2 em uma especialidade, mas apenas poderes podem conceder +X, sendo X um Atributo ou uma Especialidade.
+- **Pré-requisito do +X:** um poder só pode conceder +X em uma especialidade se o seu requisito for uma qualidade que concede +2 naquela mesma especialidade. Ex.: se um poder exige uma qualidade que concede +2 em Furtividade, esse poder pode conceder +X em Furtividade.
 - **Pré-requisito:** Exige Nível 3+ do Poder e a existência de uma conexão biológica ou conceitual válida entre os dois elementos envolvidos, sujeita à aprovação do Narrador.
 
 ---
