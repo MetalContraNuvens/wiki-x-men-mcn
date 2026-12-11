@@ -1076,26 +1076,10 @@ Roque: se o gris vai tá ou não vai tá vamos encerrar aqui
 
 </details>
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Julian Vane
-- Vicky
-- Joane
-- Eva
-- Lin Mei
-
-### NPCs apenas citados
-
-- Stephanie
-- Pedro
-- Kevin
-- Julião
-- Otto
-- Bart
-- Elias Ward (Senhor X)
-
-### Personagens de jogador que não participaram mas foram citados
-
-- Nenhum.
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Julian Vane, Vicky, Joane, Eva, Lin Mei
+>
+> **NPCs apenas citados:** Stephanie, Pedro, Kevin, Julião, Otto, Bart, Elias Ward (Senhor X)
+>
+> **Personagens de jogador que não participaram mas foram citados:** Nenhum.
