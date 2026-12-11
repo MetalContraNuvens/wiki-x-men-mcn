@@ -20,9 +20,7 @@ Nome da Sessão: Prisioneiras de mundos distintos
 
 Narrador: Roque
 
-Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Marianne|Marianne]], [[Personagens/Alec|Alec]], [[Personagens/Dante|Dante]], [[Personagens/Sofia|Sofia]]
-
-Jogadores: Caio, Kojiro, Bruno, Edilson, Renzen
+Personagens: [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Alec|Alec(Bruno)]], [[Personagens/Dante|Dante(Edilson)]], [[Personagens/Sofia|Sofia(Renzen)]]
 
 Ouvintes: Nao informados
 
