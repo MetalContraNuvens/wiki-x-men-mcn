@@ -6,19 +6,11 @@ youtube: "https://www.youtube.com/watch?v=IFMLxigSg0I"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-19"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=IFMLxigSg0I)
-
-# S02E19 — Salto de Fé
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IFMLxigSg0I" title="Vídeo da sessão S02E19" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
 
-Campanha: Mutantes Coronado City
-Data: 2026-10-13
-Nome da Sessão: Salto de Fé
-Narrador: Roque
-Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Mael|Mael]], [[Personagens/Dante|Dante]], [[Personagens/Marianne|Marianne]]
-Jogadores: Caio, Diogo, Edilson, Kojiro
-Ouvintes: Não informados
+Personagens: [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Mael|Mael(Diogo)]], [[Personagens/Dante|Dante(Edilson)]], [[Personagens/Marianne|Marianne(Kojiro)]]
 
 ## RESUMO RÁPIDO
 
@@ -47,10 +39,6 @@ No ferro-velho de Charlie, Dante debate com Nobody as divergências filosóficas
 </details>
 
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/IFMLxigSg0I" title="Vídeo da sessão S02E19" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 
 ## Transcrição
 
@@ -1496,21 +1484,10 @@ Roque: essa torre, mas vai falar esse lixão aí especificamente, esse ferro vel
 
 </details>
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Joane Aux
-- Billy Wilson
-- Jade
-- Viktor Hale
-- Nobody (Nyx Calder)
-
-### NPCs apenas citados
-
-- Padre Kevin King
-- Woodrow
-
-### Personagens de jogador que não participaram mas foram citados
-
-- [[Personagens/Phoenix|Phoenix]]
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Joane Aux, Billy Wilson, Jade, Viktor Hale, Nobody (Nyx Calder)
+>
+> **NPCs apenas citados:** Padre Kevin King, Woodrow
+>
+> **Personagens de jogador que não participaram mas foram citados:** [[Personagens/Phoenix|Phoenix]]
