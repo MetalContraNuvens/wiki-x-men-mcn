@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=feQKfnFR0UI"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-3"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=feQKfnFR0UI)
-
-# S02E03 — Propostas Opostas
+<iframe width="560" height="315" src="https://www.youtube.com/embed/feQKfnFR0UI" title="Vídeo da sessão S02E03" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-06-18
-Nome da Sessão: Propostas Opostas
-Narrador: Roque
-Personagens: [[Personagens/Mael|Mael]], [[Personagens/Nala|Nala]]
-Jogadores: Diogo, Fernando
-Ouvintes: Não informados
+
+Personagens: [[Personagens/Mael|Mael(Diogo)]], [[Personagens/Nala|Nala(Fernando)]]
 
 ## RESUMO RÁPIDO
 
@@ -44,8 +37,6 @@ A sessão começa com Nala despertando em Pacífica após um sonho lúcido onde 
 ### 3. DESFECHO E CONSEQUÊNCIAS
 Nala aceita estágio e alojamento na X-Corp, com início no dia seguinte. Mael recusa a proposta corporativa, escolhe o caminho de resistência e treinamento com Viktor no Sindicato da Orla. A família fica dividida: Nala e mãe veem a chance de sair da pobreza e tratar Zuri; Mael prioriza autonomia mutante e proteção do avô, ciente de que sua recusa reduz pela metade o ganho familiar. O palco está armado para tensões futuras entre lealdade familiar, poder mutante e influência corporativa.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/feQKfnFR0UI" title="Vídeo da sessão S02E03" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: Vamos lá, dia 18 do 6, jogo do Fernando Diogo, tá, vamos lá, recapitulando, então, Fernando, a Nala Wayland já experimentou agora, né, bem a sua natureza mutante, ela já transcendeu ali a barreira do espaço anírico e o concreto.
 Fernando: Bom, primeiro eu vou me levantar e ir até o quarto do Zuri, tipo abrir a porta, na verdade fica aberta, né, mas eu vou me encostar assim, com o braço cruzado na batente da porta, pra observar ele um instante como que ele tá, Oneira.
@@ -466,22 +457,10 @@ Roque: Mas beleza, vamos encerrar aqui então.
 Diogo: O máximo que eu posso fazer pelo meu banheiro é lavar ele rápido.
 Roque: Move lá pro... Eu não posso te arrastar.
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Mari Luce
-- Thayson
-- Simone Laveau
-- Viktor Hale
-- Zuri
-
-### NPCs apenas citados
-
-- Santorua
-- Hale
-- Ward
-
-### Personagens de jogador que não participaram mas foram citados
-
-- Nenhum.
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Mari Luce, Thayson, Simone Laveau, Viktor Hale, Zuri
+>
+> **NPCs apenas citados:** Santorua, Hale, Ward
+>
+> **Personagens de jogador que não participaram mas foram citados:** Nenhum.
