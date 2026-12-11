@@ -6,19 +6,11 @@ youtube: "https://www.youtube.com/watch?v=w0vAz3EmVdU"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-20"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=w0vAz3EmVdU)
-
-# S02E20 — Sombra no Espelho
+<iframe width="560" height="315" src="https://www.youtube.com/embed/w0vAz3EmVdU" title="Vídeo da sessão S02E20" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
 
-Campanha: Mutantes Coronado City
-Data: 2026-10-21
-Nome da Sessão: Sombra no Espelho
-Narrador: Roque
-Personagens: [[Personagens/Nala|Nala]], [[Personagens/Alec|Alec]], [[Personagens/Sofia|Sofia]], [[Personagens/Dante|Dante]]
-Jogadores: Fernando, Bruno, Renzen, Edilson
-Ouvintes: Não informados
+Personagens: [[Personagens/Nala|Nala(Fernando)]], [[Personagens/Alec|Alec(Bruno)]], [[Personagens/Sofia|Sofia(Renzen)]], [[Personagens/Dante|Dante(Edilson)]]
 
 ## RESUMO RÁPIDO
 
@@ -47,10 +39,6 @@ A assassina é encurralada temporariamente na área de segurança enquanto Steph
 </details>
 
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/w0vAz3EmVdU" title="Vídeo da sessão S02E20" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 
 ## Transcrição
 
@@ -1715,25 +1703,10 @@ Renzen: Porque foi um buchido.
 
 </details>
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Bart
-- Vicky
-- Bastien
-- Elias Ward (Senhor X)
-- Stephanie
-- Inkeyes
-
-### NPCs apenas citados
-
-- Richard Night
-- Trixie
-- Mímica
-
-### Personagens de jogador que não participaram mas foram citados
-
-- [[Personagens/Greeze|Greeze]]
-- [[Personagens/Mael|Mael]]
-- [[Personagens/Marianne|Marianne]]
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Bart, Vicky, Bastien, Elias Ward (Senhor X), Stephanie, Inkeyes
+>
+> **NPCs apenas citados:** Richard Night, Trixie, Mímica
+>
+> **Personagens de jogador que não participaram mas foram citados:** [[Personagens/Greeze|Greeze]], [[Personagens/Mael|Mael]], [[Personagens/Marianne|Marianne]]
