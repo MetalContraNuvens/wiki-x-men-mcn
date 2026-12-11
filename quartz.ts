@@ -1,5 +1,5 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
-import { CopySession, ExpandAnchor } from "./quartz/components"
+import { CopySession, DetailsToggle, ExpandAnchor } from "./quartz/components"
 import DarkDefault from "./quartz/components/DarkDefault"
 import { QuartzComponent } from "./quartz/components/types"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes"
@@ -11,12 +11,15 @@ const config = await loadQuartzConfig()
 // páginas, de forma centralizada (um só registro, vale para todas):
 // - "Copiar sessão": o próprio componente só aparece em slugs "sessões/".
 // - ExpandAnchor: expande callouts recolhidos ao navegar para uma âncora.
+// - DetailsToggle: novo padrão de colapsar (#51) — o título da seção é
+//   clicável e um chevron antes dele indica recolhido/expandido.
 const baseLayout = await loadQuartzLayout()
 
 const withSharedBeforeBody = (components: QuartzComponent[] | undefined): QuartzComponent[] => [
   ...(components ?? []),
   CopySession(),
   ExpandAnchor(),
+  DetailsToggle(),
 ]
 
 // DarkDefault vai no `right`, NÃO no `beforeBody`: os scripts `beforeDOMLoaded`
