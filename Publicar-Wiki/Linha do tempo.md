@@ -29,7 +29,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 ### [[S02E03 - Propostas Opostas]] — 18/06/2026
 
 - Nala aceita estágio na X-Corp (bolsa, Trauma Team Silver, alojamento) para ajudar a família e garantir tratamento a Zuri; a proposta é feita pela Dra. Simone Laveau.
-- Mael treina com Victor Reilly nas Terras Baldias: levita e invoca chuva pela primeira vez.
+- Mael treina com Viktor Hale nas Terras Baldias: levita e invoca chuva pela primeira vez.
 - Mael recusa a proposta da X-Corp e fica no Sindicato da Orla; Nala aceita pelo bem da família.
 
 > **S02E04–S02E16 — ainda não publicadas.** As entradas deste período serão acrescentadas quando as sessões forem publicadas.
@@ -63,12 +63,12 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[S02E22 - Cacos de Realidade]] — 04/11/2026
 
-- Continuidade imediata da invasão: Sofia abre um colossal Portal Devorador para neutralizar a assassina na Torre X; o colapso suga Bart e Teth para as Terras Baldias e mergulha Sofia em coma.
+- Continuidade imediata da invasão: Sofia abre um colossal Portal Devorador para neutralizar a assassina na Torre X; o colapso suga Bart e Teph para as Terras Baldias e mergulha Sofia em coma.
 - Nala mergulha no plano dos sonhos para resgatar a consciência de Sofia.
 
 ### [[S02E23 - Fundações Invisíveis]] — 13/11/2026
 
-- Viktor Hale instrui Mael a dominar a retenção de umidade; planejam sabotar o festival de rock do prefeito Richard Night em Pacifica.
+- Viktor Hale instrui Mael a dominar a retenção de umidade; planejam sabotar o festival de rock do prefeito Richard Night em Pacífica.
 - Phoenix estrutura sua IA (NIA) e, ao sondar a mente do mestre de obras de sua nova residência, descobre o envolvimento da máfia italiana e o sepultamento de resíduos contaminantes nas fundações da cidade.
 
 ### [[S02E24 - Depois do Ataque]] — 18/11/2026
@@ -80,7 +80,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 ### [[S02E25 - Tempos Diferentes]] — 25/11/2026
 
 - Na mesma manhã, em Heywood: Greeze conduz Joane Aux pelo tempo congelado (Dong-Jing) para recuperar a câmera de Mag Mendoza e planejar a infiltração fotográfica no Mosteiro.
-- Nala entra no sonho do Senhor X, é designada para missão médica solo em Pacifica e convence Santorua a visitar Bastien na X-Corp.
+- Nala entra no sonho do Senhor X, é designada para missão médica solo em Pacífica e convence Santorua a visitar Bastien na X-Corp.
 
 ### [[S02E26 - Prisioneiras de mundos distintos]] — 02/12/2026
 

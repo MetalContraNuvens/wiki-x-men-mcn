@@ -1,19 +1,19 @@
 ---
-title: "Nala Weyland"
-description: "A história de Nala Weyland."
+title: "Nala Wayland"
+description: "A história de Nala Wayland."
 aliases:
   - "Nala"
 ---
 
-# Nala Weyland
+# Nala Wayland
 
-Desde muito cedo, Nala Weyland aprendeu que o silêncio não era vazio.
+Desde muito cedo, Nala Wayland aprendeu que o silêncio não era vazio.
 Era convite.
 Ela não precisava levantar a voz. Bastava estar ali. Um olhar que demorava meio segundo a mais, um sorriso contido, a postura firme demais para alguém da sua idade. As pessoas falavam. Ajudavam. Cediam. Não porque fossem fracas — mas porque queriam ser vistas por ela.
 Nala nasceu no Haiti, em 1981. Suas primeiras lembranças não eram de ruas ou nomes, mas de sensações: o calor constante, o peso do ar antes da chuva, a tensão invisível entre adultos. Quando o país ruiu de vez, ela e o irmão gêmeo, Mael, tinham idade suficiente para entender que algo precioso estava sendo arrancado — e jovens demais para impedir.
 Vieram os anos de trânsito. Campos improvisados. Barcos lotados. Esperas longas demais. Ali, Nala aprendeu outra coisa importante: sobrevivência não é força bruta — é adaptação. Quem sabia ler o humor do ambiente vivia melhor. Quem sabia agradar sem implorar, passava despercebido.
 Coronado City, 1994.
-Pacifica ainda era promessa pintada em placas gigantes. O que encontraram foi concreto cru, ferrugem e prédios abandonados pela ambição das corporações. O lar deles era um resort inacabado, alto demais para conforto e baixo demais para dignidade. Sem elevador. Sem água constante. Luz roubada da rua.
+Pacífica ainda era promessa pintada em placas gigantes. O que encontraram foi concreto cru, ferrugem e prédios abandonados pela ambição das corporações. O lar deles era um resort inacabado, alto demais para conforto e baixo demais para dignidade. Sem elevador. Sem água constante. Luz roubada da rua.
 O pai desapareceu.
 Sem explicação. Sem corpo. Sem fechamento.
 A mãe ficou. Costurava sempre. Linha, tecido e cansaço. Rezava em kreyòl quando o mundo parecia pesado demais. Nala observava tudo em silêncio — e aprendia.
@@ -38,7 +38,7 @@ Nala fechou o caderno com cuidado.
 No quarto ao lado, Mael ainda estava acordado — ela sentiu. Aquela conexão estranha entre os dois vibrava como estática.
 Ela entendeu, então, que sua influência não se limitava mais às pessoas.
 Havia algo no mundo que respondia à sua presença.
-Em Pacifica, 1997, isso era perigoso.
+Em Pacífica, 1997, isso era perigoso.
 Porque cidades caem por menos do que uma mulher que faz adormecer e sonhar aqueles que a cidade quer despertar.
 
 ## Sessões em que aparece

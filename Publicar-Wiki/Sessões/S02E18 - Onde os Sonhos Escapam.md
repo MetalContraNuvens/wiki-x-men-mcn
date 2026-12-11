@@ -387,7 +387,7 @@ Kojiro: que ele quebraria, se bater nele
 Roque: Ela explicou pra você que essas bordas aí, que estão... Que elas não estão mais funcionando como uma eletricidade, uma corrente elétrica pulsante. Agora ela funciona como uma lâmpada de neon mesmo. Ela é lisa. Parece que ela é de vidro. E o som, né? De estática, de eletricidade dela é muito mais baixo e contido. É o primeiro. É uma borda mais discreta. Um pouco mais discreta, embora ainda seja chamativa. Embora ainda emita luz. Um pouco mais discreta do que aquela tradicional. E ela claramente é estável, né? Ela parece que vai ficar ali por muito tempo. De acordo com a Sofia, ela é permanente. Até ela ser quebrada. E ela realmente parece algo frágil. Você olha aquilo aí como quem está olhando pra uma lâmpada. Como difícil é quebrar uma lâmpada?
 Kojiro: e só pra me lembrar
 Roque: Não.
-Kojiro: esse portal ele leva pra pra excorp, correto? que a outra gente fechou
+Kojiro: esse portal ele leva pra pra X-Corp, correto? que a outra gente fechou
 Roque: Leva pro seu quarto. O seu quarto...
 Kojiro: o meu quarto
 Roque: O seu quarto lá na... Dentro... Olha só, o teu quarto. Lá... Não, no cinturão industrial ainda.
@@ -396,12 +396,12 @@ Roque: No teu estúdio.
 Kojiro: lá tem outro portal
 Bruno: Ah, tá, tá.
 Roque: Outro portal que
-Kojiro: eu tenho outro portal pra poder ir pra excorp
-Roque: leva pro ExCorp.
+Kojiro: eu tenho outro portal pra poder ir pra X-Corp
+Roque: leva pro X-Corp.
 Kojiro: sem
 Roque: Então, imagina que o teu estúdio,
 Bruno: Não, é o Edilson.
-Roque: que ele tem ali a cama, a cozinha, a cama, a cozinha, o banheiro e a parte do que você trabalhava. Na parte que tu trabalhava, que agora não tem mais as suas obras de arte, por sorte, tem três portas. Uma grande porta que leva pro ExCorp, uma pequena porta que leva pro esgoto e a porta normal de maneira que leva pro corredor.
+Roque: que ele tem ali a cama, a cozinha, a cama, a cozinha, o banheiro e a parte do que você trabalhava. Na parte que tu trabalhava, que agora não tem mais as suas obras de arte, por sorte, tem três portas. Uma grande porta que leva pro X-Corp, uma pequena porta que leva pro esgoto e a porta normal de maneira que leva pro corredor.
 Kojiro: contar a saída de emergência é, Roque
 Roque: Pela janela. Certo.
 Kojiro: a ideia é eu atravessar o portal com o neco eu tô protegendo ele, eu tô guardando ele eu vou atravessar ele primeiro depois eu vou me atravessar
@@ -716,7 +716,7 @@ Roque: Edilson...
 Edilson: Então é aquele golpe aí de vocês.
 Roque: Edilson... Esse cara aí
 Edilson: Mas era que se fosse uma pessoa normal tinha morrido.
-Roque: não é um estudante de escola, não é um NECO. Ele é parrudo. Ele tomou cinco ferimentos, mas ele não tomou lesão. Ele caiu inconsciente, ele precisa de ajuda ali, mas ele poderia se curar sozinho, não precisa levar a emergência pra excorp. Ele tomou cinco ferimentos porque você viu que ele queimou por dentro. Ele não usou a veia dele, a roupa dele tá inteira, a pele ele queimou por dentro. De um jeito que você nem sabia que ele ia acontecer, mas ele cozinhou de alguma forma ali por dentro. Não de uma forma mortal, porque esse cara tem uma resistência muito alta.
+Roque: não é um estudante de escola, não é um NECO. Ele é parrudo. Ele tomou cinco ferimentos, mas ele não tomou lesão. Ele caiu inconsciente, ele precisa de ajuda ali, mas ele poderia se curar sozinho, não precisa levar a emergência pra X-Corp. Ele tomou cinco ferimentos porque você viu que ele queimou por dentro. Ele não usou a veia dele, a roupa dele tá inteira, a pele ele queimou por dentro. De um jeito que você nem sabia que ele ia acontecer, mas ele cozinhou de alguma forma ali por dentro. Não de uma forma mortal, porque esse cara tem uma resistência muito alta.
 Edilson: Não, fico cagado ali, eu quase matei o cara.
 Roque: Provavelmente. Provavelmente qualquer um que tá aí contigo teria morrido.
 Edilson: Tomou a saúde toda.
@@ -986,12 +986,12 @@ Roque: Aí ele diz assim... Você...
 Bruno: Pra ele tem, cara. Eu não quero esperar, porque eu quero tentar.
 Kojiro: e ele se resolver
 Roque: Aí ele vai falar assim... Aí ele diz assim... Ele diz assim... Espera um momento. Essa chamada está sendo feita do seu estúdio.
-Kojiro: tem, mas tem um portal levando pro esgoto e um portal levando, que eu ia explicar pra excorp, pro meu quarto
+Kojiro: tem, mas tem um portal levando pro esgoto e um portal levando, que eu ia explicar pra X-Corp, pro meu quarto
 Roque: Aí ele diz... Bem, se eu soubesse exatamente a posição, eu poderia concentrar os meus satélites e as antenas pra tentar pegar algum sinal naquela região. Mas acredito
 Kojiro: não tem trade
 Roque: que vocês não sa...
 Kojiro: não entramos de maneira convencional no esgoto
-Roque: Aí ele diz... Compreendo. Mas o portal... Mas o seu estúdio tem um portal para a Excorp, correto? Aberto nesse momento.
+Roque: Aí ele diz... Compreendo. Mas o portal... Mas o seu estúdio tem um portal para a X-Corp, correto? Aberto nesse momento.
 Kojiro: tem, no meu quarto sim mesmo
 Roque: Aí ele diz assim... Silas vai levar um outro aparelho pra vocês. Se puder esperar.
 Kojiro: tem que ser o mais rápido possível
@@ -1286,7 +1286,7 @@ Roque: Cara, o nome dela
 Edilson: Vou botar a mão na minha testa ali, cara. Posso ficar.
 Bruno: E falo...
 Roque: é muitas piadas em português e inglês também. Porque nobody é não corpo. Então é muito trocadilho com o nome dela e é de propósito que ela tem esse nome.
-Bruno: Mas eu faço a piada mesmo ali. Ela é meio assim. E falo pra ela assim... Eu tenho... Eu tenho muito pra além da ExCorp e do Sr. X. Pra fazer lá em cima. Mas infelizmente minha... Infelizmente meus ideais são... São diferentes dos seus. Embora... Embora eu possa respeitar os seus. Respeitar o... O segredo deste lugar. Você... Espero que você nunca me veja como seu opositor. Eu...
+Bruno: Mas eu faço a piada mesmo ali. Ela é meio assim. E falo pra ela assim... Eu tenho... Eu tenho muito pra além da X-Corp e do Sr. X. Pra fazer lá em cima. Mas infelizmente minha... Infelizmente meus ideais são... São diferentes dos seus. Embora... Embora eu possa respeitar os seus. Respeitar o... O segredo deste lugar. Você... Espero que você nunca me veja como seu opositor. Eu...
 Roque: Então não se coloque no meu caminho. E...
 Bruno: Acalço que se engoi a cabeça.
 Roque: Enquanto você...

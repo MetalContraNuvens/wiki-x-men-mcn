@@ -38,7 +38,7 @@ Greeze examina Dante (astúcia + diagnóstico, 4 graus) e confirma: despertar mu
 Greeze e Dante vão à ala médica; Dante usa seu patrono (Phoenix) para dar acesso a Greeze. Este descobre (astúcia + decifrar, 2 graus) que a corporação já investigava secretamente a genética de Dante: exames de DNA, ressonância, tomografia, psicologia — tudo enviado para o acesso restrito de Phoenix. A glicose de Dante está alta.
 
 **Phoenix e o avatar de Ward**  
-Em seus aposentos, Phoenix usa tecnopatia/telepatia (astúcia + memória, heroico, 3 graus) para acessar os monitores e encontra um avatar digital de Elias Ward. Ward alerta sobre o Tritão (Victor), revela que Phoenix quebrou o pacto de neutralidade ao trazer mutantes para sua órbita, e convida o grupo para a X-Corp. Phoenix recusa submissão imediata, mas aceita encontro pessoal. Ele então projeta a consciência corretamente (via cabos/antenas), localiza Avo preso em outro prédio e o traz de volta.
+Em seus aposentos, Phoenix usa tecnopatia/telepatia (astúcia + memória, heroico, 3 graus) para acessar os monitores e encontra um avatar digital de Elias Ward. Ward alerta sobre o Tritão (Viktor), revela que Phoenix quebrou o pacto de neutralidade ao trazer mutantes para sua órbita, e convida o grupo para a X-Corp. Phoenix recusa submissão imediata, mas aceita encontro pessoal. Ele então projeta a consciência corretamente (via cabos/antenas), localiza Avo preso em outro prédio e o traz de volta.
 
 **Reencontro e negociação na Torre X**  
 O grupo (Phoenix, Greeze, Dante, Avo) voa de helicóptero à Torre X. São recebidos por Ward e seu segurança Silas Graves (mutante, poder sutil/defensivo, treinamento militar). Ward oferece a Academia X como "arca" para mutantes: proteção, treinamento, propósito. Phoenix propõe colaboração temporária ("intercambista") em vez de aliança total; Greeze aceita ser embaixador entre X-Corp e Humanity First e chefiar a divisão de pesquisa genética (cargo "Merit", referência a Grey's Anatomy). Avo propõe duelo a Ward, que recusa educadamente. Ward expõe o cenário político: governos e corporações humanas preparam mutantes como bodes expiatórios; a revelação da existência mutante deve ser no momento e forma corretos. A sessão encerra com discussões sobre diplomacia, máscaras/identidades duplas e a sobrevivência da espécie mutante.
@@ -50,7 +50,7 @@ O grupo (Phoenix, Greeze, Dante, Avo) voa de helicóptero à Torre X. São receb
 - **Phoenix**: reconhece fim da neutralidade; negocia colaboração com Ward, mantém autonomia da Humanity First; agenda encontro particular futuro com Ward.
 - **Avo**: divindade antiga (imortal, viveu em vulcão), poder de força extrema e voo; respeita Ward como igual de nível ômega.
 - **X-Corp (Ward)**: oferece santuário, treinamento, apagamento de registros históricos; busca embaixadores mutantes para diplomacia com governos/corporações humanas.
-- **Conflito latente**: Tritão (Victor) considera o nome "Humanity First" uma afronta; Ward e Tritão têm trégua frágil desde a fundação de Coronado; diplomacia mutante é essencial para evitar guerra desastrosa.
+- **Conflito latente**: Tritão (Viktor) considera o nome "Humanity First" uma afronta; Ward e Tritão têm trégua frágil desde a fundação de Coronado; diplomacia mutante é essencial para evitar guerra desastrosa.
 <!-- FIM_RESUMO_SESSAO -->
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/xA6bHu5i_Ck" title="Vídeo da sessão S02E10" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -587,7 +587,7 @@ Roque: Porra, nossa ideia.
 Edilson: Italamento.
 Roque: Sim. Inclusive, teve uma cena que o Titanic foi citado e quando eu vi... Calma aí, cara. Ainda vai ser no cinema, você não vê ainda não. Pô, mas eu ia ir no cinema.
 Edilson: Só vai ver...
-Roque: Era o Diogo. Eu falei, não, cara. Você é de pacífica. Cara, você não foi no cinema. Você é de pacífica. Você não viu esse filme na estreia. Cara, você não viu esse filme na estreia.
+Roque: Era o Diogo. Eu falei, não, cara. Você é de Pacífica. Cara, você não foi no cinema. Você é de Pacífica. Você não viu esse filme na estreia. Cara, você não viu esse filme na estreia.
 Caio: só Corp. Vai ter que esperar sair na fita. Ele vai ter que alugar na locadora. É igual a
 Roque: Depois que ele ganhou a onda de ótica quando saiu no locador.
 Edilson: Só vai ver quando chegar no VHS. Em três fitas. Premonição.
@@ -690,9 +690,9 @@ Roque: em outros tempos eu viria, pessoalmente mas eu tenho um mas também tenho
 Luiz: Se ele sabe, é porque você falou, ele não lê mentes. Eu vou agradecer.
 Roque: ele diz assim não, mas ele ainda assim é um dos mutantes mais poderosos que eu já conheci e perigosos não não o subestime porque pode ser um erro fatal ele diz assim
 Luiz: E quando eu estiver livre, a gente vai se encontrar pra conversar. Claramente está na hora de uma conversa cara a cara. Mas agora eu tenho um negócio pra resolver. Até depois, Ward.
-Roque: se o seu negócio é sobre o mutante que você acabou de dizer que despertou saiba que tanto eu quanto Victor Victor sabe que é o nome do Tritão, mas ele fala com uma pessoalidade que você não está acostumado lidar
+Roque: se o seu negócio é sobre o mutante que você acabou de dizer que despertou saiba que tanto eu quanto Viktor Viktor sabe que é o nome do Tritão, mas ele fala com uma pessoalidade que você não está acostumado lidar
 Luiz: Eu só vou desligar o sinal, né?
-Roque: é sabem que você que você tanto eu quanto o Victor sabemos que você mesmo quebrou o pacto da neutralidade quando trouxe os mutantes pra ir eu a diferença é que eu recebo essa quebra com as portas abertas aguardo você e seus amigos mutantes aqui na excorp O Tritão não vai O Tritão não vai receber isso da mesma forma
+Roque: é sabem que você que você tanto eu quanto o Viktor sabemos que você mesmo quebrou o pacto da neutralidade quando trouxe os mutantes pra ir eu a diferença é que eu recebo essa quebra com as portas abertas aguardo você e seus amigos mutantes aqui na X-Corp O Tritão não vai O Tritão não vai receber isso da mesma forma
 Luiz: E vou me locomover lá pra cima.
 Roque: ok, desligo beleza
 Luiz: Ou melhor, em vez de tentar me locomover, eu vou fazer o que o Nash faria. Ele vai tentar fazer do jeito certo agora. Então ele vai tentar jogar a consciência dele lá pra cima do jeito certo. Que é através das antenas e...
@@ -810,7 +810,7 @@ Luiz: Eu não sei se eu tenho, a princípio tem, né?
 Edilson: Premonição.
 Luiz: Que é o...
 Edilson: Premonição.
-Luiz: O Victor, né?
+Luiz: O Viktor, né?
 Edilson: Premonição.
 Luiz: E...
 Edilson: Premonição.
@@ -837,7 +837,7 @@ Caio: ele é legal, ele parece o caminho do bem, entendeu? É, tô ouvindo. Faix
 Luiz: Tá, beleza.
 Edilson: Premonição.
 Roque: que eu vou aproveitar pra comer também eu vou aproveitar pra comer também
-Luiz: Aí eu vou falar que... Existia um acordo de neutralidade da minha parte. De não interferir na... Nos assuntos do ward e do Victor, assim como eles não interferiam nos meus. Porque quando mutantes se enfrentam...
+Luiz: Aí eu vou falar que... Existia um acordo de neutralidade da minha parte. De não interferir na... Nos assuntos do ward e do Viktor, assim como eles não interferiam nos meus. Porque quando mutantes se enfrentam...
 Roque: o Ed e o Caio tão ouvindo?
 Luiz: Então, então. Tão vendo?
 Roque: ah tá só tava te ajudando Luiz, continue
@@ -893,7 +893,7 @@ Luiz: É... Causar a minha morte ou a minha perseguição, entendeu? Fora isso, 
 Roque: o avô vai perguntar
 Luiz: É... Talvez faça sentido. Se vocês... Tiverem interesse em se aprimorar. De pelo menos dar uma chance de falar com o Ward. Eu, pessoalmente... Vou falar com ele, porque... Eu preciso dele. Não é uma questão de exatamente eu querer. Mas eu sinto que eu necessito dele atualmente. E o mundo mudou muito. E eu mudei muito. Mas eu não vou impor nenhum, impor... E o Ward me pediu para que eu levasse vocês lá. Mas eu não sou o senhor de vocês. Vocês vão decidir por conta própria o caminho de vocês.
 Roque: quão poderoso esse esse Ward é
-Luiz: Ele e o Victor... Eles são iguais a mim no passado, Avvo. Mesmo nilho.
+Luiz: Ele e o Viktor... Eles são iguais a mim no passado, Avvo. Mesmo nilho.
 Roque: tá, não o avô parece entender, cara, é ele é bom na cabeça como quem entende
 Luiz: Então, são pessoas que... Não podem ser... Provocadas nem subestimadas. Mas eles ainda assim vão respeitar o Livio e Arbito de vocês. É isso.
 Caio: não. O que tem de especial para manter você isolado? Que é? Aí ele fala, e aparentemente tão
@@ -1232,7 +1232,7 @@ Roque: sim, eu to falando
 Luiz: Entendi.
 Roque: você detectou que ele era um mutante mas você nunca ligou pra ele porque na personalidade do Nash ele não era o catador de mutantes ele era o caçador ancestral dele
 Luiz: A ponto de nem saber qual que é o poder dele, né? Uhum.
-Roque: ah, uma segurança qualquer dele ali pra você o Victor, quando você conheceu ele pra você o Victor era esse cara, mas depois descobriu que não era lembra do que eu falei que tu conhece Nash desde os anos 40 naquela época eles só eram juntos
+Roque: ah, uma segurança qualquer dele ali pra você o Viktor, quando você conheceu ele pra você o Viktor era esse cara, mas depois descobriu que não era lembra do que eu falei que tu conhece Nash desde os anos 40 naquela época eles só eram juntos
 Luiz: Tá, entendi, entendi.
 Roque: entendeu
 Luiz: Tá. Bom, eu não vou usar o poder ali pra fingir respeito, né?
@@ -1352,7 +1352,7 @@ Luiz: Aí eu vou falar assim...
 Roque: já chegou, já apresentou e falou que
 Luiz: Tá. Aí eu vou falar assim...
 Roque: já levantou a oferta
-Luiz: Ward? É... Não sei se tá correto. É... Não há mais neutralidade. As circunstâncias... Mudaram. Eu... Não sou a mesma pessoa. Apesar de... O Neste estar aqui dentro ainda.
+Luiz: Ward? É... Não sei se tá correto. É... Não há mais neutralidade. As circunstâncias... Mudaram. Eu... Não sou a mesma pessoa. Apesar de... O Nash estar aqui dentro ainda.
 Roque: ele sorria e brinca, é, estão vendo
 Luiz: E...
 Roque: ele tá velho, você tá
@@ -1384,7 +1384,7 @@ Edilson: Premonição.
 Luiz: E você até me vira para ver a resposta.
 Edilson: Premonição.
 Caio: Dante. Eu também, eu viro assim o doce para trás. Eu também falo, eu falo ao mesmo tempo,
-Roque: enquanto você Alvo e
+Roque: enquanto você Avo e
 Edilson: Premonição.
 Luiz: É, exatamente.
 Roque: vai olhar pra ele e vai dizer assim é propõe um duelo
@@ -1398,10 +1398,10 @@ Edilson: Premonição.
 Luiz: Eu... Eu falo...
 Edilson: Premonição.
 Luiz: Eu faço 5 a cabeça e falo assim Parente longínquo Aí eu olho para o Elias e falo assim É Ward É Conheço o meu Tá
-Roque: de datas aí, compreendo é, espero não ofender-se então recu em declinar sua oferta Alvo em respeito à Nesch, a negociação que faremos a seguir e aí ele só faz um hum, sabe tipo como que arregou é o deus fraco hum hum
+Roque: de datas aí, compreendo é, espero não ofender-se então recu em declinar sua oferta Avo em respeito à Nash, a negociação que faremos a seguir e aí ele só faz um hum, sabe tipo como que arregou é o deus fraco hum hum
 Caio: fala assim, ambas as causas concordam que nossa situação frente à humanidade de maneira geral, é uma coisa a ser tratada com delicadeza e tudo a seu devido tempo. Correto? Aí eu volto ao que
 Edilson: Premonição.
-Roque: com certeza muito mais do que traz até aí tu vê que ele olha pro Alvo assim olha por cima do teu ombro, olha pro Alvo e fala assim armaduras e armas quando ele diz assim
+Roque: com certeza muito mais do que traz até aí tu vê que ele olha pro Avo assim olha por cima do teu ombro, olha pro Avo e fala assim armaduras e armas quando ele diz assim
 Edilson: Premonição.
 Luiz: tá.
 Caio: eu tinha falado também, eu falo, e quantas máscaras? Não as de vestir. Eu mantenho

@@ -235,8 +235,8 @@ Caio: foi educado comigo e eu vi que a pessoa tava impressionada tava olhando es
 Roque: Em lugar de estacionar, na hora de falar com elas. Toda hora você tentou respeitar a fé delas e tudo.
 Caio: eu tentei seguir essa cartilha inclusive até quando eu cheguei lá na igreja quando eu cheguei na igreja a igreja apareceu sendo uma edificação que provavelmente serve para outra coisa e acabou
 Roque: Uhum.
-Caio: tornando-se um bastião ali da fé é eu encontrei ali o o Kelvin Kevin Kelvin isso isso Kevin isso
-Roque: Uhum. Kelvin? Sim. Kevin. É padre Kevin. Que vocês ficaram zoando que era padre Kelmo. Mas é padre Kevin. Uhum.
+Caio: tornando-se um bastião ali da fé é eu encontrei ali o o Kevin Kevin Kevin isso isso Kevin isso
+Roque: Uhum. Kevin? Sim. Kevin. É padre Kevin. Que vocês ficaram zoando que era padre Kelmo. Mas é padre Kevin. Uhum.
 Caio: eu encontrei o padre Kevin ele me falou sobre as as pecanômias eita pera aí sobre os pecados da cidade da modernidade do avanço tecnológico os caralho é 4 eu vi ele e ele era ele era muito
 Roque: Você falou sobre a voz rouca dele.
 Caio: louco prova você descreveu que eu disse eu sabia que era por conta de muitos sermões durante muito tempo eu é alguém que tem a oratória desgastada mesmo e eu até no final dessa interação até me
@@ -272,7 +272,7 @@ Caio: horas da manhã 7 de manhã é verdade verdade verdade é na cafeteria tal
 Roque: Sete. Sete horas você pressupôs que era de noite? Ela não, é de manhã.
 Caio: na região tal que não é essa as é numa quinta-feira na próxima quinta-feira e aí
 Roque: Perfeito, cara.
-Caio: daí eu eu saí dali voltei para minha moto ela estava vandalizada com bosta e eu tirei todo o utensílio de limpeza que eu carrego não sai de casa sem isso limpei joguei ele fora eu não vou fazer coisa suja de bosta aí os garotos vieram ali me intimidar tentar me intimidar eu também devolvi a estilização de que vocês se diz tão fiéis né mas o próprio padre Kelvin foi né falou me tratou muito bem mas vocês aparentemente sabem mais do que ele e aí eles ficaram ali meio
+Caio: daí eu eu saí dali voltei para minha moto ela estava vandalizada com bosta e eu tirei todo o utensílio de limpeza que eu carrego não sai de casa sem isso limpei joguei ele fora eu não vou fazer coisa suja de bosta aí os garotos vieram ali me intimidar tentar me intimidar eu também devolvi a estilização de que vocês se diz tão fiéis né mas o próprio padre Kevin foi né falou me tratou muito bem mas vocês aparentemente sabem mais do que ele e aí eles ficaram ali meio
 Roque: Isso.
 Caio: que falar eu peguei minha moto embora mas agora já passou o que foi passado foi passado é daí
 Roque: Eu deveria ter tido umas frustrações nessa cena aí por teu... Pra tua misofobia. Mas, continue.
@@ -1052,7 +1052,7 @@ Caio: dor que virá vai eu falo sério eu olha ali para onir ali foi o npc seu o
 Roque: O tempo pra.
 Fernando: Nós vamos respeitar a sua vontade, Baschim. Mas... Eu não fui... Eu não vim buscar você aqui pra ser só mais um em Pacífica. Eu vim buscar você aqui porque eu sempre imaginei que dentre todos que eu conheci lá, você fosse o único capaz de ser um herói pra eles. E estando...
 Roque: O tempo pra.
-Fernando: E estando como você sempre esteve, talvez venha outro tiro e outro, e você não sobreviva mais em algum deles. Você vai ser só mais um. Ivy, se não for Ivy, será outro. E você nunca sairá de lá pra libertar eles. E nem pra ajudar eles. E você me pergunta porque eu estou na ExCorp hoje. Eu falei pra você que do outro lado do mar havia algo mais. E se eu estivesse lá eu poderia ajudar. E tudo que eu faço estando na ExCorp, ou naquele prédio, é pensando no como eu vou ajudar o meu povo que ficou em Pacífica. Eu ajudo muito menos estando lá do que estando na ExCorp. Então assim, a escolha é sua. Mas não se lembre que quando você levar outro tiro ou morrer terá sido uma escolha sua não ser o herói do seu povo.
+Fernando: E estando como você sempre esteve, talvez venha outro tiro e outro, e você não sobreviva mais em algum deles. Você vai ser só mais um. Ivy, se não for Ivy, será outro. E você nunca sairá de lá pra libertar eles. E nem pra ajudar eles. E você me pergunta porque eu estou na X-Corp hoje. Eu falei pra você que do outro lado do mar havia algo mais. E se eu estivesse lá eu poderia ajudar. E tudo que eu faço estando na X-Corp, ou naquele prédio, é pensando no como eu vou ajudar o meu povo que ficou em Pacífica. Eu ajudo muito menos estando lá do que estando na X-Corp. Então assim, a escolha é sua. Mas não se lembre que quando você levar outro tiro ou morrer terá sido uma escolha sua não ser o herói do seu povo.
 Roque: O tempo pra.
 Fernando: Elas vão continuar sendo disparadas
 Roque: O tempo pra.

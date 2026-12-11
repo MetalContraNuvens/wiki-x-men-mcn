@@ -51,7 +51,7 @@ Roque: Olá, Renzen, quer fazer a abertura?
 Renzen: jogando no dia 31 do 7, um ano depois da última sessão, com o Giri e o Renzen e no
 Kojiro: A imagem mudou e o colar ficou mais assustador do que antes, na limoazinha.
 Renzen: Desimaiakusa no jogo de Cyberpunk X, X-Corp do Roque. Alec, só parar, aqui eu joguei uma das meninas na frente da rua do
-Roque: Beleza, cara. E para IA já configurar um nome decente para essa sessão, o nome dessa sessão vai ser nas garras dos tigres. Nas garras do tigre é um bom nome. Para começar, porque vocês dois estão... As duas entraram no covil do onde... Ou melhor, né? Um bordel, um local onde vocês resgataram. Depois da extração da Bia, a Sofia e a Marianne decidiram retornar ali para aquele bordel que fica em algum lugar em Japatão para libertar as demais prisioneiras, que foi sugirido que elas estão por ali. A incursão foi por quartos e corredores com uma estética nojenta e ao mesmo tempo assustadora de um lugar onde as gays, mulheres escravas, escolha o termo que você vai usar, são aprisionadas. Elas estão... Vocês passaram por corredores com tapete escarlate e com aquelas lanternas de papel japonesas. Entraram em quartos escuros e sinistros onde essas mulheres eram prisioneiras. Ou ainda são, né? Ainda são prisioneiras. Deixa eu... Aham. E beleza, estou colocando aí só para vocês recapitularem como é que é. Ao encontrarem ali uma... Ah, espere aí. Às primeiras mulheres que vocês encontraram, a Sofia usou ali um coroa afendo a espacial dela direto para a presença do Elias e fez com que elas fossem, aos poucos, usando o excorp como local de triagem, enviou as mulheres para lá para salvar elas. Até que num corredor, vocês foram enfrentar primeiro por um cara com uma máscara de demônio e com uma katana que depois de ter sido paralisado pela sinestesia da Marianne e transportado para uma prisão em algum lugar pela Sofia, vocês avançaram para o próximo quarto onde encontraram mais uma das guichas ali completamente desacreditada que vocês iam poder fazer alguma coisa por ela. Mas aí, enquanto a Sofia, antes da Sofia abrir o portal, a Marianne decidiu invocar Shadow. E foi uma forma de extrair a tinta, o medo dela e de todas ali presentes. E após essa extração e invocação desse monstro, a garota ali, doente ou desacreditada, ela correu para o banheiro. A Marianne abraçou o Shadow, tentou consolar e viu que ele estava ali carregando todo o medo gélido daquelas mulheres que estão nos quartos ao redor. E descobriu que ele tinha várias informações sobre o lugar, nomes e até falou sobre os garros de tigre, que são o grupo ali que está com essas mulheres presos. E ao mesmo tempo que a Sofia abriu um portal através da porta trancada do banheiro para que ela fugisse. Ela não queria fugir, mas a Marianne novamente usou o poder dela para deixar ela destemida. E aí sim ela entrou também no portal, sendo a terceira contando com a Bia, a mulher que vocês salvam ali. Até que os barulhos, conversas, gritos e luzes neon que vocês estão fazendo chamaram a atenção de mais dois guardas que chegaram em seguida. Dessa vez vocês não pegaram o cara de surpresa que estava vagando pelo corredor. Esses capangas do garros de tigre chegaram ali já preparados para alguma confusão. Um deles carregando um taco de beisebol modificado ali com uns cravos e o outro com uma arma que já aponta para as duas vendo aquela confusão toda acontecendo no quarto. Espera aí, deixa eu ver se tem mais uma coisa para recapitular da última sessão. Vocês lembram de mais uma coisa que eu não falei? Sim, sim.
+Roque: Beleza, cara. E para IA já configurar um nome decente para essa sessão, o nome dessa sessão vai ser nas garras dos tigres. Nas garras do tigre é um bom nome. Para começar, porque vocês dois estão... As duas entraram no covil do onde... Ou melhor, né? Um bordel, um local onde vocês resgataram. Depois da extração da Bia, a Sofia e a Marianne decidiram retornar ali para aquele bordel que fica em algum lugar em Japatão para libertar as demais prisioneiras, que foi sugirido que elas estão por ali. A incursão foi por quartos e corredores com uma estética nojenta e ao mesmo tempo assustadora de um lugar onde as gays, mulheres escravas, escolha o termo que você vai usar, são aprisionadas. Elas estão... Vocês passaram por corredores com tapete escarlate e com aquelas lanternas de papel japonesas. Entraram em quartos escuros e sinistros onde essas mulheres eram prisioneiras. Ou ainda são, né? Ainda são prisioneiras. Deixa eu... Aham. E beleza, estou colocando aí só para vocês recapitularem como é que é. Ao encontrarem ali uma... Ah, espere aí. Às primeiras mulheres que vocês encontraram, a Sofia usou ali um coroa afendo a espacial dela direto para a presença do Elias e fez com que elas fossem, aos poucos, usando o X-Corp como local de triagem, enviou as mulheres para lá para salvar elas. Até que num corredor, vocês foram enfrentar primeiro por um cara com uma máscara de demônio e com uma katana que depois de ter sido paralisado pela sinestesia da Marianne e transportado para uma prisão em algum lugar pela Sofia, vocês avançaram para o próximo quarto onde encontraram mais uma das guichas ali completamente desacreditada que vocês iam poder fazer alguma coisa por ela. Mas aí, enquanto a Sofia, antes da Sofia abrir o portal, a Marianne decidiu invocar Shadow. E foi uma forma de extrair a tinta, o medo dela e de todas ali presentes. E após essa extração e invocação desse monstro, a garota ali, doente ou desacreditada, ela correu para o banheiro. A Marianne abraçou o Shadow, tentou consolar e viu que ele estava ali carregando todo o medo gélido daquelas mulheres que estão nos quartos ao redor. E descobriu que ele tinha várias informações sobre o lugar, nomes e até falou sobre os garros de tigre, que são o grupo ali que está com essas mulheres presos. E ao mesmo tempo que a Sofia abriu um portal através da porta trancada do banheiro para que ela fugisse. Ela não queria fugir, mas a Marianne novamente usou o poder dela para deixar ela destemida. E aí sim ela entrou também no portal, sendo a terceira contando com a Bia, a mulher que vocês salvam ali. Até que os barulhos, conversas, gritos e luzes neon que vocês estão fazendo chamaram a atenção de mais dois guardas que chegaram em seguida. Dessa vez vocês não pegaram o cara de surpresa que estava vagando pelo corredor. Esses capangas do garros de tigre chegaram ali já preparados para alguma confusão. Um deles carregando um taco de beisebol modificado ali com uns cravos e o outro com uma arma que já aponta para as duas vendo aquela confusão toda acontecendo no quarto. Espera aí, deixa eu ver se tem mais uma coisa para recapitular da última sessão. Vocês lembram de mais uma coisa que eu não falei? Sim, sim.
 Renzen: Professor X, isso, o Professor X saiu lá perguntando se ele tava bem, eu falei que
 Kojiro: Na verdade, quem perguntou foi o segurança e quando o professor X saiu, você deu um tchauzinho assim.
 Roque: Você chegou inclusive a ver a segurança dele saindo do carro. Mas você fechou o portal depois disso. Exatamente.
@@ -422,7 +422,7 @@ Roque: Não, o quarto está vazio. Só que vocês estão ali mais perto da escad
 Kojiro: No outro corredor tem outra escada? No outro final do corredor?
 Roque: Ele não foi para esse lado do barulho da festa, não.
 Kojiro: Então para a boate não faz sentido. Muita gente seria confusa demais. Complicado demais de agir. Se esse quarto está vazio. A gente tem que ir para onde a tonelada andou. Vamos para lá.
-Renzen: Ok. Pera, a Bia tava sem a coleira também. Isso é estranho. Eu só verifico os bolsos do kimono. Kimono tem bolso? Mas eu procuro ali no kimono, bolsos, eu não conheço aqui. Pera, a Bia, ela tinha o controle da coleira? De qualquer jeito, ela está na excorp agora. Deve dar um tempo pra gente fazer antes dela conseguir fazer qualquer coisa se ela estiver trabalhando pra eles.
+Renzen: Ok. Pera, a Bia tava sem a coleira também. Isso é estranho. Eu só verifico os bolsos do kimono. Kimono tem bolso? Mas eu procuro ali no kimono, bolsos, eu não conheço aqui. Pera, a Bia, ela tinha o controle da coleira? De qualquer jeito, ela está na X-Corp agora. Deve dar um tempo pra gente fazer antes dela conseguir fazer qualquer coisa se ela estiver trabalhando pra eles.
 Roque: Sim. Não, são esses mesmos. Vocês já passaram pelos quatro.
 Kojiro: Eu me mantenho na frente.
 Roque: Tá? E aí, cara. Como vocês verificaram de novo os quartos porque vocês quiseram. Quando vocês passam de novo pelo quarto da Bia. Onde estava a Bia, né? Eu não vou pedir para rolar de novo, mas vocês reparam uma coisa que vocês não tinham reparado antes, né? Tem um kimono parecido com essas que elas estão usando ali, né? Que a Bia vocês acharam ela nua no banho. Mas tem um kimono ali que provavelmente era o que a Bia estava usando, né? Naquele outro quarto, no canto. E tem ali uma dessas coleiras ali destrancada, né? Sei lá como é que ela fez isso. E que está ali junto com o kimono, junto com a roupa. Só coleira e deixa o kimono.
@@ -536,7 +536,7 @@ Kojiro: são precisos. E alguns foram
 Roque: Você queria mandar eles para onde? Exatamente.
 Renzen: Para a cadeia? Pra eles ficarem presos?
 Roque: Aí ele diz assim...
-Kojiro: armados para lá. Um com uma pistola. Não, ele mandou para a excorp.
+Kojiro: armados para lá. Um com uma pistola. Não, ele mandou para a X-Corp.
 Roque: Ela diz bem... Quando você pensa em cadeia...
 Renzen: É, isso não é uma coisa boa de ter na cadeia.
 Roque: Qual é a primeira que lhe vem à mente? Ele pergunta para você.
@@ -545,7 +545,7 @@ Roque: Você conhece algum presídio? Não.
 Renzen: Não, não, só que as que eu vi no filme do Faroeste.
 Kojiro: Aí eu completo. Então ele mandou
 Renzen: É, acontece às vezes.
-Kojiro: para as celas da excorp. É a única que eu lembro de neon saber sobre. E...
+Kojiro: para as celas da X-Corp. É a única que eu lembro de neon saber sobre. E...
 Roque: Neon também consegue mandar para lugares que ela nunca esteve antes. Não é mesmo? Mas você acredita que as células da X-Corp são uma cadeia? Aí ele diz bem...
 Renzen: Não, tá mais pra um laboratório malvado.
 Roque: Essa parte desmovada me comove. Mas não vamos falar sobre isso agora. Vamos ajudar as pessoas que vocês vieram ajudar aqui. Tem mais alguma amiga de vocês aqui? Ou alguma mutante? Aí ele diz assim...
@@ -569,7 +569,7 @@ Roque: Ah, eu não vou espioná-la para isso.
 Renzen: É porque existe a pequena possibilidade de ela estar trabalhando junto com os tigres.
 Kojiro: para quem ela ligou.
 Roque: Ela só sabe que... Ela só não vai conseguir colocar a X-Corp em perigo. Aí ela diz, eu sei.
-Kojiro: Não estamos falando sobre excorp nesse momento.
+Kojiro: Não estamos falando sobre X-Corp nesse momento.
 Renzen: Não quero acreditar nisso, mas...
 Roque: Se ela estiver, eu vou ser informado. Aí ela diz assim...
 Renzen: Então... Posso fechar aquele portal e abrir para as garotas lá embaixo? É Yoko, e eu prometi resgatá-lo, então...
@@ -1034,7 +1034,7 @@ Kojiro: Lógico.
 Renzen: Não?
 Roque: Vocês só levam elas.
 Renzen: Nós tivamos adrenalina ali, agora que acabou o Bateu.
-Roque: Elas vão ser acolhidas e recebidas pela equipe da ExCorp muito bem ali. E vocês estão exaustas. Esses usos de poder. É aquilo, né? Físico. Pra vocês. Cada vez que vocês usaram o poder, vocês usaram várias vezes seguidas. É um esforço, é como dar um pulo. Vocês dão um pulo tranquilamente em qualquer momento. Mas pular dez vezes seguidas já fica ofegante. Vocês estão cansadas ali.
+Roque: Elas vão ser acolhidas e recebidas pela equipe da X-Corp muito bem ali. E vocês estão exaustas. Esses usos de poder. É aquilo, né? Físico. Pra vocês. Cada vez que vocês usaram o poder, vocês usaram várias vezes seguidas. É um esforço, é como dar um pulo. Vocês dão um pulo tranquilamente em qualquer momento. Mas pular dez vezes seguidas já fica ofegante. Vocês estão cansadas ali.
 Renzen: Fogiro.
 Roque: Bem cansadas do que vocês fizeram. O Elias te parabeniza vocês. A galera vai se dissipando ali. Ele bota os Silas pra guiar, levar elas e arrumar um abrigo e coisas pra elas. E aí, finalmente, né? Primeiro, Marianne, você pode ficar aqui à vontade. Já mandei preparar um quarto aqui pra você ficar temporariamente. O tempo que você quiser. Eles te apresentam ou cogeram esse lugar como um santuário pra mutantes. Bem no centro da cidade. Na Torre X. Fica no centro corporativo. Na alta galeria fica no centro industrial.
 Kojiro: Próximo da minha galeria? Tá.
@@ -1105,7 +1105,7 @@ Roque: Bem, o caminho é pela política. Você já deve ter... Eu sou não só u
 Kojiro: Não, Sofia. Não. Mas, Sr. X, ainda parece um conto de fadas. Muito grande. Pois se as pessoas não aceitam nem mesmo as cores dos outros. E aí eu boto a mão no teito, assim. E nem mesmo o gênero dos outros não parece palpável. Bom.
 Roque: Eu disse que é um sonho que ainda está distante, mas ainda assim é um sonho que eu estou disposto a lutar para alcançar.
 Renzen: Vamos derrubar as corporações.
-Kojiro: É... E como é que são os planos de mentoria aqui? Já que... Tudo que Sofia faz até agora, eu vejo que foi através de escolhas dela e, bom, do nosso passado em conjunto. Desde que ela entrou pra ExCorp eu não vi nada mudando.
+Kojiro: É... E como é que são os planos de mentoria aqui? Já que... Tudo que Sofia faz até agora, eu vejo que foi através de escolhas dela e, bom, do nosso passado em conjunto. Desde que ela entrou pra X-Corp eu não vi nada mudando.
 Roque: A primeira coisa que eu fiz nessa semana, que a Sofia está sob nossa custódia, foi dar um lugar seguro para ela, para se apresentar a nós, para confiar em nós, e se preparar para o futuro. Sofia ainda é muito jovem, mas ela se mostrou muito como mutante, muito capaz de grandes coisas, mesmo antes de atingir a maior idade. Eu quero treiná-la para ela nos ajudar da forma que ela quiser. E pelo que eu vi hoje, essa noite, vocês querem, a Sofia quer, parece querer, ajudar nesse conflito.
 Renzen: Será que eu consigo colocar um prédio de corporação dentro do meu portal?
 Kojiro: Eu falo...
@@ -1116,7 +1116,7 @@ Kojiro: Eu só tô ignorando esse lado por cima dessa filha.
 Renzen: Que eles vão dizer que vocês vão me encontrar com o Deadpool.
 Kojiro: Eu falo, eu não quero ajudar só os mutantes. Não é isso que foi me ensinado. Todos têm que ser ajudados. Por isso que nós fizemos o que nós fizemos.
 Roque: Ações heroicas como essa, não somente é o certo a se fazer. É grande parte do... Do trabalho dessa equipe de... Desta equipe que eu estou falando. Acho que eu... Essa é... A X-Force, que não é off, X-Man é muito... É um gênero só, né? A X-Force
-Kojiro: Por isso que eu tô na iniciativa ExCorp. É...
+Kojiro: Por isso que eu tô na iniciativa X-Corp. É...
 Renzen: Eu fico com medo agora. Posso sequestrar o presidente?
 Roque: é uma equipe
 Kojiro: Eu falo...
@@ -1132,7 +1132,7 @@ Roque: Ah, tá, entendi.
 Kojiro: Não envolver minha família, porque minha família teoricamente já mal me aceita. Não envolver nada do meu passado.
 Roque: A identidade de vocês
 Kojiro: pode permanecer secreta. Tá, vai lá.
-Kojiro: Eu falo, eu não me importo com a minha identidade. Eu só não quero que a ExCorp revire coisas da minha família. Já é muito difícil lidar com eles. E... Volto a dizer. Se a sua ideologia mudar no meio do caminho, eu não irei participar. Mas se isso se mantiver, eu estou na mão pra ele. Eu estou em conjunto. Sim, consigo. Só tem que pegar comida aqui, Roque.
+Kojiro: Eu falo, eu não me importo com a minha identidade. Eu só não quero que a X-Corp revire coisas da minha família. Já é muito difícil lidar com eles. E... Volto a dizer. Se a sua ideologia mudar no meio do caminho, eu não irei participar. Mas se isso se mantiver, eu estou na mão pra ele. Eu estou em conjunto. Sim, consigo. Só tem que pegar comida aqui, Roque.
 Renzen: Então vamos sequestrar o presidente?
 Roque: Bem, Sofia, a aula que
 Renzen: Tá, sem sequestrar o presidente.
@@ -1398,7 +1398,7 @@ Roque: era um abórtico que tu tava com as amigas lá.
 Kojiro: Perdão.
 Roque: Porra, tu falou a menina
 Kojiro: Perdão.
-Roque: do restaurante e eu jurava que era a Maia, porra.
+Roque: do restaurante e eu jurava que era a Maya Vance, porra.
 Kojiro: Não, a Maya eu sabia. A Maya eu sabia.
 Roque: Porra, tu tá fazendo pergunta errada,
 Kojiro: Eu tinha certeza.
@@ -1486,7 +1486,7 @@ Roque: advogado?
 Kojiro: Perdão.
 Roque: Foi ele que fez os contratos que a gente que as meninas assinaram. Ele trabalha no ju...
 Kojiro: Perdão.
-Roque: Sim, ele trabalha no judiciário aqui da empresa. As habilidades dele são muito específicas no ramo da advocacia, e ele não vai fazer parte de uma equipe junto com vocês. Uma equipe que... É a equipe que vocês vão fazer, que vocês vão ser treinados. Ele é da ExCorp sim, mas ele vai continuar trabalhando apenas no escritório.
+Roque: Sim, ele trabalha no judiciário aqui da empresa. As habilidades dele são muito específicas no ramo da advocacia, e ele não vai fazer parte de uma equipe junto com vocês. Uma equipe que... É a equipe que vocês vão fazer, que vocês vão ser treinados. Ele é da X-Corp sim, mas ele vai continuar trabalhando apenas no escritório.
 Kojiro: Perdão.
 Renzen: Eu só tenho uma...
 Kojiro: Perdão.
@@ -1507,7 +1507,7 @@ Roque: comum, Sofia. É bem provável que um dia a gente faça uma operação de
 Kojiro: Perdão.
 Roque: Marianne descobre, cara, que essa
 Renzen: Ô, Marianne, agora eu sou a mais velha aqui na escola, você vai me chamar de senpai?
-Roque: mímica aí não é só assistente para esse caso. Ela é a veterana dessa escola. Ela é a agente mais experiente e que está mais tempo nessa equipe, na ExCorp. E vocês três vão formar essa equipe daqui pra frente. E se tudo
+Roque: mímica aí não é só assistente para esse caso. Ela é a veterana dessa escola. Ela é a agente mais experiente e que está mais tempo nessa equipe, na X-Corp. E vocês três vão formar essa equipe daqui pra frente. E se tudo
 Kojiro: Perdão.
 Roque: der certo, anala também. Grazing?
 Kojiro: Perdão.
