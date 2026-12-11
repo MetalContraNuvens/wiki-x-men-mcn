@@ -7,6 +7,8 @@ aliases:
 
 # Mael Wayland
 
+![Mael Wayland](../imagens/mael-bg.png)
+
 Mael Wayland nasceu no Haiti em 07/07/1981, numa época em que o país já rangia sob o peso da instabilidade e da promessa quebrada. Suas primeiras memórias não são de lugares, mas de sensações: o calor constante, o ar pesado antes da chuva, o silêncio tenso entre adultos que sabiam mais do que diziam. Ainda criança, aprendeu que o mundo podia mudar de forma brusca, sem aviso, e que sobreviver nem sempre era vencer — às vezes era apenas continuar.
 
 A fuga veio cedo demais. Anos fragmentados em trânsito, campos improvisados, barcos lotados e noites em que o céu parecia maior do que o futuro. Quando finalmente chegaram a Coronado City, em 1994, Mael tinha treze anos e a sensação de que havia envelhecido rápido demais. Pacífica prometia um novo começo, mas entregou ruínas: hotéis de luxo inacabados transformados em cortiços verticais, escadas intermináveis, água racionada, eletricidade puxada dos postes. O pai desapareceu pouco depois, sem explicação, deixando apenas o sobrenome Wayland e um vazio que nunca foi preenchido.
