@@ -6,22 +6,13 @@ youtube: "https://www.youtube.com/watch?v=3n_fVXJ_vu0"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-25"
 ---
 
-🎬 [Assistir à sessão no YouTube](https://www.youtube.com/watch?v=3n_fVXJ_vu0)
-
-# S02E25 — Tempos Diferentes
-
-Data: 2026-11-25
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3n_fVXJ_vu0" title="Vídeo da sessão S02E25" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
 
-Campanha: Mutantes Coronado City
+Personagens: [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Nala|Nala/Oneira(Fernando)]], [[Personagens/Dante|Dante(Edilson)]]
 
-Nome da Sessão: O Castelo Vazio e a Raiz
-
-Narrador: Roque
-Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Nala|Nala/Oneira]], [[Personagens/Dante|Dante]]
-Jogadores: Caio, Fernando, Edilson
-Ouvintes: Dota, Renzen
+Espectadores Participantes: Dota, Renzen
 
 ## RESUMO RÁPIDO
 
@@ -55,10 +46,6 @@ Greeze e Joane retomam o plano de infiltração fotográfica no Mosteiro. Nala c
 </details>
 
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3n_fVXJ_vu0" title="Vídeo da sessão S02E25" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 
 ## Transcrição
 
@@ -1210,25 +1197,10 @@ Fernando: Beleza.
 
 </details>
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Joane Aux
-- Senhor X (Elias Ward)
-- Santorua (Flávio Araújo)
-- Camille
-
-### NPCs apenas citados
-
-- Mag Mendoza
-- Don Matteo Mendoza
-- Bart Galvani
-- Mímica
-- Bastien Valois
-- Silas
-
-### Personagens de jogador que não participaram mas foram citados
-
-- [[Personagens/Alec|Alec]]
-- [[Personagens/Sofia|Sofia]]
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Joane Aux, Senhor X (Elias Ward), Santorua (Flávio Araújo), Camille
+>
+> **NPCs apenas citados:** Mag Mendoza, Don Matteo Mendoza, Bart Galvani, Mímica, Bastien Valois, Silas
+>
+> **Personagens de jogador que não participaram mas foram citados:** [[Personagens/Alec|Alec]], [[Personagens/Sofia|Sofia]]
