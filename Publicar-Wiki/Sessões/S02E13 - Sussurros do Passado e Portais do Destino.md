@@ -6,18 +6,13 @@ youtube: "https://www.youtube.com/watch?v=qNGG2hX82xs"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-13"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=qNGG2hX82xs)
-
-# S02E13 — Sussurros do Passado e Portais do Destino
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qNGG2hX82xs" title="Vídeo da sessão S02E13" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-08-24
-Nome da Sessão: Sussurros do Passado e Portais do Destino
-Narrador: Roque
-Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Alec|Alec]], [[Personagens/Dante|Dante]], [[Personagens/Phoenix|Phoenix]]
-Jogadores: Caio, Bruno, Edilson, Luiz
-Ouvintes: Renzen
+
+Personagens: [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Alec|Alec(Bruno)]], [[Personagens/Dante|Dante(Edilson)]], [[Personagens/Phoenix|Phoenix(Luiz)]]
+
+Espectadores Participantes: Renzen
 
 ## RESUMO RÁPIDO
 
@@ -34,8 +29,6 @@ Posteriormente, Greeze chega à Ala X no quinto andar da X-Corp e encontra Dante
 
 No lixão congelado no tempo, Greeze encontra Phoenix disfarçado de bombeiro. Através de uma conexão mental, Phoenix compartilha suas memórias recentes: Marianne e Sofia tentavam conter o mutante descontrolado Arthur Miller, que acabou desaparecendo após Sofia abrir um portal gigante que engoliu uma montanha de lixo. Sabendo que Marianne e Sofia já haviam partido por outro portal, Greeze e Phoenix desfazem a paralisação temporal. De volta à X-Corp, Alec e Dante tentam abrir um portal para ajudar, mas a interferência probabilística dos poderes de Dante desvia o destino, transportando-os para um esgoto escuro, onde Dante usa sua habilidade para criar lâmpadas e iluminar o caminho.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/qNGG2hX82xs" title="Vídeo da sessão S02E13" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: dia 24 de oito, Jogo de Mutantes, com Caio, Bruno, talvez Ed e Luís. Vamos lá, começando contigo, Caio. Recapitulando aqui o teu último jogo, na última sessão o Cruiser estava no meio ali de um caos mutante, no topo da Humanity First. Presenciou aquele surto intrópico do Dante, onde você teve que ativar o teu Dondin para paralisar o tempo e salvar o aliado de ser esmagado por uma porta de uma tonelada. E teve também
 Caio: Não, não, não é isso doido, ele vai sair da traumantinha e vai ficar com esses outros dois.
