@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=bb-_MipqsAw"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-14"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=bb-_MipqsAw)
-
-# S02E14 — Fogo Subterrâneo
+<iframe width="560" height="315" src="https://www.youtube.com/embed/bb-_MipqsAw" title="Vídeo da sessão S02E14" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-09-02
-Nome da Sessão: Fogo Subterrâneo
-Narrador: Roque
-Personagens: [[Personagens/Marianne|Marianne]], [[Personagens/Sofia|Sofia]], [[Personagens/Dante|Dante]], [[Personagens/Alec|Alec]]
-Jogadores: Kojiro, Renzen, Edilson, Bruno
-Ouvintes: Não informados
+
+Personagens: [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Sofia|Sofia(Renzen)]], [[Personagens/Dante|Dante(Edilson)]], [[Personagens/Alec|Alec(Bruno)]]
 
 ## RESUMO RÁPIDO
 
@@ -62,8 +55,6 @@ O grupo oferece apoio: Marianne propõe visitas regulares; Alec promete fazer um
 - Promessa de visitas semanais para treino e apoio a Arthur.
 - Mímica mantém posição de não levar Arthur à força, respeitando autonomia dele e dos Morlocks.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bb-_MipqsAw" title="Vídeo da sessão S02E14" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: é dia 2 do 9, jogando Renzen, Ed, Bruno, talvez Cogiros e a Criança Domínio. Vamos ver aqui, calma aí que eu tenho esse, tá, ah, e pra IA não criar esses nomes bizarros e repetidos,
 Renzen: A criança hoje está acordada. Pra nós se conhecemos, pra...

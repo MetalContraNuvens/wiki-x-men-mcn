@@ -6,19 +6,13 @@ youtube: "https://www.youtube.com/watch?v=E3sE7WPVaBw"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-23"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=E3sE7WPVaBw)
-
-# S02E23 — Fundações Invisíveis
+<iframe width="560" height="315" src="https://www.youtube.com/embed/E3sE7WPVaBw" title="Vídeo da sessão S02E23" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
 
-Campanha: Mutantes Coronado City
-Data: 2026-11-13
-Nome da Sessão: Fundações Invisíveis
-Narrador: Roque
-Personagens: [[Personagens/Phoenix|Phoenix]], [[Personagens/Mael|Mael]]
-Jogadores: Luiz, Diogo
-Ouvintes: nunesjaun
+Personagens: [[Personagens/Phoenix|Phoenix(Luiz)]], [[Personagens/Mael|Mael(Diogo)]]
+
+Espectadores Participantes: nunesjaun
 
 ## RESUMO RÁPIDO
 
@@ -47,10 +41,6 @@ Mael atinge estabilidade no armazenamento de umidade e assume a missão tática 
 </details>
 
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/E3sE7WPVaBw" title="Vídeo da sessão S02E23" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 
 ## Transcrição
 
@@ -1069,20 +1059,10 @@ Roque: Tá, beleza! Vamos encerrar aqui agora...
 
 </details>
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Viktor Hale
-
-### NPCs apenas citados
-
-- Richard Night
-- Elias Ward (Senhor X)
-- Jade
-
-### Personagens de jogador que não participaram mas foram citados
-
-- [[Personagens/Alec|Alec]]
-- [[Personagens/Dante|Dante]]
-- [[Personagens/Greeze|Greeze]]
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Viktor Hale
+>
+> **NPCs apenas citados:** Richard Night, Elias Ward (Senhor X), Jade
+>
+> **Personagens de jogador que não participaram mas foram citados:** [[Personagens/Alec|Alec]], [[Personagens/Dante|Dante]], [[Personagens/Greeze|Greeze]]

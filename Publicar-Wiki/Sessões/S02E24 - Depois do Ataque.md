@@ -6,22 +6,11 @@ youtube: "https://www.youtube.com/watch?v=tdxIYPJbiv8"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-24"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=tdxIYPJbiv8)
-
-# S02E24 — Depois do Ataque
-
-Data: 2026-11-18
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tdxIYPJbiv8" title="Vídeo da sessão S02E24" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
 
-Campanha: Mutantes Coronado City
-
-Nome da Sessão: Depois da Tempestade
-
-Narrador: Roque
-Personagens: [[Personagens/Sofia|Sofia]], [[Personagens/Alec|Alec O'Neil]], [[Personagens/Marianne|Marianne/Mímica]]
-Jogadores: Renzen, Bruno, Kojiro
-Ouvintes: Não informados
+Personagens: [[Personagens/Sofia|Sofia(Renzen)]], [[Personagens/Alec|Alec O'Neil(Bruno)]], [[Personagens/Marianne|Marianne/Mímica(Kojiro)]]
 
 ## RESUMO RÁPIDO
 
@@ -57,10 +46,6 @@ Sofia e Marianne acompanham o nivelamento de Lin Mei e Valérie, enquanto Alec r
 </details>
 
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/tdxIYPJbiv8" title="Vídeo da sessão S02E24" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 
 ## Transcrição
 
@@ -1283,24 +1268,10 @@ Kojiro: Porra, eu criei tanta expectativa.
 
 </details>
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Senhor X (Elias Ward)
-- Bart Galvani
-- Julian
-- Lin Mei
-- Valérie (Mímica)
-
-### NPCs apenas citados
-
-- Yuriko Sato (Inkeyes)
-- Stephanie
-- Silas
-- Trixie
-
-### Personagens de jogador que não participaram mas foram citados
-
-- [[Personagens/Greeze|Greeze]]
-- [[Personagens/Nala|Nala]]
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Senhor X (Elias Ward), Bart Galvani, Julian, Lin Mei, Valérie (Mímica)
+>
+> **NPCs apenas citados:** Yuriko Sato (Inkeyes), Stephanie, Silas, Trixie
+>
+> **Personagens de jogador que não participaram mas foram citados:** [[Personagens/Greeze|Greeze]], [[Personagens/Nala|Nala]]

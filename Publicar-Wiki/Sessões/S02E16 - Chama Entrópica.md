@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=_FeIc0U2SGc"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-16"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=_FeIc0U2SGc)
-
-# S02E16 — Chama Entrópica
+<iframe width="560" height="315" src="https://www.youtube.com/embed/_FeIc0U2SGc" title="Vídeo da sessão S02E16" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-09-25
-Nome da Sessão: Chama Entrópica
-Narrador: Roque
-Personagens: [[Personagens/Alec|Alec]], [[Personagens/Marianne|Marianne]], [[Personagens/Sofia|Sofia]], [[Personagens/Dante|Dante]]
-Jogadores: Bruno, Kojiro, Renzen, Edilson
-Ouvintes: Não informados
+
+Personagens: [[Personagens/Alec|Alec(Bruno)]], [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Sofia|Sofia(Renzen)]], [[Personagens/Dante|Dante(Edilson)]]
 
 ## RESUMO RÁPIDO
 
@@ -49,8 +42,6 @@ De volta ao corredor dos esgotos (portal permanente do quarto de Marianne), o gr
 
 Alec propõe recuar pelo portal e deixar Arthur "passar por isso" (autoculpa consumida pelo fogo), confiando no processo. Dante e Kojiro concordam em recuar. A sessão encerra com o grupo no corredor, portal rachando, chama crescendo, Arthur em crise, e a próxima sessão começará com a iniciativa de fuga dele e a reação da equipe.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_FeIc0U2SGc" title="Vídeo da sessão S02E16" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: Quer fazer zonra, Renzen?
 Renzen: Jogo dia 25 do 9, o Roque não deu balão, numa sexta feira milagre, jogando Bruno, Renzen, provavelmente Kojiro, provavelmente Eddie, e provavelmente Luiz.

@@ -6,18 +6,13 @@ youtube: "https://www.youtube.com/watch?v=UAOBNRv39s4"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-15"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=UAOBNRv39s4)
-
-# S02E15 — Fogueiras no Deserto e o Despertar Cibernético
+<iframe width="560" height="315" src="https://www.youtube.com/embed/UAOBNRv39s4" title="Vídeo da sessão S02E15" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-09-18
-Nome da Sessão: Fogueiras no Deserto e o Despertar Cibernético
-Narrador: Roque
-Personagens: [[Personagens/Nala|Nala]], [[Personagens/Mael|Mael]], [[Personagens/Dante|Dante]]
-Jogadores: Fernando, Diogo, Edilson
-Ouvintes: Renzen
+
+Personagens: [[Personagens/Nala|Nala(Fernando)]], [[Personagens/Mael|Mael(Diogo)]], [[Personagens/Dante|Dante(Edilson)]]
+
+Espectadores Participantes: Renzen
 
 ## RESUMO RÁPIDO
 
@@ -36,8 +31,6 @@ Mael retorna do treinamento no "estômago da baleia" com Tritão (Viktor). No po
 ### 3. DESFECHO E CONSEQUÊNCIAS
 Jade aceita o plano de Mael e Tritão: os fanáticos da montanha serão expulsos assustados, o líder ficará com Jade, os demais fugirão com as calças sujas, espalhando o relato. O combate será na próxima sessão. Bastien acorda do coma após 50 dias, mas está paraplégico (bala na coluna) e sem sensibilidade nas mãos. Nala, exausta emocionalmente, chora aliviada por ter ajudado um amigo. Dante se apresenta como Arcano (altera a realidade) e se oferece para levar Bastien ao seu universo virtual se quiser. Nala se despede como "Oneira". Valerie agradece Nala e pede que retorne. Dante retoma seu projeto do traje do Arthur.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/UAOBNRv39s4" title="Vídeo da sessão S02E15" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: a dia 18 do 9 sessão do Diogo Fernando é de Renzen é uma sessão tem nome ainda se tiver até o final falar então começa contigo jogo é na última sessão foi eu ter um rolê de barco com com o Viktor né teve mais alguma coisa que tu quer
 Diogo: convidado. Ele me levou para o estômago da baleia, né? E foi. Foi tudo, foi as duas coisas

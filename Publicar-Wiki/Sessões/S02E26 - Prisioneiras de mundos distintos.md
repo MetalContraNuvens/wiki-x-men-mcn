@@ -6,23 +6,11 @@ youtube: "https://www.youtube.com/watch?v=QOIrru61Sb8"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-26"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=QOIrru61Sb8)
-
-# S02E26 — Prisioneiras de mundos distintos
-
-Data: 2026-12-02
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QOIrru61Sb8" title="Vídeo da sessão S02E26" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
 
-Campanha: Mutantes Coronado City
-
-Nome da Sessão: Prisioneiras de mundos distintos
-
-Narrador: Roque
-
 Personagens: [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Alec|Alec(Bruno)]], [[Personagens/Dante|Dante(Edilson)]], [[Personagens/Sofia|Sofia(Renzen)]]
-
-Ouvintes: Nao informados
 
 ## RESUMO RÁPIDO
 
@@ -50,10 +38,6 @@ O grupo resgata Eva e confirma sua condição mutante durante o nivelamento cond
 </details>
 
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/QOIrru61Sb8" title="Vídeo da sessão S02E26" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 
 ## Transcrição
 
@@ -1092,26 +1076,10 @@ Roque: se o gris vai tá ou não vai tá vamos encerrar aqui
 
 </details>
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Julian Vane
-- Vicky
-- Joane
-- Eva
-- Lin Mei
-
-### NPCs apenas citados
-
-- Stephanie
-- Pedro
-- Kevin
-- Julião
-- Otto
-- Bart
-- Elias Ward (Senhor X)
-
-### Personagens de jogador que não participaram mas foram citados
-
-- Nenhum.
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Julian Vane, Vicky, Joane, Eva, Lin Mei
+>
+> **NPCs apenas citados:** Stephanie, Pedro, Kevin, Julião, Otto, Bart, Elias Ward (Senhor X)
+>
+> **Personagens de jogador que não participaram mas foram citados:** Nenhum.
