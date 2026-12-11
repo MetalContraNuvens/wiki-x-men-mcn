@@ -1,7 +1,7 @@
 ---
 title: "Criação de Qualidades"
 description: "Diretrizes de criação e evolução de qualidades e poderes mutantes (Gene X): filosofia, raiz, níveis, requisitos e horizontes de expansão."
-aliases: ["Sistemas/Criação de Qualidades"]
+aliases: []
 ---
 
 # [SISTEMA] 🧬 Criação de Qualidades
