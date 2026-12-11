@@ -304,9 +304,12 @@ body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
 
 /* Degradê GS (issue #157): cores por nível de resultado — Falha Crítica, Falha,
    1 GS a 5 GS. Conceito do sistema, não da página: vale para Intriga, Testes e
-   Combate. Base = tema escuro (padrão); variantes claras sob [saved-theme="light"]. */
+   Combate. Base = tema escuro (padrão); variantes claras sob [saved-theme="light"].
+   Ajuste AA (decisão do Roque, 10/12): tons abaixo de 4.5:1 escurecidos no claro,
+   mesmo matiz; .gs-fc escuro clareado — no fundo escuro, escurecer reduziria o
+   contraste. Medido sobre o fundo do callout note, alvo >= 4.6:1. */
 .gs-fc {
-  color: #d92d20;
+  color: #e34f44;
   font-weight: 700;
 }
 .gs-f {
@@ -335,14 +338,17 @@ body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
 }
 
 [saved-theme="light"] {
+  .gs-fc {
+    color: #c3281d;
+  }
   .gs-f {
-    color: #c2410c;
+    color: #b43c0b;
   }
   .gs-1 {
-    color: #15803d;
+    color: #137337;
   }
   .gs-2 {
-    color: #4d7c0f;
+    color: #456e0d;
   }
   .gs-3 {
     color: #166534;
@@ -351,6 +357,6 @@ body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
     color: #14532d;
   }
   .gs-5 {
-    color: #a16207;
+    color: #8d5606;
   }
 }
