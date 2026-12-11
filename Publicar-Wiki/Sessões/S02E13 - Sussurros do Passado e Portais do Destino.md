@@ -382,7 +382,7 @@ Roque: Poder mutante dele tem uma VA negativa, tá ligado? Tá.
 Edilson: Sim. A compensação dá uns 70 de defesa de intriga.
 Roque: Mas aí, ô... Com crachadax cópia. Pô, eu pensei que tava pra você ir pro chão, pô.
 Edilson: Não que eu tô fazendo a pesquisa lá, pô. Tô trabalhando no laboratório.
-Roque: Hmm, entendi. Então, justamente porque tu tá indo pro laboratório, o... Tu vê que o Silas leva esse cara até você. Lembra que eu falei que lá no laboratório, onde você acessa, por mais que tenha humanos trabalhando no Nex Corp, em vários lugares que você viu, no laboratório ali, o máximo que tem são aqueles robôs. Pff, lembra disso?
+Roque: Hmm, entendi. Então, justamente porque tu tá indo pro laboratório, o... Tu vê que o Silas leva esse cara até você. Lembra que eu falei que lá no laboratório, onde você acessa, por mais que tenha humanos trabalhando no X-Corp, em vários lugares que você viu, no laboratório ali, o máximo que tem são aqueles robôs. Pff, lembra disso?
 Edilson: Uhum. Sim.
 Roque: Então, você tava... Até então, você foi lá no lugar, deu uma olhada o que tinha, embora não saiba mexer com nada daquilo, né? Tu tá meio perdido ali, tu nunca atuou com material de alta tecnologia como aquele. Mas tu é um cara inteligente, tu tava ali disposto a fuxicar e dar uma olhada aqui, porra, o que isso aqui faz, entendeu? Mas aí, o Silas,
 Edilson: Uhum.

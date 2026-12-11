@@ -1203,7 +1203,7 @@ Edilson: Valeu!
 Roque: é 9 mais 21 é 30 tu vai jogar 33 a dificuldade
 Bruno: É? Não, essa dificuldade do rock é muito fudida. Cara, tem uma divisão de segurança
 Roque: porra, tu tá improvisando um nível novo de poder na hora do combate tá certo, tá errado, eu tô gostando desse sistema, ele tá se provando correto
-Bruno: NexCorp algo nesse sentido?
+Bruno: X-Corp algo nesse sentido?
 Roque: tu nunca esteve lá
 Bruno: Um QG
 Roque: mas sim, tu pode
