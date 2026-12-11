@@ -5,8 +5,6 @@ aliases:
   - Início
 ---
 
-# X-Men — RPG MCN
-
 > **AVISO DE PRODUÇÃO INDEPENDENTE E SEM FINS LUCRATIVOS:** Este projeto é uma obra de ficção comunitária, colaborativa e estritamente sem fins lucrativos, desenvolvida exclusivamente para entretenimento em mesa de RPG. É uma criação independente, sem vínculo oficial, comercial, patrocínio ou endosso da Marvel Entertainment/The Walt Disney Company ou da R. Talsorian Games/CD Projekt Red. Todas as marcas registradas pertencem aos respectivos proprietários. Personagens, facções corporativas e tramas são criações e reinterpretações desta cronologia própria.
 
 Esta é a wiki da minha mesa de RPG **X-Men**. A história começa em **1997**, quando a cidade erguida sobre Morro Bay ainda é conhecida como **Coronado City**. Após a morte de Richard Night, ela passa a se chamar **Night City**. A cronologia da campanha pode avançar: 1997 é o ponto de partida, não um limite.
