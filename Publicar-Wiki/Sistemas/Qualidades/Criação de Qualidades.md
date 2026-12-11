@@ -128,9 +128,9 @@ Para evitar a poluição de novas qualidades na ficha quando o jogador deseja ap
 
 ---
 
-### V. HORIZONTES DE EXPANSÃO FUTURA E INTENÇÕES DO NARRADOR
+### V. HORIZONTES DE EXPANSÃO
 
-Este capítulo consolida mecânicas inéditas e intenções de design do Narrador reservadas para o desenvolvimento de níveis avançados (Nível 2 e superiores) nas árvores de poderes mutantes. Tais mecânicas expandem os limites da ficha sem violar a estabilidade do sistema base.
+Este capítulo reúne as mecânicas de expansão dos níveis avançados (Nível 2 e superiores) nas árvores de poderes mutantes. Tais mecânicas expandem os limites da ficha sem violar a estabilidade do sistema base.
 
 #### 1. Atribuição de Outras Especialidades (Multidisciplinaridade do Dom)
 
