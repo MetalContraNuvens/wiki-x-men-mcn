@@ -1,8 +1,9 @@
 ---
-title: Desvantagens e Defeitos
+title: "Sistema de Desvantagens"
+aliases: ["Sistemas/Desvantagens e Defeitos"]
 ---
 
-# DESVANTAGENS E DEFEITOS
+# Sistema de Desvantagens
 
 ## Conceito
 
@@ -101,4 +102,4 @@ Cada defeito novo pode se tornar uma nova Desvantagem ou "progredir" de nível o
 
 No catálogo, o título de cada entrada traz apenas o nome da Desvantagem. A linha seguinte apresenta o Atributo, o nível e a descrição juntos (por exemplo, `Desvantagem de Vontade de Nível III: [descrição]`), seguida pelos **Defeitos I, II e III**.
 
-Veja a lista completa em [[Sistemas/Lista de Desvantagens|Lista de Desvantagens]].
+Veja a lista completa em [[Sistemas/Defeitos/Lista de Desvantagens|Lista de Desvantagens]].

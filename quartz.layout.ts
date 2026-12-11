@@ -1,3 +1,6 @@
+// ATENÇÃO: este arquivo é IGNORADO quando quartz.config.yaml existe.
+// O layout centralizado vive em quartz.config.yaml + quartz.ts
+// (é lá que CopySession e ExpandAnchor são injetados no beforeBody).
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 

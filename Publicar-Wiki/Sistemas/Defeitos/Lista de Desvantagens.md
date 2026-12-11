@@ -1,6 +1,10 @@
+---
+aliases: ["Sistemas/Lista de Desvantagens"]
+---
+
 # LISTA DE DESVANTAGENS
 
-Lista completa de desvantagens e desvantagens de poderes. As regras do sistema estão em [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]].
+Lista completa de desvantagens e desvantagens de poderes. As regras do sistema estão em [[Sistemas/Defeitos/Sistema de Desvantagens|Sistema de Desvantagens]].
 
 ## Desvantagens de Nível I
 

@@ -465,3 +465,23 @@ Diogo: É. Só isso. Não, só quando o dono do prédio está lá, né?
 Roque: Mas beleza, vamos encerrar aqui então.
 Diogo: O máximo que eu posso fazer pelo meu banheiro é lavar ele rápido.
 Roque: Move lá pro... Eu não posso te arrastar.
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Mari Luce
+- Thayson
+- Simone Laveau
+- Victor Reilly
+- Zuri
+
+### NPCs apenas citados
+
+- Santorua
+- Haley
+- Ward
+
+### Personagens de jogador que não participaram mas foram citados
+
+- Nenhum.

@@ -1,11 +1,12 @@
 ---
-title: Testes Padrão
+title: "Testes"
 description: Rolagem básica, graus de sucesso e a escada de dificuldade do sistema.
 aliases:
+  - "Sistemas/Testes Padrão"
   - Testes
 ---
 
-# [SISTEMA] 🎲 Testes Padrão
+# [SISTEMA] 🎲 Testes
 
 ## A rolagem básica e o sistema de dificuldade.
 
@@ -54,14 +55,14 @@ Basta igualar a Dificuldade para ter sucesso. Exceder a Dificuldade por uma marg
 | 10 a 14                              |    **3 GS**, sucesso Incrível    |
 | 15 ou mais                           | **4 GS**, sucesso Impressionante |
 
-O narrador pode exigir um grau específico para que uma ação seja bem-sucedida, principalmente quando tempo e qualidade importam. Em [[Sistemas/Sistema de Intriga|Intriga]], o GS multiplica o Atributo de Influência e destrava efeitos por grau; em [[Sistemas/Sistema de Combate|Combate]], o GS alimenta o dano.
+O narrador pode exigir um grau específico para que uma ação seja bem-sucedida, principalmente quando tempo e qualidade importam. Em [[Sistemas/Resolução de Cenas/Intriga|Intriga]], o GS multiplica o Atributo de Influência e destrava efeitos por grau; em [[Sistemas/Resolução de Cenas/Combate|Combate]], o GS alimenta o dano.
 
 ## Tipos de teste
 
 - **Teste Básico:** o teste padrão para quase qualquer ação. Se o jogo ou a situação não indica outro tipo, use um teste básico.
 - **Teste Básico Estendido:** ações elaboradas que exigem dois ou mais testes bem-sucedidos para serem completadas. Cada teste cobre uma quantidade de tempo específica.
 - **Teste de Competição:** dois personagens tentam alcançar o mesmo objetivo contra a mesma Dificuldade. Quem ultrapassar a Dificuldade pela maior margem vence.
-- **Teste de Conflito:** o atributo de um personagem diretamente contra o do oponente, usado sempre que se tenta "fazer" algo a outra pessoa (um ataque, esgueirar-se, seduzir). A Dificuldade é a **Defesa** do oponente, em geral 4 x a graduação dele no atributo usado para resistir. Em combate, a defesa é uma soma de graduações — veja [[Sistemas/Sistema de Combate|Sistema de Combate]]. Em intriga, a defesa é a [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] — veja [[Sistemas/Sistema de Intriga|Sistema de Intriga]].
+- **Teste de Conflito:** o atributo de um personagem diretamente contra o do oponente, usado sempre que se tenta "fazer" algo a outra pessoa (um ataque, esgueirar-se, seduzir). A Dificuldade é a **Defesa** do oponente, em geral 4 x a graduação dele no atributo usado para resistir. Em combate, a defesa é uma soma de graduações — veja [[Sistemas/Resolução de Cenas/Combate|Combate]]. Em intriga, a defesa é a [[Sistemas/Resolução de Cenas/Intriga#defesa-de-intriga-di|DI]] — veja [[Sistemas/Resolução de Cenas/Intriga|Intriga]].
 
 ## Testes Passivos
 
@@ -69,6 +70,6 @@ Quando um personagem não está rolando ativamente, seu resultado passivo é **4
 
 **Exemplo:** Percepção 4 dá resultado passivo 16. Com Notar 2B, o passivo é 18. Um espião tentando passar despercebido rola Furtividade contra esse 18.
 
-As defesas passivas do sistema usam fórmulas próprias: a [[Sistemas/Sistema de Intriga#31-defesa-de-intriga-di|DI]] na intriga e a DC no combate.
+As defesas passivas do sistema usam fórmulas próprias: a [[Sistemas/Resolução de Cenas/Intriga#defesa-de-intriga-di|DI]] na intriga e a DC no combate.
 
 ---

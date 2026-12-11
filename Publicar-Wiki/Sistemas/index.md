@@ -10,12 +10,22 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 
 ## Regras disponíveis
 
-- [[Sistemas/Testes Padrão|Testes Padrão]] — rolagem básica, graus de sucesso e a escada de dificuldade.
-- [[Sistemas/Sistema de Combate|Sistema de Combate]] — estrutura de turnos, economia de ações, iniciativa, intenções e manobras.
-- [[Sistemas/Sistema de Intriga|Sistema de Intriga]] — fluxo de cena social, tratamento, valor de postura e manobras de influência.
-- [[Sistemas/Qualidades Fortuna|Qualidades Fortuna (Adaptação 1997)]] — qualidades sociais, de vivência, aparência, contatos, recursos e fama disponíveis no sistema (sem poderes).
-- [[Sistemas/Qualidades Social|Qualidades Social (Adaptação 1997)]] — qualidades sociais: persuasão, manipulação, lidar com animais, idioma, sentir motivação, vontade e status.
-- [[Sistemas/Desvantagens e Defeitos|Desvantagens e Defeitos]] — conjuntos de defeitos que representam limitações mecânicas e narrativas do personagem.
+### Resolução de Cenas
+
+- [[Sistemas/Resolução de Cenas/Testes|Testes]] — rolagem básica, graus de sucesso e a escada de dificuldade.
+- [[Sistemas/Resolução de Cenas/Combate|Combate]] — estrutura de turnos, economia de ações, iniciativa, intenções e manobras.
+- [[Sistemas/Resolução de Cenas/Intriga|Intriga]] — fluxo de cena social, tratamento, valor de postura e manobras de influência.
+
+### Qualidades
+
+- [[Sistemas/Qualidades/Fortuna|Qualidades Fortuna]] — qualidades sociais, de vivência, aparência, contatos, recursos e fama disponíveis no sistema (sem poderes).
+- [[Sistemas/Qualidades/Sociais|Qualidades Sociais]] — qualidades sociais: persuasão, manipulação, lidar com animais, idioma, sentir motivação, vontade e status.
+- [[Sistemas/Qualidades/Habilidades|Qualidades Habilidade]] — qualidades ligadas a atributos e especialidades (agilidade, atletismo, astúcia, cura, conhecimento, furtividade, ladinagem, percepção, sobrevivência, status, vigor e vontade).
+
+### Defeitos
+
+- [[Sistemas/Defeitos/Lista de Desvantagens|Lista de Desvantagens]] — lista completa de desvantagens por nível, com seus defeitos.
+- [[Sistemas/Defeitos/Sistema de Desvantagens|Sistema de Desvantagens]] — conjuntos de defeitos que representam limitações mecânicas e narrativas do personagem.
 
 ## Navegação
 

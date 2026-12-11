@@ -2030,3 +2030,18 @@ importante. >> Sim, sim, sim.
 tem que ser uma cena forte. >> Não, imagina, com certeza.
 >> Não, imagina, com certeza. >> Então, vamos lá. Vou encerrar aqui.
 >> Então, vamos lá. Vou encerrar aqui. [limpando a garganta]
+
+## Personagens citados nesta sessão
+
+### NPCs que tiveram cena
+
+- Avo
+- Marcos Sampino
+
+### NPCs apenas citados
+
+- James (mordomo de Phoenix)
+
+### Personagens de jogador que não participaram mas foram citados
+
+- Nenhum.

@@ -107,3 +107,85 @@ body[data-slug="sistemas/lista-de-desvantagens"] article h3 + p {
 body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
   margin-top: 0.2rem;
 }
+
+/* Catálogos de qualidades (todas as páginas): compacto dentro da qualidade, espaçado entre qualidades.
+   Padrão: título, Exige, descrição e Sistema "coladinhos"; o espaço fica só entre uma qualidade e a próxima.
+   Vale para qualquer página que use callouts de categoria com qualidades em ### (Sociais, Fortuna, Habilidade, Marciais).
+   Não usa slug: o padrão segue a estrutura, não o caminho do arquivo.
+   Só vale com o callout EXPANDIDO (:not(.is-collapsed)): quando recolhido, as margens
+   não podem segurar a altura da caixa — o recolhido deve ficar pequeno, só a barra do título. */
+.callout:not(.is-collapsed) .callout-content > h3 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.15rem;
+}
+
+.callout:not(.is-collapsed) .callout-content > h3:first-child {
+  margin-top: 0;
+}
+
+.callout:not(.is-collapsed) .callout-content > h3 + p,
+.callout:not(.is-collapsed) .callout-content > p + p {
+  margin-top: 0.15rem;
+  margin-bottom: 0.15rem;
+}
+
+/* Remove o ícone de lápis do callout tipo "note": o título da categoria fica só
+   com o emoji + nome, e o chevron de recolher/expandir à direita. O lápis é o
+   ícone padrão do tipo note (--callout-icon-note em callouts.scss); escondê-lo
+   aqui vale para todas as páginas, sem mexer no Markdown. */
+.callout[data-callout="note"] > .callout-title > .callout-icon {
+  display: none;
+}
+
+/* Degradê GS (issue #157): cores por nível de resultado — Falha Crítica, Falha,
+   1 GS a 5 GS. Conceito do sistema, não da página: vale para Intriga, Testes e
+   Combate. Base = tema escuro (padrão); variantes claras sob [saved-theme="light"]. */
+.gs-fc {
+  color: #d92d20;
+  font-weight: 700;
+}
+.gs-f {
+  color: #ec6e2b;
+  font-weight: 700;
+}
+.gs-1 {
+  color: #bbf7d0;
+  font-weight: 700;
+}
+.gs-2 {
+  color: #84cc16;
+  font-weight: 700;
+}
+.gs-3 {
+  color: #22c55e;
+  font-weight: 700;
+}
+.gs-4 {
+  color: #16a34a;
+  font-weight: 700;
+}
+.gs-5 {
+  color: #eab308;
+  font-weight: 700;
+}
+
+[saved-theme="light"] {
+  .gs-f {
+    color: #c2410c;
+  }
+  .gs-1 {
+    color: #15803d;
+  }
+  .gs-2 {
+    color: #4d7c0f;
+  }
+  .gs-3 {
+    color: #166534;
+  }
+  .gs-4 {
+    color: #14532d;
+  }
+  .gs-5 {
+    color: #a16207;
+  }
+}
