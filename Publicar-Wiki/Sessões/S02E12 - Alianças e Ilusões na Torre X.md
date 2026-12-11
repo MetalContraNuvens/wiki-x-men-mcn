@@ -6,18 +6,13 @@ youtube: "https://www.youtube.com/watch?v=VseOBhA3nNs"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-12"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=VseOBhA3nNs)
-
-# S02E12 — Alianças e Ilusões na Torre X
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VseOBhA3nNs" title="Vídeo da sessão S02E12" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-08-19
-Nome da Sessão: Alianças e Ilusões na Torre X
-Narrador: Roque
-Personagens: [[Personagens/Alec|Alec]], [[Personagens/Dante|Dante]]
-Jogadores: Bruno, Edilson
-Ouvintes: Kojiro, Renzen
+
+Personagens: [[Personagens/Alec|Alec(Bruno)]], [[Personagens/Dante|Dante(Edilson)]]
+
+Espectadores Participantes: Kojiro, Renzen
 
 ## RESUMO RÁPIDO
 
@@ -34,8 +29,6 @@ Alec chega à Torre X para a sessão de fotos e é levado ao escritório de Elia
 
 Elias Ward propõe uma parceria a Alec, oferecendo patrocínio para a banda The Echoes em troca de sua ajuda para propagar uma revelação suave da causa mutante através da música, além de auxiliar no recrutamento e treinamento de novos mutantes. Alec aceita a proposta e concorda em passar pelo processo de nivelamento na academia. No encerramento, os personagens planejam seus próximos passos, que incluem o treinamento conjunto de controle de poderes, o lançamento de um novo single e os planos de Dante para abrir um instituto de pesquisa energética utilizando recursos de uma porta de ouro que transmutou anteriormente.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VseOBhA3nNs" title="Vídeo da sessão S02E12" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: Mais uma vez, dia 19 de 8, jogo de X-Men, jogando Bruno, talvez Eddie, talvez Luiz também. 1.
 Bruno: O Roque, as imagens que estão no canal do X-Main, eu não posso usar o link delas para as imagens da mesa?
