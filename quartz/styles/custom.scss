@@ -360,3 +360,56 @@ body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
     color: #8d5606;
   }
 }
+
+/* Padrão de colapsar (#51, retorno do Roque 2026-12-10): sem botão textual
+   "Expandir / recolher"; ícone de estado antes do título; o próprio título
+   é clicável. Centralizado: vale para todas as páginas, sem edição por
+   página. O comportamento (qual título vira controle) vive no componente
+   DetailsToggle (quartz.ts); aqui só o visual. */
+
+/* Callout: o chevron de estado vai para antes do título. O ícone de tipo
+   (.callout-icon) já é display:none no Quartz; a ordem visual passa a ser
+   [chevron] [título]. */
+.callout-title .fold-callout-icon {
+  order: 2;
+}
+.callout-title .callout-title-inner {
+  order: 3;
+}
+
+/* <details> cujo título vira o controle (sessões, Dante, Sofia): o
+   <summary> "Expandir / recolher" é redundante e some; o título ganha
+   chevron antes do texto, girando ao expandir. */
+details.details-toggle--heading > summary {
+  display: none;
+}
+.details-toggle-heading {
+  cursor: pointer;
+}
+.details-toggle-heading .details-toggle-chevron {
+  display: inline-block;
+  margin-right: 0.35em;
+  transition: transform 0.15s;
+}
+.details-toggle-heading.is-open .details-toggle-chevron {
+  transform: rotate(90deg);
+}
+
+/* <details> cujo <summary> já é o título (Phoenix, Lista de
+   Desvantagens): chevron antes do título, no lugar do marcador nativo. */
+article details:not(.note-properties) > summary {
+  list-style: none;
+  cursor: pointer;
+}
+article details:not(.note-properties) > summary::-webkit-details-marker {
+  display: none;
+}
+article details:not(.note-properties) > summary::before {
+  content: "▸";
+  display: inline-block;
+  margin-right: 0.35em;
+  transition: transform 0.15s;
+}
+article details:not(.note-properties)[open] > summary::before {
+  transform: rotate(90deg);
+}
