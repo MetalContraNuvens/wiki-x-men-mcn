@@ -55,6 +55,10 @@ Basta igualar a Dificuldade para ter sucesso. Exceder a Dificuldade por uma marg
 | 10 a 14                              |    **3 GS**, sucesso Incrível    |
 | 15 ou mais                           | **4 GS**, sucesso Impressionante |
 
+### O 5º Grau de Sucesso
+
+O **5º GS** só é possível em rolagens de especialidades cujo teto de dados foi expandido por qualidades de poderes (+3, +7 ou +15). Mesmo quando o limiar para 5 GS é alcançado, se o personagem não tem o teto expandido, o resultado conta apenas como 4 GS. Para dificuldades além do Heroico, veja [[Sistemas/Resolução de Cenas/Dificuldade Super Heroica|Dificuldade Super Heroica]].
+
 O narrador pode exigir um grau específico para que uma ação seja bem-sucedida, principalmente quando tempo e qualidade importam. Em [[Sistemas/Resolução de Cenas/Intriga|Intriga]], o GS multiplica o Atributo de Influência e destrava efeitos por grau; em [[Sistemas/Resolução de Cenas/Combate|Combate]], o GS alimenta o dano.
 
 ## Tipos de teste
