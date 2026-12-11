@@ -6,18 +6,11 @@ youtube: "https://www.youtube.com/watch?v=_1LQuX-ikUc"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-1"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=_1LQuX-ikUc)
-
-# S02E01 — Renascimento
+<iframe width="560" height="315" src="https://www.youtube.com/embed/_1LQuX-ikUc" title="Vídeo da sessão S02E01" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-05-29
-Nome da Sessão: Renascimento
-Narrador: Roque
-Personagens: Avo, [[Personagens/Phoenix|Phoenix]]
-Jogadores: Dota, Luiz
-Ouvintes: Não informados
+
+Personagens: Avo(Dota), [[Personagens/Phoenix|Phoenix(Luiz)]]
 
 ## RESUMO RÁPIDO
 
@@ -37,8 +30,6 @@ Phoenix tenta manipular o carro para causar acidente fatal a Richard, enquanto A
 
 Uma ambulância chega ao local. Avo, apesar de sua natureza anacrônica e desconfiança em relação aos "soldados" (equipe médica), coloca Phoenix na maca e decide acompanhá-lo ao hospital, demonstrando cuidado protetor pelo ancestral rejuvenescido.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_1LQuX-ikUc" title="Vídeo da sessão S02E01" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Luiz: Uhum.
 Dota: dia 29 do 5 de 2026, 9 horas da noite, jogo do Dota e do Luiz, narrado pelo Roque.
@@ -1228,17 +1219,10 @@ Luiz: fechado
 Roque: Vamos lá, bate-papo!
 Luiz: é isso ai cara, pra gente é isso ai
 
-## Personagens citados nesta sessão
-
-### NPCs que tiveram cena
-
-- Avo
-- Richard (motorista de Phoenix)
-
-### NPCs apenas citados
-
-- Nenhum.
-
-### Personagens de jogador que não participaram mas foram citados
-
-- Nenhum.
+> [!note]- Personagens citados nesta sessão
+>
+> **NPCs que tiveram cena:** Avo, Richard (motorista de Phoenix)
+>
+> **NPCs apenas citados:** Nenhum.
+>
+> **Personagens de jogador que não participaram mas foram citados:** Nenhum.
