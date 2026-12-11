@@ -418,7 +418,7 @@ Diogo: Vai que eu vou cantar enquanto isso então.
 Luiz: Tô aqui, já tô, já tô, oi, eu lembro que eu tava lá naquela missão que o Ward tinha mandado para
 Roque: permiti filmar. Luiz, vou te perguntar um pouco o que você fez nesses últimos dias, porque passou um tempo desde aquela última sessão. Você ouviu da última sessão? Você lembra o que você fez por último? Uhum. Uhum. É não, tu não voltou junto com o Fernando não. Depois dessa missão,
 Luiz: ver se eu conseguia virar professor do Renzen, aí é impossível, daí eu desisti e voltei, é não tem como né, impossível e aí eu voltei junto com o Fernando já que não tinha mais o que fazer e eu lembro que eu parei ali Ah, não, é verdade. Com Edilson. Ah, foi com Caio. Tá. Ah, sim. Verdade, verdade. Isso aí.
-Roque: Jogou outro jogo que tu encontrou com o Caio, você falou que... Não, com o Caio. Você saiu de roupa de bombeiro e foi para a rua porque tu queria ir com seus próprios rios, você não queria entrar no portal para o ExCorp, não. Você queria voltar ou para a Illuminati Fusion, ou para o ExCorp mesmo, mas tu ia de carro, sabe, para ele chamar um táxi. Mas quando você estava no meio do caminho, chegou ali, de repente apareceu do teu lado, tocando teórico, foi o Greeze, e vocês conversaram ali sobre a missão, você contou para ele o que aconteceu, você contou mentalmente, ele usou o poder em você para parar o tempo e você ainda usou o teu poder para que ele soubesse tudo através da mente ali. Mas ele acabou indo direto e você se afastou de qualquer jeito. Antes disso, não a última sessão, esse foi o último e último momento que você controlou o teu personagem, o teu personagem fez outras coisas depois, no automático, e essas coisas que ele fez, eu fiz considerando coisas que você declarou. Eu tenho aqui listado, mas você quer, você lembra das coisas mais importantes assim que você tinha declarado o teu personagem de Faria passivamente? Ok, aí a do Nash, sim, que você se matriculou lá no X-Corp
+Roque: Jogou outro jogo que tu encontrou com o Caio, você falou que... Não, com o Caio. Você saiu de roupa de bombeiro e foi para a rua porque tu queria ir com seus próprios rios, você não queria entrar no portal para o X-Corp, não. Você queria voltar ou para a Illuminati Fusion, ou para o X-Corp mesmo, mas tu ia de carro, sabe, para ele chamar um táxi. Mas quando você estava no meio do caminho, chegou ali, de repente apareceu do teu lado, tocando teórico, foi o Greeze, e vocês conversaram ali sobre a missão, você contou para ele o que aconteceu, você contou mentalmente, ele usou o poder em você para parar o tempo e você ainda usou o teu poder para que ele soubesse tudo através da mente ali. Mas ele acabou indo direto e você se afastou de qualquer jeito. Antes disso, não a última sessão, esse foi o último e último momento que você controlou o teu personagem, o teu personagem fez outras coisas depois, no automático, e essas coisas que ele fez, eu fiz considerando coisas que você declarou. Eu tenho aqui listado, mas você quer, você lembra das coisas mais importantes assim que você tinha declarado o teu personagem de Faria passivamente? Ok, aí a do Nash, sim, que você se matriculou lá no X-Corp
 Luiz: Cara, eu lembro de algumas coisas. Eu lembro sobre a IA que eu estava construindo. Eu lembro sobre a questão da faculdade.
 Roque: lá pra ser... Isso eu acho que eu já te dei feedback, inclusive. Sim, e tinha uma
 Luiz: Eu lembro as questões de notícias, de começar a me interagir no mundo político, talvez, talvez eu tenha andado, eu só lembro disso, eu lembro de ter falado com Ward que eu teria aceitado o convite dele para caminhar, o caminho junto dele, mas não necessariamente como professor, eu vim ainda falar com ele depois disso.
@@ -462,7 +462,7 @@ Roque: Tá, para falar do sistema eu voltei a falar de Lória. Sobre isso, para 
 Luiz: Uhum... uhum...
 Roque: ela justamente no legado no tabuleiro do direito, que é quando você pegou o negócio, então
 Luiz: Perfeito!
-Roque: você virou jurista justamente naquele legado teu de entrar na ExCorp. E aí eu vou colocar
+Roque: você virou jurista justamente naquele legado teu de entrar na X-Corp. E aí eu vou colocar
 Luiz: Ah, perfeito, entendi!
 Roque: isso até como um motor interpretativo, porque eu vou falar agora. Porque mesmo que você
 Luiz: Tá, perfeito. Tá, entendi.
@@ -477,8 +477,8 @@ Luiz: Certo, é com certeza
 Roque: ou o Ness ele existe, você pode interagir com ele já na sessão de hoje. Mas se eu vou te falar das
 Luiz: Tá
 Roque: suas interações passivas com ele, aí depende do teu foco, entendeu? Essa é a segunda opção. A
-Luiz: Entendi Tá, o causa lá de genocha e depois que eu não quis
-Roque: também lembrou aí, vem a partir do teu trabalho, da Humanity First, o quanto você se dedicou ali como CEO e mantém empresa, por quê? O que está acontecendo? Existe um movimento predatório da X-Corp com a Humanity First, eu estou falando isso completamente no sentido burocrático, obviamente no pessoal, o Elias Ord, ele é um amor contigo, ele fala bem contigo, ele não te trata mal, não é sobre não é sobre os homens, não é sobre o CEO para CEO, é sobre corporação, sobre corporação. E desde o momento que você assumiu, né, o teu papel como uma, como agora eu vou me influenciar no jogo mutante, acabou a neutralidade e tudo, ah, que lembra essa parada da neutralidade? Por que o Neste tinha neutralidade e você não tem mais? Desde que essa neutralidade... Isso.
+Luiz: Entendi Tá, o causa lá de Genosha e depois que eu não quis
+Roque: também lembrou aí, vem a partir do teu trabalho, da Humanity First, o quanto você se dedicou ali como CEO e mantém empresa, por quê? O que está acontecendo? Existe um movimento predatório da X-Corp com a Humanity First, eu estou falando isso completamente no sentido burocrático, obviamente no pessoal, o Elias Ord, ele é um amor contigo, ele fala bem contigo, ele não te trata mal, não é sobre não é sobre os homens, não é sobre o CEO para CEO, é sobre corporação, sobre corporação. E desde o momento que você assumiu, né, o teu papel como uma, como agora eu vou me influenciar no jogo mutante, acabou a neutralidade e tudo, ah, que lembra essa parada da neutralidade? Por que o Nash tinha neutralidade e você não tem mais? Desde que essa neutralidade... Isso.
 Luiz: interclexiar...
 Roque: Desde que essa neutralidade caiu, começou um movimento que você pode interpretar de várias formas. Eu vou te dar mais detalhes se você focar nisso, mas você pode interpretar tanto o que é natural, que simplesmente ele é muito grande ali, ela não tem como, ela vai caindo sobre você, na verdade ela só não caia antes, porque eu iria fazer um esforço para ela não cair sobre você, entendeu? Ela fazer uma força para te dar teu espaço, por respeito, e ele simplesmente largou de fazer essa força e agora ela está consumindo a sua empresa, e quando eu digo consumindo não é que ela vai ser destruída, é porque ela vai ser assimilada, ela vai ser comprada, ela vai fazer parte. A sua empresa vai ser nada mais do que um setor da megacorporação que é a X-Corp. Ou tu pode entender que ele está fazendo de propósito, que esse cara é um filho da puta, que ele é malicioso, que deu o que acabou o negócio dele, ele quer te controlar, que controlar o seu dinheiro, que controlar a sua empresa, eu vou deixar você decidir isso com o que eu vou te falar depois se você focar nisso, mas de um jeito ou de outro, você entende que esse
 Luiz: Tá. Entendi, tudo certo. Ok. O Ava tem que dar atenção especial pra ele. Eu posso escolher uma ordem?
@@ -502,7 +502,7 @@ Roque: por hora, teu padrão de vida é 10 de qualquer forma, e você depende da
 Luiz: Ok.
 Roque: E pode continuar a 10, não caiu não, porque o OELEIS tem mais do que 10, tu tem padrão
 Luiz: Sim, sir!
-Roque: de vida a 10, você não é mais um professor, você é um acionista, quando a sua corporação foi comprada, você foi pago, então esse 10 representa isso. Você também é um acionista minoritário na ExCorp. Você tem muitas ações, embora minoritárias, você não tem controle nenhum da ExCorp e nem da UniteForce, você perdeu. Porém, você tem muitos recursos, você tem influência lá dentro e você tem muito dinheiro.
+Roque: de vida a 10, você não é mais um professor, você é um acionista, quando a sua corporação foi comprada, você foi pago, então esse 10 representa isso. Você também é um acionista minoritário na X-Corp. Você tem muitas ações, embora minoritárias, você não tem controle nenhum da X-Corp e nem da UniteForce, você perdeu. Porém, você tem muitos recursos, você tem influência lá dentro e você tem muito dinheiro.
 Luiz: Uhum.
 Roque: Isso se manteve, na verdade, e até aumentou um pouco no sentido de capital de giro ali. Porque antes você estava com muita coisa investido e agora você não precisa mais. Você está um pouco mais livre até nesse sentido. Você ficou tão livre e você focou nos outros três. E aí eu vou começar com o Nash e com a Nia.
 Luiz: Tá.
@@ -512,7 +512,7 @@ Roque: Ele reagindo às novidades, pensando quando você vai falando as coisas a
 Luiz: Aham.
 Roque: ele está falando sobre o avô que ele não conhece, né? E nesse sentido, cara, ele continua
 Luiz: Uhum.
-Roque: e óbvio, você esperava por isso, é previsível, te puxando mais pro lado do avô e menos pro lado do excorp e da questão dos mutantes. Ele tipo, larga esses merdas de lado, porra.
+Roque: e óbvio, você esperava por isso, é previsível, te puxando mais pro lado do avô e menos pro lado do X-Corp e da questão dos mutantes. Ele tipo, larga esses merdas de lado, porra.
 Luiz: Uhum, uhum.
 Roque: Você tem um ancestral milenar, um conhecimento e poder incalculável, você está dando bola para Elias, tá ligado? Ele te puxa por outro lado, mas não significa que você vai ouvir desse óbvio, né?
 Luiz: Aham.
@@ -534,7 +534,7 @@ Roque: que tipo de jogo é do Fênix, é mais temerário, tipo, vamos ver como �
 Luiz: Eu quero mudar 7% dele só Eu quero deixar o é vou explicar porque que são os 7%
 Roque: É um número muito específico, 7, isso. E sobre isso, cara, isso tudo que eu tô falando já é um legado,
 Luiz: Tudo que o Nash é é o que o Phoenix é Só que muito ampliado O que o Nash tem que o fênix não deve ter por uma questão de sobrevivência O Isolacionismo não dá mais para ter porque a conta já não fecha mais desilustracionismo eu não tenho mais poder que tinha antes então eu não posso ser isolado Eu dependo, né? Então... A minha corporação já é uma corporação que não existe mais ela é parte de alguma coisa Então não da pra te ficar no alto estando embaixo E uma questão de entender uma codependência Saber que eu não sou o Nash com os poderes do Nash. Eu sou o Fênix tentando recuperar os poderes do Nash para que no cálculo sempre entre isso
-Roque: o foco no Neste já é um legado pra tu, pra próxima sessão, pra tu comprar um poder de teclopatia.
+Roque: o foco no Nash já é um legado pra tu, pra próxima sessão, pra tu comprar um poder de teclopatia.
 Luiz: tá?
 Roque: Esse cara, o que ele é capaz de fazer não é o que nós fazia, o que essa IA é capaz de fazer é o que a gente vai construir esse legado aí com esse poder novo, tá? Então, esse nível novo de poder é o quanto ela sabe e você pode evoluir, obviamente, deve evoluir esse nível para que a Seiya fique melhor. Melhor, melhor, melhor, para o ponto, mas ela já vai ter essa independência de você, de seu outro personagem, de ela fazer uma coisa quando você faz outra. Tu tá vendo o Vision Cash? Ainda não
 Luiz: sim a minha ideia é ser um... um visão, no futuro tô vendo, achei excelente
@@ -626,14 +626,14 @@ Roque: Ah tá, tudo bem, é possível. Existe até um mario pra isso, mas depois
 Luiz: Eu ia pegar uma propriedade grande, isolada... Sabe? Nesse sentido, já que sair do foco corporativo e ir realmente para o lado...
 Roque: Sim, eu não vou fazer essa mudança agora, mas eu entendi o que tu quer. E tem outra coisa, na questão de de movimento, de força e do poder dele, a X-Corp tem muito, e aí eu vou falar isso fazendo parte do foco ali, tá? A X-Corp ela tem muito coisa para treinar mutantes com relação aos poderes, com relação à força, com relação ao poder e tático, até militar e tudo mais. A X-Corp ela tinha, e não tem mais, uma equipe, que era a X-Force, a equipe da X-Corp, que se desintegrou e vocês estão remontando ela, tá? A nova X-Force é o Greeze, é o Alec e uns adolescentes lá, que você viu lá, que aquelas meninas lá, que você interagiu. Essa é a nova X-Force, porque a velha foi embora, morreu, e não faz mais parte da uma equipe. Então imagina que tinha ali todo um aparato, salas de treinamento, quartos e coisa e tudo, para uma equipe grande, um time tático de mutantes, pronto para ser usado. E vocês podem só consumir isso. Ou tu pode fazer o próprio, querer apartar o teu foco no alvo, pode ser você que ele construísse longe do Elias ou aproveitando que o Elias já tem pronto, o que tu prefere?
 Luiz: No caso do AVO, uma mulher é família mesmo e eu faria separado.
-Roque: Certo. E por que separado? Qual é a intriga? Porque ele já tem um passo atrás com o Elias. Tu falou que o Elias é forte pra caraca. Só que diferente da postura de medo e de distância que o Neste tinha, eu dele de confronto. Pra ele, ele tem que lutar, ele tem que enfrentar pra ficar mais forte e tudo mais. ele ficaria, ele desafiaria, ele queria, queria estar perto do Elias, a menos que você falasse não, vamos ficar aqui apartado porque, cara, é uma questão de estratégia, não é uma questão de...
+Roque: Certo. E por que separado? Qual é a intriga? Porque ele já tem um passo atrás com o Elias. Tu falou que o Elias é forte pra caraca. Só que diferente da postura de medo e de distância que o Nash tinha, eu dele de confronto. Pra ele, ele tem que lutar, ele tem que enfrentar pra ficar mais forte e tudo mais. ele ficaria, ele desafiaria, ele queria, queria estar perto do Elias, a menos que você falasse não, vamos ficar aqui apartado porque, cara, é uma questão de estratégia, não é uma questão de...
 Luiz: Aí eu usaria a minha capacidade... o Fênix teria a própria inteligência dele para entender que era melhor Eu, Luiz deixaria afastados Uma questão de reservar, ser mais reservada De ele começar
 Roque: é uma questão de estratégia. Eu não sei o que tu quer, Luiz, aí eu posso te ajudar.
 Luiz: Eu não quero que o avô seja influenciado para ficar contra mim.
 Roque: Você sabe, primeiro, eu entendo, e o AVO parece influenciável, embora ele seja difícil, ele é influenciável. Ele é um cara difícil porque ele não é qualquer um que sabe lidar com ele. Você pode trazer ele pra X-Corp e só você lidar com ele, porque você deu foco nele, Entendeu? Até porque você pode colocar ele, a condição dele, anacrônica, como um caso de risco, se você vender pro Elias, pra discórdia dos outros, que tipo, é melhor você não interagir muito com ele, agora de início, deixa esse início comigo, pra não dar merda e não matar ninguém.
 Luiz: Eu faria dessa forma então.
 Roque: ou você mantém apartado, com a mesma desculpa que eu acabei de falar, para eles nem chegarem perto. Qual a diferença dos dois? A diferença dos dois é que no primeiro tem uma promessa que é, no início é assim, mas depois a gente vai tudo ser amigo. É só para ele se acostumando aos poucos. E apartado é tipo, você querer manter longe mesmo e tu não dá nem essa chance. Nem a promessa de que um dia vocês vão trabalhar junto, eles vão ter. Você quer deixar promessa, enfim, deixar aberto isso. Ok, e é exatamente isso.
-Luiz: Eu iria na primeira, porque eu quero deixar uma possibilidade. Até porque enquanto ia ajudar ele a treinar, eu também ia entendendo como é o sistema de treinamento da XCORP para ver se tem algo que pode me ajudar.
+Luiz: Eu iria na primeira, porque eu quero deixar uma possibilidade. Até porque enquanto ia ajudar ele a treinar, eu também ia entendendo como é o sistema de treinamento da X-Corp para ver se tem algo que pode me ajudar.
 Roque: O que eles têm cara, é know-how, a experiência, inclusive com muitos mutantes, muitos tipos de mutantes, mutantes super fortes, como o próprio Alvo, já fizeram parte da corporação. Então, ele tem esse know-how, entendeu? E por isso, eles sabem lidar, o Eli sabe lidar com pessoas com os poderes como... alguns poderes como o do AVO. Eles também tem o mímico lá dentro deles, porque o AVO muda de aparência, né? Eles também têm a mímica, que também muda. Mas a mímica é um exemplo agora, contemporâneo e vivo. Já existiram mutantes que voavam, mutantes que eram super fortes, que Fizeram parte do passado da Discord, então eles sabem lidar com isso e por isso, por mais que você agora, eles tenham te dado esse tempo, eu vou considerar que até agora, só você interagiu com o AVO, mas como a própria filosofia da empresa é uma filosofia de integração, você sabe que o Elias tem a expectativa de você trabalhar em equipe com o restante da galera, um dia, eles estão nessa expectativa, se isso vai ser já a partir da primeira sessão ou não vai demorar muito tempo, depende como você vai levar o jogo daqui pra frente, mas você sabe que ele tem essa expectativa de vocês trabalhando juntos, dois juntos na ETSCorp, trabalhando por um mundo unido no futuro. Mas aí o que eles têm junto? Eles já têm treinamento, eles já têm programas de treinamento pronto que você fez junto com ele, tá? Só que é o seguinte, cara, esse mundo de máquinas, esse mundo moderno, é muito estranho para o Alvo. E até com a permissão, com a bênção, com a concordança dos dias, você, por mais que vocês pegaram a prancheta, vocês pegaram a fórmula de dentro da X-Corp, mas tentar agora de início você tá mais fora da X-Corp com ele. Então você treinou com ele no porque ele fica mais à vontade, e ele precisa se habituar a esse mundo novo, até ele perceber que de fato nada mudou, porque nesse momento o mundo tá muito alienígena pra ele,
 Luiz: Aham... Não...
 Roque: entendeu? E botar um robô gigante pra lutar com ele não torna isso mais fácil, entendeu? E porque tem isso lá, entendeu?
@@ -642,7 +642,7 @@ Roque: Então, por mais que tenha um robô gigante para ele esmagar, por uma que
 Luiz: Tá.
 Roque: tranquilo dele voar e quando ele pode quando ele não pode quando ele tá voando entendeu você sabe inclusive que quando eu fizer a primeira cena que ele saiu para dar um rolê você tava voltando ou
 Luiz: Tá.
-Roque: de alguma interação com o Neste, ou de alguma interação com a tua faculdade, tanto faz, porque você deu foco nessas outras duas coisas, sabe? Mas você tem, rotineiramente, nesses dias, treinado com, tu foi uma ou duas vezes com ele, treinar com ele, e ele se habituar um pouco com esse novo mundo. Só que ele tá muito focado, e você sabe isso, mas pra ele é muito mais importante do que entender de política, entender essas coisas, é ficar mais forte.
+Roque: de alguma interação com o Nash, ou de alguma interação com a tua faculdade, tanto faz, porque você deu foco nessas outras duas coisas, sabe? Mas você tem, rotineiramente, nesses dias, treinado com, tu foi uma ou duas vezes com ele, treinar com ele, e ele se habituar um pouco com esse novo mundo. Só que ele tá muito focado, e você sabe isso, mas pra ele é muito mais importante do que entender de política, entender essas coisas, é ficar mais forte.
 Luiz: Uhum, uhum.
 Roque: ele ficou inconformado de ser mais fraco do que o Elias, porque ele acha que o Elias é muito fraco, não é possível que esse cara é forte, tá ligado? E ele ficou inconformado do que aconteceu com ele quando o Tritão parou ele, congelou ele aquele dia lá, ele não conseguia agir. É uma coisa que ele não aceita, que ele quer encontrar esse cara de novo, ele quer tentar de novo, ele tem umas ideias de como é que ele vai usar a força dele contra o o tritão, mas você sabe que aquilo é impossível, você já convenceu ele, cara, não faça isso. Mas ele não sabe quem é o tritão e onde ele tá. Ele é uma cidade de milhões de pessoas, é uma metrópole, ele não vai encontrar esse cara só andando por aí, entendeu? E prender ele é pior. Não é que ele sabe e ele obedeceu, porque você rastreia ele de ele só voa por aí quando está liberado, quando está lento, entendeu? E quando você, digamos assim, precisa dele, ele está do teu lado, ele está andando contigo como segurança. Mas em alguns momentos, como você está trancado lá com o Nash no teu laboratório programando, ele não fica na porta do lado de fora entediado, ele não aceita ficar assim, entendeu?
 Luiz: Claro, claro.
@@ -687,7 +687,7 @@ Luiz: Eu posso
 Roque: influenciando pessoalmente e até secretamente como vai ser essa casa ou você só quer encomendar e que tudo isso seja feito. Tu pode dividir em
 Luiz: dividir em duas coisas por causa da Super inteligência, porque tem duas coisas que eu quero fazer. Uma é a casa
 Roque: termos de atenção, sim, mas em termos de presença não, você fica em lugar de
-Luiz: Não tem problema porque o Neste vai conseguir fazer também A casa eu estarei presente fazendo isso
+Luiz: Não tem problema porque o Nash vai conseguir fazer também A casa eu estarei presente fazendo isso
 Roque: Mas tá ok. Tá, tá atrasado, cara.
 Luiz: E a Nia eu vou botar pra fazer o primeiro serviço de spam Da história Eu vou fazer na internet agora né, o American Online Wall dos Estados Unidos. Eu vou fazer o Rich Nights Eleito cara! Eu vou começar a fazer o algoritmo de viés de confirmação que fez o Trump ser eleito na eleição maluca dele lá.
 Roque: Aham. Entendi, cara. Olha só, o spam, como a gente conhece, e olha só, cara, o meu TCC foi sobre o spam, tá?
@@ -711,7 +711,7 @@ Luiz: o objetivo do RichNart ser eleito. Eu vou pegar todo o marketing do RichNa
 Roque: É Cambridge Analytica, ok? E aí você quer fazer isso como uma forma de
 Luiz: Aqui eu vou mudar meu foco de genética para mídia.
 Roque: beneficiar para ele ganhar a partir desse viagem tecnológica, certo? E você vai fazer isso sozinho
-Luiz: Exatamente! Começar sim com Neste
+Luiz: Exatamente! Começar sim com Nash
 Roque: ou tu vai, já que tem a... ah, tu vai botar Nash pra fazer isso?
 Luiz: Eu vou botar o nash, vou abrir um CNPJ próprio então uma empresa separada agora sem capital privado
 Roque: Uhum. Certo. Uhum. Certo. Tá, beleza.
@@ -740,7 +740,7 @@ Luiz: Eu tenho que trocar agora o slow pro X-Corp.
 Diogo: veio e se não vier tá tranquilo também. Não, mas...
 Roque: Mas por hora está improvável. Beleza. E agora se apresenta. Boa.
 Diogo: mas se vier ver e se não vier eu tô aqui ouvindo que tá maneiro.
-Roque: Vou salvar o Neste aqui. Ele não está nessa aparência, óbvio. Ele é só digital. Eu só peguei aqui porque eu vou usar isso para o futuro. Então, você está lidando com o computador que tem a mente do Nash levemente modificada por você e você vai dar essas ordens para ele. Você já quer começar do ponto inicial, do ponto zero, do tipo, tem um plano e vai contar para ele, ou o que você fala em off você já falou para mim e tu quer continuar a partir daí.
+Roque: Vou salvar o Nash aqui. Ele não está nessa aparência, óbvio. Ele é só digital. Eu só peguei aqui porque eu vou usar isso para o futuro. Então, você está lidando com o computador que tem a mente do Nash levemente modificada por você e você vai dar essas ordens para ele. Você já quer começar do ponto inicial, do ponto zero, do tipo, tem um plano e vai contar para ele, ou o que você fala em off você já falou para mim e tu quer continuar a partir daí.
 Luiz: Vamos começar com o Tenho um Plano porque ele pode dar uns feedback interessantes.
 Roque: Então, você liga o computador, monitor e aparece pixelado, uma cara emburrada, dizendo
 Luiz: É, eu vou me comunicar com o Nash
@@ -837,7 +837,7 @@ Luiz: sempre com lembra que eu pedi para contratar uma equipe sempre andando com
 Roque: Então, eu lembro e te dei uma resposta sobre isso. Você andava com segurança, o avô que agora está sumido foi para o meio do mar E é a primeira vez que ele faz isso. Mas também não é como se você tivesse uma grande rotina. Tô falando de uma rotina de um mês ali que tu ficou fora.
 Luiz: Aham.
 Roque: E nessa rotina de um mês, ele sempre respondia. Mas agora ele não respondeu por algum motivo. Você chegou lá de helicóptero, você pode pedir segurança de DexCorp? Pode. Você pode pedir segurança de da Unity First? É a mesma coisa que pedir de DexCorp. Agora contratar de fora, só se você contratar da Arasaka ou da Militech.
-Luiz: Vai ser da militec daí?
+Luiz: Vai ser da Militech daí?
 Roque: tu contrata da Militech. Então, sim, tu contratou uma equipe de segurança como tu quiser, que
 Luiz: Uhum.
 Roque: pode ser desde um cara discreto à paisana ou uma equipe armada com capacete e farda. A Militech oferece esses dois tipos de serviço. Um cara na paisana. Tá, então tu vai pegar
@@ -854,7 +854,7 @@ Roque: Só, é isso? A paisana. Tá. Você vai contratar da Meritech, uma equipe
 Luiz: e não é bem um segurança é uma equipe de segurança eu teria realmente três quatro pessoas ou sim vamos ver como é que está o time sempre comigo agora a página sempre vai estar sempre comigo. Não na X-Corp, sim perfeito, na X-Corp não. Sempre que eu tiver no CPF
 Roque: Sempre eu não vou considerar isso, não, tá? Eu vou ignorar isso sempre, porque tu nem pode entrar com esses caras na X-Corp. Eu sei que eu tô considerando agora aí com essa questão do tua casa.
 Luiz: eu teria com eles tudo em relação a X-Corp eu estaria sem segurança porque o X-Corp
-Roque: Ok, aí você vai para aí, tu contrata um taxi aéreo qualquer, leva você e essa equipe para lá, depois tu contrata eles lá na Militec, e você vai descer nesse canteiro de obras. Que tal os caras lá? Quando estão os caras lá, o que eu estou falando, é realmente uma equipe com um trator, com vários pedreiros e tudo mais, só não tem a porra do arquiteto, porque você é
+Roque: Ok, aí você vai para aí, tu contrata um taxi aéreo qualquer, leva você e essa equipe para lá, depois tu contrata eles lá na Militech, e você vai descer nesse canteiro de obras. Que tal os caras lá? Quando estão os caras lá, o que eu estou falando, é realmente uma equipe com um trator, com vários pedreiros e tudo mais, só não tem a porra do arquiteto, porque você é
 Luiz: Sim.
 Roque: arquiteto. Então eles estão ali, seguindo as ordens iniciais, e tem um cara que é o mestre de obra. O mestre de obra não é o arquiteto, o mestre de obra é o cara que conhece os pedreiros,
 Luiz: Sim, carregado!
@@ -982,7 +982,7 @@ Roque: rolar mais dado se você subir seu teto pra 15 agora. Tá, voltando aqui 
 Luiz: Uhum. Nossa.
 Roque: Aí ele falou assim, mas eu nunca vi um projeto com o seu, de que empresa, você não trabalha na Night Corp não, né? De qual empresa que o senhor é? Não, né? Ele falou da Night Corp, eu tô vendo que você não é da Night Corp, né?
 Luiz: Aí eu falo que sou um acionista da X-Corp mas estou pensando em criar um... Não, não.
-Roque: Você é de qual empresa? ExCorp. Tem projeto de arquitetura de prédio agora também?
+Roque: Você é de qual empresa? X-Corp. Tem projeto de arquitetura de prédio agora também?
 Luiz: Eu trabalho atualmente na X-Corp.
 Roque: De construção civil? Ah, então estou começando agora.
 Luiz: Vai ter, vai ter, vai ter Vamos verificar!

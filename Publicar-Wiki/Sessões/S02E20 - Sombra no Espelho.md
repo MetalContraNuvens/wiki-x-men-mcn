@@ -205,7 +205,7 @@ Roque: desculpa, eu falei seu X, né, Elias Alec, o Elias News Ward confirmou a 
 Bruno: Aça Tungstenio. Nossa tá extremo. Ela não é uma mensagem que demanda resposta então você vai internalizar.
 Roque: na praça tungstênio será a grande cartada da Galo Corp isso é novo, tá? na X-Media é aquele jornal lá seria uma revista na X-Stream da X-Stream a cobertura vai ser gigante eu já garanti um assento no camarote VIP ao lado do prefeito só faz um favor, enquadra a banda e garante que ninguém vai dar vexame este é o show mais importante da carreira de vocês e aí ela também só deu um aviso
 Bruno: É tipo assim OK. Essa é a resposta.
-Roque: e aí cara, tu vê que a outra mensagem ali da Teth e ela escreveu assim só pode ser sacanagem que a gente trocou o nosso show em Tóquio pra ficar tocando em evento de praça pra prefeitura é a mesma estagnação medíocre de sempre e agora a Vicky tá querendo que a gente lamba a bola de político me inclua fora dessa essa é a da Teph não tem mais mensagem não tu quer mandar pra todos
+Roque: e aí cara, tu vê que a outra mensagem ali da Teph e ela escreveu assim só pode ser sacanagem que a gente trocou o nosso show em Tóquio pra ficar tocando em evento de praça pra prefeitura é a mesma estagnação medíocre de sempre e agora a Vicky tá querendo que a gente lamba a bola de político me inclua fora dessa essa é a da Teph não tem mais mensagem não tu quer mandar pra todos
 Bruno: Tá eu o convite que pode ser por tecnapatia de novo eu vou mandar a mesma mensagem ali para todo mundo, para o Otto, para a Teph, para o Julian, para a gente reunir na minha casa, fazer uma janta lá e tal, fazer uma social, conversar, reunir a banda, sabe, para o feedback
 Roque: beleza cara
 Bruno: ali.
@@ -981,8 +981,8 @@ Edilson: que é a prefeitura ou não.
 Roque: não, é uma corporação ela é privada ela é uma corporação, é privada essa cidade é privada mas ela parte do que ela faz é meio que o papel de prefeitura, esse papel de infraestrutura de polícia e esse tipo de coisa, entendeu? então está misturada as coisas
 Edilson: Eu sei que tem Arasaka tem bio como é a outra Biotechnica como é
 Roque: Biotechnica
-Edilson: e tem outra não tem ExCorp e a outra era ExCorp.
-Roque: também tem a Petrochem também tem a estou listando aqui para não esquecer tudo, também tem a Humanity Mas Megacorp Seria Petrochem, Biotechnica Arasaka Militec e X-Corp Que teria esse
+Edilson: e tem outra não tem X-Corp e a outra era X-Corp.
+Roque: também tem a Petrochem também tem a estou listando aqui para não esquecer tudo, também tem a Humanity First Megacorp Seria Petrochem, Biotechnica Arasaka Militech e X-Corp Que teria esse
 Edilson: Então são seis né. Claro. Então baseado aí, aproveitando o AI dele aí, cara, eu iria buscar por essas empresas,
 Roque: Porte Esse porte de Megacorp Mas existem corporações menores Das 6 Das 6 Mega
 Edilson: pelas seis, retirando das seis, ou empresas que são ali com relatas delas, né, no balanço da bolsa delas, naqueles relatórios trimestrais, tal, não sei o quê, entendeu? Para procurar as extensões de atividades delas no Brasil, entendeu?

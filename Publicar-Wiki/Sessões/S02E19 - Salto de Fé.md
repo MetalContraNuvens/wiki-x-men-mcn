@@ -331,13 +331,13 @@ Caio: a ração ele bota a mão no queixo, ele é pensativo
 Roque: ele, Aris assim quando quando eu cheguei lá eu até achava que era algo era algo mais humanitário, sabe, uma coisa até de resistência contra as corporações e que a Biotechnica não gostava de que o subor produzia ali a própria comida e até vendia para lugares como esse aqui em Heywood mas Mas a verdade, depois de um tempo lá, eu acabei descobrindo que eles até oferecem sementes e animais para o povo de lá, sabe? E eu estava investigando que alguns animais têm nascido deformados. Outro dia nasceu um bezerro com duas cabeças. e não é a primeira vez e não uma ou duas, mas várias vezes eu vi galinhas nascendo com asas e perna a mais aí ela fala assim é, eu não sei
 Caio: ele fala, você está se referindo a mutação?
 Roque: pode ser, ou alguma experiência esquisita eu achava que era tudo ali da comunidade, sabe, mas deve ter algum acordo por trás entre a Biotechnica e o e o templo porque quem porque todos esses recursos o celeiro da comunidade é centralizado no no monastério e é distribuído a partir de lá
-Caio: aí ele acho que me recordo de padre, é Kevin né é Kevin ou Kelvin
+Caio: aí ele acho que me recordo de padre, é Kevin né é Kevin ou Kevin
 Roque: é Kevin
 Caio: Kevin
 Roque: que é o vim foi azuleiro
 Caio: eu me recordo
 Roque: ele chama
-Caio: que padre Kelvin me mostrou uma área realmente impressionante e muito bem conduzida aí ele fala, você fala a maioria das pessoas
+Caio: que padre Kevin me mostrou uma área realmente impressionante e muito bem conduzida aí ele fala, você fala a maioria das pessoas
 Roque: ele diz para o povo que aquilo se chama providência mas é transgênico mesmo, não tem outro nome aí ela diz mas para a maioria das pessoas é a benção da terra na última feira um dos fazendeiros tirou um abacaxi do tamanho de uma criança de 10 anos ele exibiu para todo mundo como se fosse um milagre de Deus eu acho que a maioria das pessoas acreditam nisso Cris, eu já não sei mais o que eu acredito.
 Caio: me faz crer que Não é o seu caso?
 Roque: Eu, sabe... Eu... Calma aí, tem um negócio aqui... Eu não estou lá naquele convento... Eu não estava no convento só rezando e aceitando a minha sina, se é o que você pensava. Aquele é meu trabalho de campo, sabe?

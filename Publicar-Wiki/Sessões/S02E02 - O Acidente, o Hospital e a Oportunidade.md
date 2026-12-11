@@ -473,7 +473,7 @@ Luiz: Só perguntando assim Só quero saber assim mesmo É, porque se for pra fa
 Roque: Ok, tá.
 Dota: Só pra como eu disse, na verdade eu não tirei menos um, eu tirei menos três. Eu sabia que tava faltando coisa.
 Luiz: Falhar por pouco também falha né Que absurdo, né Dota?
-Dota: Sim, cara. Mas meu sangue corre nas minhas minhas do Neste, cara. Essa galera que tá aí, que tá levando, não parece que tá prendendo ele, nem parece que tá executando ele. Então, o Neste me parece que tá vivo, cara. Qualquer coisa eu mato todo mundo. Mas eu tô observando essa porra.
+Dota: Sim, cara. Mas meu sangue corre nas minhas minhas do Nash, cara. Essa galera que tá aí, que tá levando, não parece que tá prendendo ele, nem parece que tá executando ele. Então, o Nash me parece que tá vivo, cara. Qualquer coisa eu mato todo mundo. Mas eu tô observando essa porra.
 Roque: Não, eu só quero saber se...
 Dota: Mas eu não vou deixar, eu não vou ficar do lado de fora de uma salinha de raio-x, eu vou do lado.
 Roque: Por que pra ir pra raio X você...
@@ -481,7 +481,7 @@ Dota: Se falarem, ah, que você precisa se proteger em qualquer coisa, aí você
 Roque: Não, eles vão falar ali, você não pode passar daqui.
 Dota: Eu digo, eu não saio do lado dele.
 Roque: Eu vou levá-lo pra raio X, você vai pra sala de espera. Aí alguém fala ali, ah, ele também sofreu acidente, ele tem que fazer exames. E aí eles falam ali que, como é a paramédica ali que atendeu vocês que fala isso, o médico falou assim, tudo bem, então senta-se naquela cadeira ali, ele te ponta pra uma cadeira ali mesmo, só que ainda não é na mesma sala que o Nash. Antes ele tinha mandado você voltar, agora ele não mandou você voltar, ele mandou você sentar ali mesmo, que uma enfermeira vai vir te atender. Não,
-Dota: Entre o lugar que eu estou e o lugar do Neste, por exemplo, tem um vidro na frente, porque se for aí tá tudo bem, mas tem uma, por exemplo, outro dia no hospital que eu fui,
+Dota: Entre o lugar que eu estou e o lugar do Nash, por exemplo, tem um vidro na frente, porque se for aí tá tudo bem, mas tem uma, por exemplo, outro dia no hospital que eu fui,
 Roque: é um corredor e é uma porta com um símbolo que tu não sabe o que significa em cima. Não, não é visível.
 Dota: tinha uma janelinha de vidro na sala de raio-x, nessa não tem.
 Roque: Mas você não entendeu, ele mandou você sentar.
@@ -1036,7 +1036,7 @@ Roque: fala assim, é, você vai resolver ele pra falar com o cara. E aí, o Dot
 Dota: tá.
 Luiz: Humanity first
 Roque: Copia e cola aí
-Luiz: Humanity primeiro
+Luiz: Humanity First
 Roque: na mesa, pô, bota o logo pra o Ed ver.
 Luiz: Deixa eu pegar aqui Que...
 Roque: E Ed, tu pode fazer um teste de conhecimento com educação. Uhum.
@@ -1922,8 +1922,8 @@ um [ __ ] trauma. >> Não, tudo certo.
 com esse nível de sucesso. >> Aham. Mas você sabe o que ele quer
 >> Aham. Mas você sabe o que ele quer fazer, o que motiva ele, quais são os
 fazer, o que motiva ele, quais são os vícios e virtudes dele. Esse cara era
-vícios e virtudes dele. Esse cara era super dedicado lá na Araçaca, sendo que
-super dedicado lá na Araçaca, sendo que ele tinha que lidar com o pessoal de
+vícios e virtudes dele. Esse cara era super dedicado lá na Arasaka, sendo que
+super dedicado lá na Arasaka, sendo que ele tinha que lidar com o pessoal de
 ele tinha que lidar com o pessoal de baixo escalão. Agora contigo ele vai ser
 baixo escalão. Agora contigo ele vai ser dedicado para caraca, tá ligado? Muito
 dedicado para caraca, tá ligado? Muito dedicado a te servir e a crescer. Mas

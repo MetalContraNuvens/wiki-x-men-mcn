@@ -36,9 +36,9 @@ A sessão dá continuidade imediata à violenta invasão na sala de segurança d
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
 
-- **O Colapso do Portal Devorador:** Em um ato desesperado de defesa, Sofia canaliza seus dons dimensionais para abrir um portal voraz de escala desmedida. O vórtice consome a assassina, mas a força gravitacional descontrolada traga mobílias inteiras e arrasta Bart e Teth (companheiros de banda de Alec), arremessando-os para além dos limites da cidade nas Terras Baldias.
+- **O Colapso do Portal Devorador:** Em um ato desesperado de defesa, Sofia canaliza seus dons dimensionais para abrir um portal voraz de escala desmedida. O vórtice consome a assassina, mas a força gravitacional descontrolada traga mobílias inteiras e arrasta Bart e Teph (companheiros de banda de Alec), arremessando-os para além dos limites da cidade nas Terras Baldias.
 - **O Coma Dimensional e Resgate Onírico:** O esforço extremo esgota a vitalidade de Sofia, fazendo-a desmaiar em choque catatônico com gravidade instável ao redor. Percebendo a fragmentação psíquica da jovem, Nala adormece ao seu lado e projeta-se no plano onírico. Em meio a um cenário distorcido por portais caóticos e espelhos partidos, Nala ergue vinhas oníricas para ancorar Sofia e impedir que sua mente seja tragada pelo vazio.
-- **Mobilização Tática e Contenção de Danos:** Dante e Marianne articulam a evacuação da sala de segurança, gerenciam a contenção de laudos confidenciais e avaliam a gravidade dos ferimentos de Stephanie. Alec, abalado pela perda e dispersão de seus músicos às vésperas de compromissos públicos cruciais, tenta coordenar pistas sobre o paradeiro de Bart e Teth com o apoio dos contatos externos de Vicky e da X-Corp.
+- **Mobilização Tática e Contenção de Danos:** Dante e Marianne articulam a evacuação da sala de segurança, gerenciam a contenção de laudos confidenciais e avaliam a gravidade dos ferimentos de Stephanie. Alec, abalado pela perda e dispersão de seus músicos às vésperas de compromissos públicos cruciais, tenta coordenar pistas sobre o paradeiro de Bart e Teph com o apoio dos contatos externos de Vicky e da X-Corp.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
@@ -279,13 +279,13 @@ Renzen: é é então por isso que eu falei deserto porque se eu falar que eu que
 Bruno: Aí eu acho que ela não mataria ninguém, ela tá querendo me matar só.
 Renzen: mataria ninguém uma psicopata cara eu vou mandar ela para o meio do deserto enorme viu
 Bruno: Talvez ela fizesse de repente, de efêmen, não matou. Matou quatro pessoas em dois turnos, não mataria ninguém. Ela matou quatro petons em dois turnos, gente. Roque nunca fez isso nesse filme de Game of Thrones.
-Roque: Heinzen, o que é que tá fazendo? Tá. Vai ser o portal Voraz... vai ser tamanho enorme. Tá. Éé... pode fazer o teu teste aí
+Roque: Renzen, o que é que tá fazendo? Tá. Vai ser o portal Voraz... vai ser tamanho enorme. Tá. Éé... pode fazer o teu teste aí
 Renzen: eu não ia conseguir tomar uma fadiga dentro do que eu faço.
 Roque: e tu tomou uma fadiga só, tá? Porque ele é super-heróico!
 Bruno: Ela desapareceu, Roque. Ela desapareceu, Roque. Eu preciso saber. Eu tô com pressa, cara.
-Roque: Ah não vou narrar porra! Beleza cara, é... O Heinzen você não fez filtro nenhum isso significa quando aparece aquele enorme portal da parede
+Roque: Ah não vou narrar porra! Beleza cara, é... O Renzen você não fez filtro nenhum isso significa quando aparece aquele enorme portal da parede
 Renzen: O Silas está do outro lado do portal ele não passou ainda só para deixar claro.
-Roque: que faz... é, mas tudo em volta de 15 metros dela vai ser levado o que inclui móveis do Bruno, o que inclui também a Tethe que está caída e o Bart.
+Roque: que faz... é, mas tudo em volta de 15 metros dela vai ser levado o que inclui móveis do Bruno, o que inclui também a Teph que está caída e o Bart.
 Renzen: Ele é rico.
 Bruno: Não, o Bart não tava perto. O Bart tava lá no sapato, na sala.
 Roque: São todos ali na sala? 15 metros!
@@ -324,7 +324,7 @@ Renzen: Até a dificuldade é o sucesso que eu tive, a dificuldade do rouro ante
 Roque: para impedir alguém passeio como reação O Renzen
 Renzen: Oi. Acho que é dois ou três, não sei.
 Roque: Olha só estou pensando aqui, estou vendo como eu faria essa qualidade O teu portal estável tá fazendo uma ação de foco depois que o portal já tá aberto, tu tem isso. só que aí no caso em vez de estabilizar o portal você quer filtrar o portal depois como reação é uma evolução da membrana sim mas só pode gastar, você só pode tomar uma fadiga por rodada
-Bruno: Porra, Heinzen! Heinzen, esse poder aí... Esse poder aí, ele é de que nível da raiz de botar um filtro? É porque eu posso tentar te ajudar. Eu posso gastar fadiga para ter reações extras só aqui. Eu não me lembro se eu dá pra fazer isso com vocês.
+Bruno: Porra, Renzen! Renzen, esse poder aí... Esse poder aí, ele é de que nível da raiz de botar um filtro? É porque eu posso tentar te ajudar. Eu posso gastar fadiga para ter reações extras só aqui. Eu não me lembro se eu dá pra fazer isso com vocês.
 Roque: a menos se eu tenho uma qualidade que permita te dar mais inclusive a qualidade que você não pegou docilas? Faz isso. Calma aí. Bruno, você pode usar uma fadiga por
 Renzen: Mas esse poder do filtro, você não te ajudaria, porque é na hora que cria o portal que coloca o filtro, entendeu?
 Bruno: Uhum.
@@ -413,7 +413,7 @@ Edilson: Ela finha junto, né?
 Bruno: Cara, mas como que eles não estavam do lado do outro se tu fez a porra do teste de coragem dele pra ele ir ajudar ela?
 Roque: se ela quiser ir, se meter, entrar ali.
 Edilson: Só se ela quiser vir. Ele está falando da mulher, cara, da assassina.
-Roque: Ele está com medo de buscar assassina também, o Bruno só está se metendo e o cara não está falando coisa certa! O Barty foi levado porque ele está com a Teth nos braços
+Roque: Ele está com medo de buscar assassina também, o Bruno só está se metendo e o cara não está falando coisa certa! O Barty foi levado porque ele está com a Teph nos braços
 Bruno: Uhum. Aham.
 Roque: então se fizer um portal pequeno... Não leva os dois, porque até para você passar tem que abaixar a cabeça Para puxar os dois tem que ser um portal grande E sim, o Portal Grande não alcança onde a Inquiaz estava. Mas é um teste cego né? Você não está vendo o que está acontecendo lá.
 Renzen: Então vou trazer um por vez e torcer para eles não morrerem no caminho. ou não vai ter a opção se quer que a risca e trago um grande tendo a opção de trazer eu trago os dois de uma vez e ela pode vir junto 50 50 ou não não eu não então esquece
@@ -423,7 +423,7 @@ Renzen: conversa eu só abro o portal que eu não vou esperar muito não não é
 Bruno: Ah, tá, tá.
 Roque: do portal. Se for pequeno não é problema nenhum, o problema é grande. Fazer grande com esses filtros que aí quebra.
 Renzen: é 15 mais mais três mais doze.
-Bruno: Traz um por vez, cara. Começa trazendo Bart. Sei lá, Bart tá vivo. A Teth eu acho mais difícil de tar, mas...
+Bruno: Traz um por vez, cara. Começa trazendo Bart. Sei lá, Bart tá vivo. A Teph eu acho mais difícil de tar, mas...
 Roque: Porque você quer fazer uma evolução do portal Voraz e ele só desfaz o que fez?
 Renzen: Não eu quero fazer um porto.
 Roque: Ele vai abrir no mesmo local em que jogou para trazer para onde você jogou. Só que...
@@ -637,9 +637,9 @@ Fernando: Eu tenho algumas novidades, sim, e tem algo que eu tenho certeza que v
 Roque: É isso aí.
 Fernando: E eu queria ver contigo se... Como que a gente pode fazer e organizar, já que você tem... Sabe mais como funciona a Pacífica.
 Roque: qual é a mesma empresa que você trabalha minha filha?
-Fernando: é a ExCorp. Olha, eu conversei diretamente com o presidente da ExCorp e de fato as eleições
+Fernando: é a X-Corp. Olha, eu conversei diretamente com o presidente da X-Corp e de fato as eleições
 Roque: Ele diz, já assim. Já assim eu sei a dos jornais, né? Aí ele diz assim, eu vi algumas notícias... Eu imagino que essa ajuda seja por causa das eleições dessa semana, né?
-Fernando: ajudariam muito a conseguir mais coisas ainda, porque afinal de contas a gente precisa de verba para construir as coisas, para levar equipamentos, para garantir que as coisas não sejam só superficiais, sabe? Mas eu pedi, eu exigir que fosse feito com antecedência. Então a gente quer levar o quanto antes para ir, independente de eleições ou qualquer coisa. a própria ExCorp vai financiar essa primeira parte. E depois, quando a gente conseguir as eleições, a gente vai fazer uma clínica e também vai reestruturar a escola, vai fazer tanta coisa. Agora que eu estou aqui, eu estou muito mais próximo. E também eu sou um bem influente aqui com o próprio presidente.
+Fernando: ajudariam muito a conseguir mais coisas ainda, porque afinal de contas a gente precisa de verba para construir as coisas, para levar equipamentos, para garantir que as coisas não sejam só superficiais, sabe? Mas eu pedi, eu exigir que fosse feito com antecedência. Então a gente quer levar o quanto antes para ir, independente de eleições ou qualquer coisa. a própria X-Corp vai financiar essa primeira parte. E depois, quando a gente conseguir as eleições, a gente vai fazer uma clínica e também vai reestruturar a escola, vai fazer tanta coisa. Agora que eu estou aqui, eu estou muito mais próximo. E também eu sou um bem influente aqui com o próprio presidente.
 Roque: Aí ele diz assim, isso... É bom ouvir que você está bem aí. Aí ela diz assim, é bom saber que você ainda pensa aqui no seu povo e pensa em ajudá-los. Aí ele diz assim, mas eu não sei muito bem o que dizer nessas horas. Aí ele diz assim, você não está tendo... Não é um grande incômodo para você ter conseguido ter feito esses pedidos né ele eles fizer aí eu tenho certeza que se
 Fernando: Claro que não, vovô. Eu mesma que propus, foi eu que fui procurar eles. E a minha intenção de vir pra cá sempre foi pra ajudar.
 Roque: Emael sua mãe disse aqui sua mãe disse quer falar com ele para ele ir pra ir
@@ -937,13 +937,13 @@ Bruno: é uma questão é uma questão de saúde não de segurança mas eu acho 
 Roque: com essa equipe. Aí ele diz assim, o Otto está na sua portaria pedindo para subir mas ninguém atende
 Kojiro: Eu falo, tem mais alguém que não quer se preocupar? Me explica a situação, como é que você veio,
 Bruno: aí eu vi ele falou que ele falou que tem uma ordem de assassinato para todos os membros da da deicos aí eu pego o meu celular ali cara e eu falo assim eu preciso avisar os outros você pode localizá-los de forma mais imediata Elias. Você tem satélites, você tem câmeras por toda a cidade.
-Roque: no seu apartamento. Ele está tentando subir mas não conseguiu. A Senhora Galo está na Galocorp, esqueço o nome lá da Nesch...
+Roque: no seu apartamento. Ele está tentando subir mas não conseguiu. A Senhora Galo está na Galocorp, esqueço o nome lá da Nash...
 Bruno: Julia. Eu não me importo com ela, me importo com Julia.
 Roque: Não localizei Júlia. Ainda não localizei Júlia.
 Kojiro: você já tava aqui, o invasor veio, sua banda tá em algum lugar específico? Vamos direto. Se você
-Bruno: Eu vou falar assim, estávamos nos reunindo, Marianne, para definir as diretrizes do show. A Maesteth resolveu trazer alguém com ela, uma namorada. Bem, a namorada era uma assassina contratada para nos abater. E ela agia, além de um treinamento excepcional, ela agia com uma freza digna de filmes que contam esse tipo de história. Achei difícil de acreditar. Daí, eu estou cansado e a adrenalina está passando, eu me escoro assim na parede, demonstrando um pouco de fraqueza. E eu digo assim... Na verdade, até a Tess interpôs o golpe que era para ter sido em mim. Eu deveria estar morto agora. E provavelmente ela está.
+Bruno: Eu vou falar assim, estávamos nos reunindo, Marianne, para definir as diretrizes do show. A Maesteth resolveu trazer alguém com ela, uma namorada. Bem, a namorada era uma assassina contratada para nos abater. E ela agia, além de um treinamento excepcional, ela agia com uma freza digna de filmes que contam esse tipo de história. Achei difícil de acreditar. Daí, eu estou cansado e a adrenalina está passando, eu me escoro assim na parede, demonstrando um pouco de fraqueza. E eu digo assim... Na verdade, até a Teph interpôs o golpe que era para ter sido em mim. Eu deveria estar morto agora. E provavelmente ela está.
 Kojiro: tava numa reunião, você tava em algum lugar. Você consegue ainda usar o poder da Sofia para aquele as pessoas lá aonde elas estavam estão bem aí eu usei até o barri
-Bruno: Nós estávamos na minha casa e estávamos em um ambiente privativo. A única pessoa que estava lá, além de mim e da Teth, era o Bart, que está ali. Eu aponto ali para o corredor.
+Bruno: Nós estávamos na minha casa e estávamos em um ambiente privativo. A única pessoa que estava lá, além de mim e da Teph, era o Bart, que está ali. Eu aponto ali para o corredor.
 Roque: Ouvindo esse depoimento, Edilson, poeta imutou, achei que ele estava aí, na hora em que eu falei Edilson. Edilson? Edilson, ouviu a conversa do Corjulio e do Bruno?
 Edilson: Agora eu tô ouvindo. Agora ouviu? Não.
 Roque: Então ouvindo um borburinho de conversas no corredor que não sabe o quê é exatamente, você consegue abrir a porta da escada. Dificuldade porque aquelas escadas de cabeça para baixo não são escadas, são rampas e você tinha que subir as rampas e não descer as escadas E foi meio incômodo fazer esse caminho e você acabou demorando mais na verdade só desculpa por que eu achei que você não estava aí
@@ -974,7 +974,7 @@ Bruno: Ela não tá numa posta de sangue. Que exagero, Roque.
 Edilson: Eu pergunto ali no fone, cara.
 Roque: Obrigado.
 Edilson: Ela retornou?
-Bruno: Aí a assassina já foi neutralizada pela Sofia. Eles mataram a Teth. no meu apartamento. Ela estava lá infiltrada. Eles foram enviados para me matar. Parecia que você estava prevendo as coisas. Eu falo assim. Eu tinha acabado de falar com você no telefone. Eu dou um soco na parede, cara, com raiva, sabe? Tipo, vem a tristeza, daí agora vem a frustração, sabe? Por eu ter sido impotente. É, eu estava indo até lá, né? A gente vai todo mundo.
+Bruno: Aí a assassina já foi neutralizada pela Sofia. Eles mataram a Teph. no meu apartamento. Ela estava lá infiltrada. Eles foram enviados para me matar. Parecia que você estava prevendo as coisas. Eu falo assim. Eu tinha acabado de falar com você no telefone. Eu dou um soco na parede, cara, com raiva, sabe? Tipo, vem a tristeza, daí agora vem a frustração, sabe? Por eu ter sido impotente. É, eu estava indo até lá, né? A gente vai todo mundo.
 Roque: E você que tem um passivo de notar muito alto, cara. Você percebe o choro e a frustração do Bruno não é única, cara. Tem outra pessoa chorando e frustrada só que está longe, tá em outra sala, tá próximo... você consegue ouvir mas não é do teu lado como Bruno fazendo e você ouve os dois chorando ao mesmo tempo.
 Kojiro: Eu vou até essa outra pessoa.
 Roque: Tá, mas você tá socando na parede e e a primeira pessoa que abre a porta é Marianne, que vai para um outro corredor ali do lado. Não era o mesmo corredor mas era próximo E nessa proximidade aí cara nesse outro corredor você vê o Bart no chão chorando, ajoelhado cheio de sangue Mas agora que você não está vendo uma câmara de segurança de cima Você tá vendo ele ajoelhado no chão cheia de sangue Ele não esta só ajoelhado no chão cheio de sangue tem braços na mão dele nos braços dele
@@ -1305,20 +1305,20 @@ Bruno: Vai fazer isso mesmo, Rafael? Você vai baixar a cabeça pra macho! É is
 Kojiro: Pô, o maluco não sabe dirigir, porra.
 Bruno: Vai ser servicial de machos De homem branco, cristão Que tava pedindo ajuda de Deus agora pouco
 Kojiro: Ele não é branco.
-Roque: Ó, voltando pro giro! A Marianne tá dirigindo um carro automático, não vou pedir teste nenhum É o carro ali da empresa E ta levando os dois para um endereço designado no GPS do carro Que tem isso por incrível que pareça Não é algo mercadológico nessa época mas é algo que tem ali no carro que foi designado para vocês. Eu já estou avançando tempo, foi bem depois daquilo em que vocês desceram e recebem as instruções do que tinham de fazer. O endereço é bem perto E vocês já recebem ali pelo monitor do carro mesmo que tenha GPS informações que o senhor X dá Ele fala o seguinte ele mostra inclusive fotos De dois integrantes da banda The Eagles Que você tem que buscar a missão é seguinte, é... equals?
+Roque: Ó, voltando pro giro! A Marianne tá dirigindo um carro automático, não vou pedir teste nenhum É o carro ali da empresa E ta levando os dois para um endereço designado no GPS do carro Que tem isso por incrível que pareça Não é algo mercadológico nessa época mas é algo que tem ali no carro que foi designado para vocês. Eu já estou avançando tempo, foi bem depois daquilo em que vocês desceram e recebem as instruções do que tinham de fazer. O endereço é bem perto E vocês já recebem ali pelo monitor do carro mesmo que tenha GPS informações que o senhor X dá Ele fala o seguinte ele mostra inclusive fotos De dois integrantes da banda The Echoes Que você tem que buscar a missão é seguinte, é... equals?
 Kojiro: No toca-fita tá tocando a música do Bruno, tá?
 Roque: vocês estão tocando em equal né?! beleza olha só! você tem que buscar Julian Veini o guitarrista da banda e o baterista Otto
 Edilson: Aí está velho.
 Roque: é o outro Fernandes, né? Qual a questão aí? O Otto tá com uma galera que você sabe, tem imagem da cama de segurança. Inclusive a foto que está vendo não é essa aí, né? É uma foto mais de cama de segurança e ele tá na portaria do apartamento do Alec mas ele não tá sozinho, Ele tá fumando beck com uma galera em volta dele. Todo mundo na portaria fumando e eles não subiram. Do lado de fora da portaria, tem vários repórteres. Inclusive da X-Corp mas nem todos. O seu x poderia até dar ordem de tirar alguns dali Mas ele sabe que não seria todo dali. Por mais que a maioria seja a porta dele, mas eles estão na porta. Eles não entram na portaria, dentro da portaria tá ele? O auto pediu pra subir mais ninguém atende e... Mas ele resolveu esperar de boa! E era isso só que ele tinha falado até então quando vocês saíram de lá que o outro tava desaparecido, ninguém sabia onde ele estava Ele ultimamente foi visto horas atrás e tal tava num bar, não sei onde, não sei o quê mas agora parece que chegou. Quando vocês tão chegando ali Acaba e foi assim, o seu X ele dá uma mensagem assim ó É... O senhor Vainy acabou de se juntar ao Oto na portaria E quando você recebe essa mensagem Falando que o seu Vainy acabou de se juntar ao Oto na portaria Vocês estão chegando de carro e tão vendo os repórteres já acumulados ali É... Ele te da a informação e o que vocês vão fazer
 Kojiro: O Julian tá de vermelho?
-Roque: Não, você não está vendo o Julien.
+Roque: Não, você não está vendo o Julian.
 Kojiro: Ah, tá. Eu entendi que ele tinha acabado de chegar, tá?
 Roque: Você já viu uma foto dele porque ele mostrou ali...
 Bruno: A Maria conhece ele, conhece ele prestoumente.
 Kojiro: Eu sou um fã, porra.
 Roque: É, eu toquei a cena pessoalmente inclusive O que estou dizendo é que vocês receberam fotos, recebendo instruções
 Kojiro: E eu sou fã. Mas a gente não tá vendo o Júlia, tá?
-Roque: e sabiam que o Otto estava lá com uma galera mas que se eu ver ninguém se benditava Na hora em que vocês chegam vocês ficam sabendo que o Julien também chegou lá Ou seja, conveniente? Nós dois fomos juntos Não, vocês estão vendo um monte de repórteres que estão no carro Ah, vocês podem se quiser não parar do lado de fora, vocês podem entrar na vaga que o seu X consegue isso para vocês.
+Roque: e sabiam que o Otto estava lá com uma galera mas que se eu ver ninguém se benditava Na hora em que vocês chegam vocês ficam sabendo que o Julian também chegou lá Ou seja, conveniente? Nós dois fomos juntos Não, vocês estão vendo um monte de repórteres que estão no carro Ah, vocês podem se quiser não parar do lado de fora, vocês podem entrar na vaga que o seu X consegue isso para vocês.
 Edilson: Espera aí, escreve pra eu perguntar.
 Roque: Entrar no prédio... Na vaga do prédio,
 Edilson: Pode ser, vai logo isso.
@@ -1416,7 +1416,7 @@ Kojiro: Eu exploro isso pra ele, porra. É um grupo criminoso que fica na cidade
 Edilson: É uma milícia. Ou uma facção.
 Kojiro: pode ser laranja, cor de áfrica ou láfora ali.
 Roque: Tá, aí ele chegou. O elevador abre e tem os três no elevador. Eles estão putos ali o Julian xingando. Porra desceu até... Desceu até o estacionamento! Que bosta de prédio!
-Edilson: Aí eu... Com licença, senhores. Aí eu mostro o cartão, eu mostro a minha carteira, o meu canchá. O senhor Oraleco pediu que vocês nos acompanhassem até a ExCorp. Nós temos um problema de segurança.
+Edilson: Aí eu... Com licença, senhores. Aí eu mostro o cartão, eu mostro a minha carteira, o meu canchá. O senhor Oraleco pediu que vocês nos acompanhassem até a X-Corp. Nós temos um problema de segurança.
 Roque: Aí ele disse, vai fazer o laranja da colina?
 Kojiro: Antes que ele respondam... A gente tá fazendo as respostas? Vou pra ele vir pra mim.
 Roque: Tá mas laranja... Laranja da colina pode ter por causa daquela lixeira que tem lá no fundo do prédio.
@@ -1440,7 +1440,7 @@ Roque: aqui a maior dedicação passiva é 18 no acolhimento né, tá. O acolhim
 Kojiro: Vou jogar com o rumo fazer um teto Então, treino teto Mas tem quarto grau de sucesso. Um Colimento.
 Roque: você quando ele viria ali estariam... Tá vai subir 4 graus mesmo que eles estivessem desgostosos subindo eles vão subir pra 1264. Eu subirei pro Amigável. Não, não subirei para o Fetuoso.
 Bruno: O Julian e o Otto... O Otto não, né? Mas o Julian conhece. O Marianne...
-Roque: Aham, e o Juliano aqui falou assim, ah você é aquela amiga do... É, você que é a amiguinha do Aleck, né? Ele não está no apartamento dele porque vocês nos trouxeram pra cá?
+Roque: Aham, e o Julian aqui falou assim, ah você é aquela amiga do... É, você que é a amiguinha do Alec, né? Ele não está no apartamento dele porque vocês nos trouxeram pra cá?
 Kojiro: Ah, a festa mudou para outro lugar!
 Roque: Ah então é uma festa agora.
 Kojiro: Pode ser. Vamos ver quando será.
@@ -1519,7 +1519,7 @@ Edilson: A mulher me roubou.
 Kojiro: que também são muito preciosos.
 Roque: Mas ela não vai deixar de existir não cara, ela existe, está contigo. E beleza!
 Edilson: Eu tô levando.
-Roque: e vocês vão voltar pro prédio. E aí cara, por mais que eles estejam mais amigáveis com vocês com a Marianne por causa do acolhimento o Julien continua brabo ele vai dizer assim... e ele vai dizendo ali no caminho, né? O Aux tá cada vez pior. Desde que entrou na X-Corp, agora o quê? Ele tem esses capangas com ele? Eu vou falar dos dois ali. A gente tem que botar ele na linha, ó. volta pra gente, senão ele vai se perder lá em cima e ainda vai arrastar a gente para lá. Aí o aioto que parece estar meio chapado ele fala assim... as henezes estão muito estranhas cara eu sinto coisa muito ruim aconteceu. Aí o Otto vira ali pra vocês, o Julian que reclamou no início fala com vocês dois ali. E quem é que vai estar lá nessa festa esperando a gente? A Teth e o Bart já deve ter chegado né pergunta para você.
+Roque: e vocês vão voltar pro prédio. E aí cara, por mais que eles estejam mais amigáveis com vocês com a Marianne por causa do acolhimento o Julian continua brabo ele vai dizer assim... e ele vai dizendo ali no caminho, né? O Aux tá cada vez pior. Desde que entrou na X-Corp, agora o quê? Ele tem esses capangas com ele? Eu vou falar dos dois ali. A gente tem que botar ele na linha, ó. volta pra gente, senão ele vai se perder lá em cima e ainda vai arrastar a gente para lá. Aí o aioto que parece estar meio chapado ele fala assim... as henezes estão muito estranhas cara eu sinto coisa muito ruim aconteceu. Aí o Otto vira ali pra vocês, o Julian que reclamou no início fala com vocês dois ali. E quem é que vai estar lá nessa festa esperando a gente? A Teph e o Bart já deve ter chegado né pergunta para você.
 Edilson: Os membros remanescentes já se encontram na X-Corp. Eu não tinha pensado nem nisso não, tinha pensado nos membros da banda mesmo,
 Kojiro: Se a palavra vem à polícia, muito bom usado.
 Roque: E a Vicky, os membros estão todos lá.
@@ -1532,7 +1532,7 @@ Roque: E a Vicky?
 Kojiro: Vicky. Eu...
 Edilson: Aí eu boto a mão no ponto aqui, e a Vicky?
 Kojiro: Pera aí. Eu sei o quê é a Vicky da banda, pera aí. é bem Viki.
-Roque: Não, cara. Você deduz inclusive a primeira coisa que vem à cabeça se não é namorada da Teth, essa tal assassina aí... Será que ela viu? E aí na hora que tu pergunta o xx responde prontamente
+Roque: Não, cara. Você deduz inclusive a primeira coisa que vem à cabeça se não é namorada da Teph, essa tal assassina aí... Será que ela viu? E aí na hora que tu pergunta o xx responde prontamente
 Edilson: Não, pô, bota a mão, eu boto a mão no ponto aqui e pergunto o que é, e a Vicky?
 Kojiro: E é isso aí.
 Edilson: É o ponto, é o som que eu não vou ligar, pô. Eu preciso ficar até pra descobrir o que é que tem umas coisas.
@@ -1545,7 +1545,7 @@ Bruno: Ele não sabe o quão certo ele tá, né?
 Kojiro: Eu estou... eu rio, eu tô rindo.
 Edilson: Eu fico muito seguro da Lupa do Rei, pô.
 Kojiro: Eu tô descontraído.
-Roque: Ele diz assim, meu pau! O Julio falou.
+Roque: Ele diz assim, meu pau! O Julian falou.
 Kojiro: Porque o pau fica debaixo de um x, você tatua? Você está malto?
 Roque: Eu falo... Aí ele diz assim, a Vicky tá com a gente desde o início Ela tem seus defeitos mas a gente não abandona ninguém no caminho Aí ele diz assim, o... como soldados. Eles dizem assim,
 Kojiro: Não! Eu estou quase assim de louco. Como músicos raízes que voltando ao cerne da banda aí... Pô, vocês eram bom demais!
@@ -1590,7 +1590,7 @@ Roque: E aí beleza, você vai subir, mas vocês vão chegar lá depois do Renze
 Bruno: Eu quero participar dessa reunião também.
 Roque: Mas eu não vou fazer essa cena porque ela vai ser longa...
 Bruno: Já vou avisando.
-Roque: Na próxima sessão eu vou começar com o Renzen e depois vocês dois chegam então vocês tem que jogar. O Bruno como você falou? Você quer né? Porque tu quer, tu vai jogar, mas tu não é obrigado a jogar com eles Mas o que eu vou fazer agora, Bruno, contigo, e aí deixando claro, tá? Você vai que você quer estar na outra sessão. Tu vai querer estar com eles mas a cena que eu vou encerrar para você é o Santorua o Otto e o Julian te encontrando. Você está, a menos que você queira mudar porque tu tem esse poder de falar com os seus amigos... Você não vai estar na área X, você vai estar naquela área dos estúdios Com toda assistência, comida, bebida ou tudo que quiser E sua missão é uma cara Tu já sabe qual é a tua missão Seu X estatizou, seu X não vai estar te chamando Ele vai te convocar Você tem uma missão importante Que é manter essa banda e fazer o que tem que ser feito Só que você sabe a treta que deu. Então, o que você quiser fazer para cumprir a missão, compra! Mas pra você até agora, a Teth deve estar morta? Não é possível! E se ela está viva, ela perdeu os dois braços. Os dois braços dela estão em algum lugar e... E o Bart viu.
+Roque: Na próxima sessão eu vou começar com o Renzen e depois vocês dois chegam então vocês tem que jogar. O Bruno como você falou? Você quer né? Porque tu quer, tu vai jogar, mas tu não é obrigado a jogar com eles Mas o que eu vou fazer agora, Bruno, contigo, e aí deixando claro, tá? Você vai que você quer estar na outra sessão. Tu vai querer estar com eles mas a cena que eu vou encerrar para você é o Santorua o Otto e o Julian te encontrando. Você está, a menos que você queira mudar porque tu tem esse poder de falar com os seus amigos... Você não vai estar na área X, você vai estar naquela área dos estúdios Com toda assistência, comida, bebida ou tudo que quiser E sua missão é uma cara Tu já sabe qual é a tua missão Seu X estatizou, seu X não vai estar te chamando Ele vai te convocar Você tem uma missão importante Que é manter essa banda e fazer o que tem que ser feito Só que você sabe a treta que deu. Então, o que você quiser fazer para cumprir a missão, compra! Mas pra você até agora, a Teph deve estar morta? Não é possível! E se ela está viva, ela perdeu os dois braços. Os dois braços dela estão em algum lugar e... E o Bart viu.
 Bruno: Sim, sim. Cara, eu posso antes de tomar uma decisão tentar identificar se o Santorua é um tante?
 Roque: Você vai estar realmente no estúdio com comida e bebida e vai receber eles ou tu vai, ou quer outros recursos, quer outras pessoas. O que você quer? Porque o que você pediu, seu x vai te dar porque é também a sua prioritária E eu quero que você desça isso hoje porque na próxima sessão já vou começar com a tua decisão É não! Essa decisão é antes de eles chegarem porque você vai estar esperando ele em algum lugar A menos que você fale que...
 Bruno: Eu não quero que esse cara esteja junto, eu quero só os meus.
@@ -1641,7 +1641,7 @@ Roque: entendi. Já entendi o que tu escreveu. Tranquilo. Então vou encerrar aq
 ### NPCs que tiveram cena
 
 - Bart
-- Teth
+- Teph
 - Silas
 - Elias Ward (Senhor X)
 - Trixie

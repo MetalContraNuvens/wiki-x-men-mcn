@@ -65,7 +65,7 @@ Roque: você percebeu que mutante é uma coisa muito perigosa, entendeu? E você
 Roque: E para a Sofia, até para a Sofia, porque a Sofia, de todos vocês, era a que estava mais acostumada a encarar a questão mutante.
 Roque: Mas olha só que era o que eram mutantes para a Sofia? Era um clube esquisito de pessoas nos esgotos? Ou segredos tecnológicos ali, segredos do alto bastidor de grandes corporações?
 Roque: Isso é... Cara,
-Bruno: muito específica. E eu acho que cabe mais alguém se responder do que tu. A Sofia era fã de The Eagles e do Alec, porque o Alec é um adolescente, um quase adolescente, um jovem adulto gostoso e canta Roque, ou ela se identificava na música dele, ela identificava na música dele todo o teor mutante. Isso é muito importante.
+Bruno: muito específica. E eu acho que cabe mais alguém se responder do que tu. A Sofia era fã de The Echoes e do Alec, porque o Alec é um adolescente, um quase adolescente, um jovem adulto gostoso e canta Roque, ou ela se identificava na música dele, ela identificava na música dele todo o teor mutante. Isso é muito importante.
 Roque: vou querer responder a gente ou quer que eu responda? Mas a minha resposta, Bruno, uma coisa não
 Bruno: Não, mas eu busquei isso, cara.
 Renzen: Aqueles, esse não é todos os meus roleis aleatórios?
@@ -104,7 +104,7 @@ Renzen: Você acha? Ela está te protegendo aí.
 Caio: Não! A entidade acha! Tá, agora eu tô.
 Renzen: Agora sim, salva você.
 Caio: Deixa eu só você.
-Bruno: Você parou no guitarrista do The Eagles, Julian Vane?
+Bruno: Você parou no guitarrista do The Echoes, Julian Vane?
 Roque: Tá, vou normalizar aqui. O Júlio Vane, ele retorna, ele invade o camarim, ele tava falando uma frase
 Bruno: É, eu lembro dele chamar todo mundo pra uma festa.
 Caio: Silêncio com o estrangeador?
@@ -194,7 +194,7 @@ Renzen: Ele falou que ele está colocando ele pra fora, então está tocando ele
 Bruno: Exato.
 Roque: o que você estaria fazendo agora, a empatia, só que você tem uma opção, tá, isso é uma opção do jogador mesmo, Bruno, você não precisa estar com a sua atenção 100%
 Bruno: Uau.
-Roque: no Alec, no Alec é você, no Julien, ao ponto que você poderia dividir os dados, ao ponto que você pode falhar se você quiser, entendeu? Porque... Tá, deixa eu só completar a lógica do que eu estou falando aqui, espere aí.
+Roque: no Alec, no Alec é você, no Julian, ao ponto que você poderia dividir os dados, ao ponto que você pode falhar se você quiser, entendeu? Porque... Tá, deixa eu só completar a lógica do que eu estou falando aqui, espere aí.
 Roque: Você pode, sim, fazer uma, como é que eu vou dizer,
 Bruno: Existe algo que eu vou fazer sim. Existe algo que eu vou fazer sim muito nesse sentido do que você está falando. Eu tenho... Não, mas eu leio com dificuldade zero.
 Roque: uma leitura dele, e tu sabe que não é difícil de ler ele, tá? Você sabe... Eu sei, cara, mas deixa eu te... Tu conhece esse cara, deixa eu te passar informação sobre o NPC, tá?
@@ -327,7 +327,7 @@ Renzen: O que eu falei é que esse portal não é estático, ele tem um objetivo
 Roque: Ah, tá. Tu quer abrir e ele passa por você. Tu quer mover ele através do seu movimento. Tu pode movimentar uma fenda assim. É tipo isso. Tu quer abrir um portal que vai te engolir. Ok. Então, tu vai passar por ele por mais que você não tenha dado um passo pra frente.
 Renzen: E eu nem olhei para onde ele vai me levar. Eu falei que o cara era abaixado olhando para o chão.
 Roque: Tá. Eu quero saber primeiro se os outros vão fazer alguma coisa.
-Renzen: Chegou o Corgiro aí.
+Renzen: Chegou o Kojiro aí.
 Roque: Antes de dar...
 Bruno: Sobre a Sofia? Claro que não.
 Roque: Tu vê que essa luz envolve ela ali e abraça ela até ela desaparecer.
@@ -343,7 +343,7 @@ Kojiro: Lindo.
 Roque: Talvez tu reagiu ao Hensing.
 Kojiro: Lindo.
 Roque: Peraí...
-Renzen: Eu não tirei esse frezinho, Corgiro.
+Renzen: Eu não tirei esse frezinho, Kojiro.
 Kojiro: O Rainsby me degulou a própria cabeça. Aí...
 Caio: Foi quase isso. Durante um momento vai ser isso mesmo.
 Roque: Ah, vamos lá.
@@ -605,7 +605,7 @@ Roque: ...
 Caio: Eu entro lá no banheiro, cara. Eu entro. Ih, pera aí que picotou tudo. Picotou tudo. Eu espero que o que eu escutei não tenha sido o que você falou.
 Renzen: O que você escutou só foi curiosidade.
 Caio: Meu Deus do céu.
-Renzen: Pô, Corgir, eu contava com você para pôr bom no meu ombro ali para tentar me pedir.
+Renzen: Pô, Kojiro, eu contava com você para pôr bom no meu ombro ali para tentar me pedir.
 Caio: Ah, cara, eu escutei. Aí eu pensei. Caralho, o cara é um mutante. Ele me desfragmentou. É isso. O Bruno não sabia, mas o guitarrista dele é um mutante. O poder dele é resetar, gente.
 Bruno: Que frio do caralho que está.
 Caio: Isso aí foram as últimas coisas que eu ouvi, entendeu? Enquanto eu ainda tinha ouvido.
@@ -615,7 +615,7 @@ Kojiro: No começo da fração, né? É.
 Caio: E a missão que é sair do camarim e eu sair do camarim entre em outro. Porra, era
 Kojiro: Talvez o seu fetismo, Caio, seja camarim. É isso.
 Caio: muito secreto. Isso eu não sabia até agora.
-Renzen: O trauma do Corgir é camarim, isso é certeza. É que ele tem uma tara por camarim, hein, Roque.
+Renzen: O trauma do Kojiro é camarim, isso é certeza. É que ele tem uma tara por camarim, hein, Roque.
 Roque: ...
 Renzen: Você tem que entender, você tem que descrever o camarim completo para ele porque ele tem uma tara.
 Kojiro: É isso aí.
