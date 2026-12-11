@@ -21,15 +21,15 @@ configuration:
       code: JetBrains Mono
     colors:
       lightMode:
-        light: "#f2f5f7"
-        lightgray: "#dce4ea"
-        gray: "#6b7a88"
-        darkgray: "#263341"
-        dark: "#101820"
-        secondary: "#007f8b"
-        tertiary: "#a51c52"
-        highlight: rgba(0, 127, 139, 0.12)
-        textHighlight: "#ffc85788"
+        light: "#EFECE4"
+        lightgray: "#E2DDD2"
+        gray: "#655D52"
+        darkgray: "#262421"
+        dark: "#121110"
+        secondary: "#315F60"
+        tertiary: "#82490B"
+        highlight: rgba(130, 73, 11, 0.12)
+        textHighlight: "#82490b88"
       darkMode:
         light: "#0E1012"
         lightgray: "#171B1F"
@@ -100,6 +100,10 @@ plugins:
     order: 92
   - source: "@quartz-community/quartz-fonts"
     enabled: true
+    options:
+      header: Barlow Condensed
+      body: Newsreader
+      code: JetBrains Mono
   - source: "@quartz-themes/core"
     enabled: false
     options:
