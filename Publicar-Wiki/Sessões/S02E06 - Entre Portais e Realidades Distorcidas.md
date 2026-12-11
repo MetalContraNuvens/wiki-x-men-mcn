@@ -6,18 +6,13 @@ youtube: "https://www.youtube.com/watch?v=z4kgIPASTgc"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-6"
 ---
 
-[Assistir à sessão no YouTube](https://www.youtube.com/watch?v=z4kgIPASTgc)
-
-# S02E06 — Entre Portais e Realidades Distorcidas
+<iframe width="560" height="315" src="https://www.youtube.com/embed/z4kgIPASTgc" title="Vídeo da sessão S02E06" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
-Campanha: Mutantes Coronado City
-Data: 2026-07-10
-Nome da Sessão: Entre Portais e Realidades Distorcidas
-Narrador: Roque
-Personagens: [[Personagens/Greeze|Greeze]], [[Personagens/Phoenix|Phoenix]], [[Personagens/Nala|Nala]], [[Personagens/Marianne|Marianne]], [[Personagens/Sofia|Sofia]], [[Personagens/Mael|Mael]], [[Personagens/Dante|Dante]], Avo
-Jogadores: Caio, Luiz, Fernando, Kojiro, Renzen, Diogo, Edilson, Dota
-Ouvintes: leoscra
+
+Personagens: [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Phoenix|Phoenix(Luiz)]], [[Personagens/Nala|Nala(Fernando)]], [[Personagens/Marianne|Marianne(Kojiro)]], [[Personagens/Sofia|Sofia(Renzen)]], [[Personagens/Mael|Mael(Diogo)]], [[Personagens/Dante|Dante(Edilson)]], Avo(Dota)
+
+Espectadores Participantes: leoscra
 
 ## RESUMO RÁPIDO
 
@@ -58,8 +53,6 @@ Edilson (Dante) e Luiz (Greeze) estão no escritório com Phoenix. Dante entra e
 - Avô de Nala e Mael (Avo) sofre metamorfose involuntária, rejuvenescendo, sangrando pelo nariz.
 - Phoenix, Greeze, Dante e Avo estão no epicentro da distorção; próximos passos envolvem tentar conter o caos ou escapar para espaço temporal.
 <!-- FIM_RESUMO_SESSAO -->
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/z4kgIPASTgc" title="Vídeo da sessão S02E06" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Roque: Fernando, tá, vamos continuar. Tu lembra que parou cara, tem muito tempo que você não joga? Obrigado por botar ordem na...
 Fernando: Oi! Mais especificamente Fernando, Luiz, Caio, Renzen e o Diogo... sumiu. E o Hoki, narrando.
