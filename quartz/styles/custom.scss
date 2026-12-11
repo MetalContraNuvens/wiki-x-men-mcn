@@ -101,10 +101,22 @@ a {
   outline-offset: 2px;
 }
 
-blockquote {
+/* Blockquote (NÃO vale para callouts: eles são <blockquote class="callout"> e
+   têm fundo/borda/padding próprios do Quartz — sem o :not(.callout) esta
+   regra apagava o fundo colorido do tipo, a borda do tipo e o padding do
+   callout, e ainda somava uma borda âmbar à esquerda). */
+blockquote:not(.callout) {
   border-left: 2px solid var(--tertiary);
   background: color-mix(in srgb, var(--lightgray) 55%, transparent);
   padding: 0.65rem 1rem;
+}
+
+/* Vídeos de sessão (YouTube 560x315, 16:9 — único iframe do conteúdo):
+   sem isto o iframe de 560px estoura a viewport no mobile. */
+article iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 
 /* Superfície elevada (#20262A): cabeçalho de tabela e blocos de código no tema escuro. */
@@ -126,13 +138,21 @@ blockquote {
 }
 
 /* Alertas (carmesim #CE5E67): só bordas, filetes e ícones em superfícies
-   elevadas — nunca texto corrido. Vale para os callouts de alerta no tema escuro. */
+   elevadas — nunca texto corrido. Vale para os callouts de alerta no tema escuro.
+   O título usa um carmesim um tom mais claro (#D9717A, 5.5:1 sobre o fundo
+   do callout) porque o #CE5E67 fica em 4.48:1 — abaixo do AA para texto. */
 [saved-theme="dark"] .callout[data-callout="failure"],
 [saved-theme="dark"] .callout[data-callout="danger"],
 [saved-theme="dark"] .callout[data-callout="bug"] {
-  --color: var(--fotolito-crimson);
+  --color: #d9717a;
   --border: #ce5e6744;
   --bg: #ce5e6710;
+}
+
+/* Exemplo no escuro: o roxo padrão do Quartz (#7A43B5, 2.8:1) não passa AA
+   sobre o fundo do callout — clareado para #A78BFA (6.6:1), mesmo matiz. */
+[saved-theme="dark"] .callout[data-callout="example"] {
+  --color: #a78bfa;
 }
 
 /* Alertas (carmesim #8C2D36): mesmo papel no tema claro. */
@@ -142,6 +162,43 @@ blockquote {
   --color: var(--fotolito-crimson);
   --border: #8c2d3644;
   --bg: #8c2d3610;
+}
+
+/* Cores de callout no tema claro (etapa 3, WCAG AA): as cores padrão do
+   Quartz são claras demais para o papel — o título ficava em 1.8–2.6:1.
+   Só o --color (título + ícone) foi escurecido, mantendo o matiz de cada
+   tipo; --border e --bg seguem as cores originais (tintas claras).
+   Medido sobre o fundo do callout: note 5.2:1, abstract 5.9:1, info/todo
+   5.7:1, tip 6.0:1, success 5.9:1, question 5.7:1, warning 5.7:1.
+   failure/danger/bug (5.97:1), example (4.69:1) e quote (5.27:1) já
+   passam e não foram tocados. */
+[saved-theme="light"] .callout[data-callout="note"] {
+  --color: #1d4ed8;
+}
+
+[saved-theme="light"] .callout[data-callout="abstract"] {
+  --color: #075985;
+}
+
+[saved-theme="light"] .callout[data-callout="info"],
+[saved-theme="light"] .callout[data-callout="todo"] {
+  --color: #155e75;
+}
+
+[saved-theme="light"] .callout[data-callout="tip"] {
+  --color: #115e59;
+}
+
+[saved-theme="light"] .callout[data-callout="success"] {
+  --color: #065f46;
+}
+
+[saved-theme="light"] .callout[data-callout="question"] {
+  --color: #92400e;
+}
+
+[saved-theme="light"] .callout[data-callout="warning"] {
+  --color: #9a3412;
 }
 
 /* Teste A/B (etapa 2) — Newsreader venceu para a prosa (transcrição longa de
