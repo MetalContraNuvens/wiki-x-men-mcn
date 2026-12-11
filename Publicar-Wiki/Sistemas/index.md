@@ -15,6 +15,7 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 - [[Sistemas/Resolução de Cenas/Testes|Testes]] — rolagem básica, graus de sucesso e a escada de dificuldade.
 - [[Sistemas/Resolução de Cenas/Combate|Combate]] — estrutura de turnos, economia de ações, iniciativa, intenções e manobras.
 - [[Sistemas/Resolução de Cenas/Intriga|Intriga]] — fluxo de cena social, tratamento, valor de postura e manobras de influência.
+- [[Sistemas/Resolução de Cenas/Dificuldade Super Heroica|Dificuldade Super Heroica]] — dificuldades além do Heroico (21): 27, 33, 39 e 45, e o custo de Desgaste por nível.
 
 ### Qualidades
 
