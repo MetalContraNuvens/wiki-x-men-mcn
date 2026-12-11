@@ -371,7 +371,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### AUSTERO
 >
-> _Exige [[Sistemas/Qualidades Fortuna|Autoridade]]_
+> _Exige [[Sistemas/Qualidades Fortuna#autoridade|Autoridade]]_
 >
 > _Você possui uma postura e modo de falar único trazendo confiança e força em suas palavras. Pessoas tendem a seguir as suas ordens e temer o seu julgo._
 >
@@ -379,7 +379,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### CONTOS HERÓICOS
 >
-> _Exige [[Sistemas/Qualidades Fortuna|Famoso]]_
+> _Exige [[Sistemas/Qualidades Fortuna#famoso|Famoso]]_
 >
 > _Você pode distrair plateias por muito tempo contando suas histórias._
 >
@@ -403,7 +403,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### INCISIVO
 >
-> _Exige [[Sistemas/Qualidades Fortuna|Autoridade]]_
+> _Exige [[Sistemas/Qualidades Fortuna#autoridade|Autoridade]]_
 >
 > _Sua forma de falar denota simultaneamente sensatez e alarmismo tornando o peso de suas palavras inegável._
 >
@@ -419,7 +419,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### PRESENÇA ESTONTEANTE
 >
-> _Exige [[Sistemas/Qualidades Fortuna|Atraente]], Provocar 1B_
+> _Exige [[Sistemas/Qualidades Fortuna#atraente|Atraente]], Provocar 1B_
 >
 > _Há um magnetismo intrínseco em seu ser que desperta emoções poderosas e tudo aquilo que é tratado pela razão parece lentamente desvanecer a sua presença._
 >
