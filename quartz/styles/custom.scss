@@ -1,21 +1,58 @@
 @use "./variables.scss" as *;
 
-:root {
-  --mcn-neon-cyan: #00d4e6;
-  --mcn-neon-green: #9bff60;
-  --mcn-neon-pink: #ff3e7a;
+/* Fotolito de Chuva — Chumbo, Papel & Sódio (1997), etapa 1 (tema escuro).
+   Tokens de cor vivem em quartz.config.yaml (darkMode); aqui ficam só os
+   tokens sem papel no tema do Quartz e a atmosfera do tema escuro. */
+[saved-theme="dark"] {
+  --fotolito-surface-2: #20262a;
+  --fotolito-crimson: #ce5e67;
 }
 
-body {
-  background-image:
-    radial-gradient(ellipse at 12% 0%, rgba(0, 212, 230, 0.07), transparent 42rem),
-    linear-gradient(rgba(255, 255, 255, 0.012) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.012) 1px, transparent 1px);
-  background-size:
-    auto,
-    36px 36px,
-    36px 36px;
-  background-attachment: fixed;
+/* Atmosfera do tema escuro: micro-grão SVG estático fora da coluna de
+   leitura + vinheta leve. Nada de glitch, scanlines, flicker ou glassmorphism.
+   A máscara deixa o centro (~840px, a coluna de leitura) limpo: grão só nas margens. */
+[saved-theme="dark"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  opacity: 0.05;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    #000 0,
+    #000 calc(50% - 470px),
+    transparent calc(50% - 420px),
+    transparent calc(50% + 420px),
+    #000 calc(50% + 470px),
+    #000 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    #000 0,
+    #000 calc(50% - 470px),
+    transparent calc(50% - 420px),
+    transparent calc(50% + 420px),
+    #000 calc(50% + 470px),
+    #000 100%
+  );
+}
+
+[saved-theme="dark"] body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 58%, rgba(0, 0, 0, 0.16) 100%);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  [saved-theme="dark"] body::before,
+  [saved-theme="dark"] body::after {
+    display: none;
+  }
 }
 
 h1,
@@ -31,13 +68,11 @@ h1 {
 
 a {
   text-underline-offset: 0.2em;
-  transition:
-    color 140ms ease,
-    text-shadow 140ms ease;
+  transition: color 140ms ease;
 }
 
-a:hover {
-  text-shadow: 0 0 12px color-mix(in srgb, var(--secondary) 45%, transparent);
+[saved-theme="dark"] a:hover {
+  color: var(--tertiary);
 }
 
 blockquote {
@@ -46,8 +81,23 @@ blockquote {
   padding: 0.65rem 1rem;
 }
 
-.page-title a {
-  text-shadow: 0 0 14px color-mix(in srgb, var(--secondary) 30%, transparent);
+/* Superfície elevada (#20262A): cabeçalho de tabela e blocos de código no tema escuro. */
+[saved-theme="dark"] thead {
+  background-color: var(--fotolito-surface-2);
+}
+
+[saved-theme="dark"] pre {
+  background-color: var(--fotolito-surface-2);
+}
+
+/* Alertas (carmesim #CE5E67): só bordas, filetes e ícones em superfícies
+   elevadas — nunca texto corrido. Vale para os callouts de alerta no tema escuro. */
+[saved-theme="dark"] .callout[data-callout="failure"],
+[saved-theme="dark"] .callout[data-callout="danger"],
+[saved-theme="dark"] .callout[data-callout="bug"] {
+  --color: var(--fotolito-crimson);
+  --border: #ce5e6744;
+  --bg: #ce5e6710;
 }
 
 /* Transcrições de sessão: preserva as quebras de linha do Markdown */
