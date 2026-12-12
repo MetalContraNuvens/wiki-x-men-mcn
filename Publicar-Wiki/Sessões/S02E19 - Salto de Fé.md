@@ -1491,3 +1491,5 @@ Roque: essa torre, mas vai falar esse lixão aí especificamente, esse ferro vel
 > **NPCs apenas citados:** Padre Kevin King, Woodrow
 >
 > **Personagens de jogador que não participaram mas foram citados:** [[Personagens/Phoenix|Phoenix]]
+
+![Joane em um café](../imagens/Sessões/joane-cafe.jpg)
