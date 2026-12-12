@@ -178,6 +178,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Receba +1R1 para cada graduação em Encantar nos testes de Lidar com Animais. Animais tendem a oferecer um nível de tratamento a cima do normal.
 >
+
 > [!note]- 🔤 Idioma
 > ### CONFUNDIR
 >

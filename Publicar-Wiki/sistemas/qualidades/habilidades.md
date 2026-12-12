@@ -55,7 +55,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Ao rolar um teste de **Agilidade**, receba +1R1 igual a metade da sua graduação em **Agilidade**. Além disso aumente seu **Passivo de Equilíbrio** em um valor igual a sua graduação de **Percepção**.
 >
-
 > ### ACROBATA
 >
 > _Exige [[#ágil|ÁGIL]], Acrobacia 1B_
@@ -64,6 +63,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Transforme todos os dados bônus de **Acrobacia** em dados de teste.
 >
+
 > [!note]- 🏋️ Atletismo
 >
 > ### ATLETA NATO
@@ -117,7 +117,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Se alguém usar **Lógica** para desvendar uma trama em que você está envolvido e não superar também sua **Lógica Passiva**, mesmo quando bem sucedido contra a dificuldade padrão para entender a trama, jamais compreenderá suas ações. Além disso, caso um jogador queime 1PD para passar neste teste, você pode fazer um teste Entrópico de **Astúcia com Lógica** para Negar os efeitos de um Ponto de Destino queimado por outro personagem.
 >
-
 > ### PALÁCIO MENTAL
 >
 > _Exige [[#memória-eidética|MEMÓRIA EIDÉTICA]], Astúcia 6_
@@ -126,6 +125,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Você pode testar **Percepção** em qualquer cena acontecida há mais de um dia (role primeiro um teste de memória caso o Narrador considere necessário). Esta qualidade não permite que você role novamente um teste caso já tenha rolado.
 >
+
 > [!note]- 💉 Cura
 >
 > ### CURANDEIRO
@@ -182,7 +182,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Ao rolar um teste de **Mesclar**, receba +1R1 igual a sua graduação na especialidade **Mesclar**. Além disso, aumente seu **Passivo** de **Mesclar** em um valor igual a sua graduação em **Ladinagem**.
 >
-
 > ### FIGURA OCULTA
 >
 > _Exige [[#rosto-na-multidão|ROSTO NA MULTIDÃO]], Mesclar 1B_
@@ -191,6 +190,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Mesclar**.
 >
+
 > [!note]- 🗝️ Ladinagem
 >
 > ### RATO DAS RUAS
@@ -247,7 +247,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Você pode rolar novamente uma quantidade de resultados 1 em um teste de **Sobrevivência** igual à metade da sua graduação em **Sobrevivência**. Além disso, você pode resistir a testes de Desgaste de Viagem com o seu **Passivo de Coletar** ao invés do seu **Passivo de Resistência**.
 >
-
 > ### ESPECIALISTA EM TERRENO
 >
 > _Exige [[#sobrevivencialista|SOBREVIVENCIALISTA]], Sobrevivência 1B_
@@ -264,6 +263,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Você pode fazer um teste de Conhecimento com Orientar-se transformando todos os **B**s em **D**s para se guiar apenas pelo seu noturno. *(Frase truncada na referência — ver issue #93.)*
 >
+
 > [!note]- 👑 Status
 >
 > ### BUROCRATA
@@ -285,7 +285,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Ao rolar um teste de **Vitalidade**, receba +1R1 igual a sua graduação na especialidade **Vitalidade**. Além disso, aumente seu **Passivo de Resistência** em um valor igual a sua graduação de **Atletismo**.
 >
-
 > ### RECUPERAÇÃO MILAGROSA
 >
 > _Exige [[#saúde-de-ferro|SAÚDE DE FERRO]], Vitalidade 2B_
@@ -294,6 +293,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Você pode ignorar metade das penalidades dos **Ferimentos** (arredondado para cima) e uma **Lesão** (-1D) em seu teste de **Vigor com Vitalidade** para curar-se.
 >
+
 > [!note]- 🔥 Vontade
 >
 > ### CORAGEM IRRACIONAL
