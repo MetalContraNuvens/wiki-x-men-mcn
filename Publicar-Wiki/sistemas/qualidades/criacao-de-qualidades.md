@@ -108,6 +108,12 @@ A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expan
 - **Graduação irrelevante para o efeito:** quando elevar a graduação não torna o efeito mais forte, vale o patamar base, sem redução. Ex.: SONHO REPARADOR exige Convencer 2B — ter 3B ou 4B não alteraria o efeito, e o jogador não tem incentivo da própria qualidade para elevar Convencer.
 - **Mínimo 1:** qualidades que adicionam ou transformam a graduação (transformam B em D, transformam dados bônus em dados de teste, somam a graduação a um valor) exigem no mínimo 1B na graduação envolvida, para que o efeito sempre conceda um benefício e não precise prever o caso de 0B no texto. Ex.: Teimoso exige 1B em Dedicação — com 1B no mínimo, ele ganha 2 em Compostura.
 
+- **Exemplos fora de Poderes (Habilidades, Sociais e Fortuna):**
+    - **Patamar inicial:** [[sistemas/qualidades/habilidades#ágil|ÁGIL]] exige Agilidade 4 e [[sistemas/qualidades/habilidades#astuto|ASTUTO]] exige Astúcia 4 — o patamar de atributo com que uma qualidade de Habilidade começa.
+    - **Incentivo de efeito e Mínimo 1:** [[sistemas/qualidades/habilidades#acrobata|ACROBATA]] exige [[sistemas/qualidades/habilidades#ágil|ÁGIL]] e Acrobacia 1B, porque transforma os dados bônus de Acrobacia em dados de teste; [[sistemas/qualidades/habilidades#memória-eidética|MEMÓRIA EIDÉTICA]] exige [[sistemas/qualidades/habilidades#astuto|ASTUTO]] e Memória 1B, porque transforma B em D nos testes de Memória. Nos dois casos a graduação envolvida amplia diretamente o efeito, então o requisito cai para 1B — o mínimo para o efeito sempre conceder benefício — e a qualidade R1 da especialidade é nomeada no requisito.
+    - **Escalonamento por cadeia:** [[sistemas/qualidades/fortuna#sinistro|SINISTRO]] exige Atletismo/Manipulação 4 e Intimidar 1B; [[sistemas/qualidades/fortuna#casca-grossa|CASCA GROSSA]], que exige [[sistemas/qualidades/fortuna#sinistro|SINISTRO]], sobe o patamar para Atletismo 5 e Resistência 2B.
+    - **Exceções das Sociais:** [[sistemas/qualidades/sociais#carismático|CARISMÁTICO]] exige Persuasão 3 e Manipulação 3, abaixo do patamar usual — exceção válida somente nas qualidades Sociais. [[sistemas/qualidades/fortuna#atraente|ATRAENTE]] transforma B em D em duas especialidades de Intriga (Charme ou Seduzir) sem exigir 1B nelas, como algumas qualidades Sociais; fora das Sociais, transformar B em D exige a qualidade R1 e o Mínimo 1B, como em [[sistemas/qualidades/habilidades#memória-eidética|MEMÓRIA EIDÉTICA]].
+
 #### 5. Regra por Categoria: Raízes, Habilidades e Marciais
 
 - **A categoria determina a regra:** a categoria de uma qualidade determina qual regra de requisito se aplica a ela. As categorias relevantes incluem Qualidades de Poder, Herança, Habilidades e Marciais, entre outras.
@@ -115,6 +121,11 @@ A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expan
 - **Habilidades:** começam com 4 de Atributo ou 2 de Especialidade (ou 1B quando há incentivo de graduação, conforme o item 4).
 - **Marciais:** exigem sempre, ao mesmo tempo, um Atributo e uma Especialidade. Começam com 4 de Atributo e 1B de Especialidade.
 - **Escalonamento por nível:** a partir do patamar inicial, todas as evoluções, quando pedem atributo ou especialidade, pedem um a mais do que o nível anterior pedia — mesmo quando "trocam" a especialidade ou o atributo. Ex.: em Marciais, DIPLOMATA CAUTELOSO exige Empático e Astúcia 5 — é nível 2 (exige uma qualidade de nível 1); mesmo que o nível 1 peça Empatia, o nível 2 mudar para Astúcia não impede que exija 5.
+
+- **Exemplos fora de Poderes (Habilidades, Sociais e Fortuna):**
+    - **Árvore linear:** [[sistemas/qualidades/fortuna#casca-grossa|CASCA GROSSA]] exige uma única qualidade prévia, [[sistemas/qualidades/fortuna#sinistro|SINISTRO]], além de atributo e especialidade; [[sistemas/qualidades/fortuna#técnico|TÉCNICO]] exige [[sistemas/qualidades/fortuna#ofício|OFÍCIO]] com Conduzir e Sobrevivência 5. Nenhuma das duas exige duas qualidades — duas raízes são exclusivas de Poder e Herança.
+    - **Começo das Habilidades:** [[sistemas/qualidades/habilidades#ágil|ÁGIL]] começa no patamar de Atributo 4; [[sistemas/qualidades/habilidades#acrobata|ACROBATA]] ilustra o começo por 1B quando há incentivo de graduação.
+    - **Exceções sem requisito:** [[sistemas/qualidades/habilidades#sortudo|SORTUDO]], [[sistemas/qualidades/habilidades#talentoso|TALENTOSO]] e [[sistemas/qualidades/fortuna#atraente|ATRAENTE]] não têm requisito algum — são exceções expressas, não modelo para qualidades novas.
 
 ---
 
