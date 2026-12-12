@@ -18,6 +18,10 @@ Após a missão com os Morlocks, Sofia ganha popularidade na Academia X enquanto
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 
 Dias após a missão no abrigo dos Morlocks, a rotina na Academia X e na Torre X segue com repercussões. Sofia (Renzen) percebe sua popularidade repentina: alunos a reconhecem como "Neon, a garota dos portais". No refeitório, sua amiga Beatriz "Trixie" Armani — herdeira da grife Armani, bioluminescente e fofoqueira — a bombardeia de perguntas sobre a missão. Sofia abre um portal para a cela 7 da X-Corp e traz Clara Grave (a "menina peixe") para almoçar com elas; Trixie entende a situação e leva comida extra. O intervalo termina e Sofia volta às aulas, usando portais para não se atrasar.
@@ -41,7 +45,15 @@ De volta ao corredor dos esgotos (portal permanente do quarto de Marianne), o gr
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
 Alec propõe recuar pelo portal e deixar Arthur "passar por isso" (autoculpa consumida pelo fogo), confiando no processo. Dante e Kojiro concordam em recuar. A sessão encerra com o grupo no corredor, portal rachando, chama crescendo, Arthur em crise, e a próxima sessão começará com a iniciativa de fuga dele e a reação da equipe.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Quer fazer zonra, Renzen?
 Renzen: Jogo dia 25 do 9, o Roque não deu balão, numa sexta feira milagre, jogando Bruno, Renzen, provavelmente Kojiro, provavelmente Eddie, e provavelmente Luiz.
@@ -2350,3 +2362,5 @@ Kojiro: Eu acho que nós três conseguimos fazer alguma coisa, tá tudo bem.
 Roque: Sim, tem muitas coisas que fazer, mas vamos sair da gravação aí.
 Bruno: Mas eu acho que no primeiro momento é isso.
 Edilson: Aham.
+
+</details>

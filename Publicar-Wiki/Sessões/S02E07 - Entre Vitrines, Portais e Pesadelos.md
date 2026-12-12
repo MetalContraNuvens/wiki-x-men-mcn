@@ -18,6 +18,10 @@ Alec chega atrasado à after-party no Compeq Plaza, território neutro das megac
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 
 A sessão retoma três núcleos narrativos paralelos. Alec, após a Fundição Guilhotina onde mimetizou poderes de Marianne, Sofia e Gris, reflete no táxi sobre o perigo de expor mutantes ao levá-los para a "vitrine" corporativa do Compeq Plaza. Ele decide não tirar ninguém do armário, mantendo sua postura de usar a metáfora mutante nas músicas sem expor indivíduos.
@@ -40,7 +44,15 @@ Nala entra no mundo dos sonhos; seu castelo expandiu com a mudança de apartamen
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
 Alec permanece no Compeq Plaza para falar com a jornalista a pedido de Vicky. Marianne e Sofia continuam no cativeiro; três garotas resgatadas, Shadow como aliado, mas dezenas de Garras de Tigre no bairro e mais prisioneiras. Combate iminente com novos inimigos armados. Nala acorda no dia seguinte, abalada pela descoberta da duplicidade de Simone/Valerie, mas segue para refeitório e rotina de trabalho/estudo na X-Corp.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Vamos lá. Renzen, faça as zonas. Bruno, Fernando e Renzen, Kojiro, é isso. Tá. Vamos começar contigo, Bruno, porque tu ficou mais para trás.
 Renzen: é dia 15 do 7, jogando X-Men, narrando o Roque eu não faço ideia de quem tá jogando realmente hoje, por isso que eu falei X-Men, pode continuar hahaha
@@ -1415,3 +1427,5 @@ Kojiro: Tá vindo.
 Roque: ...
 Kojiro: Tá vindo.
 Roque: ...
+
+</details>

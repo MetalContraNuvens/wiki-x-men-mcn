@@ -18,6 +18,10 @@ A sessão retoma o camarim após o show, onde a normalidade dos mutantes ruiu. J
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 
 Roque faz a recapitulação: a "normalidade" de cada personagem desmoronou. Greeze planejava investigação discreta, mas descobriu que a irmã Marianne é mutante e está cercado por outros portadores de GNX. Alec esperava retorno triunfal, mas percebeu a periculosidade das mutações ao redor. Sofia, acostumada a mutantes como segredo, vê a questão discutida abertamente. O guitarrista Julian Vane invade o camarim para "resgatar" Alec, mas trava ao perceber a atmosfera estranha.
@@ -35,7 +39,15 @@ Marianne liga para Sofia (que não atende), deixa recado pedindo desculpas. Sofi
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
 O grupo se separa: Alec volta ao camarim e planeja ir ao Compeque Plaza discretamente (testa portal para sala de reuniões, vê câmeras, desiste e vai de táxi). Greeze volta para o apartamento de Marianne, conversam sobre o futuro, ele promete ajudar a arrumar roupa para o evento. Marianne decide ligar para Sofia no mesmo dia. A sessão encerra com os personagens ponderando os desafios futuros e a crescente necessidade de união diante da ameaça de exposição.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Renzen: Seção dia 23 do 6, jogo de Mutantes Caminho do Coração, Roque mestrando, jogando Kojiro, Caio, Bruno e Renzen. Kojiro é opcional, ele aparece se puder. Física, o que que é isso?
 Roque: Beleza. Tá, eu vou recordar aqui, né, o primeiro, né, recordar quando o jogo parou, porque tem muito tempo que vocês não jogam, e porque eu já tenho uma ideia até do nome desse capítulo, o Ayaki me ajudou e colocou esse roteiro como entre as ruínas da normalidade, porque o jogo de hoje vai celebrar justamente isso, vocês estão já nas ruínas do que era a vida normal de vocês.
@@ -1817,6 +1829,8 @@ Kojiro: Tchau, Sofia. E eu te ligo. Pronto. Agora pode ser. Caralho, um moleque 
 Renzen: Você me pergunta porque ele não tira dúvida mais importante.
 Kojiro: com todos os bifes. Porra, Ren.
 Roque: ...
+
+</details>
 
 > [!note]- Personagens citados nesta sessão
 >

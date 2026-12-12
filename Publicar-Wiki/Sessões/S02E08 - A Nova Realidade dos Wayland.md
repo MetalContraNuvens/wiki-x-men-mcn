@@ -20,6 +20,9 @@ Nala inicia sua rotina na Academia X, onde compreende a extensão de seus podere
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Nala desperta em seu novo apartamento em Heywood, um bairro de classe média que representa uma grande evolução em relação à ocupação onde morava na Pacífica. Após o café da manhã com sua mãe, Mari Lúcia, que expressa preocupação com o futuro de Mael, Nala decide pegar um táxi para o trabalho para evitar a ansiedade que multidões lhe causam. Durante o trajeto, o taxista compartilha detalhes sobre a forte presença latina no bairro, a atuação da gangue dos Valentinos e indica sua esposa, Rosa, que trabalha em uma escola local, como um contato para ajudar na educação do irmão mais novo de Nala.
 
@@ -30,7 +33,15 @@ Na ala médica do quinto andar, Nala reencontra Baixin Valois, que está em coma
 Enquanto isso, no porto offshore de Coronado, Mael encontra seu mentor Viktor, O Tritão, que discursa sobre a iminente guerra entre mutantes e corporações como a Night Corp. Viktor guia Mael pelos galpões até o "Estômago da Baleia", uma área subterrânea e parcialmente inundada onde ocorrem lutas clandestinas. Lá, Mael conhece o Ogro, o campeão verde da arena que prefere viver escondido no subsolo a ser tratado como um monstro no mundo exterior.
 
 Para treinar os poderes de Mael longe dos satélites corporativos, Viktor o leva ao mar em um pequeno barco de pesca. Mael testa seus limites ao levitar a mais de trezentos metros de altura, convocando uma forte tempestade e manipulando as nuvens para criar um nevoeiro de ocultação. O treinamento reforça a conexão de Mael com suas habilidades climáticas e a filosofia de sobrevivência transmitida por seu mentor.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: No dia 24 dos 7, jogo do Diogo do Fernando, de mutantes. O nome da sessão, pra IA facilitar o trabalho da IA e não botar um nome maluco, o nome da sessão é a nova realidade dos Wayland, já que só tem o Wayland jogando hoje. Vamos lá, Fernanda?
 Fernando: e é muito melhor. Eu vou me arrumar, mas eu não vou com
@@ -564,3 +575,5 @@ Roque: Então, o nevoeiro vai levantar independente do grau que você tirar pelo
 Diogo: é como eu não vou rolar cinco tão cedo por causa com esse sucesso esses dados que eu tenho
 Roque: Para essa situação. No 5, é obstrução total. Divisão. Então, vem o ponto, né? Esse teu teste, ele pode ficar melhor. Esse mais dois que vocês ganham, é o nível inicial. Ele está te treinando, mesmo que você treine só o que você já saiba fazer, não esteja tentando fazer um poder novo, é impossível a gente upar isso depois, para você ganhar mais do que só dois. Entendeu? Mas aí, gente, isso é conversa para depois, eu vou encerrar aqui, porque já é meia noite e 10. Vamos lá.
 Diogo: é eu falo com ele que eu vou ter
+
+</details>
