@@ -8,7 +8,7 @@ aliases: []
 
 ## X-Corp
 
-![Torre X no Centro Corporativo](imagens/torre-x.png)
+![Torre X no Centro Corporativo](imagens/Facções/torre-x.png)
 
 Ligada a Elias Ward, conhecido como Senhor X. Atua em mídia, tecnologia óptica e vigilância. Protege mutantes por meio de camuflagem financeira, dados e apaziguamento; seu vocabulário inclui “Portadores do Gene X”, “Homo superior” e “Dons”.
 

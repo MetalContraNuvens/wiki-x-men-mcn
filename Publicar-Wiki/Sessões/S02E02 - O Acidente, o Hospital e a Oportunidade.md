@@ -2044,4 +2044,4 @@ tem que ser uma cena forte. >> Não, imagina, com certeza.
 >
 > **Personagens de jogador que não participaram mas foram citados:** Nenhum.
 
-![Arcano em quadrinhos de luta](../imagens/arcano-quadrinhos-luta.jpg)
+![Arcano em quadrinhos de luta](../imagens/Sessões/arcano-quadrinhos-luta.jpg)

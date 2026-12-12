@@ -479,6 +479,6 @@ Roque: Move lá pro... Eu não posso te arrastar.
 >
 > **Personagens de jogador que não participaram mas foram citados:** Nenhum.
 
-![Mael treinando com Tritão na barragem](../imagens/mael-treino-tritao-barragem.png)
+![Mael treinando com Tritão na barragem](../imagens/Sessões/mael-treino-tritao-barragem.png)
 
-![Primeiro voo do Mael](../imagens/atmos-primeiro-voo.png)
+![Primeiro voo do Mael](../imagens/Sessões/atmos-primeiro-voo.png)

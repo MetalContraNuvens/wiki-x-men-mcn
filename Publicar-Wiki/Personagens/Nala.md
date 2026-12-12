@@ -7,7 +7,7 @@ aliases:
 
 # Nala Wayland
 
-![Nala Wayland — Oneira](../imagens/nala-oneira-ficha.jpg)
+![Nala Wayland — Oneira](../imagens/Personagens/nala-oneira-ficha.jpg)
 
 Desde muito cedo, Nala Wayland aprendeu que o silêncio não era vazio.
 Era convite.

@@ -1711,4 +1711,4 @@ Renzen: Porque foi um buchido.
 >
 > **Personagens de jogador que não participaram mas foram citados:** [[Personagens/Greeze|Greeze]], [[Personagens/Mael|Mael]], [[Personagens/Marianne|Marianne]]
 
-![Bastien internado](../imagens/bastien-internado.png)
+![Bastien internado](../imagens/Sessões/bastien-internado.png)
