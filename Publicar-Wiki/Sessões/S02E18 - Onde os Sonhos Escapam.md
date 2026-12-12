@@ -331,7 +331,7 @@ Bruno: Isso gasta duas ações. Primária e secundária. Uhum.
 Roque: e secundária. Fala curta é quando você pode expressar algo e apontar algo na cena. Como... Se ela fuja pelo portal, isso é uma fala curta. Agora se elas só fujam, é exclamação.
 Bruno: Tá.
 Roque: Vamos ver, rola aí o primeiro teste.
-Bruno: Eu vou fazer uma de fugir mesmo. Foda-se. E aí a fala vai ser curta, vai ser isso. Recuem. E aí eu explico lá quando a gente recuar. O quarto não é Nex Corp, cara?
+Bruno: Eu vou fazer uma de fugir mesmo. Foda-se. E aí a fala vai ser curta, vai ser isso. Recuem. E aí eu explico lá quando a gente recuar. O quarto não é X-Corp, cara?
 Roque: E você, Dante, tu declarou que tu botaria a máscara aqui no notebook LME. Você botaria uma máscara de proteção. E focarei a sua atenção e observar a malha, porque você quer se defender. Eu entendo que esse teste aqui é para se defender. Você estaria olhando o teste que ele vai fazer.
 Edilson: Eu não lembro mal o que é que eu queria fazer, não. Mas se eu botei a máscara é porque eu pretendia ficar.
 Roque: Avaliando como a matéria é que tu estava avaliando. Tu quer olhar o teste dele. Eu olharia a malha

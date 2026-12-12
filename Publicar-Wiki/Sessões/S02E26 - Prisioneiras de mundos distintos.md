@@ -14,7 +14,7 @@ Personagens: [[Personagens/Greeze|Greeze(Caio)]], [[Personagens/Marianne|Mariann
 
 ## RESUMO RÁPIDO
 
-O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante. No nivelamento conduzido por Lin Mei, Eva, a Mímica, mostra corpo elástico e regeneração rápida, e a sessão termina com Renzen abrindo um portal para um quarto sem computador, fora da NexCorp.
+O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante. No nivelamento conduzido por Lin Mei, Eva, a Mímica, mostra corpo elástico e regeneração rápida, e a sessão termina com Renzen abrindo um portal para um quarto sem computador, fora da X-Corp.
 
 ## RESUMO COMPLETO
 
@@ -28,7 +28,7 @@ A sessão começa com Stephanie em estado crítico, em coma e sob cirurgia. Juli
 
 ### 2. DESENVOLVIMENTO CRONOLÓGICO E CONFLITOS
 
-A sessão abre com Stephanie em estado crítico na Trauma Team, em coma e em cirurgia, com alto risco de morte. Julian Vane exige acesso para resgatá-la, e Alec usa tecnopatia para obter os relatórios médicos, enquanto Vicky, empresária dele, liga e circulam boatos de que a Arasaka quer apagar o grupo. Joane guia o grupo por um caminho escondido entre as casas até uma abadia improvisada, onde os inquisidores Pedro e Kevin mantêm registros de pagamentos e o sapato do garoto queimado. Renzen cai no escuro, ouve grilhões e chega às celas vazias. Na última cela está Eva, noviça dada como saída em missão, congelada no tempo, presa há mais de um mês. Joane não sabia que ela era mutante, e o grupo decide retirá-la dali na hora. No nivelamento conduzido por Lin Mei, Eva, a Mímica, revela uma única mutação, nível 1: corpo elástico, resistente a contusão, regenera cortes em turnos e sente dor. Criada para ser estrela de circo, foi vendida, resistiu, e os captores cortaram um dedo dela como punição, dedo que cresceu de volta. O grupo respeita o protocolo do Sr. X e não ultrapassa os limites éticos dos testes. Em paralelo, Alec treina a assimilação dos talentos da banda de Julião, Otto e Bart. A sessão termina no meio da ação: Renzen abre um portal para um quarto de menina arrumado e escuro, sem computador, ao contrário de todos os quartos da NexCorp, e tenta enviar Eva para lá.
+A sessão abre com Stephanie em estado crítico na Trauma Team, em coma e em cirurgia, com alto risco de morte. Julian Vane exige acesso para resgatá-la, e Alec usa tecnopatia para obter os relatórios médicos, enquanto Vicky, empresária dele, liga e circulam boatos de que a Arasaka quer apagar o grupo. Joane guia o grupo por um caminho escondido entre as casas até uma abadia improvisada, onde os inquisidores Pedro e Kevin mantêm registros de pagamentos e o sapato do garoto queimado. Renzen cai no escuro, ouve grilhões e chega às celas vazias. Na última cela está Eva, noviça dada como saída em missão, congelada no tempo, presa há mais de um mês. Joane não sabia que ela era mutante, e o grupo decide retirá-la dali na hora. No nivelamento conduzido por Lin Mei, Eva, a Mímica, revela uma única mutação, nível 1: corpo elástico, resistente a contusão, regenera cortes em turnos e sente dor. Criada para ser estrela de circo, foi vendida, resistiu, e os captores cortaram um dedo dela como punição, dedo que cresceu de volta. O grupo respeita o protocolo do Sr. X e não ultrapassa os limites éticos dos testes. Em paralelo, Alec treina a assimilação dos talentos da banda de Julião, Otto e Bart. A sessão termina no meio da ação: Renzen abre um portal para um quarto de menina arrumado e escuro, sem computador, ao contrário de todos os quartos da X-Corp, e tenta enviar Eva para lá.
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
 
@@ -1064,7 +1064,7 @@ Roque: costa pra você, se afastando, tu teria que fazer um porta longínquo a a
 Renzen: Eu não sei que quarto é aquele, né? Não é da cara?
 Roque: percepção com notar pra te falar mais coisas que você saberia delir. Desafiador apenas. Um grau.
 Renzen: Dificuldade?
-Roque: Você não reconhece o quarto, só parece que ele tá completamente vazio e não usado algum tempo. É, a janela tá fechada. Você percebe que o quarto não tem um computador, mas isso te diz uma coisa, porque até onde você viu todos os quartos do NexCorp tinha um computador.
+Roque: Você não reconhece o quarto, só parece que ele tá completamente vazio e não usado algum tempo. É, a janela tá fechada. Você percebe que o quarto não tem um computador, mas isso te diz uma coisa, porque até onde você viu todos os quartos do X-Corp tinha um computador.
 Renzen: Eu imagino que teoricamente eu possa ter aberto pro quarto dela na casa dela.
 Roque: É possível? E aqui tu vai fechar esse? Agora tu aumenta a dificuldade pra fazer um pouco
 Renzen: Tá, não é para aí que eu quero ir aí. Eu fecho esse e abro o portal na frente dela. Para eu mandá-la pro quarto dela. Ah não, se vamos continuar depois eu vou abrir o meu quarto pro Guiice.
