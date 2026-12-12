@@ -1,8 +1,6 @@
 ---
 title: Equipamentos
 description: Índice de equipamentos da campanha, por categoria.
-aliases:
-  - "equipamentos"
 ---
 
 # Equipamentos
