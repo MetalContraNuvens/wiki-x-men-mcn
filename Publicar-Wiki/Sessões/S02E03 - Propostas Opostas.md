@@ -464,3 +464,7 @@ Roque: Move lá pro... Eu não posso te arrastar.
 > **NPCs apenas citados:** Santorua, Hale, Ward
 >
 > **Personagens de jogador que não participaram mas foram citados:** Nenhum.
+
+![Mael treinando com Tritão na barragem](../imagens/mael-treino-tritao-barragem.png)
+
+![Primeiro voo do Mael](../imagens/atmos-primeiro-voo.png)
