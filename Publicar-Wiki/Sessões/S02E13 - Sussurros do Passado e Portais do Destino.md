@@ -1207,3 +1207,5 @@ Bruno: Legado de meme, que se foda.
 Roque: A jaluz. Esse foda-se é a jaluz. Vamos lá.
 
 </details>
+
+![Greeze de moto sob luz neon](../imagens/Sessões/greeze-moto-neon.jpg)
