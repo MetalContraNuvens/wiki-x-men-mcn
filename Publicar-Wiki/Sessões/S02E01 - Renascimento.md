@@ -6,6 +6,8 @@ youtube: "https://www.youtube.com/watch?v=_1LQuX-ikUc"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-1"
 ---
 
+![Capa da sessão S02E01 — Renascimento](../imagens/capa-renascimento.png)
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_1LQuX-ikUc" title="Vídeo da sessão S02E01" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
