@@ -29,6 +29,10 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 
 - [[sistemas/sistema-de-legado|Sistema de Legado]] — como momentos memoráveis de sessão viram evolução de ficha: critérios, reconhecimento, proposta e adjudicação.
 
+### Gravidez
+
+- [[sistemas/sistema-de-gravidez|Sistema de Gravidez]] — fertilidade, concepção, gestação mês a mês, parto e os primeiros cuidados com o bebê.
+
 ### Defeitos
 
 - [[sistemas/defeitos/lista-de-desvantagens|Lista de Desvantagens]] — lista completa de desvantagens por nível, com seus defeitos.
