@@ -18,6 +18,10 @@ Nala acorda em Pacífica após um sonho lúcido com Mael e descobre que a mãe e
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 A sessão começa com Nala despertando em Pacífica após um sonho lúcido onde estabilizou a queda de Mael, combateu a asfixia de Zuri e trouxe a blusa do irmão do plano onírico como prova tátil. Ao acordar, nota a ausência do som da máquina de costura da mãe Mari Luce e a encontra vestida para sair, desesperada para procurar Mael. Nala convence a mãe (teste de Convencimento, 3 graus) a deixá-la ir à escola buscar informações, prometendo voltar antes do almoço.
 
@@ -36,7 +40,15 @@ A sessão começa com Nala despertando em Pacífica após um sonho lúcido onde 
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
 Nala aceita estágio e alojamento na X-Corp, com início no dia seguinte. Mael recusa a proposta corporativa, escolhe o caminho de resistência e treinamento com Viktor no Sindicato da Orla. A família fica dividida: Nala e mãe veem a chance de sair da pobreza e tratar Zuri; Mael prioriza autonomia mutante e proteção do avô, ciente de que sua recusa reduz pela metade o ganho familiar. O palco está armado para tensões futuras entre lealdade familiar, poder mutante e influência corporativa.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Vamos lá, dia 18 do 6, jogo do Fernando Diogo, tá, vamos lá, recapitulando, então, Fernando, a Nala Wayland já experimentou agora, né, bem a sua natureza mutante, ela já transcendeu ali a barreira do espaço anírico e o concreto.
 Fernando: Bom, primeiro eu vou me levantar e ir até o quarto do Zuri, tipo abrir a porta, na verdade fica aberta, né, mas eu vou me encostar assim, com o braço cruzado na batente da porta, pra observar ele um instante como que ele tá, Oneira.
@@ -456,6 +468,8 @@ Diogo: É. Só isso. Não, só quando o dono do prédio está lá, né?
 Roque: Mas beleza, vamos encerrar aqui então.
 Diogo: O máximo que eu posso fazer pelo meu banheiro é lavar ele rápido.
 Roque: Move lá pro... Eu não posso te arrastar.
+
+</details>
 
 > [!note]- Personagens citados nesta sessão
 >
