@@ -931,3 +931,5 @@ Luiz: Tá, entendi.
 </details>
 
 ![X Garden](../imagens/Sessões/x-garden.png)
+
+![Marianne, Nala e Sofia na X-Corp](../imagens/Sessões/marianne-nala-sofia-x-corp.jpg)
