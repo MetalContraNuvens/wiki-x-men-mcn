@@ -1441,3 +1441,7 @@ Bruno: Ótimo. Pra mim tá ótimo.
 Roque: tá, então vamos encerrar aqui
 
 </details>
+
+![HQ Arcano capa 7 - escritório](../imagens/Sessões/hq-arcano-capa-7-escritorio.jpg)
+
+![HQ Eco e Arcano](../imagens/Sessões/hq-eco-capa-eco-e-arcano.jpg)
