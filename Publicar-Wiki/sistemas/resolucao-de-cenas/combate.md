@@ -3,7 +3,7 @@ title: "Combate"
 description: "Regras padrão de combate, turnos, ações e manobras."
 aliases:
   - "Combate"
-  - ""Sistemas/Sistema de Combate""
+  - "Sistemas/Sistema de Combate"
   - "sistemas/resolução-de-cenas/combate"
 ---
 

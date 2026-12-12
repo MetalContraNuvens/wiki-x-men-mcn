@@ -2,7 +2,7 @@
 title: "Testes"
 description: Rolagem básica, graus de sucesso e a escada de dificuldade do sistema.
 aliases:
-  - "- "Sistemas/Testes Padrão"
+  - "Sistemas/Testes Padrão"
   - "Testes"
   - "sistemas/resolução-de-cenas/testes"
 

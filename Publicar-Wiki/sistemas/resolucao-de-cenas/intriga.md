@@ -3,7 +3,7 @@ title: "Intriga"
 description: "Regras de cena social, tratamento, postura e manobras de intriga."
 aliases:
   - "Intriga"
-  - ""Sistemas/Sistema de Intriga""
+  - "Sistemas/Sistema de Intriga"
   - "sistemas/resolução-de-cenas/intriga"
 ---
 
