@@ -930,4 +930,4 @@ Luiz: Tá, entendi.
 
 </details>
 
-![X Garden](../imagens/x-garden.png)
+![X Garden](../imagens/Sessões/x-garden.png)

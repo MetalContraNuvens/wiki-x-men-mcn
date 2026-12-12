@@ -7,7 +7,7 @@ aliases:
 
 # Mael Wayland
 
-![Mael Wayland](../imagens/mael-bg.png)
+![Mael Wayland](../imagens/Personagens/mael-bg.png)
 
 Mael Wayland nasceu no Haiti em 07/07/1981, numa época em que o país já rangia sob o peso da instabilidade e da promessa quebrada. Suas primeiras memórias não são de lugares, mas de sensações: o calor constante, o ar pesado antes da chuva, o silêncio tenso entre adultos que sabiam mais do que diziam. Ainda criança, aprendeu que o mundo podia mudar de forma brusca, sem aviso, e que sobreviver nem sempre era vencer — às vezes era apenas continuar.
 
@@ -26,7 +26,7 @@ Hoje, em 1997, Mael tem dezesseis anos e vive no limite entre mundos. Imigrante,
 Mael Wayland ainda não sabe quem é.
 Mas o céu, lentamente, parece lembrar.
 
-![Sonho da fúria ancestral de Mael](../imagens/mael-sonho-furia-ancestral.png)
+![Sonho da fúria ancestral de Mael](../imagens/Personagens/mael-sonho-furia-ancestral.png)
 
 ## Sessões em que aparece
 

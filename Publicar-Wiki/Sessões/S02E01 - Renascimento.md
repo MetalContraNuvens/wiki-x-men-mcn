@@ -1241,4 +1241,4 @@ Luiz: é isso ai cara, pra gente é isso ai
 >
 > **Personagens de jogador que não participaram mas foram citados:** Nenhum.
 
-![Capa da sessão S02E01 — Renascimento](../imagens/capa-renascimento.png)
+![Capa da sessão S02E01 — Renascimento](../imagens/Sessões/capa-renascimento.png)
