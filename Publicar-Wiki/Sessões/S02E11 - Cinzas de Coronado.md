@@ -929,3 +929,5 @@ Roque: Vou encerrar aqui porque já tá tarde.
 Luiz: Tá, entendi.
 
 </details>
+
+![X Garden](../imagens/x-garden.png)
