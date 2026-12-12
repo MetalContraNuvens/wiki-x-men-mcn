@@ -14,14 +14,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 
 > [!note]- ⚡ Gerais
 >
-> ### ADVINHO
->
-> _Exige [não especificado na referência] e Conhecimento 7_
->
-> _Os fios do destino não apenas sussurram — você os observa se entrelaçando antes mesmo de se fecharem._
->
-> _Sistema:_ Sempre que você expressar seu conhecimento com convicção perspicaz, pode realizar um teste de Conhecimento com Manha no lugar de qualquer teste de Lógica ou Decifrar.
->
 > ### ESPECIALISTA EM [ESPECIALIDADE]
 >
 > _Exige uma especialização com 1B_
@@ -37,22 +29,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 > _Você é capaz de ensinar seus alunos com grande facilidade._
 >
 > _Sistema:_ Ao auxiliar seu aluno em uma ação estendida utilizando esta especialização, faça um teste de Persuasão/Manipulação/Lidar com Animais com a especialização escolhida com a mesma dificuldade do teste do aluno. Cada grau de sucesso dá +2 ao resultado do teste do aluno.
->
-> ### SORTE REGENTE
->
-> _Exige — não especificado na referência_
->
-> _O destino é um poder que entrelaça, personagens, historias, feitos e lhe concede dicas para alcançar grandes façanhas, te ajudando nas situações mais incertas._
->
-> _Sistema:_ Sempre que você estiver tentando esclarecer um mistério junto a alguém com mais **Status** que você, faça um teste de **Astúcia** com **Lógica**, dificuldade entrópico. O sucesso faz adicionar uma pista que ajude a esclarecer uma situação incerta.
->
-> ### SORTE REGIDA
->
-> _Exige — não especificado na referência_
->
-> _O destino é um poder que entrelaça, personagens, historias, feitos e lhe concede a iluminação que a sociedade espera de alguém com mais Status._
->
-> _Sistema:_ Sempre que você estiver tentando iluminar alguém com menos **Status** que você, faça um teste de **Status** com **Reputação**, dificuldade entrópico. O sucesso faz adicionar uma pista que ajude a esclarecer uma situação incerta.
 >
 > ### SORTUDO
 >
@@ -71,14 +47,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 
 > [!note]- 🤸 Agilidade
 >
-> ### ACROBATA
->
-> _Exige [não especificado na referência], Acrobacia 1B_
->
-> _Você é um acrobata eficiente._
->
-> _Sistema:_ Transforme todos os dados bônus de **Acrobacia** em dados de teste.
->
 > ### ÁGIL
 >
 > _Exige Agilidade 4_
@@ -88,6 +56,14 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 > _Sistema:_ Ao rolar um teste de **Agilidade**, receba +1R1 igual a metade da sua graduação em **Agilidade**. Além disso aumente seu **Passivo de Equilíbrio** em um valor igual a sua graduação de **Percepção**.
 >
 
+> ### ACROBATA
+>
+> _Exige [[#ágil|ÁGIL]], Acrobacia 1B_
+>
+> _Você é um acrobata eficiente._
+>
+> _Sistema:_ Transforme todos os dados bônus de **Acrobacia** em dados de teste.
+>
 > [!note]- 🏋️ Atletismo
 >
 > ### ATLETA NATO
@@ -109,30 +85,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Ao rolar um teste de **Astúcia**, receba +1R1 igual a metade da sua graduação em **Astúcia**. Além disso aumente seu **Passivo de Lógica** em um valor igual a sua graduação em **Conhecimento**.
 >
-> ### MEMÓRIA EIDÉTICA
->
-> _Exige [não especificado na referência] e Memória 1B_
->
-> _Você tem capacidade impressionante para lembrar de detalhes sobre coisas que viu ou leu._
->
-> _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Astúcia** com **Memória**.
->
-> ### MENTE RACIONAL
->
-> _Exige [não especificado na referência], Lógica 1B e Decifrar 1B_
->
-> _Você possui uma mente lógica e analítica, capaz de abordar problemas e decisões com clareza e objetividade._
->
-> _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Lógica** ou **Decifrar**.
->
-> ### PALÁCIO MENTAL
->
-> _Exige [não especificado na referência], Astúcia 6_
->
-> _Você tem uma memória extremamente poderosa que lhe permite se lembrar em detalhes ou até mesmo de conversas paralelas à sua que não tenham lhe chamado a atenção antes._
->
-> _Sistema:_ Você pode testar **Percepção** em qualquer cena acontecida há mais de um dia (role primeiro um teste de memória caso o Narrador considere necessário). Esta qualidade não permite que você role novamente um teste caso já tenha rolado.
->
 > ### PERSPICAZ
 >
 > _Exige Astúcia 4_
@@ -141,15 +93,39 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Ao rolar um teste de **Astúcia**, receba +1R1 igual a metade da sua graduação em **Astúcia**. Além disso aumente seu **Passivo** de **Lógica** em um valor igual a sua graduação de **Percepção**.
 >
+> ### MEMÓRIA EIDÉTICA
+>
+> _Exige [[#astuto|ASTUTO]] e Memória 1B_
+>
+> _Você tem capacidade impressionante para lembrar de detalhes sobre coisas que viu ou leu._
+>
+> _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Astúcia** com **Memória**.
+>
+> ### MENTE RACIONAL
+>
+> _Exige [[#astuto|ASTUTO]] ou [[#perspicaz|PERSPICAZ]], Lógica 1B e Decifrar 1B_
+>
+> _Você possui uma mente lógica e analítica, capaz de abordar problemas e decisões com clareza e objetividade._
+>
+> _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Lógica** ou **Decifrar**.
+>
 > ### PLANEJAMENTO DIFUSO
 >
-> _Exige [não especificado na referência], Astúcia 5_
+> _Exige [[#astuto|ASTUTO]] ou [[#perspicaz|PERSPICAZ]], Astúcia 5_
 >
 > _Seus planos são complexos e difíceis de serem desvendados, frequentemente deixando seus adversários perplexos._
 >
 > _Sistema:_ Se alguém usar **Lógica** para desvendar uma trama em que você está envolvido e não superar também sua **Lógica Passiva**, mesmo quando bem sucedido contra a dificuldade padrão para entender a trama, jamais compreenderá suas ações. Além disso, caso um jogador queime 1PD para passar neste teste, você pode fazer um teste Entrópico de **Astúcia com Lógica** para Negar os efeitos de um Ponto de Destino queimado por outro personagem.
 >
 
+> ### PALÁCIO MENTAL
+>
+> _Exige [[#memória-eidética|MEMÓRIA EIDÉTICA]], Astúcia 6_
+>
+> _Você tem uma memória extremamente poderosa que lhe permite se lembrar em detalhes ou até mesmo de conversas paralelas à sua que não tenham lhe chamado a atenção antes._
+>
+> _Sistema:_ Você pode testar **Percepção** em qualquer cena acontecida há mais de um dia (role primeiro um teste de memória caso o Narrador considere necessário). Esta qualidade não permite que você role novamente um teste caso já tenha rolado.
+>
 > [!note]- 💉 Cura
 >
 > ### CURANDEIRO
@@ -162,7 +138,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > ### MILAGREIRO
 >
-> _Exige [não especificado na referência], Tratar Ferimentos 1B e Tratar Doenças 1B_
+> _Exige [[#curandeiro|CURANDEIRO]], Tratar Ferimentos 1B e Tratar Doenças 1B_
 >
 > _Você é capaz de salvar a vida de pacientes que seriam dados como mortos por qualquer curandeiro comum._
 >
@@ -189,7 +165,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > ### FOCO EM CONHECIMENTO
 >
-> _Exige — não especificado na referência_
+> _Exige [[#erudito|ERUDITO]] ou [[#esperto|ESPERTO]], Educação 1B ou Pesquisa 1B_
 >
 > _Você é um especialista em um assunto específico._
 >
@@ -197,14 +173,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 
 > [!note]- 🕵️ Furtividade
->
-> ### FIGURA OCULTA
->
-> _Exige [não especificado na referência], Mesclar 1B_
->
-> _Sua presença é facilmente esquecida ou ignorada, tornando-o mestre em se misturar na multidão._
->
-> _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Mesclar**.
 >
 > ### ROSTO NA MULTIDÃO
 >
@@ -215,6 +183,14 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 > _Sistema:_ Ao rolar um teste de **Mesclar**, receba +1R1 igual a sua graduação na especialidade **Mesclar**. Além disso, aumente seu **Passivo** de **Mesclar** em um valor igual a sua graduação em **Ladinagem**.
 >
 
+> ### FIGURA OCULTA
+>
+> _Exige [[#rosto-na-multidão|ROSTO NA MULTIDÃO]], Mesclar 1B_
+>
+> _Sua presença é facilmente esquecida ou ignorada, tornando-o mestre em se misturar na multidão._
+>
+> _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Mesclar**.
+>
 > [!note]- 🗝️ Ladinagem
 >
 > ### RATO DAS RUAS
@@ -263,22 +239,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 
 > [!note]- 🏕️ Sobrevivência
 >
-> ### ESPECIALISTA EM TERRENO
->
-> _Exige — não especificado na referência_
->
-> _Sua vasta experiência nos ermos lhe concede vantagens ao atravessar terreno familiar._
->
-> _Sistema:_ Escolha um tipo de terreno. Você pode transformar os **B**s em **D**s ao testar **Sobrevivência** neste terreno. Além disso, aumente seu **Passivo de Coletar** em um valor igual a sua graduação de **Atletismo**.
->
-> ### GUIA NOTURNO
->
-> _Exige Astronomia_
->
-> _Você é capaz de se guiar apenas pelas estrelas._
->
-> _Sistema:_ Você pode fazer um teste de Conhecimento com Orientar-se transformando todos os **B**s em **D**s para se guiar apenas pelo seu noturno. *(Frase truncada na referência — ver issue #93.)*
->
 > ### SOBREVIVENCIALISTA
 >
 > _Exige Sobrevivência 4_
@@ -288,6 +248,22 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 > _Sistema:_ Você pode rolar novamente uma quantidade de resultados 1 em um teste de **Sobrevivência** igual à metade da sua graduação em **Sobrevivência**. Além disso, você pode resistir a testes de Desgaste de Viagem com o seu **Passivo de Coletar** ao invés do seu **Passivo de Resistência**.
 >
 
+> ### ESPECIALISTA EM TERRENO
+>
+> _Exige [[#sobrevivencialista|SOBREVIVENCIALISTA]], Sobrevivência 1B_
+>
+> _Sua vasta experiência nos ermos lhe concede vantagens ao atravessar terreno familiar._
+>
+> _Sistema:_ Escolha um tipo de terreno. Você pode transformar os **B**s em **D**s ao testar **Sobrevivência** neste terreno. Além disso, aumente seu **Passivo de Coletar** em um valor igual a sua graduação de **Atletismo**.
+>
+> ### GUIA NOTURNO
+>
+> _Exige Astronomia 1B_
+>
+> _Você é capaz de se guiar apenas pelas estrelas._
+>
+> _Sistema:_ Você pode fazer um teste de Conhecimento com Orientar-se transformando todos os **B**s em **D**s para se guiar apenas pelo seu noturno. *(Frase truncada na referência — ver issue #93.)*
+>
 > [!note]- 👑 Status
 >
 > ### BUROCRATA
@@ -301,14 +277,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 
 > [!note]- 💪 Vigor
 >
-> ### RECUPERAÇÃO MILAGROSA
->
-> _Exige [não especificado na referência], Vitalidade 2B_
->
-> _Você consegue se recuperar de ferimentos graves sem ajuda de médicos._
->
-> _Sistema:_ Você pode ignorar metade das penalidades dos **Ferimentos** (arredondado para cima) e uma **Lesão** (-1D) em seu teste de **Vigor com Vitalidade** para curar-se.
->
 > ### SAÚDE DE FERRO
 >
 > _Exige Vitalidade 1B_
@@ -318,6 +286,14 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 > _Sistema:_ Ao rolar um teste de **Vitalidade**, receba +1R1 igual a sua graduação na especialidade **Vitalidade**. Além disso, aumente seu **Passivo de Resistência** em um valor igual a sua graduação de **Atletismo**.
 >
 
+> ### RECUPERAÇÃO MILAGROSA
+>
+> _Exige [[#saúde-de-ferro|SAÚDE DE FERRO]], Vitalidade 2B_
+>
+> _Você consegue se recuperar de ferimentos graves sem ajuda de médicos._
+>
+> _Sistema:_ Você pode ignorar metade das penalidades dos **Ferimentos** (arredondado para cima) e uma **Lesão** (-1D) em seu teste de **Vigor com Vitalidade** para curar-se.
+>
 > [!note]- 🔥 Vontade
 >
 > ### CORAGEM IRRACIONAL

@@ -32,7 +32,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > ### TORTURADOR
 >
-> _Exige Intimidação 2B_
+> _Exige Intimidar 2B_
 >
 > _Você usa sua crueldade e presença esmagadora para oprimir suas vítimas, ferindo e torturando sua com as próprias mãos._
 >
@@ -178,15 +178,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Sistema:_ Receba +1R1 para cada graduação em Encantar nos testes de Lidar com Animais. Animais tendem a oferecer um nível de tratamento a cima do normal.
 >
-> ### RUGIDO FERAL
->
-> _Exige Companheiro Animal, Treinar 2B_
->
-> _Seu companheiro animal não é só um guardião mas também uma arma._
->
-> _Sistema:_ Seu animal recebe uma nova iniciativa de intriga "Mostrar os Dentes". Em uma intriga onde a fera está presente e faça parte da interação de forma ameaçadora como forma de apoio ao seu companheiro. Teste de Atletismo com Força contra Passivo de Coragem. Falha Crítica: -2B nas manobras de influência do aliado até o final da intriga. Falha: Sem Efeito. 1 grau de sucesso: Some metade da sua graduação em Atletismo arredondado para baixo por grau de sucesso de Mostrar os Dentes. 2 graus de sucesso: +1B de Apoio para cada graduação em Intimidar. 3 graus de sucesso: O interlocutor terá a menor [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]], caso vocês estejam usando Tratamentos diferentes com ele. 4 graus de sucesso: Seu aliado pode usar a sua [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Influência]] naquela manobra no lugar da dele.
->
-
 > [!note]- 🔤 Idioma
 > ### CONFUNDIR
 >
@@ -337,14 +328,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você é familiarizado com pessoas de várias regiões e culturas distintas._
 >
 > _Sistema:_ Você recebe +1B em todos os testes de Persuasão ou Manipulação para interagir com pessoas que não sejam nativas da mesma região que você. Em uma intriga, você pode ignorar qualquer aumento de dificuldade situacional por diferenças culturais.
->
-> ### MÃE ZELOSA
->
-> _Exige ser Mãe_
->
-> _Você é uma mãe raiz, preocupada com o desenvolvimento correto de seus filhos;_
->
-> _Sistema:_ Receba +1B em testes de intriga com seus filhos. Você pode substituir seu teste de Atletismo com Força por Persuasão com Intimidar sempre que utilizar a manobra Coagir em seus filhos, caso tenha 3 graus de sucesso ou em Coagir, você pode fazer uma intriga Rápida com Persuasão.
 >
 > ### RESPEITADO
 >

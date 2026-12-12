@@ -65,7 +65,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você exala perigo. Seja por cicatrizes, olhar frio ou postura aterradora, as pessoas pensam duas vezes antes de cruzar seu caminho.
 >
-> _Sistema:_ Receba bônus de +2 na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]]. Contudo, subtraia metade do seu Atletismo dos testes de **Mesclar-se** (Você tem "cara de problema").
+> _Sistema:_ Receba bônus de +2 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] se tiver Atletismo 4, e +2 na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]] se tiver Manipulação 4 — tendo os dois, recebe o bônus nas duas. Contudo, subtraia metade do seu Atletismo dos testes de **Mesclar-se** (Você tem "cara de problema").
 >
 > _Perda:_ Se sofrer [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor---1|Lesão grave]] ou se seu total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimento]]/Estresse for maior que 3 (parece fraco/quebrado).
 >
@@ -104,7 +104,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### PARCEIRO
 >
-> _Exige atender exigência do tipo do_ **PARCEIRO**
+> _Exige a exigência do tipo escolhido (PET, GUARDA-COSTAS ou CRIADO/ASSISTENTE, abaixo)_
 >
 > _Sistema:_ O parceiro pode evoluir em XP e Qualidades através de Legados conjuntos sem competir com os seus. Companheiros não podem acumular **PD**'s, mas você pode queimar um **PD** para livrar seu companheiro da morte certa, quando aplicável.
 >
