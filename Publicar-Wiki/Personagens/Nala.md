@@ -7,6 +7,8 @@ aliases:
 
 # Nala Wayland
 
+![Nala Wayland — Oneira](../imagens/nala-oneira-ficha.jpg)
+
 Desde muito cedo, Nala Wayland aprendeu que o silêncio não era vazio.
 Era convite.
 Ela não precisava levantar a voz. Bastava estar ali. Um olhar que demorava meio segundo a mais, um sorriso contido, a postura firme demais para alguém da sua idade. As pessoas falavam. Ajudavam. Cediam. Não porque fossem fracas — mas porque queriam ser vistas por ela.
