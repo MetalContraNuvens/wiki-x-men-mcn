@@ -11,6 +11,8 @@ aliases:
 
 - [[sistemas/recursos/trajes|Trajes]] — 6 Níveis de Traje (NT): VA, Volume, PV requisito, qualidade, traços e poderes de traje extraordinário.
 
+- [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]] — traços de traje na economia 1:1: 5 qualidades e 5 defeitos com efeito mecânico.
+
 ## Navegação
 
 [[sistemas/index|Sistemas]] · [[index|Voltar ao início]]
