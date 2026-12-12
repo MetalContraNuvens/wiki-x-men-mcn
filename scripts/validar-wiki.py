@@ -25,6 +25,9 @@ Sai com código != 0 e lista `arquivo:linha: mensagem` quando encontra:
   quebrado. Exceções documentadas: página `index.md` usa a pasta do
   diretório pai (`personagens/index.md` -> `imagens/personagens/`) e a
   home (`index.md` na raiz) usa `imagens/inicio/`;
+- alias de frontmatter que slugifica para o caminho da própria página
+  — o Quartz gera um redirect nesse caminho e sobrescreve o conteúdo
+  com um meta refresh para si mesmo (loop, página inacessível);
 - slug de página fora do padrão minúsculo sem acento
   (`^[a-z0-9]+(-[a-z0-9]+)*$` por componente do caminho);
 - sessão fora do padrão só-código (`sessoes/sNN eNN.md`, sem título).
@@ -76,6 +79,24 @@ def slugify_heading(text):
             out.append("-")
         # demais caracteres (pontuação, emoji) somem
     return "".join(out)
+
+
+
+def slugify_path(text):
+    """Slug de caminho estilo Quartz: minúsculo, acento mantido, espaço
+    vira hífen, pontuação/emoji somem; `/` separa componentes.
+    Ex.: "Sistemas/Sistema de Legado" -> "sistemas/sistema-de-legado",
+    mas "cenário" continua "cenário" (≠ "cenario")."""
+    parts = []
+    for part in text.strip().strip("/").split("/"):
+        out = []
+        for ch in part.strip().lower():
+            if ch.isalnum() or ch in "-_":
+                out.append(ch)
+            elif ch.isspace():
+                out.append("-")
+        parts.append("".join(out))
+    return "/".join(p for p in parts if p)
 
 
 def parse_frontmatter(lines):
@@ -276,6 +297,16 @@ def main(argv):
         if key.startswith("sessoes/") and Path(key).name != "index":
             if not SESSAO_RE.match(Path(key).name):
                 err(rel, 1, f"sessão fora do padrão só-código (sNN eNN): {rel}")
+
+        # --- alias igual ao caminho da própria página ---------------------
+        # O Quartz emite o redirect do alias no mesmo caminho da página e
+        # o conteúdo vira meta refresh para si mesmo (loop). Alias de
+        # caminho antigo acentuado é legítimo: o slug mantém o acento.
+        for alias in page.aliases:
+            if slugify_path(alias) == key:
+                err(rel, 1, f"alias {alias!r} slugifica para o caminho da "
+                            f"própria página ({key!r}): o redirect "
+                            "sobrescreve o conteúdo (loop)")
 
         is_qualidades = (key.startswith("sistemas/qualidades/")
                          and Path(key).name != "criacao-de-qualidades")

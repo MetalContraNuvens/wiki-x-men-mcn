@@ -3,7 +3,6 @@ title: "Sistema de Legado"
 description: "Como momentos memoráveis de sessão viram evolução de ficha: critérios, reconhecimento, proposta, adjudicação e queima de PD."
 aliases:
   - "Sistema de Legado"
-  - "Sistemas/Sistema de Legado"
 ---
 
 # [SISTEMA] 👑 Sistema de Legado

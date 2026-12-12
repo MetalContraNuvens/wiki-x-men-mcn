@@ -3,7 +3,6 @@ title: "Sistema de Gravidez"
 description: "Fertilidade, concepção, gestação mês a mês, parto e os primeiros cuidados com o bebê."
 aliases:
   - "Sistema de Gravidez"
-  - "Sistemas/Sistema de Gravidez"
 ---
 
 # [SISTEMA] 🤰 Sistema de Gravidez
