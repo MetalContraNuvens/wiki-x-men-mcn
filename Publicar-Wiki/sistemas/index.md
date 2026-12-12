@@ -33,6 +33,10 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 
 - [[sistemas/sistema-de-gravidez|Sistema de Gravidez]] — fertilidade, concepção, gestação mês a mês, parto e os primeiros cuidados com o bebê.
 
+### Recursos
+
+- [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] — S.E.C., Sistema de Estratificação de Capital: cálculo do PV, tabela de 1 a 15, mecânica de gastos e planos TTI.
+
 ### Defeitos
 
 - [[sistemas/defeitos/lista-de-desvantagens|Lista de Desvantagens]] — lista completa de desvantagens por nível, com seus defeitos.
