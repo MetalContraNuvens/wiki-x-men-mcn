@@ -25,6 +25,10 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 - [[sistemas/qualidades/habilidades|Qualidades Habilidade]] — qualidades ligadas a atributos e especialidades (agilidade, atletismo, astúcia, cura, conhecimento, furtividade, ladinagem, percepção, sobrevivência, status, vigor e vontade).
 - [[sistemas/qualidades/criacao-de-qualidades|Criação de Qualidades]] — diretrizes de criação e evolução de qualidades e poderes mutantes: filosofia, raiz, níveis, requisitos e horizontes de expansão.
 
+### Legado
+
+- [[sistemas/sistema-de-legado|Sistema de Legado]] — como momentos memoráveis de sessão viram evolução de ficha: critérios, reconhecimento, proposta e adjudicação.
+
 ### Defeitos
 
 - [[sistemas/defeitos/lista-de-desvantagens|Lista de Desvantagens]] — lista completa de desvantagens por nível, com seus defeitos.
