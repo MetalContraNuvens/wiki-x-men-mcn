@@ -3,7 +3,6 @@ title: Armas Brancas
 description: Armas de combate corpo a corpo registradas no sistema e nas sessões publicadas, com descrição curta e fonte de cada item.
 aliases:
   - "Armas Brancas"
-  - "Equipamentos/Armas Brancas"
 ---
 
 # Armas Brancas
