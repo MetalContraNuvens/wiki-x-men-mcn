@@ -16,6 +16,8 @@ Personagens: [[Personagens/Nala|Nala(Fernando)]], [[Personagens/Alec|Alec(Bruno)
 
 Enquanto Alec administra as pressões artísticas de sua banda e Sofia e Nala acompanham o despertar das habilidades umbracéticas de Bastien na Torre X, uma infiltrada corporativa executa guardas na sala de segurança e tenta assassinar o astro dos Echoes, deflagrando um confronto armado de emergência.
 
+![Bastien internado](../imagens/bastien-internado.png)
+
 ## RESUMO COMPLETO
 
 <details>
