@@ -7,6 +7,8 @@ aliases:
 
 # Sofia Holloway
 
+![Capa de NEON nº 1](../imagens/Personagens/hq-neon-1-capa.jpg)
+
 Sofia Holloway sempre foi conhecida por sua teimosia. Aos quinze anos, ela é o tipo de garota que não aceita um "não" como resposta e que discute até conseguir o que quer - uma característica que deixa seus pais, Ricardo e Helena Holloway, completamente exaustos. Mas nem sempre foi assim.
 Quando criança, Sofia era a filha perfeita para uma família corporativa. Aos oito anos, ela já demonstrava uma habilidade impressionante com números, conseguindo organizar as finanças domésticas dos Holloway com uma precisão que surpreendia até mesmo Helena, uma advogada corporativa brilhante especializada em direito empresarial. Aos dez anos, Sofia fez algo que cimentou sua reputação como prodígio: ela auxiliou Ricardo a fazer um investimento massivo na Petrochem, a corporação de importação e exportação onde ele trabalhava. O investimento foi tão bem-sucedido que impulsionou a carreira de Ricardo, eventualmente levando-o à posição de CEO.
 Para Ricardo e Helena, Sofia era a herdeira perfeita - inteligente, analítica, nascida para o mundo corporativo de Coronado City. Eles já imaginavam seu futuro: os melhores tutores particulares, uma educação de elite, e eventualmente um lugar de destaque na Petrochem ou em qualquer outra megacorporação que ela escolhesse.
