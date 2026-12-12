@@ -2043,3 +2043,5 @@ tem que ser uma cena forte. >> Não, imagina, com certeza.
 > **NPCs apenas citados:** James (mordomo de Phoenix)
 >
 > **Personagens de jogador que não participaram mas foram citados:** Nenhum.
+
+![Arcano em quadrinhos de luta](../imagens/arcano-quadrinhos-luta.jpg)
