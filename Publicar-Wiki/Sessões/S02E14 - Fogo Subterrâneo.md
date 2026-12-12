@@ -18,6 +18,10 @@ Sofia, Marianne e Mímica atravessam um portal para os esgotos atrás do piroman
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 
 A sessão começa com a recapitulação da missão: Sofia (Neon), Marianne (Croma) e Mímica foram autorizadas pelo Senhor X a buscar Arthur Miller, um piromante descontrolado que incendiou o Ferro Velho onde Sofia treinara seus portais. O grupo se equipou com roupas antichamas e máscaras de gás na brigada de incêndio do prédio, onde encontraram Fênix (amigo dos pais de Sofia). Sofia abriu um portal para uma área familiar do Ferro Velho, não exatamente onde estava o incêndio. Mímica queria fazer reconhecimento, mas Sofia e Marianne avançaram. Sofia removeu corpos e uma barreira de pneus em chamas com portais seletivos, dando linha de visão a Marianne, que acalmou Arthur usando o laranja-âmbar das chamas dele. Arthur a confundiu com "Sarah". Um grito fantasmagórico ordenou recuo; Fênix e Oneira fugiram. Arthur desapareceu nas chamas e Sofia abriu novo portal direto para ele, parando a sessão anterior nesse ponto.
@@ -54,7 +58,15 @@ O grupo oferece apoio: Marianne propõe visitas regulares; Alec promete fazer um
 - Dante manifesta extintor e pizzas via edição contextual/contradição narrativa.
 - Promessa de visitas semanais para treino e apoio a Arthur.
 - Mímica mantém posição de não levar Arthur à força, respeitando autonomia dele e dos Morlocks.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: é dia 2 do 9, jogando Renzen, Ed, Bruno, talvez Cogiros e a Criança Domínio. Vamos ver aqui, calma aí que eu tenho esse, tá, ah, e pra IA não criar esses nomes bizarros e repetidos,
 Renzen: A criança hoje está acordada. Pra nós se conhecemos, pra...
@@ -1706,3 +1718,5 @@ Roque: sólida, você usa a sua vontade, você não só pede pra ele fechar. Da 
 Renzen: Você vai aquele que eu rolo o teste aqui agora? Não gosto de fechar eles assim.
 Roque: Não, não, eu só quero encerrar agora. Vambora.
 Renzen: Parece errado.
+
+</details>

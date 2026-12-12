@@ -20,6 +20,9 @@ Alec e Dante alinham-se à X-Corp sob a tutela de Elias Ward, descobrindo o verd
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Alec, o vocalista da banda The Echoes, é entrevistado pela jornalista Maya Vance da revista Xtreme no Compeque Plaza. Durante a conversa, Alec utiliza seus poderes miméticos e descobre que Maya também é uma mutante com habilidades de mimetismo empático. Através dessa conexão, ele obtém informações sobre a crise geopolítica entre a cidade-estado de Coronado e os Novos Estados Unidos, governados pela Gangue dos Quatro, o que resultou no cancelamento da turnê de sua banda. Maya o convida para uma sessão de fotos na sede da X-Corp, entregando-lhe seu cartão de contatos.
 
@@ -28,7 +31,15 @@ Enquanto isso, Dante formaliza sua entrada na X-Corp sob a liderança de Elias W
 Alec chega à Torre X para a sessão de fotos e é levado ao escritório de Elias Ward, onde encontra Dante trajado como Arcano. Durante o encontro, Dante demonstra seu poder manifestando um drink Cosmopolitan do nada, exibindo uma aura escarlate. Alec mimetiza temporariamente os atributos e poderes de Dante, tentando alterar sua própria bebida, mas o efeito se desfaz rapidamente em fumaça escarlate, evidenciando os limites temporários de sua cópia e os gatilhos emocionais que regem a mutação de Dante.
 
 Elias Ward propõe uma parceria a Alec, oferecendo patrocínio para a banda The Echoes em troca de sua ajuda para propagar uma revelação suave da causa mutante através da música, além de auxiliar no recrutamento e treinamento de novos mutantes. Alec aceita a proposta e concorda em passar pelo processo de nivelamento na academia. No encerramento, os personagens planejam seus próximos passos, que incluem o treinamento conjunto de controle de poderes, o lançamento de um novo single e os planos de Dante para abrir um instituto de pesquisa energética utilizando recursos de uma porta de ouro que transmutou anteriormente.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Mais uma vez, dia 19 de 8, jogo de X-Men, jogando Bruno, talvez Eddie, talvez Luiz também. 1.
 Bruno: O Roque, as imagens que estão no canal do X-Main, eu não posso usar o link delas para as imagens da mesa?
@@ -1428,3 +1439,5 @@ Bruno: Uhum.
 Roque: mas está canonizado hoje que vocês compartilharam com o Elias esse interesse, né, do Eddie sobre os mutantes antigos e o Bruno sobre esse show público aí para atingir muita gente o Elias já sabe que vocês querem fazer e ele já está preparando as coisas para ou seja, eu vou preparar a sessão para quando vocês fizerem isso
 Bruno: Ótimo. Pra mim tá ótimo.
 Roque: tá, então vamos encerrar aqui
+
+</details>

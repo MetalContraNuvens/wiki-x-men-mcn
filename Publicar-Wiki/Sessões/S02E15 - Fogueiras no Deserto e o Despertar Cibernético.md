@@ -20,6 +20,10 @@ Mael acompanha Tritão ao deserto para resgatar Jade (Viúva Negra), mutante Gam
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 Mael retorna do treinamento no "estômago da baleia" com Tritão (Viktor). No porto secreto, ouvem relatos de trabalhadores: um OVNI no ferro-velho e a chegada de César, fugitivo do Vale do Arrependimento, que relata que o Padre Kevin está queimando mutantes, incluindo um jovem filho da "Viúva Negra". Mael se revolta com a inação de Tritão, que explica que Os Salvadores protegem mutantes, não pobres em geral, e que não iniciará um genocídio. Mael vai dormir, mas acorda às 5h com Tritão: missão urgente no deserto para resgatar Jade, a Viúva Negra, que entrou em fúria Gama após a morte do filho.
 
@@ -30,7 +34,15 @@ Mael retorna do treinamento no "estômago da baleia" com Tritão (Viktor). No po
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
 Jade aceita o plano de Mael e Tritão: os fanáticos da montanha serão expulsos assustados, o líder ficará com Jade, os demais fugirão com as calças sujas, espalhando o relato. O combate será na próxima sessão. Bastien acorda do coma após 50 dias, mas está paraplégico (bala na coluna) e sem sensibilidade nas mãos. Nala, exausta emocionalmente, chora aliviada por ter ajudado um amigo. Dante se apresenta como Arcano (altera a realidade) e se oferece para levar Bastien ao seu universo virtual se quiser. Nala se despede como "Oneira". Valerie agradece Nala e pede que retorne. Dante retoma seu projeto do traje do Arthur.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: a dia 18 do 9 sessão do Diogo Fernando é de Renzen é uma sessão tem nome ainda se tiver até o final falar então começa contigo jogo é na última sessão foi eu ter um rolê de barco com com o Viktor né teve mais alguma coisa que tu quer
 Diogo: convidado. Ele me levou para o estômago da baleia, né? E foi. Foi tudo, foi as duas coisas
@@ -654,3 +666,5 @@ Roque: ó.
 Edilson: Ó, é verdade. Não, tem razão. Não, desse jeito não. Eu não tenho como ajudar esse cara agora, não. Paciência. Cara, eu acho que esse cara já tá muito assistido, né? Eu vou... Eu vou continuar lá o meu projeto do traje do Arto, que eu prometi pra ele e fazer aí uma semana. É?
 Roque: ó.
 Edilson: Se for aí... Vai onde? Isso, por isso que eu pensei nisso. Porque eu pensei, ah, se eu botar aqui eu vou me fechar. Beleza. Valeu.
+
+</details>

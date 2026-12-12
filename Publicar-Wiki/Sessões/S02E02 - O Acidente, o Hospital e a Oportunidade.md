@@ -10,13 +10,17 @@ fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%
 
 <!-- INICIO_RESUMO_SESSAO -->
 
-Personagens: [[Personagens/Avo|Avo(Dota)]], [[Personagens/Phoenix|Phoenix(Luiz)]], [[Personagens/Dante|Dante(Edilson)]]
+Personagens: Avo(Dota), [[Personagens/Phoenix|Phoenix(Luiz)]], [[Personagens/Dante|Dante(Edilson)]]
 
 ## RESUMO RÁPIDO
 
 Dante, após um show decepcionante, é atacado por mendigos no cinturão industrial e busca atendimento no Hospital Geral da Night Corp, onde presencia a chegada de Phoenix, um bilionário acidentado, e seu guarda-costas Avo. Dante intervém na confusão causada por Avo com a segurança do hospital, usando seu crachá da Arasaka e blefando sobre a identidade de Phoenix. Impressionado, Phoenix oferece a Dante um emprego como motorista pessoal ("Jarbas") e revela a Avo que Dante é um mutante com Gen X inativo, encarregando-o de cuidar dele e ajudá-lo a despertar seus poderes. Phoenix também inicia planos para criar uma IA baseada em suas memórias (codinome Nash) e uma armadura de alta tecnologia, além de instruir Avo sobre a modernidade.
 
 ## RESUMO COMPLETO
+
+<details>
+<summary>Expandir / recolher</summary>
+
 
 ### 1. CONTEXTO E ABERTURA
 
@@ -37,7 +41,15 @@ A sessão começa com a recapitulação do final da sessão anterior: Dante, exa
 **Planos de Phoenix:** Phoenix inicia desenvolvimento de uma IA baseada em suas memórias (codinome Nash) e projeto de armadura de alta tecnologia. Instrui Avo a ter aulas diárias de modernidade com seu mordomo James.
 
 **Encerramento:** Os jogadores combinam em off como será a cena do despertar de Dante na próxima sessão, decidindo não apressar o momento por ser crucial para a qualidade do legado e do poder.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Dota: dia 10 de 6 de 2026, jogo narrado pelo Roque, Mutantes Coronado City.
 Edilson: Achei, mudaram até o nome.
@@ -2021,6 +2033,8 @@ importante. >> Sim, sim, sim.
 tem que ser uma cena forte. >> Não, imagina, com certeza.
 >> Não, imagina, com certeza. >> Então, vamos lá. Vou encerrar aqui.
 >> Então, vamos lá. Vou encerrar aqui. [limpando a garganta]
+
+</details>
 
 > [!note]- Personagens citados nesta sessão
 >

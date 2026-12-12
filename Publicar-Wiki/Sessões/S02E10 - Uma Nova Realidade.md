@@ -20,6 +20,10 @@ Durante seu primeiro dia na Humanity First, Dante sofre um colapso nervoso que d
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 
 A sessão retoma o primeiro dia de Dante como assistente pessoal de Phoenix na Humanity First. Após uma série de eventos estressantes — incluindo a invasão de um homem misterioso (Tritão) procurando por "Nash", a aparição da Trauma Team e a sensação de que a realidade ao seu redor falhava — Dante entra em colapso nervoso. Convencido de que está sonhando, ele fecha os olhos e nega a realidade com força de vontade, emanando uma energia escarlate que reescreve o ambiente: o escritório luxuoso vira seu quarto humilde, a parede de vidro torna-se alvenaria descascada, a mesa presidencial vira uma cama simples. Phoenix afunda no chão até seus aposentos privados; Avo, com a mão na parede, é engolido pela alvenaria. Apenas Dr. Greeze permanece ao lado de Dante, testemunhando a transformação.
@@ -46,7 +50,15 @@ O grupo (Phoenix, Greeze, Dante, Avo) voa de helicóptero à Torre X. São receb
 - **Avo**: divindade antiga (imortal, viveu em vulcão), poder de força extrema e voo; respeita Ward como igual de nível ômega.
 - **X-Corp (Ward)**: oferece santuário, treinamento, apagamento de registros históricos; busca embaixadores mutantes para diplomacia com governos/corporações humanas.
 - **Conflito latente**: Tritão (Viktor) considera o nome "Humanity First" uma afronta; Ward e Tritão têm trégua frágil desde a fundação de Coronado; diplomacia mutante é essencial para evitar guerra desastrosa.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Rensei, quer fazer as honras? Ok, nem pego.
 Renzen: Jogo, não sei que dia que é hoje, não sei que horas é hoje, jogando Caio, Ed, Luiz provavelmente se ele vier, Jogo do Roque, Mutantes do Coração, Mutantes Caminho do Coração.
@@ -1460,3 +1472,5 @@ Edilson: Premonição.
 Roque: então eu posso considerar
 Edilson: Premonição.
 Roque: que de uma forma é, melhor conversar sobre isso eu ia perguntar para vocês sobre a próxima sessão quando vocês vão jogar juntos ou não mas vamos encerrar aqui a chamada logo vamos voltar lá
+
+</details>

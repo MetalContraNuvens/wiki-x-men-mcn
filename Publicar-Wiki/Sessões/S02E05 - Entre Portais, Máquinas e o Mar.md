@@ -18,6 +18,10 @@ Sofia realiza exames de nivelamento na X-Corp, ocultando parte de seus poderes d
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 A sessão inicia com oito jogadores. Sofia (Renzen) está em seus primeiros dias na X-Corp como aluna; o narrador descreve a estrutura da academia, a escassez de alunos da mesma idade e a expectativa de que ela receba novos estudantes. Sofia passa por exames de nivelamento de poderes mutantes: a classificação vai de Zeta (latente) a Ômega (sem limites conhecidos). Ela opta por tirar nota máxima (10) mas oculta habilidades como abertura de memória, âncora pessoal, movimento planar e fenda voraz, mostrando apenas controle básico de portais. O Senhor Ward (Elis Ward) a recebe em seu escritório, onde uma IA senciente se manifesta nos monitores para explicá-la; Ward discute as expectativas de Sofia e o acordo de neutralidade com Nash.
 
@@ -32,7 +36,15 @@ A sessão inicia com oito jogadores. Sofia (Renzen) está em seus primeiros dias
 
 ### 3. DESFECHO E CONSEQUÊNCIAS
 Phoenix sobe com Dante e Greeze ao escritório; durante cumprimento longo, Phoenix verbaliza necessidade de um "exército particular" e propõe emprego a Greeze. Greeze diagnostica apenas fadiga. Phoenix para o tempo e investiga o escritório de Ward (com 2 graus em teste difícil, acessa gavetas e pastas principais). A sessão encerra com a promessa de continuidade na próxima sexta-feira.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Renzen, tá aí? Renzen, tu não pode jogar não? Ah, tô bom, tô bom, tô andando pra jogar. Ah, tá, entendi.
 Dota: Sai e entra. Sai Roque. Dia 7, 26. Jogo de todo mundo. Narrado pelo Roque.
@@ -2403,3 +2415,5 @@ Kojiro: É, já vai sair fora, Rock.
 Roque: Ah, tem que ir lá, cara. Tá muito tarde
 Roque: já. Depois sexta-feira eu continuo com
 Roque: vocês. Valeu.
+
+</details>

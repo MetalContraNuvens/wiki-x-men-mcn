@@ -6,8 +6,6 @@ youtube: "https://www.youtube.com/watch?v=_1LQuX-ikUc"
 fonte: "https://rpgsv2.travelrpg.com/campaigns/RPG%202026%20Mutantes%20Coronado%20City/transcripts.html#session-1"
 ---
 
-![Capa da sessão S02E01 — Renascimento](../imagens/capa-renascimento.png)
-
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_1LQuX-ikUc" title="Vídeo da sessão S02E01" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- INICIO_RESUMO_SESSAO -->
@@ -20,6 +18,10 @@ Phoenix (Nash rejuvenescido) reencontra seu ancestral mutante Avo em um laborat�
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 A sessão estabelece o background de Nash Morgan IV, arquiteto bancário que aos 81 anos orquestrou o resgate de Avo, um mutante ancestral aprisionado por milênios em um cárcere vulcânico. Nash fez um acordo com Avo: liberdade e conhecimento do mundo moderno em troca de fortalecer sua essência biológica enfraquecida pela idade. Nash não escravizou Avo, mas o ensinou o idioma e costumes atuais, e o levou a um laboratório secreto em um galpão subutilizado de uma hidrelétrica da Nightcore, onde estudou seu DNA para desenvolver a genomancia alquímica — o primeiro poder de seu futuro eu, Phoenix.
 
 Nash avisou Avo que passaria por rejuvenescimento e que, se não retornasse a tempo, o sistema de segurança libertaria Avo automaticamente. Phoenix, agora jovem com poderes reduzidos, retorna ao laboratório antes do prazo final e encontra Avo, um gigante de pele azul, aguardando pacientemente. Phoenix usa telepatia para impor sua vontade, fazendo Avo baixar a mão e confirmando sua identidade. Avo aceita a explicação sobre as "limitações não calculadas" do rejuvenescimento.
@@ -31,7 +33,15 @@ Ao deixarem o laboratório, entram em um carro blindado dirigido por Richard (ex
 Phoenix tenta manipular o carro para causar acidente fatal a Richard, enquanto Avo usa superforça para frear suavemente. O impacto danifica o carro e fere Phoenix (um ferimento), mas Richard sofre apenas ferimentos leves. Avo, vendo Phoenix inconsciente, arranca a porta do carro e o cinto de segurança à força para retirá-lo, enquanto uma tempestade de areia se aproxima.
 
 Uma ambulância chega ao local. Avo, apesar de sua natureza anacrônica e desconfiança em relação aos "soldados" (equipe médica), coloca Phoenix na maca e decide acompanhá-lo ao hospital, demonstrando cuidado protetor pelo ancestral rejuvenescido.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Luiz: Uhum.
 Dota: dia 29 do 5 de 2026, 9 horas da noite, jogo do Dota e do Luiz, narrado pelo Roque.
@@ -1221,6 +1231,8 @@ Luiz: fechado
 Roque: Vamos lá, bate-papo!
 Luiz: é isso ai cara, pra gente é isso ai
 
+</details>
+
 > [!note]- Personagens citados nesta sessão
 >
 > **NPCs que tiveram cena:** Avo, Richard (motorista de Phoenix)
@@ -1228,3 +1240,5 @@ Luiz: é isso ai cara, pra gente é isso ai
 > **NPCs apenas citados:** Nenhum.
 >
 > **Personagens de jogador que não participaram mas foram citados:** Nenhum.
+
+![Capa da sessão S02E01 — Renascimento](../imagens/capa-renascimento.png)

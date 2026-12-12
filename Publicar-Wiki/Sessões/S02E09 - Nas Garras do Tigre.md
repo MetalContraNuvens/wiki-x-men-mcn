@@ -18,6 +18,10 @@ Marianne e Sofia retornam ao bordel dos Garras de Tigre em Japatown para resgata
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 A sessão começa com a recapitulação da sessão anterior: Marianne e Sofia decidiram voltar ao bordel controlado pelos Garras de Tigre em Japatown após resgatar Bia. O Narrador (Roque) descreve o ambiente — corredores com tapete escarlate, lanternas de papel, quartos sinistros onde mulheres são mantidas prisioneiras. Ele explica o estado emocional de Marianne, que criou uma "muralha de apatia" (5 graus de sucesso) para lidar com o medo absorvido das prisioneiras, tornando-a fria e calculista. Sofia, por sua inexperiência em combate e claustrofobia, tem a intenção sugerida de "fugir", mas decide "conter" os inimigos para protegê-los. Marianne escolhe "guardar" (proteger Sofia como sua válvula de escape). Os dois guardas que aparecem têm iniciativas de "matar" (o armado) e "conter" (o do taco).
 
@@ -36,7 +40,15 @@ A sessão começa com a recapitulação da sessão anterior: Marianne e Sofia de
 - **Destino dos guardas teleportados:** Senhor X suspeita que os portais de Sofia não alcançaram a prisão imaginada; podem ter ido para uma prisão privada, corporação próxima ou similar ao cativeiro dos Garras. Testes de portal com 5 graus serão feitos para entender o critério "mais próximo".
 - **Treinamento e equipe:** Marianne e Sofia farão treinamento de identidade secreta com Mímica. Formarão equipe com ela (veterana) e, futuramente, Nala (mutante oniromântica/psíquica confirmada). Clara (filha de Silas) será apresentada.
 - **Próximos passos:** Sofia faltará à aula (história dos EUA); Marianne dormirá em seu quarto na Torre X. Próxima sessão alinhará conhecimentos sobre X-Corp, localizações, mutantes e ideologia.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Olá, Renzen, quer fazer a abertura?
 Renzen: jogando no dia 31 do 7, um ano depois da última sessão, com o Giri e o Renzen e no
@@ -1625,3 +1637,5 @@ Roque: Não, quando você fala...
 Renzen: Isso certamente já deve estar no radar do Sr. X, ele tá fazendo isso tão
 Roque: Sim. Não.
 Renzen: abertamente, publicamente ainda por cima, no microfone, ele já deve saber disso, mas de qualquer maneira eu vou informar. Tá, beleza, cara. Então, vou encerrar aqui. Já deu bastante jogo por hoje. Vamos lá.
+
+</details>

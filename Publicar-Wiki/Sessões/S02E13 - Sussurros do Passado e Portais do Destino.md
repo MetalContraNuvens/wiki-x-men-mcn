@@ -20,6 +20,9 @@ Greeze confronta seu passado ao visitar Joane no Vale do Arrependimento, enquant
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
 
 Dr. Greeze decide adiar seus compromissos com a X-Corp e a Trauma Team para ler uma antiga carta de Joane. Ele viaja em sua motocicleta Brennan Apollo 170x até o Subúrbio Sul de Coronado, uma região humilde e horizontal conhecida como Vale do Arrependimento. Após interagir com beatas locais e ser confrontado por jovens que desaprovam sua moto perto do santuário, Greeze conversa com o frágil Padre Kevin. O padre o direciona ao convento próximo às fazendas da Biotechnica, onde Greeze finalmente reencontra Joane. Eles marcam um encontro em um café em Heywood para a quinta-feira seguinte, mas, ao retornar, Greeze encontra sua moto vandalizada com fezes por jovens locais antes de partir para a X-Corp.
 
@@ -28,7 +31,15 @@ Enquanto isso, na sede da X-Corp, Alec se reúne com o Senhor X (Elias) para dis
 Posteriormente, Greeze chega à Ala X no quinto andar da X-Corp e encontra Dante (Arcana) em um laboratório de alta tecnologia. Dante demonstra o controle de seus poderes transmutando suas roupas em um traje especial e, mais tarde, transforma água de copo plástico em drinks sofisticados para celebrar a chegada de Alec. A descontração é interrompida quando Elias convoca o grupo para uma emergência: um incêndio em um lixão onde a irmã de Greeze, Marianne, está em missão. Greeze ativa seu poder de parar o tempo (Dondin) e corre de moto até o local.
 
 No lixão congelado no tempo, Greeze encontra Phoenix disfarçado de bombeiro. Através de uma conexão mental, Phoenix compartilha suas memórias recentes: Marianne e Sofia tentavam conter o mutante descontrolado Arthur Miller, que acabou desaparecendo após Sofia abrir um portal gigante que engoliu uma montanha de lixo. Sabendo que Marianne e Sofia já haviam partido por outro portal, Greeze e Phoenix desfazem a paralisação temporal. De volta à X-Corp, Alec e Dante tentam abrir um portal para ajudar, mas a interferência probabilística dos poderes de Dante desvia o destino, transportando-os para um esgoto escuro, onde Dante usa sua habilidade para criar lâmpadas e iluminar o caminho.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: dia 24 de oito, Jogo de Mutantes, com Caio, Bruno, talvez Ed e Luís. Vamos lá, começando contigo, Caio. Recapitulando aqui o teu último jogo, na última sessão o Cruiser estava no meio ali de um caos mutante, no topo da Humanity First. Presenciou aquele surto intrópico do Dante, onde você teve que ativar o teu Dondin para paralisar o tempo e salvar o aliado de ser esmagado por uma porta de uma tonelada. E teve também
 Caio: Não, não, não é isso doido, ele vai sair da traumantinha e vai ficar com esses outros dois.
@@ -1194,3 +1205,5 @@ Roque: Aí vai acendendo tudo. Esse foda-se foi muito bom.
 Luiz: Eu vou falar.
 Bruno: Legado de meme, que se foda.
 Roque: A jaluz. Esse foda-se é a jaluz. Vamos lá.
+
+</details>

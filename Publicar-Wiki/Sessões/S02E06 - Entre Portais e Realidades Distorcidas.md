@@ -20,6 +20,10 @@ Nala passa por entrevista de nivelamento com Valerie Dupont na Torre X e reencon
 
 ## RESUMO COMPLETO
 
+<details>
+<summary>Expandir / recolher</summary>
+
+
 ### 1. CONTEXTO E ABERTURA
 
 A sessão retoma com Nala na Torre X após burocracia corporativa. Ela é conduzida por Sofia Holloway e Valerie Dupont à Academia X, onde Valerie realiza entrevista de nivelamento em sala isolada e acolhedora. Valerie reforça que a vaga já é garantida e busca compreender as ambições de Nala. Nala relata sua trajetória em Pacífica, a segregação, o peso cultural, o avô Jean Batiste, a violência dos levantones e a discriminação no centro, mas omite o despertar mutante, o confronto na Praça de Tungstênio e o paradeiro do irmão Mael. Valerie insiste nos eventos da praça; Nala descreve o ataque policial, a fuga pelo metrô e a separação de Mael. Revela que Mael ligou, mas não conversaram sobre seu paradeiro; Valerie informa que ele está com o Sindicato da Orla no Porto e que a inscrição permanece aberta até o fim do ano. Nala menciona sonhos recentes: em um, foi levada por ventos a um castelo onde viu um amigo baleado em coma e soube sua localização hospitalar; em outro, lutou contra um monstro representando a doença do irmão caçula Zuri e, ao derrotá-lo, Zuri amanheceu melhor. Valerie compartilha seu próprio trauma — acidente que a deformou, sonhos de trocar de rosto — e aceita um pincel de maquiagem de Nala para tentar conexão onírica. Nala pergunta se pode indicar alguém; Valerie diz que sim. Nala recebe orientações sobre grade horária e segue para seus aposentos.
@@ -52,7 +56,15 @@ Edilson (Dante) e Luiz (Greeze) estão no escritório com Phoenix. Dante entra e
 - Poder caótico de Dante distorce fisicamente o escritório de Phoenix, transformando-o no quarto de Dante; a realidade torna-se instável e imprevisível.
 - Avô de Nala e Mael (Avo) sofre metamorfose involuntária, rejuvenescendo, sangrando pelo nariz.
 - Phoenix, Greeze, Dante e Avo estão no epicentro da distorção; próximos passos envolvem tentar conter o caos ou escapar para espaço temporal.
+
+</details>
+
 <!-- FIM_RESUMO_SESSAO -->
+
+## Transcrição
+
+<details>
+<summary>Expandir / recolher</summary>
 
 Roque: Fernando, tá, vamos continuar. Tu lembra que parou cara, tem muito tempo que você não joga? Obrigado por botar ordem na...
 Fernando: Oi! Mais especificamente Fernando, Luiz, Caio, Renzen e o Diogo... sumiu. E o Hoki, narrando.
@@ -1725,3 +1737,5 @@ Kojiro: locomotiva, ninguém para ele. Ele tá em todas as sessões. Filha da pu
 Roque: e os outros eu vou anar na outra semana porque eles jogaram mais esses dois dias, ok? Beleza?
 Kojiro: Tá bom. Tem que me confundar com isso. Para a gravatura.
 Roque: Vamos ensinar aqui.
+
+</details>
