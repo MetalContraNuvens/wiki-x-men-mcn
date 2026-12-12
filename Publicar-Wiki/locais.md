@@ -1,10 +1,11 @@
 ---
-title: Locais de Coronado City
+title: Locais
 description: Bairros, prédios, estabelecimentos e outros lugares de Coronado City, com a fonte de cada um.
-aliases: []
+aliases:
+  - locais-de-coronado-city
 ---
 
-# Locais de Coronado City
+# Locais
 
 Locais de Coronado City que aparecem nas sessões publicadas ou nos arquivos de cânone aprovados. Cada local traz uma descrição curta e o link para a fonte — a sessão publicada ou o arquivo de cânone no repositório x-men-rpg. Nenhum local foi inventado e nenhum local está sem fonte.
 
