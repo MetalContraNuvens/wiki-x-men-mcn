@@ -11,3 +11,5 @@ youtube: "https://www.youtube.com/watch?v=GmAG7mXzgno"
 ![Plateia do show dos Echoes](../imagens/Sessões/show-echoes-plateia.jpg)
 
 ![Show dos Echoes na catedral](../imagens/Sessões/hq-eco-show-catedral.jpg)
+
+![Beijo de Michael e Sofia](../imagens/Sessões/michael-sofia-beijo.jpg)
