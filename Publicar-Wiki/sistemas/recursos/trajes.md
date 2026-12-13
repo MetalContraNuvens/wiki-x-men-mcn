@@ -24,7 +24,7 @@ O traje não é apenas a proteção do personagem: mais do que [[sistemas/resolu
 
 O **VA** entra na [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano-|equação matriz de dano]] do sistema de combate. O efeito mecânico do **Volume** — está em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume-|Regras de Carga e Volume]] e não é redefinido aqui. O **PV** representa o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para criar e manter o traje. Manter o traje é sustentar o patamar; quem cai abaixo do PV requisito não sustenta mais o traje naquele nível de qualidade ele decai.
 
-O **NT** numera os níveis de 0 a 5 e serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou faixa (ex.: traje furtivo só em NT 1 ou 2).
+O **NT** numera os níveis de 0 a 5 e serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou faixa (ex.: traje silencioso só em NT 0 a 2).
 
 ## Qualidade
 
@@ -44,7 +44,7 @@ Todos os níveis já consideram traje completo, com mascara/elmo/capacete. Pode 
 
 ## Traços: qualidades e defeitos do traje
 
-Trajes podem ter qualidades e defeitos próprios — furtivo, intimidador, garras, sem elmo, entre outros. O peso dos traços é **1:1**: uma qualidade se paga com um defeito. A economia depende da qualidade do traje:
+Trajes podem ter qualidades e defeitos próprios — camuflado, silencioso, intimidador, garras, sem elmo, entre outros. O peso dos traços é **1:1**: uma qualidade se paga com um defeito. A economia depende da qualidade do traje:
 
 - **Improvisado:** sem qualidade e com um defeito.
 - **Comum:** sem traços.
