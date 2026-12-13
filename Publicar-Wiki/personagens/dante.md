@@ -162,6 +162,10 @@ E nesse momento, num apartamento de Heywood ou num corredor da Arasaka ou numa e
 
 </details>
 
+## Fenômeno manipulado
+
+Dante manipula a [[poderes/forca-escarlate|Força Escarlate]] — entropia livre que edita matéria e probabilidades — através da técnica da **Sobrescrita Entrópica**.
+
 ## Sessões em que aparece
 
 - [[sessoes/s01e09|S01E09 - Chega Greeze]]
