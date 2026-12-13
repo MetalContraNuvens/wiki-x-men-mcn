@@ -11,16 +11,18 @@ O traje não é apenas a proteção do personagem: mais do que [[sistemas/resolu
 
 ## Níveis de Traje (NT)
 
-| Nível de Traje | VA  | Volume | PV  |
-| :------------- | :-: | :----: | :-: |
-| Leve           |  0  |   0    |  2  |
-| Acolchoado     |  6  |   1    |  3  |
-| Reforçado      | 12  |   2    |  4  |
-| Armadurado     | 18  |   3    |  5  |
-| Blindado       | 24  |   4    |  6  |
-| Pesado         | 30  |   5    |  7  |
+| NT | Nível de Traje | VA  | Volume | PV  |
+| :-: | :------------- | :-: | :----: | :-: |
+| 0  | Leve           |  0  |   0    |  2  |
+| 1  | Acolchoado     |  6  |   1    |  3  |
+| 2  | Reforçado      | 12  |   2    |  4  |
+| 3  | Armadurado     | 18  |   3    |  5  |
+| 4  | Blindado       | 24  |   4    |  6  |
+| 5  | Pesado         | 30  |   5    |  7  |
 
 O **VA** entra na [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano-|equação matriz de dano]] do sistema de combate. O efeito mecânico do **Volume** — está em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume-|Regras de Carga e Volume]] e não é redefinido aqui. O **PV** representa o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para criar e manter o traje. Manter o traje é sustentar o patamar; quem cai abaixo do PV requisito não sustenta mais o traje naquele nível de qualidade ele decai.
+
+O **NT** numera os níveis de 0 a 5 e serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou faixa (ex.: traje furtivo só em NT 1 ou 2).
 
 ## Qualidade
 
