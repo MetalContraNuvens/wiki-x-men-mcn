@@ -56,3 +56,7 @@ Marianne não quer controlar o mundo. Ela só quer existir nele — sem ser dist
 - [[sessoes/s02e22|S02E22 - Cacos de Realidade]]
 - [[sessoes/s02e24|S02E24 - Depois do Ataque]]
 - [[sessoes/s02e26|S02E26 - Prisioneiras de mundos distintos]]
+
+![Hq chroma 1 capa](../imagens/personagens/chroma/hq-chroma-1-capa.jpg)
+
+![Marianne chroma ficha](../imagens/personagens/chroma/marianne-chroma-ficha.jpg)

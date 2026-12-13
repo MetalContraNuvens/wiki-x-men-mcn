@@ -6,7 +6,7 @@ aliases: []
 
 # X-Corp
 
-![Torre X no Centro Corporativo](../../../imagens/faccoes/corps/x-corp/torre-x.png)
+![Torre X no Centro Corporativo](../../imagens/faccoes/corps/x-corp/torre-x.png)
 
 Ligada a Elias Ward, conhecido como [[personagens/npcs/senhor-x|Senhor X]]. Atua em mídia, tecnologia óptica e vigilância. Protege mutantes por meio de camuflagem financeira, dados e apaziguamento; seu vocabulário inclui “Portadores do Gene X”, “Homo superior” e “Dons”.
 
@@ -29,3 +29,5 @@ Na hierarquia da torre: pacientes e refugiados em observação ou abrigo, alunos
 ## Navegação
 
 [[faccoes|Facções]] · [[npcs|NPCs]]
+
+![X corp card](../../imagens/faccoes/corps/x-corp/x-corp-card.jpg)

@@ -17,6 +17,8 @@ aliases: []
 - [[personagens/npcs/otto|Otto]]
 - [[personagens/npcs/teph|Teph]]
 - [[personagens/npcs/julian-vane|Julian Vane]]
+- [[personagens/npcs/santorua|Santorua]]
+- [[personagens/npcs/vic|Vic]]
 - Mímica
 - Ethan Voss
 

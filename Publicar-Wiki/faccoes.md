@@ -17,11 +17,25 @@ Ligados a [[personagens/npcs/tritao|Viktor Hale]]. Facção armada e de resistê
 
 ## Morlocks
 
+[[faccoes/nomades/morlocks|Página dos Morlocks]]
+
 Ligados a Nyx Calder, conhecida como [[personagens/npcs/nobody|Nobody]]. Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis. Operam em mercados cinzas e agoristas e permanecem invisíveis aos bancos de dados. São chamados de “Os invisíveis” e “Os esquecidos”.
 
 ## Humanity First
 
 Ligada a Phoenix Wright Morgan. Corporação biotecnológica emergente voltada à vanguarda e à regeneração.
+
+## Arasaka
+
+Megacorporação. [[faccoes/corps/arasaka|Página da Arasaka]]
+
+## Aldecaldos
+
+Nômades. [[faccoes/nomades/aldecaldos|Página dos Aldecaldos]]
+
+## The Echoes
+
+Banda do Eco. [[faccoes/marginais/the-echoes|Página da The Echoes]]
 
 ## Ameaças e opositores
 
