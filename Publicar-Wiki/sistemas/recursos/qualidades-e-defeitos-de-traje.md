@@ -1,19 +1,11 @@
 ---
 title: "Qualidades e Defeitos de Traje"
-description: "Traços de traje: 9 qualidades e 6 defeitos com efeito mecânico, dentro da economia 1:1 do Sistema de Trajes."
+description: "Lista de qualidades e defeitos de traje."
 aliases:
   - "Qualidades e Defeitos de Traje"
 ---
 
 # Qualidades e Defeitos de Traje
-
-Traços são as qualidades e defeitos próprios de um [[sistemas/recursos/trajes|traje]]. O peso é **1:1** — uma qualidade se paga com um defeito — e a economia depende da qualidade do traje: improvisado só tem defeito, comum não tem traços, superior tem saldo zero e extraordinário pode adquirir qualidades além do saldo com Legados de Fortuna. A regra completa está no [[sistemas/recursos/trajes#traços-qualidades-e-defeitos-do-traje|Sistema de Trajes]].
-
-**Poder de traje não é traço.** Voar, imunidades e super força não entram nesta lista: poder só existe em traje extraordinário, adquirido com qualidade de Fortuna e requisito maior que o do poder inato equivalente.
-
-## Requisito de NT e modificador de PV
-
-Cada traço pode ter **requisito de NT** — mínimo, máximo ou faixa do [[sistemas/recursos/trajes#níveis-de-traje-nt|Nível de Traje]] em que ele faz sentido — e **modificador de PV**, somado ao [[sistemas/recursos/padrao-de-vida|PV]] requisito do traje. Traço com tecnologia ou mecanismo encarece o requisito; defeito que barateia a construção reduz. O modificador vale também para poder de traje adquirido via Legado: um traje que voa, por exemplo, aumenta em **+2 PV** o requisito — poder continua sendo só de traje extraordinário, via Fortuna, nunca traço comum.
 
 ## Qualidades de traje
 
