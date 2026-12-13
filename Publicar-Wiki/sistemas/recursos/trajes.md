@@ -7,6 +7,8 @@ aliases:
 
 # Trajes
 
+![Trajes do Eco](../../imagens/sistemas/recursos/trajes/trajes-eco.jpg)
+
 O traje não é apenas a proteção do personagem: mais do que [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano-|VA]], ele define Volume, custo de acesso e o que a tecnologia pode — e não pode — fazer. A base é uma escala direta de 6 Níveis de Traje (NT); variações só ocorrem via defeitos e qualidade de Fortuna próprios para Trajes.
 
 ## Níveis de Traje (NT)
