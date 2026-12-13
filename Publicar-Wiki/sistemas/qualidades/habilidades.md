@@ -95,7 +95,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > ### MEMÓRIA EIDÉTICA
 >
-> _Exige [[#astuto|ASTUTO]] e Memória 1B_
+> _Exige [[#astuto|ASTUTO]] ou [[#perspicaz|PERSPICAZ]] e Memória 1B_
 >
 > _Você tem capacidade impressionante para lembrar de detalhes sobre coisas que viu ou leu._
 >
