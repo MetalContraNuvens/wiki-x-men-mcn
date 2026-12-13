@@ -39,7 +39,7 @@ Banda do Eco. [[faccoes/marginais/the-echoes|Página da The Echoes]]
 
 ## Ameaças e opositores
 
-- **Inquisidores:** facção religiosa purista.
+- **Inquisidores:** facção religiosa purista do [[locais/vale-do-arrependimento|Vale do Arrependimento]]. [[locais/vale-do-arrependimento|Página do Vale e dos Inquisidores]]
 - **Scavengers:** traficantes de orgânicos e glândulas mutantes.
 - **Megacorporações tradicionais:** tratam mutantes como “Ativos Biológicos” ou “Propriedade Intelectual”.
 
