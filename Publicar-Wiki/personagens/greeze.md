@@ -89,3 +89,7 @@ Mas o Mundo fora de seu castelo... segue selvagem.
 - [[sessoes/s02e19|S02E19 - Salto de Fé]]
 - [[sessoes/s02e25|S02E25 - Tempos Diferentes]]
 - [[sessoes/s02e26|S02E26 - Prisioneiras de mundos distintos]]
+
+![Greeze ficha](../imagens/personagens/dejavu/greeze-ficha.jpg)
+
+![Hq deja vu 1 capa](../imagens/personagens/dejavu/hq-deja-vu-1-capa.jpg)
