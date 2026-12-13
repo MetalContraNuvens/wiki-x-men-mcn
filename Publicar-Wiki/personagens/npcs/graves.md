@@ -5,9 +5,9 @@ aliases: []
 
 # Graves
 
-![Silas Grave](../../../imagens/personagens/npcs/graves/silas-grave.jpg)
+![Silas Grave](../../imagens/personagens/npcs/graves/silas-grave.jpg)
 
-![Clara Grave](../../../imagens/personagens/npcs/graves/clara-grave.jpg)
+![Clara Grave](../../imagens/personagens/npcs/graves/clara-grave.jpg)
 
 > [!note]- Lore
-> ![Arquivo secreto](../../../imagens/secreto/secreto-x-corp.png)
+> ![Arquivo secreto](../../imagens/secreto/secreto-x-corp.png)
