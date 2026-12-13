@@ -35,7 +35,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **A espécie soberana** — Expressão do Sindicato da Orla / Salvadores. [[faccoes|Facções]]
 - **Ativos Biológicos** — Como as megacorporações tradicionais tratam os mutantes. [[faccoes|Facções]]
 - **Humanity First** — Corporação biotecnológica emergente, ligada a Phoenix Wright Morgan, voltada à vanguarda e à regeneração. [[faccoes|Facções]]
-- **Inquisidores** — Facção religiosa purista. [[faccoes|Facções]]
+- **Inquisidores** — Facção religiosa purista do [[locais/vale-do-arrependimento|Vale do Arrependimento]]. [[locais/vale-do-arrependimento|Página do Vale]]
 - **Irmãos de sangue** — Expressão do Sindicato da Orla / Salvadores. [[faccoes|Facções]]
 - **Morlocks** — Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis, ligados a Nyx Calder (Nobody); operam em mercados cinzas e agoristas. [[faccoes|Facções]]
 - **Nobody** — Nyx Calder, ligada aos Morlocks. [[faccoes|Facções]]
