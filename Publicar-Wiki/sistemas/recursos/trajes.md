@@ -44,7 +44,7 @@ Todos os níveis já consideram traje completo, com mascara/elmo/capacete. Pode 
 
 ## Traços: qualidades e defeitos do traje
 
-Trajes podem ter qualidades e defeitos próprios — camuflado, silencioso, intimidador, garras, sem elmo, entre outros. O peso dos traços é **1:1**: uma qualidade se paga com um defeito. A economia depende da qualidade do traje:
+Trajes podem ter qualidades e defeitos próprios. O peso dos traços é **1:1**: uma qualidade se paga com um defeito. A economia depende da qualidade do traje:
 
 - **Improvisado:** sem qualidade e com um defeito.
 - **Comum:** sem traços.
