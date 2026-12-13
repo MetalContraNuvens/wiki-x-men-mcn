@@ -13,6 +13,10 @@ aliases: []
 - [[personagens/npcs/graves|Graves]]
 - [[personagens/npcs/inkeyes|Inkeyes]]
 - [[personagens/npcs/jade|Jade]]
+- [[personagens/npcs/bart|Bart]]
+- [[personagens/npcs/otto|Otto]]
+- [[personagens/npcs/teph|Teph]]
+- [[personagens/npcs/julian-vane|Julian Vane]]
 - Mímica
 - Ethan Voss
 
