@@ -45,6 +45,10 @@ Havia algo no mundo que respondia à sua presença.
 Em Pacífica, 1997, isso era perigoso.
 Porque cidades caem por menos do que uma mulher que faz adormecer e sonhar aqueles que a cidade quer despertar.
 
+## Fenômeno que manipula
+
+A técnica de Nala é a Oniromancia (Soberania e Projeção Onírica): manipular o [[poderes/mundo-dos-sonhos|Mundo dos Sonhos]], a camada subjacente da realidade que conecta os sonhadores.
+
 ## Sessões em que aparece
 
 - [[sessoes/s01e01|S01E01 - Purpura Imperial]]
