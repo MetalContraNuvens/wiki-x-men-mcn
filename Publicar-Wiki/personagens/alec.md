@@ -36,6 +36,8 @@ Em maio de 1997, aos 21 anos, Alec retornou aos palcos com a banda. O show de co
 
 ## Sessões em que aparece
 
+- [[sessoes/s01e11|S01E11 - O Retorno do Eco]]
+- [[sessoes/s01e12|S01E12 - Parou, Parou]]
 - [[sessoes/s02e18|S02E18 - Onde os Sonhos Escapam]]
 - [[sessoes/s02e20|S02E20 - Sombra no Espelho]]
 - [[sessoes/s02e22|S02E22 - Cacos de Realidade]]

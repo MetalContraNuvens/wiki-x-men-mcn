@@ -116,6 +116,15 @@ Por enquanto, isso terá que ser suficiente.
 
 ## Sessões em que aparece
 
+- [[sessoes/s01e01|S01E01 - Purpura Imperial]]
+- [[sessoes/s01e02|S01E02 - Luzes da Cidade]]
+- [[sessoes/s01e03|S01E03 - A Toca do Coelho]]
+- [[sessoes/s01e05|S01E05 - Perguntas]]
+- [[sessoes/s01e07|S01E07 - Rostos e Mascaras]]
+- [[sessoes/s01e08|S01E08 - Escolha de Sofia]]
+- [[sessoes/s01e09|S01E09 - Chega Greeze]]
+- [[sessoes/s01e11|S01E11 - O Retorno do Eco]]
+- [[sessoes/s01e12|S01E12 - Parou, Parou]]
 - [[sessoes/s02e17|S02E17 - Sob a Pele]]
 - [[sessoes/s02e18|S02E18 - Onde os Sonhos Escapam]]
 - [[sessoes/s02e20|S02E20 - Sombra no Espelho]]

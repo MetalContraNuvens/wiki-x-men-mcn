@@ -47,6 +47,11 @@ Porque cidades caem por menos do que uma mulher que faz adormecer e sonhar aquel
 
 ## Sessões em que aparece
 
+- [[sessoes/s01e01|S01E01 - Purpura Imperial]]
+- [[sessoes/s01e02|S01E02 - Luzes da Cidade]]
+- [[sessoes/s01e04|S01E04 - Quantos eram pra estar aqui]]
+- [[sessoes/s01e06|S01E06 - A Praça]]
+- [[sessoes/s01e10|S01E10 - Ventos da Mudança]]
 - [[sessoes/s02e17|S02E17 - Sob a Pele]]
 - [[sessoes/s02e18|S02E18 - Onde os Sonhos Escapam]]
 - [[sessoes/s02e20|S02E20 - Sombra no Espelho]]

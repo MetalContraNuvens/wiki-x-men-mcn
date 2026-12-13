@@ -164,6 +164,8 @@ E nesse momento, num apartamento de Heywood ou num corredor da Arasaka ou numa e
 
 ## Sessões em que aparece
 
+- [[sessoes/s01e09|S01E09 - Chega Greeze]]
+- [[sessoes/s01e12|S01E12 - Parou, Parou]]
 - [[sessoes/s02e18|S02E18 - Onde os Sonhos Escapam]]
 - [[sessoes/s02e19|S02E19 - Salto de Fé]]
 - [[sessoes/s02e20|S02E20 - Sombra no Espelho]]

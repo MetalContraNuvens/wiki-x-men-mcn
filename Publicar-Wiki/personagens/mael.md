@@ -30,6 +30,10 @@ Mas o céu, lentamente, parece lembrar.
 
 ## Sessões em que aparece
 
+- [[sessoes/s01e02|S01E02 - Luzes da Cidade]]
+- [[sessoes/s01e04|S01E04 - Quantos eram pra estar aqui]]
+- [[sessoes/s01e06|S01E06 - A Praça]]
+- [[sessoes/s01e10|S01E10 - Ventos da Mudança]]
 - [[sessoes/s02e19|S02E19 - Salto de Fé]]
 - [[sessoes/s02e21|S02E21 - Trégua nas Terras Baldias]]
 - [[sessoes/s02e23|S02E23 - Fundações Invisíveis]]
