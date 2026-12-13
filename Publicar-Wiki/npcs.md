@@ -1,16 +1,19 @@
 ---
 title: NPCs
-description: Índice público de NPCs mencionados no material aprovado.
+description: Índice público de NPCs com página na wiki.
 aliases: []
 ---
 
 # Personagens não jogadores
 
-O material aprovado menciona estes NPCs, sem fornecer biografias ou histórico de cenas:
-
-- Elias Ward
-- Viktor Hale
-- Nyx Calder
+- [[personagens/npcs/senhor-x|Senhor X]]
+- [[personagens/npcs/tritao|Tritão]]
+- [[personagens/npcs/nobody|Nobody]]
+- [[personagens/npcs/elastic-girl|Elastic Girl]]
+- [[personagens/npcs/graves|Graves]]
+- [[personagens/npcs/inkeyes|Inkeyes]]
+- [[personagens/npcs/jade|Jade]]
+- Mímica
 - Ethan Voss
 
 ## Navegação

@@ -9,15 +9,15 @@ aliases:
 
 ## X-Corp
 
-Corporação ligada a Elias Ward, o Senhor X, sediada na Torre X: mídia, tecnologia óptica e proteção de mutantes. [[faccoes/corps/x-corp|Página da X-Corp]]
+Corporação ligada a Elias Ward, o [[personagens/npcs/senhor-x|Senhor X]], sediada na Torre X: mídia, tecnologia óptica e proteção de mutantes. [[faccoes/corps/x-corp|Página da X-Corp]]
 
 ## Salvadores / Sindicato da Orla
 
-Ligados a Viktor Hale. Facção armada e de resistência com controle energético e hídrico e base no porto industrial. A descrição fornecida registra expressões como “Irmãos de sangue” e “A espécie soberana”.
+Ligados a [[personagens/npcs/tritao|Viktor Hale]]. Facção armada e de resistência com controle energético e hídrico e base no porto industrial. A descrição fornecida registra expressões como “Irmãos de sangue” e “A espécie soberana”.
 
 ## Morlocks
 
-Ligados a Nyx Calder, conhecida como Nobody. Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis. Operam em mercados cinzas e agoristas e permanecem invisíveis aos bancos de dados. São chamados de “Os invisíveis” e “Os esquecidos”.
+Ligados a Nyx Calder, conhecida como [[personagens/npcs/nobody|Nobody]]. Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis. Operam em mercados cinzas e agoristas e permanecem invisíveis aos bancos de dados. São chamados de “Os invisíveis” e “Os esquecidos”.
 
 ## Humanity First
 
