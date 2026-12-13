@@ -1,0 +1,44 @@
+---
+title: Vale do Arrependimento
+description: O Subúrbio Sul de Coronado City, antiga habitação social do Projeto Eden, hoje território teocrático da Ordem da Terra Redimida e dos Inquisidores.
+aliases:
+  - suburbio-sul
+---
+
+# Vale do Arrependimento
+
+O Vale do Arrependimento é o Subúrbio Sul de Coronado City: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da Biotechnica.
+
+## Do Projeto Eden ao Vale
+
+- **1987** — Richard Night oficializa o Distrito de Habitação Social Unificada, o Projeto Eden: superblocos horizontais e eixos agrícolas para alojar e alimentar os operários de baixa renda da reconstrução urbana.
+- **1990** — Milhares de famílias de trabalhadores e migrantes ocupam as primeiras fases das habitações térreas e sobrados sociais.
+- **1992** — Com as tensões entre a Night International e a Coronado Partnership, os fundos de infraestrutura do setor são congelados e desviados para as muralhas do Centro Corporativo. O Projeto Eden fica inacabado.
+- **1994** — O colapso financeiro paralisa o que restava de assistência. Sem policiamento e com surtos de fome, o distrito colapsa — e é nesse inverno que o Padre Kevin King e os primeiros anciãos unificam os blocos sob a doutrina da Ordem da Terra Redimida, prometendo subsistência, ordem analógica e dignidade puritana.
+- **1995–1996** — Incapaz de retomar o controle físico da área, a Night International sela um acordo tácito de não agressão com a liderança clerical. O distrito perde o nome oficial e passa a ser conhecido como o Vale do Arrependimento.
+- **1997** — O Vale opera como território teocrático analógico, sob vigilância direta dos Inquisidores.
+
+## Geografia e moradia
+
+Diferente das favelas verticais e megatorres de outras periferias, o Vale é um labirinto contínuo de cortiços e sobrados de alvenaria e madeira com no máximo dois andares, sobre os antigos lotes horizontais do Projeto Eden. Famílias numerosas, alta taxa de natalidade, poeira do deserto, criações comunitárias e fumaça de fogões rudimentares. Entre os blocos, hortas comunitárias e pequenos currais de aves, ovinos e cães de guarda, cultivados de forma braçal até as bordas das Terras Baldias.
+
+## A Ordem da Terra Redimida e os Inquisidores
+
+A cultura do Vale é um purismo agrário: tecnologia individual é pecado de vaidade, e cibernética é abominação que destrói a carne. O código de costumes permite luz elétrica de baixa voltagem, água por gravidade, maquinário mecânico de arado, picapes de trabalho e vans coletivas da igreja. Proíbe automóvel de passeio pessoal, televisão, rádio comercial dentro de casa e qualquer implante cibernético cosmético: um veículo comunitário da paróquia é ferramenta lícita de subsistência; um carro pessoal é desvio moral.
+
+Os **Inquisidores** são o braço de vigilância e repressão dessa ordem — facção religiosa purista que trata mutantes como demônios. Seu quartel-general é o Monastério de San Kevin, também residência do Padre Kevin King. O xerife Billy Wilson, chamado no Vale de "a mão esquerda de Deus", comandava os destacamentos de caçadores.
+
+## Pontos de interesse
+
+- **Monastério de San Kevin** — Maior estrutura isolada do bairro, erguida sobre as fundações do que seria o centro administrativo original de Richard Night, cercada por muros altos de alvenaria. Quartel-general dos Inquisidores, residência do Padre Kevin King e depósito central de grãos e sementes.
+- **Templos da Terra Redimida** — Grandes galpões de teto alto com vigas de aço reciclado: centros de distribuição de rações, tribunais de costumes presididos pelos diáconos e locais de culto obrigatório.
+- **Escolas Paroquiais da Ordem** — Únicos centros de alfabetização e instrução permitidos no bairro, em concreto bruto, com educação estritamente religiosa e foco no trabalho manual. Instrução técnica ou digital é proibida e punida como heresia.
+- **Mosteiro do Vale do Arrependimento** — Alvo do plano de infiltração fotográfica de [[personagens/greeze|Greeze]] e Joane Aux, para fotografar documentos e evidências sem mover nada do lugar. Pode ser o mesmo lugar que o Monastério de San Kevin; nenhuma fonte confirma.
+
+## Nas sessões
+
+Joane Aux, noviça infiltrada no monastério, é a testemunha do Vale: quer derrubar os inquisidores com uma matéria e firmou pacto com [[personagens/greeze|Greeze]] para violar os arquivos sigilosos da igreja ([[sessoes/s02e13|S02E13]], [[sessoes/s02e19|S02E19]], [[sessoes/s02e25|S02E25]]). Foi Joane quem relatou a execução sumária de um jovem nômade pelo xerife Billy Wilson. Os inquisidores mataram o filho de [[personagens/npcs/jade|Jade]]; com apoio de [[personagens/mael|Mael]] e [[personagens/npcs/tritao|Viktor Hale]], ela emboscou o destacamento de caçadores nas Terras Baldias e matou Billy Wilson ([[sessoes/s02e19|S02E19]]).
+
+## Navegação
+
+[[locais|Locais]] · [[faccoes|Facções]] · [[glossario|Glossário]]
