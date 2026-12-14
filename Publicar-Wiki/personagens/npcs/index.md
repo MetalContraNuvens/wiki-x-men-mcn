@@ -21,7 +21,6 @@ aliases:
 - [[personagens/npcs/santorua|Santorua]]
 - [[personagens/npcs/vic|Vic]]
 - Mímica
-- Ethan Voss
 
 ## Navegação
 

@@ -31,7 +31,7 @@ O professor de educação física nunca se deu conta de quando começou a deixá
 Com Mael e Zuri, ela era diferente.
 Com Zuri, era abrigo. À noite, sentava-se ao lado da cama e contava histórias — mundos silenciosos, cidades vazias, lugares belos demais para serem reais. Zuri dormia sorrindo. Nala sentia, por instantes, que tudo estava exatamente onde deveria estar.
 Foi no Centro Educacional Toussaint que tudo se intensificou. Aos quatorze anos, aprenderam a desmontar máquinas, quebrar códigos, pensar como o sistema. Ali, Nala percebeu que sua influência não era apenas social. Pessoas confiavam nela rápido demais. Informações vinham até ela sem esforço. Segredos procuravam seus ouvidos.
-Quando o Centro fechou de repente, meses atrás, ela sentiu antes de saber. Um aperto estranho. Um silêncio diferente. Como se algo tivesse sido desligado.
+Quando o Centro fechou de repente, meses atrás, ela sentiu antes de saber. Um aperto estranho. Um silêncio diferente. Como se algo tivesse sido desligado. O fechamento foi como escola: o prédio do CET ficou trancado, mas o pátio continuou servindo como ponto de reunião da comunidade de Pacífica ([[sessoes/s02e25|S02E25 - Tempos Diferentes]]).
 Depois vieram os sonhos.
 Não imagens confusas, mas lugares completos. Vazios. Silenciosos. À espera. Às vezes, acordava com a sensação de que havia sido observada — ou reconhecida.
 Certa noite, encontrou um nome escrito em seu caderno.
@@ -48,7 +48,7 @@ Porque cidades caem por menos do que uma mulher que faz adormecer e sonhar aquel
 
 ## Fenômeno que manipula
 
-A técnica de Nala é a Oniromancia (Soberania e Projeção Onírica): manipular o [[poderes/mundo-dos-sonhos|Mundo dos Sonhos]], a camada subjacente da realidade que conecta os sonhadores.
+A técnica de Nala é a Oniromancia (Soberania e Projeção Onírica): manipular o [[poderes/mundo-dos-sonhos|Mundo dos Sonhos]], a camada subjacente da realidade que conecta os sonhadores. Nas sessões e no sistema, Nala é conhecida pelo codinome Oneira; DREAM é o nome que ela encontrou escrito no caderno, no início do fenômeno.
 
 ## Sessões em que aparece
 

@@ -60,7 +60,7 @@ Antes que pudesse explorar essas possibilidades, sua notoriedade o alcançou. O 
 A Militech identificou em Greeze algo além de um prodígio: um ativo estratégico. Ele foi recrutado para integrar um projeto de chamado "Cyberware" voltado à transformação do corpo humano em uma ferramenta modular — um programa experimental
 que busca redefinir os limites entre biologia e tecnologia, levando o ser humano ao proximo estado de evolução.
 Greeze aceitou.
-Agora, ele está adentrando no avião de volta ao Colorado City.
+Naquele momento — antes de se estabelecer em Coronado City, onde as sessões o mostram já em Heywood —, ele embarcava no avião de volta ao Colorado, sua terra de origem.
 Características:
 Seus olhos completamente brancos são sinal visível de sua mutação, facilmente passável como uma condição medica, Greeze para evitar questionamentos, sustenta um diagnóstico médico de Distrofia de Schnyder, mantendo sua verdadeira natureza oculta
 em um mundo onde fenômenos como o dele não são normais. Ele não sabe se existem outros como ele. Apenas suspeita., mas sabe que seus olhos ficaram Opacos quando o mundo começou a parar...
@@ -70,7 +70,7 @@ quando as coisas saem do controle para Greeze, tudo pode ser resolvido com tempo
 Moralmente, ele não acredita em pureza. Não existem famílias perfeitas nem pessoas incorruptíveis. Qualquer indivíduo pode quebrar sob as circunstâncias certas. Por isso, ele testa os limites das pessoas ao seu redor, pressionando vínculos e observando até onde resistem, Greeze Odeia misturar Profissional e Particular, tentando ao máximo manter as coisas separadas assim como o tempo parado e o continuo....
 Ainda assim, existe algo pessoal alem de sua irmã que o ancora ao passado.
 Joane Aux.
-Uma "Crush" de adolescência que permaneceu no Colorado City e que se tornou freira em um convento. Joane Aux representa algo que Greeze não consegue medir, calcular ou controlar. O sentimento que ele nutre por ela permanece indefinido, mas forte o suficiente para junto de sua irmã fazerem com que ele queira verdadeiramente retornar...
+Uma "Crush" de adolescência que, na época, havia permanecido no Colorado e se tornado freira em um convento. Joane Aux representa algo que Greeze não consegue medir, calcular ou controlar. O sentimento que ele nutre por ela permanece indefinido, mas forte o suficiente para junto de sua irmã fazerem com que ele queira verdadeiramente retornar...
 Joane é uma ancora moral para Greeze, alguem que o mantem humano quando ele pensa em maneirismos divinos... ele nunca parou de trocar cartas com ela, mesmo na China.
 Cafeteria.
 Greeze é viciado em café, entende a respeito e frequenta Cafeterias, é a forma mais facil de acha-lo pois ele dificilmente pula 1 dia sem ir em uma, o gosto amargo do Café lhe faz pensar em toda a cadeia de produção da mesma, conectando-o com

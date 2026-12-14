@@ -574,7 +574,7 @@ Criptomoedas antigas — Nash minerou Bitcoin nos primeiros dias (1993-94, nos p
 O fundo de emergência — Um cofre digital com acesso biométrico, contendo documentos, dinheiro e identidades alternativas, acessível apenas pelo primo.
 Nenhuma dessas camadas, sozinha, explicava riqueza. Juntas, explicavam conforto. Suficiente para sobreviver, nunca suficiente para chamar atenção.
 
-c) O desaparecimento programado Nash criou uma narrativa de morte para si mesmo — não imediata, mas antecipada. Nos registros médicos que ele mesmo manipulou, o "velho Nash" (81 anos) tinha câncer terminal diagnosticado em 1996. Ele não contaria a ninguém. Apenas... desapareceria. A versão oficial: o patriarca dos Morgan morreu sozinho numa viagem, corpo nunca encontrado (ou irreconhecível). O banco seria vendido. O império, disperso. Nada restaria para investigar.
+c) O desaparecimento programado Nash criou uma narrativa de morte para si mesmo — não imediata, mas antecipada. Nos registros médicos que ele mesmo manipulou, o "velho Nash" (80 anos) tinha câncer terminal diagnosticado em 1996. Ele não contaria a ninguém. Apenas... desapareceria. A versão oficial: o patriarca dos Morgan morreu sozinho numa viagem, corpo nunca encontrado (ou irreconhecível). O banco seria vendido. O império, disperso. Nada restaria para investigar.
 
 
 </details>
@@ -613,7 +613,7 @@ DNA: A compatibilidade genética entre os dois Nash era alta — primos de terce
 Memórias: Ele estudou cada detalhe da vida do primo. Cada professor, cada amigo de infância, cada lugar que frequentou. Criou um arquivo mnemônico — milhares de páginas de dados que ele decorou com a superinteligência. Saberia responder a qualquer pergunta sobre a vida do primo como se tivesse vivido cada momento.
 Personalidade: O primo era reservado e tranquilo. Isso era uma vantagem — Nash não precisaria fingir extroversão. Poderia ser ele mesmo (ou uma versão mais jovem e menos cínica de si mesmo) e ninguém estranharia.
 Registros públicos: Ele inseriu fotos do próprio rosto (manipulado por software para parecer mais jovem) em documentos do primo — carteira de motorista, passaporte, registros escolares. A transição visual seria gradual: o primo "mudou" na puberdade, como qualquer adolescente.
-Camada 3 — O testamento Nash preparou um testamento do "verdadeiro" Nash Wright Morgan (o banqueiro, 81 anos). Nele, ele deixava uma quantia modesta para o "sobrinho" na Califórnia — justificando o contato futuro. Nada que levantasse suspeitas. Apenas... um velho tio que lembrou do parente distante nos últimos dias.
+Camada 3 — O testamento Nash preparou um testamento do "verdadeiro" Nash Wright Morgan (o banqueiro, 80 anos). Nele, ele deixava uma quantia modesta para o "sobrinho" na Califórnia — justificando o contato futuro. Nada que levantasse suspeitas. Apenas... um velho tio que lembrou do parente distante nos últimos dias.
 
 
 </details>
@@ -660,7 +660,7 @@ Ele voou sozinho num jato particular até um país que não pedia explicações.
 O destino final não estava em nenhum mapa turístico. O diário de Harold indicava uma cordilheira remota, uma região vulcânica adormecida que nenhuma companhia de mineração considerava viável. O tipo de lugar que o mundo tinha esquecido.
 No terceiro dia, a estrada acabou.
 Nash continuou a pé.
-Aos 81 anos, com o corpo falhando, ele carregou uma mochila com equipamentos, água, o diário de Harold e o terço por seis horas de subida íngreme. Parou várias vezes. Sentou-se em pedras, respirou fundo, sentiu o coração bater irregular no peito.
+Aos 80 anos, com o corpo falhando, ele carregou uma mochila com equipamentos, água, o diário de Harold e o terço por seis horas de subida íngreme. Parou várias vezes. Sentou-se em pedras, respirou fundo, sentiu o coração bater irregular no peito.
 Se eu morrer aqui, pensou numa das paradas, ninguém vai encontrar meu corpo. Vão achar que fugi com o dinheiro do banco. Vão inventar uma história.
 O pensamento não o assustou. Apenas o cansou.
 Ele se levantou e continuou.
@@ -790,7 +790,7 @@ Ele achou que estava resetando um humano comum.
 A incompatibilidade entre o corpo rejuvenescido e a memória bioelétrica dos poderes suprimidos estava gerando defeitos em cascata. Cada sistema do corpo funcionava — mas nenhum funcionava direito, porque todos operavam contra a memória do que eles um dia foram.
 Eu errei, pensou. Achei que tinha consertado todas as variáveis. Mas esqueci de considerar a mais importante: o que eu era antes de tomar o Elixir.
 Ele riu. Um riso seco, sem humor, que ecoou no laboratório vazio.
-— Setenta e cinco anos de vida. Sessenta e três de poder. Inteligência o suficiente para construir um império e criar uma fórmula que desafia a biologia. E errei porque esqueci de considerar a mim mesmo.
+— Oitenta anos de vida. Sessenta e três de poder. Inteligência o suficiente para construir um império e criar uma fórmula que desafia a biologia. E errei porque esqueci de considerar a mim mesmo.
 Ele deixou a cabeça cair para trás, batendo levemente contra o chão de concreto.
 — Genial. Simplesmente genial.
 
@@ -872,7 +872,7 @@ Ele chorava pelo que o poder representava.
 Ninguém respondeu.
 Nash ficou em silêncio por um longo tempo.
 Depois, a resposta veio sozinha.
-— Ele é um homem de 81 anos num corpo de 18, trancado num laboratório, com um ancestral em coma, um erro bioquímico no sangue, e um plano que depende de convencer um magnata corporativo de que ele vale o investimento.
+— Ele é um homem de 80 anos num corpo de 18, trancado num laboratório, com um ancestral em coma, um erro bioquímico no sangue, e um plano que depende de convencer um magnata corporativo de que ele vale o investimento.
 Ele riu. Amargo.
 — Não é a resposta que eu queria, mas é a que eu tenho.
 
@@ -941,10 +941,9 @@ O corpo do primo
 Phoenix Wright Morgan, o primo, morreu numa estrada secundária da Califórnia em 12 de março de 1997.
 Acidente de carro. Capotamento simples. O rapaz de 18 anos voltava da casa de um amigo quando perdeu o controle numa curva molhada. O carro capotou três vezes e parou contra uma árvore. Morte instantânea, segundo o laudo do legista.
 O laudo estava correto.
-O que o legista não sabia é que Nash — o velho Nash — estava lá.
+O que o legista não sabia é que Nash estava lá — já rejuvenescido pelo Elixir, no próprio corpo tornado jovem, e não no corpo do primo.
 Não no sentido figurado. Ele estava monitorando o primo havia dois anos. Sabia os horários, as rotas, os hábitos. Quando o acidente aconteceu, ele chegou ao local antes de sequer a polícia ter sido chamada.
-Nash — tirou o corpo do primo do carro destruído, e se colocou no acidente. Colocou num veículo que tinha preparado para isso.
-O primo verdadeiro foi levado para o laboratório, preservado em estase criogênica, para que Nash pudesse estudar cada detalhe do corpo — curva da coluna, assinatura genética, cicatrizes, particularidades anatômicas.
+Nash tirou o corpo do primo do carro destruído e o levou, num veículo que tinha preparado para isso, para o laboratório. O corpo verdadeiro do primo ficou preservado em estase criogênica, para que Nash pudesse estudar cada detalhe dele — curva da coluna, assinatura genética, cicatrizes, particularidades anatômicas. O corpo vivo que assumiria a identidade de Phoenix Wright Morgan era o de Nash, rejuvenescido.
 Uma semana depois, recebeu o convite para se mudar para Coronado City, um convite enviado por ele mesmo, gatilhos que foram deixados precisos para que pudesse lentamente recuperar tudo que era seu. Seu império bancário.
 
 <details>

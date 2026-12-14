@@ -36,6 +36,8 @@ A ausência da tia forçou seus pais a encararem a realidade. A dor abriu espaç
 
 Hoje, Marianne está na faculdade de artes visuais. Vive sozinha no estúdio herdado, dividindo seus dias entre aulas, grafites e o controle constante de um poder que pode facilmente ultrapassar limites éticos.
 
+Foi já em Coronado City que ela descobriu que Nobody — Nyx Calder, líder dos Morlocks — é sua avó paterna, mãe de Woodrow ([[sessoes/s02e19|S02E19 - Salto de Fé]]). O dom de Nobody faz com que ela seja esquecida por quem a encontra, e Marianne não guardava memória da avó antes dessa revelação ([[sessoes/s02e21|S02E21 - Trégua nas Terras Baldias]]).
+
 Ela ainda carrega culpa por influenciar emoções. Ainda teme que as pessoas nunca saibam se sentem algo por ela de verdade. Mas também aprendeu algo essencial: ninguém tem o direito de definir suas cores.
 
 Marianne não quer controlar o mundo. Ela só quer existir nele — sem ser distorcida pelo olhar dos outros.
