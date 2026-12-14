@@ -32,11 +32,11 @@ As duas famílias tinham vindo do Brasil. Esse era o ponto de partida comum — 
 
 ---
 
-Os pais de Dante vieram de Curitiba. Não de miséria — isso é importante, e é algo que Dante percebeu apenas muito depois, quando passou a entender que existem tipos diferentes de desesperança. Vieram de uma vida funcional, de classe média brasileira dos anos oitenta: emprego de carteira assinada, apartamento próprio quitado em vinte anos, férias uma vez por ano no litoral do Paraná. Uma vida que cabia dentro dos seus próprios limites e que, por isso mesmo, começou a parecer pequena demais para quem acreditava que havia mais.
+Os pais de Dante vieram de Curitiba. Não de miséria — isso é importante, e é algo que Dante percebeu apenas muito depois, quando passou a entender que existem tipos diferentes de desesperança. Vieram de uma vida funcional, de classe média brasileira: emprego de carteira assinada, apartamento próprio quitado em vinte anos, férias uma vez por ano no litoral do Paraná. Uma vida que cabia dentro dos seus próprios limites e que, por isso mesmo, começou a parecer pequena demais para quem acreditava que havia mais.
 
-O Brasil dos anos oitenta era um país que prometia e adiava. Inflação que devorava salário antes do mês acabar. Planos econômicos com nomes de esperança que duravam menos que o entusiasmo que geravam. Seu pai — Sérgio, engenheiro mecânico com diploma e sem mercado — foi o primeiro da família a falar em ir embora. Sua mãe — Ana, professora de matemática — foi a primeira a concordar.
+O Brasil da época era um país que prometia e adiava, e o futuro parecia sempre empurrado para depois. Seu pai — Sérgio, engenheiro mecânico com diploma e sem mercado — foi o primeiro da família a falar em ir embora. Sua mãe — Ana, professora de matemática — foi a primeira a concordar.
 
-Foram para Orlando em 1983. Não para Nova York, que assustava, nem para Miami, que já estava cheia de brasileiros demais para parecer uma aposta. Orlando estava crescendo, o setor de serviços absorvia qualquer um disposto a trabalhar, e havia uma comunidade brasileira pequena o suficiente para ser acolhedora e grande o suficiente para amenizar o impacto.
+Foram para Orlando no fim dos anos sessenta. Não para Nova York, que assustava, nem para Miami, que já estava cheia de brasileiros demais para parecer uma aposta. Orlando estava crescendo, o setor de serviços absorvia qualquer um disposto a trabalhar, e havia uma comunidade brasileira pequena o suficiente para ser acolhedora e grande o suficiente para amenizar o impacto.
 
 Sérgio virou técnico de manutenção num complexo de hotéis na região dos parques. Ana deu aulas particulares de português e matemática para filhos de outros imigrantes. Não era o que haviam imaginado quando imaginavam os Estados Unidos — mas era estável, era deles, e depois de alguns anos começou a parecer suficiente.
 
