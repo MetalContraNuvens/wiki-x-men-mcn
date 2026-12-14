@@ -29,6 +29,10 @@ Ligada a Phoenix Wright Morgan. Corporação biotecnológica emergente voltada �
 
 Megacorporação. [[faccoes/corps/arasaka|Página da Arasaka]]
 
+## Entidades Ascendentes
+
+A escala entre Megacorps, Ascendentes e empresas comuns, e quais corporações citadas ocupam cada posição. [[faccoes/corps/entidades-ascendentes|Página das Entidades Ascendentes]]
+
 ## Aldecaldos
 
 Nômades. [[faccoes/nomades/aldecaldos|Página dos Aldecaldos]]
