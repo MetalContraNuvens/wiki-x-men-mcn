@@ -19,9 +19,13 @@ As megacorporações citadas no [[cenario|Cenário]] tentam ampliar seu controle
 
 ## Ascendentes
 
-Corporações que ainda não são megacorps e sobem disputando esse lugar.
+Corporações de segundo escalão que preenchem os nichos que as Megacorps consideram infraestruturais ou puramente estéticos, mas que são vitais para a manutenção da cidade.
 
-- [[faccoes/corps/x-corp|X-Corp]] — corporação sediada na Torre X, em mídia, tecnologia óptica e proteção de mutantes.
+- **Trauma Team International (TTI)** — saúde armada. Resgate médico sob contrato, com equipes táticas pesadamente armadas; a lealdade é ao limite de crédito do cliente, e no nível Platino a resposta é virtualmente instantânea.
+- **Delamain Transit** — transporte neutro de ativos entre distritos, com motoristas de elite e frotas blindadas de tecnologia analógica de ponta.
+- **Velvet Overclock** — alta costura bio-reativa em Downtown, liderada por Miranda Vane-Castello. Tecidos com polímeros reativos que mudam de cor ou opacidade conforme o corpo de quem veste. Lema: “O estilo não é uma escolha, é uma armadura”.
+- **Ouroboros Reclamation** — reciclagem pesada e recuperação de metais raros nas bordas da Fronteira Leste. Lucra com o descarte da civilização e antagoniza os clãs nômades, como os [[faccoes/nomades/aldecaldos|Aldecaldos]].
+- **Gallo Independent (GI)** — gravadora e produtora de mídia de vanguarda sob o comando de Victória Gallo, especializada em performances cruas e “Gravações Orgânicas”. É a casa de [[faccoes/marginais/the-echoes|The Echoes]].
 - **Humanity First** — corporação biotecnológica emergente voltada à vanguarda e à regeneração, ligada a Phoenix Wright Morgan. [[faccoes|Facções]]
 
 ## Empresas comuns
