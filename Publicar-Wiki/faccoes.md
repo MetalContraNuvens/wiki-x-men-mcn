@@ -35,7 +35,7 @@ Nômades. [[faccoes/nomades/aldecaldos|Página dos Aldecaldos]]
 
 ## The Echoes
 
-Banda do Eco. [[faccoes/marginais/the-echoes|Página da The Echoes]]
+Banda de [[personagens/alec|Alec O'Neil]], o Eco, de Heywood. [[faccoes/marginais/the-echoes|Página da The Echoes]]
 
 ## Ameaças e opositores
 
