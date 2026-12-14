@@ -8,6 +8,8 @@ aliases:
 
 # Greeze
 
+![Greeze](../../imagens/personagens/dejavu/dejavu-perfil-topo.jpeg)
+
 Greeze nasceu em uma família disfuncional no estado do Colorado, onde desde cedo aprendeu que lares não são necessariamente sinônimo de segurança. Sua vida mudou definitivamente quando sua irmã, Marianne Calder, foi rejeitada pela própria família após sua transição. Diante da incapacidade dos pais de aceitá-la, Greeze tomou uma decisão irreversível: abandonou o lar junto com ela, rompendo não apenas com sua casa, mas com qualquer noção idealizada de família tradicional.
 Enquanto Marianne se tornava alguém moldada pela dureza das ruas, Greeze seguiu um caminho aparentemente oposto. Metódico, disciplinado e confiante, ele acreditava que poderia compensar o caos emocional com controle absoluto sobre sua própria vida. Determinado a construir um futuro onde ambos pudessem viver com dignidade, buscou uma oportunidade fora do país e conseguiu uma bolsa de estudos para um intercâmbio na China. Antes de partir, deixou uma promessa: voltaria em breve, e quando voltasse, criaria para eles um verdadeiro lar.
 Foi na China, na cidade de Shenzhen, que sua mutação se manifestou.
