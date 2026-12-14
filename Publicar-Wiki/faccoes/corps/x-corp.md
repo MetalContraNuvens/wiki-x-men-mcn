@@ -31,3 +31,6 @@ Na hierarquia da torre: pacientes e refugiados em observação ou abrigo, alunos
 [[faccoes|Facções]] · [[personagens/npcs/index|NPCs]]
 
 ![X corp card](../../imagens/faccoes/corps/x-corp/x-corp-card.jpg)
+
+> [!note]- Lore
+> ![Lore secreta](../../imagens/secreto/secreto-x-corp.png)
