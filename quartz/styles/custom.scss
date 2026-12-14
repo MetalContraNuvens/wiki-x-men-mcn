@@ -232,7 +232,11 @@ body[data-slug^="sessões/"] article p {
 }
 
 /* Tabela da página /sessões/: ícone do YouTube sozinho, sem a seta de link externo */
-body[data-slug="sessões/index"] td a.external img[src*="simpleicons.org"] + svg.external-icon {
+body[data-slug="sessões/index"]
+  td
+  a.external
+  img[src*="simpleicons.org"]
+  + svg.external-icon {
   display: none;
 }
 
@@ -556,36 +560,71 @@ article details:not(.note-properties)[open] > summary::before {
   color: var(--cp-cyan);
 }
 
-/* Botão de mudo dos sons de UI (#402): vale nos dois temas, discreto. */
+/* Botão de som dos sons de UI (#402): ícone ao lado do lua/sol do
+   alternador de tema, nos dois temas. Mesmo tamanho do .darkmode
+   (botão 20x32, ícone 20x20). Nasce invisível no beforeBody e só aparece
+   quando o script o posiciona na toolbar (.ui-sounds-toggle-toolbar). */
+.ui-sounds {
+  display: contents;
+}
+
 .ui-sounds-toggle {
-  font-family: var(--codeFont);
-  font-size: 0.8rem;
-  padding: 0.3rem 0.8rem;
-  border: 1px solid var(--lightgray);
-  border-radius: 4px;
+  visibility: hidden;
+  width: 20px;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: none;
   background: transparent;
-  color: var(--gray);
+  color: var(--darkgray);
   cursor: pointer;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.ui-sounds-toggle-toolbar {
+  visibility: visible;
+}
+
+.ui-sounds-toggle svg {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: calc(50% - 10px);
+  left: 0;
+}
+
+.ui-sounds-toggle .ui-sounds-icon-off {
+  display: none;
+}
+
+.ui-sounds-toggle[aria-pressed="true"] .ui-sounds-icon-on {
+  display: none;
+}
+
+.ui-sounds-toggle[aria-pressed="true"] .ui-sounds-icon-off {
+  display: block;
+}
+
+.ui-sounds-toggle:hover {
+  color: var(--secondary);
+}
+
+.ui-sounds-toggle:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
 }
 
 [saved-theme="dark"] .ui-sounds-toggle {
-  border: 1px solid var(--cp-yellow);
-  border-radius: 0;
   color: var(--cp-yellow);
-  font-family: "Rajdhani", var(--headerFont), sans-serif;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
 }
 
 [saved-theme="dark"] .ui-sounds-toggle:hover {
-  background: var(--cp-yellow);
-  color: #0a0a0a;
+  color: var(--cp-cyan);
 }
 
-.ui-sounds {
-  display: flex;
-  justify-content: flex-end;
-  margin: 0.5rem 0;
+[saved-theme="dark"] .ui-sounds-toggle:focus-visible {
+  outline-color: var(--cp-cyan);
 }
 
 /* Movimento reduzido: sem transições decorativas no tema escuro. */
