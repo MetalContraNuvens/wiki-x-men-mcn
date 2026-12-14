@@ -18,7 +18,7 @@ Nascida numa família de baixa renda de artistas itinerantes, Lin Mei teve a inf
 
 Entregue à máfia de Hong Kong como propriedade/carga, Lin Mei recusou-se a ser explorada e passou a sofrer espancamentos e torturas com bastões elétricos, métodos escolhidos por não deixarem marcas visíveis na "mercadoria". O estresse extremo deflagrou a evolução do seu Gene X para o Nível Beta: o corpo passou a deformar-se para absorver os golpes e isolar as correntes elétricas. Nenhuma cela convencional, corda ou algema conseguia retê-la — ela escorregava pelas frestas e fechaduras.
 
-Tornando-se uma carga insustentável, foi manipulada com um falso acordo de transferência libertária para a América. Ao desembarcar clandestinamente e ser conduzida às Terras Baldias, descobriu a fraude: fora arrematada pelos Tigres de Jade, que sabiam como contê-la e a catalogaram como carga especial _Kachiku Special Unit #409-E_, confinando-a num aquário de vidro blindado de volume reduzido, sem espaço para acumular tensão mecânica ou esticar os membros.
+Tornando-se uma carga insustentável, foi manipulada com um falso acordo de transferência libertária para a América. Ao desembarcar clandestinamente e ser conduzida às Terras Baldias, descobriu a fraude: fora arrematada pelos Tigres de Jade, que sabiam como contê-la e a catalogaram como carga especial _Kachiku Special Unit \#409-E_, confinando-a num aquário de vidro blindado de volume reduzido, sem espaço para acumular tensão mecânica ou esticar os membros.
 
 ## Poder
 
