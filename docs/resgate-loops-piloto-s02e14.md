@@ -68,3 +68,11 @@ Apagar `candidato.md` e derivados; original intacto por construção (hash confe
 1. Conferir que o hash atual do arquivo na wiki é igual ao hash de origem do manifesto; divergiu, abortar.
 2. Publicar o candidato como novo conteúdo do arquivo, commit por sessão, deploy verde, conferência ao vivo.
 3. Atualizar a issue com manifesto, contabilidade e links; aguardando-teste, nunca fechar sem o Roque.
+
+## Ajustes do GPT após a E04 (2026-12-14)
+
+1. **Quatro categorias separadas** nos totais: recuperado; legítimo preservado; provável (conteúdo ou falante não inequívoco); inconclusivo. Nunca agrupar provável com inconclusivo nem legítimo com inconclusivo. Se a evidência não separar um subconjunto, declarar quantos e por quê.
+2. **Confiança separada conteúdo × falante**, com evidência por inserção: cues VTT e timestamps, âncoras usadas, janela selecionada, alternativas rejeitadas, motivo da unicidade, justificativa observável de falante (não só coerência narrativa) e trecho exato inserido.
+3. **Auditoria amostral dos casos-limite**: pelo menos o cluster de âncoras mais fracas e qualquer cluster com sobreposição de âncoras vizinhas — verificar unicidade da janela, alternativas rejeitadas e evidência de falante das inserções antes do fechamento.
+4. **Denominador explícito**: detectadas, recuperadas, legítimas, prováveis, inconclusivas. Recuperadas/detectadas é rendimento bruto, não taxa de recuperação de falas substituídas.
+5. VTT validado é pré-requisito por sessão; sem VTT, pendente. Relatar tempo real e limite de tentativas por cluster.
