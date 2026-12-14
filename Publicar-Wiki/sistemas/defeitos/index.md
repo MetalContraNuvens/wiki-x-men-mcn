@@ -8,5 +8,5 @@ aliases: []
 
 Listas de defeitos do sistema.
 
-- [[sistemas/defeitos/lista-de-desvantagens|Lista De Desvantagens]]
-- [[sistemas/defeitos/sistema-de-desvantagens|Sistema De Desvantagens]]
+- [[sistemas/defeitos/lista-de-desvantagens|Lista de Desvantagens]]
+- [[sistemas/defeitos/sistema-de-desvantagens|Sistema de Desvantagens]]
