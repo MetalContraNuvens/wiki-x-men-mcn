@@ -1,6 +1,6 @@
 ---
 title: Elastic Girl
-description: Lin Mei, jovem mutante resgatada do tráfico humano das Garras de Tigre e abrigada na Torre X.
+description: Lin Mei, jovem mutante resgatada do tráfico humano e novata em integração na X-Corp.
 aliases: []
 ---
 
@@ -8,11 +8,24 @@ aliases: []
 
 ![Elastic Girl](../../imagens/personagens/npcs/elastic-girl/elastic-girl-lore.jpg)
 
-Lin Mei, também chamada de Lian, é uma jovem mutante chinesa resgatada do tráfico humano. A gangue Garras de Tigre (Tyger Claws) a transportava num comboio de contrabandistas pelas Terras Baldias, encarcerada em confinamento aquático junto a outras vítimas, quando [[personagens/marianne|Marianne]] e [[personagens/npcs/nobody|Nobody]] infiltraram os veículos e a libertaram ([[sessoes/s02e21|S02E21]]).
+Lin Mei, também chamada de Lian, tem 19 anos, nasceu em 1978 e veio da China. É apátrida, sem documentação civil nos NEUA, e hoje é novata em integração na [[faccoes/corps/x-corp|X-Corp]], morando na ala estudantil da Torre X.
 
-Depois do resgate, Marianne acionou a logística da [[faccoes/corps/x-corp|X-Corp]] para providenciar abrigo institucional e cuidados médicos a Lin Mei e às civis chinesas na Torre X ([[sessoes/s02e21|S02E21]]).
+## O circo e a traição familiar
 
-Na Torre X, Lin Mei passou por nivelamento ao lado da Mímica: as duas se imitavam mutuamente na aparência durante os exercícios, num espelho duplo que Sofia precisou desempatar com um portal ([[sessoes/s02e24|S02E24]]). Depois, foi Lin Mei quem conduziu o nivelamento de Eva, a noviça resgatada da abadia dos inquisidores ([[sessoes/s02e26|S02E26]]).
+Nascida numa família de baixa renda de artistas itinerantes, Lin Mei teve a infância moldada pela exigência diária de performance. Sua mutação inicial era hiperflexibilidade articular — contorcionismo extremo sem deslocamento ósseo doloroso, refinado sob rotina severa de treinos. O número exótico transformou o modesto circo da família em atração de grande rentabilidade regional. A ganância culminou em traição: atraídos por uma proposta do crime organizado, os próprios pais a venderam para redes de tráfico humano.
 
-> [!note]- Lore
-> ![Arquivo secreto](../../imagens/secreto/secreto-x-corp.png)
+## Cativeiro e evolução do Gene X
+
+Entregue à máfia de Hong Kong, Lin Mei recusou-se a ser explorada e passou a sofrer espancamentos e torturas com bastões elétricos, métodos escolhidos por não deixarem marcas visíveis na "mercadoria". O estresse extremo deflagrou a evolução do seu Gene X: o corpo passou a deformar-se para absorver os golpes e isolar as correntes elétricas. Nenhuma cela convencional, corda ou algema conseguia retê-la — ela escorregava pelas frestas e fechaduras.
+
+Tornando-se uma carga insustentável, foi manipulada com um falso acordo de transferência libertária para a América. Ao desembarcar clandestinamente e ser conduzida às Terras Baldias, descobriu a fraude: fora arrematada por traficantes que sabiam como contê-la, confinando-a num aquário de vidro blindado de volume reduzido, sem espaço para acumular tensão mecânica ou esticar os membros.
+
+## Poder
+
+Morfogênese hiper-elástica: membros e órgãos podem estender-se, achatar-se ou contrair-se sem ruptura tecidual. A maleabilidade celular absorve e dissipa energia de impactos mecânicos severos e atua como isolante dielétrico, tornando-a imune a descargas elétricas. Algemas, cordas e travas mecânicas convencionais escorregam ou cedem à compressão do corpo dela.
+
+## Resgate e integração
+
+[[personagens/marianne|Marianne]] e [[personagens/npcs/nobody|Nobody]] infiltraram o comboio armado dos Garras de Tigre nas Terras Baldias e libertaram Lin Mei do confinamento aquático, junto às outras vítimas de tráfico humano. Marianne acionou a logística da X-Corp para abrigo institucional e cuidados médicos na Torre X ([[sessoes/s02e21|S02E21]]).
+
+Na Torre X, Lin Mei iniciou nivelamento com a Mímica: as duas se imitavam mutuamente na aparência, num espelho duplo que Sofia precisou desempatar com um portal ([[sessoes/s02e24|S02E24]]). Depois, foi Lin Mei quem conduziu o nivelamento de Eva, a noviça resgatada da abadia dos inquisidores ([[sessoes/s02e26|S02E26]]). Segue em treinamento de controle de poderes, ainda se adaptando ao idioma e à nova realidade.
