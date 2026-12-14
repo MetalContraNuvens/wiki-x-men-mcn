@@ -20,7 +20,7 @@ aliases:
 - [[personagens/npcs/julian-vane|Julian Vane]]
 - [[personagens/npcs/santorua|Santorua]]
 - [[personagens/npcs/vic|Vic]]
-- Mímica
+- [[personagens/npcs/mimica|Mímica]]
 
 ## Navegação
 
