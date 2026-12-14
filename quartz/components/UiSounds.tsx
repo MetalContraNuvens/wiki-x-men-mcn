@@ -10,6 +10,13 @@ import script from "./scripts/uiSounds.inline"
 const UiSounds: QuartzComponent = () => {
   return (
     <div class="ui-sounds" data-ui-sounds>
+      {/* Rajdhani (#402): fonte da interface do tema escuro; o <link> vive
+          aqui porque @import no SCSS quebra o build do Quartz. */}
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap"
+      />
       <button
         type="button"
         class="ui-sounds-toggle"
