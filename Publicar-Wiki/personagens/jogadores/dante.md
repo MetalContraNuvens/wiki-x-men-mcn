@@ -64,7 +64,7 @@ Em 1991, o outdoor apareceu.
 
 ---
 
-Dante lembra de ter parado na calçada na primeira vez que viu. Dezoito anos, voltando do hospital onde seus pais estavam internados em turnos alternados — um visitava enquanto o outro descansava, porque o hospital público do distrito só permitia um visitante por vez e a fila começava às cinco da manhã.
+Dante lembra de ter parado na calçada na primeira vez que viu. Perto dos vinte anos, voltando do hospital onde seus pais estavam internados em turnos alternados — um visitava enquanto o outro descansava, porque o hospital público do distrito só permitia um visitante por vez e a fila começava às cinco da manhã.
 
 Parou debaixo do outdoor e ficou olhando para o rosto de Roberto Drummond amplificado vinte metros, sorrindo para uma cidade que Roberto Drummond havia deixado de habitar.
 
