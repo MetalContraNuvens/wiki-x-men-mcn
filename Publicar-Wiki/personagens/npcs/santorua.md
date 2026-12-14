@@ -8,4 +8,4 @@ aliases: []
 ![Santorua](../../imagens/personagens/npcs/santorua/santorua-bg.png)
 
 > [!note]- Lore
-> ![Arquivo secreto](../../imagens/secreto/secreto-nomades.png)
+> ![Arquivo secreto](../../imagens/secreto/secreto-pacifica.jpg)
