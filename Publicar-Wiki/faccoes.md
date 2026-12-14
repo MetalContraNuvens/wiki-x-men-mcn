@@ -37,6 +37,10 @@ Nômades. [[faccoes/nomades/aldecaldos|Página dos Aldecaldos]]
 
 Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, de Heywood. [[faccoes/marginais/the-echoes|Página da The Echoes]]
 
+## As Cores da Noite
+
+[[faccoes/marginais/cores-da-noite|Página de As Cores da Noite]]
+
 ## Ameaças e opositores
 
 - **Inquisidores:** facção religiosa purista do [[locais/vale-do-arrependimento|Vale do Arrependimento]]. [[locais/vale-do-arrependimento|Página do Vale e dos Inquisidores]]
