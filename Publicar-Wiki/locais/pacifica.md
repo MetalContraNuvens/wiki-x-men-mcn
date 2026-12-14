@@ -28,4 +28,4 @@ Pacífica é o coração da resistência cultural haitiana na cidade: o dialeto 
 
 ## Tensão com a cidade
 
-A abertura de estágios na [[faccoes/corps/x-corp|X-Corp]] atrai jovens do bairro, como [[personagens/nala|Nala Wayland]], criando uma tensão permanente entre o isolacionismo de Pacífica e a integração corporativa. É dessa fronteira — entre o bairro que se governa sozinho e a corporação que recruta seus filhos — que boa parte das histórias de Pacífica nasce.
+A abertura de estágios na [[faccoes/corps/x-corp|X-Corp]] atrai jovens do bairro, como [[personagens/jogadores/nala|Nala Wayland]], criando uma tensão permanente entre o isolacionismo de Pacífica e a integração corporativa. É dessa fronteira — entre o bairro que se governa sozinho e a corporação que recruta seus filhos — que boa parte das histórias de Pacífica nasce.

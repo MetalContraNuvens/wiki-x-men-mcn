@@ -2,12 +2,13 @@
 title: "Sofia Holloway"
 description: "A história de Sofia Holloway, a Garota dos Portais."
 aliases:
+  - "personagens/sofia"
   - "Sofia"
 ---
 
 # Sofia Holloway
 
-![Capa de NEON nº 1](../imagens/personagens/neon/hq-neon-1-capa.jpg)
+![Capa de NEON nº 1](../../imagens/personagens/neon/hq-neon-1-capa.jpg)
 
 Sofia Holloway sempre foi conhecida por sua teimosia. Aos quinze anos, ela é o tipo de garota que não aceita um "não" como resposta e que discute até conseguir o que quer - uma característica que deixa seus pais, Ricardo e Helena Holloway, completamente exaustos. Mas nem sempre foi assim.
 Quando criança, Sofia era a filha perfeita para uma família corporativa. Aos oito anos, ela já demonstrava uma habilidade impressionante com números, conseguindo organizar as finanças domésticas dos Holloway com uma precisão que surpreendia até mesmo Helena, uma advogada corporativa brilhante especializada em direito empresarial. Aos dez anos, Sofia fez algo que cimentou sua reputação como prodígio: ela auxiliou Ricardo a fazer um investimento massivo na Petrochem, a corporação de importação e exportação onde ele trabalhava. O investimento foi tão bem-sucedido que impulsionou a carreira de Ricardo, eventualmente levando-o à posição de CEO.
@@ -132,4 +133,4 @@ Por enquanto, isso terá que ser suficiente.
 - [[sessoes/s02e24|S02E24 - Depois do Ataque]]
 - [[sessoes/s02e26|S02E26 - Prisioneiras de mundos distintos]]
 
-![Sofia neon ficha](../imagens/personagens/neon/sofia-neon-ficha.jpg)
+![Sofia neon ficha](../../imagens/personagens/neon/sofia-neon-ficha.jpg)

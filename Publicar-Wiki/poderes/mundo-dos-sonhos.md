@@ -9,7 +9,7 @@ aliases:
 
 O Mundo dos Sonhos — o Sonhar — é o fenômeno: uma camada subjacente da realidade, um Espaço Onírico que funciona como uma rede maleável conectando todos os sonhadores. Não é um simples refúgio mental nem o sonho privado de uma pessoa só: é um lugar, com regras próprias, onde os sonhos de pessoas diferentes se encontram.
 
-A técnica de quem o manipula tem outro nome. **Oniromancia** — Soberania e Projeção Onírica — é o que [[personagens/nala|Nala Wayland]] (Oneira) faz, por meio do [[gene-x|Gene X]], para manipular o Sonhar. Esta página é sobre o fenômeno, não sobre a técnica nem sobre a biografia de quem a usa.
+A técnica de quem o manipula tem outro nome. **Oniromancia** — Soberania e Projeção Onírica — é o que [[personagens/jogadores/nala|Nala Wayland]] (Oneira) faz, por meio do [[gene-x|Gene X]], para manipular o Sonhar. Esta página é sobre o fenômeno, não sobre a técnica nem sobre a biografia de quem a usa.
 
 ## O que é o Sonhar
 
@@ -35,7 +35,7 @@ Isso já atravessou a fronteira nas sessões: uma blusa trazida do plano oníric
 
 - [[sessoes/s01e10|S01E10 — Ventos da Mudança]] — registro visual de Mael e Nala no sonho ancestral.
 - [[sessoes/s02e03|S02E03 — Propostas Opostas]] — Nala desperta de um sonho lúcido em que estabilizou a queda de Mael e trouxe a blusa do irmão do plano onírico como prova tátil.
-- [[sessoes/s02e06|S02E06 — Entre Portais e Realidades Distorcidas]] — Nala e [[personagens/mael|Mael]] conversam sobre os sonhos compartilhados e confirmam, um para o outro, que ambos são mutantes.
+- [[sessoes/s02e06|S02E06 — Entre Portais e Realidades Distorcidas]] — Nala e [[personagens/jogadores/mael|Mael]] conversam sobre os sonhos compartilhados e confirmam, um para o outro, que ambos são mutantes.
 - [[sessoes/s02e07|S02E07 — Entre Vitrines, Portais e Pesadelos]] — o castelo de Nala no Sonhar expandiu com a mudança de apartamento; usando um espelho d'água, ela encontra Valerie Dupont revivendo um pesadelo de acidente e molda o sonho para um lugar seguro.
 - [[sessoes/s02e15|S02E15 — Fogueiras no Deserto e o Despertar Cibernético]] — Nala entra no sonho de Bastien, em coma, atravessa um vazio escuro e o molda num universo cyberpunk para ajudá-lo a despertar; Bastien acorda do coma.
 - [[sessoes/s02e17|S02E17 — Sob a Pele]] — Nala e o Dr. Greeze adormecem juntos e projetam-se na mente de Bastien, conduzindo-o até a porta que guarda a memória do atentado; um bip de emergência no mundo desperto obriga Greeze a acordar às pressas.
@@ -45,8 +45,8 @@ Isso já atravessou a fronteira nas sessões: uma blusa trazida do plano oníric
 
 ## Quem o manipula
 
-O portador conhecido é [[personagens/nala|Nala Wayland]], a Oneira, cuja técnica é a Oniromancia (Soberania e Projeção Onírica), ligada ao [[gene-x|Gene X]]. Outros já entraram no Sonhar com ela — Mael nos sonhos compartilhados dos irmãos, Greeze na incursão à mente de Bastien, Sofia ao combinar seus portais com os sonhos de Nala — mas manipular o fenômeno, até onde os registros mostram, é o que Nala faz.
+O portador conhecido é [[personagens/jogadores/nala|Nala Wayland]], a Oneira, cuja técnica é a Oniromancia (Soberania e Projeção Onírica), ligada ao [[gene-x|Gene X]]. Outros já entraram no Sonhar com ela — Mael nos sonhos compartilhados dos irmãos, Greeze na incursão à mente de Bastien, Sofia ao combinar seus portais com os sonhos de Nala — mas manipular o fenômeno, até onde os registros mostram, é o que Nala faz.
 
 ## Navegação
 
-[[index|Voltar ao início]] · [[personagens/nala|Nala Wayland]] · [[gene-x|Gene X]] · [[sessoes/index|Sessões]]
+[[index|Voltar ao início]] · [[personagens/jogadores/nala|Nala Wayland]] · [[gene-x|Gene X]] · [[sessoes/index|Sessões]]

@@ -18,7 +18,7 @@ Esta é a wiki da minha mesa de RPG **X-Men**. A história começa em **1997**, 
 - [[faccoes|Facções]] — organizações e interesses conhecidos.
 - [[sessoes/index|Sessões]] — sessões publicadas, com data e link do vídeo.
 - [[personagens/index|Personagens de Jogador]] — índice de protagonistas.
-- [[npcs|NPCs]] — índice de personagens não jogadores.
+- [[personagens/npcs/index|NPCs]] — índice de personagens não jogadores.
 - [[sistemas/index|Sistemas]] — regras e feitos aprovados para divulgação.
 - [[glossario|Glossário]] — termos da campanha e do sistema, com definição curta e link para a página de origem.
 - [[linha-do-tempo|Linha do tempo]] — acontecimentos da campanha em ordem cronológica dentro da história, a partir das sessões publicadas.

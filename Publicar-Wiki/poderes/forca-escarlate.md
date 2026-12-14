@@ -7,7 +7,7 @@ aliases:
 
 # Força Escarlate
 
-A **Força Escarlate** é o fenômeno — a força manipulada. **Sobrescrita Entrópica** é a técnica: o que [[personagens/dante|Dante Alighieri]] faz ao manipulá-la. Esta página trata do fenômeno, não da biografia do portador.
+A **Força Escarlate** é o fenômeno — a força manipulada. **Sobrescrita Entrópica** é a técnica: o que [[personagens/jogadores/dante|Dante Alighieri]] faz ao manipulá-la. Esta página trata do fenômeno, não da biografia do portador.
 
 ## O que é o fenômeno
 
@@ -54,8 +54,8 @@ Apesar do potencial de alteração do real, a Força Escarlate é governada por 
 
 ## Quem o manipula
 
-O portador atual conhecido é [[personagens/dante|Dante Alighieri]], o Arcano. A técnica com que ele manipula a Força Escarlate é a **Sobrescrita Entrópica**: projetar a própria convicção sobre a malha da realidade, forçando a realidade a se reorganizar conforme a sua vontade — não uma ilusão, mas uma nova verdade material, que reescreve massa, química e física em nível atômico.
+O portador atual conhecido é [[personagens/jogadores/dante|Dante Alighieri]], o Arcano. A técnica com que ele manipula a Força Escarlate é a **Sobrescrita Entrópica**: projetar a própria convicção sobre a malha da realidade, forçando a realidade a se reorganizar conforme a sua vontade — não uma ilusão, mas uma nova verdade material, que reescreve massa, química e física em nível atômico.
 
 ## Navegação
 
-[[poderes/index|Poderes]] · [[personagens/dante|Dante Alighieri]] · [[gene-x|Gene X]] · [[index|Voltar ao início]]
+[[poderes/index|Poderes]] · [[personagens/jogadores/dante|Dante Alighieri]] · [[gene-x|Gene X]] · [[index|Voltar ao início]]

@@ -2,6 +2,7 @@
 title: "Phoenix Wright Morgan"
 description: "A história de Phoenix Wright Morgan."
 aliases:
+  - "personagens/phoenix"
   - "Phoenix"
 ---
 

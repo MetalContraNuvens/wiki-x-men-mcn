@@ -8,7 +8,7 @@ aliases: []
 
 ![The Echoes](../../imagens/faccoes/marginais/the-echoes/banda-the-echoes.jpg)
 
-Banda de [[personagens/alec|Alec O'Neil]], o Eco, nascida no isolamento das sombras periféricas de Heywood. O som dos Echoes é a tentativa de organizar o bombardeio de frequências emocionais de Coronado City em uma voz própria: sintetizadores densos, guitarras viscerais e, depois do hiato, uma sonoridade orgânica e pulsante.
+Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, nascida no isolamento das sombras periféricas de Heywood. O som dos Echoes é a tentativa de organizar o bombardeio de frequências emocionais de Coronado City em uma voz própria: sintetizadores densos, guitarras viscerais e, depois do hiato, uma sonoridade orgânica e pulsante.
 
 ## História
 
@@ -29,7 +29,7 @@ Banda de [[personagens/alec|Alec O'Neil]], o Eco, nascida no isolamento das somb
 
 ## Integrantes
 
-- [[personagens/alec|Alec O'Neil]] — Vocal, o Eco. Frontman e frequência central da banda.
+- [[personagens/jogadores/alec|Alec O'Neil]] — Vocal, o Eco. Frontman e frequência central da banda.
 - [[personagens/npcs/julian-vane|Julian Vane]] — Guitarra. O arquiteto do som, mestre de cerimônias de precisão cruel.
 - [[personagens/npcs/bart|Bartholomeu "Bart" Galvani]] — Baixo. A armadura hiper-masculina do bad boy agressivo.
 - [[personagens/npcs/otto|Otto Fernandez]] — Bateria. O Sintonizador de Ecos, ritmo como mantra.
@@ -38,4 +38,4 @@ Banda de [[personagens/alec|Alec O'Neil]], o Eco, nascida no isolamento das somb
 
 ## Navegação
 
-[[faccoes|Facções]] · [[personagens/alec|Alec O'Neil]] · [[npcs|NPCs]]
+[[faccoes|Facções]] · [[personagens/jogadores/alec|Alec O'Neil]] · [[personagens/npcs/index|NPCs]]
