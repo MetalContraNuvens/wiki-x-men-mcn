@@ -30,7 +30,10 @@ Sai com código != 0 e lista `arquivo:linha: mensagem` quando encontra:
   com um meta refresh para si mesmo (loop, página inacessível);
 - slug de página fora do padrão minúsculo sem acento
   (`^[a-z0-9]+(-[a-z0-9]+)*$` por componente do caminho);
-- sessão fora do padrão só-código (`sessoes/sNN eNN.md`, sem título).
+- sessão fora do padrão só-código (`sessoes/sNN eNN.md`, sem título);
+- wikilink com pipe sem escape dentro de linha de tabela
+  (`[[alvo|rótulo]]` em célula quebra a renderização e vira texto cru;
+  o correto é `[[alvo\\|rótulo]]`).
 
 Avisos (não afetam o código de saída): imagem em pasta de página
 (`imagens/<pagina>/...`) não referenciada por nenhuma página — órfã.
@@ -255,7 +258,8 @@ def main(argv):
                 f"imagem fora de {expected}/: {src} (resolve para {rel})")
 
     def check_link(target, page, lineno, is_embed):
-        target = target.split("|", 1)[0].strip()
+        # \| é o pipe escapado de wikilink em tabela; vale como separador.
+        target = target.replace("\\|", "|").split("|", 1)[0].strip()
         if re.match(r"^(https?:|mailto:|tel:)", target):
             return
         path_part, _, anchor = target.partition("#")
@@ -386,6 +390,13 @@ def main(argv):
                 continue
             line = INLINE_CODE_RE.sub("", lines[n])
             for m in WIKILINK_RE.finditer(line):
+                # Pipe sem escape em célula de tabela quebra o wikilink
+                # na renderização (vira texto cru); exige \| escapado.
+                if (line.lstrip().startswith("|")
+                        and re.search(r"(?<!\\)\|", m.group(2))):
+                    err(rel, n + 1,
+                        "wikilink com pipe sem escape em linha de tabela "
+                        f"(usar \\|): [[{m.group(2)[:60]}]]")
                 check_link(m.group(2), page, n + 1, is_embed=bool(m.group(1)))
             # markdown: remove wikilinks já tratados para não duplicar
             line_md = WIKILINK_RE.sub("", line)
