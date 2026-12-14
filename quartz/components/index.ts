@@ -15,3 +15,4 @@ export { Head, Spacer, DesktopOnly, MobileOnly, NotFound, Flex, ConditionalRende
 export { default as CopySession } from "./CopySession"
 export { default as DetailsToggle } from "./DetailsToggle"
 export { default as ExpandAnchor } from "./ExpandAnchor"
+export { default as UiSounds } from "./UiSounds"

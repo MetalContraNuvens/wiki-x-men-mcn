@@ -1,11 +1,23 @@
 @use "./variables.scss" as *;
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap");
 
-/* Fotolito de Chuva — Chumbo, Papel & Sódio (1997), etapa 1 (tema escuro).
-   Tokens de cor vivem em quartz.config.yaml (darkMode); aqui ficam só os
-   tokens sem papel no tema do Quartz e a atmosfera do tema escuro. */
+/* Tema escuro Cyberpunk 2077 (#402, decisão do Roque 2026-12-14):
+   amarelo dominante, ciano para status/foco/seleção, vermelho só alerta.
+   Tokens estruturais vivem em quartz.config.yaml (darkMode); aqui ficam os
+   tokens sem papel no tema do Quartz e a linguagem da INTERFACE.
+   Critério de aceitação: legibilidade acima de tudo — estética nos menus,
+   botões, bordas, estados e títulos; sessões NÃO viram painel de neon.
+   Corpo em off-white (#E6E4DA, 15.5:1), sem scanline/glitch sobre texto.
+   O tema claro segue Fotolito de Chuva, intacto. */
 [saved-theme="dark"] {
-  --fotolito-surface-2: #20262a;
-  --fotolito-crimson: #ce5e67;
+  --cp-yellow: #fcee09;
+  --cp-cyan: #00f0ff;
+  --cp-red: #ff003c;
+  --cp-surface-2: #1a1a1a;
+  --cp-border: #3a3a3a;
+  --cp-cut: 10px;
+  --fotolito-surface-2: #1a1a1a;
+  --fotolito-crimson: #ff5c7a;
 }
 
 /* Fotolito de Chuva — etapa 2 (tema claro, "edição em papel").
@@ -16,50 +28,21 @@
   --fotolito-crimson: #8c2d36;
 }
 
-/* Atmosfera do tema escuro: micro-grão SVG estático fora da coluna de
-   leitura + vinheta leve. Nada de glitch, scanlines, flicker ou glassmorphism.
-   A máscara deixa o centro (~840px, a coluna de leitura) limpo: grão só nas margens. */
-[saved-theme="dark"] body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
-  opacity: 0.05;
-  -webkit-mask-image: linear-gradient(
-    to right,
-    #000 0,
-    #000 calc(50% - 470px),
-    transparent calc(50% - 420px),
-    transparent calc(50% + 420px),
-    #000 calc(50% + 470px),
-    #000 100%
+/* Atmosfera do tema escuro: scanlines CRT sutis SÓ nas barras laterais
+   (interface), nunca sobre a coluna de leitura. Sem flicker. */
+[saved-theme="dark"] .sidebar {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(252, 238, 9, 0.025) 0,
+    rgba(252, 238, 9, 0.025) 1px,
+    transparent 1px,
+    transparent 4px
   );
-  mask-image: linear-gradient(
-    to right,
-    #000 0,
-    #000 calc(50% - 470px),
-    transparent calc(50% - 420px),
-    transparent calc(50% + 420px),
-    #000 calc(50% + 470px),
-    #000 100%
-  );
-}
-
-[saved-theme="dark"] body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: radial-gradient(ellipse at center, transparent 58%, rgba(0, 0, 0, 0.16) 100%);
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  [saved-theme="dark"] body::before,
-  [saved-theme="dark"] body::after {
-    display: none;
+  [saved-theme="dark"] .sidebar {
+    background-image: none;
   }
 }
 
@@ -83,7 +66,7 @@ a {
    (escuro #95A9AA 7.8:1, claro #496060 5.7:1). Antes do :hover para o hover
    continuar vencendo na ordem LVHA. */
 [saved-theme="dark"] a:visited {
-  color: #95a9aa;
+  color: #c9c46a;
 }
 
 [saved-theme="light"] a:visited {
@@ -94,8 +77,9 @@ a {
   color: var(--tertiary);
 }
 
-/* Foco visível (etapa 2): contorno sólido de 2px em âmbar — var(--tertiary)
-   já é #D99B43 no escuro e #82490B no claro. */
+/* Foco visível: contorno sólido de 2px em var(--tertiary) — ciano #00F0FF
+   no escuro (#402), âmbar #82490B no claro. Nunca cortado por clip-path:
+   botões chanfrados não recebem clip no elemento focável sem outline fora. */
 :focus-visible {
   outline: 2px solid var(--tertiary);
   outline-offset: 2px;
@@ -119,7 +103,7 @@ article iframe {
   aspect-ratio: 16 / 9;
 }
 
-/* Superfície elevada (#20262A): cabeçalho de tabela e blocos de código no tema escuro. */
+/* Superfície elevada (#1A1A1A): cabeçalho de tabela e blocos de código no tema escuro. */
 [saved-theme="dark"] thead {
   background-color: var(--fotolito-surface-2);
 }
@@ -137,16 +121,15 @@ article iframe {
   background-color: var(--fotolito-surface-2);
 }
 
-/* Alertas (carmesim #CE5E67): só bordas, filetes e ícones em superfícies
-   elevadas — nunca texto corrido. Vale para os callouts de alerta no tema escuro.
-   O título usa um carmesim um tom mais claro (#D9717A, 5.5:1 sobre o fundo
-   do callout) porque o #CE5E67 fica em 4.48:1 — abaixo do AA para texto. */
+/* Alertas no escuro (#402): vermelho só para alerta/erro. Título em
+   #FF5C7A (6.7:1 sobre o fundo) porque o #FF003C puro fica em 5.0:1 —
+   passa AA, mas o tom claro lê melhor em título pequeno. */
 [saved-theme="dark"] .callout[data-callout="failure"],
 [saved-theme="dark"] .callout[data-callout="danger"],
 [saved-theme="dark"] .callout[data-callout="bug"] {
-  --color: #d9717a;
-  --border: #ce5e6744;
-  --bg: #ce5e6710;
+  --color: #ff5c7a;
+  --border: #ff003c55;
+  --bg: #ff003c14;
 }
 
 /* Exemplo no escuro: o roxo padrão do Quartz (#7A43B5, 2.8:1) não passa AA
@@ -412,4 +395,205 @@ article details:not(.note-properties) > summary::before {
 }
 article details:not(.note-properties)[open] > summary::before {
   transform: rotate(90deg);
+}
+
+/* ===== Tema escuro Cyberpunk 2077 (#402) — só interface =====
+   Amarelo dominante, ciano foco/seleção, vermelho só alerta.
+   Nada aqui pinta parágrafo: corpo segue off-white via tokens do Quartz. */
+
+/* Títulos e rótulos de UI em Rajdhani (fonte da interface do jogo),
+   maiúsculas com tracking. Corpo de texto não muda. */
+[saved-theme="dark"] h1,
+[saved-theme="dark"] h2,
+[saved-theme="dark"] h3,
+[saved-theme="dark"] .page-title,
+[saved-theme="dark"] button.desktop-explorer h2,
+[saved-theme="dark"] button.mobile-explorer h2,
+[saved-theme="dark"] button.toc-header h3,
+[saved-theme="dark"] .callout-title-inner {
+  font-family: "Rajdhani", var(--headerFont), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+[saved-theme="dark"] h1 {
+  color: var(--cp-yellow);
+  border-bottom: 2px solid var(--cp-yellow);
+}
+
+[saved-theme="dark"] h2 {
+  border-bottom: 1px solid color-mix(in srgb, var(--cp-yellow) 45%, transparent);
+  padding-bottom: 0.3rem;
+}
+
+/* Links do corpo: amarelo é o acento dominante; hover/foco em ciano.
+   Visitado dessaturado acima (#C9C46A, 10.9:1). */
+[saved-theme="dark"] article a {
+  text-decoration-color: color-mix(in srgb, var(--cp-yellow) 55%, transparent);
+}
+
+[saved-theme="dark"] article a:hover {
+  color: var(--cp-cyan);
+  text-decoration-color: var(--cp-cyan);
+}
+
+/* Explorador: item ativo = fundo amarelo, texto preto (padrão do menu do
+   jogo); hover com filete amarelo. Sem clip-path no link focável. */
+[saved-theme="dark"] .explorer-content ul li > a {
+  padding: 0.08rem 0.4rem;
+  border-left: 2px solid transparent;
+}
+
+[saved-theme="dark"] .explorer-content ul li > a:hover {
+  color: var(--cp-yellow);
+  border-left-color: var(--cp-yellow);
+  opacity: 1;
+}
+
+[saved-theme="dark"] .explorer-content ul li > a.active {
+  background: var(--cp-yellow);
+  color: #0a0a0a;
+  opacity: 1;
+  font-weight: 700;
+}
+
+[saved-theme="dark"] .explorer-content .folder-outer > ul {
+  border-left: 1px solid var(--cp-border);
+}
+
+/* Sumário: item em leitura em amarelo; inativos legíveis (sem o esmaecido
+   de 0.35 do padrão, que derruba o contraste). */
+[saved-theme="dark"] ul.toc-content.overflow > li > a {
+  opacity: 0.72;
+}
+
+[saved-theme="dark"] ul.toc-content.overflow > li > a:hover {
+  color: var(--cp-cyan);
+  opacity: 1;
+}
+
+[saved-theme="dark"] ul.toc-content.overflow > li > a.in-view {
+  color: var(--cp-yellow);
+  opacity: 1;
+  font-weight: 700;
+}
+
+/* Botões da interface: retangulares, contorno amarelo, maiúsculas.
+   Chanfro via clip-path só onde não há foco cortado: o outline de
+   :focus-visible é desenhado fora da caixa e o clip é removido no foco. */
+[saved-theme="dark"] .search > .search-button,
+[saved-theme="dark"] .copy-session-button {
+  border: 1px solid var(--cp-yellow);
+  border-radius: 0;
+  clip-path: polygon(
+    var(--cp-cut) 0,
+    100% 0,
+    100% calc(100% - var(--cp-cut)),
+    calc(100% - var(--cp-cut)) 100%,
+    0 100%,
+    0 var(--cp-cut)
+  );
+  color: var(--cp-yellow);
+  font-family: "Rajdhani", var(--headerFont), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+[saved-theme="dark"] .search > .search-button:hover,
+[saved-theme="dark"] .copy-session-button:hover {
+  background: var(--cp-yellow);
+  color: #0a0a0a;
+}
+
+[saved-theme="dark"] .search > .search-button:focus-visible,
+[saved-theme="dark"] .copy-session-button:focus-visible {
+  clip-path: none;
+  outline: 2px solid var(--cp-cyan);
+  outline-offset: 2px;
+}
+
+[saved-theme="dark"] .search > .search-button > p {
+  color: inherit;
+}
+
+[saved-theme="dark"] .search > .search-button svg .search-path {
+  stroke: currentColor;
+}
+
+/* Busca aberta, gráfico e painéis: superfície escura, hairline amarela. */
+[saved-theme="dark"] .search-container .search-space,
+[saved-theme="dark"] .graph-outer,
+[saved-theme="dark"] .global-graph-outer {
+  border: 1px solid color-mix(in srgb, var(--cp-yellow) 55%, transparent);
+  border-radius: 0;
+}
+
+/* Callouts: canto reto e filete do tipo; título em Rajdhani maiúscula.
+   Fundo continua calmo — nada de neon preenchendo a caixa. */
+[saved-theme="dark"] .callout {
+  border-radius: 0;
+}
+
+/* Tabelas: cabeçalho com filete amarelo; células seguem mono legível. */
+[saved-theme="dark"] thead {
+  border-bottom: 2px solid var(--cp-yellow);
+}
+
+[saved-theme="dark"] th {
+  font-family: "Rajdhani", var(--headerFont), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--cp-yellow);
+}
+
+/* Blockquote comum: filete amarelo (era âmbar via --tertiary). */
+[saved-theme="dark"] blockquote:not(.callout) {
+  border-left-color: var(--cp-yellow);
+}
+
+/* Rodapé e breadcrumbs: interface, não leitura. */
+[saved-theme="dark"] .page-footer a:hover,
+[saved-theme="dark"] .breadcrumb-element a:hover {
+  color: var(--cp-cyan);
+}
+
+/* Botão de mudo dos sons de UI (#402): vale nos dois temas, discreto. */
+.ui-sounds-toggle {
+  font-family: var(--codeFont);
+  font-size: 0.8rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--gray);
+  cursor: pointer;
+}
+
+[saved-theme="dark"] .ui-sounds-toggle {
+  border: 1px solid var(--cp-yellow);
+  border-radius: 0;
+  color: var(--cp-yellow);
+  font-family: "Rajdhani", var(--headerFont), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+[saved-theme="dark"] .ui-sounds-toggle:hover {
+  background: var(--cp-yellow);
+  color: #0a0a0a;
+}
+
+.ui-sounds {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0.5rem 0;
+}
+
+/* Movimento reduzido: sem transições decorativas no tema escuro. */
+@media (prefers-reduced-motion: reduce) {
+  [saved-theme="dark"] a,
+  [saved-theme="dark"] .explorer-content ul li > a,
+  [saved-theme="dark"] ul.toc-content.overflow > li > a {
+    transition: none;
+  }
 }

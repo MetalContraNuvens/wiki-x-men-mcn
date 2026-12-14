@@ -31,15 +31,15 @@ configuration:
         highlight: rgba(130, 73, 11, 0.12)
         textHighlight: "#82490b88"
       darkMode:
-        light: "#0E1012"
-        lightgray: "#171B1F"
-        gray: "#9A938A"
-        darkgray: "#D8D3C8"
-        dark: "#EDE8DC"
-        secondary: "#6BA7AA"
-        tertiary: "#D99B43"
-        highlight: rgba(217, 155, 67, 0.15)
-        textHighlight: "#d99b4388"
+        light: "#0A0A0A"
+        lightgray: "#1A1A1A"
+        gray: "#9A9A9A"
+        darkgray: "#E6E4DA"
+        dark: "#F5F3EA"
+        secondary: "#FCEE09"
+        tertiary: "#00F0FF"
+        highlight: rgba(252, 238, 9, 0.14)
+        textHighlight: "#fcee0988"
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
