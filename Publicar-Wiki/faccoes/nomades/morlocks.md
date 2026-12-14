@@ -5,4 +5,5 @@ aliases: []
 
 # Morlocks
 
-![Morlocks](../../imagens/faccoes/nomades/morlocks/secreto-morlocks.jpg)
+> [!note]- Lore
+> ![Lore secreta](../../imagens/secreto/secreto-morlocks.jpg)
