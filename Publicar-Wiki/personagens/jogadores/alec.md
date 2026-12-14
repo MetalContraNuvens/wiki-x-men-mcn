@@ -2,6 +2,7 @@
 title: "Alexander “Alec” O’Neil"
 description: "A trajetória de Alec O’Neil, conhecido como The Echo."
 aliases:
+  - "personagens/alec"
   - "Alec O’Neil"
 ---
 

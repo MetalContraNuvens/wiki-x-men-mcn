@@ -11,7 +11,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 
 ## Navegação
 
-[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes|Facções]] · [[sessoes/index|Sessões]] · [[personagens/index|Personagens de Jogador]] · [[npcs|NPCs]] · [[sistemas/index|Sistemas]]
+[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes|Facções]] · [[sessoes/index|Sessões]] · [[personagens/index|Personagens de Jogador]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]]
 
 ## Cenário e campanha
 
@@ -48,18 +48,18 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 
 ## Personagens
 
-- **Alexander "Alec" O'Neil** — Frontman de The Echoes, cujo magnetismo de palco encobre uma sensibilidade mutante às emoções. [[personagens/alec|Personagens/Alec]]
-- **Dante Alighieri** — Brasileiro de Heywood que vê na ascensão dos Drummond a prova de que é possível escapar da vida que lhe foi imposta. [[personagens/dante|Personagens/Dante]]
-- **Elias Ward** — NPC ligado à X-Corp, conhecido como Senhor X. [[npcs|NPCs]]
-- **Ethan Voss** — NPC mencionado no material aprovado, sem biografia ou histórico de cenas. [[npcs|NPCs]]
-- **Greeze** — Cirurgião metódico que, diante de uma operação impossível, descobriu como trabalhar enquanto o tempo parava. [[personagens/greeze|Personagens/Greeze]]
-- **Mael Wayland** — Gêmeo de Nala e refugiado haitiano que encontra no atletismo, na lógica e nos sinais da tempestade formas de organizar o caos. [[personagens/mael|Personagens/Mael]]
-- **Marianne Calder** — Artista que traduz emoções em cores e faz da própria identidade um ato de resistência. [[personagens/marianne|Personagens/Marianne]]
-- **Nala Wayland** — Sobrevivente haitiana que aprendeu a transformar presença, leitura social e adaptação em ferramentas de sobrevivência. [[personagens/nala|Personagens/Nala]]
-- **Nyx Calder** — NPC ligada aos Morlocks, conhecida como Nobody. [[npcs|NPCs]]
-- **Phoenix Wright Morgan** — Herdeiro de uma dinastia financeira e veterano de guerra, com uma mente capaz de enxergar padrões e comandar eletricidade. [[personagens/phoenix|Personagens/Phoenix]]
-- **Sofia Holloway** — Prodígio criada para o mundo corporativo que rompeu com o destino familiar e encontrou nos portais uma saída literal. [[personagens/sofia|Personagens/Sofia]]
-- **Viktor Hale** — NPC ligado aos Salvadores / Sindicato da Orla. [[npcs|NPCs]]
+- **Alexander "Alec" O'Neil** — Frontman de The Echoes, cujo magnetismo de palco encobre uma sensibilidade mutante às emoções. [[personagens/jogadores/alec|Personagens/Alec]]
+- **Dante Alighieri** — Brasileiro de Heywood que vê na ascensão dos Drummond a prova de que é possível escapar da vida que lhe foi imposta. [[personagens/jogadores/dante|Personagens/Dante]]
+- **Elias Ward** — NPC ligado à X-Corp, conhecido como Senhor X. [[personagens/npcs/index|NPCs]]
+- **Ethan Voss** — NPC mencionado no material aprovado, sem biografia ou histórico de cenas. [[personagens/npcs/index|NPCs]]
+- **Greeze** — Cirurgião metódico que, diante de uma operação impossível, descobriu como trabalhar enquanto o tempo parava. [[personagens/jogadores/greeze|Personagens/Greeze]]
+- **Mael Wayland** — Gêmeo de Nala e refugiado haitiano que encontra no atletismo, na lógica e nos sinais da tempestade formas de organizar o caos. [[personagens/jogadores/mael|Personagens/Mael]]
+- **Marianne Calder** — Artista que traduz emoções em cores e faz da própria identidade um ato de resistência. [[personagens/jogadores/marianne|Personagens/Marianne]]
+- **Nala Wayland** — Sobrevivente haitiana que aprendeu a transformar presença, leitura social e adaptação em ferramentas de sobrevivência. [[personagens/jogadores/nala|Personagens/Nala]]
+- **Nyx Calder** — NPC ligada aos Morlocks, conhecida como Nobody. [[personagens/npcs/index|NPCs]]
+- **Phoenix Wright Morgan** — Herdeiro de uma dinastia financeira e veterano de guerra, com uma mente capaz de enxergar padrões e comandar eletricidade. [[personagens/jogadores/phoenix|Personagens/Phoenix]]
+- **Sofia Holloway** — Prodígio criada para o mundo corporativo que rompeu com o destino familiar e encontrou nos portais uma saída literal. [[personagens/jogadores/sofia|Personagens/Sofia]]
+- **Viktor Hale** — NPC ligado aos Salvadores / Sindicato da Orla. [[personagens/npcs/index|NPCs]]
 
 ## Sistema — testes e dificuldade
 

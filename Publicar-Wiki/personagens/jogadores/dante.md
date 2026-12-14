@@ -2,6 +2,7 @@
 title: "Dante Alighieri"
 description: "A história de Dante Alighieri."
 aliases:
+  - "personagens/dante"
   - "Dante"
 ---
 
@@ -177,6 +178,6 @@ Dante manipula a [[poderes/forca-escarlate|Força Escarlate]] — entropia livre
 - [[sessoes/s02e25|S02E25 - Tempos Diferentes]]
 - [[sessoes/s02e26|S02E26 - Prisioneiras de mundos distintos]]
 
-![Capa arcano 2 bruxo](../imagens/personagens/arcano/capa-arcano-2-bruxo.jpg)
+![Capa arcano 2 bruxo](../../imagens/personagens/arcano/capa-arcano-2-bruxo.jpg)
 
-![Capa arcano 2 rua](../imagens/personagens/arcano/capa-arcano-2-rua.jpg)
+![Capa arcano 2 rua](../../imagens/personagens/arcano/capa-arcano-2-rua.jpg)

@@ -1,7 +1,8 @@
 ---
 title: NPCs
 description: Índice público de NPCs com página na wiki.
-aliases: []
+aliases:
+  - "npcs"
 ---
 
 # Personagens não jogadores
