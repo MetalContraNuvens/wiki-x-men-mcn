@@ -618,32 +618,12 @@ Camada 3 — O testamento Nash preparou um testamento do "verdadeiro" Nash Wrigh
 
 </details>
 
-<details>
-<summary>Fase 4 — O alvo corporativo (1996)</summary>
-
-
-Nash não escolheu o alvo ao acaso. Ele passou meses estudando o cenário corporativo das megacidades. Sabia que, após o rejuvenescimento, precisaria de um padrinho — alguém com poder suficiente para proteger um jovem talentoso sem fazer perguntas demais.
-O nome que surgiu no topo da lista foi Maxwell Sterling Morgan, CEO da Sterling Biotech — uma megacorporação de biotecnologia com tentáculos em genética, farmacêutica e cibernética. Ele era de um dos ramos da família que lidavam com tecnologia de ponta.
-Por que Sterling Morgan?
-Ele era obcecado por talento. Sterling tinha um programa de "jovens promissores" — adolescentes que ele patrocinava, mentorava e depois trazia para a corporação. Era sua marca registrada: encontrar diamantes brutos e lapidá-los.
-Ele tinha um vácuo emocional. Sterling perdeu o filho único aos 10 anos — leucemia. Nunca superou. Nash descobriu isso vasculhando artigos antigos, obituários, entrevistas onde Sterling mencionava o filho com um aperto na voz. Um homem rico e poderoso com um buraco afetivo do tamanho de um filho perdido.
-Ele era inteligente o suficiente para reconhecer gênio. Sterling não se contentava com medianos. Se Nash, no novo corpo, demonstrasse talento excepcional, Sterling investiria nele. E um investimento de Sterling vinha com proteção, recursos e acesso — tudo que Nash precisava.
-Sterling Biotech tinha laboratórios. O que Nash realmente queria — além da proteção — era acesso a tecnologia de ponta para entender o Elixir, a Genomancia, e os segredos do próprio corpo. Sterling era a porta de entrada.
-O plano para chamar atenção de Sterling:
-Nash escreveu um artigo científico. Não com o nome dele — com um pseudônimo que ele sabia que chegaria às mãos certas. O artigo era sobre um tópico avançado em bioengenharia neural — especulativo, provocativo, brilhante. Ele o enviou para uma revista acadêmica que sabia que os olheiros de Sterling monitoravam.
-Depois, ele "acidentalmente" cruzou com Sterling num evento de tecnologia em São Francisco — usando o primo como isca. Uma pergunta inteligente durante uma palestra. Uma observação sutil depois. Nada forçado. Nada óbvio.
-Sterling notou.
-Não no primeiro encontro. Mas no segundo. E no terceiro.
-Nash plantava sementes que brotariam em meses.
-
-
-</details>
 
 Último registro antes da expedição (1997)
 
 Caderno de Pesquisa #91 — Anotação Pessoal
 
-O plano está pronto. Sete camadas de blindagem. Três contingencias. Um alvo corporativo estudado por meses. Uma identidade que resiste a qualquer escrutínio.
+O plano está pronto. Sete camadas de blindagem. Três contingencias. Uma identidade que resiste a qualquer escrutínio.
 O velho Nash vai morrer na expedição. O que voltar será o primo — um jovem de 18 anos com um futuro brilhante pela frente.
 Ninguém vai saber.
 Ninguém pode saber.
@@ -961,24 +941,6 @@ Ele riu.
 — Agora sou um calouro de direito.
 Ficou olhando para o teto por um longo tempo.
 Depois fechou os olhos e dormiu.
-Três semanas depois de começar as aulas, Nash colocou a segunda parte do plano em movimento.
-Ele escreveu o artigo.
-Não um artigo qualquer — um artigo sobre bioengenharia neural, focado na relação entre campos eletromagnéticos e regeneração celular. Especulativo, provocativo, brilhante. Ele usou dados do ancestral (anonimizados) para fundamentar as hipóteses.
-Assinou com o SEU nome: Phoenix W. Morgan.
-Enviou para a Revista de Biotecnologia Avançada — uma publicação de nicho que ele sabia que os olheiros de Sterling monitoravam.
-Depois, esperou.
-Uma semana. Duas. Três.
-No final do terceiro mês, ele recebeu um e-mail.
-"Prezado Sr. Morgan,
-Seu artigo chamou a atenção de nosso comitê editorial. Gostaríamos de convidá-lo para apresentar suas ideias no Simpósio Anual de Bioengenharia, em São Francisco. As despesas serão cobertas.
-Atenciosamente, Dra. Elisa Thornton Editora-Chefe"
-Nash leu o e-mail três vezes.
-— Primeiro passo completo — murmurou, fechando o laptop.
-Ele olhou para o teto do quarto de estudante.
-Sterling vai estar naquele simpósio. Eu sei por que estudei a agenda dele por meses.
-E quando ele me ouvir falar... ele vai querer me conhecer.
-Nash sorriu.
-— E aí, velho amigo — disse, para si mesmo — a segunda vida começa de verdade.
 
 
 </details>
