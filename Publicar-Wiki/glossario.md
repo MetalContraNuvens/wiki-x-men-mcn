@@ -51,7 +51,6 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Alexander "Alec" O'Neil** — Frontman de The Echoes, cujo magnetismo de palco encobre uma sensibilidade mutante às emoções. [[personagens/jogadores/alec|Personagens/Alec]]
 - **Dante Alighieri** — Brasileiro de Heywood que vê na ascensão dos Drummond a prova de que é possível escapar da vida que lhe foi imposta. [[personagens/jogadores/dante|Personagens/Dante]]
 - **Elias Ward** — NPC ligado à X-Corp, conhecido como Senhor X. [[personagens/npcs/index|NPCs]]
-- **Ethan Voss** — NPC mencionado no material aprovado, sem biografia ou histórico de cenas. [[personagens/npcs/index|NPCs]]
 - **Greeze** — Cirurgião metódico que, diante de uma operação impossível, descobriu como trabalhar enquanto o tempo parava. [[personagens/jogadores/greeze|Personagens/Greeze]]
 - **Mael Wayland** — Gêmeo de Nala e refugiado haitiano que encontra no atletismo, na lógica e nos sinais da tempestade formas de organizar o caos. [[personagens/jogadores/mael|Personagens/Mael]]
 - **Marianne Calder** — Artista que traduz emoções em cores e faz da própria identidade um ato de resistência. [[personagens/jogadores/marianne|Personagens/Marianne]]
