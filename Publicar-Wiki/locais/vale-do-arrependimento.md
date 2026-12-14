@@ -9,6 +9,8 @@ aliases:
 
 O Vale do Arrependimento é o Subúrbio Sul de Coronado City: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da Biotechnica.
 
+![Estrada do Vale ao centro, ao longe](../imagens/locais/bairros/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
+
 ## Do Projeto Eden ao Vale
 
 - **1987** — Richard Night oficializa o Distrito de Habitação Social Unificada, o Projeto Eden: superblocos horizontais e eixos agrícolas para alojar e alimentar os operários de baixa renda da reconstrução urbana.
@@ -22,6 +24,8 @@ O Vale do Arrependimento é o Subúrbio Sul de Coronado City: periferia extrema,
 
 Diferente das favelas verticais e megatorres de outras periferias, o Vale é um labirinto contínuo de cortiços e sobrados de alvenaria e madeira com no máximo dois andares, sobre os antigos lotes horizontais do Projeto Eden. Famílias numerosas, alta taxa de natalidade, poeira do deserto, criações comunitárias e fumaça de fogões rudimentares. Entre os blocos, hortas comunitárias e pequenos currais de aves, ovinos e cães de guarda, cultivados de forma braçal até as bordas das Terras Baldias.
 
+![Estrada do Vale ao centro](../imagens/locais/bairros/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
+
 ## A Ordem da Terra Redimida e os Inquisidores
 
 A cultura do Vale é um purismo agrário: tecnologia individual é pecado de vaidade, e cibernética é abominação que destrói a carne. O código de costumes permite luz elétrica de baixa voltagem, água por gravidade, maquinário mecânico de arado, picapes de trabalho e vans coletivas da igreja. Proíbe automóvel de passeio pessoal, televisão, rádio comercial dentro de casa e qualquer implante cibernético cosmético: um veículo comunitário da paróquia é ferramenta lícita de subsistência; um carro pessoal é desvio moral.
@@ -29,6 +33,10 @@ A cultura do Vale é um purismo agrário: tecnologia individual é pecado de vai
 Os **Inquisidores** são o braço de vigilância e repressão dessa ordem — facção religiosa purista que trata mutantes como demônios. Seu quartel-general é o Monastério de San Kevin, também residência do Padre Kevin King. O xerife Billy Wilson, chamado no Vale de "a mão esquerda de Deus", comandava os destacamentos de caçadores.
 
 ## Pontos de interesse
+
+![Abadia central do Vale](../imagens/locais/bairros/vale-do-arrependimento/abadia-central.jpg)
+
+![Igrejinha do Vale](../imagens/locais/bairros/vale-do-arrependimento/igrejinha.jpg)
 
 - **Monastério de San Kevin** — Maior estrutura isolada do bairro, erguida sobre as fundações do que seria o centro administrativo original de Richard Night, cercada por muros altos de alvenaria. Quartel-general dos Inquisidores, residência do Padre Kevin King e depósito central de grãos e sementes.
 - **Templos da Terra Redimida** — Grandes galpões de teto alto com vigas de aço reciclado: centros de distribuição de rações, tribunais de costumes presididos pelos diáconos e locais de culto obrigatório.
