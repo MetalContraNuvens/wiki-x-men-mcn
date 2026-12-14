@@ -8,17 +8,17 @@ aliases: []
 
 ![Elastic Girl](../../imagens/personagens/npcs/elastic-girl/elastic-girl-lore.jpg)
 
-Lin Mei, também chamada de Lian, tem 19 anos, nasceu em 1978 e veio da China. É apátrida, sem documentação civil nos NEUA, e hoje é novata em integração na [[faccoes/corps/x-corp|X-Corp]], morando na ala estudantil da Torre X.
+Lin Mei, também chamada de Lian, tem 19 anos, nasceu em 1978 e veio da Província de Henan / Hong Kong, na China. É apátrida, sem documentação civil nos NEUA, e hoje é novata em integração na [[faccoes/corps/x-corp|X-Corp]], morando na ala estudantil da Torre X.
 
 ## O circo e a traição familiar
 
-Nascida numa família de baixa renda de artistas itinerantes, Lin Mei teve a infância moldada pela exigência diária de performance. Sua mutação inicial era hiperflexibilidade articular — contorcionismo extremo sem deslocamento ósseo doloroso, refinado sob rotina severa de treinos. O número exótico transformou o modesto circo da família em atração de grande rentabilidade regional. A ganância culminou em traição: atraídos por uma proposta do crime organizado, os próprios pais a venderam para redes de tráfico humano.
+Nascida numa família de baixa renda de artistas itinerantes, Lin Mei teve a infância moldada pela exigência diária de performance no Circo Trupe da Província. Sua mutação inicial, de Nível Delta, era hiperflexibilidade articular — contorcionismo extremo sem deslocamento ósseo doloroso, refinado sob rotina severa de treinos. O número exótico transformou o modesto circo da família em atração de grande rentabilidade regional. A ganância culminou em traição: atraídos por uma proposta do crime organizado, os próprios pais a venderam para a Máfia de Tráfico Humano de Hong Kong.
 
 ## Cativeiro e evolução do Gene X
 
-Entregue à máfia de Hong Kong, Lin Mei recusou-se a ser explorada e passou a sofrer espancamentos e torturas com bastões elétricos, métodos escolhidos por não deixarem marcas visíveis na "mercadoria". O estresse extremo deflagrou a evolução do seu Gene X: o corpo passou a deformar-se para absorver os golpes e isolar as correntes elétricas. Nenhuma cela convencional, corda ou algema conseguia retê-la — ela escorregava pelas frestas e fechaduras.
+Entregue à máfia de Hong Kong como propriedade/carga, Lin Mei recusou-se a ser explorada e passou a sofrer espancamentos e torturas com bastões elétricos, métodos escolhidos por não deixarem marcas visíveis na "mercadoria". O estresse extremo deflagrou a evolução do seu Gene X para o Nível Beta: o corpo passou a deformar-se para absorver os golpes e isolar as correntes elétricas. Nenhuma cela convencional, corda ou algema conseguia retê-la — ela escorregava pelas frestas e fechaduras.
 
-Tornando-se uma carga insustentável, foi manipulada com um falso acordo de transferência libertária para a América. Ao desembarcar clandestinamente e ser conduzida às Terras Baldias, descobriu a fraude: fora arrematada por traficantes que sabiam como contê-la, confinando-a num aquário de vidro blindado de volume reduzido, sem espaço para acumular tensão mecânica ou esticar os membros.
+Tornando-se uma carga insustentável, foi manipulada com um falso acordo de transferência libertária para a América. Ao desembarcar clandestinamente e ser conduzida às Terras Baldias, descobriu a fraude: fora arrematada pelos Tigres de Jade, que sabiam como contê-la e a catalogaram como carga especial _Kachiku Special Unit #409-E_, confinando-a num aquário de vidro blindado de volume reduzido, sem espaço para acumular tensão mecânica ou esticar os membros.
 
 ## Poder
 
