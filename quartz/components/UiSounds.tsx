@@ -1,6 +1,6 @@
-import { QuartzComponent, QuartzComponentConstructor } from "./types";
+import { QuartzComponent, QuartzComponentConstructor } from "./types"
 // @ts-ignore
-import script from "./scripts/uiSounds.inline";
+import script from "./scripts/uiSounds.inline"
 
 /**
  * Sons de UI (#402): ticks/confirmações sintetizados via WebAudio ao passar
@@ -58,9 +58,9 @@ const UiSounds: QuartzComponent = () => {
         </svg>
       </button>
     </div>
-  );
-};
+  )
+}
 
-UiSounds.afterDOMLoaded = script;
+UiSounds.afterDOMLoaded = script
 
-export default (() => UiSounds) satisfies QuartzComponentConstructor;
+export default (() => UiSounds) satisfies QuartzComponentConstructor
