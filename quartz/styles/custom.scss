@@ -65,7 +65,7 @@ a {
    (escuro #95A9AA 7.8:1, claro #496060 5.7:1). Antes do :hover para o hover
    continuar vencendo na ordem LVHA. */
 [saved-theme="dark"] a:visited {
-  color: #c9c46a;
+  color: #e3dd9e;
 }
 
 [saved-theme="light"] a:visited {
@@ -575,6 +575,7 @@ article details:not(.note-properties)[open] > summary::before {
 }
 
 .ui-sounds-toggle {
+  display: none;
   visibility: hidden;
   width: 20px;
   height: 32px;
@@ -589,6 +590,7 @@ article details:not(.note-properties)[open] > summary::before {
 }
 
 .ui-sounds-toggle-toolbar {
+  display: block;
   visibility: visible;
 }
 
@@ -1319,7 +1321,8 @@ article [hidden] {
 }
 
 .table-container > table {
-  width: 100%;
+  width: max-content;
+  min-width: 100%;
   margin: 1rem 0;
   padding: 0;
   box-sizing: border-box;
@@ -1329,8 +1332,9 @@ article [hidden] {
 .table-container td {
   min-width: 0;
   padding: 0.35rem 0.5rem;
-  overflow-wrap: anywhere;
-  hyphens: auto;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
 }
 
 article table td {
@@ -1442,6 +1446,10 @@ a.internal {
 
 /* Datas sem quebra em listagens e metadados. */
 .content-meta time,
+time,
+.meta,
+.preview-container time,
+.page-listing .meta,
 body[data-slug="sessoes/index"] td:first-child,
 body[data-slug="sessoes/index"] th:first-child {
   white-space: nowrap;
@@ -1493,4 +1501,118 @@ h4[id] > a[href^="#"] {
 [saved-theme="dark"] .nt-qualidade-select {
   border-color: var(--cp-border);
   border-radius: 0;
+}
+
+/* ===== Relatos #462/#463: regressões de UI e i18n ===== */
+
+/* Flutuante some sob modais de busca/gráfico e no Modo Leitor. */
+body:has(.search-container.active) .solicitar-ajuste,
+body:has(.global-graph-outer.active) .solicitar-ajuste,
+body:has(.graph-outer.active) .solicitar-ajuste {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+:root[reader-mode="on"] .solicitar-ajuste,
+:root[reader-mode="on"] .ui-sounds-toggle {
+  display: none !important;
+}
+
+/* Respiro inferior: o flutuante não cobre o fim de Backlinks,
+   da coluna direita nem da última linha das tabelas. */
+.sidebar.right {
+  padding-bottom: 5rem;
+}
+
+article {
+  padding-bottom: 4.5rem;
+}
+
+/* Botão X do modal Solicitar ajuste. */
+.solicitar-ajuste-dialogo form {
+  position: relative;
+}
+
+.solicitar-ajuste-fechar {
+  position: absolute;
+  top: -0.25rem;
+  right: -0.25rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  background: transparent;
+  color: var(--darkgray);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.solicitar-ajuste-fechar:hover,
+.solicitar-ajuste-fechar:focus-visible {
+  color: var(--secondary);
+}
+
+/* Breadcrumb: separador legível nos dois temas. */
+.breadcrumb-element p {
+  color: var(--darkgray);
+  opacity: 1;
+}
+
+[saved-theme="dark"] .breadcrumb-element p {
+  color: #e6e4da;
+}
+
+/* Busca: nunca exibir o "NO RESULTS" do plugin, nem por um instante;
+   o script traduz e marca .ux-traduzido. */
+.search .result-card.no-match:not(.ux-traduzido) h3 {
+  font-size: 0;
+}
+
+.search .result-card.no-match:not(.ux-traduzido) h3::after {
+  content: "Sem resultados.";
+  font-size: 1rem;
+}
+
+.search .result-card.no-match:not(.ux-traduzido) p {
+  display: none;
+}
+
+/* Resultados da busca: texto legível, destaque sem neon sobre leitura. */
+[saved-theme="dark"] .search .result-card h3 {
+  color: var(--cp-yellow);
+}
+
+[saved-theme="dark"] .search .result-card .card-description,
+[saved-theme="dark"] .search .preview-container {
+  color: #e6e4da;
+}
+
+[saved-theme="dark"] .search .result-card mark,
+[saved-theme="dark"] .search .preview-container mark {
+  background: var(--cp-cyan);
+  color: #0a0a0a;
+}
+
+/* Filtro interno: campo não corta o placeholder em tela estreita. */
+.ux-filtro-rotulo {
+  min-width: 0;
+}
+
+.ux-filtro-busca,
+.ux-filtro-categoria {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+@media all and (max-width: 800px) {
+  .ux-filtro-rotulo {
+    flex-basis: 100%;
+  }
+}
+
+/* Gráfico lateral: esqueleto estável, sem salto de layout. */
+.graph-container,
+.global-graph-container {
+  contain: layout paint;
 }
