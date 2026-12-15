@@ -67,6 +67,25 @@ const SolicitarAjuste: QuartzComponent = ({ fileData }: QuartzComponentProps) =>
             rows={3}
             maxlength={1000}
           ></textarea>
+          <label class="solicitar-ajuste-rotulo" for="solicitar-ajuste-imagem-url">
+            Link para imagem (opcional)
+          </label>
+          <input
+            id="solicitar-ajuste-imagem-url"
+            class="solicitar-ajuste-imagem-url"
+            data-solicitar-ajuste-imagem-url
+            type="url"
+            inputmode="url"
+            maxlength={500}
+            placeholder="https://…"
+            autocomplete="off"
+            aria-describedby="solicitar-ajuste-imagem-ajuda"
+          />
+          <p id="solicitar-ajuste-imagem-ajuda" class="solicitar-ajuste-ajuda">
+            Para sugerir uma arte ou mostrar um problema visual, cole o link público (https) da
+            imagem. A imagem não é enviada nem baixada agora: o link fica registrado para a revisão
+            editorial, que só baixa e publica se aprovar.
+          </p>
           {/* Honeypot anti-robô: invisível, fora da ordem de tabulação. */}
           <div class="solicitar-ajuste-honeypot" aria-hidden="true">
             <label for="solicitar-ajuste-website">Não preencha este campo</label>

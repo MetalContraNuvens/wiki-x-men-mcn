@@ -15,7 +15,9 @@ validado editorialmente. Nada é aplicado à wiki automaticamente.
    páginas públicas; abre `<dialog>` acessível
    (foco na descrição, Esc fecha, foco volta ao botão, `aria-live` no status)
    e responsivo. Descrição obrigatória (10–4000 caracteres, contador ao vivo),
-   trecho opcional pré-preenchido com `window.getSelection()` (≤1000), captura
+   trecho opcional pré-preenchido com `window.getSelection()` (≤1000), link
+   opcional para imagem (#427: campo de URL https ≤500 no mesmo modal, sem
+   upload — a imagem não é enviada nem baixada no envio), captura
    automática de URL, título, slug/arquivo (`fileData`); honeypot invisível;
    cancelar sem enviar. Confirmação mostra o número do registro **sem prometer
    implementação**; erro mantém o texto digitado.
@@ -28,7 +30,8 @@ validado editorialmente. Nada é aplicado à wiki automaticamente.
 3. **Issue criada**: título `[Relato externo] <resumo sanitizado>`, label
    `desconfiança`, marcador persistente `<!-- relato-externo:id=<uuid> -->`,
    relato original **integral** em bloco de código cercado, contexto (página,
-   URL, arquivo/slug, trecho, data/hora, commit via `CF_PAGES_COMMIT_SHA`
+   URL, arquivo/slug, trecho, link de imagem sugerido (quando houver, em
+   bloco de código inerte, sem embed), data/hora, commit via `CF_PAGES_COMMIT_SHA`
    quando o ambiente o fornece), seções `Análise do Muse: pendente`,
    `Histórico` e `Decisão editorial: aguardando revisão humana`.
 4. **Proteção de fechamento**: workflow `protecao-desconfianca.yaml`
@@ -58,6 +61,15 @@ mudança só nesses arquivos exige dispatch manual do workflow de deploy
   IP (IP cru nunca armazenado nem registrado), só em memória do isolate.
   Limitação: isolates são efêmeros/distribuídos, então é best-effort por
   isolate, não teto global. Retenção mínima: timestamps só dentro da janela.
+- **Link de imagem (#427)**: em vez de upload de arquivo anônimo (sem destino
+  de armazenamento seguro e sem anexo de issue pela API do GitHub), o modal
+  aceita URL https opcional (≤500 caracteres, sem credenciais embutidas;
+  `http:`, `data:`, `javascript:` etc. são rejeitados no cliente e no
+  servidor). O servidor **nunca busca a URL**; ela entra na issue como texto
+  inerte. Se o relato for aprovado, a revisão baixa manualmente, valida
+  tipo/tamanho, remove EXIF, converte ao formato da wiki e publica pelo fluxo
+  normal de imagens. Riscos restantes: link que expira antes da aprovação e
+  direitos autorais da arte sugerida — ambos decididos na revisão editorial.
 - **Honeypot** invisível + **Turnstile opcional** (abaixo) contra spam.
 - **Falha da API do GitHub**: erro claro (502), **sem retry** — retry cego
   poderia duplicar. `submissionId` único no marcador da issue para auditoria.
@@ -169,7 +181,8 @@ API e conferir reabertura/reposição automáticas.
 `node scripts/testes-canal-relatos.mjs` (node puro, sem rede): submissão
 normal, vazia, longa, HTML/script/menção, honeypot, rate limit, duplicadas
 separadas, falha de criação (mock), sem secret = 503, origem/método/
-content-type, Turnstile, e a lógica de proteção (fechamento por agente
+content-type, Turnstile, link de imagem válido/inválido/duplicata (#427), e
+a lógica de proteção (fechamento por agente
 reabre, remoção de label repõe, autorizado fecha, bot nunca autoriza).
 Mobile: CSS responsivo do dialog + conferência do HTML ao vivo (sem browser
 real na automação; teste manual no aparelho continua recomendado).

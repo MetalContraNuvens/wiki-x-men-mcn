@@ -11,6 +11,7 @@ const TURNSTILE_SITE_KEY = ""
 const DESCRICAO_MIN = 10
 const DESCRICAO_MAX = 4000
 const TRECHO_MAX = 1000
+const IMAGEM_URL_MAX = 500
 
 type TurnstileApi = {
   render: (el: HTMLElement, opts: Record<string, unknown>) => string
@@ -32,6 +33,7 @@ function setupSolicitarAjuste() {
   const form = raiz.querySelector<HTMLFormElement>("[data-solicitar-ajuste-form]")
   const descricao = raiz.querySelector<HTMLTextAreaElement>("[data-solicitar-ajuste-descricao]")
   const trecho = raiz.querySelector<HTMLTextAreaElement>("[data-solicitar-ajuste-trecho]")
+  const imagemUrl = raiz.querySelector<HTMLInputElement>("[data-solicitar-ajuste-imagem-url]")
   const website = raiz.querySelector<HTMLInputElement>("[data-solicitar-ajuste-website]")
   const status = raiz.querySelector<HTMLElement>("[data-solicitar-ajuste-status]")
   const contador = raiz.querySelector<HTMLElement>("#solicitar-ajuste-contador")
@@ -104,11 +106,11 @@ function setupSolicitarAjuste() {
     // handler duplicado de versão antiga em cache ainda estiver ligado).
     if (enviando || form.dataset.enviando === "1") return
     const texto = descricao.value.trim()
-    const mostrarErro = (msg: string) => {
+    const mostrarErro = (msg: string, foco: HTMLElement = descricao) => {
       status.textContent = msg
       status.classList.add("solicitar-ajuste-erro")
       status.classList.remove("solicitar-ajuste-ok")
-      descricao.focus()
+      foco.focus()
     }
     if (texto.length < DESCRICAO_MIN) {
       mostrarErro(`Descreva o ajuste com pelo menos ${DESCRICAO_MIN} caracteres.`)
@@ -121,6 +123,25 @@ function setupSolicitarAjuste() {
     if (trecho.value.trim().length > TRECHO_MAX) {
       mostrarErro(`O trecho passa do limite de ${TRECHO_MAX} caracteres.`)
       return
+    }
+    const imagem = imagemUrl?.value.trim() ?? ""
+    if (imagem) {
+      let valida = imagem.length <= IMAGEM_URL_MAX
+      if (valida) {
+        try {
+          const u = new URL(imagem)
+          valida = u.protocol === "https:" && !u.username && !u.password
+        } catch {
+          valida = false
+        }
+      }
+      if (!valida) {
+        mostrarErro(
+          `O link da imagem precisa ser um endereço https válido, com até ${IMAGEM_URL_MAX} caracteres.`,
+          imagemUrl ?? descricao,
+        )
+        return
+      }
     }
 
     enviando = true
@@ -136,6 +157,7 @@ function setupSolicitarAjuste() {
         body: JSON.stringify({
           descricao: texto,
           trecho: trecho.value.trim(),
+          imagemUrl: imagem,
           url: window.location.href,
           titulo: document.title, // raiz persiste na SPA; dataset ficaria da 1ª página
           slug: document.body.dataset.slug || raiz.dataset.slug || "",
@@ -161,6 +183,7 @@ function setupSolicitarAjuste() {
       status.classList.add("solicitar-ajuste-ok")
       descricao.value = ""
       trecho.value = ""
+      if (imagemUrl) imagemUrl.value = ""
       atualizarContador()
       if (TURNSTILE_SITE_KEY && widgetId) turnstileApi()?.reset(widgetId)
     } catch {
