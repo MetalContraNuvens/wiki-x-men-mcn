@@ -24,7 +24,9 @@ Sai com código != 0 e lista `arquivo:linha: mensagem` quando encontra:
 - imagem referenciada fora de `imagens/<path-da-pagina>/` ou embed
   quebrado. Exceções documentadas: página `index.md` usa a pasta do
   diretório pai (`personagens/index.md` -> `imagens/personagens/`) e a
-  home (`index.md` na raiz) usa `imagens/inicio/`;
+  home (`index.md` na raiz) usa `imagens/inicio/`. Carimbos
+  reutilizáveis em `imagens/secreto/` são exceção intencional e não
+  espelham a página que os usa;
 - alias de frontmatter que slugifica para o caminho da própria página
   — o Quartz gera um redirect nesse caminho e sobrescreve o conteúdo
   com um meta refresh para si mesmo (loop, página inacessível);
@@ -61,7 +63,7 @@ MDLINK_RE = re.compile(r"(!?)\[[^\]\n]*\]\(\s*(<[^>\n]+>|[^\s)\n]+)(?:\s+\"[^\"]
 IMG_HTML_RE = re.compile(r"<img\b[^>]*\bsrc=\"([^\"]+)\"", re.IGNORECASE)
 ID_RE = re.compile(r"\bid=\"([^\"]+)\"")
 INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
-IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
+IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif", ".jfif"}
 
 
 def slugify_heading(text):
@@ -248,6 +250,10 @@ def main(argv):
         referenced_images.add(rel)
         if not (root / rel).is_file():
             err(page.rel, lineno, f"imagem/embed quebrado: {src} (resolve para {rel})")
+            return
+        # Exceção intencional: carimbos reutilizáveis de imagens/secreto/
+        # não espelham a página que os usa (issue #412).
+        if rel.startswith("imagens/secreto/"):
             return
         # Pasta esperada: imagens/<path-da-pagina>/
         if page.key == "index":
