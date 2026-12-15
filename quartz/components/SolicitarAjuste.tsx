@@ -30,6 +30,13 @@ const SolicitarAjuste: QuartzComponent = ({ fileData }: QuartzComponentProps) =>
       >
         Solicitar ajuste
       </button>
+      <p
+        class="solicitar-ajuste-aviso"
+        data-solicitar-ajuste-aviso
+        role="status"
+        aria-live="polite"
+        hidden
+      ></p>
       <dialog
         class="solicitar-ajuste-dialogo"
         data-solicitar-ajuste-dialogo
