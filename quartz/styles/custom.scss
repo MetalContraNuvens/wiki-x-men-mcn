@@ -1099,6 +1099,9 @@ article details:not(.note-properties)[open] > summary::before {
 
 :root[reader-mode="on"] .sidebar.left {
   visibility: hidden;
+  /* Sem isto, o opacity: 0 do plugin esconde também o botão de sair
+     (opacidade do pai multiplica a do filho) e ele só aparece no hover. */
+  opacity: 1 !important;
   padding: 0;
   background: none;
 }

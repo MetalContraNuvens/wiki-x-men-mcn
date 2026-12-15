@@ -116,89 +116,100 @@ async function uxBuscarSemAcento(consulta: string): Promise<UxResultado[]> {
 /* Busca global                                                        */
 /* ------------------------------------------------------------------ */
 
-function uxAprimorarBusca() {
+let uxBuscaInstalada = false
+let uxConsultaTratada = ""
+
+async function uxTratarBusca() {
   const busca = document.querySelector(".search")
-  if (!busca || busca.hasAttribute("data-ux-busca")) return
-  const campo = busca.querySelector<HTMLInputElement>(".search-bar")
-  const resultados = busca.querySelector<HTMLElement>(".results-container")
+  if (!busca) return
+  const campo = busca.querySelector<HTMLInputElement>(".search-bar, input[type='text']")
+  const resultados =
+    busca.querySelector<HTMLElement>(".results-container") ??
+    busca.querySelector<HTMLElement>("[role='listbox']")
   if (!campo || !resultados) return
-  busca.setAttribute("data-ux-busca", "")
-
-  let consultaTratada = ""
-  let temporizador: ReturnType<typeof setTimeout> | null = null
-
-  const tratar = async () => {
-    const consulta = campo.value.trim()
-    if (!consulta || consulta.startsWith("#")) return
-    const semResultado = resultados.querySelector(".result-card.no-match")
-    const cartoes = resultados.querySelectorAll(".result-card:not(.no-match)")
-    if (!semResultado && cartoes.length > 0) {
-      // Pré-visualização do primeiro resultado sem depender de hover:
-      // se o painel estiver vazio, fingimos o hover que o plugin escuta.
-      const previa = busca.querySelector<HTMLElement>(".preview-container")
-      if (previa && !previa.textContent?.trim()) {
-        cartoes[0].dispatchEvent(new MouseEvent("mouseover", { bubbles: true }))
-      }
-      return
+  const consulta = campo.value.trim()
+  if (!consulta || consulta.startsWith("#")) return
+  const semResultado = resultados.querySelector(".result-card.no-match")
+  const cartoes = resultados.querySelectorAll(".result-card:not(.no-match)")
+  if (!semResultado && cartoes.length > 0) {
+    // Pré-visualização do primeiro resultado sem depender de hover:
+    // se o painel estiver vazio, fingimos o hover que o plugin escuta.
+    const previa = busca.querySelector<HTMLElement>(".preview-container")
+    if (previa && !previa.textContent?.trim()) {
+      cartoes[0].dispatchEvent(new MouseEvent("mouseover", { bubbles: true }))
     }
-    if (!semResultado || consultaTratada === consulta) return
-    consultaTratada = consulta
-    const achados = await uxBuscarSemAcento(consulta)
-    // A consulta pode ter mudado enquanto buscávamos; o plugin já
-    // redesenhou os resultados nesse caso e não devemos sobrescrever.
-    if (campo.value.trim() !== consulta) return
-    if (achados.length === 0) {
-      const titulo = semResultado.querySelector("h3") ?? semResultado
-      titulo.textContent = "Sem resultados."
-      if (!semResultado.querySelector(".ux-sem-resultado-dica")) {
-        const dica = document.createElement("p")
-        dica.className = "ux-sem-resultado-dica"
-        dica.textContent = "Tente outro termo de busca, com ou sem acentos."
-        semResultado.appendChild(dica)
-      }
-      const previa = busca.querySelector<HTMLElement>(".preview-container")
-      if (previa && !previa.textContent?.trim()) {
-        const vazio = document.createElement("p")
-        vazio.className = "ux-previa-vazia"
-        vazio.textContent = "Nenhuma pré-visualização: ajuste o termo de busca."
-        previa.appendChild(vazio)
-      }
-      return
-    }
-    resultados.textContent = ""
-    for (const achado of achados) {
-      const cartao = document.createElement("button")
-      cartao.type = "button"
-      cartao.className = "result-card prompt-suggestion ux-resultado"
-      cartao.id = achado.slug
-      const titulo = document.createElement("h3")
-      titulo.textContent = achado.titulo
-      const trecho = document.createElement("p")
-      trecho.className = "card-description"
-      trecho.textContent = achado.trecho
-      cartao.append(titulo, trecho)
-      cartao.addEventListener("click", (ev) => {
-        ev.preventDefault()
-        ev.stopPropagation()
-        uxNavegar(achado.slug)
-      })
-      resultados.appendChild(cartao)
-    }
-    const primeiro = resultados.querySelector(".result-card")
-    if (primeiro) {
-      primeiro.classList.add("focus")
-      primeiro.dispatchEvent(new MouseEvent("mouseover", { bubbles: true }))
-    }
+    return
   }
+  if (!semResultado || uxConsultaTratada === consulta) return
+  uxConsultaTratada = consulta
+  const achados = await uxBuscarSemAcento(consulta)
+  // A consulta pode ter mudado enquanto buscávamos; o plugin já
+  // redesenhou os resultados nesse caso e não devemos sobrescrever.
+  if (campo.value.trim() !== consulta) return
+  if (achados.length === 0) {
+    const titulo = semResultado.querySelector("h3") ?? semResultado
+    titulo.textContent = "Sem resultados."
+    semResultado.querySelectorAll("p").forEach((p) => p.remove())
+    const dica = document.createElement("p")
+    dica.className = "ux-sem-resultado-dica"
+    dica.textContent = "Tente outro termo de busca, com ou sem acentos."
+    semResultado.appendChild(dica)
+    const previa = busca.querySelector<HTMLElement>(".preview-container")
+    if (previa && !previa.textContent?.trim()) {
+      const vazio = document.createElement("p")
+      vazio.className = "ux-previa-vazia"
+      vazio.textContent = "Nenhuma pré-visualização: ajuste o termo de busca."
+      previa.appendChild(vazio)
+    }
+    return
+  }
+  resultados.textContent = ""
+  for (const achado of achados) {
+    const cartao = document.createElement("button")
+    cartao.type = "button"
+    cartao.className = "result-card prompt-suggestion ux-resultado"
+    cartao.id = achado.slug
+    const titulo = document.createElement("h3")
+    titulo.textContent = achado.titulo
+    const trecho = document.createElement("p")
+    trecho.className = "card-description"
+    trecho.textContent = achado.trecho
+    cartao.append(titulo, trecho)
+    cartao.addEventListener("click", (ev) => {
+      ev.preventDefault()
+      ev.stopPropagation()
+      uxNavegar(achado.slug)
+    })
+    resultados.appendChild(cartao)
+  }
+  const primeiro = resultados.querySelector(".result-card")
+  if (primeiro) {
+    primeiro.classList.add("focus")
+    primeiro.dispatchEvent(new MouseEvent("mouseover", { bubbles: true }))
+  }
+}
 
-  const observador = new MutationObserver(() => {
+function uxAprimorarBusca() {
+  if (uxBuscaInstalada) return
+  uxBuscaInstalada = true
+  let temporizador: ReturnType<typeof setTimeout> | null = null
+  const agendar = () => {
     if (temporizador) clearTimeout(temporizador)
-    temporizador = setTimeout(() => void tratar(), 80)
+    temporizador = setTimeout(() => void uxTratarBusca(), 120)
+  }
+  document.addEventListener("input", (ev) => {
+    const alvo = ev.target as HTMLElement | null
+    if (alvo?.closest?.(".search")) {
+      uxConsultaTratada = ""
+      agendar()
+    }
   })
-  observador.observe(resultados, { childList: true })
-  campo.addEventListener("input", () => {
-    consultaTratada = ""
-  })
+  // O plugin cria o contêiner de resultados depois do nosso setup e o
+  // redesenha a cada tecla: observamos o documento e tratamos quando
+  // um cartão "sem resultado" aparece.
+  new MutationObserver(() => {
+    if (document.querySelector(".search .result-card.no-match")) agendar()
+  }).observe(document.documentElement, { childList: true, subtree: true })
 }
 
 /* ------------------------------------------------------------------ */
@@ -213,6 +224,19 @@ const UX_LEGENDA_GRAFICO: Array<[string, string]> = [
 ]
 
 function uxAprimorarGrafico() {
+  document
+    .querySelectorAll<HTMLElement>(".global-graph-container, .graph-container")
+    .forEach((container) => {
+      try {
+        const cfg = JSON.parse(container.dataset.cfg ?? "{}") as Record<string, unknown>
+        const global_ = container.classList.contains("global-graph-container")
+        cfg.fontSize = global_ ? 0.85 : 0.7
+        cfg.opacityScale = global_ ? 3.2 : 2.2
+        container.dataset.cfg = JSON.stringify(cfg)
+      } catch {
+        // data-cfg ilegível: mantém o comportamento do plugin
+      }
+    })
   document.querySelectorAll<HTMLElement>(".global-graph-icon").forEach((icone) => {
     icone.setAttribute("aria-label", "Gráfico Global")
     icone.setAttribute("title", "Gráfico Global")
@@ -353,11 +377,20 @@ interface UxItemFiltro {
   categoria: string
 }
 
-const UX_PAGINAS_COM_FILTRO = new Set([
-  "glossario",
-  "sessoes/index",
-  "sistemas/defeitos/lista-de-desvantagens",
-])
+const UX_PAGINAS_COM_FILTRO: Record<string, string> = {
+  glossario: "glossario",
+  "glossario/index": "glossario",
+  sessoes: "sessoes/index",
+  "sessoes/index": "sessoes/index",
+  "sistemas/defeitos/lista-de-desvantagens": "sistemas/defeitos/lista-de-desvantagens",
+}
+
+function uxSlugPagina(): string {
+  const doBody = document.body?.dataset.slug ?? ""
+  if (UX_PAGINAS_COM_FILTRO[doBody]) return UX_PAGINAS_COM_FILTRO[doBody]
+  const caminho = window.location.pathname.replace(/^\/+|\/+$/g, "")
+  return UX_PAGINAS_COM_FILTRO[caminho] ?? doBody
+}
 
 function uxColetarItens(artigo: HTMLElement, slug: string): UxItemFiltro[] {
   const itens: UxItemFiltro[] = []
@@ -374,37 +407,43 @@ function uxColetarItens(artigo: HTMLElement, slug: string): UxItemFiltro[] {
     return itens
   }
   let categoria = ""
-  const filhos = Array.from(artigo.children) as HTMLElement[]
-  for (let i = 0; i < filhos.length; i++) {
-    const el = filhos[i]
-    if (el.tagName === "H2") {
-      categoria = (el.textContent ?? "").trim()
-      continue
-    }
-    if (slug === "glossario" && (el.tagName === "UL" || el.tagName === "OL")) {
-      if (categoria === "Navegação") continue
+  if (slug === "glossario") {
+    artigo.querySelectorAll<HTMLElement>("h2, ul, ol").forEach((el) => {
+      if (el.tagName === "H2") {
+        categoria = (el.textContent ?? "").trim()
+        return
+      }
+      if (categoria === "Navegação" || el.closest("li") || el.closest(".callout")) return
       el.querySelectorAll<HTMLElement>(":scope > li").forEach((item) => {
         itens.push({ elementos: [item], texto: item.textContent ?? "", categoria })
       })
-    }
-    if (slug === "sistemas/defeitos/lista-de-desvantagens" && el.tagName === "H3") {
-      const elementos = [el]
-      let texto = el.textContent ?? ""
-      while (i + 1 < filhos.length && !["H2", "H3"].includes(filhos[i + 1].tagName)) {
-        i++
-        elementos.push(filhos[i])
-        texto += ` ${filhos[i].textContent ?? ""}`
-      }
-      itens.push({ elementos, texto, categoria })
-    }
+    })
+    return itens
   }
+  // Lista de Desvantagens: cada h3 é um item, com os irmãos seguintes
+  // até o próximo h2/h3.
+  artigo.querySelectorAll<HTMLElement>("h2, h3").forEach((el) => {
+    if (el.tagName === "H2") {
+      categoria = (el.textContent ?? "").trim()
+      return
+    }
+    const elementos = [el]
+    let texto = el.textContent ?? ""
+    let seguinte = el.nextElementSibling as HTMLElement | null
+    while (seguinte && !["H2", "H3"].includes(seguinte.tagName)) {
+      elementos.push(seguinte)
+      texto += ` ${seguinte.textContent ?? ""}`
+      seguinte = seguinte.nextElementSibling as HTMLElement | null
+    }
+    itens.push({ elementos, texto, categoria })
+  })
   return itens
 }
 
 function uxAprimorarFiltroPagina() {
-  const slug = document.body?.dataset.slug ?? ""
-  if (!UX_PAGINAS_COM_FILTRO.has(slug)) return
-  const artigo = document.querySelector<HTMLElement>(".center article")
+  const slug = uxSlugPagina()
+  if (!Object.values(UX_PAGINAS_COM_FILTRO).includes(slug)) return
+  const artigo = document.querySelector<HTMLElement>("article")
   if (!artigo || artigo.querySelector(".ux-filtro")) return
   const itens = uxColetarItens(artigo, slug)
   if (itens.length === 0) return
@@ -456,14 +495,14 @@ function uxAprimorarFiltroPagina() {
   vazio.hidden = true
 
   barra.append(rotuloBusca, rotuloCategoria, limpar, contagem)
-  const ancora = artigo.querySelector("h2, table")
-  if (ancora) artigo.insertBefore(barra, ancora)
+  const ancora = artigo.querySelector<HTMLElement>("h2, table")
+  if (ancora?.parentElement) ancora.parentElement.insertBefore(barra, ancora)
   else artigo.prepend(barra)
   barra.after(vazio)
 
   // Cabeçalhos de categoria somem quando nenhum item deles aparece
   // (e a seção de navegação do Glossário some durante a filtragem).
-  const cabecalhos = Array.from(artigo.querySelectorAll<HTMLElement>(":scope > h2"))
+  const cabecalhos = Array.from(artigo.querySelectorAll<HTMLElement>("h2"))
 
   const aplicar = () => {
     const termo = uxNormalizar(campo.value.trim())
@@ -511,11 +550,25 @@ function uxAprimorarFiltroPagina() {
 /* ------------------------------------------------------------------ */
 
 function uxConfigurar() {
-  uxAprimorarBusca()
-  uxAprimorarGrafico()
-  uxAprimorarModoLeitor()
-  uxAprimorarFiltroPagina()
+  for (const etapa of [
+    uxAprimorarBusca,
+    uxAprimorarGrafico,
+    uxAprimorarModoLeitor,
+    uxAprimorarFiltroPagina,
+  ]) {
+    try {
+      etapa()
+    } catch {
+      // uma etapa quebrada não pode impedir as demais
+    }
+  }
 }
 
-document.addEventListener("nav", uxConfigurar)
+document.addEventListener("nav", () => {
+  uxConfigurar()
+  setTimeout(uxConfigurar, 350)
+  setTimeout(uxConfigurar, 1200)
+})
 uxConfigurar()
+setTimeout(uxConfigurar, 350)
+setTimeout(uxConfigurar, 1200)
