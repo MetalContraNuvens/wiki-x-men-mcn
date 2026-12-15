@@ -7,13 +7,15 @@ aliases:
 
 > [!note]- Qualidades de traje
 >
+> O **PV mínimo** de uma qualidade é desconectado do PV mínimo do NT no [[sistemas/recursos/trajes|Sistema de Trajes]]: são patamares independentes, e o personagem precisa sustentar o maior deles. Um traje de PV mínimo 4 com uma qualidade de PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade, não o traje.
+>
 > ### Camuflado
 >
-> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para não serem notadas. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo visual. Pode ser comprado separadamente de [[#silencioso|Silencioso]]; a acumulação na cena é a critério do narrador. **Requisito:** qualquer NT. **PV mínimo:** nenhum.
+> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para não serem notadas. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo visual. Pode ser comprado separadamente de [[#silencioso|Silencioso]]; a acumulação na cena é a critério do narrador. **Requisito:** qualquer NT. **PV mínimo:** 2.
 >
 > ### Silencioso
 >
-> Materiais e articulações que não fazem barulho ao se mover. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som. Pode ser comprado separadamente de [[#camuflado|Camuflado]]; a acumulação na cena é a critério do narrador. **Requisito:** NT 0 a 2. **PV mínimo:** nenhum.
+> Materiais e articulações que não fazem barulho ao se mover. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som. Pode ser comprado separadamente de [[#camuflado|Camuflado]]; a acumulação na cena é a critério do narrador. **Requisito:** NT 0 a 2. **PV mínimo:** 3.
 >
 > ### Intimidador
 >
@@ -28,8 +30,8 @@ aliases:
 >
 > **Níveis de Ocultação** (um efeito por compra):
 >
-> - **Cobertura total:** esconde cabelo e cor de pele.
-> - **Andrógino:** esconde o gênero.
+> - **Cobertura total:** esconde cabelo e cor de pele. **PV mínimo:** 3.
+> - **Andrógino:** esconde o gênero. **PV mínimo:** 3.
 > - **Modulador de voz:** a voz também não identifica. **PV mínimo:** 5.
 > - **Anti-Escaneamento biométrico:** protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **PV mínimo:** 6.
 >
@@ -53,7 +55,7 @@ aliases:
 >
 > ### Escorregadio
 >
-> Superfície lisa, sem onde segurar. **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **PV mínimo:** nenhum.
+> Superfície lisa, sem onde segurar. **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **PV mínimo:** 3.
 >
 > ### Mira Assistida
 >
@@ -61,7 +63,7 @@ aliases:
 >
 > ### Subcamada de Proteção
 >
-> Uma camada extra de proteção sob a estrutura do traje. **Sistema:** +3 VA. **Requisito:** NT 2 a 4. **PV mínimo:** nenhum.
+> Uma camada extra de proteção sob a estrutura do traje. **Sistema:** +3 VA. **Requisito:** NT 2 a 4. **PV mínimo:** 4.
 >
 > ### Resistente a [Tipo de Dano]
 >
@@ -71,15 +73,15 @@ aliases:
 >
 > ### Chamativo
 >
-> Cores, brilho ou forma que chamam atenção em qualquer lugar. **Sistema:** −1B na iniciativa de surpreender quando pode ser visto, independente dos modificadores situacionais. Acumula com [[#ruidoso|Ruidoso]] a critério do narrador, conforme a situação. **Requisito:** qualquer NT. **Modificador de PV:** 0.
+> Cores, brilho ou forma que chamam atenção em qualquer lugar. **Sistema:** −1B na iniciativa de surpreender quando pode ser visto, independente dos modificadores situacionais. Acumula com [[#ruidoso|Ruidoso]] a critério do narrador, conforme a situação. **Requisito:** qualquer NT.
 >
 > ### Ruidoso
 >
-> Placas, servos ou materiais que fazem barulho ao se mover. **Sistema:** −1B na iniciativa de surpreender quando pode ser ouvido, independente dos modificadores situacionais. Acumula com [[#chamativo|Chamativo]] a critério do narrador, conforme a situação. **Requisito:** NT 3 a 5. **Modificador de PV:** 0.
+> Placas, servos ou materiais que fazem barulho ao se mover. **Sistema:** −1B na iniciativa de surpreender quando pode ser ouvido, independente dos modificadores situacionais. Acumula com [[#chamativo|Chamativo]] a critério do narrador, conforme a situação. **Requisito:** NT 3 a 5.
 >
 > ### Com Pegada
 >
-> O traje oferece onde segurar: alças, saliências, tecido que agarra. **Sistema:** atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. Não pode ser adquirido junto com [[#escorregadio|Escorregadio]]. **Requisito:** qualquer NT. **Modificador de PV:** 0.
+> O traje oferece onde segurar: alças, saliências, tecido que agarra. **Sistema:** atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. Não pode ser adquirido junto com [[#escorregadio|Escorregadio]]. **Requisito:** qualquer NT.
 >
 > ### Sem Elmo
 >
@@ -87,7 +89,7 @@ aliases:
 >
 > ### Brechas
 >
-> Falhas na cobertura do traje: juntas expostas, placas mal encaixadas. **Sistema:** −3 VA. **Requisito:** NT 1 a 5. **Modificador de PV:** 0.
+> Falhas na cobertura do traje: juntas expostas, placas mal encaixadas. **Sistema:** −3 VA. **Requisito:** NT 1 a 5.
 >
 > ### Frágil
 >
