@@ -7,7 +7,7 @@ aliases:
 
 - [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] — padrão de vida e capital do personagem.
 
-- [[sistemas/recursos/trajes|Trajes]] — trajes e armaduras do personagem.
+- [[sistemas/recursos/trajes|Sistema de Trajes]] — trajes e armaduras do personagem.
 
 - [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]] — lista de traços de traje.
 
