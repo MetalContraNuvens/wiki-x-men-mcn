@@ -22,7 +22,7 @@ O traje não é apenas a proteção do personagem: mais do que [[sistemas/resolu
 | 4  | Blindado       | 24  |   4    |  6  |
 | 5  | Pesado         | 30  |   5    |  7  |
 
-O **VA** entra na [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano-|equação matriz de dano]] do sistema de combate. O efeito mecânico do **Volume** — está em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume-|Regras de Carga e Volume]] e não é redefinido aqui. O **PV** representa o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para criar e manter o traje. Manter o traje é sustentar o patamar; quem cai abaixo do PV requisito não sustenta mais o traje naquele nível de qualidade ele decai.
+O **VA** entra na [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano-|equação matriz de dano]] do sistema de combate. O efeito mecânico do **Volume** está em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume-|Regras de Carga e Volume]] e não é redefinido aqui. O **PV** representa o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para criar e manter o traje. Manter o traje é sustentar o patamar; quem cai abaixo do PV requisito não sustenta mais o traje naquele nível de qualidade: ele decai.
 
 O **NT** numera os níveis de 0 a 5 e serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou faixa (ex.: traje silencioso só em NT 0 a 2).
 
@@ -36,11 +36,12 @@ Todo traje tem uma qualidade: **improvisado**, **comum**, **superior** ou **extr
 | Comum          | VA da tabela |   0    |      0       |
 | Superior       |   +⅓ do VA   |   -1   |      +1      |
 | Extraordinário |   +⅔ do VA   |   -2   |      +2      |
-**Não existe Volume negativo**, reduzir o Volume do traje a baixo de ZERO, seja por qualidade ou outro efeito não é possível. 
+
+**Não existe Volume negativo**: reduzir o Volume do traje abaixo de ZERO, seja por qualidade ou outro efeito, não é possível.
 
 ## Traje completo e elmo
 
-Todos os níveis já consideram traje completo, com mascara/elmo/capacete. Pode ser removido em cena pela manobra [[sistemas/resolucao-de-cenas/combate#-soltar-parte-de-armadura|⚔ SOLTAR PARTE DE ARMADURA]] do sistema de combate.
+Todos os níveis já consideram traje completo, com máscara/elmo/capacete. Pode ser removido em cena pela manobra [[sistemas/resolucao-de-cenas/combate#-soltar-parte-de-armadura|⚔ SOLTAR PARTE DE ARMADURA]] do sistema de combate.
 
 ## Traços: qualidades e defeitos do traje
 
@@ -49,13 +50,13 @@ Trajes podem ter qualidades e defeitos próprios. O peso dos traços é **1:1**:
 - **Improvisado:** sem qualidade e com um defeito.
 - **Comum:** sem traços.
 - **Superior:** saldo zero — cada qualidade é comprada com um defeito.
-- **Extraordinário:** pode ter defeitos, mas é possível adquirir qualidades além da quantidade de defeitos, através de Legados para adquiri Qualidades de Fortuna para o Traje.
+- **Extraordinário:** pode ter defeitos, mas é possível adquirir qualidades além da quantidade de defeitos, através de Legados para adquirir Qualidades de Fortuna para o Traje.
 
 A lista de traços está em [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]].
 
 ## Poderes de traje
 
-Trajes podem ter "poderes" — voar, imunidades, super força. Isso custa muito além de PV: é necessário adquirir estes poderes para o traje através de legados (assim como é feito para adquirir poderes mutantes).
+Trajes podem ter "poderes" — voar, imunidades, superforça. Isso custa muito além de PV: é necessário adquirir estes poderes para o traje através de legados (assim como é feito para adquirir poderes mutantes).
 
 ## Navegação
 
