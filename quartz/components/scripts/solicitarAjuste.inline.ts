@@ -1,6 +1,7 @@
 // "Solicitar ajuste" (#407): abre o <dialog>, pré-preenche o trecho com a
 // seleção atual, envia POST JSON para /api/solicitar-ajuste e mostra a
-// confirmação com o número do registro (sem prometer implementação).
+// confirmação com o número do registro em aviso fora do diálogo, que fecha
+// no sucesso (#448; sem prometer implementação).
 // Erro não apaga o texto digitado. Esc fecha (nativo do dialog), o foco vai
 // para a descrição ao abrir e volta ao botão ao fechar.
 //
@@ -36,6 +37,7 @@ function setupSolicitarAjuste() {
   const imagemUrl = raiz.querySelector<HTMLInputElement>("[data-solicitar-ajuste-imagem-url]")
   const website = raiz.querySelector<HTMLInputElement>("[data-solicitar-ajuste-website]")
   const status = raiz.querySelector<HTMLElement>("[data-solicitar-ajuste-status]")
+  const aviso = raiz.querySelector<HTMLElement>("[data-solicitar-ajuste-aviso]")
   const contador = raiz.querySelector<HTMLElement>("#solicitar-ajuste-contador")
   const cancelar = raiz.querySelector<HTMLButtonElement>("[data-solicitar-ajuste-cancelar]")
   const enviar = raiz.querySelector<HTMLButtonElement>("[data-solicitar-ajuste-enviar]")
@@ -44,6 +46,7 @@ function setupSolicitarAjuste() {
 
   let widgetId: string | undefined
   let enviando = false
+  let avisoTimer: number | undefined
 
   const atualizarContador = () => {
     if (contador) {
@@ -74,6 +77,7 @@ function setupSolicitarAjuste() {
     if (selecao) trecho.value = selecao.slice(0, TRECHO_MAX)
     status.textContent = ""
     status.classList.remove("solicitar-ajuste-erro", "solicitar-ajuste-ok")
+    if (aviso) aviso.hidden = true
     atualizarContador()
     garantirTurnstile()
     if (typeof dialogo.showModal === "function") {
@@ -177,15 +181,25 @@ function setupSolicitarAjuste() {
         mostrarErro(dados?.error || "Não foi possível enviar agora. Seu texto foi mantido; tente de novo.")
         return
       }
-      status.textContent = dados.issueNumber
+      const confirmacao = dados.issueNumber
         ? `Solicitação registrada como #${dados.issueNumber}. Obrigado — ela será revisada editorialmente; o registro não garante que o ajuste será feito.`
         : "Solicitação registrada. Obrigado — ela será revisada editorialmente; o registro não garante que o ajuste será feito."
-      status.classList.add("solicitar-ajuste-ok")
       descricao.value = ""
       trecho.value = ""
       if (imagemUrl) imagemUrl.value = ""
       atualizarContador()
       if (TURNSTILE_SITE_KEY && widgetId) turnstileApi()?.reset(widgetId)
+      // Sucesso (#448): fecha o popup e mostra a confirmação (com o número)
+      // em aviso fora do diálogo, visível por alguns segundos.
+      if (aviso) {
+        aviso.textContent = confirmacao
+        aviso.hidden = false
+        window.clearTimeout(avisoTimer)
+        avisoTimer = window.setTimeout(() => {
+          aviso.hidden = true
+        }, 8000)
+      }
+      fechar()
     } catch {
       mostrarErro("Falha de rede ao enviar. Seu texto foi mantido; tente de novo.")
     } finally {
