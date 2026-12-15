@@ -3,7 +3,6 @@ title: "Sistema de Trajes"
 description: "Sistema de Trajes: 6 Níveis de Traje (NT) com VA, Volume e PV requisito, qualidade, economia de traços e poderes de traje extraordinário via Legados de Fortuna."
 aliases:
   - "Sistema de Trajes"
-  - "Trajes"
 ---
 
 ![Trajes do Eco](../../imagens/sistemas/recursos/trajes/trajes-eco.jpg)
