@@ -74,11 +74,13 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > ### Subcamada de Proteção
 >
-> Uma camada extra de proteção sob a estrutura do traje. **Sistema:** +3 VA. **Requisito:** NT 2 a 4. **PV mínimo:** 4.
+> Uma camada extra de proteção sob a estrutura do traje. 
+> **Sistema:** +3 VA (Comum). Modificado pela qualidade do traje (de +2 até +5) **Requisito:** NT 2 a 4. **PV mínimo:** 4.
 >
 > ### Resistente a [Tipo de Dano]
 >
-> Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **PV mínimo:** 4 nas duas primeiras compras, +1 a cada duas compras seguintes.
+> Blindagem reforçada contra um tipo específico de dano. 
+> **Sistema:** VA ampliado como se tivesse +1 NT e +1 Nível de Qualidade de Material. Pode ser comprada mais de uma vez, uma para cada tipo de dano. **Requisito:** qualquer NT. **PV mínimo:** 4 nas duas primeiras compras, +1 PV a cada duas compras seguintes.
 
 > [!note]- Defeitos de traje
 >
