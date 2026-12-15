@@ -5,22 +5,24 @@ aliases:
   - "npcs"
 ---
 
-# Personagens não jogadores
+# NPCs
 
-- [[personagens/npcs/senhor-x|Senhor X]]
-- [[personagens/npcs/tritao|Tritão]]
-- [[personagens/npcs/nobody|Nobody]]
+Personagens não jogadores com página na wiki.
+
+- [[personagens/npcs/bart|Bart]]
 - [[personagens/npcs/elastic-girl|Elastic Girl]]
 - [[personagens/npcs/graves|Graves]]
 - [[personagens/npcs/inkeyes|Inkeyes]]
 - [[personagens/npcs/jade|Jade]]
-- [[personagens/npcs/bart|Bart]]
-- [[personagens/npcs/otto|Otto]]
-- [[personagens/npcs/teph|Teph]]
 - [[personagens/npcs/julian-vane|Julian Vane]]
-- [[personagens/npcs/santorua|Santorua]]
-- [[personagens/npcs/vic|Vic]]
 - [[personagens/npcs/mimica|Mímica]]
+- [[personagens/npcs/nobody|Nobody]]
+- [[personagens/npcs/otto|Otto]]
+- [[personagens/npcs/santorua|Santorua]]
+- [[personagens/npcs/senhor-x|Senhor X]]
+- [[personagens/npcs/teph|Teph]]
+- [[personagens/npcs/tritao|Tritão]]
+- [[personagens/npcs/vic|Vic]]
 
 ## Navegação
 

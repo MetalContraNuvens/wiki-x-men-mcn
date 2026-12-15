@@ -15,6 +15,7 @@ Esta é a wiki da minha mesa de RPG **X-Men**. A história começa em **1997**, 
 
 - [[cenario|Cenário]] — a cidade em transformação, seu contexto político e as forças em disputa.
 - [[gene-x|Gene X]] — dimensões biológicas e sociais da mutação.
+- [[poderes/index|Poderes]] — lore dos fenômenos e forças que os mutantes manipulam.
 - [[faccoes|Facções]] — organizações e interesses conhecidos.
 - [[sessoes/index|Sessões]] — sessões publicadas, com data e link do vídeo.
 - [[personagens/index|Personagens de Jogador]] — índice de protagonistas.
