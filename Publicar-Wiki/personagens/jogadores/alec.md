@@ -16,7 +16,7 @@ Nesta fase de isolamento, Alec sentia que sua natureza — tanto sua atração p
 
 ### II. Armadura de Vidro (Glass Armor) | 1990 – 1995
 
-Em 1990, aos 14 anos, a vida de Alec colidiu com a de [[personagens/npcs/julian-vane|Julian Vane]] (17 anos). Juntos, fundaram a banda [[faccoes/marginais/the-echoes|The Echoes]], uma fusão de guitarras viscerais e sintetizadores etéreos. Julian foi o primeiro a ouvir a verdadeira nota de Alec. No entanto, em Coronado City, ser diferente era um alvo nas costas.
+Em 1990, aos 14 anos, a vida de Alec colidiu com a de [[personagens/npcs/julian-vane|Julian Vane]] (17 anos). Juntos, fundaram a banda [[faccoes/marginais/the-echoes|The Echoes]], uma fusão de guitarras viscerais e sintetizadores etéreos. Julian foi o primeiro a ouvir a verdadeira nota de Alec. No entanto, em [[cenario|Coronado City]], ser diferente era um alvo nas costas.
 
 Aos 16 anos, em 1992, Alec realizou sua primeira manobra de sobrevivência: rompeu com a família e usou o sucesso meteórico da banda para construir sua Armadura de Vidro. Ele assumiu a persona do frontman sedutor e magnético, um ídolo glam-rock cujo brilho impenetrável escondia sua orientação sexual e sua mutação latente. A fama tornou-se o esconderijo perfeito; se todos estivessem cegos pelo brilho da estrela, ninguém veria o mutante no escuro.
 
@@ -24,7 +24,7 @@ Entre 1993 e 1995, a Ressonância Límbica operava como uma manifestação subco
 
 **Incidente da Van (Novembro de 1995)**
 
-A trajetória meteórica da banda foi interrompida na noite de 17 de novembro de 1995. Atrás de uma casa de espetáculos, um mutante mercenário, cujas mãos emanavam ondas de choque cinéticas, cercou a banda. Julian foi ferido — arremessado contra a lateral da van, com ombro e costelas esmagados. No ápice do pavor, o Gene X de Alec reagiu em um espasmo instintivo: um "rebote cinético" puramente reativo e inconsciente, um mimetismo traumático que devolveu a energia do agressor contra ele mesmo. O mercenário foi lançado contra a parede oposta, nocauteado pela própria força refletida. Para Bart, Otto e Teph, o que ocorreu foi uma falha do agressor ou sorte inexplicável — um borrão de luz e ruído branco que nenhum deles conseguiu racionalizar. O segredo mutante permaneceu sob a subfrequência do "acidente inexplicável".
+A trajetória meteórica da banda foi interrompida na noite de 17 de novembro de 1995. Atrás de uma casa de espetáculos, um mutante mercenário, cujas mãos emanavam ondas de choque cinéticas, cercou a banda. Julian foi ferido — arremessado contra a lateral da van, com ombro e costelas esmagados. No ápice do pavor, o [[gene-x|Gene X]] de Alec reagiu em um espasmo instintivo: um "rebote cinético" puramente reativo e inconsciente, um mimetismo traumático que devolveu a energia do agressor contra ele mesmo. O mercenário foi lançado contra a parede oposta, nocauteado pela própria força refletida. Para [[personagens/npcs/bart|Bart]], [[personagens/npcs/otto|Otto]] e [[personagens/npcs/teph|Teph]], o que ocorreu foi uma falha do agressor ou sorte inexplicável — um borrão de luz e ruído branco que nenhum deles conseguiu racionalizar. O segredo mutante permaneceu sob a subfrequência do "acidente inexplicável".
 
 ### III. O Mimetismo | 1996
 

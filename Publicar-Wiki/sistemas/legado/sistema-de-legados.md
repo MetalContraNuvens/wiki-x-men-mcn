@@ -133,7 +133,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 
 > [!note]- EXEMPLOS DE REGISTRO
 >
-> Uma conversa improvável abriu o coração de uma autoridade de Coronado City que parecia fechada a qualquer apelo.
+> Uma conversa improvável abriu o coração de uma autoridade de [[cenario|Coronado City]] que parecia fechada a qualquer apelo.
 >
 > `AH: +PD (Derreter o Coração Gelado) = +1 PD`
 >

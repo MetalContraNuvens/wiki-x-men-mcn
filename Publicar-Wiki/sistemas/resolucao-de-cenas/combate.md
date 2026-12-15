@@ -33,7 +33,7 @@ aliases:
 > - **Defesa 🛡:** Ações passivas e ativas focadas em mitigar dano, bloquear ou esquivar de investidas.
 > - **Deslocamento 🏃:** Ações que alteram a posição espacial, postura ou alcance no campo de batalha.
 > - **Foco 🎯:** Manobras de preparação, concentração, furtividade, ajustamento tático ou aceitação de desgaste.
-> - **Intriga 🎭:** Comunicação, comandos de liderança, táticas psicológicas e interação com montarias.
+> - **[[sistemas/resolucao-de-cenas/intriga|Intriga]] 🎭:** Comunicação, comandos de liderança, táticas psicológicas e interação com montarias.
 > - **Saque ⚔:** Gestão de inventário, empunhadura, recarga, saques rápidos e manipulação de itens.
 >
 > ### Regra de Exclusividade do Tipo de Ação
@@ -70,7 +70,7 @@ aliases:
 >
 > #### Efeitos por Graus de Sucesso na Iniciativa
 >
-> A margem de vitória na rolagem de Iniciativa em relação ao oponente (ou em relação à Dificuldade estática) gera **Graus de Sucesso (GS)** que destravam modificadores de dano, precisão e mobilidade aplicados às manobras do turno.
+> A margem de vitória na rolagem de Iniciativa em relação ao oponente (ou em relação à Dificuldade estática) gera **[[sistemas/resolucao-de-cenas/testes#graus-de-sucesso-gs|Graus de Sucesso]] (GS)** que destravam modificadores de dano, precisão e mobilidade aplicados às manobras do turno.
 >
 > ### Tabela de Intenções de Combate 🗡🛡🏃🎯🎭⚔
 >
@@ -103,7 +103,7 @@ aliases:
 >
 > - **Carregar / Equipar (Passivo):** Todo item Equipado está sendo Carregado, mas nem todo item Carregado está Equipado.
 > - **Limite de Equipamento:** Não é possível Equipar um item cujo Volume seja superior à graduação em **Atletismo + Força** do personagem.
-> - **Penalidades por Volume:** Para cada nível de Volume Total mantido, o personagem sofre **-1 em todos os Passivos** e em testes ativos de Agilidade, Atletismo e Percepção.
+> - **Penalidades por Volume:** Para cada nível de Volume Total mantido, o personagem sofre **-1 em todos os Passivos** e em [[sistemas/resolucao-de-cenas/testes|testes]] ativos de Agilidade, Atletismo e Percepção.
 > - **Colapso por Volume:** Se o [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] (Deslocamento) for reduzido a menos de 0 devido ao Volume, o personagem é obrigado a largar itens imediatamente até que seu [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] se reatribua a 0.
 >
 > ### Tabela de Manobras de Saque e Equipamento

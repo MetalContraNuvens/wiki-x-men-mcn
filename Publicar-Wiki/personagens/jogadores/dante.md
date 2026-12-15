@@ -40,7 +40,7 @@ Sérgio virou técnico de manutenção num complexo de hotéis na região dos pa
 
 Dante nasceu em Orlando em 1971. Cresceu entre dois idiomas sem se sentir completamente em nenhum dos dois, entre duas culturas sem pertencer inteiramente a nenhuma das duas. Aprendeu inglês na escola e português em casa e descobriu cedo que ser fluente em duas línguas não significa ter um lugar fixo em nenhuma delas — significa ter acesso a dois mundos e não ser completamente aceito em nenhum.
 
-Em 1984, Roberto Drummond — vizinho de condomínio em Orlando, também brasileiro, também engenheiro, também com o tipo de ambição que Orlando não conseguia conter — mostrou a Sérgio um prospecto. Coronado City. Uma utopia privada sendo construída na Califórnia por um industrial visionário e financiada pelas maiores corporações do mundo. Oportunidades reais. Um lugar onde competência era recompensada sem a burocracia que havia destruído suas carreiras no Brasil e limitado seus horizontes em Orlando.
+Em 1984, Roberto Drummond — vizinho de condomínio em Orlando, também brasileiro, também engenheiro, também com o tipo de ambição que Orlando não conseguia conter — mostrou a Sérgio um prospecto. [[cenario|Coronado City]]. Uma utopia privada sendo construída na Califórnia por um industrial visionário e financiada pelas maiores corporações do mundo. Oportunidades reais. Um lugar onde competência era recompensada sem a burocracia que havia destruído suas carreiras no Brasil e limitado seus horizontes em Orlando.
 
 Sérgio levou três semanas para decidir. Ana levou menos.
 
@@ -110,9 +110,9 @@ Seus pais morreram no PV 2. Dante está no PV 3 agora. Trabalha para o 4.
 
 ---
 
-O estágio na Arasaka foi conseguido através de um professor que reconheceu algo nele — não exatamente talento, mas uma qualidade de atenção que operava em velocidade ligeiramente diferente da dos outros estudantes. Uma forma de processar o ambiente, de captar o que não estava sendo dito, de construir mapas de uma situação antes que a situação se tornasse legível para os outros.
+O estágio na [[faccoes/corps/arasaka|Arasaka]] foi conseguido através de um professor que reconheceu algo nele — não exatamente talento, mas uma qualidade de atenção que operava em velocidade ligeiramente diferente da dos outros estudantes. Uma forma de processar o ambiente, de captar o que não estava sendo dito, de construir mapas de uma situação antes que a situação se tornasse legível para os outros.
 
-Uma ligação para um contato. Uma entrevista num edifício cujo lobby tem segurança da Militech na entrada. Um crachá de cor diferente do crachá dos funcionários permanentes.
+Uma ligação para um contato. Uma entrevista num edifício cujo lobby tem segurança da [[faccoes/corps/militech|Militech]] na entrada. Um crachá de cor diferente do crachá dos funcionários permanentes.
 
 De manhã, Dante atravessa Heywood a pé até a estação de trem — o sistema que o Partnership construiu para transportar mão de obra dos bairros periféricos até o Centro Corporativo com eficiência suficiente para não atrasar a produção. Quarenta e cinco minutos em pé num vagão que cheira a café de embalagem descartável. O Centro Corporativo recebe ele com ar-condicionado estéril e o silêncio específico de um lugar onde tudo que não é negócio foi removido.
 

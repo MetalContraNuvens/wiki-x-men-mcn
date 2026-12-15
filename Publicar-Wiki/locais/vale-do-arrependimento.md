@@ -5,13 +5,13 @@ aliases:
   - suburbio-sul
 ---
 
-O Vale do Arrependimento é o Subúrbio Sul de Coronado City: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da Biotechnica.
+O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da [[faccoes/corps/biotechnica|Biotechnica]].
 
 ![Estrada do Vale ao centro, ao longe](../imagens/locais/bairros/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
 
 ## Do Projeto Eden ao Vale
 
-- **1987** — Richard Night oficializa o Distrito de Habitação Social Unificada, o Projeto Eden: superblocos horizontais e eixos agrícolas para alojar e alimentar os operários de baixa renda da reconstrução urbana.
+- **1987** — [[cenario|Richard Night]] oficializa o Distrito de Habitação Social Unificada, o Projeto Eden: superblocos horizontais e eixos agrícolas para alojar e alimentar os operários de baixa renda da reconstrução urbana.
 - **1990** — Milhares de famílias de trabalhadores e migrantes ocupam as primeiras fases das habitações térreas e sobrados sociais.
 - **1992** — Com as tensões entre a Night International e a Coronado Partnership, os fundos de infraestrutura do setor são congelados e desviados para as muralhas do Centro Corporativo. O Projeto Eden fica inacabado.
 - **1994** — O colapso financeiro paralisa o que restava de assistência. Sem policiamento e com surtos de fome, o distrito colapsa — e é nesse inverno que o Padre Kevin King e os primeiros anciãos unificam os blocos sob a doutrina da Ordem da Terra Redimida, prometendo subsistência, ordem analógica e dignidade puritana.
@@ -47,4 +47,4 @@ Joane Aux, noviça infiltrada no monastério, é a testemunha do Vale: quer derr
 
 ## Navegação
 
-[[locais|Locais]] · [[faccoes|Facções]] · [[glossario|Glossário]]
+[[locais|Locais]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
