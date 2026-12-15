@@ -333,7 +333,32 @@ function uxAprimorarGrafico() {
     // clique fora continuam valendo pelo plugin, e reforçamos o Escape
     // aqui para fechar mesmo com o foco no campo de busca.
     const observador = new MutationObserver(() => {
-      if (modal.classList.contains("active")) fechar.focus()
+      if (!modal.classList.contains("active")) return
+      fechar.focus()
+      // Os rótulos só ganham opacidade num evento de zoom do plugin
+      // (no zoom padrão eles ficam invisíveis). Um giro mínimo de
+      // roda sobre o canvas dispara esse cálculo sem mudar o
+      // enquadramento de forma perceptível.
+      let tentativas = 0
+      const girar = setInterval(() => {
+        tentativas++
+        const canvas = modal.querySelector("canvas")
+        if (canvas) {
+          const caixa = canvas.getBoundingClientRect()
+          canvas.dispatchEvent(
+            new WheelEvent("wheel", {
+              deltaY: -10,
+              clientX: caixa.left + caixa.width / 2,
+              clientY: caixa.top + caixa.height / 2,
+              bubbles: true,
+              cancelable: true,
+            }),
+          )
+          clearInterval(girar)
+        } else if (tentativas > 20 || !modal.classList.contains("active")) {
+          clearInterval(girar)
+        }
+      }, 250)
     })
     observador.observe(modal, { attributes: true, attributeFilter: ["class"] })
     modal.addEventListener("keydown", (ev) => {
