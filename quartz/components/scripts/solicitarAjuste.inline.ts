@@ -8,152 +8,197 @@
 // Turnstile opcional: preencher TURNSTILE_SITE_KEY (chave PÚBLICA) e cadastrar
 // TURNSTILE_SECRET no Cloudflare Pages. Vazia = sem widget, sem token.
 
-const TURNSTILE_SITE_KEY = ""
-const DESCRICAO_MIN = 10
-const DESCRICAO_MAX = 4000
-const TRECHO_MAX = 1000
-const IMAGEM_URL_MAX = 500
+const TURNSTILE_SITE_KEY = "";
+const DESCRICAO_MIN = 10;
+const DESCRICAO_MAX = 4000;
+const TRECHO_MAX = 1000;
+const IMAGEM_URL_MAX = 500;
 
 type TurnstileApi = {
-  render: (el: HTMLElement, opts: Record<string, unknown>) => string
-  getResponse: (id?: string) => string
-  reset: (id?: string) => void
-}
+  render: (el: HTMLElement, opts: Record<string, unknown>) => string;
+  getResponse: (id?: string) => string;
+  reset: (id?: string) => void;
+};
 
 function turnstileApi(): TurnstileApi | undefined {
-  return (window as unknown as { turnstile?: TurnstileApi }).turnstile
+  return (window as unknown as { turnstile?: TurnstileApi }).turnstile;
 }
 
 function setupSolicitarAjuste() {
-  const raiz = document.querySelector<HTMLElement>("[data-solicitar-ajuste]")
-  if (!raiz || raiz.dataset.bound === "1") return
-  raiz.dataset.bound = "1"
+  const raiz = document.querySelector<HTMLElement>("[data-solicitar-ajuste]");
+  if (!raiz || raiz.dataset.bound === "1") return;
+  raiz.dataset.bound = "1";
 
-  const botao = raiz.querySelector<HTMLButtonElement>("[data-solicitar-ajuste-abrir]")
-  const dialogo = raiz.querySelector<HTMLDialogElement>("[data-solicitar-ajuste-dialogo]")
-  const form = raiz.querySelector<HTMLFormElement>("[data-solicitar-ajuste-form]")
-  const descricao = raiz.querySelector<HTMLTextAreaElement>("[data-solicitar-ajuste-descricao]")
-  const trecho = raiz.querySelector<HTMLTextAreaElement>("[data-solicitar-ajuste-trecho]")
-  const imagemUrl = raiz.querySelector<HTMLInputElement>("[data-solicitar-ajuste-imagem-url]")
-  const website = raiz.querySelector<HTMLInputElement>("[data-solicitar-ajuste-website]")
-  const status = raiz.querySelector<HTMLElement>("[data-solicitar-ajuste-status]")
-  const aviso = raiz.querySelector<HTMLElement>("[data-solicitar-ajuste-aviso]")
-  const contador = raiz.querySelector<HTMLElement>("#solicitar-ajuste-contador")
-  const cancelar = raiz.querySelector<HTMLButtonElement>("[data-solicitar-ajuste-cancelar]")
-  const enviar = raiz.querySelector<HTMLButtonElement>("[data-solicitar-ajuste-enviar]")
-  const turnstileBox = raiz.querySelector<HTMLElement>("[data-solicitar-ajuste-turnstile]")
-  if (!botao || !dialogo || !form || !descricao || !trecho || !status || !enviar) return
+  const botao = raiz.querySelector<HTMLButtonElement>(
+    "[data-solicitar-ajuste-abrir]",
+  );
+  const dialogo = raiz.querySelector<HTMLDialogElement>(
+    "[data-solicitar-ajuste-dialogo]",
+  );
+  const form = raiz.querySelector<HTMLFormElement>(
+    "[data-solicitar-ajuste-form]",
+  );
+  const descricao = raiz.querySelector<HTMLTextAreaElement>(
+    "[data-solicitar-ajuste-descricao]",
+  );
+  const trecho = raiz.querySelector<HTMLTextAreaElement>(
+    "[data-solicitar-ajuste-trecho]",
+  );
+  const imagemUrl = raiz.querySelector<HTMLInputElement>(
+    "[data-solicitar-ajuste-imagem-url]",
+  );
+  const website = raiz.querySelector<HTMLInputElement>(
+    "[data-solicitar-ajuste-website]",
+  );
+  const status = raiz.querySelector<HTMLElement>(
+    "[data-solicitar-ajuste-status]",
+  );
+  const aviso = raiz.querySelector<HTMLElement>(
+    "[data-solicitar-ajuste-aviso]",
+  );
+  const contador = raiz.querySelector<HTMLElement>(
+    "#solicitar-ajuste-contador",
+  );
+  const cancelar = raiz.querySelector<HTMLButtonElement>(
+    "[data-solicitar-ajuste-cancelar]",
+  );
+  const fecharX = raiz.querySelector<HTMLButtonElement>(
+    "[data-solicitar-ajuste-fechar]",
+  );
+  const enviar = raiz.querySelector<HTMLButtonElement>(
+    "[data-solicitar-ajuste-enviar]",
+  );
+  const turnstileBox = raiz.querySelector<HTMLElement>(
+    "[data-solicitar-ajuste-turnstile]",
+  );
+  if (
+    !botao ||
+    !dialogo ||
+    !form ||
+    !descricao ||
+    !trecho ||
+    !status ||
+    !enviar
+  )
+    return;
 
-  let widgetId: string | undefined
-  let enviando = false
-  let avisoTimer: number | undefined
+  let widgetId: string | undefined;
+  let enviando = false;
+  let avisoTimer: number | undefined;
 
   const atualizarContador = () => {
     if (contador) {
-      contador.textContent = `${descricao.value.length} de ${DESCRICAO_MAX} caracteres (mínimo ${DESCRICAO_MIN})`
+      contador.textContent = `${descricao.value.length} de ${DESCRICAO_MAX} caracteres (mínimo ${DESCRICAO_MIN})`;
     }
-  }
-  descricao.addEventListener("input", atualizarContador)
+  };
+  descricao.addEventListener("input", atualizarContador);
 
   const garantirTurnstile = () => {
-    if (!TURNSTILE_SITE_KEY || !turnstileBox || widgetId) return
+    if (!TURNSTILE_SITE_KEY || !turnstileBox || widgetId) return;
     const renderizar = () => {
-      const api = turnstileApi()
-      if (api && !widgetId) widgetId = api.render(turnstileBox, { sitekey: TURNSTILE_SITE_KEY })
-    }
+      const api = turnstileApi();
+      if (api && !widgetId)
+        widgetId = api.render(turnstileBox, { sitekey: TURNSTILE_SITE_KEY });
+    };
     if (turnstileApi()) {
-      renderizar()
-      return
+      renderizar();
+      return;
     }
-    const s = document.createElement("script")
-    s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
-    s.async = true
-    s.onload = renderizar
-    document.head.appendChild(s)
-  }
+    const s = document.createElement("script");
+    s.src =
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    s.async = true;
+    s.onload = renderizar;
+    document.head.appendChild(s);
+  };
 
   const abrir = () => {
-    const selecao = window.getSelection()?.toString().trim() ?? ""
-    if (selecao) trecho.value = selecao.slice(0, TRECHO_MAX)
-    status.textContent = ""
-    status.classList.remove("solicitar-ajuste-erro", "solicitar-ajuste-ok")
-    if (aviso) aviso.hidden = true
-    atualizarContador()
-    garantirTurnstile()
+    const selecao = window.getSelection()?.toString().trim() ?? "";
+    if (selecao) trecho.value = selecao.slice(0, TRECHO_MAX);
+    status.textContent = "";
+    status.classList.remove("solicitar-ajuste-erro", "solicitar-ajuste-ok");
+    if (aviso) aviso.hidden = true;
+    atualizarContador();
+    garantirTurnstile();
     if (typeof dialogo.showModal === "function") {
-      if (!dialogo.open) dialogo.showModal()
+      if (!dialogo.open) dialogo.showModal();
     } else {
-      dialogo.setAttribute("open", "")
+      dialogo.setAttribute("open", "");
     }
-    descricao.focus()
-  }
+    descricao.focus();
+  };
 
   const fechar = () => {
-    if (dialogo.open) dialogo.close()
-    else dialogo.removeAttribute("open")
-    botao.focus()
-  }
+    if (dialogo.open) dialogo.close();
+    else dialogo.removeAttribute("open");
+    botao.focus();
+  };
 
-  botao.addEventListener("click", abrir)
-  cancelar?.addEventListener("click", fechar)
+  botao.addEventListener("click", abrir);
+  cancelar?.addEventListener("click", fechar);
+  fecharX?.addEventListener("click", fechar);
   dialogo.addEventListener("cancel", () => {
     // Esc: o dialog fecha sozinho; só devolvemos o foco ao botão.
-    window.setTimeout(() => botao.focus(), 0)
-  })
+    window.setTimeout(() => botao.focus(), 0);
+  });
   dialogo.addEventListener("click", (ev) => {
-    if (ev.target === dialogo) fechar()
-  })
+    if (ev.target === dialogo) fechar();
+  });
 
   form.addEventListener("submit", async (ev) => {
-    ev.preventDefault()
+    ev.preventDefault();
     // Trava dupla: variável do closure + marca no form (vale mesmo se algum
     // handler duplicado de versão antiga em cache ainda estiver ligado).
-    if (enviando || form.dataset.enviando === "1") return
-    const texto = descricao.value.trim()
+    if (enviando || form.dataset.enviando === "1") return;
+    const texto = descricao.value.trim();
     const mostrarErro = (msg: string, foco: HTMLElement = descricao) => {
-      status.textContent = msg
-      status.classList.add("solicitar-ajuste-erro")
-      status.classList.remove("solicitar-ajuste-ok")
-      foco.focus()
-    }
+      status.textContent = msg;
+      status.classList.add("solicitar-ajuste-erro");
+      status.classList.remove("solicitar-ajuste-ok");
+      foco.focus();
+    };
     if (texto.length < DESCRICAO_MIN) {
-      mostrarErro(`Descreva o ajuste com pelo menos ${DESCRICAO_MIN} caracteres.`)
-      return
+      mostrarErro(
+        `Descreva o ajuste com pelo menos ${DESCRICAO_MIN} caracteres.`,
+      );
+      return;
     }
     if (texto.length > DESCRICAO_MAX) {
-      mostrarErro(`A descrição passa do limite de ${DESCRICAO_MAX} caracteres.`)
-      return
+      mostrarErro(
+        `A descrição passa do limite de ${DESCRICAO_MAX} caracteres.`,
+      );
+      return;
     }
     if (trecho.value.trim().length > TRECHO_MAX) {
-      mostrarErro(`O trecho passa do limite de ${TRECHO_MAX} caracteres.`)
-      return
+      mostrarErro(`O trecho passa do limite de ${TRECHO_MAX} caracteres.`);
+      return;
     }
-    const imagem = imagemUrl?.value.trim() ?? ""
+    const imagem = imagemUrl?.value.trim() ?? "";
     if (imagem) {
-      let valida = imagem.length <= IMAGEM_URL_MAX
+      let valida = imagem.length <= IMAGEM_URL_MAX;
       if (valida) {
         try {
-          const u = new URL(imagem)
-          valida = u.protocol === "https:" && !u.username && !u.password
+          const u = new URL(imagem);
+          valida = u.protocol === "https:" && !u.username && !u.password;
         } catch {
-          valida = false
+          valida = false;
         }
       }
       if (!valida) {
         mostrarErro(
           `O link da imagem precisa ser um endereço https válido, com até ${IMAGEM_URL_MAX} caracteres.`,
           imagemUrl ?? descricao,
-        )
-        return
+        );
+        return;
       }
     }
 
-    enviando = true
-    form.dataset.enviando = "1"
-    enviar.disabled = true
-    enviar.textContent = "Enviando…"
-    status.textContent = ""
-    status.classList.remove("solicitar-ajuste-erro", "solicitar-ajuste-ok")
+    enviando = true;
+    form.dataset.enviando = "1";
+    enviar.disabled = true;
+    enviar.textContent = "Enviando…";
+    status.textContent = "";
+    status.classList.remove("solicitar-ajuste-erro", "solicitar-ajuste-ok");
     try {
       const resp = await fetch("/api/solicitar-ajuste", {
         method: "POST",
@@ -168,47 +213,54 @@ function setupSolicitarAjuste() {
           arquivo: raiz.dataset.arquivo || "",
           website: website?.value ?? "",
           turnstileToken:
-            TURNSTILE_SITE_KEY && widgetId ? (turnstileApi()?.getResponse(widgetId) ?? "") : "",
+            TURNSTILE_SITE_KEY && widgetId
+              ? (turnstileApi()?.getResponse(widgetId) ?? "")
+              : "",
         }),
-      })
+      });
       const dados = (await resp.json().catch(() => null)) as {
-        ok?: boolean
-        issueNumber?: number | null
-        error?: string
-      } | null
+        ok?: boolean;
+        issueNumber?: number | null;
+        error?: string;
+      } | null;
       if (!resp.ok || !dados?.ok) {
         // Erro claro, texto preservado para corrigir e reenviar.
-        mostrarErro(dados?.error || "Não foi possível enviar agora. Seu texto foi mantido; tente de novo.")
-        return
+        mostrarErro(
+          dados?.error ||
+            "Não foi possível enviar agora. Seu texto foi mantido; tente de novo.",
+        );
+        return;
       }
       const confirmacao = dados.issueNumber
         ? `Solicitação registrada como #${dados.issueNumber}. Obrigado — ela será revisada editorialmente; o registro não garante que o ajuste será feito.`
-        : "Solicitação registrada. Obrigado — ela será revisada editorialmente; o registro não garante que o ajuste será feito."
-      descricao.value = ""
-      trecho.value = ""
-      if (imagemUrl) imagemUrl.value = ""
-      atualizarContador()
-      if (TURNSTILE_SITE_KEY && widgetId) turnstileApi()?.reset(widgetId)
+        : "Solicitação registrada. Obrigado — ela será revisada editorialmente; o registro não garante que o ajuste será feito.";
+      descricao.value = "";
+      trecho.value = "";
+      if (imagemUrl) imagemUrl.value = "";
+      atualizarContador();
+      if (TURNSTILE_SITE_KEY && widgetId) turnstileApi()?.reset(widgetId);
       // Sucesso (#448): fecha o popup e mostra a confirmação (com o número)
       // em aviso fora do diálogo, visível por alguns segundos.
       if (aviso) {
-        aviso.textContent = confirmacao
-        aviso.hidden = false
-        window.clearTimeout(avisoTimer)
+        aviso.textContent = confirmacao;
+        aviso.hidden = false;
+        window.clearTimeout(avisoTimer);
         avisoTimer = window.setTimeout(() => {
-          aviso.hidden = true
-        }, 8000)
+          aviso.hidden = true;
+        }, 8000);
       }
-      fechar()
+      fechar();
     } catch {
-      mostrarErro("Falha de rede ao enviar. Seu texto foi mantido; tente de novo.")
+      mostrarErro(
+        "Falha de rede ao enviar. Seu texto foi mantido; tente de novo.",
+      );
     } finally {
-      enviando = false
-      form.dataset.enviando = ""
-      enviar.disabled = false
-      enviar.textContent = "Enviar solicitação"
+      enviando = false;
+      form.dataset.enviando = "";
+      enviar.disabled = false;
+      enviar.textContent = "Enviar solicitação";
     }
-  })
+  });
 
   // NÃO registrar addCleanup limpando dataset.bound: a raiz (beforeBody)
   // persiste entre navegações SPA e os listeners NÃO são removidos pelo
@@ -218,5 +270,5 @@ function setupSolicitarAjuste() {
   // se a raiz for substituída por um nó novo, ele nasce sem bound e liga.
 }
 
-document.addEventListener("nav", setupSolicitarAjuste)
-setupSolicitarAjuste()
+document.addEventListener("nav", setupSolicitarAjuste);
+setupSolicitarAjuste();
