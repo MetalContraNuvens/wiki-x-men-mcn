@@ -10,8 +10,9 @@ validado editorialmente. Nada é aplicado à wiki automaticamente.
 1. **Componente Quartz** `SolicitarAjuste`
    (`quartz/components/SolicitarAjuste.tsx` + `scripts/solicitarAjuste.inline.ts`,
    injetado em `quartz.ts` via `withSharedBeforeBody`, como
-   CopySession/ExpandAnchor/DetailsToggle/UiSounds): botão discreto
-   "Solicitar ajuste" em todas as páginas públicas; abre `<dialog>` acessível
+   CopySession/ExpandAnchor/DetailsToggle/UiSounds): botão flutuante fixo
+   no canto inferior direito (#424), "Solicitar ajuste", em todas as
+   páginas públicas; abre `<dialog>` acessível
    (foco na descrição, Esc fecha, foco volta ao botão, `aria-live` no status)
    e responsivo. Descrição obrigatória (10–4000 caracteres, contador ao vivo),
    trecho opcional pré-preenchido com `window.getSelection()` (≤1000), captura
