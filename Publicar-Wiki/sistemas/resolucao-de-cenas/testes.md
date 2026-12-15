@@ -44,6 +44,8 @@ A Dificuldade é medida em incrementos de 3 pontos, de 0 (automática) a 21 ou m
 | Muito Difícil | 18 |
 | Heroico | 21 ou mais |
 
+Exemplos práticos do que cada nível significa para cada especialidade, e os modificadores de ferramenta, estão em [[sistemas/resolucao-de-cenas/dificuldades-padrao|Dificuldades Padrão]].
+
 ## Graus de Sucesso (GS)
 
 Basta igualar a Dificuldade para ter sucesso. Exceder a Dificuldade por uma margem significativa produz graus de sucesso:
