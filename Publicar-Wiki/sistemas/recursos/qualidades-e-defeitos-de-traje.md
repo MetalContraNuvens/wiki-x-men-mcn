@@ -30,8 +30,8 @@ aliases:
 > | --- | --- |
 > | 1. Parcial | Cobre parte do rosto; dificulta, não impossibilita |
 > | 2. Total | Cobertura visual completa |
-> | 3. Modulador de voz | A voz também não identifica |
-> | 4. Blindagem tecnológica | Protege contra raio-X, escaneamento, biometria e tecnologias de identificação |
+> | 3. Modulador de voz | A voz também não identifica. **Modificador de PV:** +1 |
+> | 4. Anti-Escaneamento | Protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **Modificador de PV:** +1 |
 >
 > **Dificuldade:** passivo de Disfarce + X por nível de Máscara, acumulativo, só para esse fim. X segue a qualidade do traje: Improvisado +2, comum +3, Superior +4, Extraordinário +5.
 >
@@ -42,12 +42,6 @@ aliases:
 > | Pouco familiar | −1gs |
 > | Familiaridade corriqueira | 0gs |
 > | Muito familiar ou íntimo | +1gs |
->
-> Com +1gs, muito familiar reconhece mesmo no sucesso marginal: só não reconhece se o teste for uma falha crítica.
->
-> Contra tecnologia, sem a blindagem tecnológica, a identificação com referência acontece sem teste; com ela, usa-se o mesmo teste. Nos níveis visuais nunca é bloqueio absoluto: investigação dedicada, com tempo e recursos, sempre tem chance. Não acumula com [[#intimidador|Intimidador]], que é outro eixo.
->
-> **Requisito:** incompatível com o defeito [[#sem-elmo|Sem Elmo]]. **Modificador de PV:** +1 a cada duas compras; os níveis 3 e 4 somam +1 PV adicional cada um. Sem requisito de NT.
 >
 > ### Garras
 >
