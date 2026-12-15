@@ -22,20 +22,20 @@ aliases:
 >
 > ### Máscara
 >
-> Protege a identidade: não ser reconhecido. Não ser notado é o eixo de [[#camuflado|Camuflado]]. Pode ser comprada várias vezes; cada compra é um nível.
+> Protege a identidade: não ser reconhecido. Não ser notado é o eixo de [[#camuflado|Camuflado]]. Pode ser comprada várias vezes, em compras livres: cada compra adiciona um efeito da lista abaixo, em qualquer ordem, sem pré-requisito entre eles — dá para comprar Anti-Escaneamento biométrico sem Modulador de voz, e vice-versa. A primeira compra, seja ela qual for, já inclui uma máscara básica, que não esconde gênero, cor de pele nem cabelo.
 >
-> **Sistema:** o nível 1 cria a mecânica. Sem máscara, reconhecer não exige teste. Com ela, quem conhece a pessoa testa Percepção com Memória contra o [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce de quem usa o traje, somado ao bônus dos níveis de Máscara.
+> **Sistema:** a primeira compra cria a mecânica. Sem máscara, reconhecer não exige teste. Com ela, quem conhece a pessoa testa Percepção com Memória contra o [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce de quem usa o traje, somado ao bônus das compras adicionais.
 >
-> | Nível | Efeito |
-> | --- | --- |
-> | 1. Parcial | Cobre parte do rosto; dificulta, não impossibilita |
-> | 2. Total | Cobertura visual completa |
-> | 3. Modulador de voz | A voz também não identifica. **Modificador de PV:** +1 |
-> | 4. Anti-Escaneamento | Protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **Modificador de PV:** +1 |
+> **Níveis de Ocultação** (um efeito por compra):
 >
-> **Dificuldade:** passivo de Disfarce + X por nível de Máscara, acumulativo, só para esse fim. X segue a qualidade do traje: Improvisado +2, comum +3, Superior +4, Extraordinário +5.
+> - **Cobertura total:** esconde cabelo e cor de pele.
+> - **Andrógino:** esconde o gênero.
+> - **Modulador de voz:** a voz também não identifica. **Modificador de PV:** +1.
+> - **Anti-Escaneamento biométrico:** protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **Modificador de PV:** +1.
 >
-> **Familiaridade** de quem tenta reconhecer, modificador no teste:
+> **Dificuldade:** passivo de Disfarce + X por compra depois da primeira, independente do efeito comprado, acumulativo, só para esse fim. X segue a qualidade do traje: Improvisado +2, comum +3, Superior +4, Extraordinário +5.
+>
+> **Familiaridade** de quem tenta reconhecer, modificador no teste. Os modificadores de familiaridade só são aplicados nas cenas em que ao menos dois níveis foram expostos:
 >
 > | Familiaridade | Modificador |
 > | --- | --- |
