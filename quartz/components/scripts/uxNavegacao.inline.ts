@@ -619,6 +619,14 @@ function uxAprimorarFiltroPagina() {
 
 /* Breadcrumb do plugin externo vem com "Home" em inglês (#463);
    traduzimos o rótulo e o nome acessível sem tocar nos links. */
+function uxTraduzirListagemPasta() {
+  document.querySelectorAll<HTMLElement>(".page-listing > p").forEach((p) => {
+    p.textContent = (p.textContent ?? "")
+      .replace(/\bitems neste arquivo\b/g, "itens nesta pasta")
+      .replace(/\bitem neste arquivo\b/g, "item nesta pasta");
+  });
+}
+
 function uxTraduzirBreadcrumb() {
   document
     .querySelectorAll<HTMLElement>(".breadcrumb-container")
@@ -666,6 +674,7 @@ function uxConfigurar() {
     uxAprimorarModoLeitor,
     uxAprimorarFiltroPagina,
     uxTraduzirBreadcrumb,
+    uxTraduzirListagemPasta,
     uxLimparClones,
     uxOcultarListagemDuplicada,
   ]) {
