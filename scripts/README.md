@@ -1,8 +1,14 @@
 # Scripts de verificação da wiki
 
-Dois checks complementares: um de conteúdo (offline, rápido) e um
-comportamental (navegador headless contra a wiki ao vivo). Nenhum dos
-dois tem dependência externa.
+Checks complementares: conteúdo (offline, rápido) e comportamental
+(navegador headless contra a wiki ao vivo). Nenhum tem dependência
+externa.
+
+**Pré-publicação:** antes de abrir PR que toque `Publicar-Wiki/` (e
+antes de qualquer publicação), rodar `python3 scripts/validar-wiki.py`
+a partir da raiz do repo. Ele já inclui a verificação de hashtags
+acidentais; erro dele bloqueia a publicação até corrigir ou declarar a
+exceção documentada.
 
 ## Validador de conteúdo
 
@@ -28,6 +34,8 @@ quando encontra:
   quebrado. Exceções: `index.md` de seção usa a pasta da seção
   (`personagens/index.md` → `imagens/personagens/`) e a home usa
   `imagens/inicio/`;
+- hashtag acidental em texto corrido (classe `#409-E` da #403),
+  via `verificar-hashtags.py` (abaixo);
 - slug de página fora do padrão minúsculo sem acento;
 - sessão fora do padrão só-código (`sessoes/s01e11.md`).
 
@@ -36,6 +44,26 @@ erro: a raiz de `imagens/` é staging de limpeza manual e uma órfã pode
 ser posicionamento em curso — o aviso mantém ela visível sem bloquear.
 Imagens soltas na raiz de `imagens/` são staging não publicado e são
 ignoradas.
+
+## Verificação de hashtags acidentais
+
+```sh
+python3 scripts/verificar-hashtags.py            # varre Publicar-Wiki/
+python3 scripts/verificar-hashtags.py outro/dir  # varre outro diretório
+python3 scripts/teste-hashtags.py                # teste sintético (#403)
+```
+
+Prevenção do desdobramento #403/#408 (issue #474): texto corrido como
+`#409-E` é interpretado pelo Quartz como hashtag e gera página de tag
+fantasma. O verificador acusa esse padrão (e hashtag isolada com letra)
+fora de código, links/wikilinks, âncoras legítimas, URLs, HTML e
+frontmatter, com relatório `arquivo:linha: contexto`; sai `!= 0` se
+encontrar. Correção mecânica: escapar o `#` (`\#409-E`). Exceções
+documentadas no topo do script: referência numérica pura (`#47`,
+`issue #93`) e notação de dados do sistema (`#D`, `+#B`, `–#D`, `+#R1`).
+O `validar-wiki.py` importa este verificador, então a checagem roda
+junto da validação pré-publicação — rodar o script isolado só é
+necessário para varrer outro diretório ou depurar uma ocorrência.
 
 ## Smoke test de âncoras/colapsáveis
 
@@ -79,5 +107,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+      - run: python3 scripts/teste-hashtags.py
       - run: python3 scripts/validar-wiki.py
 ```
