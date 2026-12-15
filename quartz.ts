@@ -1,5 +1,11 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
-import { CopySession, DetailsToggle, ExpandAnchor, UiSounds } from "./quartz/components"
+import {
+  CopySession,
+  DetailsToggle,
+  ExpandAnchor,
+  SolicitarAjuste,
+  UiSounds,
+} from "./quartz/components"
 import DarkDefault from "./quartz/components/DarkDefault"
 import { QuartzComponent } from "./quartz/components/types"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes"
@@ -14,6 +20,7 @@ const config = await loadQuartzConfig()
 // - DetailsToggle: novo padrão de colapsar (#51) — o título da seção é
 //   clicável e um chevron antes dele indica recolhido/expandido.
 // - UiSounds: sons de UI sintetizados (#402) + botão de mudo persistente.
+// - SolicitarAjuste: canal público anônimo de solicitação de ajustes (#407).
 const baseLayout = await loadQuartzLayout()
 
 const withSharedBeforeBody = (components: QuartzComponent[] | undefined): QuartzComponent[] => [
@@ -22,6 +29,7 @@ const withSharedBeforeBody = (components: QuartzComponent[] | undefined): Quartz
   ExpandAnchor(),
   DetailsToggle(),
   UiSounds(),
+  SolicitarAjuste(),
 ]
 
 // DarkDefault vai no `right`, NÃO no `beforeBody`: os scripts `beforeDOMLoaded`

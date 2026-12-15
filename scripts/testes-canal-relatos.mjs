@@ -1,0 +1,316 @@
+// Testes locais do canal de relatos externos (#407) — node puro, sem rede.
+// Rodar: node scripts/testes-canal-relatos.mjs
+// Cobre a Function (validação, honeypot, rate limit, injeção, falha, sem
+// secret, duplicadas) e a lógica de proteção (reabrir, repor label,
+// autorizado). O formulário/mobile é conferido no HTML ao vivo + CSS.
+
+import assert from "node:assert/strict"
+import {
+  handleRequest,
+  montarIssue,
+  rateBuckets,
+  LIMITS,
+} from "../functions/api/solicitar-ajuste.js"
+import { decidir } from "./protecao-desconfianca-logica.mjs"
+
+let passaram = 0
+const falhas = []
+async function teste(nome, fn) {
+  rateBuckets.clear()
+  try {
+    await fn()
+    passaram++
+    console.log(`ok - ${nome}`)
+  } catch (e) {
+    falhas.push(nome)
+    console.log(`FALHOU - ${nome}: ${e.message}`)
+  }
+}
+
+const HOST = "wiki-x-men-mcn.pages.dev"
+function req(payload, opts = {}) {
+  return new Request(`https://${HOST}/api/solicitar-ajuste`, {
+    method: opts.method ?? "POST",
+    headers: {
+      "content-type": opts.contentType ?? "application/json",
+      origin: opts.origin ?? `https://${HOST}`,
+      "cf-connecting-ip": opts.ip ?? "203.0.113.10",
+    },
+    body: opts.method === "GET" ? undefined : JSON.stringify(payload),
+  })
+}
+const valido = {
+  descricao: "O nome do personagem está grafado errado nesta página.",
+  trecho: "trecho citado",
+  url: `https://${HOST}/personagens/nala`,
+  titulo: "Nala",
+  slug: "personagens/nala",
+  arquivo: "Publicar-Wiki/personagens/nala.md",
+  website: "",
+}
+function fetchOk(registro) {
+  return async (url, init) => {
+    registro.push({ url, init, corpo: JSON.parse(init.body) })
+    return new Response(JSON.stringify({ number: 900 + registro.length }), { status: 201 })
+  }
+}
+const env = { GITHUB_ISSUES_TOKEN: "token-de-teste-local", CF_PAGES_COMMIT_SHA: "abc123" }
+
+await teste("1. submissão normal cria issue com label, marcador e contexto", async () => {
+  const reg = []
+  const resp = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })
+  assert.equal(resp.status, 201)
+  const dados = await resp.json()
+  assert.equal(dados.ok, true)
+  assert.equal(dados.issueNumber, 901)
+  assert.ok(dados.submissionId)
+  assert.equal(reg.length, 1)
+  assert.deepEqual(reg[0].corpo.labels, ["desconfiança"])
+  assert.match(reg[0].corpo.title, /^\[Relato externo\] /)
+  assert.match(reg[0].corpo.body, /<!-- relato-externo:id=[0-9a-f-]{36} -->/)
+  assert.match(reg[0].corpo.body, /## Relato original \(integral\)/)
+  assert.match(reg[0].corpo.body, /## Análise do Muse\n\nPendente/)
+  assert.match(reg[0].corpo.body, /Aguardando revisão humana/)
+  assert.match(reg[0].corpo.body, /abc123/)
+})
+
+await teste("2. descrição vazia/curta é rejeitada sem criar issue", async () => {
+  const reg = []
+  for (const descricao of ["", "   ", "curto"]) {
+    const resp = await handleRequest(req({ ...valido, descricao }), env, { fetchFn: fetchOk(reg) })
+    assert.equal(resp.status, 422)
+  }
+  assert.equal(reg.length, 0)
+})
+
+await teste("3. descrição longa e trecho longo são rejeitados", async () => {
+  const reg = []
+  const longa = await handleRequest(
+    req({ ...valido, descricao: "x".repeat(LIMITS.descricaoMax + 1) }),
+    env,
+    { fetchFn: fetchOk(reg) },
+  )
+  assert.equal(longa.status, 422)
+  const trechoLongo = await handleRequest(
+    req({ ...valido, trecho: "y".repeat(LIMITS.trechoMax + 1) }),
+    env,
+    { fetchFn: fetchOk(reg) },
+  )
+  assert.equal(trechoLongo.status, 422)
+  assert.equal(reg.length, 0)
+})
+
+await teste("4. HTML/script/menção/ref vão inertes em bloco de código", async () => {
+  const reg = []
+  const ataque =
+    "<script>alert(1)</script> @MetalContraNuvens #407 ```\nfecha o bloco\n``` /autorizo-fechar #1"
+  const resp = await handleRequest(req({ ...valido, descricao: ataque }), env, {
+    fetchFn: fetchOk(reg),
+  })
+  assert.equal(resp.status, 201)
+  const corpo = reg[0].corpo.body
+  // fence maior que a maior sequência de backticks do relato (3) => 4
+  assert.ok(corpo.includes("````text\n" + ataque + "\n````"), "relato integral dentro da fence")
+  // título sem @ # < > backtick
+  assert.ok(!/[@#<>`]/.test(reg[0].corpo.title.replace("[Relato externo] ", "")))
+})
+
+await teste("5a. honeypot preenchido: sucesso silencioso, nenhuma issue", async () => {
+  const reg = []
+  const resp = await handleRequest(req({ ...valido, website: "http://spam" }), env, {
+    fetchFn: fetchOk(reg),
+  })
+  assert.equal(resp.status, 200)
+  assert.equal((await resp.json()).issueNumber, null)
+  assert.equal(reg.length, 0)
+})
+
+await teste("5b. rate limit por IP (hash) barra após o teto da janela", async () => {
+  const reg = []
+  for (let i = 0; i < LIMITS.rateMax; i++) {
+    const r = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })
+    assert.equal(r.status, 201)
+  }
+  const excedeu = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })
+  assert.equal(excedeu.status, 429)
+  assert.equal(reg.length, LIMITS.rateMax)
+  // outro IP não é afetado; IP cru não fica guardado (só hash hex de 64)
+  const outro = await handleRequest(req(valido, { ip: "198.51.100.7" }), env, {
+    fetchFn: fetchOk(reg),
+  })
+  assert.equal(outro.status, 201)
+  for (const chave of rateBuckets.keys()) assert.match(chave, /^[0-9a-f]{64}$/)
+})
+
+await teste("6. duplicadas: duas submissões = duas issues separadas", async () => {
+  const reg = []
+  const a = await (await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })).json()
+  const b = await (await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })).json()
+  assert.notEqual(a.issueNumber, b.issueNumber)
+  assert.notEqual(a.submissionId, b.submissionId)
+  assert.equal(reg.length, 2)
+})
+
+await teste("7. falha da API do GitHub: erro claro, sem retry que duplique", async () => {
+  let chamadas = 0
+  const fetchFalha = async () => {
+    chamadas++
+    return new Response("erro", { status: 500 })
+  }
+  const resp = await handleRequest(req(valido), env, { fetchFn: fetchFalha })
+  assert.equal(resp.status, 502)
+  assert.match((await resp.json()).error, /não foi enviado/)
+  assert.equal(chamadas, 1)
+  const fetchRede = async () => {
+    throw new Error("rede")
+  }
+  rateBuckets.clear()
+  const resp2 = await handleRequest(req(valido), env, { fetchFn: fetchRede })
+  assert.equal(resp2.status, 502)
+})
+
+await teste("8. sem secret: 503 claro e nenhuma chamada ao GitHub", async () => {
+  const reg = []
+  const resp = await handleRequest(req(valido), {}, { fetchFn: fetchOk(reg) })
+  assert.equal(resp.status, 503)
+  assert.match((await resp.json()).error, /não está configurado/)
+  assert.equal(reg.length, 0)
+})
+
+await teste("9. método/origem/content-type errados são rejeitados", async () => {
+  const reg = []
+  assert.equal(
+    (await handleRequest(req(valido, { method: "GET" }), env, { fetchFn: fetchOk(reg) })).status,
+    405,
+  )
+  assert.equal(
+    (await handleRequest(req(valido, { origin: "https://evil.example" }), env, { fetchFn: fetchOk(reg) }))
+      .status,
+    403,
+  )
+  assert.equal(
+    (await handleRequest(req(valido, { contentType: "text/plain" }), env, { fetchFn: fetchOk(reg) }))
+      .status,
+    415,
+  )
+  assert.equal(reg.length, 0)
+})
+
+await teste("10. Turnstile configurado exige token válido", async () => {
+  const envTs = { ...env, TURNSTILE_SECRET: "segredo-de-teste" }
+  const fetchTs = (sucesso) => async (url, init) => {
+    if (String(url).includes("siteverify")) {
+      return new Response(JSON.stringify({ success: sucesso }), { status: 200 })
+    }
+    return new Response(JSON.stringify({ number: 777 }), { status: 201 })
+  }
+  const sem = await handleRequest(req(valido), envTs, { fetchFn: fetchTs(false) })
+  assert.equal(sem.status, 403)
+  rateBuckets.clear()
+  const com = await handleRequest(req({ ...valido, turnstileToken: "tok" }), envTs, {
+    fetchFn: fetchTs(true),
+  })
+  assert.equal(com.status, 201)
+})
+
+// --- Proteção de fechamento (lógica pura; o workflow executa a ação) ---
+const issueProtegida = {
+  number: 42,
+  body: "<!-- relato-externo:id=123e4567-e89b-12d3-a456-426614174000 -->\nrelato",
+  labels: [{ name: "desconfiança" }],
+}
+
+await teste("11. fechamento por agente/automação sem autorização => reabrir", async () => {
+  for (const login of ["algum-agente", "outra-pessoa"]) {
+    const d = decidir({ action: "closed", issue: issueProtegida, sender: { login } }, [])
+    assert.equal(d.acao, "reabrir")
+  }
+  // autorização de outra pessoa ou para outra issue não vale
+  const comentarios = [
+    { user: { login: "algum-agente" }, body: "/autorizo-fechar #42" },
+    { user: { login: "MetalContraNuvens" }, body: "/autorizo-fechar #41" },
+  ]
+  const d = decidir(
+    { action: "closed", issue: issueProtegida, sender: { login: "algum-agente" } },
+    comentarios,
+  )
+  assert.equal(d.acao, "reabrir")
+  // só o marcador (label já removida) continua protegido
+  const semLabel = { ...issueProtegida, labels: [] }
+  assert.equal(
+    decidir({ action: "closed", issue: semLabel, sender: { login: "x" } }, []).acao,
+    "reabrir",
+  )
+})
+
+await teste("12. remoção da label por não-autorizado => repor; pelo dono, ok", async () => {
+  const evento = {
+    action: "unlabeled",
+    issue: issueProtegida,
+    label: { name: "desconfiança" },
+    sender: { login: "algum-agente" },
+  }
+  assert.equal(decidir(evento).acao, "repor-label")
+  assert.equal(
+    decidir({ ...evento, sender: { login: "MetalContraNuvens" } }).acao,
+    "nenhuma",
+  )
+  assert.equal(decidir({ ...evento, label: { name: "outra" } }).acao, "nenhuma")
+})
+
+await teste("13. fechamento autorizado (dono ou /autorizo-fechar #N) é permitido", async () => {
+  assert.equal(
+    decidir(
+      { action: "closed", issue: issueProtegida, sender: { login: "MetalContraNuvens" } },
+      [],
+    ).acao,
+    "nenhuma",
+  )
+  const comentarios = [{ user: { login: "MetalContraNuvens" }, body: "ok, /autorizo-fechar #42" }]
+  assert.equal(
+    decidir({ action: "closed", issue: issueProtegida, sender: { login: "agente" } }, comentarios)
+      .acao,
+    "nenhuma",
+  )
+  // registro da autorização quando o dono comenta
+  const reg = decidir({
+    action: "created",
+    issue: issueProtegida,
+    comment: { body: "/autorizo-fechar #42" },
+    sender: { login: "MetalContraNuvens" },
+  })
+  assert.equal(reg.acao, "registrar-autorizacao")
+  // github-actions[bot] nunca autoriza nem dispara ação
+  assert.equal(
+    decidir({
+      action: "created",
+      issue: issueProtegida,
+      comment: { body: "/autorizo-fechar #42" },
+      sender: { login: "github-actions[bot]" },
+    }).acao,
+    "nenhuma",
+  )
+  // issue comum (sem marcador/label) fecha livremente
+  assert.equal(
+    decidir(
+      { action: "closed", issue: { number: 7, body: "normal", labels: [] }, sender: { login: "x" } },
+      [],
+    ).acao,
+    "nenhuma",
+  )
+})
+
+await teste("14. montagem da issue preserva histórico/decisão e não vaza infra", async () => {
+  const issue = montarIssue(
+    { ...valido, tituloPagina: "Nala", enviadoEm: "2026-12-14T22:00:00.000Z" },
+    "123e4567-e89b-12d3-a456-426614174000",
+    "",
+  )
+  assert.match(issue.body, /## Histórico/)
+  assert.match(issue.body, /## Decisão editorial/)
+  assert.match(issue.body, /\(não disponível no ambiente\)/)
+  assert.ok(!/token|secret|203\.0\.113/i.test(issue.body))
+})
+
+console.log(`\n${passaram} passaram, ${falhas.length} falharam`)
+if (falhas.length) process.exit(1)
