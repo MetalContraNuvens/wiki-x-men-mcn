@@ -40,10 +40,17 @@ function expandAncestorsForId(id: string) {
   }
   // Rola até o alvo depois de expandir: na carga direta o navegador já rolou
   // quando o alvo estava recolhido, e na navegação SPA o roteador pode rolar
-  // antes da expansão. Rolar aqui garante que a página termine no heading,
-  // em todos os caminhos (carga direta, hashchange, nav e clique). Quando o
-  // alvo já estava visível, é um no-op (mesmo destino da rolagem nativa).
-  target.scrollIntoView()
+  // antes da expansão. Rolagem instantânea (a suave do CSS disputava com a
+  // animação de abertura do callout e parava no meio do caminho — #399) e
+  // repetida após a expansão assentar, se o alvo ainda estiver fora da tela.
+  const rolar = () => target.scrollIntoView({ behavior: "instant" as ScrollBehavior })
+  rolar()
+  for (const atraso of [150, 450]) {
+    window.setTimeout(() => {
+      const r = target.getBoundingClientRect()
+      if (r.bottom < 0 || r.top > window.innerHeight) rolar()
+    }, atraso)
+  }
 }
 
 function expandForCurrentHash() {
