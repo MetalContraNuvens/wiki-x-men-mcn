@@ -13,7 +13,7 @@ Em Coronado City (1997), a tecnologia de vigilância é artificialmente cara. **
 
 **Fórmula:**
 
-PV = Graduação em Status + 1 para cada duas graduações em Administração + [[sistemas/qualidades/fortuna|Qualidades]].
+PV = Graduação em Status + 1 para cada duas graduações em Administração + [[sistemas/qualidades/index|Qualidades]].
 
 ## Tabela de Padrão de Vida (1 a 15)
 
@@ -24,17 +24,17 @@ Observe a escassez de tecnologia nos níveis baixos. Ter um Pager em 1997 é sin
 | 1          | **Indigente.** Rua, Esgoto, Vão de Ponte.              | A pé. Carona em trem de carga.               | Nenhuma. Comunicação boca a boca.                   | Nenhuma. Reza para não adoecer.        | $ 10                |
 | 2          | **A Massa.** Cortiço superlotado, Squat.               | Bilhete de Ônibus/Metrô.                     | Telefone público (Ficha). Rádio AM de pilha.        | Hospital Público (Fila de 12h).        | $ 400               |
 | 3          | **Operário.** Estúdio na zona industrial.              | Moto velha ou Carro "lata velha".            | Telefone Fixo (Linha compartilhada). Walkman.       | Clínica de Bairro (Precarizada).       | $ 1.200             |
-| 4          | **Sub-urbano.** Ap. 1 quarto, Subúrbio distante.       | Sedã popular usado (Ford Taurus).            | **Pager (Bip).** Telefone Fixo Próprio.             | **TTI SILVER** (Ambulância Terrestre). | $ 2.500             |
+| 4          | **Suburbano.** Ap. 1 quarto, Subúrbio distante.       | Sedã popular usado (Ford Taurus).            | **Pager (Bip).** Telefone Fixo Próprio.             | **TTI SILVER** (Ambulância Terrestre). | $ 2.500             |
 | 5          | **Classe Média.** Ap. 2 quartos, Bairro Seguro.        | Carro do ano (Sedã Médio). Táxi.             | Pager Executivo. Computador Desktop (Sem internet). | Seguro Saúde Privado convencional.     | $ 5.000             |
-| 6          | **Classe Média Alta.** Condomínio, Loft no Centro.     | Carro Esportivo (Mustang). Motorista de App. | **Celular "Tijolão".** Filmadora VHS-C (Trambolho). | **TTI GOLD** (Resgate Aéreo - AV).     | $ 9.000             |
+| 6          | **Classe Média Alta.** Condomínio, Loft no Centro.     | Carro Esportivo (Mustang). Motorista particular. | **Celular "Tijolão".** Filmadora VHS-C (Trambolho). | **TTI GOLD** (Resgate Aéreo - AV).     | $ 9.000             |
 | 7          | **Elite Local.** Cobertura Simples ou Casa com Jardim. | Carro de Luxo (BMW/Mercedes).                | Celular Compacto (Flip). Internet Discada.          | Segurança Privada na portaria.         | $ 20.000            |
 | 8          | **Executivo.** Mansão em North Oak.                    | Coleção de Carros. Helicóptero alugado.      | Notebook Pessoal. Câmeras de segurança em casa.     | **TTI PLATINUM** (Equipe de Elite).    | $ 50.000            |
 | 9          | **Novo Rico.** Propriedade Murada.                     | AV-4 Pessoal (Civil). Iate.                  | Telefone Satelital. Internet Dedicada (T1).         | Guarda-costas pessoal armado (Solo).   | $ 150.000           |
 | 10         | **Magnata.** Arranha-céu (Andar Inteiro).              | Jato Privado. Frota de AVs.                  | Servidor Privado. Sala de Vigilância completa.      | Clínica Clandestina de ponta em casa.  | $ 500.000           |
 | 11         | **Olimpo Menor.** Ilha Particular.                     | Acesso irrestrito a qualquer veículo.        | I.A. dedicada. Acesso a Satélite.                   | Equipe TTI exclusiva 24h.              | Milhões             |
 | 12         | **Olimpo Maior.** Bunker Corporativo.                  | Veículos Militares Táticos                   | Satélite Exclusivo                                  | Grupo Paramilitar                      | Centenas de Milhões |
-| 13         | **Potência.**                                          | Submarino                                    | Rede de Satélites                                   | Força Armada                           | Bilhoes             |
-| 14         | **Lenda.**                                             | Porta Aviões, Submarino Nuclear              |                                                     | Forças Armadas                         | Trilhoes            |
+| 13         | **Potência.**                                          | Submarino                                    | Rede de Satélites                                   | Força Armada                           | Bilhões             |
+| 14         | **Lenda.**                                             | Porta-aviões, Submarino Nuclear              |                                                     | Forças Armadas                         | Trilhões            |
 | 15         | **Imperador.**                                         | O que quiser.                                | O que ele quiser.                                   | Imortalidade (Teórica).                | Infinito            |
 
 ## A Mecânica de Gastos (Regras de Jogo)
