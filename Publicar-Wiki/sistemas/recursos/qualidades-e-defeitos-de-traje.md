@@ -9,15 +9,15 @@ aliases:
 >
 > ### Camuflado
 >
-> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para não serem notadas. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo visual. Pode ser comprado separadamente de [[#silencioso|Silencioso]]; a acumulação na cena é a critério do narrador. **Requisito:** qualquer NT. **Modificador de PV:** 0.
+> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para não serem notadas. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo visual. Pode ser comprado separadamente de [[#silencioso|Silencioso]]; a acumulação na cena é a critério do narrador. **Requisito:** qualquer NT. **PV mínimo:** nenhum.
 >
 > ### Silencioso
 >
-> Materiais e articulações que não fazem barulho ao se mover. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som. Pode ser comprado separadamente de [[#camuflado|Camuflado]]; a acumulação na cena é a critério do narrador. **Requisito:** NT 0 a 2. **Modificador de PV:** 0.
+> Materiais e articulações que não fazem barulho ao se mover. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som. Pode ser comprado separadamente de [[#camuflado|Camuflado]]; a acumulação na cena é a critério do narrador. **Requisito:** NT 0 a 2. **PV mínimo:** nenhum.
 >
 > ### Intimidador
 >
-> O traje impõe presença — silhueta, máscara, símbolos. **Sistema:** permite rolar Coagir com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **Modificador de PV:** +1.
+> O traje impõe presença — silhueta, máscara, símbolos. **Sistema:** permite rolar Coagir com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
 >
 >
 > ### Máscara
@@ -30,8 +30,8 @@ aliases:
 >
 > - **Cobertura total:** esconde cabelo e cor de pele.
 > - **Andrógino:** esconde o gênero.
-> - **Modulador de voz:** a voz também não identifica. **Modificador de PV:** +1.
-> - **Anti-Escaneamento biométrico:** protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **Modificador de PV:** +1.
+> - **Modulador de voz:** a voz também não identifica. **PV mínimo:** 5.
+> - **Anti-Escaneamento biométrico:** protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **PV mínimo:** 6.
 >
 > **Dificuldade:** passivo de Disfarce + X por compra depois da primeira, independente do efeito comprado, acumulativo, só para esse fim. X segue a qualidade do traje: Improvisado +2, comum +3, Superior +4, Extraordinário +5.
 >
@@ -45,27 +45,27 @@ aliases:
 >
 > ### Garras
 >
-> Lâminas integradas às mãos do traje. **Sistema:** adiciona a arma "garras", 3 de dano A, na qualidade do traje; recebe Cruel igual a 2× NT; permite causar dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **Modificador de PV:** +1.
+> Lâminas integradas às mãos do traje. **Sistema:** adiciona a arma "garras", 3 de dano A, na qualidade do traje; recebe Cruel igual a 2× NT; permite causar dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 >
 > ### Lâminas Retráteis
 >
-> Compartimentos que ocultam lâminas no traje. **Sistema:** esta qualidade não compra uma arma — integra até duas armas brancas ao traje de forma discreta, e elas se retraem. Comprada junto com [[#garras|Garras]], as garras são retráteis; junto com uma arma adaptada ao traje (adagas, espadas), oculta essas armas. As lâminas são exatamente as armas da tabela de armas brancas; a qualidade só dá a capacidade de ocultá-las no traje. **Requisito:** NT 1 ou mais. **Modificador de PV:** +1.
+> Compartimentos que ocultam lâminas no traje. **Sistema:** esta qualidade não compra uma arma — integra até duas armas brancas ao traje de forma discreta, e elas se retraem. Comprada junto com [[#garras|Garras]], as garras são retráteis; junto com uma arma adaptada ao traje (adagas, espadas), oculta essas armas. As lâminas são exatamente as armas da tabela de armas brancas; a qualidade só dá a capacidade de ocultá-las no traje. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 >
 > ### Escorregadio
 >
-> Superfície lisa, sem onde segurar. **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **Modificador de PV:** 0.
+> Superfície lisa, sem onde segurar. **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **PV mínimo:** nenhum.
 >
 > ### Mira Assistida
 >
-> Sensores e mira integrada ao traje. **Sistema:** +1B para Tiro Longo. **Requisito:** NT 2 ou mais. **Modificador de PV:** +1.
+> Sensores e mira integrada ao traje. **Sistema:** +1B para Tiro Longo. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
 >
 > ### Subcamada de Proteção
 >
-> Uma camada extra de proteção sob a estrutura do traje. **Sistema:** +3 VA. **Requisito:** NT 2 a 4. **Modificador de PV:** 0.
+> Uma camada extra de proteção sob a estrutura do traje. **Sistema:** +3 VA. **Requisito:** NT 2 a 4. **PV mínimo:** nenhum.
 >
 > ### Resistente a [Tipo de Dano]
 >
-> Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **Modificador de PV:** +1 a cada duas compras.
+> Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **PV mínimo:** 4 nas duas primeiras compras, +1 a cada duas compras seguintes.
 
 > [!note]- Defeitos de traje
 >
