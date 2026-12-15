@@ -42,9 +42,9 @@ aliases:
 >
 > ### Regra de Exclusividade do Tipo de Ação
 >
-> **É terminantemente proibido realizar o mesmo tipo de ação como Ação Primária, Secundária e Reação dentro da mesma rodada**, salvo permissão explícita de uma Qualidade técnica ou habilidade de classe.
+> **É terminantemente proibido realizar o mesmo tipo de ação como Ação Primária, Secundária e Reação dentro da mesma rodada**, salvo permissão explícita de uma Qualidade.
 >
-> - _Exemplo 1:_ Se o combatente realizou um **Contra-Ataque 🗡** (Reação do Tipo Ataque), não pode executar outra manobra do Tipo Ataque (como _Ataque Poderoso_ ou _Ataque Leve_) como Ação Primária ou Secundária na mesma rodada.
+> - _Exemplo 1:_ Se o combatente realizou um **Contra-ataque 🗡** (Reação do Tipo Ataque), não pode executar outra manobra do Tipo Ataque (como _Ataque Poderoso_ ou _Ataque Leve_) como Ação Primária ou Secundária na mesma rodada.
 > - _Exemplo 2:_ Se o combatente executou uma **Corrida 🏃** (Ação Primária do Tipo Deslocamento), não pode estender seu movimento realizando outra manobra do Tipo Deslocamento (como _Movimento_) como Ação Secundária ou Reação.
 >
 > ---
@@ -270,7 +270,7 @@ aliases:
 > #### 🎯 FINTAR
 >
 > - **Custo:** Reação.
-> - **Efeito:** Caso uma ação do combatente esteja para ser cancelada por uma Reação adversária (como um Contra-Ataque), o combatente pode usar _Fintar_ para abortar sua própria ação como blefe, aceitar 1 [[sistemas/resolucao-de-cenas/combate#-fadiga|Fadiga]] e realizar outra Ação Primária ou Secundária no mesmo turno.
+> - **Efeito:** Caso uma ação do combatente esteja para ser cancelada por uma Reação adversária (como um Contra-ataque), o combatente pode usar _Fintar_ para abortar sua própria ação como blefe, aceitar 1 [[sistemas/resolucao-de-cenas/combate#-fadiga|Fadiga]] e realizar outra Ação Primária ou Secundária no mesmo turno.
 >
 > #### 🎯 ADAPTAÇÃO
 >
