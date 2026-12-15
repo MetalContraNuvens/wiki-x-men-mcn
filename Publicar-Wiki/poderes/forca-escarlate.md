@@ -46,9 +46,9 @@ Apesar do potencial de alteração do real, a Força Escarlate é governada por 
 
 ## O que já foi visto nas sessões
 
-- Em [[sessoes/s02e18|S02E18 — Onde os Sonhos Escapam]], a chama descontrolada de Arthur encontra a força escarlate e retrocede sobre si mesma até se apagar; depois, nos esgotos, a parede de tijolo e os canos se contorcem sob a energia escarlate e se reorganizam num tubo de vidro cheio de água, com painel de controle — a câmara médica improvisada que contém e trata Arthur, sustentada com intenso desgaste físico de Dante.
-- Em [[sessoes/s02e20|S02E20 — Sombra no Espelho]], Dante altera a parede dos próprios aposentos na Torre X, criando um computador com terminal ligado ao sistema de segurança do prédio.
-- Em [[sessoes/s02e22|S02E22 — Cacos de Realidade]], envolto em névoa escarlate, Dante projeta sua consciência até a sala de segurança, e essa projeção recebe um golpe mortal no lugar de Alec antes de colapsar de volta ao corpo.
+- Em [[sessoes/2a-temporada/s02e18|S02E18 — Onde os Sonhos Escapam]], a chama descontrolada de Arthur encontra a força escarlate e retrocede sobre si mesma até se apagar; depois, nos esgotos, a parede de tijolo e os canos se contorcem sob a energia escarlate e se reorganizam num tubo de vidro cheio de água, com painel de controle — a câmara médica improvisada que contém e trata Arthur, sustentada com intenso desgaste físico de Dante.
+- Em [[sessoes/2a-temporada/s02e20|S02E20 — Sombra no Espelho]], Dante altera a parede dos próprios aposentos na Torre X, criando um computador com terminal ligado ao sistema de segurança do prédio.
+- Em [[sessoes/2a-temporada/s02e22|S02E22 — Cacos de Realidade]], envolto em névoa escarlate, Dante projeta sua consciência até a sala de segurança, e essa projeção recebe um golpe mortal no lugar de Alec antes de colapsar de volta ao corpo.
 
 ## Quem o manipula
 

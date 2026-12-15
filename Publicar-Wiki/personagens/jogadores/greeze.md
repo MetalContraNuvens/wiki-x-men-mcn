@@ -83,13 +83,13 @@ Mas o Mundo fora de seu castelo... segue selvagem.
 
 ## Sessões em que aparece
 
-- [[sessoes/s01e09|S01E09 - Chega Greeze]]
-- [[sessoes/s01e11|S01E11 - O Retorno do Eco]]
-- [[sessoes/s01e12|S01E12 - Parou, Parou]]
-- [[sessoes/s02e17|S02E17 - Sob a Pele]]
-- [[sessoes/s02e19|S02E19 - Salto de Fé]]
-- [[sessoes/s02e25|S02E25 - Tempos Diferentes]]
-- [[sessoes/s02e26|S02E26 - Prisioneiras de mundos distintos]]
+- [[sessoes/1a-temporada/s01e09|S01E09 - Chega Greeze]]
+- [[sessoes/1a-temporada/s01e11|S01E11 - O Retorno do Eco]]
+- [[sessoes/1a-temporada/s01e12|S01E12 - Parou, Parou]]
+- [[sessoes/2a-temporada/s02e17|S02E17 - Sob a Pele]]
+- [[sessoes/2a-temporada/s02e19|S02E19 - Salto de Fé]]
+- [[sessoes/2a-temporada/s02e25|S02E25 - Tempos Diferentes]]
+- [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de mundos distintos]]
 
 ![Greeze ficha](../../imagens/personagens/dejavu/greeze-ficha.jpg)
 

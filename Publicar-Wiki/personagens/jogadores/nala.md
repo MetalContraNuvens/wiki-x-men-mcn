@@ -29,7 +29,7 @@ O professor de educação física nunca se deu conta de quando começou a deixá
 Com Mael e Zuri, ela era diferente.
 Com Zuri, era abrigo. À noite, sentava-se ao lado da cama e contava histórias — mundos silenciosos, cidades vazias, lugares belos demais para serem reais. Zuri dormia sorrindo. Nala sentia, por instantes, que tudo estava exatamente onde deveria estar.
 Foi no Centro Educacional Toussaint que tudo se intensificou. Aos quatorze anos, aprenderam a desmontar máquinas, quebrar códigos, pensar como o sistema. Ali, Nala percebeu que sua influência não era apenas social. Pessoas confiavam nela rápido demais. Informações vinham até ela sem esforço. Segredos procuravam seus ouvidos.
-Quando o Centro fechou de repente, meses atrás, ela sentiu antes de saber. Um aperto estranho. Um silêncio diferente. Como se algo tivesse sido desligado. O fechamento foi como escola: o prédio do CET ficou trancado, mas o pátio continuou servindo como ponto de reunião da comunidade de Pacífica ([[sessoes/s02e25|S02E25 - Tempos Diferentes]]).
+Quando o Centro fechou de repente, meses atrás, ela sentiu antes de saber. Um aperto estranho. Um silêncio diferente. Como se algo tivesse sido desligado. O fechamento foi como escola: o prédio do CET ficou trancado, mas o pátio continuou servindo como ponto de reunião da comunidade de Pacífica ([[sessoes/2a-temporada/s02e25|S02E25 - Tempos Diferentes]]).
 Depois vieram os sonhos.
 Não imagens confusas, mas lugares completos. Vazios. Silenciosos. À espera. Às vezes, acordava com a sensação de que havia sido observada — ou reconhecida.
 Certa noite, encontrou um nome escrito em seu caderno.
@@ -50,13 +50,13 @@ A técnica de Nala é a Oniromancia (Soberania e Projeção Onírica): manipular
 
 ## Sessões em que aparece
 
-- [[sessoes/s01e01|S01E01 - Purpura Imperial]]
-- [[sessoes/s01e02|S01E02 - Luzes da Cidade]]
-- [[sessoes/s01e04|S01E04 - Quantos eram pra estar aqui]]
-- [[sessoes/s01e06|S01E06 - A Praça]]
-- [[sessoes/s01e10|S01E10 - Ventos da Mudança]]
-- [[sessoes/s02e17|S02E17 - Sob a Pele]]
-- [[sessoes/s02e18|S02E18 - Onde os Sonhos Escapam]]
-- [[sessoes/s02e20|S02E20 - Sombra no Espelho]]
-- [[sessoes/s02e22|S02E22 - Cacos de Realidade]]
-- [[sessoes/s02e25|S02E25 - Tempos Diferentes]]
+- [[sessoes/1a-temporada/s01e01|S01E01 - Purpura Imperial]]
+- [[sessoes/1a-temporada/s01e02|S01E02 - Luzes da Cidade]]
+- [[sessoes/1a-temporada/s01e04|S01E04 - Quantos eram pra estar aqui]]
+- [[sessoes/1a-temporada/s01e06|S01E06 - A Praça]]
+- [[sessoes/1a-temporada/s01e10|S01E10 - Ventos da Mudança]]
+- [[sessoes/2a-temporada/s02e17|S02E17 - Sob a Pele]]
+- [[sessoes/2a-temporada/s02e18|S02E18 - Onde os Sonhos Escapam]]
+- [[sessoes/2a-temporada/s02e20|S02E20 - Sombra no Espelho]]
+- [[sessoes/2a-temporada/s02e22|S02E22 - Cacos de Realidade]]
+- [[sessoes/2a-temporada/s02e25|S02E25 - Tempos Diferentes]]

@@ -34,7 +34,7 @@ A ausência da tia forçou seus pais a encararem a realidade. A dor abriu espaç
 
 Hoje, Marianne está na faculdade de artes visuais. Vive sozinha no estúdio herdado, dividindo seus dias entre aulas, grafites e o controle constante de um poder que pode facilmente ultrapassar limites éticos.
 
-Foi já em Coronado City que ela descobriu que Nobody — Nyx Calder, líder dos Morlocks — é sua avó paterna, mãe de Woodrow ([[sessoes/s02e19|S02E19 - Salto de Fé]]). O dom de Nobody faz com que ela seja esquecida por quem a encontra, e Marianne não guardava memória da avó antes dessa revelação ([[sessoes/s02e21|S02E21 - Trégua nas Terras Baldias]]).
+Foi já em Coronado City que ela descobriu que Nobody — Nyx Calder, líder dos Morlocks — é sua avó paterna, mãe de Woodrow ([[sessoes/2a-temporada/s02e19|S02E19 - Salto de Fé]]). O dom de Nobody faz com que ela seja esquecida por quem a encontra, e Marianne não guardava memória da avó antes dessa revelação ([[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]]).
 
 Ela ainda carrega culpa por influenciar emoções. Ainda teme que as pessoas nunca saibam se sentem algo por ela de verdade. Mas também aprendeu algo essencial: ninguém tem o direito de definir suas cores.
 
@@ -42,21 +42,21 @@ Marianne não quer controlar o mundo. Ela só quer existir nele — sem ser dist
 
 ## Sessões em que aparece
 
-- [[sessoes/s01e01|S01E01 - Purpura Imperial]]
-- [[sessoes/s01e02|S01E02 - Luzes da Cidade]]
-- [[sessoes/s01e03|S01E03 - A Toca do Coelho]]
-- [[sessoes/s01e05|S01E05 - Perguntas]]
-- [[sessoes/s01e07|S01E07 - Rostos e Mascaras]]
-- [[sessoes/s01e08|S01E08 - Escolha de Sofia]]
-- [[sessoes/s01e09|S01E09 - Chega Greeze]]
-- [[sessoes/s01e11|S01E11 - O Retorno do Eco]]
-- [[sessoes/s01e12|S01E12 - Parou, Parou]]
-- [[sessoes/s02e18|S02E18 - Onde os Sonhos Escapam]]
-- [[sessoes/s02e19|S02E19 - Salto de Fé]]
-- [[sessoes/s02e21|S02E21 - Trégua nas Terras Baldias]]
-- [[sessoes/s02e22|S02E22 - Cacos de Realidade]]
-- [[sessoes/s02e24|S02E24 - Depois do Ataque]]
-- [[sessoes/s02e26|S02E26 - Prisioneiras de mundos distintos]]
+- [[sessoes/1a-temporada/s01e01|S01E01 - Purpura Imperial]]
+- [[sessoes/1a-temporada/s01e02|S01E02 - Luzes da Cidade]]
+- [[sessoes/1a-temporada/s01e03|S01E03 - A Toca do Coelho]]
+- [[sessoes/1a-temporada/s01e05|S01E05 - Perguntas]]
+- [[sessoes/1a-temporada/s01e07|S01E07 - Rostos e Mascaras]]
+- [[sessoes/1a-temporada/s01e08|S01E08 - Escolha de Sofia]]
+- [[sessoes/1a-temporada/s01e09|S01E09 - Chega Greeze]]
+- [[sessoes/1a-temporada/s01e11|S01E11 - O Retorno do Eco]]
+- [[sessoes/1a-temporada/s01e12|S01E12 - Parou, Parou]]
+- [[sessoes/2a-temporada/s02e18|S02E18 - Onde os Sonhos Escapam]]
+- [[sessoes/2a-temporada/s02e19|S02E19 - Salto de Fé]]
+- [[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]]
+- [[sessoes/2a-temporada/s02e22|S02E22 - Cacos de Realidade]]
+- [[sessoes/2a-temporada/s02e24|S02E24 - Depois do Ataque]]
+- [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de mundos distintos]]
 
 ![Hq chroma 1 capa](../../imagens/personagens/chroma/hq-chroma-1-capa.jpg)
 

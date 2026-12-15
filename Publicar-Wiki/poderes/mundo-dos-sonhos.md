@@ -31,15 +31,15 @@ Isso já atravessou a fronteira nas sessões: uma blusa trazida do plano oníric
 
 ## O que já foi visto nas sessões
 
-- [[sessoes/s01e10|S01E10 — Ventos da Mudança]] — registro visual de Mael e Nala no sonho ancestral.
-- [[sessoes/s02e03|S02E03 — Propostas Opostas]] — Nala desperta de um sonho lúcido em que estabilizou a queda de Mael e trouxe a blusa do irmão do plano onírico como prova tátil.
-- [[sessoes/s02e06|S02E06 — Entre Portais e Realidades Distorcidas]] — Nala e [[personagens/jogadores/mael|Mael]] conversam sobre os sonhos compartilhados e confirmam, um para o outro, que ambos são mutantes.
-- [[sessoes/s02e07|S02E07 — Entre Vitrines, Portais e Pesadelos]] — o castelo de Nala no Sonhar expandiu com a mudança de apartamento; usando um espelho d'água, ela encontra Valerie Dupont revivendo um pesadelo de acidente e molda o sonho para um lugar seguro.
-- [[sessoes/s02e15|S02E15 — Fogueiras no Deserto e o Despertar Cibernético]] — Nala entra no sonho de Bastien, em coma, atravessa um vazio escuro e o molda num universo cyberpunk para ajudá-lo a despertar; Bastien acorda do coma.
-- [[sessoes/s02e17|S02E17 — Sob a Pele]] — Nala e o Dr. Greeze adormecem juntos e projetam-se na mente de Bastien, conduzindo-o até a porta que guarda a memória do atentado; um bip de emergência no mundo desperto obriga Greeze a acordar às pressas.
-- [[sessoes/s02e18|S02E18 — Onde os Sonhos Escapam]] — a fenda entre sonho e realidade: a rosa tangível, a sobrecarga, o desaparecimento de Trixie e a fenda neon que ficou no teto.
-- [[sessoes/s02e22|S02E22 — Cacos de Realidade]] — com Sofia em coma após esforço extremo, Nala adormece ao lado dela e projeta-se no plano onírico, erguendo vinhas oníricas para ancorar a consciência de Sofia e impedir que sua mente fosse tragada pelo vazio.
-- [[sessoes/s02e25|S02E25 — Tempos Diferentes]] — Nala adentra o sonho do Senhor X: o escritório de monitores se forma ao redor deles e o Senhor X materializa um robô-radar como âncora de localização de sonhadores. Quem é levado ao Sonhar não é só espectador.
+- [[sessoes/1a-temporada/s01e10|S01E10 — Ventos da Mudança]] — registro visual de Mael e Nala no sonho ancestral.
+- [[sessoes/2a-temporada/s02e03|S02E03 — Propostas Opostas]] — Nala desperta de um sonho lúcido em que estabilizou a queda de Mael e trouxe a blusa do irmão do plano onírico como prova tátil.
+- [[sessoes/2a-temporada/s02e06|S02E06 — Entre Portais e Realidades Distorcidas]] — Nala e [[personagens/jogadores/mael|Mael]] conversam sobre os sonhos compartilhados e confirmam, um para o outro, que ambos são mutantes.
+- [[sessoes/2a-temporada/s02e07|S02E07 — Entre Vitrines, Portais e Pesadelos]] — o castelo de Nala no Sonhar expandiu com a mudança de apartamento; usando um espelho d'água, ela encontra Valerie Dupont revivendo um pesadelo de acidente e molda o sonho para um lugar seguro.
+- [[sessoes/2a-temporada/s02e15|S02E15 — Fogueiras no Deserto e o Despertar Cibernético]] — Nala entra no sonho de Bastien, em coma, atravessa um vazio escuro e o molda num universo cyberpunk para ajudá-lo a despertar; Bastien acorda do coma.
+- [[sessoes/2a-temporada/s02e17|S02E17 — Sob a Pele]] — Nala e o Dr. Greeze adormecem juntos e projetam-se na mente de Bastien, conduzindo-o até a porta que guarda a memória do atentado; um bip de emergência no mundo desperto obriga Greeze a acordar às pressas.
+- [[sessoes/2a-temporada/s02e18|S02E18 — Onde os Sonhos Escapam]] — a fenda entre sonho e realidade: a rosa tangível, a sobrecarga, o desaparecimento de Trixie e a fenda neon que ficou no teto.
+- [[sessoes/2a-temporada/s02e22|S02E22 — Cacos de Realidade]] — com Sofia em coma após esforço extremo, Nala adormece ao lado dela e projeta-se no plano onírico, erguendo vinhas oníricas para ancorar a consciência de Sofia e impedir que sua mente fosse tragada pelo vazio.
+- [[sessoes/2a-temporada/s02e25|S02E25 — Tempos Diferentes]] — Nala adentra o sonho do Senhor X: o escritório de monitores se forma ao redor deles e o Senhor X materializa um robô-radar como âncora de localização de sonhadores. Quem é levado ao Sonhar não é só espectador.
 
 ## Quem o manipula
 

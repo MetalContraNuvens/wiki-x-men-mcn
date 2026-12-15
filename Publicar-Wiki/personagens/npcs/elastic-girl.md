@@ -24,6 +24,6 @@ Morfogênese hiper-elástica: membros e órgãos podem estender-se, achatar-se o
 
 ## Resgate e integração
 
-[[personagens/jogadores/marianne|Marianne]] e [[personagens/npcs/nobody|Nobody]] infiltraram o comboio armado dos Garras de Tigre nas Terras Baldias e libertaram Lin Mei do confinamento aquático, junto às outras vítimas de tráfico humano. Marianne acionou a logística da X-Corp para abrigo institucional e cuidados médicos na Torre X ([[sessoes/s02e21|S02E21]]).
+[[personagens/jogadores/marianne|Marianne]] e [[personagens/npcs/nobody|Nobody]] infiltraram o comboio armado dos Garras de Tigre nas Terras Baldias e libertaram Lin Mei do confinamento aquático, junto às outras vítimas de tráfico humano. Marianne acionou a logística da X-Corp para abrigo institucional e cuidados médicos na Torre X ([[sessoes/2a-temporada/s02e21|S02E21]]).
 
-Na Torre X, Lin Mei iniciou nivelamento com a Mímica: as duas se imitavam mutuamente na aparência, num espelho duplo que Sofia precisou desempatar com um portal ([[sessoes/s02e24|S02E24]]). Depois, foi Lin Mei quem conduziu o nivelamento de Eva, a noviça resgatada da abadia dos inquisidores ([[sessoes/s02e26|S02E26]]). Segue em treinamento de controle de poderes, ainda se adaptando ao idioma e à nova realidade.
+Na Torre X, Lin Mei iniciou nivelamento com a Mímica: as duas se imitavam mutuamente na aparência, num espelho duplo que Sofia precisou desempatar com um portal ([[sessoes/2a-temporada/s02e24|S02E24]]). Depois, foi Lin Mei quem conduziu o nivelamento de Eva, a noviça resgatada da abadia dos inquisidores ([[sessoes/2a-temporada/s02e26|S02E26]]). Segue em treinamento de controle de poderes, ainda se adaptando ao idioma e à nova realidade.

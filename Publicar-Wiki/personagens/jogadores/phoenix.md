@@ -945,4 +945,4 @@ Depois fechou os olhos e dormiu.
 
 ## Sessões em que aparece
 
-- [[sessoes/s02e23|S02E23 - Fundações Invisíveis]]
+- [[sessoes/2a-temporada/s02e23|S02E23 - Fundações Invisíveis]]

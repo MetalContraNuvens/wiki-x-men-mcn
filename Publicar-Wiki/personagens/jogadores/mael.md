@@ -16,7 +16,7 @@ A mãe seguiu em frente como pôde, costurando para sustentar a casa. O avô, Je
 
 Na escola, Mael encontrou no atletismo algo que não exigia explicação. Correr, saltar, resistir. Seu corpo parecia entender coisas que sua mente não formulava. Em dias nublados, rendia mais. Quando chovia, sentia-se inteiro. O vento no rosto, o ritmo da respiração e o impacto dos pés no chão organizavam o caos interno de um jeito que nenhuma palavra conseguia. Não era o mais técnico nem o mais celebrado, mas havia nele uma constância difícil de quebrar.
 
-Aos quatorze anos, ele e a irmã gêmea, Nala, foram selecionados para o Centro Educacional Toussaint. Enquanto ela aprendia a ler pessoas e conduzir situações, Mael mergulhou em lógica, sistemas e padrões. Aprendeu que até o caos obedece a regras invisíveis, que ruídos escondem estruturas e que entender o fluxo é mais importante do que controlá-lo. Quando o Centro fechou abruptamente como escola, meses depois — o prédio trancado, embora o pátio do CET ainda sirva como ponto de reunião da comunidade de Pacífica ([[sessoes/s02e25|S02E25 - Tempos Diferentes]]) —, Mael sentiu antes de saber. Um aperto estranho no peito, como o ar que muda antes da tempestade. Voltou para Pacífica com conhecimento perigoso demais para alguém que precisava permanecer invisível.
+Aos quatorze anos, ele e a irmã gêmea, Nala, foram selecionados para o Centro Educacional Toussaint. Enquanto ela aprendia a ler pessoas e conduzir situações, Mael mergulhou em lógica, sistemas e padrões. Aprendeu que até o caos obedece a regras invisíveis, que ruídos escondem estruturas e que entender o fluxo é mais importante do que controlá-lo. Quando o Centro fechou abruptamente como escola, meses depois — o prédio trancado, embora o pátio do CET ainda sirva como ponto de reunião da comunidade de Pacífica ([[sessoes/2a-temporada/s02e25|S02E25 - Tempos Diferentes]]) —, Mael sentiu antes de saber. Um aperto estranho no peito, como o ar que muda antes da tempestade. Voltou para Pacífica com conhecimento perigoso demais para alguém que precisava permanecer invisível.
 
 Com Nala, Mael divide algo que nunca soube nomear. Uma conexão silenciosa, feita de presença e estática, como se ambos estivessem sintonizados na mesma frequência. Ele não compreende os sonhos dela, nem o nome que surgiu em seu caderno, mas sente quando algo nela se move. Às vezes acorda no meio da noite com o coração acelerado, certo de que ela também está acordada, mesmo sem ouvir um som.
 
@@ -27,12 +27,12 @@ Mas o céu, lentamente, parece lembrar.
 
 ## Sessões em que aparece
 
-- [[sessoes/s01e02|S01E02 - Luzes da Cidade]]
-- [[sessoes/s01e04|S01E04 - Quantos eram pra estar aqui]]
-- [[sessoes/s01e06|S01E06 - A Praça]]
-- [[sessoes/s01e10|S01E10 - Ventos da Mudança]]
-- [[sessoes/s02e19|S02E19 - Salto de Fé]]
-- [[sessoes/s02e21|S02E21 - Trégua nas Terras Baldias]]
-- [[sessoes/s02e23|S02E23 - Fundações Invisíveis]]
+- [[sessoes/1a-temporada/s01e02|S01E02 - Luzes da Cidade]]
+- [[sessoes/1a-temporada/s01e04|S01E04 - Quantos eram pra estar aqui]]
+- [[sessoes/1a-temporada/s01e06|S01E06 - A Praça]]
+- [[sessoes/1a-temporada/s01e10|S01E10 - Ventos da Mudança]]
+- [[sessoes/2a-temporada/s02e19|S02E19 - Salto de Fé]]
+- [[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]]
+- [[sessoes/2a-temporada/s02e23|S02E23 - Fundações Invisíveis]]
 
 ![Mael atmos ficha](../../imagens/personagens/atmos/mael-atmos-ficha.jpg)

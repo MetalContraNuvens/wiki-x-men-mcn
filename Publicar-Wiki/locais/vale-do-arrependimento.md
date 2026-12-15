@@ -43,7 +43,7 @@ Os **Inquisidores** são o braço de vigilância e repressão dessa ordem — fa
 
 ## Nas sessões
 
-Joane Aux, noviça infiltrada no monastério, é a testemunha do Vale: quer derrubar os inquisidores com uma matéria e firmou pacto com [[personagens/jogadores/greeze|Greeze]] para violar os arquivos sigilosos da igreja ([[sessoes/s02e13|S02E13]], [[sessoes/s02e19|S02E19]], [[sessoes/s02e25|S02E25]]). Foi Joane quem relatou a execução sumária de um jovem nômade pelo xerife Billy Wilson. Os inquisidores mataram o filho de [[personagens/npcs/jade|Jade]]; com apoio de [[personagens/jogadores/mael|Mael]] e [[personagens/npcs/tritao|Viktor Hale]], ela emboscou o destacamento de caçadores nas Terras Baldias e matou Billy Wilson ([[sessoes/s02e19|S02E19]]).
+Joane Aux, noviça infiltrada no monastério, é a testemunha do Vale: quer derrubar os inquisidores com uma matéria e firmou pacto com [[personagens/jogadores/greeze|Greeze]] para violar os arquivos sigilosos da igreja ([[sessoes/2a-temporada/s02e13|S02E13]], [[sessoes/2a-temporada/s02e19|S02E19]], [[sessoes/2a-temporada/s02e25|S02E25]]). Foi Joane quem relatou a execução sumária de um jovem nômade pelo xerife Billy Wilson. Os inquisidores mataram o filho de [[personagens/npcs/jade|Jade]]; com apoio de [[personagens/jogadores/mael|Mael]] e [[personagens/npcs/tritao|Viktor Hale]], ela emboscou o destacamento de caçadores nas Terras Baldias e matou Billy Wilson ([[sessoes/2a-temporada/s02e19|S02E19]]).
 
 ## Navegação
 

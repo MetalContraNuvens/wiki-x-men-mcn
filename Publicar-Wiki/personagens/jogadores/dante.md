@@ -167,14 +167,14 @@ Dante manipula a [[poderes/forca-escarlate|Força Escarlate]] — entropia livre
 
 ## Sessões em que aparece
 
-- [[sessoes/s01e09|S01E09 - Chega Greeze]]
-- [[sessoes/s01e12|S01E12 - Parou, Parou]]
-- [[sessoes/s02e18|S02E18 - Onde os Sonhos Escapam]]
-- [[sessoes/s02e19|S02E19 - Salto de Fé]]
-- [[sessoes/s02e20|S02E20 - Sombra no Espelho]]
-- [[sessoes/s02e22|S02E22 - Cacos de Realidade]]
-- [[sessoes/s02e25|S02E25 - Tempos Diferentes]]
-- [[sessoes/s02e26|S02E26 - Prisioneiras de mundos distintos]]
+- [[sessoes/1a-temporada/s01e09|S01E09 - Chega Greeze]]
+- [[sessoes/1a-temporada/s01e12|S01E12 - Parou, Parou]]
+- [[sessoes/2a-temporada/s02e18|S02E18 - Onde os Sonhos Escapam]]
+- [[sessoes/2a-temporada/s02e19|S02E19 - Salto de Fé]]
+- [[sessoes/2a-temporada/s02e20|S02E20 - Sombra no Espelho]]
+- [[sessoes/2a-temporada/s02e22|S02E22 - Cacos de Realidade]]
+- [[sessoes/2a-temporada/s02e25|S02E25 - Tempos Diferentes]]
+- [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de mundos distintos]]
 
 ![Capa arcano 2 bruxo](../../imagens/personagens/arcano/capa-arcano-2-bruxo.jpg)
 

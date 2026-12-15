@@ -18,7 +18,7 @@ O distrito nasceu como o "Projeto Pacífica" da Coronado Partnership — Arasaka
 
 A infraestrutura é inteiramente baseada em "gatos" de eletricidade e sistemas de água por gravidade, mantidos coletivamente pelas milhares de famílias da diáspora. A economia é cinza, girando em torno da Feira Noturna, e a manutenção do bairro é coletiva.
 
-O epicentro social é o Centro Educacional Toussaint, o CET: uma escola de ponta que sofreu cortes orçamentários terminais, mas continua operando, com o pátio onde a comunidade se reúne ([[sessoes/s02e25|S02E25]]).
+O epicentro social é o Centro Educacional Toussaint, o CET: uma escola de ponta que sofreu cortes orçamentários terminais, mas continua operando, com o pátio onde a comunidade se reúne ([[sessoes/2a-temporada/s02e25|S02E25]]).
 
 ![Centro Educacional Toussaint](../imagens/locais/bairros/pacifica/centro-educacional-toussant.jpg)
 
