@@ -65,7 +65,7 @@ Trajes podem ter qualidades e defeitos próprios. O peso dos traços é **1:1**:
 - **Superior:** saldo zero — cada qualidade é comprada com um defeito.
 - **Extraordinário:** pode ter defeitos, mas é possível adquirir qualidades além da quantidade de defeitos, através de Legados para adquirir Qualidades de Fortuna para o Traje.
 
-Qualidade de traje não aumenta o PV requisito do traje: quando uma qualidade exige **PV mínimo**, é o patamar de [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] do personagem, independente do PV do traje — vale o maior dos dois. O PV mínimo dos NTs na tabela acima não muda.
+Qualidade de traje não aumenta o PV requisito do traje: o **PV mínimo** de uma qualidade é o patamar de [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] do personagem, desconectado do PV mínimo do NT — são patamares independentes e vale o maior dos dois. Um traje de PV mínimo 4 com uma qualidade de PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade, não o traje. O PV mínimo dos NTs na tabela acima não muda.
 
 A lista de traços está em [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]].
 
