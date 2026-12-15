@@ -71,7 +71,7 @@ aliases:
 >
 > ### Resistente a [Tipo de Dano]
 >
-> Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **Modificador de PV:** +1 a cada duas compras; os níveis 3 e 4 somam +1 PV adicional cada um. Sem requisito de NT.
+> Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **Modificador de PV:** +1 a cada duas compras.
 
 > [!note]- Defeitos de traje
 >
