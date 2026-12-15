@@ -59,11 +59,18 @@ mudança só nesses arquivos exige dispatch manual do workflow de deploy
   isolate, não teto global. Retenção mínima: timestamps só dentro da janela.
 - **Honeypot** invisível + **Turnstile opcional** (abaixo) contra spam.
 - **Falha da API do GitHub**: erro claro (502), **sem retry** — retry cego
-  poderia duplicar. Idempotência best-effort: uma submissão aceita gera no
-  máximo uma tentativa de criação, com `submissionId` único no marcador da
-  issue para auditoria e dedup posterior. Submissões duplicadas do visitante
-  viram issues separadas de propósito (dedup é decisão editorial na triagem,
-  nunca fusão automática).
+  poderia duplicar. `submissionId` único no marcador da issue para auditoria.
+- **Idempotência anti-duplicata** (bug real 2026-12-15: um envio gerou as
+  issues #418–#422): no frontend o handler de submit é registrado uma única
+  vez (o cleanup da navegação SPA não pode limpar a marca de registro, pois
+  os listeners persistem na raiz) e o botão trava durante o envio; no
+  backend, chave = hash(texto + URL + hash do IP) com janela de 60s em
+  memória do isolate — duplicata idêntica na janela devolve a mesma issue
+  sem criar outra, e o mesmo relato depois da janela cria issue nova.
+  Limitação: isolates distribuídos não compartilham o mapa, então a camada
+  do backend é best-effort; a correção principal é o handler único.
+  Relatos semelhantes mas não idênticos seguem virando issues separadas
+  (dedup editorial é decisão na triagem, nunca fusão automática).
 - **Proteção de fechamento**: issue com marcador de origem externa **ou**
   label `desconfiança` fechada por quem não é `MetalContraNuvens`, sem
   comentário prévio dele com `/autorizo-fechar #<número>`, é **reaberta**

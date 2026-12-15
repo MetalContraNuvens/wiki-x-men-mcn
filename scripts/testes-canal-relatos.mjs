@@ -9,6 +9,7 @@ import {
   handleRequest,
   montarIssue,
   rateBuckets,
+  dedupeEntries,
   LIMITS,
 } from "../functions/api/solicitar-ajuste.js"
 import { decidir } from "./protecao-desconfianca-logica.mjs"
@@ -17,6 +18,7 @@ let passaram = 0
 const falhas = []
 async function teste(nome, fn) {
   rateBuckets.clear()
+  dedupeEntries.clear()
   try {
     await fn()
     passaram++
@@ -128,10 +130,14 @@ await teste("5a. honeypot preenchido: sucesso silencioso, nenhuma issue", async 
 await teste("5b. rate limit por IP (hash) barra após o teto da janela", async () => {
   const reg = []
   for (let i = 0; i < LIMITS.rateMax; i++) {
-    const r = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })
+    const r = await handleRequest(req({ ...valido, descricao: `${valido.descricao} (${i})` }), env, {
+      fetchFn: fetchOk(reg),
+    })
     assert.equal(r.status, 201)
   }
-  const excedeu = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })
+  const excedeu = await handleRequest(req({ ...valido, descricao: `${valido.descricao} (extra)` }), env, {
+    fetchFn: fetchOk(reg),
+  })
   assert.equal(excedeu.status, 429)
   assert.equal(reg.length, LIMITS.rateMax)
   // outro IP não é afetado; IP cru não fica guardado (só hash hex de 64)
@@ -142,13 +148,64 @@ await teste("5b. rate limit por IP (hash) barra após o teto da janela", async (
   for (const chave of rateBuckets.keys()) assert.match(chave, /^[0-9a-f]{64}$/)
 })
 
-await teste("6. duplicadas: duas submissões = duas issues separadas", async () => {
+await teste("6. duplicata idêntica na janela: mesma issue, sem criar outra", async () => {
   const reg = []
   const a = await (await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })).json()
-  const b = await (await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })).json()
-  assert.notEqual(a.issueNumber, b.issueNumber)
-  assert.notEqual(a.submissionId, b.submissionId)
+  const respB = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })
+  const b = await respB.json()
+  assert.equal(respB.status, 200)
+  assert.equal(b.duplicada, true)
+  assert.equal(b.issueNumber, a.issueNumber)
+  assert.equal(b.submissionId, a.submissionId)
+  assert.equal(reg.length, 1)
+  // texto diferente na mesma página não é duplicata
+  const c = await (
+    await handleRequest(req({ ...valido, descricao: "Outro problema, texto diferente." }), env, {
+      fetchFn: fetchOk(reg),
+    })
+  ).json()
+  assert.notEqual(c.issueNumber, a.issueNumber)
   assert.equal(reg.length, 2)
+})
+
+await teste("6b. cinco envios paralelos idênticos = uma issue só (bug #418–#422)", async () => {
+  const reg = []
+  const respostas = await Promise.all(
+    Array.from({ length: 5 }, () => handleRequest(req(valido), env, { fetchFn: fetchOk(reg) })),
+  )
+  const dados = await Promise.all(respostas.map((r) => r.json()))
+  assert.equal(reg.length, 1)
+  assert.ok(dados.every((d) => d.ok && d.issueNumber === dados[0].issueNumber))
+  assert.equal(dados.filter((d) => d.duplicada).length, 4)
+})
+
+await teste("6c. mesmo relato depois da janela de idempotência cria issue nova", async () => {
+  const reg = []
+  const t0 = new Date("2026-12-15T12:00:00Z")
+  const a = await (
+    await handleRequest(req(valido), env, { fetchFn: fetchOk(reg), agora: () => t0 })
+  ).json()
+  const depois = new Date(t0.getTime() + LIMITS.dedupeWindowMs + 1000)
+  const b = await (
+    await handleRequest(req(valido), env, { fetchFn: fetchOk(reg), agora: () => depois })
+  ).json()
+  assert.notEqual(b.issueNumber, a.issueNumber)
+  assert.equal(reg.length, 2)
+})
+
+await teste("6d. falha na criação libera a chave: retry idêntico funciona", async () => {
+  const reg = []
+  let falhar = true
+  const fetchInstavel = async (url, init) => {
+    if (falhar) return new Response("erro", { status: 500 })
+    return fetchOk(reg)(url, init)
+  }
+  const r1 = await handleRequest(req(valido), env, { fetchFn: fetchInstavel })
+  assert.equal(r1.status, 502)
+  falhar = false
+  const r2 = await handleRequest(req(valido), env, { fetchFn: fetchInstavel })
+  assert.equal(r2.status, 201)
+  assert.equal(reg.length, 1)
 })
 
 await teste("7. falha da API do GitHub: erro claro, sem retry que duplique", async () => {

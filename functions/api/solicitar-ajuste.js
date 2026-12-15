@@ -26,6 +26,7 @@ export const LIMITS = {
   corpoMaxBytes: 16384,
   rateMax: 5,
   rateWindowMs: 10 * 60 * 1000,
+  dedupeWindowMs: 60 * 1000,
 }
 
 const REPO = "MetalContraNuvens/wiki-x-men-mcn"
@@ -33,6 +34,15 @@ const LABEL = "desconfiança"
 
 // Estado do rate limit (memória do isolate). Exportado p/ testes poderem zerar.
 export const rateBuckets = new Map()
+
+// Idempotência (memória do isolate): chave = hash(texto + URL + hash do IP).
+// Um envio duplicado idêntico dentro da janela (bug de handler repetido,
+// clique duplo, retry de rede) devolve a MESMA issue em vez de criar outra.
+// Depois da janela, o mesmo relato pode ser enviado de novo normalmente.
+// Limitação honesta: isolates distribuídos não compartilham o mapa, então
+// duplicatas que caírem em isolates diferentes ainda podem passar — a
+// correção principal é o handler único no frontend; isto é a segunda camada.
+export const dedupeEntries = new Map()
 
 function jsonResponse(status, payload) {
   return new Response(JSON.stringify(payload), {
@@ -158,15 +168,15 @@ export function validarPayload(payload, hostRequisicao) {
   }
 }
 
-async function hashIp(ip) {
-  const bytes = new TextEncoder().encode(`solicitar-ajuste:${ip}`)
+async function hashTexto(texto) {
+  const bytes = new TextEncoder().encode(texto)
   const digest = await crypto.subtle.digest("SHA-256", bytes)
   return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("")
 }
 
 /** true se estourou o limite. Só guarda hash + timestamps dentro da janela. */
 export async function rateLimitExcedido(ip, agora = Date.now()) {
-  const chave = await hashIp(ip || "sem-ip")
+  const chave = await hashTexto(`solicitar-ajuste:${ip || "sem-ip"}`)
   const inicio = agora - LIMITS.rateWindowMs
   const recentes = (rateBuckets.get(chave) ?? []).filter((t) => t > inicio)
   if (recentes.length >= LIMITS.rateMax) {
@@ -182,6 +192,32 @@ export async function rateLimitExcedido(ip, agora = Date.now()) {
     }
   }
   return false
+}
+
+/** Chave de idempotência: mesmo texto, mesma página, mesmo visitante. */
+export async function chaveIdempotencia(dados, ip) {
+  const ipHash = await hashTexto(`solicitar-ajuste:${ip || "sem-ip"}`)
+  return hashTexto(`dedupe:${ipHash}\n${dados.url}\n${dados.descricao}\n${dados.trecho}`)
+}
+
+/**
+ * Reserva a chave de forma síncrona (sem await entre conferir e gravar):
+ * o primeiro pedido cria a entrada pendente; duplicatas simultâneas recebem
+ * a mesma promessa e respondem com a mesma issue. Falha libera a chave.
+ */
+export function reservarIdempotencia(chave, agoraMs) {
+  const existente = dedupeEntries.get(chave)
+  if (existente && existente.expiraEm > agoraMs) return { duplicada: true, entrada: existente }
+  let resolver
+  const promessa = new Promise((r) => {
+    resolver = r
+  })
+  const entrada = { expiraEm: agoraMs + LIMITS.dedupeWindowMs, promessa, resolver }
+  dedupeEntries.set(chave, entrada)
+  if (dedupeEntries.size > 1000) {
+    for (const [k, v] of dedupeEntries) if (v.expiraEm <= agoraMs) dedupeEntries.delete(k)
+  }
+  return { duplicada: false, entrada }
 }
 
 function origemValida(request) {
@@ -257,7 +293,44 @@ export async function handleRequest(request, env, deps = {}) {
   const ip =
     request.headers.get("cf-connecting-ip") ||
     (request.headers.get("x-forwarded-for") || "").split(",")[0].trim()
+
+  // Idempotência antes do rate limit: duplicata idêntica na janela devolve a
+  // issue já criada (ou aguarda a criação em andamento), sem consumir cota.
+  const chaveDedupe = await chaveIdempotencia(dados, ip)
+  const reserva = reservarIdempotencia(chaveDedupe, agora().getTime())
+  if (reserva.duplicada) {
+    const resultado = await reserva.entrada.promessa
+    if (resultado?.issueNumber) {
+      return jsonResponse(200, {
+        ok: true,
+        issueNumber: resultado.issueNumber,
+        submissionId: resultado.submissionId,
+        duplicada: true,
+      })
+    }
+    return erro(502, "Não foi possível registrar a solicitação agora. Seu texto não foi enviado; tente de novo em instantes.")
+  }
+  let dedupeConcluida = false
+  const concluirDedupe = (resultado) => {
+    if (dedupeConcluida) return
+    dedupeConcluida = true
+    if (!resultado?.issueNumber) dedupeEntries.delete(chaveDedupe)
+    reserva.entrada.resolver(resultado ?? null)
+  }
+  try {
+    const resposta = await processarEnvio()
+    // Rede de segurança: nenhum caminho de retorno pode deixar duplicatas
+    // aguardando a promessa para sempre.
+    concluirDedupe(null)
+    return resposta
+  } catch (e) {
+    concluirDedupe(null)
+    throw e
+  }
+
+  async function processarEnvio() {
   if (await rateLimitExcedido(ip, agora().getTime())) {
+    concluirDedupe(null)
     return erro(429, "Muitas solicitações em pouco tempo. Aguarde alguns minutos e tente de novo.")
   }
 
@@ -267,6 +340,7 @@ export async function handleRequest(request, env, deps = {}) {
   }
 
   if (!env?.GITHUB_ISSUES_TOKEN) {
+    concluirDedupe(null)
     return erro(
       503,
       "O canal de solicitação ainda não está configurado no servidor (secret ausente). Nenhuma solicitação foi registrada; tente novamente mais tarde.",
@@ -291,16 +365,21 @@ export async function handleRequest(request, env, deps = {}) {
       signal: AbortSignal.timeout(10000),
     })
   } catch {
+    concluirDedupe(null)
     return erro(502, "Não foi possível registrar a solicitação agora. Seu texto não foi enviado; tente de novo em instantes.")
   }
   if (!resp.ok) {
+    concluirDedupe(null)
     return erro(502, "Não foi possível registrar a solicitação agora. Seu texto não foi enviado; tente de novo em instantes.")
   }
   const criada = await resp.json().catch(() => null)
   if (!criada?.number) {
+    concluirDedupe(null)
     return erro(502, "A solicitação pode não ter sido registrada. Tente de novo em instantes.")
   }
+  concluirDedupe({ issueNumber: criada.number, submissionId })
   return jsonResponse(201, { ok: true, issueNumber: criada.number, submissionId })
+  }
 }
 
 export async function onRequestPost(context) {

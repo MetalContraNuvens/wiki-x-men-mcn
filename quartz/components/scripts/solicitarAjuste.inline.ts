@@ -100,7 +100,9 @@ function setupSolicitarAjuste() {
 
   form.addEventListener("submit", async (ev) => {
     ev.preventDefault()
-    if (enviando) return
+    // Trava dupla: variável do closure + marca no form (vale mesmo se algum
+    // handler duplicado de versão antiga em cache ainda estiver ligado).
+    if (enviando || form.dataset.enviando === "1") return
     const texto = descricao.value.trim()
     const mostrarErro = (msg: string) => {
       status.textContent = msg
@@ -122,6 +124,7 @@ function setupSolicitarAjuste() {
     }
 
     enviando = true
+    form.dataset.enviando = "1"
     enviar.disabled = true
     enviar.textContent = "Enviando…"
     status.textContent = ""
@@ -134,7 +137,7 @@ function setupSolicitarAjuste() {
           descricao: texto,
           trecho: trecho.value.trim(),
           url: window.location.href,
-          titulo: raiz.dataset.titulo || document.title,
+          titulo: document.title, // raiz persiste na SPA; dataset ficaria da 1ª página
           slug: document.body.dataset.slug || raiz.dataset.slug || "",
           arquivo: raiz.dataset.arquivo || "",
           website: website?.value ?? "",
@@ -164,14 +167,18 @@ function setupSolicitarAjuste() {
       mostrarErro("Falha de rede ao enviar. Seu texto foi mantido; tente de novo.")
     } finally {
       enviando = false
+      form.dataset.enviando = ""
       enviar.disabled = false
       enviar.textContent = "Enviar solicitação"
     }
   })
 
-  window.addCleanup?.(() => {
-    raiz.dataset.bound = ""
-  })
+  // NÃO registrar addCleanup limpando dataset.bound: a raiz (beforeBody)
+  // persiste entre navegações SPA e os listeners NÃO são removidos pelo
+  // cleanup — limpar a marca fazia setupSolicitarAjuste() registrar um novo
+  // handler de submit a cada "nav", e um único envio disparava N POSTs
+  // paralelos (bug real: 5 issues idênticas #418–#422). Handler uma vez só;
+  // se a raiz for substituída por um nó novo, ele nasce sem bound e liga.
 }
 
 document.addEventListener("nav", setupSolicitarAjuste)
