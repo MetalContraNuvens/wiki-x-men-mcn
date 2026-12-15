@@ -101,11 +101,19 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > ### MENTE RACIONAL
 >
-> _Exige [[#astuto|ASTUTO]] ou [[#perspicaz|PERSPICAZ]], Lógica 1B e Decifrar 1B_
+> _Exige [[#astuto|ASTUTO]] ou [[#perspicaz|PERSPICAZ]] e Lógica 1B_
 >
 > _Você possui uma mente lógica e analítica, capaz de abordar problemas e decisões com clareza e objetividade._
 >
-> _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Lógica** ou **Decifrar**.
+> _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Lógica**.
+>
+> ### DECIFRADOR
+>
+> _Exige [[#astuto|ASTUTO]] ou [[#perspicaz|PERSPICAZ]] e Decifrar 1B_
+>
+> _Você enxerga padrões em códigos, cifras e mensagens ocultas que escapam aos outros._
+>
+> _Sistema:_ Você pode transformar os **B**s em **D**s nos testes de **Decifrar**.
 >
 > ### PLANEJAMENTO DIFUSO
 >
