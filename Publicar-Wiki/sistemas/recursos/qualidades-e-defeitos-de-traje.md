@@ -26,12 +26,12 @@ aliases:
 >
 > **Sistema:** o nível 1 cria a mecânica. Sem máscara, reconhecer não exige teste. Com ela, quem conhece a pessoa testa Percepção com Memória contra o [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce de quem usa o traje, somado ao bônus dos níveis de Máscara.
 >
-> | Nível | Efeito | NT mínimo |
-> | --- | --- | --- |
-> | 1. Parcial | Cobre parte do rosto; dificulta, não impossibilita | Qualquer |
-> | 2. Total | Cobertura visual completa | Qualquer |
-> | 3. Modulador de voz | A voz também não identifica | NT 2+ |
-> | 4. Blindagem tecnológica | Protege contra raio-X, escaneamento, biometria e tecnologias de identificação | Qualquer |
+> | Nível | Efeito |
+> | --- | --- |
+> | 1. Parcial | Cobre parte do rosto; dificulta, não impossibilita |
+> | 2. Total | Cobertura visual completa |
+> | 3. Modulador de voz | A voz também não identifica |
+> | 4. Blindagem tecnológica | Protege contra raio-X, escaneamento, biometria e tecnologias de identificação |
 >
 > **Dificuldade:** passivo de Disfarce + X por nível de Máscara, acumulativo, só para esse fim. X segue a qualidade do traje: Improvisado +2, comum +3, Superior +4, Extraordinário +5.
 >
@@ -47,7 +47,7 @@ aliases:
 >
 > Contra tecnologia, sem a blindagem tecnológica, a identificação com referência acontece sem teste; com ela, usa-se o mesmo teste. Nos níveis visuais nunca é bloqueio absoluto: investigação dedicada, com tempo e recursos, sempre tem chance. Não acumula com [[#intimidador|Intimidador]], que é outro eixo.
 >
-> **Requisito:** incompatível com o defeito [[#sem-elmo|Sem Elmo]]. **Modificador de PV:** +1 a cada duas compras; o nível 4 soma +1 PV adicional.
+> **Requisito:** incompatível com o defeito [[#sem-elmo|Sem Elmo]]. **Modificador de PV:** +1 a cada duas compras; os níveis 3 e 4 somam +1 PV adicional cada um. Sem requisito de NT.
 >
 > ### Garras
 >
@@ -71,7 +71,7 @@ aliases:
 >
 > ### Resistente a [Tipo de Dano]
 >
-> Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **Modificador de PV:** +1 a cada duas compras; o nível 4 soma +1 PV adicional.
+> Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **Modificador de PV:** +1 a cada duas compras; os níveis 3 e 4 somam +1 PV adicional cada um. Sem requisito de NT.
 
 > [!note]- Defeitos de traje
 >
