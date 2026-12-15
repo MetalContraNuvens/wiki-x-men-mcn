@@ -11,7 +11,7 @@ Em Coronado City (1997), a tecnologia de vigilância é artificialmente cara. **
 
 **Fórmula:**
 
-PV = Graduação em Status + 1 para cada duas graduações em Administração + [[sistemas/qualidades/index|Qualidades]].
+PV = Graduação em Status + 1 para cada duas graduações em Administração + [[sistemas/qualidades/fortuna|Qualidades de Fortuna]].
 
 ## Tabela de Padrão de Vida (1 a 15)
 
