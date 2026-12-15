@@ -1,8 +1,9 @@
 ---
-title: "Sistema de Legado"
+title: "Sistema de Legados"
 description: "Como momentos memoráveis de sessão viram evolução de ficha: critérios, reconhecimento, proposta, adjudicação e queima de PD."
 aliases:
   - "Sistema de Legado"
+  - sistemas/sistema-de-legado
 ---
 
 Legado é o impacto que um personagem deixa no mundo e um registro para cada mudança na sua ficha. Reflete tanto as conquistas de um personagem quanto as falhas e momentos dramáticos que moldam sua história. Legados são ações memoráveis e significativas durante as sessões de jogo e podem ser usados para adquirir **Pontos de Destino (PD)**, **Experiência (XP)**, **[[sistemas/qualidades/index|Qualidades]] (Qd)** e **[[sistemas/defeitos/sistema-de-desvantagens|Defeitos]] (Df)**.

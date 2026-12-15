@@ -3,13 +3,14 @@ title: "Sistema de Gravidez"
 description: "Fertilidade, concepção, gestação mês a mês, parto e os primeiros cuidados com o bebê."
 aliases:
   - "Sistema de Gravidez"
+  - sistemas/sistema-de-gravidez
 ---
 
 Este sistema define como a gravidez entra em jogo: os limites de fertilidade, o teste de concepção, as características de cada fase da gestação, o parto e os primeiros cuidados com o bebê. As dificuldades citadas seguem a [[sistemas/resolucao-de-cenas/testes#a-escada-de-dificuldade|escada de dificuldade]] dos [[sistemas/resolucao-de-cenas/testes|Testes]].
 
 > [!note]- FERTILIDADE E CONCEPÇÃO
 >
-> Homens são férteis até os 60 anos, enquanto mulheres são férteis até os 35. Ao ultrapassar essa idade, devem queimar 1 [[sistemas/sistema-de-legado|PD]] por ano ou não poderão mais se reproduzir e devem acrescentar o [[sistemas/defeitos/sistema-de-desvantagens|defeito]] **Esterilidade** à ficha.
+> Homens são férteis até os 60 anos, enquanto mulheres são férteis até os 35. Ao ultrapassar essa idade, devem queimar 1 [[sistemas/legado/sistema-de-legados|PD]] por ano ou não poderão mais se reproduzir e devem acrescentar o [[sistemas/defeitos/sistema-de-desvantagens|defeito]] **Esterilidade** à ficha.
 >
 > ### Teste de concepção
 >

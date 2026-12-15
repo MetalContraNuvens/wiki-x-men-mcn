@@ -15,7 +15,7 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 - [[sistemas/resolucao-de-cenas/combate|Combate]] — cenas de combate.
 - [[sistemas/resolucao-de-cenas/intriga|Intriga]] — cenas sociais e de influência.
 - [[sistemas/resolucao-de-cenas/dificuldade-super-heroica|Dificuldade Super Heroica]] — dificuldades além do nível heroico.
-- [[sistemas/sistema-de-gravidez|Sistema de Gravidez]] — gravidez e gestação.
+- [[sistemas/resolucao-de-cenas/sistema-de-gravidez|Sistema de Gravidez]] — gravidez e gestação.
 
 ### Qualidades
 
@@ -26,7 +26,7 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 
 ### Legado
 
-- [[sistemas/sistema-de-legado|Sistema de Legado]] — evolução de ficha por feitos em sessão.
+- [[sistemas/legado/sistema-de-legados|Sistema de Legados]] — evolução de ficha por feitos em sessão.
 
 ### Recursos
 
