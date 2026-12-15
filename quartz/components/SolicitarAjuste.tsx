@@ -1,6 +1,10 @@
-import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
+import {
+  QuartzComponent,
+  QuartzComponentConstructor,
+  QuartzComponentProps,
+} from "./types";
 // @ts-ignore
-import script from "./scripts/solicitarAjuste.inline"
+import script from "./scripts/solicitarAjuste.inline";
 
 /**
  * "Solicitar ajuste" (#407): canal público anônimo em todas as páginas.
@@ -10,10 +14,12 @@ import script from "./scripts/solicitarAjuste.inline"
  * Sem identificação pessoal. POST JSON para /api/solicitar-ajuste
  * (Pages Function em functions/api/solicitar-ajuste.js).
  */
-const SolicitarAjuste: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
-  const slug = fileData.slug ?? ""
-  const arquivo = (fileData as { filePath?: string }).filePath ?? ""
-  const titulo = fileData.frontmatter?.title ?? ""
+const SolicitarAjuste: QuartzComponent = ({
+  fileData,
+}: QuartzComponentProps) => {
+  const slug = fileData.slug ?? "";
+  const arquivo = (fileData as { filePath?: string }).filePath ?? "";
+  const titulo = fileData.frontmatter?.title ?? "";
   return (
     <div
       class="solicitar-ajuste"
@@ -44,13 +50,27 @@ const SolicitarAjuste: QuartzComponent = ({ fileData }: QuartzComponentProps) =>
         aria-describedby="solicitar-ajuste-descricao-ajuda"
       >
         <form method="dialog" data-solicitar-ajuste-form novalidate>
+          <button
+            type="button"
+            class="solicitar-ajuste-fechar"
+            data-solicitar-ajuste-fechar
+            aria-label="Fechar"
+          >
+            ×
+          </button>
           <h2 id="solicitar-ajuste-titulo">Solicitar ajuste nesta página</h2>
-          <p id="solicitar-ajuste-descricao-ajuda" class="solicitar-ajuste-ajuda">
-            Viu um erro, inconsistência ou tem uma sugestão? Descreva abaixo. O envio é anônimo —
-            nenhum dado pessoal é pedido — e gera um registro para revisão editorial. Enviar não
-            garante que o ajuste será feito.
+          <p
+            id="solicitar-ajuste-descricao-ajuda"
+            class="solicitar-ajuste-ajuda"
+          >
+            Viu um erro, inconsistência ou tem uma sugestão? Descreva abaixo. O
+            envio é anônimo — nenhum dado pessoal é pedido — e gera um registro
+            para revisão editorial. Enviar não garante que o ajuste será feito.
           </p>
-          <label class="solicitar-ajuste-rotulo" for="solicitar-ajuste-descricao">
+          <label
+            class="solicitar-ajuste-rotulo"
+            for="solicitar-ajuste-descricao"
+          >
             Descrição do ajuste (obrigatório)
           </label>
           <textarea
@@ -62,7 +82,11 @@ const SolicitarAjuste: QuartzComponent = ({ fileData }: QuartzComponentProps) =>
             required
             aria-describedby="solicitar-ajuste-contador"
           ></textarea>
-          <p id="solicitar-ajuste-contador" class="solicitar-ajuste-contador" aria-live="polite">
+          <p
+            id="solicitar-ajuste-contador"
+            class="solicitar-ajuste-contador"
+            aria-live="polite"
+          >
             0 de 4000 caracteres (mínimo 10)
           </p>
           <label class="solicitar-ajuste-rotulo" for="solicitar-ajuste-trecho">
@@ -74,7 +98,10 @@ const SolicitarAjuste: QuartzComponent = ({ fileData }: QuartzComponentProps) =>
             rows={3}
             maxlength={1000}
           ></textarea>
-          <label class="solicitar-ajuste-rotulo" for="solicitar-ajuste-imagem-url">
+          <label
+            class="solicitar-ajuste-rotulo"
+            for="solicitar-ajuste-imagem-url"
+          >
             Link para imagem (opcional)
           </label>
           <input
@@ -89,13 +116,16 @@ const SolicitarAjuste: QuartzComponent = ({ fileData }: QuartzComponentProps) =>
             aria-describedby="solicitar-ajuste-imagem-ajuda"
           />
           <p id="solicitar-ajuste-imagem-ajuda" class="solicitar-ajuste-ajuda">
-            Para sugerir uma arte ou mostrar um problema visual, cole o link público (https) da
-            imagem. A imagem não é enviada nem baixada agora: o link fica registrado para a revisão
-            editorial, que só baixa e publica se aprovar.
+            Para sugerir uma arte ou mostrar um problema visual, cole o link
+            público (https) da imagem. A imagem não é enviada nem baixada agora:
+            o link fica registrado para a revisão editorial, que só baixa e
+            publica se aprovar.
           </p>
           {/* Honeypot anti-robô: invisível, fora da ordem de tabulação. */}
           <div class="solicitar-ajuste-honeypot" aria-hidden="true">
-            <label for="solicitar-ajuste-website">Não preencha este campo</label>
+            <label for="solicitar-ajuste-website">
+              Não preencha este campo
+            </label>
             <input
               id="solicitar-ajuste-website"
               data-solicitar-ajuste-website
@@ -113,19 +143,27 @@ const SolicitarAjuste: QuartzComponent = ({ fileData }: QuartzComponentProps) =>
             aria-live="polite"
           ></p>
           <div class="solicitar-ajuste-acoes">
-            <button type="button" class="solicitar-ajuste-cancelar" data-solicitar-ajuste-cancelar>
+            <button
+              type="button"
+              class="solicitar-ajuste-cancelar"
+              data-solicitar-ajuste-cancelar
+            >
               Cancelar
             </button>
-            <button type="submit" class="solicitar-ajuste-enviar" data-solicitar-ajuste-enviar>
+            <button
+              type="submit"
+              class="solicitar-ajuste-enviar"
+              data-solicitar-ajuste-enviar
+            >
               Enviar solicitação
             </button>
           </div>
         </form>
       </dialog>
     </div>
-  )
-}
+  );
+};
 
-SolicitarAjuste.afterDOMLoaded = script
+SolicitarAjuste.afterDOMLoaded = script;
 
-export default (() => SolicitarAjuste) satisfies QuartzComponentConstructor
+export default (() => SolicitarAjuste) satisfies QuartzComponentConstructor;
