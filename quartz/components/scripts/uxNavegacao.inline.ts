@@ -154,13 +154,8 @@ async function uxTratarBusca() {
     dica.className = "ux-sem-resultado-dica"
     dica.textContent = "Tente outro termo de busca, com ou sem acentos."
     semResultado.appendChild(dica)
-    const previa = busca.querySelector<HTMLElement>(".preview-container")
-    if (previa && !previa.textContent?.trim()) {
-      const vazio = document.createElement("p")
-      vazio.className = "ux-previa-vazia"
-      vazio.textContent = "Nenhuma pré-visualização: ajuste o termo de busca."
-      previa.appendChild(vazio)
-    }
+    // O texto da prévia vazia vive no CSS (custom.scss), condicionado
+    // ao cartão sem resultado; aqui ele duplicava.
     return
   }
   resultados.textContent = ""
