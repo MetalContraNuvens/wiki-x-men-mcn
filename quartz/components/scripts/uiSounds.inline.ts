@@ -209,34 +209,45 @@ function isInteractive(el: Element | null): Element | null {
 const ONPRESS_SELECTOR =
   ".darkmode, .search-button, .graph-button, .reader-mode, .clipboard-button, .toc-header, .explorer-toggle"
 
-// Trava de instalação única por página (#456): o setup é chamado na carga
-// direta E no "nav" inicial do roteador SPA (notifyNav). Sem a trava, cada
-// chamada registrava um handler de clique no botão de mudo e o clique
-// alternava duas vezes, anulando-se — o botão "não funcionava" na primeira
-// página e voltava a funcionar após trocar de página (cleanup + um nav).
-// O cleanup da navegação SPA destrava, e o próximo "nav" instala uma vez.
-let uiSoundsInstalado = false
+// Instalação idempotente (#456): o setup é chamado na carga direta E no
+// "nav" inicial do roteador SPA (notifyNav), e de novo a cada navegação.
+// Sem trava, cada chamada registrava um handler de clique no botão de
+// mudo e o clique alternava duas vezes, anulando-se — o botão "não
+// funcionava" na primeira página e voltava a funcionar após trocar de
+// página. A trava NÃO pode depender do addCleanup da SPA: se este script
+// roda antes do spa.inline.ts, window.addCleanup ainda não existe, o
+// cleanup nunca é registrado e uma trava global nunca destravaria (o
+// botão novo da página seguinte ficaria invisível, sem posicionamento).
+// Por isso: listeners globais (document/window, que persistem entre
+// navegações) instalam uma vez só; posicionamento, render e o handler do
+// botão rodam a cada setup, com marca por elemento (dataset), como no
+// SolicitarAjuste. Nó reaproveitado pelo morph já está marcado e
+// posicionado; nó novo nasce sem marca e é ligado na hora.
+let uiSoundsGlobalInstalado = false
 
-function setupUiSounds() {
-  if (uiSoundsInstalado) return
-  uiSoundsInstalado = true
-  const toggle = document.querySelector<HTMLButtonElement>("[data-ui-sounds-toggle]")
-  const renderToggle = () => {
-    if (!toggle) return
-    const muted = isMuted()
-    // Ícone ligado/desligado é alternado por CSS via aria-pressed.
-    toggle.setAttribute("aria-pressed", muted ? "true" : "false")
-    toggle.setAttribute("aria-label", muted ? "Som desligado" : "Som ligado")
-    toggle.setAttribute("title", muted ? "Som desligado" : "Som ligado")
+function renderToggle(toggle: HTMLButtonElement) {
+  const muted = isMuted()
+  // Ícone ligado/desligado é alternado por CSS via aria-pressed.
+  toggle.setAttribute("aria-pressed", muted ? "true" : "false")
+  toggle.setAttribute("aria-label", muted ? "Som desligado" : "Som ligado")
+  toggle.setAttribute("title", muted ? "Som desligado" : "Som ligado")
+}
+
+// O componente nasce no beforeBody (registro central em quartz.ts), mas o
+// botão mora na toolbar, logo depois do lua/sol do alternador de tema:
+// move o nó para um item flex irmão do .darkmode (reaproveitando o item
+// se ele já existir de uma página anterior). Sem .darkmode na página, o
+// botão fica onde nasceu (a classe só o torna visível).
+function placeToggle(toggle: HTMLButtonElement) {
+  if (toggle.parentElement?.classList.contains("ui-sounds-toolbar-item")) {
+    toggle.classList.add("ui-sounds-toggle-toolbar")
+    return
   }
-  // O componente nasce no beforeBody (registro central em quartz.ts), mas o
-  // botão mora na toolbar, logo depois do lua/sol do alternador de tema:
-  // move o nó para um item flex irmão do .darkmode. Sem .darkmode na
-  // página, o botão fica onde nasceu (a classe só o torna visível).
-  const placeToggle = () => {
-    if (!toggle || toggle.classList.contains("ui-sounds-toggle-toolbar")) return
-    const darkmode = document.querySelector(".darkmode")
-    const anchor = darkmode?.parentElement
+  const existente = document.querySelector(".ui-sounds-toolbar-item")
+  if (existente) {
+    existente.append(toggle)
+  } else {
+    const anchor = document.querySelector(".darkmode")?.parentElement
     if (anchor) {
       const item = document.createElement("div")
       item.className = "ui-sounds-toolbar-item"
@@ -245,10 +256,28 @@ function setupUiSounds() {
       anchor.after(item)
       item.append(toggle)
     }
-    toggle.classList.add("ui-sounds-toggle-toolbar")
   }
-  placeToggle()
-  renderToggle()
+  toggle.classList.add("ui-sounds-toggle-toolbar")
+}
+
+function setupUiSounds() {
+  const toggle = document.querySelector<HTMLButtonElement>("[data-ui-sounds-toggle]")
+  if (toggle) {
+    placeToggle(toggle)
+    renderToggle(toggle)
+    if (toggle.dataset.uiSoundsBound !== "1") {
+      toggle.dataset.uiSoundsBound = "1"
+      toggle.addEventListener("click", () => {
+        unlocked = true
+        setMuted(!isMuted())
+        renderToggle(toggle)
+        // Religar o som é a confirmação audível de que ele voltou.
+        if (!isMuted()) confirmationSound()
+      })
+    }
+  }
+  if (uiSoundsGlobalInstalado) return
+  uiSoundsGlobalInstalado = true
 
   const unlock = () => {
     unlocked = true
@@ -281,7 +310,9 @@ function setupUiSounds() {
     unlocked = true
     const target = isInteractive(event.target as Element)
     if (!target) return
-    if (toggle && target === toggle) return
+    // O botão de mudo tem handler próprio; o nó pode ser outro a cada
+    // navegação SPA, então a exclusão é pelo seletor, não pela referência.
+    if (target.closest("[data-ui-sounds-toggle]")) return
     // Expansível: abrir/fechar tem efeito próprio, não clique genérico.
     if (target.matches("summary, .callout-title")) {
       requestAnimationFrame(() => {
@@ -324,28 +355,14 @@ function setupUiSounds() {
     if (!unlocked || isMuted()) return
     exitSound()
   }
-  const onToggleClick = () => {
-    unlocked = true
-    setMuted(!isMuted())
-    renderToggle()
-    // Religar o som é a confirmação audível de que ele voltou.
-    if (!isMuted()) confirmationSound()
-  }
-
   document.addEventListener("pointerdown", unlock, { once: true })
   document.addEventListener("keydown", unlock, { once: true })
   document.addEventListener("pointerover", onPointerOver)
   document.addEventListener("click", onClick)
   window.addEventListener("popstate", onPopState)
-  toggle?.addEventListener("click", onToggleClick)
-
-  window.addCleanup?.(() => {
-    uiSoundsInstalado = false
-    document.removeEventListener("pointerover", onPointerOver)
-    document.removeEventListener("click", onClick)
-    window.removeEventListener("popstate", onPopState)
-    toggle?.removeEventListener("click", onToggleClick)
-  })
+  // Sem addCleanup de propósito (#456): estes listeners vivem em
+  // document/window e valem para todas as páginas da sessão; removê-los
+  // na navegação dependeria de o addCleanup existir na hora do setup.
 }
 
 document.addEventListener("nav", setupUiSounds)
