@@ -5,9 +5,9 @@ aliases:
   - "Qualidades e Defeitos de Traje"
 ---
 
+As qualidades possuem um **PV mínimo** totalmente independente entre si e também quanto ao PV mínimo do NT no [[sistemas/recursos/trajes|Sistema de Trajes]]: o personagem precisa sustentar o maior deles para ter acesso a todos. Exemplo: um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra qualidade com PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade de PV mínimo 6, não o traje nem as outras qualidades.
+
 > [!note]- Qualidades de traje
->
-> O **PV mínimo** de uma qualidade é desconectado do PV mínimo do NT no [[sistemas/recursos/trajes|Sistema de Trajes]]: são patamares independentes, e o personagem precisa sustentar o maior deles. Um traje de PV mínimo 4 com uma qualidade de PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade, não o traje.
 >
 > ### Camuflado
 >
