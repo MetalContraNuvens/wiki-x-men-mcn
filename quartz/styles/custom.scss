@@ -1322,6 +1322,18 @@ article td img {
   }
 }
 
+/* Centro ocupa a coluna inteira: com margin auto e sem largura, o item
+   do grid encolhe até o conteúdo (shrink-to-fit) — página-índice curta
+   ficava com ~444px centrados numa coluna de ~1180px, "estreita como
+   celular" (#421), enquanto página final, de conteúdo longo, forçava a
+   largura cheia. min-width: 0 segue valendo contra overflow (#399).
+   Seletor sem ID de propósito: o Modo Leitor (:root[reader-mode]) precisa
+   continuar vencendo com a largura de leitura dele. */
+.page .center {
+  width: 100%;
+  min-width: 0;
+}
+
 /* Sumário com altura útil em páginas longas: ocupa o espaço livre da
    coluna direita e rola por dentro, sem empurrar gráfico/backlinks. */
 .sidebar.right .toc {
