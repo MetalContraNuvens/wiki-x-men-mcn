@@ -31,30 +31,23 @@ aliases:
 > | 1. Parcial | Cobre parte do rosto; dificulta, não impossibilita | Qualquer |
 > | 2. Total | Cobertura visual completa | Qualquer |
 > | 3. Modulador de voz | A voz também não identifica | NT 2+ |
-> | 4. Blindagem de escaneamento | Protege contra raio-X e escaneamento corporal | NT 3+ |
-> | 5. Blindagem biométrica | Protege contra biometria e tecnologias de identificação | NT 4+ |
+> | 4. Blindagem tecnológica | Protege contra raio-X, escaneamento, biometria e tecnologias de identificação | Qualquer |
 >
-> **Dificuldade:** passivo de Disfarce + X por nível de Máscara, acumulativo, só para esse fim. X segue a qualidade do traje:
->
-> | Qualidade do traje | X por nível |
-> | --- | --- |
-> | Improvisado | 2 |
-> | Comum ou Superior | 3 |
-> | Extraordinário | 5 |
+> **Dificuldade:** passivo de Disfarce + X por nível de Máscara, acumulativo, só para esse fim. X segue a qualidade do traje: Improvisado +2, comum +3, Superior +4, Extraordinário +5.
 >
 > **Familiaridade** de quem tenta reconhecer, modificador no teste:
 >
 > | Familiaridade | Modificador |
 > | --- | --- |
 > | Pouco familiar | −1gs |
-> | Familiaridade comum | 0gs |
+> | Familiaridade corriqueira | 0gs |
 > | Muito familiar ou íntimo | +1gs |
 >
 > Com +1gs, muito familiar reconhece mesmo no sucesso marginal: só não reconhece se o teste for uma falha crítica.
 >
-> Contra tecnologia, sem o nível correspondente, a identificação com referência acontece sem teste; com o nível, usa-se o mesmo teste. Nos níveis visuais nunca é bloqueio absoluto: investigação dedicada, com tempo e recursos, sempre tem chance. Não acumula com [[#intimidador|Intimidador]], que é outro eixo.
+> Contra tecnologia, sem a blindagem tecnológica, a identificação com referência acontece sem teste; com ela, usa-se o mesmo teste. Nos níveis visuais nunca é bloqueio absoluto: investigação dedicada, com tempo e recursos, sempre tem chance. Não acumula com [[#intimidador|Intimidador]], que é outro eixo.
 >
-> **Requisito:** incompatível com o defeito [[#sem-elmo|Sem Elmo]]. **Modificador de PV:** +1 a cada duas compras.
+> **Requisito:** incompatível com o defeito [[#sem-elmo|Sem Elmo]]. **Modificador de PV:** +1 a cada duas compras; o nível 4 soma +1 PV adicional.
 >
 > ### Garras
 >
@@ -78,7 +71,7 @@ aliases:
 >
 > ### Resistente a [Tipo de Dano]
 >
-> Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **Modificador de PV:** +1 a cada duas compras.
+> Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **Modificador de PV:** +1 a cada duas compras; o nível 4 soma +1 PV adicional.
 
 > [!note]- Defeitos de traje
 >
