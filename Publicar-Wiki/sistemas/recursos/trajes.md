@@ -1,7 +1,8 @@
 ---
-title: "Trajes"
+title: "Sistema de Trajes"
 description: "Sistema de Trajes: 6 Níveis de Traje (NT) com VA, Volume e PV requisito, qualidade, economia de traços e poderes de traje extraordinário via Legados de Fortuna."
 aliases:
+  - "Sistema de Trajes"
   - "Trajes"
 ---
 
@@ -68,6 +69,10 @@ Trajes podem ter qualidades e defeitos próprios. O peso dos traços é **1:1**:
 Qualidade de traje não aumenta o PV requisito do traje: o **PV mínimo** de uma qualidade é o patamar de [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] do personagem, desconectado do PV mínimo do NT — são patamares independentes e vale o maior dos dois. Um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra de PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade de PV mínimo 6, não o traje nem as outras qualidades. O PV mínimo dos NTs na tabela acima não muda.
 
 A lista de traços está em [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]].
+
+## Vários trajes
+
+O custo de um traje é o maior PV mínimo entre o NT (já com os ajustes da qualidade e dos defeitos do traje) e as qualidades dele. Para acumular vários trajes, **para cada 2 trajes com o mesmo custo, aumenta-se 1 de PV** para sustentar os dois. Exemplo: quem tiver 2 trajes de PV 7 (considerando NT e qualidades) precisa ter PV 8 para sustentar os 2. Traje de custo menor que o maior não aumenta o PV, e os pares se acumulam: 4 trajes do mesmo custo aumentam 2 de PV.
 
 ## Poderes de traje
 
