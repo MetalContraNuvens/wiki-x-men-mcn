@@ -683,6 +683,26 @@ article details:not(.note-properties)[open] > summary::before {
   outline-offset: 2px;
 }
 
+.solicitar-ajuste-aviso {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.6rem);
+  width: min(22rem, calc(100vw - 2rem));
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--secondary) 55%, transparent);
+  border-radius: 6px;
+  background: var(--light);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+  color: var(--darkgray);
+  font-size: 0.92rem;
+}
+
+.solicitar-ajuste-aviso[hidden] {
+  display: none;
+}
+
 .solicitar-ajuste-dialogo {
   width: min(34rem, calc(100vw - 2rem));
   max-height: calc(100dvh - 2rem);
@@ -825,6 +845,13 @@ article details:not(.note-properties)[open] > summary::before {
   clip-path: none;
   outline: 2px solid var(--cp-cyan);
   outline-offset: 2px;
+}
+
+[saved-theme="dark"] .solicitar-ajuste-aviso {
+  border-color: var(--cp-yellow);
+  border-radius: 0;
+  background: var(--cp-surface-2);
+  box-shadow: none;
 }
 
 [saved-theme="dark"] .solicitar-ajuste-dialogo {
