@@ -5,6 +5,7 @@
 // autorizado). O formulário/mobile é conferido no HTML ao vivo + CSS.
 
 import assert from "node:assert/strict"
+import { readFile } from "node:fs/promises"
 import {
   handleRequest,
   montarIssue,
@@ -419,6 +420,35 @@ await teste("17. mesmo relato com link de imagem diferente não é duplicata (#4
   ).json()
   assert.notEqual(b.issueNumber, a.issueNumber)
   assert.equal(reg.length, 2)
+})
+
+await teste("18. sucesso fecha o popup e avisa fora do diálogo; erro mantém aberto (#448)", async () => {
+  const inline = await readFile(
+    new URL("../quartz/components/scripts/solicitarAjuste.inline.ts", import.meta.url),
+    "utf8",
+  )
+  const componente = await readFile(
+    new URL("../quartz/components/SolicitarAjuste.tsx", import.meta.url),
+    "utf8",
+  )
+  // aviso fora do <dialog>, com aria-live
+  assert.match(componente, /data-solicitar-ajuste-aviso/)
+  assert.ok(
+    componente.indexOf("data-solicitar-ajuste-aviso") < componente.indexOf("<dialog\n"),
+    "aviso fica fora do diálogo",
+  )
+  // sucesso: confirmação com número vai pro aviso e o diálogo fecha
+  assert.match(inline, /aviso\.textContent = confirmacao/)
+  assert.match(inline, /Solicitação registrada como #\$\{dados\.issueNumber\}/)
+  const trechoSucesso = inline.slice(inline.indexOf("const confirmacao"))
+  assert.ok(trechoSucesso.indexOf("aviso.hidden = false") < trechoSucesso.indexOf("fechar()"))
+  // erro: mostrarErro não fecha o diálogo nem limpa o texto
+  const trechoErro = inline.slice(
+    inline.indexOf("const mostrarErro"),
+    inline.indexOf("if (texto.length < DESCRICAO_MIN)"),
+  )
+  assert.ok(!trechoErro.includes("fechar()"))
+  assert.ok(!inline.includes('status.classList.add("solicitar-ajuste-ok")'))
 })
 
 console.log(`\n${passaram} passaram, ${falhas.length} falharam`)
