@@ -26,7 +26,9 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > Protege a identidade: não ser reconhecido. Não ser notado é o eixo de [[#camuflado|Camuflado]]. Pode ser comprada várias vezes, em compras livres: cada compra adiciona um efeito da lista abaixo, em qualquer ordem, sem pré-requisito entre eles — dá para comprar Anti-Escaneamento biométrico sem Modulador de voz, e vice-versa. A primeira compra, seja ela qual for, já inclui uma máscara básica, que não esconde gênero, cor de pele nem cabelo.
 >
-> **Sistema:** a primeira compra cria a mecânica. Sem máscara, reconhecer não exige teste. Com ela, quem conhece a pessoa testa Percepção com Memória contra o [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce de quem usa o traje, somado ao bônus das compras adicionais.
+> **Teste de identificação**
+>
+> **Sistema:** sem máscara, reconhecer não exige teste. Já na primeira compra desta qualidade cria-se a mecânica de Teste de identificação: quem conhece a pessoa testa Percepção com Memória para tentar identificar o alvo. Este teste só pode ser rolado se for exposto em cena ao menos um dos Níveis de Ocultação que **não** foram cobertos por esta qualidade.
 >
 > **Níveis de Ocultação** (um efeito por compra):
 >
@@ -35,9 +37,9 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > - **Modulador de voz:** a voz também não identifica. **PV mínimo:** 5.
 > - **Anti-Escaneamento biométrico:** protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **PV mínimo:** 6.
 >
-> **Dificuldade:** passivo de Disfarce + X por compra depois da primeira, independente do efeito comprado, acumulativo, só para esse fim. X segue a qualidade do traje: Improvisado +2, comum +3, Superior +4, Extraordinário +5.
+> A dificuldade de identificação é igual ao [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce + X por compra depois da primeira, independente do efeito comprado, acumulativo, só para esse fim. X segue a qualidade do traje: Improvisado +2, comum +3, Superior +4, Extraordinário +5.
 >
-> **Familiaridade** de quem tenta reconhecer, modificador no teste. Os modificadores de familiaridade só são aplicados nas cenas em que ao menos dois níveis foram expostos:
+> **Familiaridade** de quem tenta reconhecer, modificador no teste. Pode ser aplicado secretamente pelo narrador, por isso afeta diretamente os Graus de Sucesso:
 >
 > | Familiaridade | Modificador |
 > | --- | --- |
