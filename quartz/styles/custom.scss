@@ -642,22 +642,31 @@ article details:not(.note-properties)[open] > summary::before {
   }
 }
 
-/* Canal público anônimo "Solicitar ajuste" (#407): botão discreto no fluxo
-   da página (mesma linguagem do "Copiar sessão") + dialog responsivo.
-   Claro = Fotolito de Chuva; escuro = cyberpunk (amarelo/ciano, chanfro). */
+/* Canal público anônimo "Solicitar ajuste" (#407): botão flutuante fixo no
+   canto inferior direito (#424) — sempre acessível durante a rolagem, sem
+   ocupar o fluxo do cabeçalho, com espaçamento seguro (safe-area) em
+   desktop e mobile. z-index abaixo do botão de sair do Modo Leitor
+   (1000), da busca/popovers e do Gráfico Global (10001); o <dialog> modal
+   vive na top layer, acima de tudo. Claro = Fotolito de Chuva; escuro =
+   cyberpunk (amarelo/ciano, chanfro). */
 .solicitar-ajuste {
-  display: flex;
-  justify-content: flex-end;
-  margin: 0.75rem 0;
+  position: fixed;
+  right: calc(1.25rem + env(safe-area-inset-right, 0px));
+  bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  z-index: 900;
 }
 
 .solicitar-ajuste-botao {
   font-family: var(--codeFont);
   font-size: 0.85rem;
-  padding: 0.35rem 0.9rem;
+  min-height: 2.75rem;
+  padding: 0.55rem 1rem;
   border: 1px solid color-mix(in srgb, var(--secondary) 50%, transparent);
   border-radius: 4px;
-  background: transparent;
+  /* Fundo opaco: flutuando sobre o conteúdo, transparente perderia
+     contraste conforme o texto atrás. */
+  background: var(--light);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
   color: var(--secondary);
   cursor: pointer;
   transition:
@@ -666,7 +675,7 @@ article details:not(.note-properties)[open] > summary::before {
 }
 
 .solicitar-ajuste-botao:hover {
-  background: color-mix(in srgb, var(--secondary) 15%, transparent);
+  background: color-mix(in srgb, var(--secondary) 15%, var(--light));
 }
 
 .solicitar-ajuste-botao:focus-visible {
@@ -787,6 +796,8 @@ article details:not(.note-properties)[open] > summary::before {
 }
 
 [saved-theme="dark"] .solicitar-ajuste-botao {
+  background: var(--cp-surface-2);
+  box-shadow: none;
   border: 1px solid var(--cp-yellow);
   border-radius: 0;
   clip-path: polygon(
@@ -870,6 +881,16 @@ article details:not(.note-properties)[open] > summary::before {
 }
 
 @media (max-width: 600px) {
+  .solicitar-ajuste {
+    right: calc(0.75rem + env(safe-area-inset-right, 0px));
+    bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .solicitar-ajuste-botao {
+    font-size: 0.8rem;
+    padding: 0.5rem 0.8rem;
+  }
+
   .solicitar-ajuste-dialogo {
     width: calc(100vw - 1rem);
     max-height: calc(100dvh - 1rem);
@@ -1346,14 +1367,15 @@ article td img {
   min-height: 0;
 }
 
-/* Metadados colados no botão "Solicitar ajuste" (antes: margem do <p> +
-   0.75rem do botão somavam um vão excessivo). */
+/* Metadados sem vão excessivo antes do conteúdo (o botão "Solicitar
+   ajuste" saiu do fluxo e virou flutuante fixo, #424). */
 .content-meta {
   margin-bottom: 0.25rem;
 }
 
-.solicitar-ajuste {
-  margin: 0.25rem 0 0.75rem;
+/* Respiro no fim da página para o botão flutuante não cobrir o rodapé. */
+.page-footer {
+  padding-bottom: 4.5rem;
 }
 
 .copy-session {
