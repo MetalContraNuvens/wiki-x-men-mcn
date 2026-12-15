@@ -145,7 +145,7 @@ aliases:
 >   * <span class="gs-3">3 GS:</span> O interlocutor passa a ser afetado pelo menor [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] da dupla.
 >   * <span class="gs-4">4 GS:</span> O aliado pode utilizar a sua Influência na Manobra no lugar da dele.
 >
-> ### Coação
+> ### <span id="coagir"></span>Coação
 > * **Teste:** `Atletismo + Força` vs. `Passivo de Coragem`.
 > * **Função:** Intimidação física ostensiva. Substitui atributos de Influência pelo **Dano da Arma** empunhada.
 > * **Resultados por GS:**
