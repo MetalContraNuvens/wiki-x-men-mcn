@@ -4,16 +4,16 @@ description: A escala corporativa de Coronado City — Megacorps no topo, Corpor
 aliases: []
 ---
 
-Nem toda corporação de Coronado City pesa o mesmo. A escala corporativa tem três degraus: as **Megacorps** no topo; as **Corporações Ascendentes**, ou só **Ascendentes**, subindo e disputando virar megacorp; e, abaixo delas, o resto — empresa comum.
+Nem toda corporação de [[cenario|Coronado City]] pesa o mesmo. A escala corporativa tem três degraus: as **Megacorps** no topo; as **Corporações Ascendentes**, ou só **Ascendentes**, subindo e disputando virar megacorp; e, abaixo delas, o resto — empresa comum.
 
 ## Megacorps
 
-As megacorporações citadas no [[cenario|Cenário]] tentam ampliar seu controle dentro da cidade. As tradicionais tratam mutantes como “Ativos Biológicos” ou “Propriedade Intelectual”.
+As megacorporações citadas no [[cenario|Cenário]] tentam ampliar seu controle dentro da cidade. As tradicionais tratam mutantes como “[[faccoes/index|Ativos Biológicos]]” ou “Propriedade Intelectual”.
 
 - [[faccoes/corps/arasaka|Arasaka]] — megacorporação.
-- **Militech**
-- **Biotechnica**
-- **Petrochem**
+- **[[faccoes/corps/militech|Militech]]**
+- **[[faccoes/corps/biotechnica|Biotechnica]]**
+- **[[faccoes/corps/petrochem|Petrochem]]**
 
 ## Ascendentes
 
@@ -24,7 +24,7 @@ Corporações de segundo escalão que preenchem os nichos que as Megacorps consi
 - **Velvet Overclock** — alta costura bio-reativa em Downtown, liderada por Miranda Vane-Castello. Tecidos com polímeros reativos que mudam de cor ou opacidade conforme o corpo de quem veste. Lema: “O estilo não é uma escolha, é uma armadura”.
 - **Ouroboros Reclamation** — reciclagem pesada e recuperação de metais raros nas bordas da Fronteira Leste. Lucra com o descarte da civilização e antagoniza os clãs nômades, como os [[faccoes/nomades/aldecaldos|Aldecaldos]].
 - **Gallo Independent (GI)** — gravadora e produtora de mídia de vanguarda sob o comando de Victória Gallo, especializada em performances cruas e “Gravações Orgânicas”. É a casa de [[faccoes/marginais/the-echoes|The Echoes]].
-- **Humanity First** — corporação biotecnológica emergente voltada à vanguarda e à regeneração, ligada a Phoenix Wright Morgan. [[faccoes|Facções]]
+- **[[faccoes/index#humanity-first|Humanity First]]** — corporação biotecnológica emergente voltada à vanguarda e à regeneração, ligada a [[personagens/jogadores/phoenix|Phoenix Wright Morgan]]. [[faccoes/index|Facções]]
 
 ## Empresas comuns
 
@@ -32,4 +32,4 @@ Abaixo das Ascendentes fica o resto: empresas comuns, sem o peso das corporaçõ
 
 ## Navegação
 
-[[faccoes|Facções]] · [[cenario|Cenário]] · [[glossario|Glossário]]
+[[faccoes/index|Facções]] · [[cenario|Cenário]] · [[glossario|Glossário]]

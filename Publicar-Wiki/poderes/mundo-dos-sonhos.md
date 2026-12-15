@@ -27,7 +27,7 @@ A técnica de quem o manipula tem outro nome. **Oniromancia** — Soberania e Pr
 
 O Espaço Onírico não é uma redoma isolada da realidade física: é uma rede que se entrelaça com o mundo desperto de formas ainda não totalmente compreendidas. Quando elementos da realidade são projetados ou representados dentro do sonho, a barreira entre o imaginário e o concreto torna-se permeável. Ações realizadas no plano onírico podem repercutir no mundo real — deixar marcas, ecos ou consequências físicas. A natureza exata dessas repercussões é vaga e depende da intensidade da narrativa e da conexão do sonhador com o objeto representado; o que já se sabe é que mudar o sonho é, inerentemente, ter o potencial de mudar a própria estrutura da realidade.
 
-Isso já atravessou a fronteira nas sessões: uma blusa trazida do plano onírico como prova tátil e uma rosa tangível transportada para a cama de um quarto desperto. E a fronteira também já cobrou preço: ao combinarem os sonhos de Nala com os portais de Sofia, as duas criaram uma fenda entre o plano dos sonhos e o mundo físico que sofreu uma sobrecarga — Trixie dissipou-se e desapareceu dos dois planos, e uma fenda neon estática permaneceu emanando energia no teto do dormitório.
+Isso já atravessou a fronteira nas sessões: uma blusa trazida do plano onírico como prova tátil e uma rosa tangível transportada para a cama de um quarto desperto. E a fronteira também já cobrou preço: ao combinarem os sonhos de Nala com os portais de [[personagens/jogadores/sofia|Sofia]], as duas criaram uma fenda entre o plano dos sonhos e o mundo físico que sofreu uma sobrecarga — Trixie dissipou-se e desapareceu dos dois planos, e uma fenda neon estática permaneceu emanando energia no teto do dormitório.
 
 ## O que já foi visto nas sessões
 
@@ -36,10 +36,10 @@ Isso já atravessou a fronteira nas sessões: uma blusa trazida do plano oníric
 - [[sessoes/2a-temporada/s02e06|S02E06 — Entre Portais e Realidades Distorcidas]] — Nala e [[personagens/jogadores/mael|Mael]] conversam sobre os sonhos compartilhados e confirmam, um para o outro, que ambos são mutantes.
 - [[sessoes/2a-temporada/s02e07|S02E07 — Entre Vitrines, Portais e Pesadelos]] — o castelo de Nala no Sonhar expandiu com a mudança de apartamento; usando um espelho d'água, ela encontra Valerie Dupont revivendo um pesadelo de acidente e molda o sonho para um lugar seguro.
 - [[sessoes/2a-temporada/s02e15|S02E15 — Fogueiras no Deserto e o Despertar Cibernético]] — Nala entra no sonho de Bastien, em coma, atravessa um vazio escuro e o molda num universo cyberpunk para ajudá-lo a despertar; Bastien acorda do coma.
-- [[sessoes/2a-temporada/s02e17|S02E17 — Sob a Pele]] — Nala e o Dr. Greeze adormecem juntos e projetam-se na mente de Bastien, conduzindo-o até a porta que guarda a memória do atentado; um bip de emergência no mundo desperto obriga Greeze a acordar às pressas.
+- [[sessoes/2a-temporada/s02e17|S02E17 — Sob a Pele]] — Nala e o Dr. [[personagens/jogadores/greeze|Greeze]] adormecem juntos e projetam-se na mente de Bastien, conduzindo-o até a porta que guarda a memória do atentado; um bip de emergência no mundo desperto obriga Greeze a acordar às pressas.
 - [[sessoes/2a-temporada/s02e18|S02E18 — Onde os Sonhos Escapam]] — a fenda entre sonho e realidade: a rosa tangível, a sobrecarga, o desaparecimento de Trixie e a fenda neon que ficou no teto.
 - [[sessoes/2a-temporada/s02e22|S02E22 — Cacos de Realidade]] — com Sofia em coma após esforço extremo, Nala adormece ao lado dela e projeta-se no plano onírico, erguendo vinhas oníricas para ancorar a consciência de Sofia e impedir que sua mente fosse tragada pelo vazio.
-- [[sessoes/2a-temporada/s02e25|S02E25 — Tempos Diferentes]] — Nala adentra o sonho do Senhor X: o escritório de monitores se forma ao redor deles e o Senhor X materializa um robô-radar como âncora de localização de sonhadores. Quem é levado ao Sonhar não é só espectador.
+- [[sessoes/2a-temporada/s02e25|S02E25 — Tempos Diferentes]] — Nala adentra o sonho do [[personagens/npcs/senhor-x|Senhor X]]: o escritório de monitores se forma ao redor deles e o Senhor X materializa um robô-radar como âncora de localização de sonhadores. Quem é levado ao Sonhar não é só espectador.
 
 ## Quem o manipula
 

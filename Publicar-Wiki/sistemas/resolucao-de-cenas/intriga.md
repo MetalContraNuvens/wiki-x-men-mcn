@@ -34,7 +34,7 @@ aliases:
 >
 >
 >
-> O tom percebido durante a fase de Diálogo converte-se no **Tratamento** mecânico da intriga. Ele estabelece o **Valor de Postura (VP)** do personagem, atuando como uma proteção passiva (análoga à armadura física em combate) derivada do grau de cortesia e formalidade da interação.
+> O tom percebido durante a fase de Diálogo converte-se no **Tratamento** mecânico da intriga. Ele estabelece o **Valor de Postura (VP)** do personagem, atuando como uma proteção passiva (análoga à armadura física em [[sistemas/resolucao-de-cenas/combate|combate]]) derivada do grau de cortesia e formalidade da interação.
 >
 > ### Tabela de Níveis de Tratamento
 >
@@ -88,7 +88,7 @@ aliases:
 >
 > - **Absorção por Traço de Personalidade:** O jogador pode aceitar **1 ponto de Frustração** para cada Traço de Personalidade (Objetivo, Motivação, Vício ou Virtude) contrariado na intriga.
 > - **Redução de Influência:** Cada ponto de Frustração aceito reduz a Influência sofrida em um valor igual à graduação em **Vontade** do personagem.
-> - **Penalidade Ativa:** Cada ponto de Frustração impõe uma penalidade fixa de **$-1$ em todos os testes** do personagem.
+> - **Penalidade Ativa:** Cada ponto de Frustração impõe uma penalidade fixa de **$-1$ em todos os [[sistemas/resolucao-de-cenas/testes|testes]]** do personagem.
 > - **Limite Extremo:** Se a Frustração acumulada exceder a graduação em Vontade, o personagem é derrotado imediatamente e recebe um **[[sistemas/defeitos/lista-de-desvantagens|Defeito permanente]]**.
 > - **Recuperação:** A Frustração é removida ao final de um turno de intriga ou combate em que o jogador interprete devidamente seu Vício/Virtude ou declare uma ação prolongada de descanso.
 >
@@ -253,7 +253,7 @@ aliases:
 >
 >
 >
->  As Manobras representam os ataques dialéticos direcionados à [[sistemas/resolucao-de-cenas/intriga#compostura|Compostura]] do oponente. A Influência básica é calculada multiplicando a graduação do **Atributo de Influência** da Manobra pelos **Graus de Sucesso (GS)** obtidos no teste.
+>  As Manobras representam os ataques dialéticos direcionados à [[sistemas/resolucao-de-cenas/intriga#compostura|Compostura]] do oponente. A Influência básica é calculada multiplicando a graduação do **Atributo de Influência** da Manobra pelos **[[sistemas/resolucao-de-cenas/testes#graus-de-sucesso-gs|Graus de Sucesso]] (GS)** obtidos no teste.
 >
 > $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 >

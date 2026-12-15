@@ -14,7 +14,7 @@ Enquanto crescia em um ambiente que insistia em chamá-la por um nome e um papel
 
 Aos 14 anos, duas transformações aconteceram quase ao mesmo tempo.
 
-Na mesma fase em que começou sua transição e passou a se apresentar como Marianne, o gene X despertou. Em uma noite chuvosa, sozinha em um beco, ela terminou um grafite simples — símbolos abstratos, cores cruas. Pessoas que passaram por ali sentiram um medo súbito e inexplicável. O pânico se espalhou. Sirenes. Gritos.
+Na mesma fase em que começou sua transição e passou a se apresentar como Marianne, o [[gene-x|gene X]] despertou. Em uma noite chuvosa, sozinha em um beco, ela terminou um grafite simples — símbolos abstratos, cores cruas. Pessoas que passaram por ali sentiram um medo súbito e inexplicável. O pânico se espalhou. Sirenes. Gritos.
 
 Marianne entendeu antes de qualquer um: não era apenas arte.
 
@@ -34,7 +34,7 @@ A ausência da tia forçou seus pais a encararem a realidade. A dor abriu espaç
 
 Hoje, Marianne está na faculdade de artes visuais. Vive sozinha no estúdio herdado, dividindo seus dias entre aulas, grafites e o controle constante de um poder que pode facilmente ultrapassar limites éticos.
 
-Foi já em Coronado City que ela descobriu que Nobody — Nyx Calder, líder dos Morlocks — é sua avó paterna, mãe de Woodrow ([[sessoes/2a-temporada/s02e19|S02E19 - Salto de Fé]]). O dom de Nobody faz com que ela seja esquecida por quem a encontra, e Marianne não guardava memória da avó antes dessa revelação ([[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]]).
+Foi já em [[cenario|Coronado City]] que ela descobriu que [[personagens/npcs/nobody|Nobody]] — Nyx Calder, líder dos [[faccoes/nomades/morlocks|Morlocks]] — é sua avó paterna, mãe de Woodrow ([[sessoes/2a-temporada/s02e19|S02E19 - Salto de Fé]]). O dom de Nobody faz com que ela seja esquecida por quem a encontra, e Marianne não guardava memória da avó antes dessa revelação ([[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]]).
 
 Ela ainda carrega culpa por influenciar emoções. Ainda teme que as pessoas nunca saibam se sentem algo por ela de verdade. Mas também aprendeu algo essencial: ninguém tem o direito de definir suas cores.
 

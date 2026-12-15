@@ -13,7 +13,7 @@ Clã nômade, entre os clãs antagonizados pela Ouroboros Reclamation nas bordas
 
 ## Arasaka
 
-Megacorporação entre as que tentam ampliar seu controle dentro de Coronado City. [[faccoes/corps/arasaka|Página da Arasaka]]
+Megacorporação entre as que tentam ampliar seu controle dentro de [[cenario|Coronado City]]. [[faccoes/corps/arasaka|Página da Arasaka]]
 
 ## As Cores da Noite
 
@@ -53,7 +53,7 @@ Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, de Heywood. [[faccoe
 
 ## X-Corp
 
-Corporação ligada a Elias Ward, o [[personagens/npcs/senhor-x|Senhor X]], sediada na Torre X: mídia, tecnologia óptica e proteção de mutantes. [[faccoes/corps/x-corp|Página da X-Corp]]
+Corporação ligada a Elias Ward, o [[personagens/npcs/senhor-x|Senhor X]], sediada na [[faccoes/corps/x-corp|Torre X]]: mídia, tecnologia óptica e proteção de mutantes. [[faccoes/corps/x-corp|Página da X-Corp]]
 
 ## Ameaças e opositores
 

@@ -6,11 +6,11 @@ aliases: []
 
 ![Costa de Pacífica](../imagens/locais/bairros/pacifica/costa-de-pacifica.jpg)
 
-Pacífica é a diáspora haitiana de Coronado City: uma mancha de concreto inacabado e neon magenta, favela vertical autogovernada e território de Les Fantômes. Geograficamente isolada, é tratada como zona de risco pela NCPD, que raramente cruza suas fronteiras.
+Pacífica é a diáspora haitiana de [[cenario|Coronado City]]: uma mancha de concreto inacabado e neon magenta, favela vertical autogovernada e território de Les Fantômes. Geograficamente isolada, é tratada como zona de risco pela NCPD, que raramente cruza suas fronteiras.
 
 ## Do Projeto Pacífica ao abandono
 
-O distrito nasceu como o "Projeto Pacífica" da Coronado Partnership — Arasaka, Petrochem e EBM — concebido como o ápice do turismo de luxo da cidade, repleto de resorts, shoppings e marinas para a elite. Com o colapso financeiro de 1994, as obras paralisaram e o poder público abandonou o lugar: a mão de obra haitiana trazida para a construção civil ocupou as carcaças de concreto e transformou o sonho corporativo numa favela vertical autogovernada.
+O distrito nasceu como o "Projeto Pacífica" da Coronado Partnership — [[faccoes/corps/arasaka|Arasaka]], [[faccoes/corps/petrochem|Petrochem]] e EBM — concebido como o ápice do turismo de luxo da cidade, repleto de resorts, shoppings e marinas para a elite. Com o colapso financeiro de 1994, as obras paralisaram e o poder público abandonou o lugar: a mão de obra haitiana trazida para a construção civil ocupou as carcaças de concreto e transformou o sonho corporativo numa favela vertical autogovernada.
 
 ![Arquivo secreto de Pacífica](../imagens/secreto/secreto-pacifica.jpg)
 
