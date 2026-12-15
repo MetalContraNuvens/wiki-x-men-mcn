@@ -6,7 +6,7 @@ aliases:
   - "Mael"
 ---
 
-![Mael Wayland](../../imagens/personagens/atmos/mael-bg.png)
+![Mael Wayland](../../imagens/personagens/jogadores/mael/mael-bg.png)
 
 Mael Wayland nasceu no Haiti em 07/07/1981, numa época em que o país já rangia sob o peso da instabilidade e da promessa quebrada. Suas primeiras memórias não são de lugares, mas de sensações: o calor constante, o ar pesado antes da chuva, o silêncio tenso entre adultos que sabiam mais do que diziam. Ainda criança, aprendeu que o mundo podia mudar de forma brusca, sem aviso, e que sobreviver nem sempre era vencer — às vezes era apenas continuar.
 
@@ -35,4 +35,4 @@ Mas o céu, lentamente, parece lembrar.
 - [[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]]
 - [[sessoes/2a-temporada/s02e23|S02E23 - Fundações Invisíveis]]
 
-![Mael atmos ficha](../../imagens/personagens/atmos/mael-atmos-ficha.jpg)
+![Mael atmos ficha](../../imagens/personagens/jogadores/mael/mael-atmos-ficha.jpg)

@@ -11,7 +11,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 
 - **Coronado City** — Metrópole autônoma erguida sobre Morro Bay; a história começa aqui, em novembro de 1997. [[cenario|Cenário]]
 - **Gangue dos Quatro** — NSA, CIA, FBI e DEA; controlam as rodovias federais, onde a Constituição dos Estados Unidos está suspensa. [[cenario|Cenário]]
-- **Megacorporações (Arasaka, Militech, Biotechnica, Petrochem)** — Corporações que tentam ampliar seu controle dentro de Coronado City; as tradicionais tratam mutantes como "Ativos Biológicos" ou "Propriedade Intelectual". [[cenario|Cenário]] [[faccoes|Facções]]
+- **Megacorporações (Arasaka, Militech, Biotechnica, Petrochem)** — Corporações que tentam ampliar seu controle dentro de Coronado City; as tradicionais tratam mutantes como "Ativos Biológicos" ou "Propriedade Intelectual". [[cenario|Cenário]] [[faccoes/index|Facções]]
 - **Night City** — Nome que Coronado City passa a ter depois da morte do prefeito Richard Night. [[cenario|Cenário]]
 - **Richard Night** — Prefeito de Coronado City, no fim do segundo mandato quando a história começa. [[cenario|Cenário]]
 
@@ -22,22 +22,22 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Homo superior** — Termo do vocabulário da X-Corp para os portadores do Gene X. [[faccoes/corps/x-corp|X-Corp]]
 - **Os esquecidos** — Outro nome dado aos Morlocks. [[faccoes/nomades/morlocks|Morlocks]]
 - **Os invisíveis** — Como os Morlocks são chamados; vivem no subsolo e permanecem invisíveis aos bancos de dados. [[faccoes/nomades/morlocks|Morlocks]]
-- **Portadores do Gene X** — Quem carrega a mutação; enfrentam estigma, rejeição social e trauma. [[gene-x|Gene X]] [[faccoes|Facções]]
+- **Portadores do Gene X** — Quem carrega a mutação; enfrentam estigma, rejeição social e trauma. [[gene-x|Gene X]] [[faccoes/index|Facções]]
 
 ## Facções e organizações
 
-- **A espécie soberana** — Expressão do Sindicato da Orla / Salvadores. [[faccoes|Facções]]
+- **A espécie soberana** — Expressão do Sindicato da Orla / Salvadores. [[faccoes/index|Facções]]
 - **Aldecaldos** — Clã nômade, entre os clãs antagonizados pela Ouroboros Reclamation nas bordas da Fronteira Leste. [[faccoes/nomades/aldecaldos|Aldecaldos]]
 - **Arasaka** — Megacorporação entre as que tentam ampliar seu controle dentro de Coronado City. [[faccoes/corps/arasaka|Arasaka]]
-- **Ativos Biológicos** — Como as megacorporações tradicionais tratam os mutantes. [[faccoes|Facções]]
-- **Humanity First** — Corporação biotecnológica emergente, ligada a Phoenix Wright Morgan, voltada à vanguarda e à regeneração. [[faccoes|Facções]]
+- **Ativos Biológicos** — Como as megacorporações tradicionais tratam os mutantes. [[faccoes/index|Facções]]
+- **Humanity First** — Corporação biotecnológica emergente, ligada a Phoenix Wright Morgan, voltada à vanguarda e à regeneração. [[faccoes/index|Facções]]
 - **Inquisidores** — Facção religiosa purista do [[locais/vale-do-arrependimento|Vale do Arrependimento]]. [[locais/vale-do-arrependimento|Página do Vale]]
-- **Irmãos de sangue** — Expressão do Sindicato da Orla / Salvadores. [[faccoes|Facções]]
+- **Irmãos de sangue** — Expressão do Sindicato da Orla / Salvadores. [[faccoes/index|Facções]]
 - **Morlocks** — Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis, ligados a Nyx Calder (Nobody); operam em mercados cinzas e agoristas. [[faccoes/nomades/morlocks|Morlocks]]
 - **Nobody** — Nyx Calder, ligada aos Morlocks. [[personagens/npcs/nobody|Nobody]]
-- **Propriedade Intelectual** — Como as megacorporações tradicionais tratam os mutantes. [[faccoes|Facções]]
-- **Salvadores / Sindicato da Orla** — Facção armada e de resistência, ligada a Viktor Hale, com controle energético e hídrico e base no porto industrial. [[faccoes|Facções]]
-- **Scavengers** — Traficantes de orgânicos e glândulas mutantes. [[faccoes|Facções]]
+- **Propriedade Intelectual** — Como as megacorporações tradicionais tratam os mutantes. [[faccoes/index|Facções]]
+- **Salvadores / Sindicato da Orla** — Facção armada e de resistência, ligada a Viktor Hale, com controle energético e hídrico e base no porto industrial. [[faccoes/index|Facções]]
+- **Scavengers** — Traficantes de orgânicos e glândulas mutantes. [[faccoes/index|Facções]]
 - **Senhor X** — Elias Ward, ligado à X-Corp. [[personagens/npcs/senhor-x|Senhor X]]
 - **The Echoes** — Banda de Alec O'Neil, o Eco, formada em Heywood. [[faccoes/marginais/the-echoes|The Echoes]]
 - **Torre X** — Torre da X-Corp no Centro Corporativo. [[faccoes/corps/x-corp|X-Corp]]
@@ -202,4 +202,4 @@ Qualidades relacionadas a recursos, reputação e influência. Podem ser perdida
 
 ## Navegação
 
-[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes|Facções]] · [[locais|Locais]] · [[poderes/index|Poderes]] · [[linha-do-tempo|Linha do tempo]] · [[sessoes/index|Sessões]] · [[personagens/index|Personagens de Jogador]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]]
+[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes/index|Facções]] · [[locais/index|Locais]] · [[poderes/index|Poderes]] · [[linha-do-tempo|Linha do tempo]] · [[sessoes/index|Sessões]] · [[personagens/index|Personagens de Jogador]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]]

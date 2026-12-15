@@ -5,9 +5,9 @@ aliases:
   - suburbio-sul
 ---
 
-O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da [[faccoes/corps/biotechnica|Biotechnica]].
+O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais/index|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da [[faccoes/corps/biotechnica|Biotechnica]].
 
-![Estrada do Vale ao centro, ao longe](../imagens/locais/bairros/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
+![Estrada do Vale ao centro, ao longe](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
 
 ## Do Projeto Eden ao Vale
 
@@ -22,7 +22,7 @@ O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: perife
 
 Diferente das favelas verticais e megatorres de outras periferias, o Vale é um labirinto contínuo de cortiços e sobrados de alvenaria e madeira com no máximo dois andares, sobre os antigos lotes horizontais do Projeto Eden. Famílias numerosas, alta taxa de natalidade, poeira do deserto, criações comunitárias e fumaça de fogões rudimentares. Entre os blocos, hortas comunitárias e pequenos currais de aves, ovinos e cães de guarda, cultivados de forma braçal até as bordas das Terras Baldias.
 
-![Estrada do Vale ao centro](../imagens/locais/bairros/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
+![Estrada do Vale ao centro](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
 
 ## A Ordem da Terra Redimida e os Inquisidores
 
@@ -32,9 +32,9 @@ Os **Inquisidores** são o braço de vigilância e repressão dessa ordem — fa
 
 ## Pontos de interesse
 
-![Abadia central do Vale](../imagens/locais/bairros/vale-do-arrependimento/abadia-central.jpg)
+![Abadia central do Vale](../imagens/locais/vale-do-arrependimento/abadia-central.jpg)
 
-![Igrejinha do Vale](../imagens/locais/bairros/vale-do-arrependimento/igrejinha.jpg)
+![Igrejinha do Vale](../imagens/locais/vale-do-arrependimento/igrejinha.jpg)
 
 - **Monastério de San Kevin** — Maior estrutura isolada do bairro, erguida sobre as fundações do que seria o centro administrativo original de Richard Night, cercada por muros altos de alvenaria. Quartel-general dos Inquisidores, residência do Padre Kevin King e depósito central de grãos e sementes.
 - **Templos da Terra Redimida** — Grandes galpões de teto alto com vigas de aço reciclado: centros de distribuição de rações, tribunais de costumes presididos pelos diáconos e locais de culto obrigatório.
@@ -47,4 +47,4 @@ Joane Aux, noviça infiltrada no monastério, é a testemunha do Vale: quer derr
 
 ## Navegação
 
-[[locais|Locais]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
+[[locais/index|Locais]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
