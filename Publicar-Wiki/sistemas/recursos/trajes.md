@@ -20,9 +20,11 @@ O traje não é apenas a proteção do personagem: mais do que [[sistemas/resolu
 | 4  | Blindado       | 24  |   4    |  6  |
 | 5  | Pesado         | 30  |   5    |  7  |
 
-O **VA** entra na [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|equação matriz de dano]] do sistema de combate. O efeito mecânico do **Volume** está em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume|Regras de Carga e Volume]] e não é redefinido aqui. O **PV** representa o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para criar e manter o traje. Manter o traje é sustentar o patamar; quem cai abaixo do PV requisito não sustenta mais o traje naquele nível de qualidade: ele decai.
-
-O **NT** numera os níveis de 0 a 5 e serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou faixa (ex.: traje silencioso só em NT 0 a 2).
+- **NT:** numera os níveis de 0 a 5 e serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou faixa (ex.: traje silencioso só em NT 0 a 2).
+- **Nível de Traje:** nome de cada patamar na escala de NT 0 a 5.
+- **VA:** entra na [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|equação matriz de dano]] do sistema de combate.
+- **Volume:** efeito mecânico em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume|Regras de Carga e Volume]], não redefinido aqui.
+- **PV:** [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para criar e manter o traje; manter o traje é sustentar o patamar, e quem cai abaixo do PV requisito não sustenta mais o traje naquele nível de qualidade: ele decai.
 
 ## Qualidade
 
