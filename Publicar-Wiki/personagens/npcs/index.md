@@ -8,6 +8,7 @@ aliases:
 Personagens não jogadores com página na wiki.
 
 - [[personagens/npcs/bart|Bart]]
+- [[personagens/npcs/bastien-valois|Bastien Valois]]
 - [[personagens/npcs/elastic-girl|Elastic Girl]]
 - [[personagens/npcs/graves|Graves]]
 - [[personagens/npcs/inkeyes|Inkeyes]]
@@ -24,4 +25,4 @@ Personagens não jogadores com página na wiki.
 
 ## Navegação
 
-[[index|Voltar ao início]] · [[faccoes|Facções]] · [[sessoes/index|Sessões]]
+[[index|Voltar ao início]] · [[faccoes/index|Facções]] · [[sessoes/index|Sessões]]
