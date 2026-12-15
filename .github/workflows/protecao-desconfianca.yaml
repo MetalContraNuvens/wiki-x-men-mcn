@@ -1,0 +1,39 @@
+# Proteção `desconfiança` (#407): relatos externos não fecham nem perdem a
+# label sem autorização humana explícita de MetalContraNuvens
+# (`/autorizo-fechar #<número>` comentado na própria issue).
+#
+# Limitação honesta da plataforma: o GitHub NÃO impede atomicamente o
+# fechamento por quem tem permissão de escrita. Este workflow reage ao evento
+# e reabre/repõe a label automaticamente, comentando o motivo — é reversão
+# automática, não bloqueio absoluto. github-actions[bot] nunca autoriza.
+name: Proteção desconfiança
+
+on:
+  issues:
+    types: [closed, unlabeled]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: protecao-desconfianca-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  proteger:
+    if: ${{ github.repository == 'MetalContraNuvens/wiki-x-men-mcn' && github.actor != 'github-actions[bot]' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Aplicar proteção
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/protecao-desconfianca.mjs
