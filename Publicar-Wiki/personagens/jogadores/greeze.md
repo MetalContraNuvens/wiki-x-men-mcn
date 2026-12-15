@@ -6,8 +6,6 @@ aliases:
   - "Greeze"
 ---
 
-# Greeze
-
 ![Greeze](../../imagens/personagens/dejavu/dejavu-perfil-topo.jpeg)
 
 Greeze nasceu em uma família disfuncional no estado do Colorado, onde desde cedo aprendeu que lares não são necessariamente sinônimo de segurança. Sua vida mudou definitivamente quando sua irmã, Marianne Calder, foi rejeitada pela própria família após sua transição. Diante da incapacidade dos pais de aceitá-la, Greeze tomou uma decisão irreversível: abandonou o lar junto com ela, rompendo não apenas com sua casa, mas com qualquer noção idealizada de família tradicional.

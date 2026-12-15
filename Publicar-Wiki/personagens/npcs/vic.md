@@ -3,8 +3,6 @@ title: Vic
 aliases: []
 ---
 
-# Vic
-
 ![Vic](../../imagens/personagens/npcs/vic/vic-bg.png)
 
 > [!note]- Lore

@@ -6,8 +6,6 @@ aliases:
   - "Sofia"
 ---
 
-# Sofia Holloway
-
 ![Capa de NEON nº 1](../../imagens/personagens/neon/hq-neon-1-capa.jpg)
 
 Sofia Holloway sempre foi conhecida por sua teimosia. Aos quinze anos, ela é o tipo de garota que não aceita um "não" como resposta e que discute até conseguir o que quer - uma característica que deixa seus pais, Ricardo e Helena Holloway, completamente exaustos. Mas nem sempre foi assim.

@@ -5,7 +5,7 @@ aliases:
   - "facções"
 ---
 
-# Facções em disputa
+## Facções em disputa
 
 ## Aldecaldos
 

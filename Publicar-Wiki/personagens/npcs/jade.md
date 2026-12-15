@@ -3,8 +3,6 @@ title: Jade
 aliases: []
 ---
 
-# Jade
-
 ![Jade](../../imagens/personagens/npcs/jade/jade-armazem.png)
 
 > [!note]- Lore

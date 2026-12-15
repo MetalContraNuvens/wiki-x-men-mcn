@@ -3,8 +3,6 @@ title: Tritão
 aliases: []
 ---
 
-# Tritão
-
 ![Tritão](../../imagens/personagens/npcs/tritao/tritao-bg.png)
 
 ![Tritão](../../imagens/personagens/npcs/tritao/tritao-office.png)

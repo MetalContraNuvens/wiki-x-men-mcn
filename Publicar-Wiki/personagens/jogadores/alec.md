@@ -6,8 +6,6 @@ aliases:
   - "Alec O’Neil"
 ---
 
-# Alexander “Alec” O’Neil
-
 ## O Eco de Coronado
 
 ### I. Subfrequência (Subfrequency) | 1984 – 1990

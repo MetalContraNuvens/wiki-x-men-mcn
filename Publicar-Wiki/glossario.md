@@ -5,8 +5,6 @@ aliases:
   - "glossário"
 ---
 
-# Glossário
-
 Referência central dos termos da campanha. Cada entrada traz uma definição curta nas palavras da própria página de origem e um link para ela. Só entram aqui termos definidos em página já publicada; termos em disputa não são tratados como canônicos.
 
 ## Cenário e campanha
@@ -98,7 +96,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Fadiga** — Penalidade cumulativa de –1 em todos os testes; limite igual à graduação em Vigor; pode ser aceita para ignorar penalidades por 1 rodada. [[sistemas/resolucao-de-cenas/combate|Combate]]
 - **Ferimentos** — Barra de vitalidade (1× Vigor); o dano excedente à Saúde converte-se em Ferimentos. [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Combate]]
 - **Iniciativa** — Ordem de ação no turno de combate, com critérios de desempate e efeitos por Graus de Sucesso. [[sistemas/resolucao-de-cenas/combate|Combate]]
-- **Lesões** — Camada mais grave de desgaste físico; o dano excedente pode converter-se em Lesões. [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor---1|Combate]]
+- **Lesões** — Camada mais grave de desgaste físico; o dano excedente pode converter-se em Lesões. [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Combate]]
 - **Movimento Passivo (MOV)** — Deslocamento base por ação: 3m + (Atletismo + Correr) / 2. [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|Combate]]
 - **Saúde** — Barra de vitalidade (3× Vigor); absorve o Dano Líquido na proporção 1:1; ao zerar, o combatente cai inconsciente. [[sistemas/resolucao-de-cenas/combate#barra-de-saúde-3x-vigor|Combate]]
 - **VA (Valor de Armadura)** — Valor que reduz o dano: Dano Líquido = Dano – VA. [[sistemas/resolucao-de-cenas/combate|Combate]]
@@ -125,9 +123,9 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Cego (Nível III)** — Você é incapaz enxergar. [[sistemas/defeitos/lista-de-desvantagens#cego|Lista de Desvantagens]]
 - **Cicatriz Horrenda (Nível II)** — Você carrega uma horrenda cicatriz ou um defeito físico em um lugar difícil de esconder, que inibe. [[sistemas/defeitos/lista-de-desvantagens#cicatriz-horrenda|Lista de Desvantagens]]
 - **Claustrofobia (Nível II)** — Você tem um medo irracional de espaços fechados ou confinados, que pode desencadear reações extremas. [[sistemas/defeitos/lista-de-desvantagens#claustrofobia|Lista de Desvantagens]]
-- **DEPENDENTE DE TECNOLOGIA - CONTROLE DE PULSOS ELÉTRICOS (Nível III)** — Dependente de Tecnologia: Você é dependente de tecnologia. [[sistemas/defeitos/lista-de-desvantagens#dependente-de-tecnologia---controle-de-pulsos-elétricos|Lista de Desvantagens]]
+- **DEPENDENTE DE TECNOLOGIA - CONTROLE DE PULSOS ELÉTRICOS (Nível III)** — Dependente de Tecnologia: Você é dependente de tecnologia. [[sistemas/defeitos/lista-de-desvantagens#dependente-de-tecnologia-controle-de-pulsos-elétricos|Lista de Desvantagens]]
 - **Dependência de Vínculo (Nível II)** — Você é dependente de algo ou alguém que não consegue ficar afastado nem por alguns minutos. [[sistemas/defeitos/lista-de-desvantagens#dependência-de-vínculo|Lista de Desvantagens]]
-- **DEPENDÊNCIA VITAL - LONGEVIDADE (Nível III)** — Dependencia Vital: O que deveria ser imortalidade tornou-se uma corrida contra a própria biologia, e você depende de um coquetel medicinal constante para manter as engrenagens girando. [[sistemas/defeitos/lista-de-desvantagens#dependência-vital---longevidade|Lista de Desvantagens]]
+- **DEPENDÊNCIA VITAL - LONGEVIDADE (Nível III)** — Dependencia Vital: O que deveria ser imortalidade tornou-se uma corrida contra a própria biologia, e você depende de um coquetel medicinal constante para manter as engrenagens girando. [[sistemas/defeitos/lista-de-desvantagens#dependência-vital-longevidade|Lista de Desvantagens]]
 - **Despersonalização (Nível III)** — Sentimento de desconexão do próprio corpo ou mente, como se você fosse um observador externo das suas ações. [[sistemas/defeitos/lista-de-desvantagens#despersonalização|Lista de Desvantagens]]
 - **Dificuldade de Fala (Nível II)** — Talvez você seja gago, tenha a lingua presa ou outra dificuldade de fala. [[sistemas/defeitos/lista-de-desvantagens#dificuldade-de-fala|Lista de Desvantagens]]
 - **Escritor Aflito (Nível II)** — Você teme pelo que vão persar ao ler seus textos, como se fossem registros do que se passa em sua cabeça e que podem te comprometer de alguma forma. [[sistemas/defeitos/lista-de-desvantagens#escritor-aflito|Lista de Desvantagens]]
@@ -141,13 +139,13 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Hábito Perturbador (Nível II)** — Você tem uma compulsão incomum, um hábito que as outras pessoas acham enervante/nojento/repulsivo. [[sistemas/defeitos/lista-de-desvantagens#hábito-perturbador|Lista de Desvantagens]]
 - **Impulsivo (Nível II)** — Você age por impulso; sofre um Gatilho até utilizar a manobra que sacia seu impulso pela primeira vez. [[sistemas/defeitos/lista-de-desvantagens#impulsivo|Lista de Desvantagens]]
 - **Inimigo [nome do inimigo] (Nível I)** — Você tem um inimigo mortal, um individuo que sente total desprezo por você, quer você mereça isto ou não. [[sistemas/defeitos/lista-de-desvantagens#inimigo-nome-do-inimigo|Lista de Desvantagens]]
-- **INSTINTOS SUPRIMIDOS - SUPER INTELIGÊNCIA (Nível III)** — Instintos Suprimidos: Você não possui instintos, cada decisão sua é totalmente racional o que te atrapalha nas função mais basica de operar seu corpo. [[sistemas/defeitos/lista-de-desvantagens#instintos-suprimidos---super-inteligência|Lista de Desvantagens]]
+- **INSTINTOS SUPRIMIDOS - SUPER INTELIGÊNCIA (Nível III)** — Instintos Suprimidos: Você não possui instintos, cada decisão sua é totalmente racional o que te atrapalha nas função mais basica de operar seu corpo. [[sistemas/defeitos/lista-de-desvantagens#instintos-suprimidos-super-inteligência|Lista de Desvantagens]]
 - **Intolerante (Nível II)** — Você incapaz de tolerar ideias, culturas ou comportamentos que considera inadequados. [[sistemas/defeitos/lista-de-desvantagens#intolerante|Lista de Desvantagens]]
 - **Invejado (Nível III)** — Seu sucesso e influência chamaram a atenção, mas não no bom sentido. [[sistemas/defeitos/lista-de-desvantagens#invejado|Lista de Desvantagens]]
 - **Limitação Física (Nível II)** — Você sente dores ao se esforçar muito em uma atividade física. [[sistemas/defeitos/lista-de-desvantagens#limitação-física|Lista de Desvantagens]]
 - **Maneta (Nível III)** — Você perdeu uma mão ou um braço em uma luta ou acidente. [[sistemas/defeitos/lista-de-desvantagens#maneta|Lista de Desvantagens]]
 - **Medroso (Nível II)** — Você não tem coragem. [[sistemas/defeitos/lista-de-desvantagens#medroso|Lista de Desvantagens]]
-- **MENTE DESLOCADA - CONTROLE CEREBRAL (Nível III)** — Parte dos seus pensamentos se formam foram do seu corpo. [[sistemas/defeitos/lista-de-desvantagens#mente-deslocada---controle-cerebral|Lista de Desvantagens]]
+- **MENTE DESLOCADA - CONTROLE CEREBRAL (Nível III)** — Parte dos seus pensamentos se formam foram do seu corpo. [[sistemas/defeitos/lista-de-desvantagens#mente-deslocada-controle-cerebral|Lista de Desvantagens]]
 - **Mente Fraca (Nível II)** — Você é fraco, de pouco empenho, ânimo ou força moral. [[sistemas/defeitos/lista-de-desvantagens#mente-fraca|Lista de Desvantagens]]
 - **Mudo (Nível III)** — Quer tenha nascido desta forma ou sido mutilado mais tarde, você é incapaz de falar. [[sistemas/defeitos/lista-de-desvantagens#mudo|Lista de Desvantagens]]
 - **Narcolepsia Reativa (Nível II)** — Você dorme reativamente em situações de estresse. [[sistemas/defeitos/lista-de-desvantagens#narcolepsia-reativa|Lista de Desvantagens]]
@@ -178,12 +176,12 @@ Qualidades relacionadas a recursos, reputação e influência. Podem ser perdida
 - **CASCA GROSSA** — Você é um veterano das ruas ou de guerras corporativas. [[sistemas/qualidades/fortuna#casca-grossa|Qualidades Fortuna]]
 - **CAÇADOR DE RECOMPENSAS** — Você tem acesso ao banco de dados da polícia e sabe quem é procurado, por quanto e por quem. [[sistemas/qualidades/fortuna#caçador-de-recompensas|Qualidades Fortuna]]
 - **CELEBRIDADE** — Sua presença aumenta o valor da sua Corporação/Facção/Família. [[sistemas/qualidades/fortuna#celebridade|Qualidades Fortuna]]
-- **CEO GLOBAL / REI DO CRIME** — Você é o topo da cadeia alimentar (Saburo, Presidente dos EUA). [[sistemas/qualidades/fortuna#ceo-global--rei-do-crime|Qualidades Fortuna]]
+- **CEO GLOBAL / REI DO CRIME** — Você é o topo da cadeia alimentar (Saburo, Presidente dos EUA). [[sistemas/qualidades/fortuna#ceo-global-rei-do-crime|Qualidades Fortuna]]
 - **CONTATOS** — Você tem informantes em áreas específicas. [[sistemas/qualidades/fortuna#contatos|Qualidades Fortuna]]
 - **CORP** — Você utiliza o peso do seu sobrenome, cargo e conhecimento do protocolo para oprimir o interlocutor socialmente. [[sistemas/qualidades/fortuna#corp|Qualidades Fortuna]]
 - **DEVOTO** — Você acredita cegamente na Causa (seja Deus, a Evolução Mutante ou a Pureza Humana). [[sistemas/qualidades/fortuna#devoto|Qualidades Fortuna]]
 - **DIVA** — Você não é apenas bonito; você acumulou admiradores que se inspiram em você. [[sistemas/qualidades/fortuna#diva|Qualidades Fortuna]]
-- **EXECUTIVO CHEFE / LÍDER DE GANGUE / LÍDER DE FAMÍLIA** — Você manda no pedaço. [[sistemas/qualidades/fortuna#executivo-chefe--líder-de-gangue--líder-de-família|Qualidades Fortuna]]
+- **EXECUTIVO CHEFE / LÍDER DE GANGUE / LÍDER DE FAMÍLIA** — Você manda no pedaço. [[sistemas/qualidades/fortuna#executivo-chefe-líder-de-gangue-líder-de-família|Qualidades Fortuna]]
 - **INFLUENCIADOR** — Você possui um público interessado no que você tem a dizer e que segue suas recomendações. [[sistemas/qualidades/fortuna#influenciador|Qualidades Fortuna]]
 - **INVESTIDOR** — Você vive de renda, ações da bolsa ou lavagem de dinheiro eficiente. [[sistemas/qualidades/fortuna#investidor|Qualidades Fortuna]]
 - **JURAMENTADO** — Você fez um voto solene (Voto de Silêncio, Código Bushido, Juramento à Bandeira). [[sistemas/qualidades/fortuna#juramentado|Qualidades Fortuna]]

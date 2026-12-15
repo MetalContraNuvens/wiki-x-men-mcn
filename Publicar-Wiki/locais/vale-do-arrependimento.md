@@ -5,8 +5,6 @@ aliases:
   - suburbio-sul
 ---
 
-# Vale do Arrependimento
-
 O Vale do Arrependimento é o Subúrbio Sul de Coronado City: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da Biotechnica.
 
 ![Estrada do Vale ao centro, ao longe](../imagens/locais/bairros/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)

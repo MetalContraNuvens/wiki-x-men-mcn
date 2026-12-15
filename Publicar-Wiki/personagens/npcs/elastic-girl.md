@@ -4,8 +4,6 @@ description: Lin Mei, jovem mutante resgatada do tráfico humano e novata em int
 aliases: []
 ---
 
-# Elastic Girl
-
 ![Elastic Girl](../../imagens/personagens/npcs/elastic-girl/elastic-girl-lore.jpg)
 
 Lin Mei, também chamada de Lian, tem 19 anos, nasceu em 1978 e veio da Província de Henan / Hong Kong, na China. É apátrida, sem documentação civil nos NEUA, e hoje é novata em integração na [[faccoes/corps/x-corp|X-Corp]], morando na ala estudantil da Torre X.

@@ -4,8 +4,6 @@ description: Personagens de jogador e NPCs da campanha, separados.
 aliases: []
 ---
 
-# Personagens
-
 ## [[personagens/jogadores/index|Personagens de Jogador]]
 
 Protagonistas da campanha, com as lores liberadas para leitura na wiki.

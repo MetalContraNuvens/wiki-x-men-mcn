@@ -5,8 +5,6 @@ aliases:
   - "Poderes"
 ---
 
-# Poderes
-
 Lore dos fenômenos e forças manipulados pelos mutantes — o que a força é, como se manifesta e o que faz com o mundo. A técnica de cada mutante e a história de cada portador ficam nas páginas dos personagens.
 
 - [[poderes/forca-escarlate|Força Escarlate]] — entropia livre que edita matéria e probabilidades; manipulada por [[personagens/jogadores/dante|Dante Alighieri]] através da Sobrescrita Entrópica.

@@ -5,8 +5,6 @@ aliases:
   - "Sonhar"
 ---
 
-# Mundo dos Sonhos
-
 O Mundo dos Sonhos — o Sonhar — é o fenômeno: uma camada subjacente da realidade, um Espaço Onírico que funciona como uma rede maleável conectando todos os sonhadores. Não é um simples refúgio mental nem o sonho privado de uma pessoa só: é um lugar, com regras próprias, onde os sonhos de pessoas diferentes se encontram.
 
 A técnica de quem o manipula tem outro nome. **Oniromancia** — Soberania e Projeção Onírica — é o que [[personagens/jogadores/nala|Nala Wayland]] (Oneira) faz, por meio do [[gene-x|Gene X]], para manipular o Sonhar. Esta página é sobre o fenômeno, não sobre a técnica nem sobre a biografia de quem a usa.

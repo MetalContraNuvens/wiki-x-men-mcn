@@ -5,8 +5,6 @@ aliases:
   - "Padrão de Vida"
 ---
 
-# 💎 Padrão de Vida
-
 Em Coronado City (1997), a tecnologia de vigilância é artificialmente cara. **A X-Corp** manipula o mercado para garantir que câmeras portáteis e comunicação instantânea sejam luxos da elite, dificultando que o cidadão comum registre provas da existência Mutante.
 
 ## O Cálculo do Padrão de Vida (PV)

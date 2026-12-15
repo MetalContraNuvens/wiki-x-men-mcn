@@ -4,8 +4,6 @@ description: A escala corporativa de Coronado City — Megacorps no topo, Corpor
 aliases: []
 ---
 
-# Entidades Ascendentes
-
 Nem toda corporação de Coronado City pesa o mesmo. A escala corporativa tem três degraus: as **Megacorps** no topo; as **Corporações Ascendentes**, ou só **Ascendentes**, subindo e disputando virar megacorp; e, abaixo delas, o resto — empresa comum.
 
 ## Megacorps

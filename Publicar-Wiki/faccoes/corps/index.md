@@ -4,8 +4,6 @@ description: Corporações de Coronado City com página própria.
 aliases: []
 ---
 
-# Corps
-
 Corporações de Coronado City com página própria.
 
 - [[faccoes/corps/arasaka|Arasaka]]

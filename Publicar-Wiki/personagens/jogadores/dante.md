@@ -6,8 +6,6 @@ aliases:
   - "Dante"
 ---
 
-# Dante Alighieri
-
 ## O Homem do Outdoor
 
 <details>

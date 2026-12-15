@@ -4,8 +4,6 @@ description: "Lista pública de qualidades de Habilidade disponíveis para compr
 aliases: ["Sistemas/Qualidades Habilidade"]
 ---
 
-# [SISTEMA] ⚡ Qualidades Habilidade
-
 ---
 
 Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / Coronado City 1997. Cada qualidade traz sua definição e seus requisitos; as mecânicas seguem a referência original.

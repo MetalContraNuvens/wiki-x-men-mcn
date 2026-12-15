@@ -4,8 +4,6 @@ description: Mutante da X-Corp e suas personas.
 aliases: []
 ---
 
-# Mímica
-
 ![Mímica](../../imagens/personagens/npcs/mimica/mimica-cara-limpa.jpg)
 
 Mutante ligada à [[faccoes/corps/x-corp|X-Corp]], guia da Área X e mentora de nivelamento na Torre X. Atua sob personas diferentes conforme a missão.

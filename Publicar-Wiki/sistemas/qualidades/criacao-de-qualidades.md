@@ -6,15 +6,13 @@ aliases:
   - "sistemas/qualidades/criação-de-qualidades"
 ---
 
-# [SISTEMA] 🧬 Criação de Qualidades
-
 ---
 
 Diretrizes de criação e evolução de qualidades e poderes mutantes (Gene X). Esta página reúne a filosofia de design, a arquitetura da Raiz do poder, a estrutura dos níveis de evolução, as regras de requisitos por categoria e os horizontes de expansão.
 
 ---
 
-### I. FILOSOFIA DE DESIGN E ONTOLOGIA DO GENE X
+## I. FILOSOFIA DE DESIGN E ONTOLOGIA DO GENE X
 
 O sistema de Poderes Mutantes (Gene X) rege a manifestação de capacidades sobre-humanas no cenário. A criação e o desenvolvimento de qualquer dom mutante devem obedecer a um modelo funcional padronizado (**Delta-Design**), garantindo simetria mecânica, coerência narrativa e sustentabilidade do jogo.
 
@@ -24,16 +22,16 @@ O sistema de Poderes Mutantes (Gene X) rege a manifestação de capacidades sobr
 
 ---
 
-### II. ARQUITETURA DA RAIZ DO PODER (NÍVEL 1 — O DESPERTAR)
+## II. ARQUITETURA DA RAIZ DO PODER (NÍVEL 1 — O DESPERTAR)
 
 A **Raiz do Poder** é o núcleo biológico e conceitual da mutação. É a única seção que documenta o funcionamento orgânico amplo e as limitações do dom.
 
-#### 1. Requisitos e Ancoragem
+### 1. Requisitos e Ancoragem
 
 - **Requisito Biológico:** Vinculação a um personagem mutante e gatilho emocional/traumático de despertar.
 - **Desvantagem Obrigatória:** Declaração de uma Desvantagem Nível III composta por três Defeitos (ex: Gatilho de Frustração, Guarda Baixa em Defesa de Combate/Intriga, ou Inabilidade mecânica).
 
-#### 2. Benefícios Passivos Inatos (O Tríptico de Herança)
+### 2. Benefícios Passivos Inatos (O Tríptico de Herança)
 
 Toda Raiz de Poder concede, para uma Especialidade central associada à sua manifestação (ex: _Dedicação_, _Coragem_, _Charme_, _Incitar_, _Lógica_, _Pesquisa_, _Vitalidade_):
 
@@ -42,7 +40,7 @@ Toda Raiz de Poder concede, para uma Especialidade central associada à sua mani
 - **Bônus Fixo:** Bônus numérico fixo de +2 no resultado final de todas as rolagens ativas da especialidade-chave.
 - **Exclusividade dos Poderes:** apenas qualidades de Poderes concedem estes benefícios — o 5º GS e a expansão do teto de dados (+3, +7 ou +15). Nenhuma outra categoria de qualidade concede 5º GS ou expande o teto de dados.
 
-#### 3. Mecânica de Execução Base
+### 3. Mecânica de Execução Base
 
 - **Ativação e Economia de Ações:** Definição clara do tipo de ação exigido para conjurar ou manter o poder (ex: _Ação Primária do Tipo Saque_, _Ação Primária do Tipo Foco_, _Fala Complexa_, _Reação de Foco_).
 - **Teste de Ativação:** Combinação padronizada de `Atributo + Especialidade` confrontada contra a Defesa do alvo ou contra uma Dificuldade estática baseada na escala do efeito pretendido.
@@ -52,7 +50,7 @@ Toda Raiz de Poder concede, para uma Especialidade central associada à sua mani
 
 ---
 
-### III. ESTRUTURAÇÃO DOS NÍVEIS DE EVOLUÇÃO (ÁRVORE DE EXPANSÃO)
+## III. ESTRUTURAÇÃO DOS NÍVEIS DE EVOLUÇÃO (ÁRVORE DE EXPANSÃO)
 
 A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expansão que se encadeiam em uma árvore hierárquica. A passagem de um nível para o outro exige a validação de pré-requisitos mecânicos e conceituais.
 
@@ -75,25 +73,25 @@ A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expan
     └─ Atributo Requisito (7)
 ```
 
-#### 1. Nível 2 — Expansão Tática Funcional
+### 1. Nível 2 — Expansão Tática Funcional
 
 - **Propósito:** Altera a forma de aplicação do poder básico na cena imediata, concede mobilidade alternativa, permite mover/ancorar o efeito ou introduz novas manobras de combate/intriga.
 - **Pré-requisitos Padrão:** `Raiz do Poder` + `Especialidade Requisito (1B ou 2B)` ou `Atributo Requisito (Graduação 4 ou 5)`.
 - **Escopo Mecânico:** Adiciona novas opções de ação sem alterar a escala cósmica do dom.
 
-#### 2. Nível 3 — Expansão Vetorial e Escalar
+### 2. Nível 3 — Expansão Vetorial e Escalar
 
 - **Propósito:** Amplia vertiginosamente o alcance espacial, permite afetar múltiplos alvos em rede, atua através de planos dimensionais ou introduz a capacidade de desestabilizar/estabilizar o nexo causal de ações alheias.
 - **Pré-requisitos Padrão:** `Nível 2 Específico` + `Especialidade Requisito (3B)` + `Atributo Intermediário (Graduação 6)`.
 - **Escopo Mecânico:** Interfere na estrutura da cena ampla e impõe modificadores diretos nas regras de espaço, tempo e probabilidade.
 
-#### 3. Nível 4 — Transcendência e Soberania
+### 3. Nível 4 — Transcendência e Soberania
 
 - **Propósito:** Representa o ápice da evolução biológica do Gene X. O mutante passa a dobrar a malha da realidade local, funde múltiplas etapas de ação em um único movimento contínuo ou impõe controle permanente/incondicional sobre o elemento manipulado.
 - **Pré-requisitos Padrão:** `Nível 3 Específico` + `Especialidade Requisito (4B)` + `Atributo Teto (Graduação 7)`.
 - **Escopo Mecânico:** Quebra as barreiras de conservação de energia e exige salvaguardas rigorosas contra a anulação sumária dos desafios do jogo.
 
-#### 4. Regra de Requisitos: Patamares, Cadeia e Incentivo de Efeito
+### 4. Regra de Requisitos: Patamares, Cadeia e Incentivo de Efeito
 
 - **Definição de nível:** O nível de uma Qualidade de Expansão é a quantidade de Legados na cadeia necessária para obtê-la. Ex.: VENTOS INDOMÁVEIS é nível 4 porque exige Ventos da Revolta, Valente, Bravura Indomável e ela mesma (4 Legados).
 - **Nível 1 (Raiz):** exige apenas a Desvantagem do poder.
@@ -114,7 +112,7 @@ A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expan
     - **Escalonamento por cadeia:** [[sistemas/qualidades/fortuna#sinistro|SINISTRO]] exige Atletismo/Manipulação 4 e Intimidar 1B; [[sistemas/qualidades/fortuna#casca-grossa|CASCA GROSSA]], que exige [[sistemas/qualidades/fortuna#sinistro|SINISTRO]], sobe o patamar para Atletismo 5 e Resistência 2B.
     - **Exceções das Sociais:** [[sistemas/qualidades/sociais#carismático|CARISMÁTICO]] exige Persuasão 3 e Manipulação 3, abaixo do patamar usual — exceção válida somente nas qualidades Sociais. [[sistemas/qualidades/fortuna#atraente|ATRAENTE]] transforma B em D em duas especialidades de Intriga (Charme ou Seduzir) sem exigir 1B nelas, como algumas qualidades Sociais; fora das Sociais, transformar B em D exige a qualidade R1 e o Mínimo 1B, como em [[sistemas/qualidades/habilidades#memória-eidética|MEMÓRIA EIDÉTICA]].
 
-#### 5. Regra por Categoria: Raízes, Habilidades e Marciais
+### 5. Regra por Categoria: Raízes, Habilidades e Marciais
 
 - **A categoria determina a regra:** a categoria de uma qualidade determina qual regra de requisito se aplica a ela. As categorias relevantes incluem Qualidades de Poder, Herança, Habilidades e Marciais, entre outras.
 - **Duas raízes:** apenas Qualidades de Poder ou de Herança podem ter duas raízes, ou seja, exigir 2 qualidades diferentes como pré-requisito. As demais qualidades podem exigir mais de um atributo ou especialidade, mas nunca duas qualidades como requisito — a árvore de qualidades é linear (cada qualidade tem no máximo uma qualidade pré-requisito).
@@ -129,9 +127,9 @@ A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expan
 
 ---
 
-### IV. MODIFICADORES AD-HOC
+## IV. MODIFICADORES AD-HOC
 
-#### Filtros e Membranas Ad-Hoc
+### Filtros e Membranas Ad-Hoc
 
 Para evitar a poluição de novas qualidades na ficha quando o jogador deseja apenas forçar o poder a agir contra sua natureza básica, aplica-se o sistema de **Modificadores Situacionais de Dificuldade**:
 
@@ -141,11 +139,11 @@ Para evitar a poluição de novas qualidades na ficha quando o jogador deseja ap
 
 ---
 
-### V. HORIZONTES DE EXPANSÃO
+## V. HORIZONTES DE EXPANSÃO
 
 Este capítulo reúne as mecânicas de expansão dos níveis avançados (Nível 2 e superiores) nas árvores de poderes mutantes. Tais mecânicas expandem os limites da ficha sem violar a estabilidade do sistema base.
 
-#### 1. Atribuição de Outras Especialidades (Multidisciplinaridade do Dom)
+### 1. Atribuição de Outras Especialidades (Multidisciplinaridade do Dom)
 
 Nenhum Poder Mutante está restrito a operar exclusivamente com a especialidade-chave definida em sua Raiz (Nível 1). Em níveis de evolução 2 ou superiores, o poder pode expandir seu escopo para abrigar **outras especialidades**, concedendo a elas os mesmos privilégios do Tríptico de Herança (+2 de Bônus Fixo no teste e +3 no Teto de Dados de Idade).
 
@@ -156,7 +154,7 @@ Nenhum Poder Mutante está restrito a operar exclusivamente com a especialidade-
 
 ---
 
-#### 2. Expansão Escalonada do Teto de Dados de Idade
+### 2. Expansão Escalonada do Teto de Dados de Idade
 
 Quando um personagem atinge patamares elevados de maestria ou canalização energética, os limites humanos de idade tornam-se insuficientes para representar o volume de dados do Gene X. Caso a Raiz ou nível anterior já conceda o bônus de **+3 no Teto de Dados de Idade**, a árvore de evolução pode introduzir qualidades de ampliação do teto em níveis superiores:
 
@@ -167,7 +165,7 @@ A expansão do teto de dados é exclusiva de qualidades de Poderes: nenhuma outr
 
 ---
 
-#### 3. Expansão do Bônus Numérico (Sinergia de Atributos)
+### 3. Expansão do Bônus Numérico (Sinergia de Atributos)
 
 Em estágios avançados de controle, o bônus fixo inato de +2 no resultado final do teste pode ser substituído ou potencializado pela **Sinergia Dinâmica de Atributos/Especialidades**.
 
@@ -178,7 +176,7 @@ Em estágios avançados de controle, o bônus fixo inato de +2 no resultado fina
 
 ---
 
-#### 4. Qualidades de Controle (Rerrolagem Estratégica de Sucessos)
+### 4. Qualidades de Controle (Rerrolagem Estratégica de Sucessos)
 
 No ecossistema do Gene X, a obtenção do 5º Grau de Sucesso (GS) ou picos massivos de sucesso pode desencadear devastação indesejada, colapso de infraestrutura, danos colaterais a aliados ou gatilhos automáticos de sobrecarga biológica. Para contornar esse excesso, o sistema introduz as **Qualidades de Controle de Frequência**.
 

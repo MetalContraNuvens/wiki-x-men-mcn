@@ -4,8 +4,6 @@ description: "Lista pública de qualidades de Fortuna disponíveis para compra (
 aliases: ["Qualidades", "Sistemas/Qualidades Fortuna"]
 ---
 
-# [SISTEMA] 💎 Qualidades Fortuna
-
 ---
 
 Qualidades relacionadas a recursos, reputação e influência. Elas podem ser perdidas se você falir, for demitido ou tiver sua reputação destruída.
@@ -67,7 +65,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Sistema:_ Receba bônus de +2 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] se tiver Atletismo 4, e +2 na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]] se tiver Manipulação 4 — tendo os dois, recebe o bônus nas duas. Contudo, subtraia metade do seu Atletismo dos testes de **Mesclar-se** (Você tem "cara de problema").
 >
-> _Perda:_ Se sofrer [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor---1|Lesão grave]] ou se seu total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimento]]/Estresse for maior que 3 (parece fraco/quebrado).
+> _Perda:_ Se sofrer [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão grave]] ou se seu total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimento]]/Estresse for maior que 3 (parece fraco/quebrado).
 >
 > ### CASCA GROSSA
 >
@@ -185,7 +183,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Sistema:_ Pode fazer um teste entrópico de **Status com Reputação** para ganhar +5 em testes de competição esportiva. Receba **+1 Nível de PV** para cada duas graduações na Especialidade Requerida (Máximo PV 7 - Elite Local).
 >
-> _Perda:_ [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor---1|Lesão Vorpal]] ou banimento da liga.
+> _Perda:_ [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão Vorpal]] ou banimento da liga.
 >
 > ### CAÇADOR DE RECOMPENSAS
 >

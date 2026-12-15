@@ -6,8 +6,6 @@ aliases:
   - "Phoenix"
 ---
 
-# Phoenix Wright Morgan
-
 <details>
 <summary>0–18 anos (1916–1934) — Origem</summary>
 
@@ -266,7 +264,7 @@ Agarrou o homem pelo braço — fisicamente — e o levou até a porta. A segura
 Na saída, a garçonete agradeceu. Nash disse "não foi nada".
 Mas naquela noite, escreveu no diário:
 
-# Dilema do Controle #7
+## Dilema do Controle #7
 
 Tenho o poder de intervir sem ser notado. De corrigir injustiças sem consequências. De fazer o mundo melhor sem que ninguém saiba.
 Mas se eu fizer, estou tirando a liberdade de alguém. Mesmo que seja a liberdade de ser escroto.
@@ -476,7 +474,7 @@ Não era mais só ler. Era escrever. Ele tinha acabado de alterar o estado emoci
 
 Ele escreveu no caderno:
 
-# Dilema do Controle #14
+## Dilema do Controle #14
 
 Posso alterar o estado emocional de qualquer pessoa num raio de 5 metros com contato físico. Posso apagar memórias recentes. Posso induzir medo, calma, obediência temporária.
 Não fiz desde Helena. Mas sei que posso.

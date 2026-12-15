@@ -5,8 +5,6 @@ aliases:
   - locais-de-coronado-city
 ---
 
-# Locais
-
 Locais de Coronado City que aparecem nas sessões publicadas ou nos arquivos de cânone aprovados. Cada local traz uma descrição curta e o link para a fonte — a sessão publicada ou o arquivo de cânone no repositório x-men-rpg. Nenhum local foi inventado e nenhum local está sem fonte.
 
 > **Lacuna:** as sessões S02E05–S02E16 ainda não estão publicadas e por isso os locais que só aparecem nelas não estão aqui. Serão acrescentados quando as sessões forem publicadas.

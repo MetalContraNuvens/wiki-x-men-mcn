@@ -3,8 +3,6 @@ title: Otto
 aliases: []
 ---
 
-# Otto
-
 ![Otto](../../imagens/personagens/npcs/otto/otto.jpg)
 
 > [!note]- Lore

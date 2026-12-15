@@ -6,8 +6,6 @@ aliases:
   - "Marianne"
 ---
 
-# Marianne Calder
-
 Guilherme Calder nasceu em Nova York, no Lower East Side. Desde muito cedo, porém, sempre se identificou como mulher — uma certeza íntima que nunca encontrou espelho no mundo ao redor. As palavras faltavam, mas o sentimento era claro.
 
 As cores foram seu primeiro idioma.

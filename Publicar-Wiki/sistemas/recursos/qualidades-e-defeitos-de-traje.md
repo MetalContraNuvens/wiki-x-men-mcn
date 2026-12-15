@@ -5,19 +5,15 @@ aliases:
   - "Qualidades e Defeitos de Traje"
 ---
 
-# Qualidades e Defeitos de Traje
-
-## Qualidades de traje
-
 > [!note]- Qualidades de traje
 >
 > ### Camuflado
 >
-> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para não serem notadas. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#-ação-furtiva|AÇÃO FURTIVA]], pelo visual. Pode ser comprado separadamente de [[#silencioso|Silencioso]]; a acumulação na cena é a critério do narrador. **Requisito:** qualquer NT. **Modificador de PV:** 0.
+> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para não serem notadas. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo visual. Pode ser comprado separadamente de [[#silencioso|Silencioso]]; a acumulação na cena é a critério do narrador. **Requisito:** qualquer NT. **Modificador de PV:** 0.
 >
 > ### Silencioso
 >
-> Materiais e articulações que não fazem barulho ao se mover. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#-ação-furtiva|AÇÃO FURTIVA]], pelo som. Pode ser comprado separadamente de [[#camuflado|Camuflado]]; a acumulação na cena é a critério do narrador. **Requisito:** NT 0 a 2. **Modificador de PV:** 0.
+> Materiais e articulações que não fazem barulho ao se mover. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som. Pode ser comprado separadamente de [[#camuflado|Camuflado]]; a acumulação na cena é a critério do narrador. **Requisito:** NT 0 a 2. **Modificador de PV:** 0.
 >
 > ### Intimidador
 >
@@ -25,7 +21,7 @@ aliases:
 >
 > ### Garras
 >
-> Lâminas integradas às mãos do traje. **Sistema:** adiciona a arma "garras", 3 de dano A, na qualidade do traje; recebe Cruel igual a 2× NT; permite causar dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#-agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **Modificador de PV:** +1.
+> Lâminas integradas às mãos do traje. **Sistema:** adiciona a arma "garras", 3 de dano A, na qualidade do traje; recebe Cruel igual a 2× NT; permite causar dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **Modificador de PV:** +1.
 >
 > ### Lâminas Retráteis
 >
@@ -33,7 +29,7 @@ aliases:
 >
 > ### Escorregadio
 >
-> Superfície lisa, sem onde segurar. **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#-libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#-agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **Modificador de PV:** 0.
+> Superfície lisa, sem onde segurar. **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **Modificador de PV:** 0.
 >
 > ### Mira Assistida
 >
@@ -47,8 +43,6 @@ aliases:
 >
 > Blindagem reforçada contra um tipo específico de dano. **Sistema:** +3 VA contra o tipo de dano escolhido. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **Modificador de PV:** +1 a cada duas compras.
 
-## Defeitos de traje
-
 > [!note]- Defeitos de traje
 >
 > ### Chamativo
@@ -61,11 +55,11 @@ aliases:
 >
 > ### Com Pegada
 >
-> O traje oferece onde segurar: alças, saliências, tecido que agarra. **Sistema:** atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra [[sistemas/resolucao-de-cenas/combate#-agarrar|Agarrar]]. Não pode ser adquirido junto com [[#escorregadio|Escorregadio]]. **Requisito:** qualquer NT. **Modificador de PV:** 0.
+> O traje oferece onde segurar: alças, saliências, tecido que agarra. **Sistema:** atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. Não pode ser adquirido junto com [[#escorregadio|Escorregadio]]. **Requisito:** qualquer NT. **Modificador de PV:** 0.
 >
 > ### Sem Elmo
 >
-> O traje não tem elmo/capacete, ou ele foi removido de forma permanente. **Sistema:** efeito permanente de [[sistemas/resolucao-de-cenas/combate#-soltar-parte-de-armadura|⚔ SOLTAR PARTE DE ARMADURA]] sobre a cabeça: −6 de VA permanente e reduz 1 de Volume. **Requisito:** qualquer NT. **Modificador de PV:** −1.
+> O traje não tem elmo/capacete, ou ele foi removido de forma permanente. **Sistema:** efeito permanente de [[sistemas/resolucao-de-cenas/combate#soltar-parte-de-armadura|⚔ SOLTAR PARTE DE ARMADURA]] sobre a cabeça: −6 de VA permanente e reduz 1 de Volume. **Requisito:** qualquer NT. **Modificador de PV:** −1.
 >
 > ### Brechas
 >

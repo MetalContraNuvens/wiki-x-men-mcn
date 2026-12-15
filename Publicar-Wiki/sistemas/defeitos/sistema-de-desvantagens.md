@@ -3,8 +3,6 @@ title: "Sistema de Desvantagens"
 aliases: ["Sistemas/Desvantagens e Defeitos"]
 ---
 
-# Sistema de Desvantagens
-
 ## Conceito
 
 Uma Desvantagem é um conjunto de Defeitos que representam limitações mecânicas e narrativas do personagem. A Desvantagem é interpretativa; o Defeito é mecânico e afeta as rolagens de dado. O nível da Desvantagem é determinado pelo número e pelos tipos de defeitos associados:

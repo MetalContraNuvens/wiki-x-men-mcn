@@ -4,8 +4,6 @@ description: Roxy, Luna, Bia e Nina.
 aliases: []
 ---
 
-# As Cores da Noite
-
 ![As Cores da Noite reunidas](../../imagens/faccoes/marginais/cores-da-noite/reunidas.jpg)
 
 ## Roxy

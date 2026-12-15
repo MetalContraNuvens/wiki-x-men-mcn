@@ -4,8 +4,6 @@ description: "Catálogo de qualidades sociais — Persuasão, Manipulação, Lid
 aliases: ["Sistemas/Qualidades Social"]
 ---
 
-# [SISTEMA] 🎭 Qualidades Sociais
-
 ---
 
 Qualidades relacionadas a interação social, intriga e influência. Elas representam o domínio da palavra, da leitura das pessoas e da presença em Coronado City.

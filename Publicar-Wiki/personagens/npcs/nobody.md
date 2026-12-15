@@ -3,8 +3,6 @@ title: Nobody
 aliases: []
 ---
 
-# Nobody
-
 ![Nobody](../../imagens/personagens/npcs/nobody/nobody-nomade.jpg)
 
 > [!note]- Lore

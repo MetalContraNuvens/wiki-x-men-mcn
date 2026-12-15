@@ -5,7 +5,7 @@ aliases:
   - "cenário"
 ---
 
-# Uma cidade em transformação
+## Uma cidade em transformação
 
 A história começa em novembro de 1997, quando a metrópole autônoma erguida sobre Morro Bay ainda se chama **Coronado City**. Aproxima-se o fim do segundo mandato do prefeito Richard Night, enquanto cresce a ameaça de partilha corporativa. Depois da morte de Night, a cidade passa a se chamar **Night City**; a campanha acompanha uma cronologia que pode avançar para além de 1997.
 

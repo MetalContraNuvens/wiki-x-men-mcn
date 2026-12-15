@@ -5,8 +5,6 @@ aliases:
   - "Sistema de Gravidez"
 ---
 
-# [SISTEMA] 🤰 Sistema de Gravidez
-
 Este sistema define como a gravidez entra em jogo: os limites de fertilidade, o teste de concepção, as características de cada fase da gestação, o parto e os primeiros cuidados com o bebê. As dificuldades citadas seguem a [[sistemas/resolucao-de-cenas/testes#a-escada-de-dificuldade|escada de dificuldade]] dos [[sistemas/resolucao-de-cenas/testes|Testes]].
 
 > [!note]- FERTILIDADE E CONCEPÇÃO
@@ -32,7 +30,7 @@ Este sistema define como a gravidez entra em jogo: os limites de fertilidade, o 
 >
 > A mulher não tem características físicas aparentes: um desavisado pode até mesmo não saber de sua condição, incluindo a própria mulher. A cada semana, um teste de **Vigor com Resistência** de dificuldade **Formidável (12)** será pedido aleatoriamente e deve ser feito. Se falhar, alguns efeitos aparentes da gravidez irão acontecer, como enjoo, tontura e vômitos. A grávida sofre penalidade de **-1 em todos os testes físicos e sociais** pela cena subsequente a esses efeitos.
 >
-> O risco de aborto nessa época é imenso: ao receber 1 [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimento]], a mulher deverá fazer um teste de **Vigor com Resistência** de dificuldade **Formidável (12)** para cada nível de ferimento que receber, ou **Muito Difícil (18)** para cada nível de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor---1|Lesão]]. Caso falhe, acarretará um aborto espontâneo.
+> O risco de aborto nessa época é imenso: ao receber 1 [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimento]], a mulher deverá fazer um teste de **Vigor com Resistência** de dificuldade **Formidável (12)** para cada nível de ferimento que receber, ou **Muito Difícil (18)** para cada nível de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]. Caso falhe, acarretará um aborto espontâneo.
 >
 > ### Meses 4 a 6
 >
@@ -40,13 +38,13 @@ Este sistema define como a gravidez entra em jogo: os limites de fertilidade, o 
 >
 > Nesta fase, a mulher recebe **-1 em todos os testes físicos (exceto Vigor)**, pois a gestação começa a atrapalhar seus movimentos.
 >
-> O risco de aborto começa a diminuir: ao receber 1 [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimento]], a mulher deverá fazer um teste de **Vigor com Resistência** de dificuldade **Desafiador (9)** para cada nível de ferimento que receber, ou **Difícil (15)** para cada nível de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor---1|Lesão]]. Caso falhe, acarretará um aborto espontâneo.
+> O risco de aborto começa a diminuir: ao receber 1 [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimento]], a mulher deverá fazer um teste de **Vigor com Resistência** de dificuldade **Desafiador (9)** para cada nível de ferimento que receber, ou **Difícil (15)** para cada nível de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]. Caso falhe, acarretará um aborto espontâneo.
 >
 > ### Meses 7 a 9
 >
 > Agora é evidente para qualquer um que a mulher está grávida: a barriga aparente é impossível de esconder e as roupas que ela usava antes talvez passem a não caber mais. Nesta fase, a mulher recebe **-1B nos testes físicos (exceto Vigor)**, pois o tamanho da barriga atrapalha completamente seus movimentos, e apenas poderá usar **metade do seu deslocamento normal**.
 >
-> Esta fase é a mais segura para o feto e tem uma regra mais específica: no 7º e no 8º mês, ao receber 1 [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimento]], a mulher deverá fazer um teste de **Vigor com Resistência** de dificuldade **Rotineiro (6)** para cada nível de ferimento que receber, ou **Formidável (12)** para cada nível de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor---1|Lesão]]. Caso falhe, acarretará o início do parto.
+> Esta fase é a mais segura para o feto e tem uma regra mais específica: no 7º e no 8º mês, ao receber 1 [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimento]], a mulher deverá fazer um teste de **Vigor com Resistência** de dificuldade **Rotineiro (6)** para cada nível de ferimento que receber, ou **Formidável (12)** para cada nível de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]. Caso falhe, acarretará o início do parto.
 
 > [!note]- PARTO
 >

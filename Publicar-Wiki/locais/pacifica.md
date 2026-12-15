@@ -4,8 +4,6 @@ description: Antigo projeto de turismo de luxo abandonado após o colapso de 199
 aliases: []
 ---
 
-# Pacífica
-
 ![Costa de Pacífica](../imagens/locais/bairros/pacifica/costa-de-pacifica.jpg)
 
 Pacífica é a diáspora haitiana de Coronado City: uma mancha de concreto inacabado e neon magenta, favela vertical autogovernada e território de Les Fantômes. Geograficamente isolada, é tratada como zona de risco pela NCPD, que raramente cruza suas fronteiras.

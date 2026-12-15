@@ -4,8 +4,6 @@ description: Regras de resolução de cenas.
 aliases: []
 ---
 
-# Resolução de Cenas
-
 Regras de resolução de cenas.
 
 - [[sistemas/resolucao-de-cenas/combate|Combate]]

@@ -5,7 +5,7 @@ aliases:
   - "sistemas/resolução-de-cenas/dificuldade-super-heroica"
 ---
 
-# [SISTEMA] 🎲 Dificuldade Super Heroica (DSH)
+## [SISTEMA] 🎲 Dificuldade Super Heroica (DSH)
 
 ## Dificuldades além do Heroico
 

@@ -4,8 +4,6 @@ description: Acontecimentos da campanha em ordem cronológica dentro da históri
 aliases: ["Cronologia"]
 ---
 
-# Linha do tempo
-
 Acontecimentos da campanha em ordem cronológica **dentro da história**. A história começa em 1997, em Coronado City. As datas indicadas são as datas das sessões (quando cada sessão foi jogada) e seguem a ordem da história; onde a sessão informa uma posição relativa (dia seguinte, mesma manhã, continuidade imediata), isso está indicado na entrada. As datas exatas dentro de 1997 não são informadas pelas sessões, por isso a referência usada aqui é a data da sessão — nenhuma data dentro da história foi inventada.
 
 > **Lacuna:** as sessões S02E04–S02E16 ainda não estão publicadas e por isso não aparecem aqui. Elas serão acrescentadas quando forem publicadas.

@@ -4,8 +4,6 @@ description: Banda de Alec O'Neil, o Eco, formada em Heywood — do ruído under
 aliases: []
 ---
 
-# The Echoes
-
 ![The Echoes](../../imagens/faccoes/marginais/the-echoes/banda-the-echoes.jpg)
 
 Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, nascida no isolamento das sombras periféricas de Heywood. O som dos Echoes é a tentativa de organizar o bombardeio de frequências emocionais de Coronado City em uma voz própria: sintetizadores densos, guitarras viscerais e, depois do hiato, uma sonoridade orgânica e pulsante.

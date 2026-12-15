@@ -4,8 +4,6 @@ description: Listas de defeitos do sistema.
 aliases: []
 ---
 
-# Defeitos
-
 Listas de defeitos do sistema.
 
 - [[sistemas/defeitos/lista-de-desvantagens|Lista de Desvantagens]]

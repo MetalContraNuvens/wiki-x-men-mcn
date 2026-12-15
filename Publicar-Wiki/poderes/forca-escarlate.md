@@ -5,8 +5,6 @@ aliases:
   - "Força Escarlate"
 ---
 
-# Força Escarlate
-
 A **Força Escarlate** é o fenômeno — a força manipulada. **Sobrescrita Entrópica** é a técnica: o que [[personagens/jogadores/dante|Dante Alighieri]] faz ao manipulá-la. Esta página trata do fenômeno, não da biografia do portador.
 
 ## O que é o fenômeno

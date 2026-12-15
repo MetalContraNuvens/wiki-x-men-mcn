@@ -5,8 +5,6 @@ aliases:
   - "npcs"
 ---
 
-# NPCs
-
 Personagens não jogadores com página na wiki.
 
 - [[personagens/npcs/bart|Bart]]

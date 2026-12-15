@@ -3,8 +3,6 @@ title: Teph
 aliases: []
 ---
 
-# Teph
-
 ![Teph](../../imagens/personagens/npcs/teph/teph.jpg)
 
 > [!note]- Lore

@@ -4,8 +4,6 @@ description: Índice público das lores dos personagens jogadores.
 aliases: []
 ---
 
-# Personagens de Jogador
-
 As páginas abaixo reúnem as lores dos personagens jogadores, liberadas para leitura na wiki.
 
 - [[personagens/jogadores/alec|Alexander “Alec” O’Neil]] — frontman de The Echoes, cujo magnetismo de palco encobre uma sensibilidade mutante às emoções.

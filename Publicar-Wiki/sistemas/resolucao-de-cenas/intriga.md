@@ -7,8 +7,6 @@ aliases:
   - "sistemas/resolução-de-cenas/intriga"
 ---
 
-# [SISTEMA] 🎭 Intriga
-
 ---
 
 > [!note]- ESTRUTURA GERAL E FLUXO DA CENA
@@ -422,7 +420,7 @@ aliases:
 >
 > * **Penalidade de Tratamento:** Redigir em Tratamento Solene impõe $-2$ Manobras/hora; Tratamento Formal impõe $-1$ Manobra/hora. Se o resultado de Manobras/hora for $0$, a mensagem não pode ser escrita.
 > * **Restrições:** O remetente não pode utilizar Tratamento Animalesco e rola a perícia `Idioma` no lugar de Persuasão/Manipulação.
-> * **Reação do Destinatário:** Ao ler a mensagem, o destinatário pode aceitar a intriga, **[[sistemas/resolucao-de-cenas/intriga#teimar|Teimar]]** para resistir, ou tentar **[[sistemas/resolucao-de-cenas/intriga#sair-da-intriga--iniciar-combate|Sair da Intriga]]** (substituindo Agilidade+Rapidez por `Idioma + Dedicação` contra Dificuldade Desafiadora 9). Se a mensagem possuir o Tratamento adequado, a intriga nunca é reduzida a menos de 1 turno.
+> * **Reação do Destinatário:** Ao ler a mensagem, o destinatário pode aceitar a intriga, **[[sistemas/resolucao-de-cenas/intriga#teimar|Teimar]]** para resistir, ou tentar **[[sistemas/resolucao-de-cenas/intriga#sair-da-intriga-iniciar-combate|Sair da Intriga]]** (substituindo Agilidade+Rapidez por `Idioma + Dedicação` contra Dificuldade Desafiadora 9). Se a mensagem possuir o Tratamento adequado, a intriga nunca é reduzida a menos de 1 turno.
 >
 > ---
 >

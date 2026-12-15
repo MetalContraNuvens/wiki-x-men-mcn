@@ -5,8 +5,6 @@ aliases:
   - "recursos"
 ---
 
-# Recursos
-
 - [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] — padrão de vida e capital do personagem.
 
 - [[sistemas/recursos/trajes|Trajes]] — trajes e armaduras do personagem.

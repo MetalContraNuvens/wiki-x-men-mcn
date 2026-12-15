@@ -8,8 +8,6 @@ aliases:
 
 ---
 
-# [SISTEMA] 🎲 Testes
-
 ## A rolagem básica e o sistema de dificuldade.
 
 1. O jogador declara a ação.

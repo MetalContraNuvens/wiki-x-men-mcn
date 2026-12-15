@@ -5,8 +5,6 @@ aliases:
   - "sistemas"
 ---
 
-# Sistemas
-
 Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas individuais de qualidades por personagem e poderes mutantes permanecem fora da área pública.
 
 ## Regras disponíveis
