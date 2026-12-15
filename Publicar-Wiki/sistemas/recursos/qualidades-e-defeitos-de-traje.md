@@ -63,6 +63,17 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > Sensores e mira integrada ao traje. **Sistema:** +1B para Tiro Longo. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
 >
+> ### Visões Especiais
+>
+> Visor ou lentes com modos de visão além do olho humano. Pode ser comprada várias vezes, em compras livres: cada compra adiciona uma visão específica e conta como uma qualidade na economia de traços. **Requisito:** qualquer NT.
+>
+> - **Longínqua:** enxerga detalhes a grande distância, como um binóculo integrado ao traje. **PV mínimo:** 4.
+> - **Noturna:** enxerga na escuridão como se fosse penumbra. **PV mínimo:** 5.
+> - **Infravermelha:** enxerga o calor — corpos e objetos quentes mesmo sem luz, e através de fumaça ou neblina — sem cor nem detalhe fino. **PV mínimo:** 5.
+> - **Raio X:** enxerga através de materiais opacos comuns. Blindagem e chumbo bloqueiam, e o Anti-Escaneamento biométrico da [[#máscara|Máscara]] protege contra ela. **PV mínimo:** 6.
+>
+> A lista não é fechada: outra visão específica pode ser comprada pelo mesmo padrão, com o PV mínimo definido na compra — ótica 4, eletrônica 5, tecnologia de elite 6.
+>
 > ### Subcamada de Proteção
 >
 > Uma camada extra de proteção sob a estrutura do traje. **Sistema:** +3 VA. **Requisito:** NT 2 a 4. **PV mínimo:** 4.
