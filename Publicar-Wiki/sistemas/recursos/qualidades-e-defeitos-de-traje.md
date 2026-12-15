@@ -17,7 +17,7 @@ aliases:
 >
 > ### Intimidador
 >
-> O traje impõe presença — silhueta, máscara, símbolos. **Sistema:** permite rolar [[sistemas/resolucao-de-cenas/intriga#coagir|Coagir]] com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
+> O traje impõe presença — silhueta, máscara, símbolos. **Sistema:** permite rolar [Coagir](/sistemas/resolucao-de-cenas/intriga#coagir) com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
 >
 >
 > ### Máscara
