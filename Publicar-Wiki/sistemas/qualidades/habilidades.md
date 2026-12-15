@@ -12,6 +12,20 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 
 > [!note]- ⚡ Gerais
 >
+> ### SORTUDO
+>
+>
+> _Você tem sorte incomum._
+>
+> _Sistema:_ Quando queimar um **PD** para melhorar uma rolagem, além disso, role novamente o mesmo teste com os bônus adicionados. Você escolhe o melhor dentre os dois resultados.
+>
+> ### TALENTOSO
+>
+>
+> _Você tem talento natural com habilidades diversas._
+>
+> _Sistema:_ Escolha três **Especialidades** de três **Atributos** diferentes. Adicione 2 aos resultados do teste escolhido usando estas habilidades. Você pode adquirir esta qualidade várias vezes, de forma que no máximo uma **Especialidade** de cada Atributo receba o benefício desta qualidade.
+>
 > ### ESPECIALISTA EM [ESPECIALIDADE]
 >
 > _Exige uma especialização com 1B_
@@ -26,21 +40,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Você é capaz de ensinar seus alunos com grande facilidade._
 >
-> _Sistema:_ Ao auxiliar seu aluno em uma ação estendida utilizando esta especialização, faça um teste de Persuasão/Manipulação/Lidar com Animais com a especialização escolhida com a mesma dificuldade do teste do aluno. Cada grau de sucesso dá +2 ao resultado do teste do aluno.
->
-> ### SORTUDO
->
->
-> _Você tem sorte incomum._
->
-> _Sistema:_ Quando queimar um **PD** para melhorar uma rolagem, além disso, role novamente o mesmo teste com os bônus adicionados. Você escolhe o melhor dentre os dois resultados.
->
-> ### TALENTOSO
->
->
-> _Você tem talento natural com habilidades diversas._
->
-> _Sistema:_ Escolha três **Especialidades** de três **Atributos** diferentes. Adicione 2 aos resultados do teste escolhido usando estas habilidades. Você pode adquirir esta qualidade várias vezes, de forma que no máximo uma **Especialidade** de cada Atributo receba o benefício desta qualidade.
+> _Sistema:_ Ao auxiliar seu aluno em uma ação estendida utilizando esta especialização, faça um teste de Persuasão/Manipulação/Lidar com Animais com a especialização escolhida com a mesma dificuldade do teste do aluno. Cada [[sistemas/resolucao-de-cenas/testes#graus-de-sucesso-gs|grau de sucesso]] dá +2 ao resultado do teste do aluno.
 >
 
 > [!note]- 🤸 Agilidade
@@ -151,7 +151,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sua sede de conhecimento é insaciável, sempre buscando aprender e se aprofundar em assuntos cultos._
 >
-> _Sistema:_ Ao rolar um teste de **Conhecimento**, receba +1R1 igual a metade da sua graduação em **Conhecimento**. Além disso, você precisa da metade do tempo gasto para definir a dificuldade de uma pesquisa (intriga com livros).
+> _Sistema:_ Ao rolar um teste de **Conhecimento**, receba +1R1 igual a metade da sua graduação em **Conhecimento**. Além disso, você precisa da metade do tempo gasto para definir a dificuldade de uma pesquisa ([[sistemas/resolucao-de-cenas/intriga|intriga]] com livros).
 >
 > ### ESPERTO
 >
@@ -237,6 +237,14 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 
 > [!note]- 🏕️ Sobrevivência
 >
+> ### GUIA NOTURNO
+>
+> _Exige Astronomia 1B_
+>
+> _Você é capaz de se guiar apenas pelas estrelas._
+>
+> _Sistema:_ Você pode fazer um teste de Conhecimento com Orientar-se transformando todos os **B**s em **D**s para se guiar apenas pelo seu noturno. *(Frase truncada na referência — ver issue #93.)*
+>
 > ### SOBREVIVENCIALISTA
 >
 > _Exige Sobrevivência 4_
@@ -252,14 +260,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 > _Sua vasta experiência nos ermos lhe concede vantagens ao atravessar terreno familiar._
 >
 > _Sistema:_ Escolha um tipo de terreno. Você pode transformar os **B**s em **D**s ao testar **Sobrevivência** neste terreno. Além disso, aumente seu **Passivo de Coletar** em um valor igual a sua graduação de **Atletismo**.
->
-> ### GUIA NOTURNO
->
-> _Exige Astronomia 1B_
->
-> _Você é capaz de se guiar apenas pelas estrelas._
->
-> _Sistema:_ Você pode fazer um teste de Conhecimento com Orientar-se transformando todos os **B**s em **D**s para se guiar apenas pelo seu noturno. *(Frase truncada na referência — ver issue #93.)*
 >
 
 > [!note]- 👑 Status
@@ -289,7 +289,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Você consegue se recuperar de ferimentos graves sem ajuda de médicos._
 >
-> _Sistema:_ Você pode ignorar metade das penalidades dos **Ferimentos** (arredondado para cima) e uma **Lesão** (-1D) em seu teste de **Vigor com Vitalidade** para curar-se.
+> _Sistema:_ Você pode ignorar metade das penalidades dos **[[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]** (arredondado para cima) e uma **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]** (-1D) em seu teste de **Vigor com Vitalidade** para curar-se.
 >
 
 > [!note]- 🔥 Vontade
@@ -364,7 +364,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sua valentia transforma qualquer resquício de hesitação em impulso direto de ação._
 >
-> _Sistema:_ Transforme todos os dados bônus de Coragem em dados de teste.
+> _Sistema:_ Transforme todos os dados bônus de **Coragem** em dados de teste.
 >
 > ### DETERMINAÇÃO OBSTINADA
 >
