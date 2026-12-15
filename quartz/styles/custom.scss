@@ -198,7 +198,7 @@ article table td {
 }
 
 /* Transcrições de sessão: preserva as quebras de linha do Markdown */
-body[data-slug^="sessões/"] article p {
+body[data-slug^="sessoes/"] article p {
   white-space: pre-line;
 }
 
@@ -231,27 +231,37 @@ body[data-slug^="sessões/"] article p {
   background: color-mix(in srgb, var(--secondary) 15%, transparent);
 }
 
-/* Tabela da página /sessões/: ícone do YouTube sozinho, sem a seta de link externo */
-body[data-slug="sessões/index"] td a.external img[src*="simpleicons.org"] + svg.external-icon {
-  display: none;
+/* Tabela da página /sessoes/: ícone do YouTube e seta de link externo na
+   mesma linha, sem quebra (o slug é sem acento; a regra antiga mirava
+   "sessões/index" e nunca casava — #399). */
+body[data-slug="sessoes/index"] td a.external {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  white-space: nowrap;
+}
+
+body[data-slug="sessoes/index"] td a.external img {
+  margin: 0;
+  vertical-align: middle;
 }
 
 /* Catálogo de Desvantagens: compacto dentro da entrada, espaçado entre entradas */
-body[data-slug="sistemas/lista-de-desvantagens"] article h3 {
+body[data-slug="sistemas/defeitos/lista-de-desvantagens"] article h3 {
   margin-top: 2.75rem;
   margin-bottom: 0.2rem;
 }
 
-body[data-slug="sistemas/lista-de-desvantagens"] article h3 + p,
-body[data-slug="sistemas/lista-de-desvantagens"] article h3 + ul {
+body[data-slug="sistemas/defeitos/lista-de-desvantagens"] article h3 + p,
+body[data-slug="sistemas/defeitos/lista-de-desvantagens"] article h3 + ul {
   margin-top: 0.2rem;
 }
 
-body[data-slug="sistemas/lista-de-desvantagens"] article h3 + p {
+body[data-slug="sistemas/defeitos/lista-de-desvantagens"] article h3 + p {
   margin-bottom: 0.2rem;
 }
 
-body[data-slug="sistemas/lista-de-desvantagens"] article p + ul {
+body[data-slug="sistemas/defeitos/lista-de-desvantagens"] article p + ul {
   margin-top: 0.2rem;
 }
 
@@ -1234,4 +1244,146 @@ article details:not(.note-properties)[open] > summary::before {
 
 article [hidden] {
   display: none !important;
+}
+
+/* ===== UX 2/4 (#399): responsividade, tabelas, cabeçalhos e âncoras =====
+   Regras centralizadas (estrutura, não página): valem para toda a wiki. */
+
+/* Tabelas: caber no contêiner sem cortar colunas nem estourar a página.
+   Antes: margin/padding de 1rem/1.5rem + min-width:75px por célula + fonte
+   mono faziam a tabela de Padrão de Vida medir 827px num contêiner de
+   630px (1280px de viewport) e a 5ª tabela de Combate 603px em 596px.
+   Agora a tabela ocupa 100% do contêiner, as células quebram palavras
+   longas só quando necessário (overflow-wrap:anywhere + hifenização) e o
+   respiro interno é menor. Em telas estreitas, tabela larga rola dentro
+   do próprio contêiner (focável por teclado),
+   nunca empurrando a página. */
+.table-container {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.table-container > table {
+  width: 100%;
+  margin: 1rem 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.table-container th,
+.table-container td {
+  min-width: 0;
+  padding: 0.35rem 0.5rem;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+article table td {
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+article table th {
+  white-space: normal;
+  line-height: 1.35;
+}
+
+/* Imagem dentro de célula não herda a margem de figura do artigo. */
+article td img {
+  margin: 0;
+  vertical-align: middle;
+}
+
+@media all and (max-width: 800px) {
+  .table-container > table {
+    width: max-content;
+    min-width: 100%;
+    max-width: none;
+  }
+
+  .table-container th,
+  .table-container td {
+    min-width: 6.5rem;
+  }
+}
+
+/* Coluna direita vazia (páginas de pasta/índice): colapsa e devolve a
+   largura ao centro, em vez de reservar 320px em branco. */
+.page > #quartz-body > .right.sidebar:empty {
+  display: none;
+}
+
+@media all and (min-width: 1200px) {
+  .page > #quartz-body:has(> .right.sidebar:empty) {
+    grid-template-columns: 320px minmax(0, 1fr) 0;
+  }
+}
+
+/* Sumário com altura útil em páginas longas: ocupa o espaço livre da
+   coluna direita e rola por dentro, sem empurrar gráfico/backlinks. */
+.sidebar.right .toc {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.sidebar.right ul.toc-content.overflow {
+  overflow-y: auto;
+  min-height: 0;
+}
+
+/* Metadados colados no botão "Solicitar ajuste" (antes: margem do <p> +
+   0.75rem do botão somavam um vão excessivo). */
+.content-meta {
+  margin-bottom: 0.25rem;
+}
+
+.solicitar-ajuste {
+  margin: 0.25rem 0 0.75rem;
+}
+
+.copy-session {
+  margin: 0.25rem 0;
+}
+
+/* Título do callout é o <h2> da seção (transformer #399): sem as margens
+   e o filete de h2 do corpo; o visual continua o do callout. */
+.callout > h2.callout-title {
+  margin: 0;
+  padding: 1rem 0;
+  border-bottom: none;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+[saved-theme="dark"] .callout > h2.callout-title {
+  border-bottom: none;
+}
+
+/* Foco visível no título do callout (operável por teclado, #399). */
+.callout > .callout-title:focus-visible {
+  outline: 2px solid var(--tertiary);
+  outline-offset: 2px;
+}
+
+/* Pílulas de link interno quebrando de linha: fundo acompanha cada linha
+   em vez de cortar no meio da pílula. */
+a.internal {
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Datas sem quebra em listagens e metadados. */
+.content-meta time,
+body[data-slug="sessoes/index"] td:first-child,
+body[data-slug="sessoes/index"] th:first-child {
+  white-space: nowrap;
+}
+
+/* Âncoras de título: o "#" decorativo não empurra o título para fora em
+   telas estreitas. */
+h1[id] > a[href^="#"],
+h2[id] > a[href^="#"],
+h3[id] > a[href^="#"],
+h4[id] > a[href^="#"] {
+  margin: 0 0.25rem;
 }

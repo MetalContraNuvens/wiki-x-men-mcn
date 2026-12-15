@@ -8,7 +8,9 @@ html {
   scroll-behavior: smooth;
   text-size-adjust: none;
   overflow-x: hidden;
-  width: 100vw;
+  // 100% (não 100vw): 100vw inclui a barra de rolagem e gerava ~15px de
+  // overflow horizontal na home e em /locais/pacifica (#399).
+  width: 100%;
 
   @media all and ($mobile) {
     scroll-padding-top: 4rem;
@@ -292,7 +294,7 @@ a {
     & .center,
     & footer {
       max-width: 100%;
-      min-width: 100%;
+      min-width: 0;
       margin-left: auto;
       margin-right: auto;
       @media all and ($tablet) {
