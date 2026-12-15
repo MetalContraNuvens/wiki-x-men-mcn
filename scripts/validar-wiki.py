@@ -33,6 +33,10 @@ Sai com código != 0 e lista `arquivo:linha: mensagem` quando encontra:
 - slug de página fora do padrão minúsculo sem acento
   (`^[a-z0-9]+(-[a-z0-9]+)*$` por componente do caminho);
 - sessão fora do padrão só-código (`sessoes/sNN eNN.md`, sem título);
+- hashtag acidental em texto corrido (classe `#409-E` da #403 e
+  hashtags isoladas com letra), via `scripts/verificar-hashtags.py`
+  — exceções documentadas lá (código, links, âncoras, referência
+  numérica pura, notação de dados `#D`/`+#B`/`+#R1`);
 - wikilink com pipe sem escape dentro de linha de tabela
   (`[[alvo|rótulo]]` em célula quebra a renderização e vira texto cru;
   o correto é `[[alvo\\|rótulo]]`).
@@ -45,6 +49,7 @@ o aviso mantém a órfã visível sem bloquear o trabalho. Imagens soltas
 na raiz de `imagens/` são staging não publicado e são ignoradas.
 """
 
+import importlib.util
 import re
 import sys
 import unicodedata
@@ -64,6 +69,16 @@ IMG_HTML_RE = re.compile(r"<img\b[^>]*\bsrc=\"([^\"]+)\"", re.IGNORECASE)
 ID_RE = re.compile(r"\bid=\"([^\"]+)\"")
 INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif", ".jfif"}
+
+
+def _load_hashtag_checker():
+    """Carrega verificar-hashtags.py (mesmo diretório) — fonte única da
+    regra de hashtag acidental (#403/#408/#474)."""
+    path = Path(__file__).resolve().parent / "verificar-hashtags.py"
+    spec = importlib.util.spec_from_file_location("verificar_hashtags", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 def slugify_heading(text):
@@ -172,6 +187,8 @@ def main(argv):
     if not root.is_dir():
         print(f"erro: diretório de conteúdo não encontrado: {root}", file=sys.stderr)
         return 2
+
+    hashtag_checker = _load_hashtag_checker()
 
     errors = []      # (arquivo, linha, mensagem)
     warnings = []
@@ -320,6 +337,12 @@ def main(argv):
                 err(rel, 1, f"alias {alias!r} slugifica para o caminho da "
                             f"própria página ({key!r}): o redirect "
                             "sobrescreve o conteúdo (loop)")
+
+        # --- hashtags acidentais (#403/#408/#474) -----------------------
+        for lineno, token, _ctx in hashtag_checker.find_in_lines(page.lines):
+            err(rel, lineno,
+                f"hashtag acidental {token} (escapar como \\{token} "
+                "ou declarar em `tags:` no frontmatter)")
 
         is_qualidades = (key.startswith("sistemas/qualidades/")
                          and Path(key).name != "criacao-de-qualidades")
