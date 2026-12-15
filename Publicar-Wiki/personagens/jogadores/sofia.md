@@ -6,7 +6,7 @@ aliases:
   - "Sofia"
 ---
 
-![Capa de NEON nº 1](../../imagens/personagens/neon/hq-neon-1-capa.jpg)
+![Capa de NEON nº 1](../../imagens/personagens/jogadores/sofia/hq-neon-1-capa.jpg)
 
 Sofia Holloway sempre foi conhecida por sua teimosia. Aos quinze anos, ela é o tipo de garota que não aceita um "não" como resposta e que discute até conseguir o que quer - uma característica que deixa seus pais, Ricardo e Helena Holloway, completamente exaustos. Mas nem sempre foi assim.
 Quando criança, Sofia era a filha perfeita para uma família corporativa. Aos oito anos, ela já demonstrava uma habilidade impressionante com números, conseguindo organizar as finanças domésticas dos Holloway com uma precisão que surpreendia até mesmo Helena, uma advogada corporativa brilhante especializada em direito empresarial. Aos dez anos, Sofia fez algo que cimentou sua reputação como prodígio: ela auxiliou Ricardo a fazer um investimento massivo na [[faccoes/corps/petrochem|Petrochem]], a corporação de importação e exportação onde ele trabalhava. O investimento foi tão bem-sucedido que impulsionou a carreira de Ricardo, eventualmente levando-o à posição de CEO.
@@ -78,7 +78,7 @@ Daniel e Sofia sempre tiveram aquela dinâmica clássica de irmãos: ele a provo
 > Ela vê a hipocrisia de sua situação - vive confortavelmente graças ao sucesso corporativo de seu pai, protegida das duras realidades que a maioria dos cidadãos de Coronado City enfrenta, enquanto critica o sistema que lhe proporciona essa segurança. Mas ela está começando a entender que a mudança não vem de dentro do sistema - vem de pessoas dispostas a serem diferentes, a recusarem o caminho fácil, mesmo quando isso significa decepcionando aqueles que amam.
 > Por enquanto, isso terá que ser suficiente.
 
-![Ficha de Sofia Holloway — Neon](../../imagens/personagens/neon/sofia-neon-ficha.jpg)
+![Ficha de Sofia Holloway — Neon](../../imagens/personagens/jogadores/sofia/sofia-neon-ficha.jpg)
 
 ## Sessões em que aparece
 

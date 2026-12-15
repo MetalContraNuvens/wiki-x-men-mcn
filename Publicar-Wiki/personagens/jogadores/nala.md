@@ -6,9 +6,9 @@ aliases:
   - "Nala"
 ---
 
-![Nala Wayland — Oneira](../../imagens/personagens/oneira/nala-oneira-ficha.jpg)
+![Nala Wayland — Oneira](../../imagens/personagens/jogadores/nala/nala-oneira-ficha.jpg)
 
-![Capa de ONEIRA nº 1](../../imagens/personagens/oneira/hq-oneira-1-capa.jpg)
+![Capa de ONEIRA nº 1](../../imagens/personagens/jogadores/nala/hq-oneira-1-capa.jpg)
 
 Desde muito cedo, Nala Wayland aprendeu que o silêncio não era vazio.
 Era convite.

@@ -4,7 +4,7 @@ description: Antigo projeto de turismo de luxo abandonado após o colapso de 199
 aliases: []
 ---
 
-![Costa de Pacífica](../imagens/locais/bairros/pacifica/costa-de-pacifica.jpg)
+![Costa de Pacífica](../imagens/locais/pacifica/costa-de-pacifica.jpg)
 
 Pacífica é a diáspora haitiana de [[cenario|Coronado City]]: uma mancha de concreto inacabado e neon magenta, favela vertical autogovernada e território de Les Fantômes. Geograficamente isolada, é tratada como zona de risco pela NCPD, que raramente cruza suas fronteiras.
 
@@ -20,7 +20,7 @@ A infraestrutura é inteiramente baseada em "gatos" de eletricidade e sistemas d
 
 O epicentro social é o Centro Educacional Toussaint, o CET: uma escola de ponta que sofreu cortes orçamentários terminais, mas continua operando, com o pátio onde a comunidade se reúne ([[sessoes/2a-temporada/s02e25|S02E25]]).
 
-![Centro Educacional Toussaint](../imagens/locais/bairros/pacifica/centro-educacional-toussant.jpg)
+![Centro Educacional Toussaint](../imagens/locais/pacifica/centro-educacional-toussant.jpg)
 
 Pacífica é o coração da resistência cultural haitiana na cidade: o dialeto kreyòl, a tecnologia pirata e o misticismo vodu se fundem numa barreira contra o controle corporativo. Para o Centro Corporativo, o bairro é um "erro estatístico" e um ninho de pirataria. Os moradores se veem de outro jeito: como fantasmas, invisíveis para o sistema, mas donos da própria realidade sob a luz magenta.
 
