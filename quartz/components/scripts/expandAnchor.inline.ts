@@ -10,11 +10,22 @@
  */
 function expandAncestorsForId(id: string) {
   if (!id) return
-  let target: HTMLElement | null = null
+  let decoded = id
   try {
-    target = document.getElementById(decodeURIComponent(id))
+    decoded = decodeURIComponent(id)
   } catch {
-    target = document.getElementById(id)
+    // hash malformado: usa como veio
+  }
+  let target: HTMLElement | null = document.getElementById(decoded)
+  if (!target) {
+    // Âncora antiga (#399): ids gerados antes da limpeza traziam hífens
+    // extras dos emojis (#-soltar-parte-de-armadura, #iniciativa-de-combate-,
+    // #barra-de-lesões-vigor---1). Tenta a forma normalizada para o link
+    // antigo continuar resolvendo.
+    const normalizado = decoded.replace(/-{2,}/g, "-").replace(/^-+|-+$/g, "")
+    if (normalizado && normalizado !== decoded) {
+      target = document.getElementById(normalizado)
+    }
   }
   if (!target) return
   let el: HTMLElement | null = target

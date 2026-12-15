@@ -66,7 +66,9 @@ IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
 
 def slugify_heading(text):
     """Slug de âncora estilo GitHub/Quartz: minúsculo, acento mantido,
-    pontuação removida, cada espaço vira hífen."""
+    pontuação removida, cada espaço vira hífen. Depois, a limpeza do
+    transformer SemanticaEAncoras (#399): sem hífens repetidos e sem
+    hífen no início/fim (os que sobravam dos emojis do título)."""
     text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)          # imagem
     text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)       # link md
     text = re.sub(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]",
@@ -81,7 +83,8 @@ def slugify_heading(text):
         elif ch.isspace():
             out.append("-")
         # demais caracteres (pontuação, emoji) somem
-    return "".join(out)
+    slug = re.sub(r"-{2,}", "-", "".join(out))
+    return slug.strip("-")
 
 
 

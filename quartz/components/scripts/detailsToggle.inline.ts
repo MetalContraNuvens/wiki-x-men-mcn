@@ -12,7 +12,10 @@
  * - <details> cujo <summary> já é o título (Phoenix, Lista de
  *   Desvantagens): o chevron vem do CSS (summary::before); nada a fazer
  *   aqui além de sincronizar o estado quando outro script abre/fecha.
- * - Callouts: o chevron vai para antes do título via CSS (custom.scss).
+ * - Callouts: o chevron vai para antes do título via CSS (custom.scss) e
+ *   o título (<h2> da seção, #399) é operável por teclado — foco,
+ *   Enter/Espaço alterna, aria-expanded sincronizado. Antes só o clique
+ *   do mouse abria o grupo.
  */
 function setupDetailsToggle() {
   const article = document.querySelector("article")
@@ -64,5 +67,46 @@ function setupDetailsToggle() {
   }
 }
 
+function setupTableKeyboard() {
+  // Tabela larga rola dentro do .table-container em telas estreitas;
+  // focável, o teclado alcança o conteúdo fora da área visível (#399).
+  // O contêiner é criado pelo plugin de página na renderização, por isso
+  // o tabindex entra aqui e não no transformer.
+  for (const container of Array.from(document.querySelectorAll(".table-container"))) {
+    if (!container.hasAttribute("tabindex")) container.setAttribute("tabindex", "0")
+  }
+}
+
+function setupCalloutKeyboard() {
+  const article = document.querySelector("article")
+  if (!article) return
+  for (const callout of Array.from(article.querySelectorAll(".callout.is-collapsible"))) {
+    const title = callout.querySelector(":scope > .callout-title") as HTMLElement | null
+    if (!title || title.dataset.calloutKeyboard) continue
+    title.dataset.calloutKeyboard = "true"
+    title.setAttribute("tabindex", "0")
+    const sync = () =>
+      title.setAttribute(
+        "aria-expanded",
+        callout.classList.contains("is-collapsed") ? "false" : "true",
+      )
+    title.addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault()
+        // Reusa o handler de clique do plugin de callouts (alterna a classe
+        // e a altura do conteúdo) em vez de duplicar a lógica aqui.
+        title.click()
+      }
+    })
+    // Sincroniza quando o estado muda por clique, teclado ou ExpandAnchor.
+    new MutationObserver(sync).observe(callout, { attributes: true, attributeFilter: ["class"] })
+    sync()
+  }
+}
+
 document.addEventListener("nav", setupDetailsToggle)
+document.addEventListener("nav", setupCalloutKeyboard)
+document.addEventListener("nav", setupTableKeyboard)
 setupDetailsToggle()
+setupCalloutKeyboard()
+setupTableKeyboard()

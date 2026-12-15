@@ -10,6 +10,7 @@ import {
 import DarkDefault from "./quartz/components/DarkDefault"
 import { QuartzComponent } from "./quartz/components/types"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes"
+import { SemanticaEAncoras } from "./quartz/plugins/transformers/semantica-e-ancoras"
 
 const config = await loadQuartzConfig()
 
@@ -65,6 +66,12 @@ export const layout = {
     ]),
   ),
 }
+
+// Transformer local (#399): ids de título limpos (sem hífens de emoji),
+// título do callout como <h2> da seção e contêiner de tabela focável.
+// Entra no fim da lista: roda depois do GFM (que gera os ids), do sumário
+// (file.data.toc) e do crawl-links (hrefs já resolvidos), corrigindo os três.
+config.plugins.transformers = [...config.plugins.transformers, SemanticaEAncoras()]
 
 config.plugins.emitters = config.plugins.emitters.map((emitter) =>
   emitter.name === "PageTypeDispatcher"
