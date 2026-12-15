@@ -39,7 +39,8 @@ assert.match(ux, /uxNormalizar/);
 assert.match(css, /no-match:not\(\.ux-traduzido\)/);
 assert.match(css, /\.breadcrumb-element p/);
 assert.match(ux, /link\.textContent = "Início"/);
-assert.match(ptbr, /itens nesta pasta/);
+assert.match(ptbr, /itens nesta pasta/)
+assert.match(ux, /itens nesta pasta/);
 assert.doesNotMatch(ptbr, /items neste arquivo/);
 assert.match(css, /white-space: nowrap/);
 assert.doesNotMatch(css, /overflow-wrap: anywhere/);
