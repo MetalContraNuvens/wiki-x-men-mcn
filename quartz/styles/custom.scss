@@ -714,7 +714,8 @@ article details:not(.note-properties)[open] > summary::before {
   font-weight: 600;
 }
 
-.solicitar-ajuste-dialogo textarea {
+.solicitar-ajuste-dialogo textarea,
+.solicitar-ajuste-imagem-url {
   width: 100%;
   box-sizing: border-box;
   padding: 0.55rem;
@@ -726,7 +727,8 @@ article details:not(.note-properties)[open] > summary::before {
   resize: vertical;
 }
 
-.solicitar-ajuste-dialogo textarea:focus-visible {
+.solicitar-ajuste-dialogo textarea:focus-visible,
+.solicitar-ajuste-imagem-url:focus-visible {
   outline: 2px solid var(--secondary);
   outline-offset: 1px;
 }
@@ -838,13 +840,15 @@ article details:not(.note-properties)[open] > summary::before {
   color: var(--cp-yellow);
 }
 
-[saved-theme="dark"] .solicitar-ajuste-dialogo textarea {
+[saved-theme="dark"] .solicitar-ajuste-dialogo textarea,
+[saved-theme="dark"] .solicitar-ajuste-imagem-url {
   border-color: var(--cp-border);
   border-radius: 0;
   background: var(--light);
 }
 
-[saved-theme="dark"] .solicitar-ajuste-dialogo textarea:focus-visible {
+[saved-theme="dark"] .solicitar-ajuste-dialogo textarea:focus-visible,
+[saved-theme="dark"] .solicitar-ajuste-imagem-url:focus-visible {
   outline-color: var(--cp-cyan);
 }
 

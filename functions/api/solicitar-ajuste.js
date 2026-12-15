@@ -22,6 +22,7 @@ export const LIMITS = {
   descricaoMin: 10,
   descricaoMax: 4000,
   trechoMax: 1000,
+  imagemUrlMax: 500,
   tituloMax: 200,
   corpoMaxBytes: 16384,
   rateMax: 5,
@@ -95,6 +96,29 @@ export function urlSegura(valor, hostRequisicao) {
   }
 }
 
+/**
+ * Link de imagem sugerido (#427, proposta do Roque): só https, sem
+ * credenciais embutidas, até o limite. O servidor NÃO busca a URL — ela
+ * entra na issue como texto inerte; download/validação/publicação só depois
+ * da aprovação editorial, pelo fluxo normal de imagens da wiki.
+ * Retorna "" (ausente), a URL normalizada ou null (inválida).
+ */
+export function imagemUrlSegura(valor) {
+  if (valor === undefined || valor === null) return ""
+  if (typeof valor !== "string") return null
+  const bruto = valor.trim()
+  if (!bruto) return ""
+  if (bruto.length > LIMITS.imagemUrlMax) return null
+  try {
+    const u = new URL(bruto)
+    if (u.protocol !== "https:" || u.username || u.password) return null
+    const normalizada = u.toString()
+    return normalizada.length <= LIMITS.imagemUrlMax ? normalizada : null
+  } catch {
+    return null
+  }
+}
+
 export function montarIssue(dados, submissionId, commitSha) {
   const titulo = `[Relato externo] ${resumoTitulo(dados.descricao)}`
   const linhas = [
@@ -119,6 +143,18 @@ export function montarIssue(dados, submissionId, commitSha) {
   ]
   if (dados.trecho) {
     linhas.push("", "### Trecho selecionado pelo visitante", "", blocoCodigo(dados.trecho))
+  }
+  if (dados.imagemUrl) {
+    linhas.push(
+      "",
+      "### Link de imagem sugerido pelo visitante",
+      "",
+      blocoCodigo(dados.imagemUrl),
+      "",
+      "Texto inerte: o servidor não buscou a URL. Se o relato for aprovado, baixar",
+      "manualmente, validar tipo/tamanho, remover EXIF e publicar pelo fluxo normal",
+      "de imagens da wiki — nunca incorporar o link externo direto na página.",
+    )
   }
   linhas.push(
     "",
@@ -156,10 +192,17 @@ export function validarPayload(payload, hostRequisicao) {
   if (trechoBruto.length > LIMITS.trechoMax) {
     return { erro: `O trecho passa do limite de ${LIMITS.trechoMax} caracteres.` }
   }
+  const imagemUrl = imagemUrlSegura(payload.imagemUrl)
+  if (imagemUrl === null) {
+    return {
+      erro: `O link da imagem precisa ser um endereço https válido, com até ${LIMITS.imagemUrlMax} caracteres.`,
+    }
+  }
   return {
     dados: {
       descricao,
       trecho: trechoBruto,
+      imagemUrl,
       tituloPagina: typeof payload.titulo === "string" ? payload.titulo : "",
       url: urlSegura(payload.url, hostRequisicao),
       slug: typeof payload.slug === "string" ? payload.slug : "",
@@ -197,7 +240,9 @@ export async function rateLimitExcedido(ip, agora = Date.now()) {
 /** Chave de idempotência: mesmo texto, mesma página, mesmo visitante. */
 export async function chaveIdempotencia(dados, ip) {
   const ipHash = await hashTexto(`solicitar-ajuste:${ip || "sem-ip"}`)
-  return hashTexto(`dedupe:${ipHash}\n${dados.url}\n${dados.descricao}\n${dados.trecho}`)
+  return hashTexto(
+    `dedupe:${ipHash}\n${dados.url}\n${dados.descricao}\n${dados.trecho}\n${dados.imagemUrl ?? ""}`,
+  )
 }
 
 /**

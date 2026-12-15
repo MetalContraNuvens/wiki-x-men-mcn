@@ -369,5 +369,57 @@ await teste("14. montagem da issue preserva histórico/decisão e não vaza infr
   assert.ok(!/token|secret|203\.0\.113/i.test(issue.body))
 })
 
+await teste("15. link de imagem https válido entra inerte na issue (#427)", async () => {
+  const reg = []
+  const imagemUrl = "https://exemplo.com/arte/nala.png?x=1"
+  const resp = await handleRequest(req({ ...valido, imagemUrl }), env, { fetchFn: fetchOk(reg) })
+  assert.equal(resp.status, 201)
+  const corpo = reg[0].corpo.body
+  assert.match(corpo, /### Link de imagem sugerido pelo visitante/)
+  assert.ok(corpo.includes("```text\n" + imagemUrl + "\n```"), "URL em bloco de código, sem embed")
+  assert.match(corpo, /o servidor não buscou a URL/)
+  assert.ok(!corpo.includes("!["), "sem embed de imagem")
+  // sem link: seção não aparece
+  const reg2 = []
+  await handleRequest(req(valido), env, { fetchFn: fetchOk(reg2) })
+  assert.ok(!reg2[0].corpo.body.includes("Link de imagem sugerido"))
+})
+
+await teste("16. link de imagem inválido é rejeitado sem criar issue (#427)", async () => {
+  const reg = []
+  const invalidos = [
+    "http://exemplo.com/a.png",
+    "javascript:alert(1)",
+    "data:image/png;base64,AAAA",
+    "//exemplo.com/a.png",
+    "não é url",
+    "https://usuario:senha@exemplo.com/a.png",
+    "https://exemplo.com/" + "a".repeat(LIMITS.imagemUrlMax),
+    12345,
+  ]
+  for (const imagemUrl of invalidos) {
+    const resp = await handleRequest(req({ ...valido, imagemUrl }), env, { fetchFn: fetchOk(reg) })
+    assert.equal(resp.status, 422, String(imagemUrl))
+    assert.match((await resp.json()).error, /link da imagem/)
+  }
+  assert.equal(reg.length, 0)
+})
+
+await teste("17. mesmo relato com link de imagem diferente não é duplicata (#427)", async () => {
+  const reg = []
+  const a = await (
+    await handleRequest(req({ ...valido, imagemUrl: "https://exemplo.com/a.png" }), env, {
+      fetchFn: fetchOk(reg),
+    })
+  ).json()
+  const b = await (
+    await handleRequest(req({ ...valido, imagemUrl: "https://exemplo.com/b.png" }), env, {
+      fetchFn: fetchOk(reg),
+    })
+  ).json()
+  assert.notEqual(b.issueNumber, a.issueNumber)
+  assert.equal(reg.length, 2)
+})
+
 console.log(`\n${passaram} passaram, ${falhas.length} falharam`)
 if (falhas.length) process.exit(1)
