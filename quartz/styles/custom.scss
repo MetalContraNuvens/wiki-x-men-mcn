@@ -876,3 +876,362 @@ article details:not(.note-properties)[open] > summary::before {
     min-height: 2.75rem;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* UX 1/4 (#398): busca, Gráfico Global, Modo Leitor e filtros.        */
+/* ------------------------------------------------------------------ */
+
+/* Busca: estado vazio explicativo e prévia vazia em português. */
+.ux-sem-resultado-dica {
+  margin: 0.25rem 0 0;
+  color: var(--gray);
+}
+
+.ux-previa-vazia {
+  padding: 1rem;
+  color: var(--gray);
+  font-family: var(--codeFont);
+  font-size: 0.9rem;
+}
+
+/* Gráfico: esqueleto de carregamento enquanto o canvas não entra
+   (contêiner vazio), nos gráficos local e global. */
+.graph-container:empty,
+.global-graph-container:empty {
+  position: relative;
+  min-height: 250px;
+  background: linear-gradient(
+    100deg,
+    var(--lightgray) 40%,
+    color-mix(in srgb, var(--lightgray) 55%, var(--light)) 50%,
+    var(--lightgray) 60%
+  );
+  background-size: 200% 100%;
+  animation: ux-grafico-carregando 1.4s ease-in-out infinite;
+}
+
+.graph-container:empty::after,
+.global-graph-container:empty::after {
+  content: "Carregando gráfico…";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--gray);
+  font-family: var(--codeFont);
+  font-size: 0.9rem;
+}
+
+@keyframes ux-grafico-carregando {
+  from {
+    background-position: 120% 0;
+  }
+  to {
+    background-position: -80% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .graph-container:empty,
+  .global-graph-container:empty {
+    animation: none;
+  }
+}
+
+/* Gráfico Global: fechar visível, painel com busca interna e legenda. */
+.ux-grafico-fechar {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 10001;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 50%;
+  background: var(--light);
+  color: var(--dark);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ux-grafico-fechar:hover,
+.ux-grafico-fechar:focus-visible {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+
+.ux-grafico-painel {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10001;
+  width: min(19rem, calc(100vw - 6rem));
+  padding: 0.85rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: var(--light);
+  color: var(--darkgray);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+}
+
+.ux-grafico-rotulo {
+  display: block;
+  font-family: var(--codeFont);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.ux-grafico-busca {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 0.35rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  background: var(--light);
+  color: var(--darkgray);
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.ux-grafico-busca:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 1px;
+}
+
+.ux-grafico-resultados {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  max-height: 40vh;
+  overflow-y: auto;
+}
+
+.ux-grafico-resultados:empty {
+  display: none;
+}
+
+.ux-grafico-resultado {
+  display: block;
+  width: 100%;
+  padding: 0.45rem 0.55rem;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--darkgray);
+  font: inherit;
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ux-grafico-resultado:hover,
+.ux-grafico-resultado:focus-visible {
+  background: color-mix(in srgb, var(--secondary) 14%, transparent);
+}
+
+.ux-grafico-vazio {
+  padding: 0.45rem 0.55rem;
+  color: var(--gray);
+  font-size: 0.92rem;
+}
+
+.ux-grafico-legenda {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  margin: 0.75rem 0 0;
+  padding: 0.65rem 0 0;
+  border-top: 1px solid var(--lightgray);
+  font-size: 0.85rem;
+}
+
+.ux-grafico-legenda li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ux-legenda-ponto {
+  width: 0.72rem;
+  height: 0.72rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.ux-legenda-atual {
+  background: var(--secondary);
+}
+
+.ux-legenda-visitada {
+  background: var(--tertiary);
+}
+
+.ux-legenda-tag {
+  background: var(--light);
+  border: 2px solid var(--tertiary);
+  box-sizing: border-box;
+}
+
+.ux-legenda-demais {
+  background: var(--gray);
+}
+
+/* Modo Leitor: recolhe de verdade as barras (não só opacidade) e a
+   coluna de leitura ganha largura. O botão de sair continua acessível,
+   fixo no canto; "Solicitar ajuste" perde o destaque. */
+:root[reader-mode="on"] .sidebar.right {
+  display: none;
+}
+
+:root[reader-mode="on"] .sidebar.left {
+  visibility: hidden;
+  padding: 0;
+  background: none;
+}
+
+:root[reader-mode="on"] .sidebar.left:hover,
+:root[reader-mode="on"] .sidebar.right:hover {
+  opacity: 1;
+}
+
+:root[reader-mode="on"] .readermode {
+  visibility: visible;
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 50%;
+  background: var(--light);
+}
+
+:root[reader-mode="on"] .readermode svg {
+  left: calc(50% - 10px);
+}
+
+@media all and (min-width: 1200px) {
+  :root[reader-mode="on"] #quartz-body {
+    grid-template-columns: 0 minmax(0, 1fr) 0;
+    column-gap: 0;
+  }
+}
+
+@media all and (min-width: 800px) and (max-width: 1200px) {
+  :root[reader-mode="on"] #quartz-body {
+    grid-template-columns: 0 minmax(0, 1fr);
+    column-gap: 0;
+  }
+}
+
+@media all and (max-width: 800px) {
+  :root[reader-mode="on"] .sidebar.left {
+    height: 0;
+    padding-top: 0;
+    overflow: visible;
+  }
+}
+
+:root[reader-mode="on"] .center,
+:root[reader-mode="on"] .page-header,
+:root[reader-mode="on"] .page-footer,
+:root[reader-mode="on"] footer {
+  width: min(72rem, calc(100% - 3rem));
+  min-width: 0;
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+:root[reader-mode="on"] .solicitar-ajuste-botao {
+  opacity: 0.55;
+  border-color: transparent;
+}
+
+:root[reader-mode="on"] .solicitar-ajuste-botao:hover,
+:root[reader-mode="on"] .solicitar-ajuste-botao:focus-visible {
+  opacity: 1;
+}
+
+/* Filtros internos (Glossário, Sessões, Lista de Desvantagens). */
+.ux-filtro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem 1rem;
+  margin: 1rem 0;
+  padding: 0.85rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--lightgray) 35%, transparent);
+}
+
+.ux-filtro-rotulo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-family: var(--codeFont);
+  font-size: 0.82rem;
+  font-weight: 600;
+  flex: 1 1 14rem;
+}
+
+.ux-filtro-rotulo:last-of-type {
+  flex: 0 1 16rem;
+}
+
+.ux-filtro-busca,
+.ux-filtro-categoria {
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  background: var(--light);
+  color: var(--darkgray);
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.ux-filtro-busca:focus-visible,
+.ux-filtro-categoria:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 1px;
+}
+
+.ux-filtro-limpar {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--secondary) 50%, transparent);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--secondary);
+  font-family: var(--codeFont);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.ux-filtro-limpar:hover {
+  background: color-mix(in srgb, var(--secondary) 15%, transparent);
+}
+
+.ux-filtro-contagem {
+  margin: 0;
+  color: var(--gray);
+  font-family: var(--codeFont);
+  font-size: 0.85rem;
+}
+
+.ux-filtro-vazio {
+  padding: 1rem;
+  border: 1px dashed var(--lightgray);
+  border-radius: 6px;
+  color: var(--gray);
+  text-align: center;
+}
+
+article [hidden] {
+  display: none !important;
+}

@@ -5,6 +5,7 @@ import {
   ExpandAnchor,
   SolicitarAjuste,
   UiSounds,
+  UxNavegacao,
 } from "./quartz/components"
 import DarkDefault from "./quartz/components/DarkDefault"
 import { QuartzComponent } from "./quartz/components/types"
@@ -21,6 +22,7 @@ const config = await loadQuartzConfig()
 //   clicável e um chevron antes dele indica recolhido/expandido.
 // - UiSounds: sons de UI sintetizados (#402) + botão de mudo persistente.
 // - SolicitarAjuste: canal público anônimo de solicitação de ajustes (#407).
+// - UxNavegacao: busca sem acento, Gráfico Global, Modo Leitor e filtros (#398).
 const baseLayout = await loadQuartzLayout()
 
 const withSharedBeforeBody = (components: QuartzComponent[] | undefined): QuartzComponent[] => [
@@ -30,6 +32,7 @@ const withSharedBeforeBody = (components: QuartzComponent[] | undefined): Quartz
   DetailsToggle(),
   UiSounds(),
   SolicitarAjuste(),
+  UxNavegacao(),
 ]
 
 // DarkDefault vai no `right`, NÃO no `beforeBody`: os scripts `beforeDOMLoaded`
