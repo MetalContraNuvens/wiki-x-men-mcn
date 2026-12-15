@@ -1,7 +1,7 @@
 ---
 title: "Qualidades Habilidade"
 description: "Lista pública de qualidades de Habilidade disponíveis para compra (sem poderes mutantes)."
-aliases: ["Sistemas/Qualidades Habilidade"]
+aliases: ["Sistemas/Qualidades Habilidade", "sistemas/qualidades/habilidade"]
 ---
 
 ---
