@@ -14,7 +14,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 
 > [!note]- 🏠 Vivência
 >
-> Qualidades de fortuna que representam a imersão total em um estrato social de **Coronado City**. Estas qualidades são orgânicas: caso o personagem mude seu estilo de vida ou passe anos(tempo de jogo) afastado da rotina do seu meio, a qualidade é perdida, representando o distanciamento dos códigos e contatos daquela realidade.
+> Qualidades de fortuna que representam a imersão total em um estrato social de **Coronado City**. Estas qualidades são orgânicas: caso o personagem mude seu estilo de vida ou passe anos (tempo de jogo) afastado da rotina do seu meio, a qualidade é perdida, representando o distanciamento dos códigos e contatos daquela realidade.
 >
 > ### CORP
 >
@@ -42,9 +42,9 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você vive na corda bamba entre a civilização e as rodovias, valorizando a família, o escambo e a liberdade sobre rodas.
 >
-> _Sistema_: Pode realizar a iniciativa de [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]] utilizando um teste de **Sobrevivência com Orientar-se** (em vez de Manipulação com [[sistemas/resolucao-de-cenas/intriga#charme|Charme]]) para estender a cena de intriga durante viagens ou longos deslocamentos. Pode usar **Sobrevivência com Conduzir** para fazer manutenção em seu próprio carro para modifica-lo, fazendo com que: Pelo custo de um carro de qualidade Baixa, recebe os benefícios de um carro Comum, ou ao custo de um carro Comum recebe os benefícios de um carro Superior.
+> _Sistema_: Pode realizar a iniciativa de [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]] utilizando um teste de **Sobrevivência com Orientar-se** (em vez de Manipulação com [[sistemas/resolucao-de-cenas/intriga#charme|Charme]]) para estender a cena de intriga durante viagens ou longos deslocamentos. Pode usar **Sobrevivência com Conduzir** para fazer manutenção em seu próprio carro para modificá-lo, de modo que, pelo custo de um carro de qualidade Baixa, ele receba os benefícios de um carro Comum — ou, ao custo de um carro Comum, os benefícios de um carro Superior.
 >
-> _Perda_: Ficar muito tempo longe das estradas e dos comboios
+> _Perda_: Ficar muito tempo longe das estradas e dos comboios.
 >
 >
 
@@ -55,9 +55,9 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você possui uma beleza que abre portas, seja pelo padrão de Hollywood ou pelo exotismo urbano.
 >
-> _Sistema:_ Durante uma intriga, transforme todos os Bs em Ds quando fizer um teste de [[sistemas/resolucao-de-cenas/intriga#charme|**Charme**]] ou [[sistemas/resolucao-de-cenas/intriga#seduzir|**Seduzir**]]. Contudo, para cada graduação em Status, você perde -1 em **Mesclar-se** (Você chama muita atenção).
+> _Sistema:_ Durante uma intriga, transforme todos os Bs em Ds quando fizer um teste de **[[sistemas/resolucao-de-cenas/intriga#charme|Charme]]** ou **[[sistemas/resolucao-de-cenas/intriga#seduzir|Seduzir]]**. Contudo, para cada graduação em Status, você perde -1 em **Mesclar-se** (Você chama muita atenção).
 >
-> _Perda:_ Se sofrer desfiguração física ou envelhece significativamente.
+> _Perda:_ Se sofrer desfiguração física ou envelhecer significativamente.
 >
 > ### SINISTRO
 >
