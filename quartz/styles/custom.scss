@@ -1440,3 +1440,30 @@ h4[id] > a[href^="#"] {
   font-family: var(--codeFont);
   font-size: 0.9rem;
 }
+
+/* Combobox "NT por qualidade" (#438): seletor de qualidade do traje antes
+   da tabela recalculada; mesma linguagem dos campos do Solicitar ajuste. */
+.nt-qualidade-controle {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.75rem 0 0;
+  font-family: var(--codeFont);
+  font-size: 0.9rem;
+}
+
+.nt-qualidade-select {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  background: var(--light);
+  color: var(--darkgray);
+  font: inherit;
+  cursor: pointer;
+}
+
+[saved-theme="dark"] .nt-qualidade-select {
+  border-color: var(--cp-border);
+  border-radius: 0;
+}
