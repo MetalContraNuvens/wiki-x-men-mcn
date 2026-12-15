@@ -7,7 +7,7 @@ aliases:
 
 # [SISTEMA] 👑 Sistema de Legado
 
-Legado é o impacto que um personagem deixa no mundo e um registro para cada mudança na sua ficha. Reflete tanto as conquistas de um personagem quanto as falhas e momentos dramáticos que moldam sua história. Legados são ações memoráveis e significativas durante as sessões de jogo e podem ser usados para adquirir **Pontos de Destino (PD)**, **Experiência (XP)**, **[[sistemas/qualidades/fortuna|Qualidades]] (Qd)** e **[[sistemas/defeitos/sistema-de-desvantagens|Defeitos]] (Df)**.
+Legado é o impacto que um personagem deixa no mundo e um registro para cada mudança na sua ficha. Reflete tanto as conquistas de um personagem quanto as falhas e momentos dramáticos que moldam sua história. Legados são ações memoráveis e significativas durante as sessões de jogo e podem ser usados para adquirir **Pontos de Destino (PD)**, **Experiência (XP)**, **[[sistemas/qualidades/index|Qualidades]] (Qd)** e **[[sistemas/defeitos/sistema-de-desvantagens|Defeitos]] (Df)**.
 
 Um momento só vira Legado se for memorável para a mesa. O que não é lembrado é parte do fluxo narrativo ordinário e não gera evolução de ficha.
 
@@ -71,8 +71,8 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > As colunas A–L da planilha são bloqueadas e só o narrador as altera. Ao adjudicar uma proposta, ele registra:
 >
-> - **N** e **Personagem** (colunas A–B): a linha e o personagem do Legado.
-> - **XP**, **Pd** e **Qd** (colunas C, E e G), cada um acompanhado do seu patamar de evolução (colunas D, F e H).
+> - **Nº** e **Personagem** (colunas A–B): a linha e o personagem do Legado.
+> - **XP**, **PD** e **Qd** (colunas C, E e G), cada um acompanhado do seu patamar de evolução (colunas D, F e H).
 > - **Alteração** (coluna I): o que muda, e quanto (por exemplo, `+30 XP`).
 > - **Modificação na Ficha** (coluna J) e **Gr.** (coluna K): onde a mudança entra na ficha e a graduação resultante.
 > - **Critério** (coluna L): a sigla do critério reconhecido (CP, CC, AH, AD, FE, FC, DI, MS ou MM).
@@ -93,13 +93,13 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > Personagens em estágios iniciais de desenvolvimento podem converter Legados em **XP**, **PD** ou **Qd** com relativa facilidade, pois ainda têm muito espaço para crescer. Quase qualquer Legado pode ser utilizado para evoluir o personagem, mas cuidado: Legados menos marcantes correm o risco de serem esquecidos, e os pontos obtidos dessa forma podem ser perdidos no futuro.
 >
-> Caso um personagem já tenha evoluído **30 de XP**, ou **PD** ou **Qd**, não poderá evoluir novamente até a sua próxima sessão, a menos que tenha um Legado que o evoluiria mesmo se fosse Evolução Lenta.
+> Caso um personagem já tenha evoluído **30 de XP**, **PD** ou **Qd**, não poderá evoluir novamente até a sua próxima sessão, a menos que tenha um Legado que o evoluiria mesmo se fosse Evolução Lenta.
 >
 > ### Evolução Lenta
 >
 > Personagens que já alcançaram um nível intermediário de desenvolvimento começam a encontrar mais dificuldade para continuar evoluindo suas habilidades. A conversão de Legados nesse estágio exige eventos mais significativos e impactantes, refletindo a necessidade de momentos realmente memoráveis para justificar novas melhorias.
 >
-> Caso um personagem já tenha evoluído **30 de XP**, ou **PD** ou **Qd**, não poderá evoluir novamente até a sua próxima sessão, a menos que tenha um Legado que o evoluiria mesmo se fosse em Evolução Restrita.
+> Caso um personagem já tenha evoluído **30 de XP**, **PD** ou **Qd**, não poderá evoluir novamente até a sua próxima sessão, a menos que tenha um Legado que o evoluiria mesmo se fosse em Evolução Restrita.
 >
 > ### Evolução Restrita
 >
@@ -168,7 +168,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > A morte do companheiro fiel do personagem deixou uma marca irreversível.
 >
-> `AD: -Qd (Morte de Companheiro) = Companheiro Fulano foi Morto`
+> `AD: -Qd (Morte de Companheiro) = Companheiro Fulano foi morto`
 >
 > O trauma de perder toda a família mergulhou o personagem em uma escuridão profunda, resultando em um severo defeito psicológico:
 >
@@ -189,3 +189,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 > Na prática, para atribuir um novo Legado à ficha do personagem na forma de **XP**, **PD** ou **Qd**, é necessário que os Legados prévios que sustentam essa nova aquisição sejam relembrados. Por exemplo, se um jogador deseja usar um Legado para adicionar +30 XP e aumentar a habilidade Astúcia de nível 3 para 4, então o grupo deve recordar o Legado que anteriormente elevou a Astúcia para o nível 3. Outro exemplo: se um Legado é designado para conceder a qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]], que tem como requisito a qualidade [[sistemas/qualidades/sociais#carismático|Carismático]], que por sua vez exige Persuasão 3 e Enganação 3, então estes Legados devem ser evocados para validar a nova qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]].
 >
 > Quando um Legado é esquecido pela mesa, as modificações na ficha atribuídas a ele precisam ser sustentadas por um novo Legado ou são perdidas, refletindo a efemeridade das conquistas e falhas que não deixam uma marca duradoura na narrativa coletiva.
+
+## Navegação
+
+[[sistemas/index|Sistemas]] · [[sistemas/qualidades/index|Qualidades]] · [[index|Voltar ao início]]
