@@ -5,6 +5,23 @@ import { fetchCanonical } from "./util"
 const p = new DOMParser()
 let activeAnchor: HTMLAnchorElement | null = null
 
+
+// O clone do preview nasce com os callouts recolhidos da página destino;
+// sem expandir os ancestrais do alvo, o trecho da âncora fica oculto no
+// popover (#442). Só o clone muda — página atual e destino não são tocados.
+function expandCollapsedAncestors(target: HTMLElement) {
+  let el: HTMLElement | null = target
+  while (el) {
+    if (el.classList?.contains("callout") && el.classList.contains("is-collapsed")) {
+      el.classList.remove("is-collapsed")
+    }
+    if (el.tagName === "DETAILS" && !(el as HTMLDetailsElement).open) {
+      ;(el as HTMLDetailsElement).open = true
+    }
+    el = el.parentElement
+  }
+}
+
 async function mouseEnterHandler(
   this: HTMLAnchorElement,
   { clientX, clientY }: { clientX: number; clientY: number },
@@ -35,6 +52,7 @@ async function mouseEnterHandler(
         const targetAnchor = `#popover-internal-${hash.slice(1)}`
         const heading = inner.querySelector(targetAnchor) as HTMLElement | null
         if (heading) {
+          expandCollapsedAncestors(heading)
           // leave ~12px of buffer when scrolling to a heading
           inner.scroll({ top: heading.offsetTop - 12, behavior: "instant" })
         }
