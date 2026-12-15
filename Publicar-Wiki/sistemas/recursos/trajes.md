@@ -37,6 +37,19 @@ Todo traje tem uma qualidade: **improvisado**, **comum**, **superior** ou **extr
 | Superior       |   +⅓ do VA   |   -1   |      +1      |
 | Extraordinário |   +⅔ do VA   |   -2   |      +2      |
 
+### NT por qualidade
+
+Selecione a qualidade do traje: a tabela abaixo, igual à tabela de NT, mostra todos os NT já com VA, Volume e PV requisito modificados pela qualidade selecionada.
+
+| NT | Nível de Traje | VA  | Volume | PV  |
+| :-: | :------------- | :-: | :----: | :-: |
+| 0  | Leve           |  0  |   0    |  2  |
+| 1  | Acolchoado     |  6  |   1    |  3  |
+| 2  | Reforçado      | 12  |   2    |  4  |
+| 3  | Armadurado     | 18  |   3    |  5  |
+| 4  | Blindado       | 24  |   4    |  6  |
+| 5  | Pesado         | 30  |   5    |  7  |
+
 **Não existe Volume negativo**: reduzir o Volume do traje abaixo de ZERO, seja por qualidade ou outro efeito, não é possível.
 
 ## Traje completo e elmo

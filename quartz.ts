@@ -3,6 +3,7 @@ import {
   CopySession,
   DetailsToggle,
   ExpandAnchor,
+  NtQualidade,
   SolicitarAjuste,
   UiSounds,
   UxNavegacao,
@@ -24,6 +25,7 @@ const config = await loadQuartzConfig()
 // - UiSounds: sons de UI sintetizados (#402) + botão de mudo persistente.
 // - SolicitarAjuste: canal público anônimo de solicitação de ajustes (#407).
 // - UxNavegacao: busca sem acento, Gráfico Global, Modo Leitor e filtros (#398).
+// - NtQualidade: combobox NT por qualidade na página de Trajes (#438).
 const baseLayout = await loadQuartzLayout()
 
 const withSharedBeforeBody = (components: QuartzComponent[] | undefined): QuartzComponent[] => [
@@ -34,6 +36,7 @@ const withSharedBeforeBody = (components: QuartzComponent[] | undefined): Quartz
   UiSounds(),
   SolicitarAjuste(),
   UxNavegacao(),
+  NtQualidade(),
 ]
 
 // DarkDefault vai no `right`, NÃO no `beforeBody`: os scripts `beforeDOMLoaded`
