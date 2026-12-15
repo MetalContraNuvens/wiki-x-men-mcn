@@ -22,7 +22,39 @@ aliases:
 >
 > ### Máscara
 >
-> O traje protege a identidade de quem o usa: não ser reconhecido, em vez de não ser notado — esse é o eixo de [[#camuflado|Camuflado]]. **Sistema:** pode ser comprada várias vezes, cada compra é um nível e amplia o efeito. O primeiro nível cria a mecânica: sem máscara, reconhecer alguém não exige teste; com ela, quem conhece a pessoa tem direito a um teste de Percepção com Memória para reconhecê-la, com dificuldade baseada no [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce de quem usa o traje, ajustada pela familiaridade de quem tenta — viu brevemente antes: Heroico; conhece pouco: Difícil; conhece rotineiramente: Desafiador; familiar ou íntimo: Fácil. Cada nível soma +X acumulativo a esse passivo, só para esse fim, com X pelo modificador de qualidade do traje: Improvisado 2, comum ou Superior 3, Extraordinário 5. Os níveis, em ordem: **1. Parcial** — cobre parte do rosto, dificulta mas não impossibilita a identificação. **2. Total** — cobertura visual completa, sem identificação visual sem remover a máscara. **3. Modulador de voz** — a voz também não identifica. **4. Blindagem de escaneamento** — protege contra raio-X e escaneamento corporal. **5. Blindagem biométrica** — protege contra biometria e tecnologias de identificação. Contra tecnologia, sem o nível correspondente, a identificação com referência acontece sem teste; com o nível, o teste usa a mesma régua. Nos níveis visuais nunca é bloqueio absoluto: desloca a dificuldade, e investigação dedicada com tempo e recursos sempre tem chance. Não acumula com o efeito de [[#intimidador|Intimidador]], que é outro eixo. **Requisito:** níveis 1 e 2, qualquer NT; nível 3, NT 2 ou mais; nível 4, NT 3 ou mais; nível 5, NT 4 ou mais. Incompatível com o defeito [[#sem-elmo|Sem Elmo]]. **Modificador de PV:** +1 a cada duas compras.
+> Protege a identidade: não ser reconhecido. Não ser notado é o eixo de [[#camuflado|Camuflado]]. Pode ser comprada várias vezes; cada compra é um nível.
+>
+> **Sistema:** o nível 1 cria a mecânica. Sem máscara, reconhecer não exige teste. Com ela, quem conhece a pessoa testa Percepção com Memória contra o [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce de quem usa o traje, somado ao bônus dos níveis de Máscara.
+>
+> | Nível | Efeito | NT mínimo |
+> | --- | --- | --- |
+> | 1. Parcial | Cobre parte do rosto; dificulta, não impossibilita | Qualquer |
+> | 2. Total | Cobertura visual completa | Qualquer |
+> | 3. Modulador de voz | A voz também não identifica | NT 2+ |
+> | 4. Blindagem de escaneamento | Protege contra raio-X e escaneamento corporal | NT 3+ |
+> | 5. Blindagem biométrica | Protege contra biometria e tecnologias de identificação | NT 4+ |
+>
+> **Dificuldade:** passivo de Disfarce + X por nível de Máscara, acumulativo, só para esse fim. X segue a qualidade do traje:
+>
+> | Qualidade do traje | X por nível |
+> | --- | --- |
+> | Improvisado | 2 |
+> | Comum ou Superior | 3 |
+> | Extraordinário | 5 |
+>
+> **Familiaridade** de quem tenta reconhecer, modificador no teste:
+>
+> | Familiaridade | Modificador |
+> | --- | --- |
+> | Pouco familiar | −1gs |
+> | Familiaridade comum | 0gs |
+> | Muito familiar ou íntimo | +1gs |
+>
+> Com +1gs, muito familiar reconhece mesmo no sucesso marginal: só não reconhece se o teste for uma falha crítica.
+>
+> Contra tecnologia, sem o nível correspondente, a identificação com referência acontece sem teste; com o nível, usa-se o mesmo teste. Nos níveis visuais nunca é bloqueio absoluto: investigação dedicada, com tempo e recursos, sempre tem chance. Não acumula com [[#intimidador|Intimidador]], que é outro eixo.
+>
+> **Requisito:** incompatível com o defeito [[#sem-elmo|Sem Elmo]]. **Modificador de PV:** +1 a cada duas compras.
 >
 > ### Garras
 >
