@@ -209,7 +209,17 @@ function isInteractive(el: Element | null): Element | null {
 const ONPRESS_SELECTOR =
   ".darkmode, .search-button, .graph-button, .reader-mode, .clipboard-button, .toc-header, .explorer-toggle"
 
+// Trava de instalação única por página (#456): o setup é chamado na carga
+// direta E no "nav" inicial do roteador SPA (notifyNav). Sem a trava, cada
+// chamada registrava um handler de clique no botão de mudo e o clique
+// alternava duas vezes, anulando-se — o botão "não funcionava" na primeira
+// página e voltava a funcionar após trocar de página (cleanup + um nav).
+// O cleanup da navegação SPA destrava, e o próximo "nav" instala uma vez.
+let uiSoundsInstalado = false
+
 function setupUiSounds() {
+  if (uiSoundsInstalado) return
+  uiSoundsInstalado = true
   const toggle = document.querySelector<HTMLButtonElement>("[data-ui-sounds-toggle]")
   const renderToggle = () => {
     if (!toggle) return
@@ -330,6 +340,7 @@ function setupUiSounds() {
   toggle?.addEventListener("click", onToggleClick)
 
   window.addCleanup?.(() => {
+    uiSoundsInstalado = false
     document.removeEventListener("pointerover", onPointerOver)
     document.removeEventListener("click", onClick)
     window.removeEventListener("popstate", onPopState)
