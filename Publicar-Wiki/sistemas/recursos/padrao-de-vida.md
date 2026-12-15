@@ -32,7 +32,7 @@ Observe a escassez de tecnologia nos níveis baixos. Ter um Pager em 1997 é sin
 | 11         | **Olimpo Menor.** Ilha Particular.                     | Acesso irrestrito a qualquer veículo.        | I.A. dedicada. Acesso a Satélite.                   | Equipe TTI exclusiva 24h.              | Milhões             |
 | 12         | **Olimpo Maior.** Bunker Corporativo.                  | Veículos Militares Táticos                   | Satélite Exclusivo                                  | Grupo Paramilitar                      | Centenas de Milhões |
 | 13         | **Potência.**                                          | Submarino                                    | Rede de Satélites                                   | Força Armada                           | Bilhões             |
-| 14         | **Lenda.**                                             | Porta-aviões, Submarino Nuclear              |                                                     | Forças Armadas                         | Trilhões            |
+| 14         | **Lenda.**                                             | Porta-aviões, Submarino Nuclear              | —                                                   | Forças Armadas                         | Trilhões            |
 | 15         | **Imperador.**                                         | O que quiser.                                | O que ele quiser.                                   | Imortalidade (Teórica).                | Infinito            |
 
 ## A Mecânica de Gastos (Regras de Jogo)
