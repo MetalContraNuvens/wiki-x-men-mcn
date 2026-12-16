@@ -6,8 +6,6 @@ aliases: ["Cronologia"]
 
 Acontecimentos da campanha em ordem cronológica **dentro da história**. A história começa em 1997, em [[cenario|Coronado City]]. As datas indicadas são as datas das sessões (quando cada sessão foi jogada) e seguem a ordem da história; onde a sessão informa uma posição relativa (dia seguinte, mesma manhã, continuidade imediata), isso está indicado na entrada. As datas exatas dentro de 1997 não são informadas pelas sessões, por isso a referência usada aqui é a data da sessão — nenhuma data dentro da história foi inventada.
 
-> **Lacuna:** as sessões S02E04–S02E16 ainda não estão publicadas e por isso não aparecem aqui. Elas serão acrescentadas quando forem publicadas.
-
 ## Navegação
 
 [[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes/index|Facções]] · [[sessoes/index|Sessões]] · [[personagens/index|Personagens de Jogador]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]] · [[glossario|Glossário]]
@@ -30,7 +28,70 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 - [[personagens/jogadores/mael|Mael]] treina com [[personagens/npcs/tritao|Viktor Hale]] nas Terras Baldias: levita e invoca chuva pela primeira vez.
 - Mael recusa a proposta da X-Corp e fica no [[faccoes/index|Sindicato da Orla]]; Nala aceita pelo bem da família.
 
-> **S02E04–S02E16 — ainda não publicadas.** As entradas deste período serão acrescentadas quando as sessões forem publicadas.
+### [[sessoes/2a-temporada/s02e04|S02E04 - Entre as Ruínas da Normalidade]] — 23/06/2026
+
+- No camarim após o show, Julian Vane pressiona [[personagens/jogadores/greeze|Greeze]] sobre suas lentes e sai com ele; [[personagens/jogadores/sofia|Sofia]], sobrecarregada pela culpa induzida por [[personagens/jogadores/marianne|Marianne]], abre um portal que a leva para uma instalação da [[faccoes/corps/x-corp|X-Corp]].
+- Marianne manifesta um construto de tristeza chamado Neon; [[personagens/jogadores/alec|Alec]] usa empatia copiada para acalmá-la.
+
+### [[sessoes/2a-temporada/s02e05|S02E05 - Entre Portais, Máquinas e o Mar]] — 07/07/2026
+
+- Sofia faz exames de nivelamento na X-Corp, ocultando parte de seus poderes, e é designada para receber [[personagens/jogadores/nala|Nala]]; [[personagens/jogadores/phoenix|Phoenix]] avança no projeto NIA e discute com o Senhor Ward o acordo de neutralidade.
+- [[personagens/npcs/tritao|Viktor Hale]] invade a sede da Humanity First com [[personagens/jogadores/mael|Mael]] e confronta [[personagens/jogadores/dante|Dante]] e Phoenix; Phoenix declara que Nash está morto e aciona a Trauma Team.
+
+### [[sessoes/2a-temporada/s02e06|S02E06 - Entre Portais e Realidades Distorcidas]] — 10/07/2026
+
+- Nala passa pela entrevista de nivelamento na Torre X e reencontra Mael no dormitório; Sofia espiona uma conversa sobre Nala e abre um portal instável que revela uma boate em Japatown onde Bia pode estar.
+- Greeze investiga o escritório de Phoenix com o tempo congelado; Dante sofre um surto e distorce fisicamente o escritório, transformando-o em seu quarto.
+
+### [[sessoes/2a-temporada/s02e07|S02E07 - Entre Vitrines, Portais e Pesadelos]] — 15/07/2026
+
+- Alec vai à after-party no Compeq Plaza, onde sua empresária negocia uma turnê no Japão com um executivo da [[faccoes/corps/arasaka|Arasaka]].
+- Marianne e Sofia invadem um cativeiro dos Garras de Tigre e resgatam Bia e outras prisioneiras; no mundo dos sonhos, Nala descobre que Valerie Dupont é Simone, espiã da X-Corp de múltiplas faces.
+
+### [[sessoes/2a-temporada/s02e08|S02E08 - A Nova Realidade dos Wayland]] — 24/07/2026
+
+- Nala inicia a rotina na Academia X, compreende a extensão de seus poderes e descobre Baixin em coma na ala médica.
+- Mael treina suas habilidades climáticas em alto-mar sob a tutela de Viktor.
+
+### [[sessoes/2a-temporada/s02e09|S02E09 - Nas Garras do Tigre]] — 31/07/2026
+
+- Marianne e Sofia voltam ao bordel dos Garras de Tigre em Japatown e libertam as prisioneiras restantes, incluindo Yoko no subsolo, com apoio da equipe tática da X-Corp acionada pelo [[personagens/npcs/senhor-x|Senhor X]].
+- O Senhor X conta a história do Massacre de Morro Bay (1982) e convida as duas para a X-Force; Bia, no hospital, revela ter sido vendida pelo namorado Júlio Armand.
+
+### [[sessoes/2a-temporada/s02e10|S02E10 - Uma Nova Realidade]] — 05/08/2026
+
+- No primeiro dia na Humanity First, Dante sofre um colapso que desperta seus poderes de alteração da realidade e transforma o escritório presidencial em seu quarto de infância.
+- O grupo se reúne na Torre X com Elias Ward, que oferece abrigo e treinamento na Academia X; fecham acordos de colaboração diplomática.
+
+### [[sessoes/2a-temporada/s02e11|S02E11 - Cinzas de Coronado]] — 14/08/2026
+
+- Phoenix negocia sua posição com Elias Ward enquanto Sofia, Marianne e Nala iniciam o treinamento tático com a [[personagens/npcs/mimica|Mímica]].
+- Um alerta interrompe o treinamento: o grupo é enviado a um ferro-velho para conter Arthur Miller, mutante incendiário em descontrole, onde [[personagens/npcs/nobody|Nobody]] reivindica a proteção dele.
+
+### [[sessoes/2a-temporada/s02e12|S02E12 - Alianças e Ilusões na Torre X]] — 19/08/2026
+
+- Alec é entrevistado por Maya Vance, mutante mimética, e descobre a crise entre Coronado e os Novos Estados Unidos; Dante formaliza a entrada na X-Corp, assume o codinome Arcano e entra para a X-Force.
+- Elias Ward propõe patrocinar a banda The Echoes em troca de ajuda na revelação suave da causa mutante; Alec aceita e passa pelo nivelamento.
+
+### [[sessoes/2a-temporada/s02e13|S02E13 - Sussurros do Passado e Portais do Destino]] — 24/08/2026
+
+- Greeze reencontra Joane no Vale do Arrependimento e marca um encontro em Heywood; Alec discute política e facções mutantes com o Senhor X.
+- Uma emergência num lixão mobiliza o grupo e termina em desvio inesperado de portal para os esgotos.
+
+### [[sessoes/2a-temporada/s02e14|S02E14 - Fogo Subterrâneo]] — 02/09/2026
+
+- Sofia, Marianne e Mímica atravessam um portal para os esgotos atrás de Arthur Miller e são confrontadas por Nobody, líder dos Morlocks, que defende a autonomia dele.
+- Dante e Alec chegam pelo portal alterado, ajudam a acalmar Arthur e o grupo promete visitá-lo regularmente.
+
+### [[sessoes/2a-temporada/s02e15|S02E15 - Fogueiras no Deserto e o Despertar Cibernético]] — 18/09/2026
+
+- Mael acompanha Tritão ao deserto para resgatar [[personagens/npcs/jade|Jade]], em fúria após fanáticos queimarem seu filho vivo, e a convence a dispersar os perseguidores sem massacre.
+- Nala entra no sonho de Bastien, em coma na X-Corp, e cria um universo cibernético para ajudá-lo a despertar; com Dante e Valerie, Bastien recupera a fala.
+
+### [[sessoes/2a-temporada/s02e16|S02E16 - Chama Entrópica]] — 25/09/2026
+
+- Sofia ganha popularidade na Academia X após a missão com os Morlocks; Marianne assume um quarto na Torre X e aceita liderar a próxima missão.
+- Dante forja um traje biológico adaptado ao Gene X de Arthur Miller; o grupo o entrega nos esgotos, mas a chama entrópica cresce descontroladamente e ameaça romper o portal de fuga.
 
 ### [[sessoes/2a-temporada/s02e17|S02E17 - Sob a Pele]] — 28/09/2026
 
@@ -84,4 +145,4 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 - O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante.
 - No nivelamento conduzido por Lin Mei, Eva (a Mímica) mostra corpo elástico e regeneração rápida.
-- Renzen abre um portal para um quarto desconhecido e tenta enviar Eva para lá.
+- Sofia abre um portal para um quarto desconhecido e tenta enviar Eva para lá.
