@@ -7,7 +7,17 @@ aliases:
 
 Lore dos fenômenos e forças manipulados pelos mutantes — o que a força é, como se manifesta e o que faz com o mundo. A técnica de cada mutante e a história de cada portador ficam nas páginas dos personagens.
 
-- [[poderes/forca-escarlate|Força Escarlate]] — entropia livre que edita matéria e probabilidades; manipulada por [[personagens/jogadores/dante|Dante Alighieri]] através da Sobrescrita Entrópica.
+- [[poderes/forca-escarlate|Força Escarlate]] — a força entrópica que molda o universo em seis vertentes (espaço, mente, alma, realidade, poder e tempo); manipulada por [[personagens/jogadores/dante|Dante Alighieri]] através da Sobrescrita Entrópica.
+
+- [[poderes/as-cores|As Cores]] — cores do mundo carregadas de impulso emocional e a tinta bio-emocional extraível; manipuladas por [[personagens/jogadores/marianne|Marianne Calder]] através da Sinestesia e da Morfogênese Psico-Cromática.
+
+- [[poderes/bioeletricidade|Bioeletricidade]] — a eletricidade em milivolts que percorre neurônios, chips e placas, o alfabeto binário do silício; manipulada por [[personagens/jogadores/phoenix|Phoenix Wright Morgan]] através da Tecnopatia Bioelétrica.
+
+- [[poderes/mimetismo|Mimetismo]] — as assinaturas biológicas e emocionais dos outros, arquitetura fisiológica e sistema límbico; manipulado por [[personagens/jogadores/alec|Alexander O’Neil]] através do Mimetismo Empático e da Ressonância Límbica.
+
+- [[poderes/dobra-dimensional|Dobra Dimensional]] — o tecido da realidade dobrado em fendas neon que ligam dois pontos; manipulada por [[personagens/jogadores/sofia|Sofia Holloway]] através do Portal Neon.
+
+- [[poderes/dong-jing|Dong-jing, o Castelo Vazio]] — a dimensão espelhada e inerte onde o tempo dilata até quase parar; acessado por [[personagens/jogadores/greeze|Greeze]] através da Sobreposição de Horizonte de Eventos.
 
 - [[poderes/mundo-dos-sonhos|Mundo dos Sonhos]] — o Sonhar, camada subjacente da realidade que conecta os sonhadores; manipulado por [[personagens/jogadores/nala|Nala Wayland]] através da Oniromancia.
 

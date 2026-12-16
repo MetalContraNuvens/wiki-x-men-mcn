@@ -163,7 +163,7 @@ E nesse momento, num apartamento de Heywood ou num corredor da Arasaka ou numa e
 
 ## Fenômeno manipulado
 
-Dante manipula a [[poderes/forca-escarlate|Força Escarlate]] — entropia livre que edita matéria e probabilidades — através da técnica da **Sobrescrita Entrópica**.
+Dante manipula a [[poderes/forca-escarlate|Força Escarlate]] — a força entrópica que molda o universo em seis vertentes: espaço, mente, alma, realidade, poder e tempo — através da técnica da **Sobrescrita Entrópica**.
 
 ## Sessões em que aparece
 
