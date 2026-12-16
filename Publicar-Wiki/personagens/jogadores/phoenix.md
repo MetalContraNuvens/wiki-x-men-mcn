@@ -943,6 +943,10 @@ Depois fechou os olhos e dormiu.
 
 </details>
 
+## Fenômeno manipulado
+
+Phoenix manipula a [[poderes/bioeletricidade|Bioeletricidade]] — a eletricidade em escala de milivolts que percorre neurônios, chips e placas, o alfabeto binário do silício — através da técnica da **Tecnopatia Bioelétrica** (tecnopatia por decifração de registradores).
+
 ## Sessões em que aparece
 
 - [[sessoes/2a-temporada/s02e23|S02E23 - Fundações Invisíveis]]

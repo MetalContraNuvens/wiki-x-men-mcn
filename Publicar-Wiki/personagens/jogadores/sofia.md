@@ -80,6 +80,10 @@ Daniel e Sofia sempre tiveram aquela dinâmica clássica de irmãos: ele a provo
 
 ![Ficha de Sofia Holloway — Neon](../../imagens/personagens/jogadores/sofia/sofia-neon-ficha.jpg)
 
+## Fenômeno manipulado
+
+Sofia manipula a [[poderes/dobra-dimensional|Dobra Dimensional]] — o tecido da realidade dobrado até dois pontos distantes se tocarem — através da técnica do **Portal Neon**.
+
 ## Sessões em que aparece
 
 - [[sessoes/1a-temporada/s01e01|S01E01 - Purpura Imperial]]
