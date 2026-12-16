@@ -116,7 +116,7 @@ aliases:
 > #### ⚔ RECARREGAR
 >
 > - **Custo:** Ação Primária ou Ação Secundária (conforme a arma).
-> - **Efeito:** Prepara armas de Pontaria que possuem a propriedade _Recarregar_ (ex: bestas, espingardas). Já inclui a ação de sacar o projétil/virote escolhido.
+> - **Efeito:** Prepara armas de Pontaria que possuem a propriedade _Recarregar_ (ex: espingardas, rifles de ferrolho). Já inclui a ação de sacar o projétil/munição escolhido.
 >
 > #### ⚔ DESEMPACOTAR
 >
@@ -156,12 +156,12 @@ aliases:
 > #### ⚔ SAQUE RÁPIDO
 >
 > - **Custo:** Reação.
-> - **Efeito:** Equipa ou guarda uma única arma leve de Alcance 0 e Volume 0 (como adagas ou facas de arremesso).
+> - **Efeito:** Equipa ou guarda uma única arma leve de Alcance 0 e Volume 0 (como facas ou canivetes).
 >
 > #### ⚔ SOLTAR PARTE DE ARMADURA
 >
 > - **Custo:** Ação Primária.
-> - **Efeito:** Desprende componentes de proteção rígida (elmo, grevas, ombreiras) para recuperar mobilidade. Reduz **6 de [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]] para cada ponto de Volume de armadura removido**. Não pode reduzir o Volume da armadura a zero.
+> - **Efeito:** Desprende componentes de proteção rígida (capacete, placas de torso, joelheiras) para recuperar mobilidade. Reduz **6 de [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]] para cada ponto de Volume de armadura removido**. Não pode reduzir o Volume da armadura a zero.
 >
 > #### ⚔ PEGAR NO AR
 >
@@ -222,7 +222,7 @@ aliases:
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Recebe **+1B no próximo teste de Ataque**.
->   - Em posições elevadas (como muralhas ou telhados), expande o alcance de armas de Pontaria: Curta Distância passa a Média; Média passa a Longa; Longa recebe +1B adicional.
+>   - Em posições elevadas (como sacadas, passarelas ou telhados), expande o alcance de armas de Pontaria: Curta Distância passa a Média; Média passa a Longa; Longa recebe +1B adicional.
 >
 > #### 🎯 MIRAR
 >
@@ -517,15 +517,15 @@ aliases:
 >
 > #### 🗡 ATORDOAR (Impacto)
 >
-> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceite para reduzir dano de armas de impacto (maças, martelos, escudos), o alvo perde metade de sua Saúde atual (arredondado para cima) e perde **1 Ação Primária, Secundária ou Reação** no seu próximo turno por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] atordoante sofrida de uma só vez.
+> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita para reduzir dano de armas de impacto (bastões, martelos, escudos balísticos), o alvo perde metade de sua Saúde atual (arredondado para cima) e perde **1 Ação Primária, Secundária ou Reação** no seu próximo turno por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] atordoante sofrida de uma só vez.
 >
 > #### 🗡 EMPALAR (Perfuração)
 >
-> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceite contra dano perfurante (lanças, flechas, estoques), a arma atravessa o corpo do alvo (podendo atingir quem está a 0m atrás) e fica empalada. Armas empaladas aplicam o **dobro do seu Volume no corpo do alvo** (itens de Volume 0 passam a contar como Volume 1).
+> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita contra dano perfurante (projéteis, dardos, lâminas), a arma atravessa o corpo do alvo (podendo atingir quem está a 0m atrás) e fica empalada. Armas empaladas aplicam o **dobro do seu Volume no corpo do alvo** (itens de Volume 0 passam a contar como Volume 1).
 >
 > #### 🗡 VORPAL (Corte / Queimadura / Veneno)
 >
-> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceite contra dano de corte, fogo ou veneno, o personagem recebe **1 Defeito permanente** imediatamente (escolhido pelo Narrador). Além disso, sofre **1 de Dano Líquido automático por sangramento/queimadura** ao final de cada um dos seus turnos enquanto a [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] persistir.
+> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita contra dano de corte, fogo ou veneno, o personagem recebe **1 Defeito permanente** imediatamente (escolhido pelo Narrador). Além disso, sofre **1 de Dano Líquido automático por sangramento/queimadura** ao final de cada um dos seus turnos enquanto a [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] persistir.
 >
 > ### Tabela de Capacidade de Absorção por Graduação em Vigor
 >
@@ -535,7 +535,7 @@ aliases:
 > | **Vigor 2** | 6 | 6 (2x3) | 1 (1x2) | **14 Dano** |
 > | **Vigor 3** | 9 | 9 (3x3) | 2 (2x3) | **24 Dano** |
 > | **Vigor 4** | 12 | 12 (4x3) | 3 (3x4) | **36 Dano** |
-> | **Vigor 5** | 15 | 15 (5x3) | 4 (4x5) | **46 Dano** |
+> | **Vigor 5** | 15 | 15 (5x3) | 4 (4x5) | **50 Dano** |
 > | **Vigor 6** | 18 | 18 (6x3) | 5 (5x6) | **66 Dano** |
 > | **Vigor 7** | 21 | 21 (7x3) | 6 (6x7) | **84 Dano** |
 >
@@ -556,7 +556,7 @@ aliases:
 > #### 🎭 FALA COMPLEXA
 >
 > - **Custo:** Ação Primária + Ação Secundária.
-> - **Efeito:** Desenvolve argumentos detalhados, ameaças elaboradas ou propostas de rendição/negociação durante o combate (ex: "Seus filhos são meus reféns no castelo, desistam ou morrerão!").
+> - **Efeito:** Desenvolve argumentos detalhados, ameaças elaboradas ou propostas de rendição/negociação durante o combate (ex: "Seus filhos são meus reféns no esconderijo, desistam ou morrerão!").
 >
 > #### 🎭 FALA CURTA
 >
@@ -582,12 +582,12 @@ aliases:
 >
 > ### A Equação Matriz de Dano 🗡
 >
-> O dano infligido por um ataque bem-sucedido é calculated pela fórmula:
+> O dano infligido por um ataque bem-sucedido é calculado pela fórmula:
 > $$\mathbf{DANO = (A \times GS) + B}$$
 >
 > $$\mathbf{DANO\ LÍQUIDO = DANO - VA}$$
 >
-> Where:
+> Onde:
 >
 > - $\mathbf{A}$ **(Dano da Arma):** Dano base da arma + QA (-1 a +2) + TP da arma (+1 / +2 / +4).
 > - $\mathbf{GS}$ **(Graus de Sucesso):** Quantidade de sucessos obtidos na rolagem de Ataque que superaram a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] do alvo.
@@ -638,7 +638,7 @@ aliases:
 > - **Engalhar (X):** Se a metade dos Dados Válidos do ataque for $\le X$, a arma fica presa no alvo ou estrutura.
 > - **Enredar:** Ao atingir, reduz o [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] do alvo para 1m. Exige teste de _Atletismo com Força_ ou _Ladinagem com Contorcionismo_ contra o Passivo de Luta do atacante para se soltar.
 > - **Haste:** Quando o oponente não estiver no alcance máximo da haste, a arma deve ser usada como Bastão ou realizar _Ataque Curto_.
-> - **Tiro:** Disparos de Arco/Besta exigem saque/recarga prévia de Flecha/Virote. O DnB utiliza a Agilidade do Arco/Besta. Somam-se as estatísticas de Dano, Cruel, Penetrante e Crítico de ambos os componentes (Arma + Projétil).
+> - **Tiro:** Disparos de arma de projétil exigem saque/recarga prévia da munição. O DnB utiliza a Agilidade da arma. Somam-se as estatísticas de Dano, Cruel, Penetrante e Crítico de ambos os componentes (Arma + Projétil).
 >
 > ---
 >
@@ -654,7 +654,7 @@ aliases:
 > #### 🗡 ATAQUE AMPLO
 >
 > - **Custo:** Ação Primária.
-> - **Efeito:** Executa um _Ataque Desajeitado_ de corte ou contusão varrendo uma arco de 180º contra múltiplos alvos adjacentes.
+> - **Efeito:** Executa um _Ataque Desajeitado_ de corte ou contusão varrendo um arco de 180º contra múltiplos alvos adjacentes.
 >   - Compara o resultado do ataque com a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do primeiro alvo; se atingir ou passar, resolve o dano e segue para o próximo alvo da linha.
 >   - A varredura atinge todos no arco (incluindo aliados).
 >
