@@ -945,7 +945,7 @@ Depois fechou os olhos e dormiu.
 
 ## Fenômeno manipulado
 
-Phoenix manipula a [[poderes/bioeletricidade|Bioeletricidade]] — a eletricidade em escala de milivolts que percorre neurônios, chips e placas, o alfabeto binário do silício — através da técnica da **Tecnopatia Bioelétrica** (tecnopatia por decifração de registradores).
+Phoenix manifesta a [[poderes/tecnopatia|Tecnopatia]] na forma bioelétrica — a eletricidade em escala de milivolts que percorre neurônios, chips e placas, o alfabeto binário do silício — através da técnica da **Tecnopatia Bioelétrica** (tecnopatia por decifração de registradores).
 
 ## Sessões em que aparece
 

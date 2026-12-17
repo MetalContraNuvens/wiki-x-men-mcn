@@ -11,7 +11,7 @@ Lore dos fenômenos e forças manipulados pelos mutantes — o que a força é, 
 
 - [[poderes/as-cores|As Cores]] — cores do mundo carregadas de impulso emocional e a tinta bio-emocional extraível; manipuladas por [[personagens/jogadores/marianne|Marianne Calder]] através da Sinestesia e da Morfogênese Psico-Cromática.
 
-- [[poderes/bioeletricidade|Bioeletricidade]] — a eletricidade em milivolts que percorre neurônios, chips e placas, o alfabeto binário do silício; manipulada por [[personagens/jogadores/phoenix|Phoenix Wright Morgan]] através da Tecnopatia Bioelétrica.
+- [[poderes/tecnopatia|Tecnopatia]] — termo geral para quem lida com tecnologia, em muitas formas: empática, como a do [[personagens/npcs/senhor-x|Senhor X]]; bioelétrica, como a de [[personagens/jogadores/phoenix|Phoenix Wright Morgan]]; por ressonância, como a do [[personagens/jogadores/alec|Eco (Alec O'Neil)]]; e por sinal e rede.
 
 - [[poderes/mimetismo|Mimetismo]] — fenômeno relativamente comum entre mutantes, assim como a [[poderes/telepatia|telepatia]], em muitas formas: imitar forma, aparência, poderes e assinaturas biológicas e emocionais; entre tantos mímicos, [[personagens/npcs/mimica|Mímica]] e [[personagens/jogadores/alec|Eco (Alec O'Neil)]].
 
