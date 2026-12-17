@@ -361,10 +361,12 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
       requisito: "personalizado",
     });
   }
-  const ntAjustado =
+  const ntAjustado = Math.max(
+    1,
     valores.ntPv[traje.nt] +
-    valores.ajuste[traje.qualidade] +
-    defeitosItens.reduce((total, d) => total + d.pvMod, 0);
+      valores.ajuste[traje.qualidade] +
+      defeitosItens.reduce((total, d) => total + d.pvMod, 0),
+  );
   const itens: ItemQualidade[] = [];
   if (temNivelMascara(traje)) {
     itens.push({
@@ -411,6 +413,7 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
     });
   }
   const custo = Math.max(
+    1,
     ntAjustado,
     ...itens.map((i) => i.pv).filter((pv): pv is number => pv !== null),
   );
@@ -444,27 +447,35 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
   };
 }
 
-/** PV exigido para sustentar todos os trajes como montados, com o acúmulo por pares. */
+/**
+ * PV exigido para sustentar todos os trajes como montados (#501): pares de
+ * mesmo custo fundem num patamar um acima e podem formar novo par, em
+ * cascata, até não haver par. O exigido é o maior patamar restante.
+ */
 function pvExigido(custos: number[]): {
   total: number;
   acumulo: number;
-  pares: Array<[number, number]>;
+  fusoes: Array<[number, number]>;
 } {
-  if (custos.length === 0) return { total: 0, acumulo: 0, pares: [] };
-  const contagem = new Map<number, number>();
-  for (const c of custos) contagem.set(c, (contagem.get(c) ?? 0) + 1);
-  const pares: Array<[number, number]> = [];
-  let acumulo = 0;
-  for (const [custo, n] of [...contagem.entries()].sort(
-    (a, b) => b[0] - a[0],
-  )) {
-    const p = Math.floor(n / 2);
-    if (p > 0) {
-      pares.push([custo, p]);
-      acumulo += p;
-    }
+  if (custos.length === 0) return { total: 0, acumulo: 0, fusoes: [] };
+  const patamares = [...custos];
+  const contagemFusoes = new Map<number, number>();
+  for (;;) {
+    patamares.sort((a, b) => a - b);
+    const indicePar = patamares.findIndex(
+      (custo, i) => i + 1 < patamares.length && patamares[i + 1] === custo,
+    );
+    if (indicePar === -1) break;
+    const custo = patamares[indicePar];
+    patamares.splice(indicePar, 2, custo + 1);
+    contagemFusoes.set(custo, (contagemFusoes.get(custo) ?? 0) + 1);
   }
-  return { total: Math.max(...custos) + acumulo, acumulo, pares };
+  const total = Math.max(1, ...patamares);
+  return {
+    total,
+    acumulo: total - Math.max(...custos),
+    fusoes: [...contagemFusoes.entries()].sort((a, b) => a[0] - b[0]),
+  };
 }
 
 function escapar(texto: string): string {
@@ -554,9 +565,24 @@ function setupSimuladorTraje() {
       0,
     );
     const simulacaoInvalida = calculados.some((c) => c.invalido);
-    const detalheAcumulo = exigido.pares.length
-      ? exigido.pares
-          .map(([custo, p]) => `+${p} por ${p} par(es) de custo PV ${custo}`)
+    const wiki = valoresDaWiki();
+    const valoresEditados =
+      valores.ntPv.some((v, i) => v !== wiki.ntPv[i]) ||
+      QUALIDADES_TRAJE.some(
+        (q) => valores.ajuste[q.id] !== wiki.ajuste[q.id],
+      ) ||
+      CATALOGO_WIKI.some(
+        (q) => valores.qualidadePv[q.id] !== wiki.qualidadePv[q.id],
+      ) ||
+      DEFEITOS_WIKI.some(
+        (d) => valores.defeitoPvMod[d.id] !== wiki.defeitoPvMod[d.id],
+      );
+    const detalheAcumulo = exigido.fusoes.length
+      ? exigido.fusoes
+          .map(
+            ([custo, n]) =>
+              `${n} fusão(ões) de par de custo PV ${custo} em patamar PV ${custo + 1}`,
+          )
           .join("; ")
       : "sem acúmulo (nenhum par de mesmo custo)";
 
@@ -720,6 +746,7 @@ function setupSimuladorTraje() {
             : `<p class="sim-traje-exigido"><strong>PV mínimo exigido: ${exigido.total}</strong> · <strong>Qualidades de Fortuna necessárias: ${fortunaTotal}</strong></p>
         <p>Maior custo PV ${maiorCusto} + acúmulo ${exigido.acumulo}: ${detalheAcumulo}. Fortuna: 1 por qualidade a mais que defeitos, só em traje Extraordinário.</p>`
         }
+        ${valoresEditados ? `<p><span class="sim-traje-selo">valores editados</span> <span class="sim-traje-nota">o total usa valores editados nesta simulação, não a regra publicada.</span></p>` : ""}
         ${aviso ? `<p class="sim-traje-aviso">${escapar(aviso)}</p>` : ""}
       </div>
       <div class="sim-traje-controles">
@@ -800,10 +827,10 @@ function setupSimuladorTraje() {
             `${id}:personalizada`,
             `"${nome}" já existe no catálogo ou neste traje; duplicata recusada.`,
           );
-        } else if (Number.isNaN(pv)) {
+        } else if (!Number.isInteger(pv) || pv < 0 || pv > 20) {
           avisosLocais.set(
             `${id}:personalizada`,
-            "Informe um PV mínimo válido.",
+            "PV mínimo recusado: use um inteiro entre 0 e 20.",
           );
         } else {
           avisosLocais.delete(`${id}:personalizada`);
@@ -926,7 +953,13 @@ function setupSimuladorTraje() {
           : traje.defeitos.filter((d) => d !== did);
       }
     } else if (acao === "compras-resistente" && traje) {
-      const pedidas = Math.max(1, Math.min(20, Number(alvo.value) || 1));
+      const bruto = Number(alvo.value);
+      const pedidas = Number.isInteger(bruto)
+        ? Math.max(1, Math.min(20, bruto))
+        : traje.comprasResistente;
+      if (!Number.isInteger(bruto))
+        aviso =
+          "Compras recusadas: use um número inteiro. O valor anterior foi mantido.";
       const maximo =
         traje.qualidade === "extraordinario"
           ? 20
@@ -949,7 +982,14 @@ function setupSimuladorTraje() {
       traje.tiposResistente[Number(alvo.dataset.indice)] = alvo.value;
     } else if (alvo.dataset.valor) {
       const numero = Number(alvo.value);
-      if (Number.isNaN(numero)) return;
+      const minimo = Number((alvo as HTMLInputElement).min);
+      const maximo = Number((alvo as HTMLInputElement).max);
+      if (!Number.isInteger(numero) || numero < minimo || numero > maximo) {
+        aviso = `Valor recusado: use um inteiro entre ${minimo} e ${maximo}. O valor anterior foi mantido.`;
+        valoresAbertos = true;
+        render();
+        return;
+      }
       if (alvo.dataset.valor === "nt")
         valores.ntPv[Number(alvo.dataset.indice)] = numero;
       else if (alvo.dataset.valor === "ajuste")
