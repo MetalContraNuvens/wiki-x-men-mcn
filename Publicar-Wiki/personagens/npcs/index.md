@@ -7,21 +7,21 @@ aliases:
 
 Personagens não jogadores com página na wiki.
 
-- [[personagens/npcs/bart|Bart]]
-- [[personagens/npcs/bastien-valois|Bastien Valois]]
-- [[personagens/npcs/elastic-girl|Elastic Girl]]
-- [[personagens/npcs/graves|Graves]]
-- [[personagens/npcs/inkeyes|Inkeyes]]
-- [[personagens/npcs/jade|Jade]]
+- [[personagens/npcs/bart|Bart, Bartholomeu Galvani]]
+- [[personagens/npcs/bastien-valois|Bastien Valois, Baixin]]
+- [[personagens/npcs/elastic-girl|Elastic Girl, Lin Mei, Lian]]
+- [[personagens/npcs/graves|Graves, Silas Grave, Clara Grave]]
+- [[personagens/npcs/inkeyes|Inkeyes, Yuriko Sato, Olhos de Tinta]]
+- [[personagens/npcs/jade|Jade, Viúva Negra]]
 - [[personagens/npcs/julian-vane|Julian Vane]]
-- [[personagens/npcs/mimica|Mímica]]
-- [[personagens/npcs/nobody|Nobody]]
+- [[personagens/npcs/mimica|Mímica, Valérie Dupond, Dra. Simone Laveau, Maya Vence, Billy Ender]]
+- [[personagens/npcs/nobody|Nobody, Nyx Calder]]
 - [[personagens/npcs/otto|Otto]]
-- [[personagens/npcs/santorua|Santorua]]
-- [[personagens/npcs/senhor-x|Senhor X]]
-- [[personagens/npcs/teph|Teph]]
-- [[personagens/npcs/tritao|Tritão]]
-- [[personagens/npcs/vic|Vic]]
+- [[personagens/npcs/santorua|Santorua, Flávio Araújo]]
+- [[personagens/npcs/senhor-x|Senhor X, Elias Ward]]
+- [[personagens/npcs/teph|Teph, Stephanie Germanotta]]
+- [[personagens/npcs/tritao|Tritão, Viktor Hale]]
+- [[personagens/npcs/vic|Vic, Victoria Gallo]]
 
 ## Navegação
 
