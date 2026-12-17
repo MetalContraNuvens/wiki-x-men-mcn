@@ -6,10 +6,6 @@ aliases: ["Cronologia"]
 
 Acontecimentos da campanha em ordem cronológica **dentro da história**. A história começa em 1997, em [[cenario|Coronado City]]. As datas indicadas são as datas das sessões (quando cada sessão foi jogada) e seguem a ordem da história; onde a sessão informa uma posição relativa (dia seguinte, mesma manhã, continuidade imediata), isso está indicado na entrada. As datas exatas dentro de 1997 não são informadas pelas sessões, por isso a referência usada aqui é a data da sessão — nenhuma data dentro da história foi inventada.
 
-## Navegação
-
-[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes/index|Facções]] · [[sessoes/index|Sessões]] · [[personagens/jogadores/index|Personagens de Jogador]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]] · [[glossario|Glossário]]
-
 ### [[sessoes/2a-temporada/s02e01|S02E01 - Renascimento]] — 29/05/2026
 
 - Nash Morgan IV, aos 81 anos, resgata Avo, mutante ancestral aprisionado por milênios, e o leva a um laboratório secreto da Nightcore para estudar seu DNA e desenvolver a genomancia alquímica.
@@ -145,4 +141,8 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 - O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante.
 - No nivelamento conduzido por Lin Mei, Eva (a Mímica) mostra corpo elástico e regeneração rápida.
-- Sofia abre um portal para um quarto desconhecido e tenta enviar Eva para lá.
+- Sofia tenta abrir um portal para o quarto da Trix e alcança um quarto de menina escuro e arrumado, sem computador — diferente dos quartos da X-Corp — que ela não reconhece; a sessão termina sem resolução.
+
+## Navegação
+
+[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes/index|Facções]] · [[sessoes/index|Sessões]] · [[personagens/index|Personagens de Jogador]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]] · [[glossario|Glossário]]
