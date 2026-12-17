@@ -29,18 +29,18 @@ aliases:
 >
 > As manobras dividem-se em 6 tipos funcionais:
 >
-> - **Ataque 🗡:** Manobras agressivas destinadas a infligir dano, desarmar ou dominar fisicamente o oponente.
-> - **Defesa 🛡:** Ações passivas e ativas focadas em mitigar dano, bloquear ou esquivar de investidas.
-> - **Deslocamento 🏃:** Ações que alteram a posição espacial, postura ou alcance no campo de batalha.
-> - **Foco 🎯:** Manobras de preparação, concentração, furtividade, ajustamento tático ou aceitação de desgaste.
-> - **[[sistemas/resolucao-de-cenas/intriga|Intriga]] 🎭:** Comunicação, comandos de liderança, táticas psicológicas e interação com montarias.
-> - **Saque ⚔:** Gestão de inventário, empunhadura, recarga, saques rápidos e manipulação de itens.
+> - **🗡️ Ataque:** Manobras agressivas destinadas a infligir dano, desarmar ou dominar fisicamente o oponente.
+> - **🛡️ Defesa:** Ações passivas e ativas focadas em mitigar dano, bloquear ou esquivar de investidas.
+> - **🏃 Deslocamento:** Ações que alteram a posição espacial, postura ou alcance no campo de batalha.
+> - **🎯 Foco:** Manobras de preparação, concentração, furtividade, ajustamento tático ou aceitação de desgaste.
+> - **🎭 [[sistemas/resolucao-de-cenas/intriga|Intriga]]:** Comunicação, comandos de liderança, táticas psicológicas e interação com montarias.
+> - **⚔️ Saque:** Gestão de inventário, empunhadura, recarga, saques rápidos e manipulação de itens.
 >
 > ### Regra de Exclusividade do Tipo de Ação
 >
 > **É terminantemente proibido realizar o mesmo tipo de ação como Ação Primária, Secundária e Reação dentro da mesma rodada**, salvo permissão explícita de uma Qualidade.
 >
-> - _Exemplo 1:_ Se o combatente realizou um **Contra-ataque 🗡** (Reação do Tipo Ataque), não pode executar outra manobra do Tipo Ataque (como _Ataque Poderoso_ ou _Ataque Leve_) como Ação Primária ou Secundária na mesma rodada.
+> - _Exemplo 1:_ Se o combatente realizou um **Contra-ataque 🗡️** (Reação do Tipo Ataque), não pode executar outra manobra do Tipo Ataque (como _Ataque Poderoso_ ou _Ataque Leve_) como Ação Primária ou Secundária na mesma rodada.
 > - _Exemplo 2:_ Se o combatente executou uma **Corrida 🏃** (Ação Primária do Tipo Deslocamento), não pode estender seu movimento realizando outra manobra do Tipo Deslocamento (como _Movimento_) como Ação Secundária ou Reação.
 >
 > ---
@@ -52,7 +52,7 @@ aliases:
 >
 >
 >
-> ### Iniciativa de Combate 🚦
+> ### 🚦 Iniciativa de Combate
 >
 > A Iniciativa determina a ordem cronológica de atuação no turno. No início do combate (ou ao mudar de postura), cada combatente realiza o teste ativo especificado pela sua **Intenção de Combate**.
 >
@@ -72,32 +72,32 @@ aliases:
 >
 > A margem de vitória na rolagem de Iniciativa em relação ao oponente (ou em relação à Dificuldade estática) gera **[[sistemas/resolucao-de-cenas/testes#graus-de-sucesso-gs|Graus de Sucesso]] (GS)** que destravam modificadores de dano, precisão e mobilidade aplicados às manobras do turno.
 >
-> ### Tabela de Intenções de Combate 🗡🛡🏃🎯🎭⚔
+> ### 🗡️🛡️🏃🎯🎭⚔️ Tabela de Intenções de Combate
 >
 > A Intenção reflete a atitude mental e tática do personagem. Ela determina o teste de Iniciativa e limita as opções de **Ação Primária** permitidas no turno.
 >
 > | Intenção         | Descrição Tática                                             | Teste de Iniciativa                 | Ação Primária Possível                 |
 > | :--------------- | :----------------------------------------------------------- | :---------------------------------- | :------------------------------------- |
-> | **Desprevenido** | Tranquilo, reage aos eventos sem preparo prévio.             | _Notar Passivo_                     | Saque ⚔                                |
-> | **Defender**     | Preparado para lutar minimizando danos sofridos.             | _Agilidade com Rapidez_             | Saque ⚔ ou Ataque 🗡 ou Defesa 🛡        |
-> | **Matar**        | Ímpeto agressivo focado em eliminar o oponente.              | _Agilidade com Rapidez_             | Saque ⚔ ou Ataque 🗡 ou Deslocamento 🏃 |
-> | **Conter**       | Emprega meios físicos para imobilizar sem ferir gravemente.  | _Agilidade com Rapidez_             | Saque ⚔ ou Foco 🎯 ou Deslocamento 🏃  |
-> | **Focar**        | Esforço para ignorar o entorno e focar em uma tarefa.        | _Dedicação Passivo_                 | Saque ⚔ ou Foco 🎯                     |
-> | **Guardar**      | Posiciona-se para proteger uma pessoa, objeto ou passagem.   | _Percepção com Notar_               | Saque ⚔ ou Defesa 🛡 ou Deslocamento 🏃 |
-> | **Fugir**        | Afasta-se da zona de engajamento buscando segurança.         | _Atletismo com Correr_              | Saque ⚔ ou Deslocamento 🏃             |
-> | **Surpreender**  | Move-se oculto e silencioso para pegar o inimigo sem guarda. | _Agilidade com Esgueirar_           | Saque ⚔ ou Ataque 🗡 ou Foco 🎯         |
-> | **Liderar**      | Emite comandos e coordena a atuação do grupo ou tropa.       | _Conhecimento com Guerra/Coordenar_ | Saque ⚔ ou Intriga 🎭                  |
+> | **Desprevenido** | Tranquilo, reage aos eventos sem preparo prévio.             | _Notar Passivo_                     | Saque ⚔️                                |
+> | **Defender**     | Preparado para lutar minimizando danos sofridos.             | _Agilidade com Rapidez_             | Saque ⚔️ ou Ataque 🗡️ ou Defesa 🛡️        |
+> | **Matar**        | Ímpeto agressivo focado em eliminar o oponente.              | _Agilidade com Rapidez_             | Saque ⚔️ ou Ataque 🗡️ ou Deslocamento 🏃 |
+> | **Conter**       | Emprega meios físicos para imobilizar sem ferir gravemente.  | _Agilidade com Rapidez_             | Saque ⚔️ ou Foco 🎯 ou Deslocamento 🏃  |
+> | **Focar**        | Esforço para ignorar o entorno e focar em uma tarefa.        | _Dedicação Passivo_                 | Saque ⚔️ ou Foco 🎯                     |
+> | **Guardar**      | Posiciona-se para proteger uma pessoa, objeto ou passagem.   | _Percepção com Notar_               | Saque ⚔️ ou Defesa 🛡️ ou Deslocamento 🏃 |
+> | **Fugir**        | Afasta-se da zona de engajamento buscando segurança.         | _Atletismo com Correr_              | Saque ⚔️ ou Deslocamento 🏃             |
+> | **Surpreender**  | Move-se oculto e silencioso para pegar o inimigo sem guarda. | _Agilidade com Esgueirar_           | Saque ⚔️ ou Ataque 🗡️ ou Foco 🎯         |
+> | **Liderar**      | Emite comandos e coordena a atuação do grupo ou tropa.       | _Conhecimento com Guerra/Coordenar_ | Saque ⚔️ ou Intriga 🎭                  |
 >
 > ---
 >
 >
 >
 
-> [!note]- AÇÕES DE SAQUE ⚔ E GESTÃO DE EQUIPAMENTO
+> [!note]- ⚔️ AÇÕES DE SAQUE E GESTÃO DE EQUIPAMENTO
 >
 >
 >
-> ### Regras de Carga e Volume ⚔
+> ### ⚔️ Regras de Carga e Volume
 >
 > A soma do Volume dos itens portados determina a penalidade de mobilidade e ações do personagem.
 >
@@ -108,32 +108,32 @@ aliases:
 >
 > ### Tabela de Manobras de Saque e Equipamento
 >
-> #### ⚔ CARREGAR / EQUIPAR
+> #### ⚔️ CARREGAR / EQUIPAR
 >
 > - **Custo:** Passivo.
 > - **Efeito:** Apenas itens devidamente **Equipados** podem ser usados como arma para realizar Ataques ou conceder bônus de [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]].
 >
-> #### ⚔ RECARREGAR
+> #### ⚔️ RECARREGAR
 >
 > - **Custo:** Ação Primária ou Ação Secundária (conforme a arma).
 > - **Efeito:** Prepara armas de Pontaria que possuem a propriedade _Recarregar_ (ex: espingardas, rifles de ferrolho). Já inclui a ação de sacar o projétil/munição escolhido.
 >
-> #### ⚔ DESEMPACOTAR
+> #### ⚔️ DESEMPACOTAR
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Permite vasculhar e equipar ou guardar um ou mais itens que estejam protegidos/guardados em mochilas, baús ou recipientes no corpo ou no ambiente imediato.
 >
-> #### ⚔ SAQUE DUPLO
+> #### ⚔️ SAQUE DUPLO
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Equipa ou guarda até duas armas simultaneamente (uma em cada mão) ao alcance dos braços.
 >
-> #### ⚔ PEGAR DO CHÃO
+> #### ⚔️ PEGAR DO CHÃO
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Abaixa-se e equipa ou guarda até dois itens caídos no solo (um em cada mão) e retorna à postura em pé.
 >
-> #### ⚔ SOLTAR / DESEMPALAR
+> #### ⚔️ SOLTAR / DESEMPALAR
 >
 > - **Custo:** Passivo (no momento do Saque).
 > - **Efeito:** Para remover uma arma cravada em um corpo ou objeto durante um Saque, faça um teste de **Atletismo com Força** contra Dificuldade igual à _Durabilidade_ do item/armadura.
@@ -141,34 +141,34 @@ aliases:
 >   - Cada GS adicional causa mais 1 Ferimento ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >   - Armas com a propriedade _Escorregadia_ recebem **+1D** no teste, não causam dano ao desempalar e podem realizar esta manobra como **Reação**.
 >
-> #### ⚔ REMOVER ARMA EMPALADA
+> #### ⚔️ REMOVER ARMA EMPALADA
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Tratar Ferimento** (Dificuldade $9 + \frac{1}{3}$ [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]]).
 >   - A tentativa bem-sucedida causa 1 Ferimento ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >   - Uma **Falha Crítica** causa obrigatoriamente 1 **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]**.
 >
-> #### ⚔ SAQUE / GUARDAR
+> #### ⚔️ SAQUE / GUARDAR
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Equipa ou guarda uma única arma ou item ao alcance das mãos.
 >
-> #### ⚔ SAQUE RÁPIDO
+> #### ⚔️ SAQUE RÁPIDO
 >
 > - **Custo:** Reação.
 > - **Efeito:** Equipa ou guarda uma única arma leve de Alcance 0 e Volume 0 (como facas ou canivetes).
 >
-> #### ⚔ SOLTAR PARTE DE ARMADURA
+> #### ⚔️ SOLTAR PARTE DE ARMADURA
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Desprende componentes de proteção rígida (capacete, placas de torso, joelheiras) para recuperar mobilidade. Reduz **6 de [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]] para cada ponto de Volume de armadura removido**. Não pode reduzir o Volume da armadura a zero.
 >
-> #### ⚔ PEGAR NO AR
+> #### ⚔️ PEGAR NO AR
 >
 > - **Custo:** Reação.
 > - **Efeito:** Intercepta, equipa ou guarda um objeto arremessado ou lançado na direção do alcance das mãos.
 >
-> #### ⚔ LARGAR / ENTREGAR
+> #### ⚔️ LARGAR / ENTREGAR
 >
 > - **Custo:** Reação.
 > - **Efeito:** Larga no solo ou entrega nas mãos de um aliado até dois itens equipados na distância de 0 metros.
@@ -178,7 +178,7 @@ aliases:
 >
 >
 
-> [!note]- AÇÕES DE FOCO 🎯 E CONDIÇÕES TÁTICAS
+> [!note]- 🎯 AÇÕES DE FOCO E CONDIÇÕES TÁTICAS
 >
 >
 >
@@ -283,7 +283,7 @@ aliases:
 >
 >
 
-> [!note]- ESCALA DE TAMANHO E PORTE (TP) 🐘🏋️‍♀️🐜 E COLETIVOS 👨‍👨‍👦‍👦
+> [!note]- 🐘🏋️‍♀️🐜👨‍👨‍👦‍👦 ESCALA DE TAMANHO E PORTE (TP) E COLETIVOS
 >
 >
 >
@@ -295,7 +295,7 @@ aliases:
 > - **TP 2 (Grande):** +2 Dano da Arma / +4 Dano Bônus / +12 [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]].
 > - **TP 3 (Extrema):** +4 Dano da Arma / +8 Dano Bônus / +24 [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]].
 >
-> ### Regras de Coletivos 👨‍👨‍👦‍👦
+> ### 👨‍👨‍👦‍👦 Regras de Coletivos
 >
 > Grandes massas de combatentes são tratadas como entidades únicas que operam sob a mesma economia de ações de um indivíduo.
 >
@@ -341,7 +341,7 @@ aliases:
 >
 >
 
-> [!note]- AÇÕES DE DESLOCAMENTO 🏃‍♂️ E MOBILIDADE AÉREA/AQUÁTICA
+> [!note]- 🏃 AÇÕES DE DESLOCAMENTO E MOBILIDADE AÉREA/AQUÁTICA
 >
 >
 >
@@ -356,38 +356,38 @@ aliases:
 >
 > ### Tabela de Manobras de Deslocamento
 >
-> #### 🏃‍♂️ CORRIDA
+> #### 🏃 CORRIDA
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Projeta o maior deslocamento no turno, equivalente a **$3 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]]** (multiplicação aplicada antes de penalidades de Volume ou Terreno).
 >   - Qualquer ataque feito contra ou pelo personagem após se mover pelo menos $1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] sofre **-1D na rolagem de Ataque**.
 >   - Soma $+1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] adicional ao deslocar-se para: _Fugir_ (afastar-se); _Matar/Conter_ (alcançar alvo); _Guardar_ (alcançar protegido).
 >
-> #### 🏃‍♂️ MOVIMENTO
+> #### 🏃 MOVIMENTO
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Deslocamento simples de até $1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] em terreno desobstruído. Terrenos complexos que exijam testes (Escalar, Salto, Equilíbrio) concedem apenas 1m de movimento por GS obtido no teste.
 >
-> #### 🏃‍♂️ ESQUIVAR / CAIR
+> #### 🏃 ESQUIVAR / CAIR
 >
 > - **Custo:** Reação.
 > - **Efeito:** Caso não tenha realizado manobra de deslocamento na rodada, pode mover-se até $\frac{1}{2} \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] ou jogar-se no chão para evitar um ataque.
 >   - Teste de **Agilidade com Rapidez** com modificadores de [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]]. O resultado substitui a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o ataque.
 >   - Se a esquiva não provocar uma Falha Crítica no atacante, o personagem deve aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cair no chão sofrendo 1 Ferimento/[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >
-> #### 🏃‍♂️ PROTEGER
+> #### 🏃 PROTEGER
 >
 > - **Custo:** Reação.
 > - **Efeito:** Move-se até $\frac{1}{2} \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] (ou $1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] se estiver na Intenção _Guardar_) para interceptar um ataque direcionado a um aliado, abrindo mão da Agilidade na sua própria [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]].
 >   - Se o atacante não tiver alcance para ajustar o golpe, é obrigado a atacar o protetor.
 >   - Se o atacante mantiver o alvo original, o protetor atua como _Obstáculo Médio/Maior_. Se o ataque falhar no alvo original mas superar a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do protetor, este sofre o dano.
 >
-> #### 🏃‍♂️ LEVANTAR / MONTAR / DESMONTAR
+> #### 🏃 LEVANTAR / MONTAR / DESMONTAR
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Levanta-se do solo permanecendo no mesmo metro ou monta/desmonta em uma montaria. Se o [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] for 3 ou menor, exige 1 Reação adicional além da Ação Secundária.
 >
-> ### Regras de Movimento Aéreo (VOO) e Queda Livre 🦅
+> ### 🦅 Regras de Movimento Aéreo (VOO) e Queda Livre
 >
 > #### VOO Passivo
 >
@@ -414,15 +414,15 @@ aliases:
 > - _Queda na Água:_ Reduz -2D no primeiro ataque de impacto.
 > - _Queda de Veículos:_ Equivale a uma queda livre de 1m para cada 3m de deslocamento do veículo por turno.
 >
-> #### 🏃‍♂️ VOAR (Ação Secundária)
+> #### 🏃 VOAR (Ação Secundária)
 >
 > Desloca a velocidade VOO em metros em qualquer direção (+10m na descida / -10m na subida). Pode ser feita duas vezes no mesmo turno.
 >
-> #### 🏃‍♂️ PLANAR (Reação)
+> #### 🏃 PLANAR (Reação)
 >
 > Redireciona o deslocamento aéreo em até metade da velocidade VOO.
 >
-> #### 🏃‍♂️ NADAR (Ação Secundária)
+> #### 🏃 NADAR (Ação Secundária)
 >
 > Na água, o corpo afunda 1m por turno (+1m por ponto de Volume). O deslocamento aquático é de 1m para cada 2 níveis em Atletismo + 2m para cada nível na especialidade Nadar.
 >
@@ -431,7 +431,7 @@ aliases:
 >
 >
 
-> [!note]- AÇÕES DE DEFESA 🛡 E PARÂMETROS DE PROTEÇÃO
+> [!note]- 🛡️ AÇÕES DE DEFESA E PARÂMETROS DE PROTEÇÃO
 >
 >
 >
@@ -457,22 +457,22 @@ aliases:
 >
 > ### Tabela de Manobras de Defesa Ativa
 >
-> #### 🛡 LEVANTAR A GUARDA
+> #### 🛡️ LEVANTAR A GUARDA
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Abre mão da Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para preparar a absorção. Executa a manobra _Deflexão_ e ganha **+1 de [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]] até o final da rodada para cada graduação em Atletismo + Especialidade da Arma utilizada**. Perde o bônus se trocar de arma.
 >
-> #### 🛡 DEFLEXÃO
+> #### 🛡️ DEFLEXÃO
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Recupera a propriedade _Defensivo_ de suas armas equipadas (mesmo que já tenha atacado com elas no turno). Escudos passam a atuar como _Obstáculos_ contra ataques de Pontaria.
 >
-> #### 🛡 BLOQUEIO
+> #### 🛡️ BLOQUEIO
 >
 > - **Custo:** Reação.
 > - **Efeito:** Executa a manobra _Deflexão_ imediatamente e aceita 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] (se impossibilitado de aceitar [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]], sofre 1 Ferimento ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] voluntária).
 >
-> #### 🛡 RECUPERAR O FÔLEGO
+> #### 🛡️ RECUPERAR O FÔLEGO
 >
 > - **Custo:** Ação Primária + Ação Secundária.
 > - **Efeito:** Pausa para recuperar Saúde. Teste de **Vigor com Vitalidade** (Dificuldade Automática 0).
@@ -485,7 +485,7 @@ aliases:
 >
 >
 
-> [!note]- BARRAS DE VIDA, DANO E TIPOS DE LESÃO 🛡🗡
+> [!note]- 🛡️🗡️ BARRAS DE VIDA, DANO E TIPOS DE LESÃO
 >
 >
 >
@@ -515,15 +515,15 @@ aliases:
 >
 > ### Efeitos de Dano Especial por Tipo de Arma
 >
-> #### 🗡 ATORDOAR (Impacto)
+> #### 🗡️ ATORDOAR (Impacto)
 >
 > Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita para reduzir dano de armas de impacto (bastões, martelos, escudos balísticos), o alvo perde metade de sua Saúde atual (arredondado para cima) e perde **1 Ação Primária, Secundária ou Reação** no seu próximo turno por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] atordoante sofrida de uma só vez.
 >
-> #### 🗡 EMPALAR (Perfuração)
+> #### 🗡️ EMPALAR (Perfuração)
 >
 > Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita contra dano perfurante (projéteis, dardos, lâminas), a arma atravessa o corpo do alvo (podendo atingir quem está a 0m atrás) e fica empalada. Armas empaladas aplicam o **dobro do seu Volume no corpo do alvo** (itens de Volume 0 passam a contar como Volume 1).
 >
-> #### 🗡 VORPAL (Corte / Queimadura / Veneno)
+> #### 🗡️ VORPAL (Corte / Queimadura / Veneno)
 >
 > Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita contra dano de corte, fogo ou veneno, o personagem recebe **1 Defeito permanente** imediatamente (escolhido pelo Narrador). Além disso, sofre **1 de Dano Líquido automático por sangramento/queimadura** ao final de cada um dos seus turnos enquanto a [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] persistir.
 >
@@ -544,7 +544,7 @@ aliases:
 >
 >
 
-> [!note]- AÇÕES DE INTRIGA NO COMBATE 🎭
+> [!note]- 🎭 AÇÕES DE INTRIGA NO COMBATE
 >
 > ### Tabela de Manobras de Intriga em Cena de Ação
 >
@@ -576,11 +576,11 @@ aliases:
 > ---
 >
 
-> [!note]- AÇÕES DE ATAQUE 🗡, RESOLUÇÃO DE DANO E ARMAMENTO
+> [!note]- 🗡️ AÇÕES DE ATAQUE, RESOLUÇÃO DE DANO E ARMAMENTO
 >
 >
 >
-> ### A Equação Matriz de Dano 🗡
+> ### 🗡️ A Equação Matriz de Dano
 >
 > O dano infligido por um ataque bem-sucedido é calculado pela fórmula:
 > $$\mathbf{DANO = (A \times GS) + B}$$
@@ -645,20 +645,20 @@ aliases:
 >
 >
 
-> [!note]- MANOBRAS DE ATAQUE TÁTICO
+> [!note]- 🗡️ MANOBRAS DE ATAQUE TÁTICO
 >
 >
 >
 > ### Tabela de Manobras de Ataque
 >
-> #### 🗡 ATAQUE AMPLO
+> #### 🗡️ ATAQUE AMPLO
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Executa um _Ataque Desajeitado_ de corte ou contusão varrendo um arco de 180º contra múltiplos alvos adjacentes.
 >   - Compara o resultado do ataque com a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do primeiro alvo; se atingir ou passar, resolve o dano e segue para o próximo alvo da linha.
 >   - A varredura atinge todos no arco (incluindo aliados).
 >
-> #### 🗡 ATAQUE PODEROSO
+> #### 🗡️ ATAQUE PODEROSO
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Golpe brutal com duas mãos sacrificando até -1B para cada nível de _Poderoso_ da arma.
@@ -666,7 +666,7 @@ aliases:
 >   - Após o dano, reduz a [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]] do alvo em valor igual ao nível de _Estilhaçar_ da arma.
 >   - Em caso de Falha, resolve como manobra _Quebrar Objeto_ contra a arma defensiva do oponente.
 >
-> #### 🗡 QUEBRAR OBJETO
+> #### 🗡️ QUEBRAR OBJETO
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Se o atacante estiver equipado com o objeto, faz teste de **Atletismo com Força** contra a Durabilidade. Se não, executa um _Ataque Poderoso_ contra o objeto.
@@ -674,7 +674,7 @@ aliases:
 >   - Soma o nível de _Estilhaçar_ da arma como Dano Bônus contra objetos.
 >   - O objeto é destruído ao ter sua Durabilidade reduzida a Zero.
 >
-> #### 🗡 ATAQUE PRECISO
+> #### 🗡️ ATAQUE PRECISO
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Designa uma área anatômica específica ou fenda na armadura. Sacrifica Graus de Sucesso (GS) do Dano para restringir a absorção do alvo:
@@ -682,14 +682,14 @@ aliases:
 >   - **-2 GS:** O alvo fica impossibilitado de reduzir o dano utilizando a barra de Saúde.
 >   - **-3 GS:** O alvo só pode reduzir o dano utilizando a barra de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]].
 >
-> #### 🗡 ATAQUE DUPLO
+> #### 🗡️ ATAQUE DUPLO
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Executa um ataque de Ação Secundária guardando dados, bônus e penalidades para um segundo ataque imediato realizado com OUTRA arma equipada.
 >   - O segundo ataque não pode ter diferença maior que 1D, 1B e -1 F F F em relação ao primeiro.
 >   - Ganha **+1B em cada ataque para cada nível de Veloz** da arma utilizada.
 >
-> #### 🗡 AGARRAR
+> #### 🗡️ AGARRAR
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Ataca e sacrifica pelo menos 1 GS para prender um membro ou o corpo do oponente. Na Intenção _Conter_, ganha +1D por GS na Iniciativa.
@@ -698,37 +698,37 @@ aliases:
 >   - **-3 GS:** Prende o corpo do oponente ao seu. Ambos são considerados _Indefesos_.
 >   - **-4 GS:** Imobilização total. O alvo não pode realizar ações (exceto _Libertar_). O atacante mantém a imobilização nos turnos seguintes sem precisar rolar novos ataques.
 >
-> #### 🗡 LIBERTAR
+> #### 🗡️ LIBERTAR
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Teste de **Atletismo com Força** ou **Ladinagem com Contorcionismo** contra o _Passivo de Força_ do opressor. Cada GS anula 1 GS da imobilização. Libertar-se de garras causa dano equivalente aos GS anulados.
 >
-> #### 🗡 ESTRANGULAR
+> #### 🗡️ ESTRANGULAR
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Realiza ataque com arma de Agarrar contra alvo _Indefeso_. O alvo não pode aceitar [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] para reduzir o dano nem usar _Recuperar o Fôlego_. [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] de estrangulamento são limpas ao recuperar o fôlego após libertar-se.
 >
-> #### 🗡 ATAQUE RÁPIDO
+> #### 🗡️ ATAQUE RÁPIDO
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Ataque veloz que ganha **+1B para cada GS de vitória na Iniciativa de Combate** em relação à Iniciativa do alvo.
 >
-> #### 🗡 ATAQUE DESAJEITADO
+> #### 🗡️ ATAQUE DESAJEITADO
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Realiza um ataque aplicando o dobro da penalidade de Treinamento da arma (ou -1B se a arma não tiver penalidade).
 >
-> #### 🗡 ATAQUE CURTO
+> #### 🗡️ ATAQUE CURTO
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Ataque de Luta reduzindo -1m no alcance da arma; ou ataque de Pontaria reduzindo as categorias de distância (Longa passa a Média; Média passa a Curta; Curta sofre -1B).
 >
-> #### 🗡 ATAQUE LEVE
+> #### 🗡️ ATAQUE LEVE
 >
 > - **Custo:** Ação Secundária.
 > - **Efeito:** Ataque rápido e controlado que reduz -1 no Dano base da Arma (A).
 >
-> #### 🗡 CONTRA-ATAQUE
+> #### 🗡️ CONTRA-ATAQUE
 >
 > - **Custo:** Reação.
 > - **Efeito:** Ataque com **-2D** que subtrai a Agilidade da [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do combatente até seu próximo turno.
