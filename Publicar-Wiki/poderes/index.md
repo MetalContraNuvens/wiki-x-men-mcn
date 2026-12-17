@@ -13,7 +13,7 @@ Lore dos fenômenos e forças manipulados pelos mutantes — o que a força é, 
 
 - [[poderes/bioeletricidade|Bioeletricidade]] — a eletricidade em milivolts que percorre neurônios, chips e placas, o alfabeto binário do silício; manipulada por [[personagens/jogadores/phoenix|Phoenix Wright Morgan]] através da Tecnopatia Bioelétrica.
 
-- [[poderes/mimetismo|Mimetismo]] — as assinaturas biológicas e emocionais dos outros, arquitetura fisiológica e sistema límbico; manipulado por [[personagens/jogadores/alec|Alexander O’Neil]] através do Mimetismo Empático e da Ressonância Límbica.
+- [[poderes/mimetismo|Mimetismo]] — fenômeno relativamente comum entre mutantes, como a telepatia entre telepatas, em muitas formas: imitar forma, aparência, poderes e assinaturas biológicas e emocionais; entre tantos mímicos, [[personagens/npcs/mimica|Mímica]] e [[personagens/jogadores/alec|Eco (Alec O'Neil)]].
 
 - [[poderes/dobra-dimensional|Dobra Dimensional]] — o tecido da realidade dobrado em fendas neon que ligam dois pontos; manipulada por [[personagens/jogadores/sofia|Sofia Holloway]] através do Portal Neon.
 
