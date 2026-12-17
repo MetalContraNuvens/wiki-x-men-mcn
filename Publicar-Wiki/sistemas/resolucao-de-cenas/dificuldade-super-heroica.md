@@ -1,15 +1,13 @@
 ---
-title: "Dificuldade Super Heroica"
+title: "Dificuldade Super-Heroica"
 description: Dificuldades além do Heroico (21) e o custo de Desgaste por nível.
 aliases:
   - "sistemas/resolução-de-cenas/dificuldade-super-heroica"
 ---
 
-## [SISTEMA] 🎲 Dificuldade Super Heroica (DSH)
-
 ## Dificuldades além do Heroico
 
-Quando modificadores de poder, expansões de alcance ou tentativas de feitos extraordinários elevam a Dificuldade do teste para um patamar superior ao teto humano de **Heroico (21)**, o teste entra obrigatoriamente na **Dificuldade Super Heroica (DSH)**.
+Quando modificadores de poder, expansões de alcance ou tentativas de feitos extraordinários elevam a Dificuldade do teste para um patamar superior ao teto humano de **Heroico (21)**, o teste entra obrigatoriamente na **Dificuldade Super-Heroica (DSH)**.
 
 A DSH progride em módulos de 6 (arredondamento para cima):
 
@@ -22,7 +20,7 @@ A DSH progride em módulos de 6 (arredondamento para cima):
 
 ## O custo de Desgaste
 
-Independente de obter Sucesso ou Falha no teste, operar na DSH exige a escolha imediata de **1 opção de Desgaste por nível de DSH atingido**:
+Independentemente de obter Sucesso ou Falha no teste, operar na DSH exige a escolha imediata de **1 opção de Desgaste por nível de DSH atingido**:
 
 1. _Frustração:_ Estresse cognitivo e choque traumático.
 2. _Fadiga:_ Desgaste fisiológico (penalidades padrão do sistema).
