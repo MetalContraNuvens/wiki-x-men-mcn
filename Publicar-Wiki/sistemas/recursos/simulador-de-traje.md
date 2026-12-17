@@ -1,13 +1,13 @@
 ---
 title: "Simulador de Traje"
-description: "Simulador do Sistema de Trajes: monte um ou mais trajes por NT e qualidades, edite o PV mínimo só na simulação e descubra o PV exigido, o acúmulo entre trajes de mesmo custo e o que se perde conforme o PV do personagem."
+description: "Simulador do Sistema de Trajes: monte um ou mais trajes por NT, qualidades e defeitos, edite o PV mínimo só na simulação e descubra no topo o PV mínimo exigido, o acúmulo entre trajes de mesmo custo e as Qualidades de Fortuna necessárias."
 aliases:
   - "Simulador de Traje"
 ---
 
-Monte um ou mais trajes a partir do [[sistemas/recursos/trajes|Sistema de Trajes]] e das [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]] e descubra o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] necessário para sustentá-los.
+Monte um ou mais trajes a partir do [[sistemas/recursos/trajes|Sistema de Trajes]] e das [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]] e descubra o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo necessário para sustentá-los.
 
-O custo de um traje é o maior PV mínimo entre o NT já ajustado pela qualidade do traje e as qualidades dele. Para cada 2 trajes com o mesmo custo, aumenta-se 1 de PV para sustentar os dois. Qualidade com PV mínimo acima do PV do personagem se perde sozinha, sem derrubar o traje nem as outras qualidades.
+O custo de um traje é o maior PV mínimo entre o NT já ajustado pela qualidade e pelos defeitos do traje e as qualidades dele. Para cada 2 trajes com o mesmo custo, aumenta-se 1 de PV para sustentar os dois. Até Superior, uma qualidade só pode ser escolhida escolhendo primeiro um defeito. Apenas Extraordinário permite mais qualidades que defeitos, e cada qualidade a mais exige 1 Qualidade de Fortuna, mostrada ao lado do PV mínimo exigido no topo do simulador.
 
 ## Simulador de Traje
 

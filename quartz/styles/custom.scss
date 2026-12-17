@@ -1544,18 +1544,6 @@ h4[id] > a[href^="#"] {
   border-radius: 0;
 }
 
-.sim-traje-pv {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-family: var(--codeFont);
-}
-
-.sim-traje-pv input {
-  width: 4.5rem;
-  text-align: center;
-}
-
 .sim-traje-resumo {
   border: 1px solid color-mix(in srgb, var(--secondary) 50%, transparent);
   background: color-mix(in srgb, var(--secondary) 10%, transparent);
@@ -1608,22 +1596,18 @@ h4[id] > a[href^="#"] {
 }
 
 .sim-traje-custo,
-.sim-traje-estado {
+.sim-traje-tracos {
   margin: 0.5rem 0 0;
 }
 
-.sim-traje-perdido-nt,
-.sim-traje-perdido-acumulo {
-  opacity: 0.75;
+.sim-traje-exigido {
+  font-size: 1.1rem;
 }
 
-.sim-traje-perdido-nt .sim-traje-estado,
-.sim-traje-perdido-acumulo .sim-traje-estado {
-  color: var(--fotolito-crimson);
-}
-
-.sim-traje-parcial .sim-traje-estado {
-  color: var(--secondary);
+.sim-traje button:disabled,
+.sim-traje input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .sim-traje-itens {
