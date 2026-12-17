@@ -36,7 +36,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > - **Modulador de voz:** altera a voz. **PV mínimo:** 5.
 > - **Anti-Escaneamento biométrico:** protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **PV mínimo:** 6.
 >
-> **Sistema:** sem um disfarce ou máscara, não é preciso qualquer teste para reconhecer alguém. A partir da primeira compra desta qualidade, cria-se a mecânica de *Teste de Identificação*: Teste de Percepção com Memória para tentar identificar o alvo. Este teste só pode ser rolado se for exposto em cena ao menos um dos *Níveis de Ocultação* que **NÃO** foram cobertos por esta qualidade. Ou seja, uma cena onde só houve descrição dos níveis ocultados por esta qualidade, não é possível sequer rolar o *Teste de Identificação*.
+> **Sistema:** sem um disfarce ou máscara, não é preciso qualquer teste para reconhecer alguém. A partir da primeira compra desta qualidade, cria-se a mecânica de *Teste de Identificação*: Teste de Percepção com Memória para tentar identificar o usuário. Este teste só pode ser rolado se for exposto em cena uma característica que **NÃO** foram cobertos pelos *Níveis de Ocultação* desta qualidade. Ou seja, uma cena onde só houve descrição dos níveis ocultados por esta qualidade, não é possível sequer rolar o *Teste de Identificação*.
 >
 > A dificuldade do *Teste de Identificação* é igual ao [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce do usuário + X por compra (X é determinado pela qualidade do traje: Improvisado +2, Comum +3, Superior +4, Extraordinário +5), independente do efeito comprado, acumulativo, só para esse fim.
 >
@@ -50,8 +50,8 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > ### Garras
 >
-> Lâminas integradas às mãos do traje. 
-> **Sistema:** adiciona a arma "garras", 3 de dano A, na qualidade do traje; recebe Cruel igual a 2× NT; permite causar dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
+> Lâminas integradas às mãos do traje.
+> **Sistema:** adiciona a arma "garras" do mesmo nível de qualidade do Traje. Como se fossem armas naturais, *NÃO* requer [[sistemas/resolucao-de-cenas/combate#saque-guardar|Saque]]. Dano da Arma = 3, Cruel = 2× NT, Crítico = 2x PV; Causa dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 >
 > ### Lâminas Retráteis
 >
