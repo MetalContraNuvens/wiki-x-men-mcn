@@ -8,21 +8,32 @@ Corporações de Coronado City com página própria.
 
 ## Megacorporações e as empresas do século XX
 
-Neste cenário, as grandes empresas do século XX não desapareceram: fundiram-se ou tornaram-se subempresas dos grupos das megacorporações. É por isso que marcas antigas ainda aparecem citadas na cidade — como IBM e EBM no Centro Corporativo —, mas como subsidiárias, não como empresas independentes. Cada megacorporação concentra um setor inteiro:
+Neste cenário, as grandes empresas do século XX não desapareceram: fundiram-se ou tornaram-se subempresas dos grupos das megacorporações. A marca antiga continua existindo e aparecendo na cidade — num prédio, num produto, num canal de televisão —, mas não como empresa independente: por trás dela há sempre o grupo maior que a absorveu. É por isso que nomes como IBM e EBM ainda aparecem citados, por exemplo no Centro Corporativo, sem que isso signifique que essas empresas sigam existindo por conta própria.
 
-- [[faccoes/corps/x-corp|X-Corp]] — tecnologia e comunicação. IBM, EBM, Apple e Microsoft fazem parte do grupo, assim como a Kodak, já citada em sessão, e gigantes da comunicação como CNN e BBC.
-- [[faccoes/corps/petrochem|Petrochem]] — as gigantes do petróleo, fundidas numa só corporação.
-- [[faccoes/corps/biotechnica|Biotechnica]] — as farmacêuticas, tornadas uma só corporação.
-- [[faccoes/corps/arasaka|Arasaka]] — concentra praticamente todas as grandes empresas orientais.
-- [[faccoes/corps/militech|Militech]] — concentra a indústria bélica, os veículos (GM, Ford, Volkswagen) e a aeronáutica e aeroespacial (Boeing, NASA).
+Cada grupo concentra um setor inteiro da economia. Ao encontrar uma marca conhecida de 1997 na wiki ou em sessão, a pergunta certa não é "essa empresa ainda existe?", e sim "a qual megacorporação ela pertence agora?". Os grupos e as páginas desta seção são:
+
+### [[faccoes/corps/arasaka|Arasaka]]
+
+Concentra praticamente todas as grandes empresas orientais. As marcas orientais do século XX que ainda aparecem em Coronado City fazem parte do grupo da Arasaka, como subempresas dele.
+
+### [[faccoes/corps/biotechnica|Biotechnica]]
+
+As farmacêuticas do século XX tornaram-se uma só corporação: a Biotechnica. Uma marca farmacêutica antiga citada na cidade é, neste cenário, uma subempresa desse grupo.
+
+### [[faccoes/corps/entidades-ascendentes|Entidades Ascendentes]]
+
+Nem toda corporação pesa o mesmo. Esta página explica a escala corporativa de Coronado City em três degraus: as Megacorps no topo; as Corporações Ascendentes, de segundo escalão, preenchendo os nichos infraestruturais ou estéticos que as Megacorps deixam de lado — como a Trauma Team International, a Delamain Transit, a Velvet Overclock, a Ouroboros Reclamation, a Gallo Independent e a Humanity First — e disputando virar megacorp; e, abaixo delas, as empresas comuns.
+
+### [[faccoes/corps/militech|Militech]]
+
+Concentra a indústria bélica e também os veículos e a aeronáutica e aeroespacial. Fazem parte do grupo marcas como GM, Ford e Volkswagen, nos veículos, e Boeing e NASA, na aeronáutica e aeroespacial.
+
+### [[faccoes/corps/petrochem|Petrochem]]
+
+As gigantes do petróleo fundiram-se numa só corporação: a Petrochem. Uma marca petrolífera antiga citada na cidade é, neste cenário, parte desse grupo.
+
+### [[faccoes/corps/x-corp|X-Corp]]
+
+Tecnologia e comunicação sob o grupo da X-Corp, sediada na Torre X, no Centro Corporativo, e ligada a Elias Ward, o [[personagens/npcs/senhor-x|Senhor X]]. IBM, EBM, Apple e Microsoft fazem parte do grupo, assim como a Kodak, já citada em sessão, e gigantes da comunicação como CNN e BBC.
 
 E assim por diante: por trás de cada marca conhecida de 1997 há uma megacorporação.
-
-## Páginas
-
-- [[faccoes/corps/arasaka|Arasaka]]
-- [[faccoes/corps/biotechnica|Biotechnica]]
-- [[faccoes/corps/entidades-ascendentes|Entidades Ascendentes]]
-- [[faccoes/corps/militech|Militech]]
-- [[faccoes/corps/petrochem|Petrochem]]
-- [[faccoes/corps/x-corp|X-Corp]]
