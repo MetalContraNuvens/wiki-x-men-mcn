@@ -11,6 +11,8 @@ aliases:
 
 - [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]] — lista de traços de traje.
 
+- [[sistemas/recursos/simulador-de-traje|Simulador de Traje]] — monte trajes e descubra o PV necessário.
+
 ## Navegação
 
 [[sistemas/index|Sistemas]] · [[index|Voltar ao início]]

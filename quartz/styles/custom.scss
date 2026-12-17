@@ -1503,6 +1503,223 @@ h4[id] > a[href^="#"] {
   border-radius: 0;
 }
 
+/* ===== Simulador de Traje (#494) ===== */
+.sim-traje {
+  margin: 1rem 0 1.5rem;
+  font-size: 0.95rem;
+}
+
+.sim-traje-controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.sim-traje button,
+.sim-traje select,
+.sim-traje input {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  background: var(--light);
+  color: var(--darkgray);
+  font: inherit;
+}
+
+.sim-traje button {
+  cursor: pointer;
+}
+
+.sim-traje button:hover {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+
+[saved-theme="dark"] .sim-traje button,
+[saved-theme="dark"] .sim-traje select,
+[saved-theme="dark"] .sim-traje input {
+  border-color: var(--cp-border);
+  border-radius: 0;
+}
+
+.sim-traje-pv {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--codeFont);
+}
+
+.sim-traje-pv input {
+  width: 4.5rem;
+  text-align: center;
+}
+
+.sim-traje-resumo {
+  border: 1px solid color-mix(in srgb, var(--secondary) 50%, transparent);
+  background: color-mix(in srgb, var(--secondary) 10%, transparent);
+  padding: 0.65rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.sim-traje-resumo p {
+  margin: 0.25rem 0;
+}
+
+.sim-traje-cartoes {
+  display: grid;
+  gap: 1rem;
+}
+
+.sim-traje-cartao {
+  border: 1px solid var(--lightgray);
+  padding: 0.85rem 1rem;
+}
+
+[saved-theme="dark"] .sim-traje-cartao {
+  border-color: var(--cp-border);
+  background: var(--cp-surface-2);
+}
+
+.sim-traje-cartao header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+}
+
+.sim-traje-nome {
+  font-weight: 700;
+  min-width: 12rem;
+}
+
+.sim-traje-campos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.sim-traje-campos label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.sim-traje-custo,
+.sim-traje-estado {
+  margin: 0.5rem 0 0;
+}
+
+.sim-traje-perdido-nt,
+.sim-traje-perdido-acumulo {
+  opacity: 0.75;
+}
+
+.sim-traje-perdido-nt .sim-traje-estado,
+.sim-traje-perdido-acumulo .sim-traje-estado {
+  color: var(--fotolito-crimson);
+}
+
+.sim-traje-parcial .sim-traje-estado {
+  color: var(--secondary);
+}
+
+.sim-traje-itens {
+  margin: 0.4rem 0 0;
+}
+
+.sim-traje-catalogo {
+  margin-top: 0.7rem;
+}
+
+.sim-traje-catalogo summary,
+.sim-traje-valores summary {
+  cursor: pointer;
+  font-family: var(--codeFont);
+}
+
+.sim-traje-catalogo ul {
+  list-style: none;
+  padding-left: 0.25rem;
+  columns: 2;
+}
+
+@media (max-width: 640px) {
+  .sim-traje-catalogo ul {
+    columns: 1;
+  }
+}
+
+.sim-traje-compras input {
+  width: 4rem;
+}
+
+.sim-traje-personalizada {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.sim-traje-personalizada input[type="number"] {
+  width: 5rem;
+}
+
+.sim-traje-nota {
+  font-size: 0.88rem;
+  color: var(--gray);
+}
+
+.sim-traje-aviso {
+  color: var(--fotolito-crimson);
+  font-size: 0.88rem;
+}
+
+.sim-traje-valores {
+  margin-top: 1.25rem;
+  border: 1px solid var(--lightgray);
+  padding: 0.85rem 1rem;
+}
+
+[saved-theme="dark"] .sim-traje-valores {
+  border-color: var(--cp-border);
+}
+
+.sim-traje-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 0.45rem 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.sim-traje-grade label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.sim-traje-grade input {
+  width: 4.5rem;
+  margin-left: auto;
+}
+
+.sim-traje-wiki {
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+
+.sim-traje-selo {
+  border: 1px solid var(--secondary);
+  color: var(--secondary);
+  border-radius: 999px;
+  padding: 0 0.45rem;
+  font-size: 0.78rem;
+  font-family: var(--codeFont);
+}
+
 /* ===== Relatos #462/#463: regressões de UI e i18n ===== */
 
 /* Flutuante some sob modais de busca/gráfico e no Modo Leitor. */

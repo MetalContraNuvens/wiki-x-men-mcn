@@ -4,6 +4,7 @@ import {
   DetailsToggle,
   ExpandAnchor,
   NtQualidade,
+  SimuladorTraje,
   SolicitarAjuste,
   UiSounds,
   UxNavegacao,
@@ -26,6 +27,7 @@ const config = await loadQuartzConfig()
 // - SolicitarAjuste: canal público anônimo de solicitação de ajustes (#407).
 // - UxNavegacao: busca sem acento, Gráfico Global, Modo Leitor e filtros (#398).
 // - NtQualidade: combobox NT por qualidade na página de Trajes (#438).
+// - SimuladorTraje: simulador de PV na página Simulador de Traje (#494).
 const baseLayout = await loadQuartzLayout()
 
 const withSharedBeforeBody = (components: QuartzComponent[] | undefined): QuartzComponent[] => [
@@ -37,6 +39,7 @@ const withSharedBeforeBody = (components: QuartzComponent[] | undefined): Quartz
   SolicitarAjuste(),
   UxNavegacao(),
   NtQualidade(),
+  SimuladorTraje(),
 ]
 
 // DarkDefault vai no `right`, NÃO no `beforeBody`: os scripts `beforeDOMLoaded`
