@@ -8,8 +8,6 @@ aliases:
 
 **Dong-jing, o Castelo Vazio**, é o fenômeno como lugar: uma dimensão espelhada e inerte do mundo exterior, ancorada numa coordenada gravitacional de densidade infinita. Dentro dela, a dilação temporal é absoluta — segundos de quem está dentro equivalem a nanossegundos para o resto do mundo.
 
-A técnica de quem o acessa tem outro nome. **Sobreposição de Horizonte de Eventos** é o que [[personagens/jogadores/greeze|Greeze]] faz, por meio do [[gene-x|Gene X]], ao entrar em superposição quântica com o Castelo Vazio. Esta página trata do lugar, não da técnica nem da biografia de quem o visita.
-
 ## O que é o Castelo Vazio
 
 O Castelo Vazio não é outro mundo: é este mundo, espelhado e suspenso. O cenário é o mesmo, mas inerte — o tempo de fora quase não avança enquanto o de dentro corre. Para um observador externo, quem acessa Dong-jing parece se teletransportar ou se mover em supervelocidade; na realidade, essa pessoa está operando em outro referencial, onde o resto do mundo está praticamente parado.
@@ -32,8 +30,8 @@ De dentro, o mundo externo perde saturação e ganha linhas de varredura horizon
 
 ## Quem o acessa
 
-O portador atual conhecido é [[personagens/jogadores/greeze|Greeze]], o Déjà-vu. Sua técnica é a **Sobreposição de Horizonte de Eventos**: estabelecer a ancoragem quântica entre o próprio corpo e a coordenada de densidade infinita, entrando no referencial onde seus segundos valem nanossegundos para o mundo.
+O [[gene-x|Gene X]] de [[personagens/jogadores/greeze|Greeze]], o Déjà-vu, é a única forma conhecida de acessar o Dong-jing. Sua técnica é a **Sobreposição de Horizonte de Eventos**: estabelecer a ancoragem quântica entre o próprio corpo e a coordenada de densidade infinita, entrando no referencial onde seus segundos valem nanossegundos para o mundo.
 
 ## Navegação
 
-[[poderes/index|Poderes]] · [[personagens/jogadores/greeze|Greeze]] · [[gene-x|Gene X]] · [[index|Voltar ao início]]
+[[poderes/index|Poderes]] · [[gene-x|Gene X]] · [[index|Voltar ao início]]
