@@ -5,7 +5,7 @@ aliases:
   - "Mimetismo"
 ---
 
-O **Mimetismo** é um fenômeno relativamente comum entre mutantes, assim como a telepatia é comum entre telepatas. Não é o poder de um indivíduo só, nem uma técnica única: é uma família de manifestações do [[gene-x|Gene X]] em que um mutante imita o outro — e muitos mutantes, em épocas e lugares diferentes, já manifestaram alguma forma dele.
+O **Mimetismo** é um fenômeno relativamente comum entre mutantes, assim como a [[poderes/telepatia|telepatia]]. Não é o poder de um indivíduo só, nem uma técnica única: é uma família de manifestações do [[gene-x|Gene X]] em que um mutante imita o outro — e muitos mutantes, em épocas e lugares diferentes, já manifestaram alguma forma dele.
 
 O que muda de mímico para mímico é **o que** é imitado e **como**. O fenômeno por trás é o mesmo: uma assinatura alheia — forma, aparência, capacidade, arquitetura biológica, frequência emocional — pode ser lida, e o que pode ser lido pode ser reproduzido.
 
