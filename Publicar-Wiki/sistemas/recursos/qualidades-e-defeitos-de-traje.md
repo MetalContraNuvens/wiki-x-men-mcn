@@ -83,6 +83,10 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > Reforço na blindagem calibrado para um único tipo de dano, escolhido na compra.
 >
 > **Sistema:** só contra esse tipo, o VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material — Volume e os demais valores não mudam. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **PV mínimo:** 4 nas duas primeiras compras, +1 PV a cada duas compras seguintes.
+>
+> ### Cinto de Utilidades
+>
+> Bolsos e presilhas no traje para itens pequenos à mão. **Sistema:** carrega até 4 itens de Volume 0 declarados antes da cena; sacar ou guardar um item do cinto usa [[sistemas/resolucao-de-cenas/combate#saque-rápido|⚔ SAQUE RÁPIDO]] (Reação), mesmo que o item não seja arma leve. Trocar de item são dois usos, e usar o item sacado custa a ação própria dele. Não concede item nenhum, não oculta nada — os itens estão visíveis, ao contrário de [[#lâminas-retráteis|Lâminas Retráteis]] — e não muda Volume nem carga, nem anula [[#chamativo|Chamativo]]. Uma compra só: compra adicional não expande a capacidade. **Requisito:** qualquer NT. **PV mínimo:** 3.
 
 > [!note]- Defeitos de traje
 >
