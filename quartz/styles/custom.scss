@@ -1942,3 +1942,22 @@ article {
     columns: 1;
   }
 }
+
+/* ===== Simulador de Traje: resumo fixo (#503) ===== */
+.sim-traje-resumo {
+  position: sticky;
+  top: 0.5rem;
+  z-index: 5;
+  background: var(--light);
+  box-shadow: 0 2px 10px rgb(0 0 0 / 12%);
+}
+
+[saved-theme="dark"] .sim-traje-resumo {
+  background: var(--cp-surface-2, var(--light));
+}
+
+.sim-traje-acoes-cartao {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
