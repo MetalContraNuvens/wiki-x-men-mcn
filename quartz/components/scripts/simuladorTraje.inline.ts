@@ -534,8 +534,8 @@ function setupSimuladorTraje() {
           const requisitoOk =
             (cat.ntMin === undefined || t.nt >= cat.ntMin) &&
             (cat.ntMax === undefined || t.nt <= cat.ntMax);
-          const vagas = vagasDaQualidade(traje, cat.id);
-          const bloqueada = !marcada && !podeAdicionarQualidade(traje, vagas);
+          const vagas = vagasDaQualidade(t, cat.id);
+          const bloqueada = !marcada && !podeAdicionarQualidade(t, vagas);
           const compras =
             cat.id === "resistente-a-tipo" && marcada
               ? ` <label class="sim-traje-compras">compras <input type="number" min="1" max="${maxComprasResistente}" value="${t.comprasResistente}" data-acao="compras-resistente" data-traje="${t.id}"></label>`
