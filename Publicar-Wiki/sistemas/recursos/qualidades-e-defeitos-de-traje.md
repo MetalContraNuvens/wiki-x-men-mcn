@@ -87,6 +87,12 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > ### Cinto de Utilidades
 >
 > Bolsos e presilhas no traje para itens pequenos à mão. **Sistema:** carrega até 4 itens de Volume 0 declarados antes da cena; sacar ou guardar um item do cinto usa [[sistemas/resolucao-de-cenas/combate#saque-rápido|⚔ SAQUE RÁPIDO]] (Reação), mesmo que o item não seja arma leve. Trocar de item são dois usos, e usar o item sacado custa a ação própria dele. Não concede item nenhum, não oculta nada — os itens estão visíveis, ao contrário de [[#lâminas-retráteis|Lâminas Retráteis]] — e não muda Volume nem carga, nem anula [[#chamativo|Chamativo]]. Uma compra só: compra adicional não expande a capacidade. **Requisito:** qualquer NT. **PV mínimo:** 3.
+>
+> ### Computador Portátil
+>
+> Computação embarcada no traje, offline: banco de dados local carregado antes (mapas, registros e dados que o personagem já tem), cálculos, registro dos dados que os equipamentos do traje captam e interface com esses equipamentos. **Sistema:** não dá B nem D — quem rola é o personagem, com a especialidade dele; o computador só entrega dado que já existia. Consultar em combate custa Ação Secundária; análise longa pede tempo fora de cena. Comunicação e internet **não** vêm inclusas: são meios próprios, à parte, na escala do [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] — conectado por meio externo, é rastreável e vulnerável como qualquer conexão; offline, não transmite nada. Não concede [[#visões-especiais|Visões Especiais]] nem [[#mira-assistida|Mira Assistida]]: só processa o que elas captam, e sem elas trabalha com dado carregado e entrada manual. Sem Volume adicional. Uma compra só. **Requisito:** qualquer NT. **PV mínimo:** 8.
+>
+> **IA assistente:** segunda compra desta qualidade, exige o Computador Portátil e conta como mais uma qualidade na economia de traços. Organiza e cruza os dados já disponíveis, monitora o que os sensores do traje já captam e alerta, e executa rotinas pré-programadas do traje. Não rola pelo personagem, não concede B/D e não transforma B em D — isso é [[sistemas/qualidades/habilidades#mente-racional|MENTE RACIONAL]] e [[sistemas/qualidades/habilidades#decifrador|DECIFRADOR]], qualidades do personagem. Não decifra código novo sozinha, não hackeia, não inventa dado sem fonte, não pilota o traje nem fura o Anti-Escaneamento biométrico da [[#máscara|Máscara]]. **Requisito:** qualquer NT, com Computador Portátil. **PV mínimo:** 10.
 
 > [!note]- Defeitos de traje
 >
