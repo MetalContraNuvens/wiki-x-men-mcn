@@ -527,17 +527,73 @@ function setupSimuladorTraje() {
   const article = heading.closest("article") ?? document;
   if (article.querySelector("[data-simulador-traje]")) return;
 
-  let valores = valoresDaWiki();
-  let aviso = "";
-  let trajes: TrajeSim[] = [
+  const CHAVE_STORAGE = "simulador-traje-v1";
+  const trajeExemplo = (): TrajeSim =>
     novoTraje({
       nome: "Traje de exemplo",
       nt: 2,
       qualidade: "comum",
       qualidades: ["mira-assistida", "mascara-anti-escaneamento"],
       defeitos: ["chamativo", "com-pegada", "brechas"],
-    }),
-  ];
+    });
+  let valores = valoresDaWiki();
+  let aviso = "";
+  let trajes: TrajeSim[] = [trajeExemplo()];
+  let alterada = false;
+  try {
+    const salvo = window.localStorage.getItem(CHAVE_STORAGE);
+    if (salvo) {
+      const dados = JSON.parse(salvo) as {
+        trajes?: TrajeSim[];
+        valores?: ValoresSim;
+        alterada?: boolean;
+      };
+      if (Array.isArray(dados.trajes)) {
+        trajes = dados.trajes.map((t) => ({
+          ...novoTraje(),
+          ...t,
+          tiposResistente: Array.isArray(t.tiposResistente)
+            ? t.tiposResistente
+            : [""],
+          personalizadas: Array.isArray(t.personalizadas)
+            ? t.personalizadas
+            : [],
+          defeitosPersonalizados: Array.isArray(t.defeitosPersonalizados)
+            ? t.defeitosPersonalizados
+            : [],
+        }));
+        proximoId = trajes.reduce((maior, t) => Math.max(maior, t.id), 0) + 1;
+      }
+      if (dados.valores) valores = { ...valoresDaWiki(), ...dados.valores };
+      alterada = dados.alterada === true;
+    }
+  } catch {
+    // Sem armazenamento disponível, a simulação vive só nesta visita.
+  }
+  function salvar() {
+    try {
+      window.localStorage.setItem(
+        CHAVE_STORAGE,
+        JSON.stringify({ trajes, valores, alterada }),
+      );
+    } catch {
+      // idem: persistência é conforto, não requisito do cálculo.
+    }
+  }
+  function nomeLivre(): string {
+    const usados = new Set(trajes.map((t) => t.nome));
+    let n = 1;
+    while (usados.has(`Traje ${n}`)) n++;
+    return `Traje ${n}`;
+  }
+  function confirmarSubstituir(acaoTexto: string): boolean {
+    return (
+      !alterada ||
+      window.confirm(
+        `A simulação atual foi alterada. ${acaoTexto} vai substituí-la. Continuar?`,
+      )
+    );
+  }
   let valoresAbertos = false;
   const avisosLocais = new Map<string, string>();
   const avisoLocal = (chave: string) =>
@@ -684,12 +740,16 @@ function setupSimuladorTraje() {
         return `<article class="sim-traje-cartao">
           <header>
             <input class="sim-traje-nome" type="text" value="${escapar(t.nome)}" data-acao="nome" data-traje="${t.id}" aria-label="Nome do traje">
-            <button type="button" data-acao="remover-traje" data-traje="${t.id}">Remover traje</button>
+            <span class="sim-traje-acoes-cartao">
+              <button type="button" data-acao="duplicar-traje" data-traje="${t.id}">Duplicar traje</button>
+              <button type="button" data-acao="remover-traje" data-traje="${t.id}">Remover traje</button>
+            </span>
           </header>
           <div class="sim-traje-campos">
             <label>NT <select data-acao="nt" data-traje="${t.id}">${opcoesNt}</select></label>
             <label>Qualidade do traje <select data-acao="qualidade-traje" data-traje="${t.id}">${opcoesQualidade}</select></label>
           </div>
+          ${avisoLocal(`${t.id}:qualidade-traje`)}
           <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.some((i) => i.pv !== null) ? Math.max(...c.itens.map((i) => i.pv).filter((pv): pv is number => pv !== null)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${c.fortunaNecessarias} Qualidade(s) de Fortuna</strong>` : ""}</p>
           <p class="sim-traje-tracos">${tracosTexto}</p>
           ${c.invalido ? `<p class="sim-traje-aviso" role="alert">Traje inválido: ${c.motivosInvalidos.map(escapar).join("; ")}.</p>` : ""}
@@ -753,6 +813,7 @@ function setupSimuladorTraje() {
         <button type="button" data-acao="adicionar-traje">Adicionar traje</button>
         <button type="button" data-acao="exemplo-qualidade">Exemplo: PV 4 + qualidades 5 e 6</button>
         <button type="button" data-acao="exemplo-dois">Exemplo: dois trajes PV 7</button>
+        <button type="button" data-acao="resetar">Limpar / resetar simulação</button>
       </div>
       <div class="sim-traje-cartoes">${cartoes || "<p>Nenhum traje montado.</p>"}</div>
       <details class="sim-traje-valores"${valoresAbertos ? " open" : ""}>
@@ -764,6 +825,7 @@ function setupSimuladorTraje() {
         <h4>Modificador de PV dos defeitos</h4><div class="sim-traje-grade">${linhasDefeitos}</div>
         <button type="button" data-acao="restaurar-valores">Restaurar valores da wiki</button>
       </details>`;
+    salvar();
   }
 
   raiz.addEventListener("click", (evento) => {
@@ -775,25 +837,43 @@ function setupSimuladorTraje() {
     const id = Number(alvo.dataset.traje);
     const traje = trajes.find((t) => t.id === id);
     aviso = "";
-    if (acao === "adicionar-traje") trajes.push(novoTraje());
-    else if (acao === "remover-traje")
+    if (acao === "adicionar-traje") {
+      trajes.push(novoTraje({ nome: nomeLivre() }));
+      alterada = true;
+    } else if (acao === "duplicar-traje" && traje) {
+      const copia: TrajeSim = JSON.parse(JSON.stringify(traje)) as TrajeSim;
+      copia.id = proximoId++;
+      let nomeCopia = `${traje.nome} (cópia)`;
+      let sufixo = 2;
+      while (trajes.some((t) => t.nome === nomeCopia))
+        nomeCopia = `${traje.nome} (cópia ${sufixo++})`;
+      copia.nome = nomeCopia;
+      trajes.push(copia);
+      alterada = true;
+    } else if (acao === "remover-traje") {
+      if (!confirmarSubstituir("Remover este traje")) return;
       trajes = trajes.filter((t) => t.id !== id);
-    else if (acao === "restaurar-valores") valores = valoresDaWiki();
-    else if (acao === "exemplo-qualidade") {
-      trajes = [
-        novoTraje({
-          nome: "Traje de exemplo",
-          nt: 2,
-          qualidade: "comum",
-          qualidades: ["mira-assistida", "mascara-anti-escaneamento"],
-          defeitos: ["chamativo", "com-pegada", "brechas"],
-        }),
-      ];
+      alterada = true;
+    } else if (acao === "resetar") {
+      if (!confirmarSubstituir("Resetar")) return;
+      trajes = [trajeExemplo()];
+      valores = valoresDaWiki();
+      avisosLocais.clear();
+      alterada = false;
+    } else if (acao === "restaurar-valores") {
+      valores = valoresDaWiki();
+      alterada = true;
+    } else if (acao === "exemplo-qualidade") {
+      if (!confirmarSubstituir("Carregar o exemplo")) return;
+      trajes = [trajeExemplo()];
+      alterada = false;
     } else if (acao === "exemplo-dois") {
+      if (!confirmarSubstituir("Carregar o exemplo")) return;
       trajes = [
         novoTraje({ nome: "Traje A", nt: 5, qualidade: "comum" }),
         novoTraje({ nome: "Traje B", nt: 5, qualidade: "comum" }),
       ];
+      alterada = false;
     } else if (acao === "adicionar-personalizada" && traje) {
       if (!podeAdicionarQualidade(traje)) {
         aviso =
@@ -874,6 +954,12 @@ function setupSimuladorTraje() {
         traje.defeitosPersonalizados.splice(Number(alvo.dataset.indice), 1);
       }
     } else return;
+    if (
+      acao !== "exemplo-qualidade" &&
+      acao !== "exemplo-dois" &&
+      acao !== "resetar"
+    )
+      alterada = true;
     render();
   });
 
@@ -893,7 +979,9 @@ function setupSimuladorTraje() {
       ) {
         aviso =
           "Até Superior, qualidades não passam defeitos: remova qualidades ou adicione defeitos antes de sair de Extraordinário.";
+        avisosLocais.set(`${id}:qualidade-traje`, aviso);
       } else {
+        avisosLocais.delete(`${id}:qualidade-traje`);
         traje.qualidade = nova;
       }
     } else if (acao === "qualidade" && traje) {
@@ -999,6 +1087,7 @@ function setupSimuladorTraje() {
       else valores.qualidadePv[alvo.dataset.indice as string] = numero;
       valoresAbertos = true;
     } else return;
+    alterada = true;
     render();
   });
 
