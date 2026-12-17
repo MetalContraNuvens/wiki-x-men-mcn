@@ -105,6 +105,22 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > - **Projetor:** exibe os dados do computador e adiciona [Modificador Situacional](/sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di) em testes de [Convencer](/sistemas/resolucao-de-cenas/intriga#convencer). **PV mínimo:** 7.
 > - **GPS:** O usuário recebe +1D em testes de Sobrevivência com Orientar para cada 4 PV.
 
+> ### Camuflagem Térmica
+>
+> Revestimento que mistura a assinatura de calor do traje ao ambiente. **Sistema:** a assinatura de calor do traje se mistura ao ambiente para [[#visões-especiais|Infravermelha]] e Sensores Biométricos. **Requisito:** qualquer NT. **PV mínimo:** 6.
+>
+> ### Camuflagem Eletromagnética
+>
+> Blindagem e filtragem das emissões do traje. **Sistema:** as emissões do traje se misturam ao ruído eletromagnético ambiente para [[#visões-especiais|Scanner de Frequências]]. **Requisito:** qualquer NT. **PV mínimo:** 6.
+>
+> ### Rápido para Vestir
+>
+> Fechos e encaixes pensados para vestir o traje de uma vez. **Sistema:** vestir o traje completo é uma Ação Primária. **Requisito:** qualquer NT. **PV mínimo:** 3.
+>
+> ### Sobreroupa
+>
+> Traje fino e justo, feito para usar sob a roupa do dia a dia. **Sistema:** o traje veste por baixo de roupa comum, ficando oculto sob ela. **Requisito:** Volume 0 do traje. **PV mínimo:** 3.
+
 > [!note]- Defeitos de traje
 >
 > ### Chamativo
@@ -136,6 +152,26 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > Materiais leves ou mal acabados que cedem sob impacto.
 > **Sistema:** a Durabilidade do traje é metade da indicada na [[sistemas/resolucao-de-cenas/combate#tabela-de-qualidades-de-armas-e-armaduras-qa|tabela QA]] para a qualidade dele, arredondada para baixo. **Requisito:** qualquer NT. **Modificador de PV:** −1.
+
+> ### Vulnerável a [Tipo de Dano]
+>
+> Ponto fraco da blindagem calibrado para um único tipo de dano, escolhido na compra. **Sistema:** só contra esse tipo, o VA é calculado como se o traje tivesse −1 NT e −1 Nível de Qualidade de Material. Pode ser comprado mais de uma vez, um para cada tipo comum na campanha, e o mesmo tipo fica fora de [[#resistente-a-tipo-de-dano|Resistente a [Tipo de Dano]]] neste traje. **Requisito:** qualquer NT.
+>
+> ### Sem Bolsos
+>
+> O traje guarda itens em compartimentos fechados e de acesso lento. **Sistema:** sacar ou guardar item no traje custa uma ação a mais que o normal. **Requisito:** qualquer NT.
+>
+> ### Visor Estreito / Audição Abafada
+>
+> O elmo estreita um dos sentidos do usuário. **Sistema:** pode ser comprado duas vezes, uma para cada sentido: Visor Estreito dá −1B em Percepção para notar fora do campo frontal; Audição Abafada dá −1B em testes de ouvir. **Requisito:** qualquer NT.
+>
+> ### Volumoso
+>
+> Estrutura larga e saliente ao redor do corpo. **Sistema:** +1 Volume. **Requisito:** qualquer NT.
+>
+> ### Suporte para Vestir
+>
+> Encaixes e travas feitos para serem fechados por outra pessoa. **Sistema:** vestir e tirar o traje exige ajuda de outra pessoa. **Requisito:** qualquer NT.
 
 ## Navegação
 
