@@ -51,10 +51,36 @@ const valido = {
   arquivo: "Publicar-Wiki/personagens/nala.md",
   website: "",
 }
-function fetchOk(registro) {
+function fetchOk(registro, existentes = []) {
   return async (url, init) => {
+    // verificação prévia (#568): listagem de issues recentes
+    if (String(url).includes("/issues?")) {
+      return new Response(JSON.stringify(existentes), { status: 200 })
+    }
     registro.push({ url, init, corpo: JSON.parse(init.body) })
     return new Response(JSON.stringify({ number: 900 + registro.length }), { status: 201 })
+  }
+}
+function issueRelato(number, descricao, opts = {}) {
+  return {
+    number,
+    state: opts.state ?? "open",
+    title: `[Relato externo] ${descricao.slice(0, 60)}`,
+    labels: opts.protegida === false ? [] : [{ name: "desconfiança" }],
+    body: [
+      `<!-- relato-externo:id=00000000-0000-4000-8000-${String(number).padStart(12, "0")} -->`,
+      "",
+      "## Relato original (integral)",
+      "",
+      "```text",
+      descricao,
+      "```",
+      "",
+      "## Contexto",
+      "",
+      `- URL: ${opts.url ?? valido.url}`,
+      `- Arquivo/slug: ${opts.slug ?? valido.arquivo}`,
+    ].join("\n"),
   }
 }
 const env = { GITHUB_ISSUES_TOKEN: "token-de-teste-local", CF_PAGES_COMMIT_SHA: "abc123" }
@@ -75,6 +101,8 @@ await teste("1. submissão normal cria issue com label, marcador e contexto", as
   assert.match(reg[0].corpo.body, /## Análise do Muse\n\nPendente/)
   assert.match(reg[0].corpo.body, /Aguardando revisão humana/)
   assert.match(reg[0].corpo.body, /abc123/)
+  assert.match(reg[0].corpo.body, /## Verificação prévia de redundância e obsolescência/)
+  assert.match(reg[0].corpo.body, /Nenhuma issue semelhante/)
 })
 
 await teste("2. descrição vazia/curta é rejeitada sem criar issue", async () => {
@@ -198,6 +226,7 @@ await teste("6d. falha na criação libera a chave: retry idêntico funciona", a
   const reg = []
   let falhar = true
   const fetchInstavel = async (url, init) => {
+    if (String(url).includes("/issues?")) return new Response("[]", { status: 200 })
     if (falhar) return new Response("erro", { status: 500 })
     return fetchOk(reg)(url, init)
   }
@@ -211,7 +240,8 @@ await teste("6d. falha na criação libera a chave: retry idêntico funciona", a
 
 await teste("7. falha da API do GitHub: erro claro, sem retry que duplique", async () => {
   let chamadas = 0
-  const fetchFalha = async () => {
+  const fetchFalha = async (url) => {
+    if (String(url).includes("/issues?")) return new Response("[]", { status: 200 })
     chamadas++
     return new Response("erro", { status: 500 })
   }
@@ -219,7 +249,8 @@ await teste("7. falha da API do GitHub: erro claro, sem retry que duplique", asy
   assert.equal(resp.status, 502)
   assert.match((await resp.json()).error, /não foi enviado/)
   assert.equal(chamadas, 1)
-  const fetchRede = async () => {
+  const fetchRede = async (url) => {
+    if (String(url).includes("/issues?")) return new Response("[]", { status: 200 })
     throw new Error("rede")
   }
   rateBuckets.clear()
@@ -257,6 +288,7 @@ await teste("9. método/origem/content-type errados são rejeitados", async () =
 await teste("10. Turnstile configurado exige token válido", async () => {
   const envTs = { ...env, TURNSTILE_SECRET: "segredo-de-teste" }
   const fetchTs = (sucesso) => async (url, init) => {
+    if (String(url).includes("/issues?")) return new Response("[]", { status: 200 })
     if (String(url).includes("siteverify")) {
       return new Response(JSON.stringify({ success: sucesso }), { status: 200 })
     }
@@ -449,6 +481,88 @@ await teste("18. sucesso fecha o popup e avisa fora do diálogo; erro mantém ab
   )
   assert.ok(!trechoErro.includes("fechar()"))
   assert.ok(!inline.includes('status.classList.add("solicitar-ajuste-ok")'))
+})
+
+
+await teste("19. duplicata exata de protegida aberta: comentário nela, nenhuma issue nova (#568)", async () => {
+  const reg = []
+  const existentes = [issueRelato(567, valido.descricao)]
+  const resp = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg, existentes) })
+  assert.equal(resp.status, 200)
+  const dados = await resp.json()
+  assert.equal(dados.issueNumber, 567)
+  assert.equal(dados.duplicada, true)
+  assert.equal(dados.registradaNaExistente, true)
+  assert.equal(reg.length, 1, "só o comentário, nenhuma criação")
+  assert.match(reg[0].url, /\/issues\/567\/comments$/)
+  // relato integral e inertizado preservado no comentário, com contexto
+  assert.ok(reg[0].corpo.body.includes("```text\n" + valido.descricao + "\n```"))
+  assert.match(reg[0].corpo.body, /relato-externo:id=/)
+  assert.match(reg[0].corpo.body, /duplicata exata/)
+  // acento/caixa/pontuação diferentes ainda é exata após normalização
+  const reg2 = []
+  const resp2 = await handleRequest(
+    req({ ...valido, descricao: "O NOME do personagem esta grafado errado nesta pagina!" }),
+    env,
+    { fetchFn: fetchOk(reg2, existentes) },
+  )
+  assert.equal((await resp2.json()).issueNumber, 567)
+  assert.match(reg2[0].url, /\/issues\/567\/comments$/)
+})
+
+await teste("20. semelhante não exata: issue nova com referência cruzada (#568)", async () => {
+  const reg = []
+  const existentes = [
+    issueRelato(560, "O nome do personagem está grafado errado na página da Nala também."),
+  ]
+  const resp = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg, existentes) })
+  assert.equal(resp.status, 201)
+  const dados = await resp.json()
+  assert.deepEqual(dados.semelhantes, [560])
+  assert.equal(reg.length, 1)
+  assert.match(reg[0].url, /\/issues$/)
+  assert.match(reg[0].corpo.body, /#560 \(aberta, protegida, similaridade \d+%\) — possível redundância/)
+  assert.match(reg[0].corpo.body, /Nada foi fundido, fechado ou desprotegido/)
+})
+
+await teste("21. duplicata de fechada ou de comum: issue nova com alerta, sem fundir (#568)", async () => {
+  const reg = []
+  const fechada = [issueRelato(497, valido.descricao, { state: "closed" })]
+  const resp = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg, fechada) })
+  assert.equal(resp.status, 201)
+  assert.match(reg[0].corpo.body, /#497 \(fechada, protegida, similaridade 100%\) — possível obsolescência ou regressão/)
+  dedupeEntries.clear()
+  const reg2 = []
+  const comum = [issueRelato(550, valido.descricao, { protegida: false })]
+  // issue comum sem marcador: corpo sem relato-externo não é protegida
+  comum[0].body = comum[0].body.replace(/<!-- relato-externo:[^>]*-->\n/, "")
+  const resp2 = await handleRequest(req(valido), env, { fetchFn: fetchOk(reg2, comum) })
+  assert.equal(resp2.status, 201, "não anexa em issue comum nem a protege")
+  assert.match(reg2[0].url, /\/issues$/)
+  assert.match(reg2[0].corpo.body, /#550 \(aberta, comum, similaridade 100%\)/)
+})
+
+await teste("22. falha na verificação: nenhuma issue aberta sem verificar (#568)", async () => {
+  const reg = []
+  const fetchListaFalha = async (url, init) => {
+    if (String(url).includes("/issues?")) return new Response("erro", { status: 500 })
+    return fetchOk(reg)(url, init)
+  }
+  const resp = await handleRequest(req(valido), env, { fetchFn: fetchListaFalha })
+  assert.equal(resp.status, 502)
+  assert.match((await resp.json()).error, /verificar se já existe/)
+  assert.equal(reg.length, 0)
+  // comentário da duplicata exata falhando também não cria issue nova
+  const reg2 = []
+  const existentes = [issueRelato(567, valido.descricao)]
+  const fetchComentarioFalha = async (url, init) => {
+    if (String(url).includes("/issues?")) return new Response(JSON.stringify(existentes), { status: 200 })
+    if (String(url).includes("/comments")) return new Response("erro", { status: 500 })
+    return fetchOk(reg2)(url, init)
+  }
+  const resp2 = await handleRequest(req(valido), env, { fetchFn: fetchComentarioFalha })
+  assert.equal(resp2.status, 502)
+  assert.equal(reg2.length, 0)
 })
 
 console.log(`\n${passaram} passaram, ${falhas.length} falharam`)

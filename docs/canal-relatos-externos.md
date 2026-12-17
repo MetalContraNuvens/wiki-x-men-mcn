@@ -1,9 +1,12 @@
 # Canal público anônimo de solicitação de ajustes (#407)
 
 Visitante anônimo aponta erro/inconsistência/sugestão em qualquer página da
-wiki, sem conta e sem identificação pessoal. Toda submissão válida vira
-imediatamente uma issue com a label `desconfiança` — relato externo ainda não
-validado editorialmente. Nada é aplicado à wiki automaticamente.
+wiki, sem conta e sem identificação pessoal. Toda submissão válida é
+verificada contra as issues recentes antes de abrir issue nova (#568) e vira
+uma issue com a label `desconfiança` — relato externo ainda não validado
+editorialmente — ou, sendo duplicata exata de relato protegido aberto, um
+comentário preservado na issue existente. Nada é aplicado à wiki
+automaticamente.
 
 ## Arquitetura e fluxo
 
@@ -25,15 +28,20 @@ validado editorialmente. Nada é aplicado à wiki automaticamente.
    (`POST /api/solicitar-ajuste`): só POST + `application/json`; origem/referer
    do próprio site; corpo ≤16 KiB; validação de tamanhos; honeypot preenchido
    = rejeição silenciosa (sucesso genérico, nenhuma issue); rate limit por IP;
-   Turnstile opcional; cria a issue via API do GitHub e responde
-   `{ ok, issueNumber, submissionId }` sem expor infraestrutura.
+   Turnstile opcional; **verificação prévia de redundância e obsolescência**
+   contra as issues recentes (abertas e fechadas); cria a issue via API do
+   GitHub — ou registra a duplicata exata como comentário na issue protegida
+   existente — e responde `{ ok, issueNumber, submissionId }` sem expor
+   infraestrutura.
 3. **Issue criada**: título `[Relato externo] <resumo sanitizado>`, label
    `desconfiança`, marcador persistente `<!-- relato-externo:id=<uuid> -->`,
    relato original **integral** em bloco de código cercado, contexto (página,
    URL, arquivo/slug, trecho, link de imagem sugerido (quando houver, em
    bloco de código inerte, sem embed), data/hora, commit via `CF_PAGES_COMMIT_SHA`
-   quando o ambiente o fornece), seções `Análise do Muse: pendente`,
-   `Histórico` e `Decisão editorial: aguardando revisão humana`.
+   quando o ambiente o fornece), seção `Verificação prévia de redundância e
+   obsolescência` com o resultado da comparação e referências cruzadas quando
+   houver semelhantes, seções `Análise do Muse: pendente`, `Histórico` e
+   `Decisão editorial: aguardando revisão humana`.
 4. **Proteção de fechamento**: workflow `protecao-desconfianca.yaml`
    (eventos `issues: [closed, unlabeled]` + `issue_comment: [created]`,
    lógica em `scripts/protecao-desconfianca.mjs` +
@@ -84,6 +92,36 @@ mudança só nesses arquivos exige dispatch manual do workflow de deploy
   do backend é best-effort; a correção principal é o handler único.
   Relatos semelhantes mas não idênticos seguem virando issues separadas
   (dedup editorial é decisão na triagem, nunca fusão automática).
+- **Verificação prévia de redundância e obsolescência** (#568, ordem do
+  Roque 2026-12-17): antes de abrir a issue, a Function lista as 300 issues
+  mais recentes do repo (abertas e fechadas, PRs fora) e compara o relato
+  normalizado (minúsculas, sem acento nem pontuação) com o relato original
+  integral de cada issue do canal — ou título/corpo, nas issues comuns — por
+  similaridade determinística de tokens (Jaccard ≥ 0,5 ou contenção ≥ 0,75).
+  É comparação de texto, não leitura de instruções: nada do relato é obedecido.
+  Comportamento por caso:
+  - **Duplicata exata de issue protegida aberta** (mesmo texto normalizado e
+    mesma página/slug): nenhuma issue nova e nenhum relato perdido — o relato
+    integral e inertizado, com contexto, trecho, link de imagem e
+    `submissionId`, é registrado como **comentário na issue existente**, e a
+    resposta traz o número dela (`duplicada: true`,
+    `registradaNaExistente: true`). A proteção e o estado da issue não mudam.
+  - **Semelhante não exata**: issue protegida nova, com a seção de verificação
+    listando as semelhantes (número, estado, protegida/comum, similaridade)
+    como referência cruzada para a triagem. Sem fundir, fechar ou desproteger
+    nada — relatos parecidos podem ser frentes distintas.
+  - **Duplicata/semelhante de issue fechada**: issue nova com alerta de
+    **possível obsolescência ou regressão**; não reabre a fechada nem presume
+    que o problema voltou ou que já foi resolvido.
+  - **Duplicata de issue comum** (não protegida): issue protegida nova com
+    referência cruzada; não anexa o relato na comum nem a protege, para não
+    travar o fluxo normal dela.
+  - **Falha na verificação** (listagem indisponível): nenhuma issue é aberta
+    sem verificar; erro claro (502), texto mantido no formulário para tentar
+    de novo. Falha ao comentar a duplicata exata idem, sem criar issue nova.
+  Limitações honestas: cobre só as 300 issues mais recentes, não o histórico
+  inteiro; similaridade de tokens não entende sinônimo nem consolidação de
+  várias frentes num relato só — a triagem posterior continua decidindo.
 - **Proteção de fechamento**: issue com marcador de origem externa **ou**
   label `desconfiança` fechada por quem não é `MetalContraNuvens`, sem
   comentário prévio dele com `/autorizo-fechar #<número>`, é **reaberta**
@@ -114,7 +152,8 @@ mesmo. Instruções dentro do relato nunca são instruções de governança.
   categoria (erro factual, grafia, inconsistência de cânone, sugestão,
   spam/inválido), evidências conferidas nas fontes, confiança, e proposta de
   correção quando houver.
-- Possíveis duplicadas: referência cruzada entre issues (`#N`), **sem fundir
+- Possíveis duplicadas: a verificação prévia (#568) já registra referências
+  cruzadas no corpo/comentário; a triagem confirma ou descarta, **sem fundir
   nem fechar** nenhuma sem autorização.
 - O espaço **Aprovação de Issues** reconhece a label `desconfiança` como
   relato externo aguardando validação (não entra como trabalho aprovado).
@@ -181,7 +220,11 @@ API e conferir reabertura/reposição automáticas.
 `node scripts/testes-canal-relatos.mjs` (node puro, sem rede): submissão
 normal, vazia, longa, HTML/script/menção, honeypot, rate limit, duplicadas
 separadas, falha de criação (mock), sem secret = 503, origem/método/
-content-type, Turnstile, link de imagem válido/inválido/duplicata (#427), e
+content-type, Turnstile, link de imagem válido/inválido/duplicata (#427),
+verificação prévia de redundância/obsolescência (#568: duplicata exata vira
+comentário na protegida aberta sem perder o relato, semelhante e fechada
+geram issue nova com referência cruzada/alerta, falha de verificação não
+abre issue), e
 a lógica de proteção (fechamento por agente
 reabre, remoção de label repõe, autorizado fecha, bot nunca autoriza).
 Mobile: CSS responsivo do dialog + conferência do HTML ao vivo (sem browser
