@@ -27,6 +27,13 @@
  *
  * PV mínimo editado no painel "Valores da simulação" vale só para a
  * simulação, nunca é apresentado como regra aprovada e não altera a wiki.
+ *
+ * Ajustes do Roque em 2026-12-16 (#524): checkbox marcado é um X
+ * estilizado de X-Men (CSS em custom.scss); opção que não pode ser
+ * escolhida neste NT ou por incompatibilidade fica vermelha e
+ * desabilitada, sem aviso inline — o motivo aparece em tooltip no hover e
+ * no foco de teclado — e, se estava marcada, é desmarcada recalculando
+ * PV, Fortuna e VA/Volume (ver sanearTraje).
  */
 
 type QualidadeTraje = "improvisado" | "comum" | "superior" | "extraordinario";
@@ -369,6 +376,94 @@ function podeAdicionarQualidade(traje: TrajeSim, vagas = 1): boolean {
   );
 }
 
+function requisitoNtOk(
+  cat: { ntMin?: number; ntMax?: number },
+  nt: number,
+): boolean {
+  return (
+    (cat.ntMin === undefined || nt >= cat.ntMin) &&
+    (cat.ntMax === undefined || nt <= cat.ntMax)
+  );
+}
+
+/**
+ * Motivo pelo qual uma opção do catálogo não pode ser escolhida agora
+ * (#524), ou null se ela pode. A opção bloqueada fica vermelha e
+ * desabilitada, sem aviso inline: o motivo aparece em tooltip no hover e
+ * no foco de teclado. Prioridade: requisito de NT, incompatibilidade
+ * (Escorregadio × Com Pegada) e economia de traços.
+ */
+function motivoBloqueioQualidade(
+  traje: TrajeSim,
+  cat: QualidadeCatalogo,
+): string | null {
+  if (traje.qualidades.includes(cat.id)) return null;
+  if (!requisitoNtOk(cat, traje.nt))
+    return `Não pode ser escolhida neste NT: requisito ${cat.requisito} (NT atual ${traje.nt}).`;
+  if (cat.id === "escorregadio" && traje.defeitos.includes("com-pegada"))
+    return "Não pode ser escolhida junto com Com Pegada.";
+  const vagas = vagasDaQualidade(traje, cat.id);
+  if (!podeAdicionarQualidade(traje, vagas))
+    return vagas === 2
+      ? "O primeiro Nível de Ocultação conta a compra básica + o nível: até Superior, escolha 2 defeitos livres antes (ou Extraordinário)."
+      : "Até Superior, escolha um defeito antes de outra qualidade.";
+  return null;
+}
+
+function motivoBloqueioDefeito(
+  traje: TrajeSim,
+  cat: DefeitoCatalogo,
+): string | null {
+  if (traje.defeitos.includes(cat.id)) return null;
+  if (!requisitoNtOk(cat, traje.nt))
+    return `Não pode ser escolhido neste NT: requisito ${cat.requisito} (NT atual ${traje.nt}).`;
+  if (cat.id === "com-pegada" && traje.qualidades.includes("escorregadio"))
+    return "Não pode ser escolhido junto com Escorregadio.";
+  return null;
+}
+
+/**
+ * Opção que se torna incompatível já marcada é desmarcada (#524), em vez
+ * de invalidar a simulação: mudar o NT tira qualidade/defeito fora do
+ * requisito e Escorregadio sai se Com Pegada estiver presente. Se a saída
+ * de um defeito quebra a economia até Superior, o excedente de qualidades
+ * sai também — primeiro reduzindo compras de Resistente, depois a última
+ * qualidade do catálogo escolhida, por fim a última personalizada. Roda no
+ * início de cada render (idempotente), então vale para NT, qualidade do
+ * traje, duplicar, exemplo e simulação restaurada do navegador; o render
+ * seguinte já recalcula PV, Fortuna e VA/Volume sem a opção removida.
+ */
+function sanearTraje(traje: TrajeSim): void {
+  traje.qualidades = traje.qualidades.filter((id) => {
+    const cat = CATALOGO_WIKI.find((q) => q.id === id);
+    if (!cat || !requisitoNtOk(cat, traje.nt)) return false;
+    if (id === "escorregadio" && traje.defeitos.includes("com-pegada"))
+      return false;
+    return true;
+  });
+  traje.defeitos = traje.defeitos.filter((id) => {
+    const cat = DEFEITOS_WIKI.find((d) => d.id === id);
+    return cat !== undefined && requisitoNtOk(cat, traje.nt);
+  });
+  if (traje.qualidade === "extraordinario") return;
+  while (contarQualidades(traje) > contarDefeitos(traje)) {
+    if (
+      traje.qualidades.includes("resistente-a-tipo") &&
+      traje.comprasResistente > 1
+    ) {
+      traje.comprasResistente -= 1;
+      traje.tiposResistente = traje.tiposResistente.slice(
+        0,
+        traje.comprasResistente,
+      );
+    } else if (traje.qualidades.length > 0) {
+      traje.qualidades.pop();
+    } else if (traje.personalizadas.length > 0) {
+      traje.personalizadas.pop();
+    } else break;
+  }
+}
+
 function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
   const defeitosItens: ItemDefeito[] = [];
   for (const id of traje.defeitos) {
@@ -697,6 +792,7 @@ function setupSimuladorTraje() {
     editado ? ` <span class="sim-traje-selo">editado</span>` : "";
 
   function render() {
+    for (const t of trajes) sanearTraje(t);
     const calculados = trajes.map((t) => calcularTraje(t, valores));
     const exigido = pvExigido(calculados.map((c) => c.custo));
     const maiorCusto = calculados.length
@@ -760,17 +856,8 @@ function setupSimuladorTraje() {
             cat.id === "resistente-a-tipo"
               ? pvResistente(base, t.comprasResistente)
               : base;
-          const requisitoOk =
-            (cat.ntMin === undefined || t.nt >= cat.ntMin) &&
-            (cat.ntMax === undefined || t.nt <= cat.ntMax);
-          const vagas = vagasDaQualidade(t, cat.id);
-          const conflitoEscorregadio =
-            cat.id === "escorregadio" && t.defeitos.includes("com-pegada");
-          const bloqueada =
-            !marcada &&
-            (!podeAdicionarQualidade(t, vagas) ||
-              !requisitoOk ||
-              conflitoEscorregadio);
+          const motivoBloqueio = motivoBloqueioQualidade(t, cat);
+          const bloqueada = motivoBloqueio !== null;
           const compras =
             cat.id === "resistente-a-tipo" && marcada
               ? ` <label class="sim-traje-compras">compras <input type="number" min="1" max="${maxComprasResistente}" value="${t.comprasResistente}" data-acao="compras-resistente" data-traje="${t.id}"></label>` +
@@ -780,22 +867,22 @@ function setupSimuladorTraje() {
                     ` <label class="sim-traje-compras">tipo ${i + 1} <input type="text" placeholder="tipo de dano" value="${escapar(t.tiposResistente[i] ?? "")}" data-acao="tipo-resistente" data-traje="${t.id}" data-indice="${i}"></label>`,
                 ).join("")
               : "";
-          return `<li><label><input type="checkbox" data-acao="qualidade" data-traje="${t.id}" data-qualidade="${cat.id}"${marcada ? " checked" : ""}${bloqueada ? " disabled" : ""}> ${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome} — PV mínimo ${pv} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></label>${compras}${!requisitoOk ? ` <span class="sim-traje-aviso">${marcada ? "inválido neste NT" : "não pode ser escolhido neste NT"}: requisito ${cat.requisito}</span>` : ""}${conflitoEscorregadio && !marcada ? ` <span class="sim-traje-aviso">não pode junto com Com Pegada</span>` : ""}${bloqueada && vagas === 2 && requisitoOk && !conflitoEscorregadio ? ` <span class="sim-traje-nota">o primeiro nível conta a compra básica + o nível: precisa de 2 defeitos livres (ou Extraordinário)</span>` : ""}</li>`;
+          return `<li><label class="sim-traje-opcao${bloqueada ? " sim-traje-opcao-bloqueada" : ""}"${bloqueada ? ` tabindex="0" data-tooltip="${escapar(motivoBloqueio as string)}"` : ""}><input type="checkbox" data-acao="qualidade" data-traje="${t.id}" data-qualidade="${cat.id}"${marcada ? " checked" : ""}${bloqueada ? ` disabled aria-label="${escapar(`${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome} — ${motivoBloqueio}`)}"` : ""}> <span>${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome} — PV mínimo ${pv} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></span></label>${compras}</li>`;
         }).join("");
         const caixasDefeitos = DEFEITOS_WIKI.map((cat) => {
           const marcado = t.defeitos.includes(cat.id);
           const pvMod = valores.defeitoPvMod[cat.id];
-          const requisitoOk =
-            (cat.ntMin === undefined || t.nt >= cat.ntMin) &&
-            (cat.ntMax === undefined || t.nt <= cat.ntMax);
-          const conflitoComPegada =
-            cat.id === "com-pegada" && t.qualidades.includes("escorregadio");
-          const bloqueado =
-            (marcado &&
-              t.qualidade !== "extraordinario" &&
-              c.totalQualidades > c.totalDefeitos - 1) ||
-            (!marcado && (!requisitoOk || conflitoComPegada));
-          return `<li><label><input type="checkbox" data-acao="defeito" data-traje="${t.id}" data-defeito="${cat.id}"${marcado ? " checked" : ""}${bloqueado ? " disabled" : ""}> ${cat.nome}${pvMod !== 0 ? ` — PV ${pvMod > 0 ? "+" : ""}${pvMod}` : ""} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></label>${!requisitoOk ? ` <span class="sim-traje-aviso">${marcado ? "inválido neste NT" : "não pode ser escolhido neste NT"}: requisito ${cat.requisito}</span>` : ""}${conflitoComPegada && !marcado ? ` <span class="sim-traje-aviso">não pode junto com Escorregadio</span>` : ""}${marcado && bloqueado ? ` <span class="sim-traje-nota">remova uma qualidade antes de tirar este defeito</span>` : ""}</li>`;
+          const motivoBloqueio = motivoBloqueioDefeito(t, cat);
+          // Defeito marcado que sustenta a economia não pode sair: continua
+          // válido (sem vermelho), desabilitado com o motivo em tooltip.
+          const motivoNaoSai =
+            marcado &&
+            t.qualidade !== "extraordinario" &&
+            c.totalQualidades > c.totalDefeitos - 1
+              ? "Remova uma qualidade antes de tirar este defeito."
+              : null;
+          const motivo = motivoBloqueio ?? motivoNaoSai;
+          return `<li><label class="sim-traje-opcao${motivoBloqueio ? " sim-traje-opcao-bloqueada" : ""}"${motivo ? ` tabindex="0" data-tooltip="${escapar(motivo)}"` : ""}><input type="checkbox" data-acao="defeito" data-traje="${t.id}" data-defeito="${cat.id}"${marcado ? " checked" : ""}${motivo ? ` disabled aria-label="${escapar(`${cat.nome} — ${motivo}`)}"` : ""}> <span>${cat.nome}${pvMod !== 0 ? ` — PV ${pvMod > 0 ? "+" : ""}${pvMod}` : ""} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></span></label></li>`;
         }).join("");
         const personalizadas = t.personalizadas
           .map(
@@ -808,7 +895,7 @@ function setupSimuladorTraje() {
             const bloqueado =
               t.qualidade !== "extraordinario" &&
               c.totalQualidades > c.totalDefeitos - 1;
-            return `<li>${escapar(nome)} <button type="button" data-acao="remover-defeito-personalizado" data-traje="${t.id}" data-indice="${i}"${bloqueado ? " disabled" : ""} aria-label="Remover defeito ${escapar(nome)}">remover ${escapar(nome)}</button></li>`;
+            return `<li${bloqueado ? ` tabindex="0" data-tooltip="Remova uma qualidade antes de tirar este defeito."` : ""}>${escapar(nome)} <button type="button" data-acao="remover-defeito-personalizado" data-traje="${t.id}" data-indice="${i}"${bloqueado ? " disabled" : ""} aria-label="Remover defeito ${escapar(nome)}">remover ${escapar(nome)}</button></li>`;
           })
           .join("");
         const itens = c.itens
@@ -854,10 +941,9 @@ function setupSimuladorTraje() {
             </div>
             ${avisoLocal(`${t.id}:defeito-personalizado`)}
             <h4>Qualidades</h4>
-            ${podeQualidade ? "" : `<p class="sim-traje-aviso">Até Superior, só é possível escolher uma qualidade escolhendo primeiro um defeito.</p>`}
             <ul>${caixas}</ul>
             ${personalizadas ? `<ul>${personalizadas}</ul>` : ""}
-            <div class="sim-traje-personalizada">
+            <div class="sim-traje-personalizada${podeQualidade ? "" : " sim-traje-opcao-bloqueada"}"${podeQualidade ? "" : ` tabindex="0" data-tooltip="Até Superior, escolha um defeito antes de adicionar outra qualidade."`}>
               <input type="text" placeholder="Qualidade personalizada" data-campo="nome-personalizada" data-traje="${t.id}"${podeQualidade ? "" : " disabled"}>
               <input type="number" min="0" max="20" value="4" data-campo="pv-personalizada" data-traje="${t.id}" aria-label="PV mínimo da qualidade personalizada"${podeQualidade ? "" : " disabled"}>
               <button type="button" data-acao="adicionar-personalizada" data-traje="${t.id}"${podeQualidade ? "" : " disabled"}>Adicionar</button>
