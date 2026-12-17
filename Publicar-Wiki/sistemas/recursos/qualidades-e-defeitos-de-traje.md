@@ -24,18 +24,18 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > ### Máscara
 >
-> Protege a identidade do usuário. Pode ser comprada várias vezes, em compras livres: cada compra adicional desta qualidade, amplia a cobertura de *Níveis de Ocupação*, em qualquer ordem, sem pré-requisito entre eles. A primeira compra, inclui apenas uma máscara básica, que não esconde gênero, cor de pele nem cabelo, nem nada a mais. Cada compra depois da primeira, adiciona mais um dos *Níveis de Ocupação*.
+> Protege a identidade do usuário. Pode ser comprada várias vezes, em compras livres: cada compra adicional desta qualidade, amplia a cobertura de *Níveis de Ocultação*, em qualquer ordem, sem pré-requisito entre eles. A primeira compra, inclui apenas uma máscara básica, que não esconde gênero, cor de pele nem cabelo, nem nada a mais. Cada compra depois da primeira, adiciona mais um dos *Níveis de Ocultação*.
 >
 > **Níveis de Ocultação**
 >
 > - **Cobertura total:** esconde cabelo e cor de pele. **PV mínimo:** 3.
 > - **Andrógino:** esconde o gênero. **PV mínimo:** 3.
 > - **Modulador de voz:** altera a voz. **PV mínimo:** 5.
-> - **Anti-Escaneamento:** protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **PV mínimo:** 6.
+> - **Anti-Escaneamento biométrico:** protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **PV mínimo:** 6.
 >
 > **Sistema:** sem um disfarce ou máscara, não é preciso qualquer teste para reconhecer alguém. A partir da primeira compra desta qualidade, cria-se a mecânica de *Teste de Identificação*: Teste de Percepção com Memória para tentar identificar o alvo. Este teste só pode ser rolado se for exposto em cena ao menos um dos *Níveis de Ocultação* que **NÃO** foram cobertos por esta qualidade. Ou seja, uma cena onde só houve descrição dos níveis ocultados por esta qualidade, não é possível sequer rolar o *Teste de Identificação*.
 >
-> A dificuldade do *Teste de Identificação* é igual ao [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce do usuário + X por compra (X é determinado pela qualidade do traje: Improvisado +2, comum +3, Superior +4, Extraordinário +5), independente do efeito comprado, acumulativo, só para esse fim.
+> A dificuldade do *Teste de Identificação* é igual ao [[sistemas/resolucao-de-cenas/testes#testes-passivos|passivo]] de Disfarce do usuário + X por compra (X é determinado pela qualidade do traje: Improvisado +2, Comum +3, Superior +4, Extraordinário +5), independente do efeito comprado, acumulativo, só para esse fim.
 >
 > **Familiaridade** de quem tenta reconhecer, modificador no teste. Pode ser aplicado secretamente pelo narrador, por isso afeta diretamente os Graus de Sucesso:
 >
