@@ -7,25 +7,22 @@ aliases:
 
 O Mundo dos Sonhos — o Sonhar — é o fenômeno: uma camada subjacente da realidade, um Espaço Onírico que funciona como uma rede maleável conectando todos os sonhadores. Não é um simples refúgio mental nem o sonho privado de uma pessoa só: é um lugar, com regras próprias, onde os sonhos de pessoas diferentes se encontram.
 
-A técnica de quem o manipula tem outro nome. **Oniromancia** — Soberania e Projeção Onírica — é o que [[personagens/jogadores/nala|Nala Wayland]] (Oneira) faz, por meio do [[gene-x|Gene X]], para manipular o Sonhar. Esta página é sobre o fenômeno, não sobre a técnica nem sobre a biografia de quem a usa.
-
 ## O que é o Sonhar
 
 - **Uma rede, não ilhas isoladas.** Cada sonhador tem o seu sonho, mas os sonhos se ligam: é possível caminhar de um sonho para outro, mesmo que os sonhadores estejam a quilômetros de distância no mundo desperto. O espaço no Sonhar é conceitual, e o trânsito entre sonhos usa atalhos narrativos, não distância física.
 - **O tempo corre diferente.** Dentro do sonho, o tempo se dilata: a proporção registrada é de dez para um em relação à vigília. Horas de desenvolvimento podem passar no Sonhar enquanto, entre os despertos, passam-se poucos minutos.
 - **O cenário reflete o sonhador.** Os lugares do Sonhar assumem a forma de quem sonha: um castelo que se expande quando a sonhadora muda de apartamento, um escritório cercado de monitores, uma metrópole de videogames e motocicletas, um pesadelo que repete um acidente. O sonho também pode se apresentar como um vazio escuro, à espera de forma.
-- **A história molda o lugar.** Sob a voz de quem sabe conduzir o Sonhar, contar uma história dentro do sonho faz a física, o cenário e a causalidade se dobrarem para tornar o conto real. A moldagem é narrativa: descrever o que acontece, como quem conta uma história, e o sonho reage em tempo real.
 
 ## Limites e custos conhecidos
 
-- **A soberania é do sono.** Quem manipula o Sonhar só o molda enquanto o próprio corpo físico dorme. Em vigília, não há moldagem do mundo real por essa via — e o corpo de quem dorme permanece no mundo desperto, onde um chamado ou uma emergência podem acordá-lo e encerrar a presença no sonho.
-- **Lucidez não é de todos.** Nala detém lucidez total dos próprios sonhos e pode escolher acordar; também distingue quem é sonhador de quem faz parte do sonho, e sabe quando está no próprio sonho ou no sonho de outra pessoa. Os demais sonhadores nem sempre lembram do que viveram no Sonhar ao despertar.
-- **Outro sonhador presente resiste.** Moldar o próprio sonho, sozinha, é direto. Com outro sonhador presente, a moldagem encontra a vontade dele: o Sonhar não obedece automaticamente quando há outra mente sustentando a cena.
-- **O sonho pode recusar.** A moldagem pode estagnar — as palavras perdem o eco e o sonho permanece rígido e imutável — ou se voltar contra quem narra: o sonho vira um pesadelo hostil, as cores se tornam metálicas e as saídas desaparecem.
+- **Entra-se dormindo.** O corpo de quem está no Sonhar permanece no mundo desperto, onde um chamado ou uma emergência podem acordá-lo e encerrar a presença no sonho.
+- **Nem todos lembram.** Os sonhadores nem sempre lembram do que viveram no Sonhar ao despertar.
+- **Cena compartilhada tem mais de um dono.** Com outro sonhador presente, a cena é sustentada por mais de uma mente e não se dobra automaticamente a uma só vontade.
+- **O sonho pode recusar.** A cena pode estagnar e permanecer rígida e imutável, ou virar um pesadelo hostil: as cores se tornam metálicas e as saídas desaparecem.
 
 ## A fronteira com o mundo desperto
 
-O Espaço Onírico não é uma redoma isolada da realidade física: é uma rede que se entrelaça com o mundo desperto de formas ainda não totalmente compreendidas. Quando elementos da realidade são projetados ou representados dentro do sonho, a barreira entre o imaginário e o concreto torna-se permeável. Ações realizadas no plano onírico podem repercutir no mundo real — deixar marcas, ecos ou consequências físicas. A natureza exata dessas repercussões é vaga e depende da intensidade da narrativa e da conexão do sonhador com o objeto representado; o que já se sabe é que mudar o sonho é, inerentemente, ter o potencial de mudar a própria estrutura da realidade.
+O Espaço Onírico não é uma redoma isolada da realidade física: é uma rede que se entrelaça com o mundo desperto de formas ainda não totalmente compreendidas. Quando elementos da realidade são projetados ou representados dentro do sonho, a barreira entre o imaginário e o concreto torna-se permeável. Ações realizadas no plano onírico podem repercutir no mundo real — deixar marcas, ecos ou consequências físicas. A natureza exata dessas repercussões é vaga e depende da conexão do sonhador com o objeto representado; o que já se sabe é que mudar o sonho é, inerentemente, ter o potencial de mudar a própria estrutura da realidade.
 
 Isso já atravessou a fronteira nas sessões: uma blusa trazida do plano onírico como prova tátil e uma rosa tangível transportada para a cama de um quarto desperto. E a fronteira também já cobrou preço: ao combinarem os sonhos de Nala com os portais de [[personagens/jogadores/sofia|Sofia]], as duas criaram uma fenda entre o plano dos sonhos e o mundo físico que sofreu uma sobrecarga — Trixie dissipou-se e desapareceu dos dois planos, e uma fenda neon estática permaneceu emanando energia no teto do dormitório.
 
