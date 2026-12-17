@@ -31,9 +31,9 @@ Observe a escassez de tecnologia nos níveis baixos. Ter um Pager em 1997 é sin
 | 10         | **Magnata.** Arranha-céu (Andar Inteiro).              | Jato Privado. Frota de AVs.                  | Servidor Privado. Sala de Vigilância completa.      | Clínica Clandestina de ponta em casa.  | $ 500.000           |
 | 11         | **Olimpo Menor.** Ilha Particular.                     | Acesso irrestrito a qualquer veículo.        | I.A. dedicada. Acesso a Satélite.                   | Equipe TTI exclusiva 24h.              | Milhões             |
 | 12         | **Olimpo Maior.** Bunker Corporativo.                  | Veículos Militares Táticos.                  | Satélite Exclusivo.                                 | Grupo Paramilitar.                     | Centenas de Milhões |
-| 13         | **Potência.**                                          | Submarino.                                   | Rede de Satélites.                                  | Força Armada.                          | Bilhões             |
-| 14         | **Lenda.**                                             | Porta-aviões, Submarino Nuclear.             | —                                                   | Forças Armadas.                        | Trilhões            |
-| 15         | **Imperador.**                                         | O que quiser.                                | O que ele quiser.                                   | Imortalidade (Teórica).                | Infinito            |
+| 13         | **Potência.** Complexo soberano. Cidade-empresa ou território próprio. | Submarino.                                   | Rede de Satélites.                                  | Força Armada.                          | Bilhões             |
+| 14         | **Lenda.** Capital privada. Arquipélago ou enclave extraterritorial. | Porta-aviões, Submarino Nuclear.             | Infraestrutura global própria. Rede orbital e vigilância planetária. | Forças Armadas.                        | Trilhões            |
+| 15         | **Imperador.** Onde quiser. O mundo é a moradia.       | O que quiser.                                | O que ele quiser.                                   | Imortalidade (Teórica).                | Infinito            |
 
 ## A Mecânica de Gastos (Regras de Jogo)
 
