@@ -10,9 +10,77 @@ import {
   UxNavegacao,
 } from "./quartz/components"
 import DarkDefault from "./quartz/components/DarkDefault"
+import { componentRegistry } from "./quartz/components/registry"
 import { QuartzComponent } from "./quartz/components/types"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes"
 import { SemanticaEAncoras } from "./quartz/plugins/transformers/semantica-e-ancoras"
+
+// Explorador em ordem lógica (#557): o menu da esquerda espelha a ordem dos
+// links da página índice de cada pasta (a home, na raiz) — a ordem editorial
+// que já existe nos índices — em vez da ordem alfabética. Ex.: em Recursos,
+// Padrão de Vida → Sistema de Trajes → Qualidades e Defeitos de Traje →
+// Simulador de Traje. Página fora do índice da pasta vai para o fim, em ordem
+// alfabética (pastas antes de arquivos), como antes. Para mudar a ordem do
+// menu, basta reordenar os links no índice da pasta.
+//
+// O registro é direto no componentRegistry, com a chave completa do pacote
+// npm: é essa chave que o buildLayoutForEntries consulta
+// (getOptionOverrides(extractPluginName(source))). O caminho documentado
+// (ExternalPlugin.Explorer via ./.quartz/plugins) grava a chave
+// "quartz-community__explorer" e o override seria ignorado em silêncio.
+//
+// mapFn/sortFn são serializadas com toString() e reconstruídas no navegador
+// pelo plugin: precisam ser autossuficientes, sem fechar sobre variáveis
+// deste arquivo. O mapFn roda antes do sortFn e anota em cada filho a
+// posição do primeiro link do índice que aponta para ele.
+type ExplorerNode = {
+  slugSegment?: string
+  slugSegments?: string[]
+  displayName?: string
+  isFolder: boolean
+  data: { links?: string[] } | null
+  children: ExplorerNode[]
+  ordemLogica?: number
+}
+
+componentRegistry.setOptionOverrides("@quartz-community/explorer", {
+  mapFn: (node: ExplorerNode) => {
+    const links = node.data?.links
+    if (!links || !node.children?.length) return node
+    const pasta = (node.slugSegments ?? []).join("/")
+    const posicao = new Map<string, number>()
+    links.forEach((link, indice) => {
+      const limpo = link.replace(/^\/+|\/+$/g, "").replace(/\/index$/, "")
+      if (!limpo) return
+      let resto: string | undefined
+      if (!pasta) {
+        resto = limpo
+      } else if (limpo.startsWith(pasta + "/")) {
+        resto = limpo.slice(pasta.length + 1)
+      }
+      if (!resto) return
+      const segmento = resto.split("/")[0]
+      if (segmento && !posicao.has(segmento)) posicao.set(segmento, indice)
+    })
+    for (const filho of node.children) {
+      const pos = filho.slugSegment ? posicao.get(filho.slugSegment) : undefined
+      if (pos !== undefined) filho.ordemLogica = pos
+    }
+    return node
+  },
+  sortFn: (a: ExplorerNode, b: ExplorerNode) => {
+    const oa = a.ordemLogica
+    const ob = b.ordemLogica
+    if (oa !== undefined && ob !== undefined && oa !== ob) return oa - ob
+    if (oa !== undefined && ob === undefined) return -1
+    if (oa === undefined && ob !== undefined) return 1
+    if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
+    return (a.displayName ?? "").localeCompare(b.displayName ?? "", "pt-BR", {
+      numeric: true,
+      sensitivity: "base",
+    })
+  },
+})
 
 const config = await loadQuartzConfig()
 
