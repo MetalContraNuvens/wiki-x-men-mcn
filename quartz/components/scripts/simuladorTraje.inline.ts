@@ -134,7 +134,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
   },
   {
     id: "mascara-anti-escaneamento",
-    nome: "Anti-Escaneamento",
+    nome: "Anti-Escaneamento biométrico",
     grupo: "Máscara",
     pvWiki: 6,
     requisito: "qualquer NT",
@@ -264,7 +264,7 @@ function pvResistente(base: number, compras: number): number {
 
 interface ItemQualidade {
   nome: string;
-  pv: number;
+  pv: number | null;
   requisitoOk: boolean;
   requisito: string;
 }
@@ -287,14 +287,36 @@ interface TrajeCalculado {
   fortunaNecessarias: number;
 }
 
-/** Cada compra conta como uma qualidade: Resistente conta pelas compras. */
+const IDS_MASCARA = [
+  "mascara-cobertura-total",
+  "mascara-androgino",
+  "mascara-modulador-de-voz",
+  "mascara-anti-escaneamento",
+];
+
+function temNivelMascara(traje: TrajeSim): boolean {
+  return traje.qualidades.some((id) => IDS_MASCARA.includes(id));
+}
+
+/**
+ * Cada compra conta como uma qualidade: Resistente conta pelas compras e
+ * o primeiro Nível de Ocultação da Máscara conta a compra básica + o nível
+ * (2 qualidades); níveis seguintes somam 1 cada (#500).
+ */
 function contarQualidades(traje: TrajeSim): number {
   const catalogo = traje.qualidades.reduce(
     (total, id) =>
       total + (id === "resistente-a-tipo" ? traje.comprasResistente : 1),
     0,
   );
-  return catalogo + traje.personalizadas.length;
+  const mascaraBasica = temNivelMascara(traje) ? 1 : 0;
+  return catalogo + mascaraBasica + traje.personalizadas.length;
+}
+
+/** Quantas vagas da economia uma qualidade nova ocupa ao ser escolhida. */
+function vagasDaQualidade(traje: TrajeSim, id: string): number {
+  if (IDS_MASCARA.includes(id) && !temNivelMascara(traje)) return 2;
+  return 1;
 }
 
 function contarDefeitos(traje: TrajeSim): number {
@@ -307,10 +329,10 @@ function fortunaNecessarias(traje: TrajeSim): number {
   return Math.max(0, contarQualidades(traje) - contarDefeitos(traje));
 }
 
-function podeAdicionarQualidade(traje: TrajeSim): boolean {
+function podeAdicionarQualidade(traje: TrajeSim, vagas = 1): boolean {
   return (
     traje.qualidade === "extraordinario" ||
-    contarQualidades(traje) < contarDefeitos(traje)
+    contarQualidades(traje) + vagas <= contarDefeitos(traje)
   );
 }
 
@@ -341,6 +363,14 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
     valores.ajuste[traje.qualidade] +
     defeitosItens.reduce((total, d) => total + d.pvMod, 0);
   const itens: ItemQualidade[] = [];
+  if (temNivelMascara(traje)) {
+    itens.push({
+      nome: "Máscara: básica (1ª compra)",
+      pv: null,
+      requisitoOk: true,
+      requisito: "qualquer NT",
+    });
+  }
   for (const id of traje.qualidades) {
     const cat = CATALOGO_WIKI.find((q) => q.id === id);
     if (!cat) continue;
@@ -365,7 +395,10 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
       requisito: "personalizada",
     });
   }
-  const custo = Math.max(ntAjustado, ...itens.map((i) => i.pv));
+  const custo = Math.max(
+    ntAjustado,
+    ...itens.map((i) => i.pv).filter((pv): pv is number => pv !== null),
+  );
   return {
     traje,
     ntAjustado,
@@ -436,7 +469,7 @@ function setupSimuladorTraje() {
       nt: 2,
       qualidade: "comum",
       qualidades: ["mira-assistida", "mascara-anti-escaneamento"],
-      defeitos: ["chamativo", "com-pegada"],
+      defeitos: ["chamativo", "com-pegada", "brechas"],
     }),
   ];
   let valoresAbertos = false;
@@ -501,12 +534,13 @@ function setupSimuladorTraje() {
           const requisitoOk =
             (cat.ntMin === undefined || t.nt >= cat.ntMin) &&
             (cat.ntMax === undefined || t.nt <= cat.ntMax);
-          const bloqueada = !marcada && !podeQualidade;
+          const vagas = vagasDaQualidade(traje, cat.id);
+          const bloqueada = !marcada && !podeAdicionarQualidade(traje, vagas);
           const compras =
             cat.id === "resistente-a-tipo" && marcada
               ? ` <label class="sim-traje-compras">compras <input type="number" min="1" max="${maxComprasResistente}" value="${t.comprasResistente}" data-acao="compras-resistente" data-traje="${t.id}"></label>`
               : "";
-          return `<li><label><input type="checkbox" data-acao="qualidade" data-traje="${t.id}" data-qualidade="${cat.id}"${marcada ? " checked" : ""}${bloqueada ? " disabled" : ""}> ${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome} — PV mínimo ${pv}</label>${compras}${marcada && !requisitoOk ? ` <span class="sim-traje-aviso">requisito: ${cat.requisito}</span>` : ""}</li>`;
+          return `<li><label><input type="checkbox" data-acao="qualidade" data-traje="${t.id}" data-qualidade="${cat.id}"${marcada ? " checked" : ""}${bloqueada ? " disabled" : ""}> ${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome} — PV mínimo ${pv}</label>${compras}${marcada && !requisitoOk ? ` <span class="sim-traje-aviso">requisito: ${cat.requisito}</span>` : ""}${bloqueada && vagas === 2 ? ` <span class="sim-traje-nota">o primeiro nível conta a compra básica + o nível: precisa de 2 defeitos livres (ou Extraordinário)</span>` : ""}</li>`;
         }).join("");
         const caixasDefeitos = DEFEITOS_WIKI.map((cat) => {
           const marcado = t.defeitos.includes(cat.id);
@@ -537,7 +571,7 @@ function setupSimuladorTraje() {
         const itens = c.itens
           .map(
             (i) =>
-              `<li>${escapar(i.nome)} — PV mínimo ${i.pv}${i.requisitoOk ? "" : ` <span class="sim-traje-aviso">requisito: ${i.requisito}</span>`}</li>`,
+              `<li>${escapar(i.nome)} — ${i.pv === null ? "sem PV mínimo publicado (compra básica)" : `PV mínimo ${i.pv}`}${i.requisitoOk ? "" : ` <span class="sim-traje-aviso">requisito: ${i.requisito}</span>`}</li>`,
           )
           .join("");
         const itensDefeitos = c.defeitosItens
@@ -555,7 +589,7 @@ function setupSimuladorTraje() {
             <label>NT <select data-acao="nt" data-traje="${t.id}">${opcoesNt}</select></label>
             <label>Qualidade do traje <select data-acao="qualidade-traje" data-traje="${t.id}">${opcoesQualidade}</select></label>
           </div>
-          <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.length ? Math.max(...c.itens.map((i) => i.pv)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${c.fortunaNecessarias} Qualidade(s) de Fortuna</strong>` : ""}</p>
+          <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.some((i) => i.pv !== null) ? Math.max(...c.itens.map((i) => i.pv).filter((pv): pv is number => pv !== null)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${c.fortunaNecessarias} Qualidade(s) de Fortuna</strong>` : ""}</p>
           <p class="sim-traje-tracos">${tracosTexto}</p>
           ${c.itens.length ? `<p class="sim-traje-nota">Qualidades:</p><ul class="sim-traje-itens">${itens}</ul>` : ""}
           ${c.defeitosItens.length ? `<p class="sim-traje-nota">Defeitos:</p><ul class="sim-traje-itens">${itensDefeitos}</ul>` : ""}
@@ -577,7 +611,7 @@ function setupSimuladorTraje() {
               <input type="number" min="0" max="20" value="4" data-campo="pv-personalizada" data-traje="${t.id}" aria-label="PV mínimo da qualidade personalizada"${podeQualidade ? "" : " disabled"}>
               <button type="button" data-acao="adicionar-personalizada" data-traje="${t.id}"${podeQualidade ? "" : " disabled"}>Adicionar</button>
             </div>
-            <p class="sim-traje-nota">A máscara básica da primeira compra de Máscara não tem PV mínimo publicado; entra como qualidade personalizada se a mesa definir um. Cada compra de Resistente a Tipo conta como uma qualidade.</p>
+            <p class="sim-traje-nota">Máscara: selecionar o primeiro Nível de Ocultação adiciona automaticamente a máscara básica (1ª compra) + o nível, 2 qualidades na contagem; níveis seguintes somam 1 cada e remover todos os níveis remove a básica. A compra básica não tem PV mínimo publicado, então não inventa custo: vale o maior PV entre NT ajustado e níveis. Cada compra de Resistente a Tipo conta como uma qualidade.</p>
           </details>
         </article>`;
       })
@@ -643,7 +677,7 @@ function setupSimuladorTraje() {
           nt: 2,
           qualidade: "comum",
           qualidades: ["mira-assistida", "mascara-anti-escaneamento"],
-          defeitos: ["chamativo", "com-pegada"],
+          defeitos: ["chamativo", "com-pegada", "brechas"],
         }),
       ];
     } else if (acao === "exemplo-dois") {
@@ -714,8 +748,14 @@ function setupSimuladorTraje() {
     } else if (acao === "qualidade" && traje) {
       const qid = alvo.dataset.qualidade as string;
       const marcada = (alvo as HTMLInputElement).checked;
-      if (marcada && !podeAdicionarQualidade(traje)) {
-        aviso = "Até Superior, escolha um defeito antes de outra qualidade.";
+      if (
+        marcada &&
+        !podeAdicionarQualidade(traje, vagasDaQualidade(traje, qid))
+      ) {
+        aviso =
+          vagasDaQualidade(traje, qid) === 2
+            ? "O primeiro Nível de Ocultação conta a compra básica + o nível: até Superior, escolha 2 defeitos livres antes."
+            : "Até Superior, escolha um defeito antes de outra qualidade.";
       } else {
         traje.qualidades = marcada
           ? [...new Set([...traje.qualidades, qid])]
