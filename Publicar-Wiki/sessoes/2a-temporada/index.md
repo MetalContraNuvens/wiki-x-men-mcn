@@ -28,7 +28,7 @@ aliases: []
 - [[sessoes/2a-temporada/s02e23|S02E23 — Fundações Invisíveis]]
 - [[sessoes/2a-temporada/s02e24|S02E24 — Depois do Ataque]]
 - [[sessoes/2a-temporada/s02e25|S02E25 — Tempos Diferentes]]
-- [[sessoes/2a-temporada/s02e26|S02E26 — Prisioneiras de mundos distintos]]
+- [[sessoes/2a-temporada/s02e26|S02E26 — Prisioneiras de Mundos Distintos]]
 
 ## Navegação
 
