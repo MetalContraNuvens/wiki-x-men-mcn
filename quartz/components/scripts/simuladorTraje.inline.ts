@@ -36,6 +36,9 @@
  * Improvisado/Comum e Durabilidade não mudam aqui (decisão/sem fonte
  * para cálculo próprio no simulador).
  *
+ * Cinto de Utilidades (#526, 2026-12-17): qualidade nova do catálogo,
+ * qualquer NT, PV mínimo 3, uma compra — entra na economia como as outras.
+ *
  * Ajustes do Roque em 2026-12-16 (#524): checkbox marcado é um X
  * estilizado de X-Men (CSS em custom.scss); opção que não pode ser
  * escolhida neste NT ou por incompatibilidade fica vermelha e
@@ -295,6 +298,14 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     requisito: "qualquer NT",
     efeito:
       "Só contra o tipo escolhido, o VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material; Volume e os demais valores não mudam. Pode ser comprada mais de uma vez, uma para cada tipo.",
+  },
+  {
+    id: "cinto-de-utilidades",
+    nome: "Cinto de Utilidades",
+    pvWiki: 3,
+    requisito: "qualquer NT",
+    efeito:
+      "Até 4 itens de Volume 0 declarados antes da cena; sacar ou guardar um item do cinto usa SAQUE RÁPIDO (Reação), mesmo não sendo arma leve. Não concede item, não oculta nada e não muda Volume nem carga. Uma compra só.",
   },
 ];
 
