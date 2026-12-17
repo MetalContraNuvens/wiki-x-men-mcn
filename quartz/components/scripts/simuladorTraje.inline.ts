@@ -538,7 +538,7 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     nome: "Volumoso",
     pvModWiki: 0,
     requisito: "qualquer NT",
-    efeito: "+1 Volume.",
+    efeito: "+2 de Volume, somados depois do ajuste da qualidade do traje.",
   },
   {
     id: "suporte-para-vestir",
@@ -667,13 +667,16 @@ function volumeCalculado(traje: TrajeSim, pvReferencia: number): number {
   const computador = traje.qualidades.includes("computador-portatil")
     ? Math.max(0, 3 - Math.floor(pvReferencia / 4))
     : 0;
-  return Math.max(
-    0,
-    NT_VOLUME_WIKI[traje.nt] +
-      VOLUME_MOD_QA[traje.qualidade] -
-      (traje.defeitos.includes("sem-elmo") ? 1 : 0) +
-      (traje.defeitos.includes("volumoso") ? 1 : 0) +
-      computador,
+  // Volumoso soma +2 depois do ajuste da qualidade do traje (#562):
+  // a qualidade não reduz esse acréscimo.
+  return (
+    Math.max(
+      0,
+      NT_VOLUME_WIKI[traje.nt] +
+        VOLUME_MOD_QA[traje.qualidade] -
+        (traje.defeitos.includes("sem-elmo") ? 1 : 0) +
+        computador,
+    ) + (traje.defeitos.includes("volumoso") ? 2 : 0)
   );
 }
 
@@ -1452,7 +1455,7 @@ function setupSimuladorTraje() {
           </div>
           ${avisoLocal(`${t.id}:qualidade-traje`)}
           <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.some((i) => i.pv !== null) ? Math.max(...c.itens.map((i) => i.pv).filter((pv): pv is number => pv !== null)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${plural(c.fortunaNecessarias, "Qualidade de Fortuna", "Qualidades de Fortuna")}</strong>` : ""}</p>
-          <p class="sim-traje-va"><strong>VA ${c.va}</strong> · <strong>Volume ${c.volume}</strong> <span class="sim-traje-nota">(${c.vaDetalhe.map(escapar).join("; ")}; Volume do NT ${NT_VOLUME_WIKI[t.nt]} com qualidade ${t.qualidade}${t.defeitos.includes("sem-elmo") ? ", Sem Elmo −1" : ""}${t.defeitos.includes("volumoso") ? ", Volumoso +1" : ""}, nunca abaixo de zero.${t.qualidades.includes("computador-portatil") ? " Computador Portátil adiciona Volume 3, −1 para cada 4 PV (mínimo 0), calculado pelo custo PV do traje." : ""} Valores do <a href="/sistemas/recursos/trajes">Sistema de Trajes</a>; editar PV mínimo não altera VA/Volume.)</span></p>
+          <p class="sim-traje-va"><strong>VA ${c.va}</strong> · <strong>Volume ${c.volume}</strong> <span class="sim-traje-nota">(${c.vaDetalhe.map(escapar).join("; ")}; Volume do NT ${NT_VOLUME_WIKI[t.nt]} com qualidade ${t.qualidade}${t.defeitos.includes("sem-elmo") ? ", Sem Elmo −1" : ""}${t.defeitos.includes("volumoso") ? ", Volumoso +2 (depois do ajuste da qualidade)" : ""}, nunca abaixo de zero.${t.qualidades.includes("computador-portatil") ? " Computador Portátil adiciona Volume 3, −1 para cada 4 PV (mínimo 0), calculado pelo custo PV do traje." : ""} Valores do <a href="/sistemas/recursos/trajes">Sistema de Trajes</a>; editar PV mínimo não altera VA/Volume.)</span></p>
           ${c.vaContraTipos.length ? `<p class="sim-traje-va-tipo">VA contra o tipo (à parte do VA geral): ${c.vaContraTipos.map((r) => `<strong>${escapar(r.tipo)} (${escapar(r.origem)}): VA ${r.va}</strong>`).join(" · ")}</p>` : ""}
           <p class="sim-traje-durabilidade"><strong>Durabilidade ${c.durabilidade}</strong> <span class="sim-traje-nota">(tabela QA de Combate para traje ${t.qualidade}${t.defeitos.includes("fragil") ? `, metade de ${DURABILIDADE_QA[t.qualidade]} arredondada para baixo pelo defeito Frágil` : ""}.)</span></p>
           <p class="sim-traje-tracos">${tracosTexto}</p>
