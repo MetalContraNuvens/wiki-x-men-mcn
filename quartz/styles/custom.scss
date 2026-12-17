@@ -2043,3 +2043,108 @@ article {
   opacity: 1;
   visibility: visible;
 }
+
+/* ===== Simulador de Traje: layout responsivo e tooltips (#530) ===== */
+/* Avisos vermelhos e opções bloqueadas não encostam na coluna direita:
+   catálogo em grade com respiro à direita de cada item e quebra de
+   palavras longas; tooltip da coluna direita ancora pela direita para
+   não vazar da página. Em Valores da simulação, nome longo encolhe e o
+   conjunto input + "wiki: X" + selo "editado" anda como uma unidade,
+   sem quebrar no meio. */
+.sim-traje,
+.sim-traje-cartao,
+.sim-traje-catalogo,
+.sim-traje-valores {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.sim-traje-catalogo ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.5rem;
+  row-gap: 0.15rem;
+  columns: auto;
+}
+
+.sim-traje-catalogo li {
+  min-width: 0;
+  padding-right: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.sim-traje-catalogo label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.sim-traje .sim-traje-opcao-bloqueada {
+  padding-right: 0.5rem;
+}
+
+.sim-traje-aviso {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding-right: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.sim-traje-compras {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 100%;
+}
+
+.sim-traje [data-tooltip]::after {
+  max-width: min(20rem, calc(100vw - 2.5rem));
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 641px) {
+  .sim-traje-catalogo li:nth-child(even) [data-tooltip]::after,
+  .sim-traje-catalogo li:nth-child(even)[data-tooltip]::after {
+    left: auto;
+    right: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .sim-traje-catalogo ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.sim-traje-grade {
+  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
+}
+
+.sim-traje-grade label {
+  min-width: 0;
+}
+
+.sim-traje-valor-nome {
+  flex: 1 1 9rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.sim-traje-valor-campo {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.45rem;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.sim-traje-grade .sim-traje-valor-campo input {
+  margin-left: 0;
+}
+
+.sim-traje-wiki,
+.sim-traje-selo {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
