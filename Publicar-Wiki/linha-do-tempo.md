@@ -139,8 +139,8 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de Mundos Distintos]] — 02/12/2026
 
-- O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante.
-- No nivelamento conduzido por Lin Mei, Eva (a Mímica) mostra corpo elástico e regeneração rápida.
+- O grupo invade uma abadia improvisada e Greeze resgata Eva, prisioneira há mais de um mês, ainda sem poderes manifestados.
+- Na Torre X, a Mímica conduz o nivelamento de Lin Mei, a Elastic Girl, testando o corpo elástico e a regeneração dela.
 - Sofia tenta abrir um portal para o quarto da Trix e alcança um quarto de menina escuro e arrumado, sem computador — diferente dos quartos da X-Corp — que ela não reconhece; a sessão termina sem resolução.
 
 ## Navegação
