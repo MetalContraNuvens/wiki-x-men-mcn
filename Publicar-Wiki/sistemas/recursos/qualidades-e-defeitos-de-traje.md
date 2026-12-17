@@ -11,15 +11,18 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > ### Camuflado
 >
-> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para não serem notadas. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo visual. Pode ser comprado separadamente de [[#silencioso|Silencioso]]; a acumulação na cena é a critério do narrador. **Requisito:** qualquer NT. **PV mínimo:** 2.
+> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para não serem notadas.
+> **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo visual. Pode ser comprado separadamente de [[#silencioso|Silencioso]]; a acumulação na cena é a critério do narrador. **Requisito:** qualquer NT. **PV mínimo:** 2.
 >
 > ### Silencioso
 >
-> Materiais e articulações que não fazem barulho ao se mover. **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som. Pode ser comprado separadamente de [[#camuflado|Camuflado]]; a acumulação na cena é a critério do narrador. **Requisito:** NT 0 a 2. **PV mínimo:** 3.
+> Materiais e articulações que não fazem barulho ao se mover.
+> **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som. Pode ser comprado separadamente de [[#camuflado|Camuflado]]; a acumulação na cena é a critério do narrador. **Requisito:** NT 0 a 2. **PV mínimo:** 3.
 >
 > ### Intimidador
 >
-> O traje impõe presença — silhueta, máscara, símbolos. **Sistema:** permite rolar [Coagir](/sistemas/resolucao-de-cenas/intriga#coagir) com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
+> O traje impõe presença — silhueta, máscara, símbolos.
+> **Sistema:** permite rolar [Coagir](/sistemas/resolucao-de-cenas/intriga#coagir) com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
 >
 >
 > ### Máscara
@@ -47,15 +50,18 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > ### Garras
 >
-> Lâminas integradas às mãos do traje. **Sistema:** adiciona a arma "garras", 3 de dano A, na qualidade do traje; recebe Cruel igual a 2× NT; permite causar dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
+> Lâminas integradas às mãos do traje. 
+> **Sistema:** adiciona a arma "garras", 3 de dano A, na qualidade do traje; recebe Cruel igual a 2× NT; permite causar dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 >
 > ### Lâminas Retráteis
 >
-> Compartimentos que ocultam lâminas no traje. **Sistema:** esta qualidade não compra uma arma — integra até duas armas brancas ao traje de forma discreta, e elas se retraem. Comprada junto com [[#garras|Garras]], as garras são retráteis; junto com uma arma adaptada ao traje (adagas, espadas), oculta essas armas. As lâminas são exatamente as armas da tabela de armas brancas; a qualidade só dá a capacidade de ocultá-las no traje. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
+> Compartimentos que ocultam lâminas no traje. 
+> **Sistema:** esta qualidade não compra uma arma — integra até duas armas brancas ao traje de forma discreta, e elas se retraem. Comprada junto com [[#garras|Garras]], as garras são retráteis; junto com uma arma adaptada ao traje (adagas, espadas), oculta essas armas. As lâminas são exatamente as armas da tabela de armas brancas; a qualidade só dá a capacidade de ocultá-las no traje. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 >
 > ### Escorregadio
 >
-> Superfície lisa, sem onde segurar. **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **PV mínimo:** 3.
+> Superfície lisa, sem onde segurar. 
+> **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **PV mínimo:** 3.
 >
 > ### Visões Especiais
 >
@@ -73,57 +79,63 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > ### Subcamada de Proteção
 >
 > Uma camada extra de proteção sob a estrutura do traje.
->
 > **Sistema:** +3 VA (Comum), modificado pela qualidade do traje (de +2 até +5). **Requisito:** NT 2 a 4. **PV mínimo:** 4.
 >
 > ### Resistente a [Tipo de Dano]
 >
 > Reforço na blindagem calibrado para um único tipo de dano, escolhido na compra.
->
 > **Sistema:** só contra esse tipo, o VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material — Volume e os demais valores não mudam. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **PV mínimo:** 4 nas duas primeiras compras, +1 PV a cada duas compras seguintes.
 >
 > ### Cinto de Utilidades
 >
-> Bolsos e presilhas no traje para itens pequenos à mão. **Sistema:** numa única ação de [[sistemas/resolucao-de-cenas/combate#saque-rápido|⚔ SAQUE RÁPIDO]], saca um item de Volume 0 a mais. Compra única. **Requisito:** qualquer NT. **PV mínimo:** 3.
+> Bolsos e presilhas no traje para itens pequenos à mão. 
+> **Sistema:** numa única ação de [[sistemas/resolucao-de-cenas/combate#saque-rápido|⚔ SAQUE RÁPIDO]], saca um item de Volume 0 a mais. Compra única. **Requisito:** qualquer NT. **PV mínimo:** 3.
 >
 > ### Computador Portátil
 >
-> Computação embarcada no traje, com Plug para acessar outro terminal a alcance 0 e Criptografia nos dados. **Sistema:** usar o computador é uma Ação Primária de Foco para teste de Conhecimento com Educação, com 1D para cada 2 PV. O Plug acessa o terminal conectado. A Criptografia protege os dados com passivo de Decifrar igual a 3×PV. Adiciona Volume 3 ao traje, −1 para cada 4 PV, mínimo 0. **Requisito:** traje Extraordinário. **PV mínimo:** 6.
+> Computação embarcada no traje, com Plug para acessar outro terminal a alcance 0 e Criptografia nos dados. 
+>**Sistema:** Esta qualidade pode ser adquirida várias vezes. A partir da primeira compra, permite usar o computador com uma Ação Primária de Foco, para o computador fazer um teste de Conhecimento com Educação no lugar do usuário. O Computador rola 1D para cada 2 PV +1B por compra adicional. Além disso, vem com um Plug de acesso conectado com 0m de alcance para consuntar informações de outros computadores (ampliando os dados de teste). Caso acessado por terceiros, possui Criptografia com dificuldade igual Difícil(15) +3 para cada 3 PVs. Adiciona Volume 3 ao traje, −1 para cada 4 PV, mínimo 0. **PV mínimo:** 6.
 >
-> **Integrações:** cada compra adicional conta como uma qualidade na economia de traços.
+> **Integrações:** cada compra adicional conta como uma qualidade de integração que amplia os poderes do computador.
 >
-> - **Comando de voz:** usar o computador passa a ser fala curta, Ação Secundária de [[sistemas/resolucao-de-cenas/intriga|Intriga]]. **PV mínimo:** 6.
-> - **Descriptografia:** pelo Plug, teste de Astúcia com Decifrar com 2D + 1B para cada 2 PV para acessar o terminal conectado. **PV mínimo:** 6.
-> - <span id="mira-assistida"></span>**Mira Assistida:** sensores e mira integrada ao traje, +1B para Tiro Longo. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
-> - **Câmera:** grava imagem, som e os recursos das [[#visões-especiais|Visões Especiais]] do traje. **PV mínimo:** 6.
+> - **Comando de voz:** usar o computador passa a ser uma Ação Secundária: [[sistemas/resolucao-de-cenas/combate#fala-curta|Fala-Curta]]. **PV mínimo:** 7.
+> - **Descriptografia:** pelo Plug, dá ao Computador um teste de Astúcia com Decifrar com 2D + 1B para cada 2 PV para acessar o terminal conectado.
+> - <span id="mira-assistida"></span>**Mira Assistida:** sensores e mira integrada ao traje, +1B para Tiro Longo para cada 4 PV.
+> - **Câmera:** grava imagem, som e os recursos das [[#visões-especiais|Visões Especiais]] do traje.
 > - **Projetor:** exibe os dados do computador e adiciona [Modificador Situacional](/sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di) em testes de [Convencer](/sistemas/resolucao-de-cenas/intriga#convencer). **PV mínimo:** 7.
-> - **GPS:** +1D em testes de Sobrevivência com Orientar para cada 3 PV. **PV mínimo:** 7.
+> - **GPS:** O usuário recebe +1D em testes de Sobrevivência com Orientar para cada 4 PV.
 
 > [!note]- Defeitos de traje
 >
 > ### Chamativo
 >
-> Cores, brilho ou forma que chamam atenção em qualquer lugar. **Sistema:** −1B na iniciativa de surpreender quando pode ser visto, independente dos modificadores situacionais. Acumula com [[#ruidoso|Ruidoso]] a critério do narrador, conforme a situação. **Requisito:** qualquer NT.
+> Cores, brilho ou forma que chamam atenção em qualquer lugar.
+> **Sistema:** −1B na iniciativa de surpreender quando pode ser visto, independente dos modificadores situacionais. Acumula com [[#ruidoso|Ruidoso]] a critério do narrador, conforme a situação. **Requisito:** qualquer NT.
 >
 > ### Ruidoso
 >
-> Placas, servos ou materiais que fazem barulho ao se mover. **Sistema:** −1B na iniciativa de surpreender quando pode ser ouvido, independente dos modificadores situacionais. Acumula com [[#chamativo|Chamativo]] a critério do narrador, conforme a situação. **Requisito:** NT 3 a 5.
+> Placas, servos ou materiais que fazem barulho ao se mover.
+> **Sistema:** −1B na iniciativa de surpreender quando pode ser ouvido, independente dos modificadores situacionais. Acumula com [[#chamativo|Chamativo]] a critério do narrador, conforme a situação. **Requisito:** NT 3 a 5.
 >
 > ### Com Pegada
 >
-> O traje oferece onde segurar: alças, saliências, tecido que agarra. **Sistema:** atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. Não pode ser adquirido junto com [[#escorregadio|Escorregadio]]. **Requisito:** qualquer NT.
+> O traje oferece onde segurar: alças, saliências, tecido que agarra.
+> **Sistema:** atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. Não pode ser adquirido junto com [[#escorregadio|Escorregadio]]. **Requisito:** qualquer NT.
 >
 > ### Sem Elmo
 >
-> O traje não tem elmo/capacete, ou ele foi removido de forma permanente. **Sistema:** efeito permanente de [[sistemas/resolucao-de-cenas/combate#soltar-parte-de-armadura|⚔ SOLTAR PARTE DE ARMADURA]] sobre a cabeça: −6 de VA permanente e reduz 1 de Volume. **Requisito:** qualquer NT. **Modificador de PV:** −1.
+> O traje não tem elmo/capacete, ou ele foi removido de forma permanente.
+> **Sistema:** efeito permanente de [[sistemas/resolucao-de-cenas/combate#soltar-parte-de-armadura|⚔ SOLTAR PARTE DE ARMADURA]] sobre a cabeça: −6 de VA permanente e reduz 1 de Volume. **Requisito:** qualquer NT. **Modificador de PV:** −1.
 >
 > ### Brechas
 >
-> Falhas na cobertura do traje: juntas expostas, placas mal encaixadas. **Sistema:** −3 VA. **Requisito:** NT 1 a 5.
+> Falhas na cobertura do traje: juntas expostas, placas mal encaixadas.
+> **Sistema:** −3 VA (antes do modificador de Qualidade da Armadura). **Requisito:** NT 1 a 5.
 >
 > ### Frágil
 >
-> Materiais leves ou mal acabados que cedem sob impacto. **Sistema:** a Durabilidade do traje é metade da indicada na [[sistemas/resolucao-de-cenas/combate#tabela-de-qualidades-de-armas-e-armaduras-qa|tabela QA]] para a qualidade dele, arredondada para baixo. **Requisito:** qualquer NT. **Modificador de PV:** −1.
+> Materiais leves ou mal acabados que cedem sob impacto.
+> **Sistema:** a Durabilidade do traje é metade da indicada na [[sistemas/resolucao-de-cenas/combate#tabela-de-qualidades-de-armas-e-armaduras-qa|tabela QA]] para a qualidade dele, arredondada para baixo. **Requisito:** qualquer NT. **Modificador de PV:** −1.
 
 ## Navegação
 
