@@ -20,18 +20,18 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e03|S02E03 - Propostas Opostas]] — 18/06/2026
 
-- [[personagens/jogadores/nala|Nala]] aceita estágio na [[faccoes/corps/x-corp|X-Corp]] (bolsa, Trauma Team Silver, alojamento) para ajudar a família e garantir tratamento a Zuri; a proposta é feita pela Dra. Simone Laveau.
+- [[personagens/jogadores/nala|Nala]] aceita estágio na [[faccoes/corps/x-corp|X-Corp]] (bolsa, Trauma Team Silver, alojamento) para ajudar a família e garantir tratamento a Zuri; a proposta é feita pela [[personagens/npcs/mimica|Dra. Simone Laveau]].
 - [[personagens/jogadores/mael|Mael]] treina com [[personagens/npcs/tritao|Viktor Hale]] nas Terras Baldias: levita e invoca chuva pela primeira vez.
 - Mael recusa a proposta da X-Corp e fica no [[faccoes/index|Sindicato da Orla]]; Nala aceita pelo bem da família.
 
 ### [[sessoes/2a-temporada/s02e04|S02E04 - Entre as Ruínas da Normalidade]] — 23/06/2026
 
-- No camarim após o show, Julian Vane pressiona [[personagens/jogadores/greeze|Greeze]] sobre suas lentes e sai com ele; [[personagens/jogadores/sofia|Sofia]], sobrecarregada pela culpa induzida por [[personagens/jogadores/marianne|Marianne]], abre um portal que a leva para uma instalação da [[faccoes/corps/x-corp|X-Corp]].
+- No camarim após o show, [[personagens/npcs/julian-vane|Julian Vane]] pressiona [[personagens/jogadores/greeze|Greeze]] sobre suas lentes e sai com ele; [[personagens/jogadores/sofia|Sofia]], sobrecarregada pela culpa induzida por [[personagens/jogadores/marianne|Marianne]], abre um portal que a leva para uma instalação da [[faccoes/corps/x-corp|X-Corp]].
 - Marianne manifesta um construto de tristeza chamado Neon; [[personagens/jogadores/alec|Alec]] usa empatia copiada para acalmá-la.
 
 ### [[sessoes/2a-temporada/s02e05|S02E05 - Entre Portais, Máquinas e o Mar]] — 07/07/2026
 
-- Sofia faz exames de nivelamento na X-Corp, ocultando parte de seus poderes, e é designada para receber [[personagens/jogadores/nala|Nala]]; [[personagens/jogadores/phoenix|Phoenix]] avança no projeto NIA e discute com o Senhor Ward o acordo de neutralidade.
+- Sofia faz exames de nivelamento na X-Corp, ocultando parte de seus poderes, e é designada para receber [[personagens/jogadores/nala|Nala]]; [[personagens/jogadores/phoenix|Phoenix]] avança no projeto NIA e discute com o [[personagens/npcs/senhor-x|Senhor Ward]] o acordo de neutralidade.
 - [[personagens/npcs/tritao|Viktor Hale]] invade a sede da Humanity First com [[personagens/jogadores/mael|Mael]] e confronta [[personagens/jogadores/dante|Dante]] e Phoenix; Phoenix declara que Nash está morto e aciona a Trauma Team.
 
 ### [[sessoes/2a-temporada/s02e06|S02E06 - Entre Portais e Realidades Distorcidas]] — 10/07/2026
@@ -82,7 +82,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 ### [[sessoes/2a-temporada/s02e15|S02E15 - Fogueiras no Deserto e o Despertar Cibernético]] — 18/09/2026
 
 - Mael acompanha Tritão ao deserto para resgatar [[personagens/npcs/jade|Jade]], em fúria após fanáticos queimarem seu filho vivo, e a convence a dispersar os perseguidores sem massacre.
-- Nala entra no sonho de Bastien, em coma na X-Corp, e cria um universo cibernético para ajudá-lo a despertar; com Dante e Valerie, Bastien recupera a fala.
+- Nala entra no sonho de [[personagens/npcs/bastien-valois|Bastien]], em coma na X-Corp, e cria um universo cibernético para ajudá-lo a despertar; com Dante e Valerie, Bastien recupera a fala.
 
 ### [[sessoes/2a-temporada/s02e16|S02E16 - Chama Entrópica]] — 25/09/2026
 
@@ -113,7 +113,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 ### [[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]] — 30/10/2026
 
 - Mael e os Salvadores interceptam um comboio nas Terras Baldias após o sepultamento do filho de Jade.
-- Marianne e Nobody resgatam vítimas de tráfico humano e a mutante Lin Mei; Viktor Hale recua diante da autoridade de Nobody (trégua histórica).
+- Marianne e Nobody resgatam vítimas de tráfico humano e a mutante [[personagens/npcs/elastic-girl|Lin Mei]]; Viktor Hale recua diante da autoridade de Nobody (trégua histórica).
 - Nobody revela a Marianne a natureza de seu dom (invisível, intangível, esquecida) e as duas se abraçam.
 
 ### [[sessoes/2a-temporada/s02e22|S02E22 - Cacos de Realidade]] — 04/11/2026

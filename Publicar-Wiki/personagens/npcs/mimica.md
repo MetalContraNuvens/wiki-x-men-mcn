@@ -21,7 +21,7 @@ Mutante ligada à [[faccoes/corps/x-corp|X-Corp]], guia da Área X e mentora de 
 > [!note]- Maya Vence — repórter
 > ![Maya Vence](../../imagens/personagens/npcs/mimica/mimica-reporter-maya-vence.jpg)
 >
-> A persona de repórter importante da Xtreme, cuja atenção abriu o acesso da banda de [[personagens/jogadores/alec|Alec]] a Elias Ward ([[sessoes/2a-temporada/s02e20|S02E20]]).
+> A persona de repórter importante da Xtreme, cuja atenção abriu o acesso da banda de [[personagens/jogadores/alec|Alec]] a [[personagens/npcs/senhor-x|Elias Ward]] ([[sessoes/2a-temporada/s02e20|S02E20]]).
 
 > [!note]- Billy Ender
 > Persona citada nas sessões ([[sessoes/2a-temporada/s02e08|S02E08]]), ainda sem imagem nesta página.
