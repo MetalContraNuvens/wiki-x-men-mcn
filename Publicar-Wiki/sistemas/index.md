@@ -15,7 +15,7 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 - [[sistemas/resolucao-de-cenas/dificuldades-padrao|Dificuldades Padrão]] — exemplos de dificuldade por especialidade e modificadores de ferramenta.
 - [[sistemas/resolucao-de-cenas/combate|Combate]] — cenas de combate.
 - [[sistemas/resolucao-de-cenas/intriga|Intriga]] — cenas sociais e de influência.
-- [[sistemas/resolucao-de-cenas/dificuldade-super-heroica|Dificuldade Super Heroica]] — dificuldades além do nível heroico.
+- [[sistemas/resolucao-de-cenas/dificuldade-super-heroica|Dificuldade Super-Heroica]] — dificuldades além do nível heroico.
 - [[sistemas/resolucao-de-cenas/sistema-de-gravidez|Sistema de Gravidez]] — gravidez e gestação.
 
 ### Qualidades
