@@ -36,12 +36,17 @@
  * Improvisado/Comum e Durabilidade não mudam aqui (decisão/sem fonte
  * para cálculo próprio no simulador).
  *
- * Computador Portátil (#527, 2026-12-17): qualquer NT, PV mínimo 8;
- * IA assistente é segunda compra (PV mínimo 10, exige o computador,
- * bloqueada sem ele e removida junto), contando 2 qualidades no total.
+ * Computador Portátil (#527, correção do Roque em 2026-12-17): traje
+ * Extraordinário, PV mínimo 6, Volume +3 −1 para cada 4 PV (mínimo 0) —
+ * sem PV do personagem na simulação, o cartão mostra a fórmula e o Volume
+ * exibido soma o traje sem esse acréscimo. Integrações são compras
+ * adicionais que exigem o computador (bloqueadas sem ele, removidas
+ * junto): Comando de voz, Descriptografia, Mira Assistida (transferida
+ * do catálogo avulso, NT 2+), Câmera, Projetor e GPS.
  *
- * Cinto de Utilidades (#526, 2026-12-17): qualidade nova do catálogo,
- * qualquer NT, PV mínimo 3, uma compra — entra na economia como as outras.
+ * Cinto de Utilidades (#526, correção do Roque em 2026-12-17): compra
+ * única, qualquer NT, PV mínimo 3; numa única ação de SAQUE RÁPIDO saca
+ * um item de Volume 0 a mais.
  *
  * Ajustes do Roque em 2026-12-16 (#524): checkbox marcado é um X
  * estilizado de X-Men (CSS em custom.scss); opção que não pode ser
@@ -63,8 +68,10 @@ interface QualidadeCatalogo {
   efeito: string;
   ntMin?: number;
   ntMax?: number;
-  /** Compra que exige outra qualidade do catálogo antes (#527: IA exige o computador). */
+  /** Compra que exige outra qualidade do catálogo antes (#527: integração exige o computador). */
   exigeId?: string;
+  /** Qualidade que exige traje Extraordinário (#527: Computador Portátil). */
+  exigeExtraordinario?: boolean;
 }
 
 interface QualidadePersonalizada {
@@ -243,15 +250,6 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     ntMax: 2,
   },
   {
-    id: "mira-assistida",
-    nome: "Mira Assistida",
-    pvWiki: 5,
-    requisito: "NT 2 ou mais",
-    efeito:
-      "+1B para Tiro Longo.",
-    ntMin: 2,
-  },
-  {
     id: "visao-longinqua",
     nome: "Longínqua",
     grupo: "Visões Especiais",
@@ -288,6 +286,24 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
       "Visão Especial: enxerga através de materiais opacos comuns. Blindagem e chumbo bloqueiam.",
   },
   {
+    id: "visao-scanner-de-frequencias",
+    nome: "Scanner de frequências",
+    grupo: "Visões Especiais",
+    pvWiki: 6,
+    requisito: "qualquer NT",
+    efeito:
+      "Visão Especial: detecta transmissões, escutas e câmeras ativas.",
+  },
+  {
+    id: "visao-sensores-biometricos",
+    nome: "Sensores biométricos",
+    grupo: "Visões Especiais",
+    pvWiki: 6,
+    requisito: "qualquer NT",
+    efeito:
+      "Visão Especial: lê sinais vitais ao alcance da visão.",
+  },
+  {
     id: "subcamada-de-protecao",
     nome: "Subcamada de Proteção",
     pvWiki: 4,
@@ -311,24 +327,76 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 3,
     requisito: "qualquer NT",
     efeito:
-      "Até 4 itens de Volume 0 declarados antes da cena; sacar ou guardar um item do cinto usa SAQUE RÁPIDO (Reação), mesmo não sendo arma leve. Não concede item, não oculta nada e não muda Volume nem carga. Uma compra só.",
+      "Numa única ação de SAQUE RÁPIDO, saca um item de Volume 0 a mais. Compra única.",
   },
   {
     id: "computador-portatil",
     nome: "Computador Portátil",
-    pvWiki: 8,
-    requisito: "qualquer NT",
+    pvWiki: 6,
+    requisito: "traje Extraordinário",
     efeito:
-      "Computação embarcada offline: banco de dados local, cálculos, registro e interface com os equipamentos do traje. Não dá B nem D; comunicação e internet não vêm inclusas. Uma compra só.",
+      "Usar o computador é Ação Primária de Foco para teste de Conhecimento com Educação, 1D para cada 2 PV. Vem com Plug para acessar outro terminal a alcance 0 e Criptografia com passivo de Decifrar igual a 3×PV. Adiciona Volume 3 ao traje, −1 para cada 4 PV (mínimo 0).",
+    exigeExtraordinario: true,
   },
   {
-    id: "computador-ia-assistente",
-    nome: "IA assistente",
+    id: "computador-comando-de-voz",
+    nome: "Comando de voz",
     grupo: "Computador Portátil",
-    pvWiki: 10,
-    requisito: "qualquer NT, com Computador Portátil",
+    pvWiki: 6,
+    requisito: "com Computador Portátil",
     efeito:
-      "Segunda compra: organiza e cruza dados já disponíveis, monitora sensores do traje e executa rotinas pré-programadas. Não rola pelo personagem, não concede B/D e não transforma B em D.",
+      "Integração: usar o computador passa a ser fala curta, Ação Secundária de Intriga.",
+    exigeId: "computador-portatil",
+  },
+  {
+    id: "computador-descriptografia",
+    nome: "Descriptografia",
+    grupo: "Computador Portátil",
+    pvWiki: 6,
+    requisito: "com Computador Portátil",
+    efeito:
+      "Integração: pelo Plug, teste de Astúcia com Decifrar com 2D + 1B para cada 2 PV para acessar o terminal conectado.",
+    exigeId: "computador-portatil",
+  },
+  {
+    id: "mira-assistida",
+    nome: "Mira Assistida",
+    grupo: "Computador Portátil",
+    pvWiki: 5,
+    requisito: "NT 2 ou mais, com Computador Portátil",
+    efeito:
+      "Integração: sensores e mira integrada ao traje, +1B para Tiro Longo.",
+    ntMin: 2,
+    exigeId: "computador-portatil",
+  },
+  {
+    id: "computador-camera",
+    nome: "Câmera",
+    grupo: "Computador Portátil",
+    pvWiki: 6,
+    requisito: "com Computador Portátil",
+    efeito:
+      "Integração: grava imagem, som e os recursos das Visões Especiais do traje.",
+    exigeId: "computador-portatil",
+  },
+  {
+    id: "computador-projetor",
+    nome: "Projetor",
+    grupo: "Computador Portátil",
+    pvWiki: 7,
+    requisito: "com Computador Portátil",
+    efeito:
+      "Integração: exibe os dados do computador e adiciona Modificador Situacional em testes de Convencer.",
+    exigeId: "computador-portatil",
+  },
+  {
+    id: "computador-gps",
+    nome: "GPS",
+    grupo: "Computador Portátil",
+    pvWiki: 7,
+    requisito: "com Computador Portátil",
+    efeito:
+      "Integração: +1D em testes de Sobrevivência com Orientar para cada 3 PV.",
     exigeId: "computador-portatil",
   },
 ];
@@ -531,6 +599,8 @@ function motivoBloqueioQualidade(
     return `Não pode ser escolhida neste NT: requisito ${cat.requisito} (NT atual ${traje.nt}).`;
   if (cat.id === "escorregadio" && traje.defeitos.includes("com-pegada"))
     return "Não pode ser escolhida junto com Com Pegada.";
+  if (cat.exigeExtraordinario && traje.qualidade !== "extraordinario")
+    return "Exige traje Extraordinário.";
   if (cat.exigeId && !traje.qualidades.includes(cat.exigeId))
     return "Exige Computador Portátil: escolha ele antes desta compra.";
   const vagas = vagasDaQualidade(traje, cat.id);
@@ -568,6 +638,8 @@ function sanearTraje(traje: TrajeSim): void {
   traje.qualidades = traje.qualidades.filter((id) => {
     const cat = CATALOGO_WIKI.find((q) => q.id === id);
     if (!cat || !requisitoNtOk(cat, traje.nt)) return false;
+    if (cat.exigeExtraordinario && traje.qualidade !== "extraordinario")
+      return false;
     if (id === "escorregadio" && traje.defeitos.includes("com-pegada"))
       return false;
     if (cat.exigeId && !traje.qualidades.includes(cat.exigeId)) return false;
@@ -920,7 +992,7 @@ function setupSimuladorTraje() {
       nome: "Traje de exemplo",
       nt: 2,
       qualidade: "comum",
-      qualidades: ["mira-assistida", "mascara-anti-escaneamento"],
+      qualidades: ["intimidador", "mascara-anti-escaneamento"],
       defeitos: ["chamativo", "com-pegada", "brechas"],
     });
   let valores = valoresDaWiki();
@@ -1155,7 +1227,7 @@ function setupSimuladorTraje() {
           </div>
           ${avisoLocal(`${t.id}:qualidade-traje`)}
           <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.some((i) => i.pv !== null) ? Math.max(...c.itens.map((i) => i.pv).filter((pv): pv is number => pv !== null)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${plural(c.fortunaNecessarias, "Qualidade de Fortuna", "Qualidades de Fortuna")}</strong>` : ""}</p>
-          <p class="sim-traje-va"><strong>VA ${c.va}</strong> · <strong>Volume ${c.volume}</strong> <span class="sim-traje-nota">(${c.vaDetalhe.map(escapar).join("; ")}; Volume do NT ${NT_VOLUME_WIKI[t.nt]} com qualidade ${t.qualidade}${t.defeitos.includes("sem-elmo") ? " e Sem Elmo −1" : ""}, nunca abaixo de zero. Valores do <a href="/sistemas/recursos/trajes">Sistema de Trajes</a>; editar PV mínimo não altera VA/Volume.)</span></p>
+          <p class="sim-traje-va"><strong>VA ${c.va}</strong> · <strong>Volume ${c.volume}</strong> <span class="sim-traje-nota">(${c.vaDetalhe.map(escapar).join("; ")}; Volume do NT ${NT_VOLUME_WIKI[t.nt]} com qualidade ${t.qualidade}${t.defeitos.includes("sem-elmo") ? " e Sem Elmo −1" : ""}, nunca abaixo de zero.${t.qualidades.includes("computador-portatil") ? " Computador Portátil adiciona Volume 3, −1 para cada 4 PV do personagem (mínimo 0): sem PV do personagem na simulação, o Volume exibido soma o traje sem esse acréscimo." : ""} Valores do <a href="/sistemas/recursos/trajes">Sistema de Trajes</a>; editar PV mínimo não altera VA/Volume.)</span></p>
           ${c.vaContraTipos.length ? `<p class="sim-traje-va-tipo">VA contra o tipo (Resistente a [Tipo de Dano], +1 NT e +1 Nível de Qualidade de Material, à parte do VA geral): ${c.vaContraTipos.map((r) => `<strong>${escapar(r.tipo)}: VA ${r.va}</strong>`).join(" · ")}</p>` : ""}
           <p class="sim-traje-tracos">${tracosTexto}</p>
           ${c.invalido ? `<p class="sim-traje-aviso" role="alert">Traje inválido: ${c.motivosInvalidos.map(escapar).join("; ")}.</p>` : ""}
