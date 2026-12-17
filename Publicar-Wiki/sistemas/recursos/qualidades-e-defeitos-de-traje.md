@@ -57,10 +57,6 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > Superfície lisa, sem onde segurar. **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **PV mínimo:** 3.
 >
-> ### Mira Assistida
->
-> Sensores e mira integrada ao traje. **Sistema:** +1B para Tiro Longo. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
->
 > ### Visões Especiais
 >
 > Visor ou lentes com modos de visão além do olho humano. Pode ser comprada várias vezes, em compras livres: cada compra adiciona uma visão específica e conta como uma qualidade na economia de traços. **Requisito:** qualquer NT.
@@ -69,6 +65,8 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > - **Noturna:** enxerga na escuridão como se fosse penumbra. **PV mínimo:** 5.
 > - **Infravermelha:** enxerga o calor — corpos e objetos quentes mesmo sem luz, e através de fumaça ou neblina — sem cor nem detalhe fino. **PV mínimo:** 5.
 > - **Raio X:** enxerga através de materiais opacos comuns. Blindagem e chumbo bloqueiam, e o Anti-Escaneamento biométrico da [[#máscara|Máscara]] protege contra ela. **PV mínimo:** 6.
+> - **Scanner de frequências:** detecta transmissões, escutas e câmeras ativas. **PV mínimo:** 6.
+> - **Sensores biométricos:** lê sinais vitais ao alcance da visão. **PV mínimo:** 6.
 >
 > A lista não é fechada: outra visão específica pode ser comprada pelo mesmo padrão, com o PV mínimo definido na compra — ótica 4, eletrônica 5, tecnologia de elite 6.
 >
@@ -86,14 +84,21 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > ### Cinto de Utilidades
 >
-> Bolsos e presilhas no traje para itens pequenos à mão. **Sistema:** carrega até 4 itens de Volume 0 declarados antes da cena; sacar ou guardar um item do cinto usa [[sistemas/resolucao-de-cenas/combate#saque-rápido|⚔ SAQUE RÁPIDO]] (Reação), mesmo que o item não seja arma leve. Trocar de item são dois usos, e usar o item sacado custa a ação própria dele. Não concede item nenhum, não oculta nada — os itens estão visíveis, ao contrário de [[#lâminas-retráteis|Lâminas Retráteis]] — e não muda Volume nem carga, nem anula [[#chamativo|Chamativo]]. Uma compra só: compra adicional não expande a capacidade. **Requisito:** qualquer NT. **PV mínimo:** 3.
+> Bolsos e presilhas no traje para itens pequenos à mão. **Sistema:** numa única ação de [[sistemas/resolucao-de-cenas/combate#saque-rápido|⚔ SAQUE RÁPIDO]], saca um item de Volume 0 a mais. Compra única. **Requisito:** qualquer NT. **PV mínimo:** 3.
 >
 > ### Computador Portátil
 >
-> Computação embarcada no traje, offline: banco de dados local carregado antes (mapas, registros e dados que o personagem já tem), cálculos, registro dos dados que os equipamentos do traje captam e interface com esses equipamentos. **Sistema:** não dá B nem D — quem rola é o personagem, com a especialidade dele; o computador só entrega dado que já existia. Consultar em combate custa Ação Secundária; análise longa pede tempo fora de cena. Comunicação e internet **não** vêm inclusas: são meios próprios, à parte, na escala do [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] — conectado por meio externo, é rastreável e vulnerável como qualquer conexão; offline, não transmite nada. Não concede [[#visões-especiais|Visões Especiais]] nem [[#mira-assistida|Mira Assistida]]: só processa o que elas captam, e sem elas trabalha com dado carregado e entrada manual. Sem Volume adicional. Uma compra só. **Requisito:** qualquer NT. **PV mínimo:** 8.
+> Computação embarcada no traje, com Plug para acessar outro terminal a alcance 0 e Criptografia nos dados. **Sistema:** usar o computador é uma Ação Primária de Foco para teste de Conhecimento com Educação, com 1D para cada 2 PV. O Plug acessa o terminal conectado. A Criptografia protege os dados com passivo de Decifrar igual a 3×PV. Adiciona Volume 3 ao traje, −1 para cada 4 PV, mínimo 0. **Requisito:** traje Extraordinário. **PV mínimo:** 6.
 >
-> **IA assistente:** segunda compra desta qualidade, exige o Computador Portátil e conta como mais uma qualidade na economia de traços. Organiza e cruza os dados já disponíveis, monitora o que os sensores do traje já captam e alerta, e executa rotinas pré-programadas do traje. Não rola pelo personagem, não concede B/D e não transforma B em D — isso é [[sistemas/qualidades/habilidades#mente-racional|MENTE RACIONAL]] e [[sistemas/qualidades/habilidades#decifrador|DECIFRADOR]], qualidades do personagem. Não decifra código novo sozinha, não hackeia, não inventa dado sem fonte, não pilota o traje nem fura o Anti-Escaneamento biométrico da [[#máscara|Máscara]]. **Requisito:** qualquer NT, com Computador Portátil. **PV mínimo:** 10.
-
+> **Integrações:** cada compra adicional conta como uma qualidade na economia de traços.
+>
+> - **Comando de voz:** usar o computador passa a ser fala curta, Ação Secundária de [[sistemas/resolucao-de-cenas/intriga|Intriga]]. **PV mínimo:** 6.
+> - **Descriptografia:** pelo Plug, teste de Astúcia com Decifrar com 2D + 1B para cada 2 PV para acessar o terminal conectado. **PV mínimo:** 6.
+> - <span id="mira-assistida"></span>**Mira Assistida:** sensores e mira integrada ao traje, +1B para Tiro Longo. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
+> - **Câmera:** grava imagem, som e os recursos das [[#visões-especiais|Visões Especiais]] do traje. **PV mínimo:** 6.
+> - **Projetor:** exibe os dados do computador e adiciona [Modificador Situacional](/sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di) em testes de [Convencer](/sistemas/resolucao-de-cenas/intriga#convencer). **PV mínimo:** 7.
+> - **GPS:** +1D em testes de Sobrevivência com Orientar para cada 3 PV. **PV mínimo:** 7.
+>
 > [!note]- Defeitos de traje
 >
 > ### Chamativo
