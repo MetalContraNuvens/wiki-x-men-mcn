@@ -15,7 +15,7 @@
  * Valores da wiki conferidos ao vivo em 2026-12-16 nas páginas
  * "Sistema de Trajes" (NT 0–5 com PV 2–7; qualidade do traje ajusta o PV
  * requisito em −1/0/+1/+2) e "Qualidades e Defeitos de Traje" (PV mínimo
- * e requisito de NT de cada qualidade; Resistente a Tipo custa PV mínimo
+ * e requisito de NT de cada qualidade; Resistente a [Tipo de Dano] custa PV mínimo
  * 4 nas duas primeiras compras e +1 a cada duas compras seguintes;
  * defeitos Sem Elmo e Frágil têm modificador de PV −1).
  * Se a wiki mudar um valor, atualizar as constantes *_WIKI abaixo.
@@ -27,6 +27,14 @@
  *
  * PV mínimo editado no painel "Valores da simulação" vale só para a
  * simulação, nunca é apresentado como regra aprovada e não altera a wiki.
+ *
+ * Frente Simulador da #498 (#530): máscara básica selecionável sozinha
+ * (1 qualidade, sem PV publicado inventado; com nível, segue a #500 sem
+ * duplicar), tooltips com o efeito mecânico publicado em "Qualidades e
+ * Defeitos de Traje", botão de copiar o resumo em texto, layout
+ * responsivo dos avisos/valores e pluralização sem "(s)". Economia
+ * Improvisado/Comum e Durabilidade não mudam aqui (decisão/sem fonte
+ * para cálculo próprio no simulador).
  *
  * Ajustes do Roque em 2026-12-16 (#524): checkbox marcado é um X
  * estilizado de X-Men (CSS em custom.scss); opção que não pode ser
@@ -44,6 +52,8 @@ interface QualidadeCatalogo {
   grupo?: string;
   pvWiki: number;
   requisito: string;
+  /** Efeito mecânico curto, do texto publicado da qualidade (#530). */
+  efeito: string;
   ntMin?: number;
   ntMax?: number;
 }
@@ -58,6 +68,8 @@ interface DefeitoCatalogo {
   nome: string;
   pvModWiki: number;
   requisito: string;
+  /** Efeito mecânico curto, do texto publicado do defeito (#530). */
+  efeito: string;
   ntMin?: number;
   ntMax?: number;
 }
@@ -69,6 +81,8 @@ interface TrajeSim {
   qualidade: QualidadeTraje;
   qualidades: string[];
   defeitos: string[];
+  /** Compra básica da Máscara escolhida sozinha, sem nível (#530). */
+  mascaraBasica: boolean;
   comprasResistente: number;
   tiposResistente: string[];
   personalizadas: QualidadePersonalizada[];
@@ -130,12 +144,21 @@ const QUALIDADES_TRAJE: Array<{
 ];
 
 const CATALOGO_WIKI: QualidadeCatalogo[] = [
-  { id: "camuflado", nome: "Camuflado", pvWiki: 2, requisito: "qualquer NT" },
+  {
+    id: "camuflado",
+    nome: "Camuflado",
+    pvWiki: 2,
+    requisito: "qualquer NT",
+    efeito:
+      "Não dá B: conta como Modificador Situacional para Furtividade / Notar da AÇÃO FURTIVA, pelo visual. Pode ser comprado separadamente de Silencioso.",
+  },
   {
     id: "silencioso",
     nome: "Silencioso",
     pvWiki: 3,
     requisito: "NT 0 a 2",
+    efeito:
+      "Não dá B: conta como Modificador Situacional para Furtividade / Notar da AÇÃO FURTIVA, pelo som. Pode ser comprado separadamente de Camuflado.",
     ntMax: 2,
   },
   {
@@ -143,6 +166,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     nome: "Intimidador",
     pvWiki: 5,
     requisito: "NT 2 ou mais",
+    efeito:
+      "Permite rolar Coagir com Status + Reputação. Só isso.",
     ntMin: 2,
   },
   {
@@ -151,6 +176,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     grupo: "Máscara",
     pvWiki: 3,
     requisito: "qualquer NT",
+    efeito:
+      "Nível de Ocultação da Máscara: esconde cabelo e cor de pele.",
   },
   {
     id: "mascara-androgino",
@@ -158,6 +185,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     grupo: "Máscara",
     pvWiki: 3,
     requisito: "qualquer NT",
+    efeito:
+      "Nível de Ocultação da Máscara: esconde o gênero.",
   },
   {
     id: "mascara-modulador-de-voz",
@@ -165,6 +194,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     grupo: "Máscara",
     pvWiki: 5,
     requisito: "qualquer NT",
+    efeito:
+      "Nível de Ocultação da Máscara: altera a voz.",
   },
   {
     id: "mascara-anti-escaneamento",
@@ -172,12 +203,16 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     grupo: "Máscara",
     pvWiki: 6,
     requisito: "qualquer NT",
+    efeito:
+      "Nível de Ocultação da Máscara: protege contra raio-X, escaneamento, biometria e tecnologias de identificação.",
   },
   {
     id: "garras",
     nome: "Garras",
     pvWiki: 4,
     requisito: "NT 1 ou mais",
+    efeito:
+      "Adiciona a arma garras, 3 de dano A, na qualidade do traje; recebe Cruel igual a 2× NT; permite causar dano B mesmo sacrificando todos os GS ao agarrar.",
     ntMin: 1,
   },
   {
@@ -185,6 +220,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     nome: "Lâminas Retráteis",
     pvWiki: 4,
     requisito: "NT 1 ou mais",
+    efeito:
+      "Não compra uma arma: integra até duas armas brancas ao traje de forma discreta, e elas se retraem.",
     ntMin: 1,
   },
   {
@@ -192,6 +229,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     nome: "Escorregadio",
     pvWiki: 3,
     requisito: "NT 2 ou menos",
+    efeito:
+      "Pode usar Libertar-se como Reação sempre que a VA reduzir todo o dano de um Agarrar.",
     ntMax: 2,
   },
   {
@@ -199,6 +238,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     nome: "Mira Assistida",
     pvWiki: 5,
     requisito: "NT 2 ou mais",
+    efeito:
+      "+1B para Tiro Longo.",
     ntMin: 2,
   },
   {
@@ -207,6 +248,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     grupo: "Visões Especiais",
     pvWiki: 4,
     requisito: "qualquer NT",
+    efeito:
+      "Visão Especial: enxerga detalhes a grande distância, como um binóculo integrado ao traje.",
   },
   {
     id: "visao-noturna",
@@ -214,6 +257,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     grupo: "Visões Especiais",
     pvWiki: 5,
     requisito: "qualquer NT",
+    efeito:
+      "Visão Especial: enxerga na escuridão como se fosse penumbra.",
   },
   {
     id: "visao-infravermelha",
@@ -221,6 +266,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     grupo: "Visões Especiais",
     pvWiki: 5,
     requisito: "qualquer NT",
+    efeito:
+      "Visão Especial: enxerga o calor — corpos e objetos quentes mesmo sem luz, e através de fumaça ou neblina — sem cor nem detalhe fino.",
   },
   {
     id: "visao-raio-x",
@@ -228,12 +275,16 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     grupo: "Visões Especiais",
     pvWiki: 6,
     requisito: "qualquer NT",
+    efeito:
+      "Visão Especial: enxerga através de materiais opacos comuns. Blindagem e chumbo bloqueiam.",
   },
   {
     id: "subcamada-de-protecao",
     nome: "Subcamada de Proteção",
     pvWiki: 4,
     requisito: "NT 2 a 4",
+    efeito:
+      "+3 VA (Comum), modificado pela qualidade do traje (de +2 até +5).",
     ntMin: 2,
     ntMax: 4,
   },
@@ -242,6 +293,8 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     nome: "Resistente a [Tipo de Dano]",
     pvWiki: 4,
     requisito: "qualquer NT",
+    efeito:
+      "Só contra o tipo escolhido, o VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material; Volume e os demais valores não mudam. Pode ser comprada mais de uma vez, uma para cada tipo.",
   },
 ];
 
@@ -251,12 +304,16 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     nome: "Chamativo",
     pvModWiki: 0,
     requisito: "qualquer NT",
+    efeito:
+      "−1B na iniciativa de surpreender quando pode ser visto, independente dos modificadores situacionais.",
   },
   {
     id: "ruidoso",
     nome: "Ruidoso",
     pvModWiki: 0,
     requisito: "NT 3 a 5",
+    efeito:
+      "−1B na iniciativa de surpreender quando pode ser ouvido, independente dos modificadores situacionais.",
     ntMin: 3,
     ntMax: 5,
   },
@@ -265,17 +322,34 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     nome: "Com Pegada",
     pvModWiki: 0,
     requisito: "qualquer NT",
+    efeito:
+      "Atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra Agarrar. Não pode ser adquirido junto com Escorregadio.",
   },
-  { id: "sem-elmo", nome: "Sem Elmo", pvModWiki: -1, requisito: "qualquer NT" },
+  {
+    id: "sem-elmo",
+    nome: "Sem Elmo",
+    pvModWiki: -1,
+    requisito: "qualquer NT",
+    efeito:
+      "Efeito permanente de SOLTAR PARTE DE ARMADURA sobre a cabeça: −6 de VA permanente e reduz 1 de Volume.",
+  },
   {
     id: "brechas",
     nome: "Brechas",
     pvModWiki: 0,
     requisito: "NT 1 a 5",
+    efeito: "−3 VA.",
     ntMin: 1,
     ntMax: 5,
   },
-  { id: "fragil", nome: "Frágil", pvModWiki: -1, requisito: "qualquer NT" },
+  {
+    id: "fragil",
+    nome: "Frágil",
+    pvModWiki: -1,
+    requisito: "qualquer NT",
+    efeito:
+      "A Durabilidade do traje é metade da indicada na tabela QA para a qualidade dele, arredondada para baixo.",
+  },
 ];
 
 function valoresDaWiki(): ValoresSim {
@@ -291,7 +365,7 @@ function valoresDaWiki(): ValoresSim {
   };
 }
 
-/** PV mínimo do Resistente a Tipo: base nas duas primeiras compras, +1 a cada duas seguintes. */
+/** PV mínimo do Resistente a [Tipo de Dano]: base nas duas primeiras compras, +1 a cada duas seguintes. */
 function pvResistente(base: number, compras: number): number {
   return base + Math.floor(Math.max(0, compras - 1) / 2);
 }
@@ -338,10 +412,20 @@ function temNivelMascara(traje: TrajeSim): boolean {
   return traje.qualidades.some((id) => IDS_MASCARA.includes(id));
 }
 
+/** Efeito publicado da compra básica da Máscara (tooltip, #530). */
+const EFEITO_MASCARA_BASICA =
+  "Primeira compra da Máscara: protege a identidade sem esconder gênero, cor de pele nem cabelo. Cria o Teste de Identificação (Percepção com Memória contra o passivo de Disfarce + X por compra, conforme a qualidade do traje), só rolável se um Nível de Ocultação não coberto for exposto em cena. Sem PV mínimo publicado.";
+
+/** A básica conta se escolhida sozinha ou se algum nível a inclui (#500). */
+function temMascaraBasica(traje: TrajeSim): boolean {
+  return traje.mascaraBasica || temNivelMascara(traje);
+}
+
 /**
- * Cada compra conta como uma qualidade: Resistente conta pelas compras e
- * o primeiro Nível de Ocultação da Máscara conta a compra básica + o nível
- * (2 qualidades); níveis seguintes somam 1 cada (#500).
+ * Cada compra conta como uma qualidade: Resistente conta pelas compras, a
+ * máscara básica sozinha conta 1 (#530) e o primeiro Nível de Ocultação
+ * conta a compra básica + o nível (2 qualidades), sem duplicar a básica
+ * se ela já estava escolhida; níveis seguintes somam 1 cada (#500).
  */
 function contarQualidades(traje: TrajeSim): number {
   const catalogo = traje.qualidades.reduce(
@@ -349,14 +433,24 @@ function contarQualidades(traje: TrajeSim): number {
       total + (id === "resistente-a-tipo" ? traje.comprasResistente : 1),
     0,
   );
-  const mascaraBasica = temNivelMascara(traje) ? 1 : 0;
+  const mascaraBasica = temMascaraBasica(traje) ? 1 : 0;
   return catalogo + mascaraBasica + traje.personalizadas.length;
 }
 
 /** Quantas vagas da economia uma qualidade nova ocupa ao ser escolhida. */
 function vagasDaQualidade(traje: TrajeSim, id: string): number {
-  if (IDS_MASCARA.includes(id) && !temNivelMascara(traje)) return 2;
+  if (
+    IDS_MASCARA.includes(id) &&
+    !temNivelMascara(traje) &&
+    !traje.mascaraBasica
+  )
+    return 2;
   return 1;
+}
+
+/** Pluralização correta sem "(s)"/"(es)" (#530). */
+function plural(n: number, singular: string, pluralForma: string): string {
+  return `${n} ${n === 1 ? singular : pluralForma}`;
 }
 
 function contarDefeitos(traje: TrajeSim): number {
@@ -458,6 +552,8 @@ function sanearTraje(traje: TrajeSim): void {
       );
     } else if (traje.qualidades.length > 0) {
       traje.qualidades.pop();
+    } else if (traje.mascaraBasica) {
+      traje.mascaraBasica = false;
     } else if (traje.personalizadas.length > 0) {
       traje.personalizadas.pop();
     } else break;
@@ -493,7 +589,7 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
       defeitosItens.reduce((total, d) => total + d.pvMod, 0),
   );
   const itens: ItemQualidade[] = [];
-  if (temNivelMascara(traje)) {
+  if (temMascaraBasica(traje)) {
     itens.push({
       nome: "Máscara: básica (1ª compra)",
       pv: null,
@@ -673,11 +769,15 @@ function normalizarNome(nome: string): string {
 }
 
 function nomesCatalogoQualidades(): string[] {
-  return CATALOGO_WIKI.flatMap((q) =>
+  return [
+    "Máscara: básica (1ª compra)",
+    "Máscara básica",
+    ...CATALOGO_WIKI.flatMap((q) =>
     q.grupo
       ? [q.nome, `${q.grupo}: ${q.nome}`, `${q.grupo} ${q.nome}`]
       : [q.nome],
-  );
+    ),
+  ];
 }
 
 function nomesCatalogoDefeitos(): string[] {
@@ -694,12 +794,75 @@ function novoTraje(parcial: Partial<TrajeSim> = {}): TrajeSim {
     qualidade: "comum",
     qualidades: [],
     defeitos: [],
+    mascaraBasica: false,
     comprasResistente: 1,
     tiposResistente: [""],
     personalizadas: [],
     defeitosPersonalizados: [],
     ...parcial,
   };
+}
+
+/**
+ * Resumo em texto para copiar/exportar (#530): espelha os valores já
+ * calculados na tela, sem recalcular regra nenhuma por fora.
+ */
+function montarResumoTexto(
+  calculados: TrajeCalculado[],
+  exigido: { total: number; acumulo: number },
+  fortunaTotal: number,
+  detalheAcumulo: string,
+  simulacaoInvalida: boolean,
+  valoresEditados: boolean,
+): string {
+  const linhas: string[] = ["Simulador de Traje — resumo"];
+  if (simulacaoInvalida) {
+    linhas.push("Simulação inválida: corrija o traço sinalizado na página.");
+  } else {
+    linhas.push(
+      `PV mínimo exigido: ${exigido.total} (acúmulo ${exigido.acumulo}: ${detalheAcumulo})`,
+    );
+    linhas.push(
+      `Qualidades de Fortuna necessárias: ${fortunaTotal}`,
+    );
+  }
+  if (valoresEditados)
+    linhas.push(
+      "Valores editados nesta simulação (não são a regra publicada).",
+    );
+  for (const c of calculados) {
+    const t = c.traje;
+    const qualidadeNome =
+      QUALIDADES_TRAJE.find((q) => q.id === t.qualidade)?.nome ?? t.qualidade;
+    linhas.push(
+      "",
+      `${t.nome} — NT ${t.nt} ${NT_NOMES_WIKI[t.nt]}, ${qualidadeNome}`,
+      `Custo PV ${c.custo} · NT ajustado PV ${c.ntAjustado} · VA ${c.va} · Volume ${c.volume}`,
+      `Traços: ${plural(c.totalQualidades, "qualidade", "qualidades")} e ${plural(c.totalDefeitos, "defeito", "defeitos")}${c.fortunaNecessarias > 0 ? ` · ${plural(c.fortunaNecessarias, "Qualidade de Fortuna necessária", "Qualidades de Fortuna necessárias")}` : ""}`,
+    );
+    if (c.itens.length)
+      linhas.push(
+        "Qualidades:",
+        ...c.itens.map(
+          (i) =>
+            `- ${i.nome} — ${i.pv === null ? "sem PV mínimo publicado" : `PV mínimo ${i.pv}`}`,
+        ),
+      );
+    if (c.defeitosItens.length)
+      linhas.push(
+        "Defeitos:",
+        ...c.defeitosItens.map(
+          (d) =>
+            `- ${d.nome}${d.pvMod !== 0 ? ` — PV ${d.pvMod > 0 ? "+" : ""}${d.pvMod}` : ""}`,
+        ),
+      );
+    for (const r of c.vaContraTipos)
+      linhas.push(`VA contra ${r.tipo} (Resistente a [Tipo de Dano]): ${r.va}`);
+    if (c.invalido)
+      linhas.push(`Inválido: ${c.motivosInvalidos.join("; ")}.`);
+  }
+  if (calculados.length === 0) linhas.push("", "Nenhum traje montado.");
+  return linhas.join("\n");
 }
 
 function setupSimuladorTraje() {
@@ -733,6 +896,7 @@ function setupSimuladorTraje() {
         trajes = dados.trajes.map((t) => ({
           ...novoTraje(),
           ...t,
+          mascaraBasica: t.mascaraBasica === true,
           tiposResistente: Array.isArray(t.tiposResistente)
             ? t.tiposResistente
             : [""],
@@ -819,7 +983,9 @@ function setupSimuladorTraje() {
       ? exigido.fusoes
           .map(
             ([custo, n]) =>
-              `${n} fusão(ões) de par de custo PV ${custo} em patamar PV ${custo + 1}`,
+              n === 1
+                ? `1 par de custo PV ${custo} fundido em patamar PV ${custo + 1}`
+                : `${n} pares de custo PV ${custo} fundidos em patamar PV ${custo + 1}`,
           )
           .join("; ")
       : "sem acúmulo (nenhum par de mesmo custo)";
@@ -831,9 +997,9 @@ function setupSimuladorTraje() {
         const tracosTexto =
           t.qualidade === "extraordinario"
             ? c.fortunaNecessarias > 0
-              ? `Extraordinário: ${c.totalQualidades} qualidade(s) e ${c.totalDefeitos} defeito(s) — <strong>${c.fortunaNecessarias} Qualidade(s) de Fortuna necessária(s)</strong> (1 por qualidade a mais que defeitos).`
-              : `Extraordinário: ${c.totalQualidades} qualidade(s) e ${c.totalDefeitos} defeito(s) — nenhuma Qualidade de Fortuna necessária.`
-            : `Até Superior, cada qualidade exige um defeito: ${c.totalQualidades} qualidade(s) e ${c.totalDefeitos} defeito(s)${podeQualidade ? "." : " — escolha um defeito antes de outra qualidade."}`;
+              ? `Extraordinário: ${plural(c.totalQualidades, "qualidade", "qualidades")} e ${plural(c.totalDefeitos, "defeito", "defeitos")} — <strong>${plural(c.fortunaNecessarias, "Qualidade de Fortuna necessária", "Qualidades de Fortuna necessárias")}</strong> (1 por qualidade a mais que defeitos).`
+              : `Extraordinário: ${plural(c.totalQualidades, "qualidade", "qualidades")} e ${plural(c.totalDefeitos, "defeito", "defeitos")} — nenhuma Qualidade de Fortuna necessária.`
+            : `Até Superior, cada qualidade exige um defeito: ${plural(c.totalQualidades, "qualidade", "qualidades")} e ${plural(c.totalDefeitos, "defeito", "defeitos")}${podeQualidade ? "." : " — escolha um defeito antes de outra qualidade."}`;
         const opcoesNt = NT_NOMES_WIKI.map(
           (nome, nt) =>
             `<option value="${nt}"${nt === t.nt ? " selected" : ""}>NT ${nt} ${nome} — PV ${valores.ntPv[nt]}</option>`,
@@ -867,7 +1033,26 @@ function setupSimuladorTraje() {
                     ` <label class="sim-traje-compras">tipo ${i + 1} <input type="text" placeholder="tipo de dano" value="${escapar(t.tiposResistente[i] ?? "")}" data-acao="tipo-resistente" data-traje="${t.id}" data-indice="${i}"></label>`,
                 ).join("")
               : "";
-          return `<li><label class="sim-traje-opcao${bloqueada ? " sim-traje-opcao-bloqueada" : ""}"${bloqueada ? ` tabindex="0" data-tooltip="${escapar(motivoBloqueio as string)}"` : ""}><input type="checkbox" data-acao="qualidade" data-traje="${t.id}" data-qualidade="${cat.id}"${marcada ? " checked" : ""}${bloqueada ? ` disabled aria-label="${escapar(`${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome} — ${motivoBloqueio}`)}"` : ""}> <span>${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome} — PV mínimo ${pv} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></span></label>${compras}</li>`;
+          const nomeCat = `${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome}`;
+          const tooltip = bloqueada
+            ? `${motivoBloqueio} Efeito: ${cat.efeito}`
+            : `${nomeCat} — requisito: ${cat.requisito}. ${cat.efeito}`;
+          const linha = `<li><label class="sim-traje-opcao${bloqueada ? " sim-traje-opcao-bloqueada" : ""}"${bloqueada ? ` tabindex="0"` : ""} data-tooltip="${escapar(tooltip)}"><input type="checkbox" data-acao="qualidade" data-traje="${t.id}" data-qualidade="${cat.id}"${marcada ? " checked" : ""}${bloqueada ? ` disabled aria-label="${escapar(`${nomeCat} — ${motivoBloqueio}`)}"` : ""}> <span>${nomeCat} — PV mínimo ${pv} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></span></label>${compras}</li>`;
+          if (cat.id !== "mascara-cobertura-total") return linha;
+          // Máscara básica avulsa (#530): selecionável sozinha; com nível
+          // escolhido ela já está incluída (#500) e fica travada marcada,
+          // sem duplicar a contagem.
+          const basicaMarcada = temMascaraBasica(t);
+          const basicaTravada = temNivelMascara(t);
+          const basicaBloqueada =
+            !basicaMarcada && !podeAdicionarQualidade(t);
+          const basicaTooltip = basicaTravada
+            ? `Máscara: básica (1ª compra) já incluída pelo Nível de Ocultação escolhido. ${EFEITO_MASCARA_BASICA}`
+            : basicaBloqueada
+              ? `Até Superior, escolha um defeito antes de outra qualidade. Efeito: ${EFEITO_MASCARA_BASICA}`
+              : `Máscara: básica (1ª compra) — requisito: qualquer NT. ${EFEITO_MASCARA_BASICA}`;
+          const linhaBasica = `<li><label class="sim-traje-opcao${basicaBloqueada ? " sim-traje-opcao-bloqueada" : ""}"${basicaTravada || basicaBloqueada ? ` tabindex="0"` : ""} data-tooltip="${escapar(basicaTooltip)}"><input type="checkbox" data-acao="mascara-basica" data-traje="${t.id}"${basicaMarcada ? " checked" : ""}${basicaTravada || basicaBloqueada ? ` disabled aria-label="${escapar(`Máscara: básica (1ª compra) — ${basicaTravada ? "já incluída pelo nível escolhido" : "escolha um defeito antes"}`)}"` : ""}> <span>Máscara: básica (1ª compra) — sem PV mínimo publicado <span class="sim-traje-nota">(requisito: qualquer NT)</span></span></label></li>`;
+          return linhaBasica + linha;
         }).join("");
         const caixasDefeitos = DEFEITOS_WIKI.map((cat) => {
           const marcado = t.defeitos.includes(cat.id);
@@ -882,12 +1067,15 @@ function setupSimuladorTraje() {
               ? "Remova uma qualidade antes de tirar este defeito."
               : null;
           const motivo = motivoBloqueio ?? motivoNaoSai;
-          return `<li><label class="sim-traje-opcao${motivoBloqueio ? " sim-traje-opcao-bloqueada" : ""}"${motivo ? ` tabindex="0" data-tooltip="${escapar(motivo)}"` : ""}><input type="checkbox" data-acao="defeito" data-traje="${t.id}" data-defeito="${cat.id}"${marcado ? " checked" : ""}${motivo ? ` disabled aria-label="${escapar(`${cat.nome} — ${motivo}`)}"` : ""}> <span>${cat.nome}${pvMod !== 0 ? ` — PV ${pvMod > 0 ? "+" : ""}${pvMod}` : ""} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></span></label></li>`;
+          const tooltipDefeito = motivo
+            ? `${motivo} Efeito: ${cat.efeito}`
+            : `${cat.nome} — requisito: ${cat.requisito}. ${cat.efeito}`;
+          return `<li><label class="sim-traje-opcao${motivoBloqueio ? " sim-traje-opcao-bloqueada" : ""}"${motivo ? ` tabindex="0"` : ""} data-tooltip="${escapar(tooltipDefeito)}"><input type="checkbox" data-acao="defeito" data-traje="${t.id}" data-defeito="${cat.id}"${marcado ? " checked" : ""}${motivo ? ` disabled aria-label="${escapar(`${cat.nome} — ${motivo}`)}"` : ""}> <span>${cat.nome}${pvMod !== 0 ? ` — PV ${pvMod > 0 ? "+" : ""}${pvMod}` : ""} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></span></label></li>`;
         }).join("");
         const personalizadas = t.personalizadas
           .map(
             (p, i) =>
-              `<li>${escapar(p.nome)} — PV mínimo ${p.pv} <button type="button" data-acao="remover-personalizada" data-traje="${t.id}" data-indice="${i}" aria-label="Remover qualidade ${escapar(p.nome)}">remover ${escapar(p.nome)}</button></li>`,
+              `<li data-tooltip="${escapar(`${p.nome} — requisito: personalizada, PV mínimo ${p.pv}. Sem texto publicado no catálogo.`)}">${escapar(p.nome)} — PV mínimo ${p.pv} <button type="button" data-acao="remover-personalizada" data-traje="${t.id}" data-indice="${i}" aria-label="Remover qualidade ${escapar(p.nome)}">remover ${escapar(p.nome)}</button></li>`,
           )
           .join("");
         const defeitosPersonalizados = t.defeitosPersonalizados
@@ -923,9 +1111,9 @@ function setupSimuladorTraje() {
             <label>Qualidade do traje <select data-acao="qualidade-traje" data-traje="${t.id}">${opcoesQualidade}</select></label>
           </div>
           ${avisoLocal(`${t.id}:qualidade-traje`)}
-          <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.some((i) => i.pv !== null) ? Math.max(...c.itens.map((i) => i.pv).filter((pv): pv is number => pv !== null)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${c.fortunaNecessarias} Qualidade(s) de Fortuna</strong>` : ""}</p>
+          <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.some((i) => i.pv !== null) ? Math.max(...c.itens.map((i) => i.pv).filter((pv): pv is number => pv !== null)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${plural(c.fortunaNecessarias, "Qualidade de Fortuna", "Qualidades de Fortuna")}</strong>` : ""}</p>
           <p class="sim-traje-va"><strong>VA ${c.va}</strong> · <strong>Volume ${c.volume}</strong> <span class="sim-traje-nota">(${c.vaDetalhe.map(escapar).join("; ")}; Volume do NT ${NT_VOLUME_WIKI[t.nt]} com qualidade ${t.qualidade}${t.defeitos.includes("sem-elmo") ? " e Sem Elmo −1" : ""}, nunca abaixo de zero. Valores do <a href="/sistemas/recursos/trajes">Sistema de Trajes</a>; editar PV mínimo não altera VA/Volume.)</span></p>
-          ${c.vaContraTipos.length ? `<p class="sim-traje-va-tipo">VA contra o tipo (Resistente, +1 NT e +1 Nível de Qualidade de Material, à parte do VA geral): ${c.vaContraTipos.map((r) => `<strong>${escapar(r.tipo)}: VA ${r.va}</strong>`).join(" · ")}</p>` : ""}
+          ${c.vaContraTipos.length ? `<p class="sim-traje-va-tipo">VA contra o tipo (Resistente a [Tipo de Dano], +1 NT e +1 Nível de Qualidade de Material, à parte do VA geral): ${c.vaContraTipos.map((r) => `<strong>${escapar(r.tipo)}: VA ${r.va}</strong>`).join(" · ")}</p>` : ""}
           <p class="sim-traje-tracos">${tracosTexto}</p>
           ${c.invalido ? `<p class="sim-traje-aviso" role="alert">Traje inválido: ${c.motivosInvalidos.map(escapar).join("; ")}.</p>` : ""}
           ${c.itens.length ? `<p class="sim-traje-nota">Qualidades:</p><ul class="sim-traje-itens">${itens}</ul>` : ""}
@@ -949,7 +1137,7 @@ function setupSimuladorTraje() {
               <button type="button" data-acao="adicionar-personalizada" data-traje="${t.id}"${podeQualidade ? "" : " disabled"}>Adicionar</button>
             </div>
             ${avisoLocal(`${t.id}:personalizada`)}
-            <p class="sim-traje-nota">Máscara: selecionar o primeiro Nível de Ocultação adiciona automaticamente a máscara básica (1ª compra) + o nível, 2 qualidades na contagem; níveis seguintes somam 1 cada e remover todos os níveis remove a básica. A compra básica não tem PV mínimo publicado, então não inventa custo: vale o maior PV entre NT ajustado e níveis. Cada compra de Resistente a Tipo conta como uma qualidade.</p>
+            <p class="sim-traje-nota">Máscara: a básica (1ª compra) pode ser escolhida sozinha, contando 1 qualidade; selecionar um Nível de Ocultação a inclui sem duplicar (básica + 1 nível = 2 qualidades; níveis seguintes somam 1 cada; remover todos os níveis remove a básica automática). A compra básica não tem PV mínimo publicado, então não inventa custo: vale o maior PV entre NT ajustado e níveis. Cada compra de Resistente a [Tipo de Dano] conta como uma qualidade.</p>
           </details>
         </article>`;
       })
@@ -957,19 +1145,19 @@ function setupSimuladorTraje() {
 
     const linhasNt = NT_NOMES_WIKI.map(
       (nome, nt) =>
-        `<label>NT ${nt} ${nome} <input type="number" min="0" max="20" value="${valores.ntPv[nt]}" data-valor="nt" data-indice="${nt}"> <span class="sim-traje-wiki">wiki: ${NT_PV_WIKI[nt]}</span>${seloEditado(valores.ntPv[nt] !== NT_PV_WIKI[nt])}</label>`,
+        `<label><span class="sim-traje-valor-nome">NT ${nt} ${nome}</span> <span class="sim-traje-valor-campo"><input type="number" min="0" max="20" value="${valores.ntPv[nt]}" data-valor="nt" data-indice="${nt}"> <span class="sim-traje-wiki">wiki: ${NT_PV_WIKI[nt]}</span>${seloEditado(valores.ntPv[nt] !== NT_PV_WIKI[nt])}</span></label>`,
     ).join("");
     const linhasAjuste = QUALIDADES_TRAJE.map(
       (q) =>
-        `<label>${q.nome} <input type="number" min="-5" max="10" value="${valores.ajuste[q.id]}" data-valor="ajuste" data-indice="${q.id}"> <span class="sim-traje-wiki">wiki: ${q.ajusteWiki >= 0 ? "+" : ""}${q.ajusteWiki}</span>${seloEditado(valores.ajuste[q.id] !== q.ajusteWiki)}</label>`,
+        `<label><span class="sim-traje-valor-nome">${q.nome}</span> <span class="sim-traje-valor-campo"><input type="number" min="-5" max="10" value="${valores.ajuste[q.id]}" data-valor="ajuste" data-indice="${q.id}"> <span class="sim-traje-wiki">wiki: ${q.ajusteWiki >= 0 ? "+" : ""}${q.ajusteWiki}</span>${seloEditado(valores.ajuste[q.id] !== q.ajusteWiki)}</span></label>`,
     ).join("");
     const linhasCatalogo = CATALOGO_WIKI.map(
       (cat) =>
-        `<label>${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome} <input type="number" min="0" max="20" value="${valores.qualidadePv[cat.id]}" data-valor="qualidade" data-indice="${cat.id}"> <span class="sim-traje-wiki">wiki: ${cat.pvWiki}</span>${seloEditado(valores.qualidadePv[cat.id] !== cat.pvWiki)}</label>`,
+        `<label title="${escapar(cat.efeito)}"><span class="sim-traje-valor-nome">${cat.grupo ? `${cat.grupo}: ` : ""}${cat.nome}</span> <span class="sim-traje-valor-campo"><input type="number" min="0" max="20" value="${valores.qualidadePv[cat.id]}" data-valor="qualidade" data-indice="${cat.id}"> <span class="sim-traje-wiki">wiki: ${cat.pvWiki}</span>${seloEditado(valores.qualidadePv[cat.id] !== cat.pvWiki)}</span></label>`,
     ).join("");
     const linhasDefeitos = DEFEITOS_WIKI.map(
       (cat) =>
-        `<label>${cat.nome} <input type="number" min="-5" max="10" value="${valores.defeitoPvMod[cat.id]}" data-valor="defeito" data-indice="${cat.id}"> <span class="sim-traje-wiki">wiki: ${cat.pvModWiki > 0 ? "+" : ""}${cat.pvModWiki}</span>${seloEditado(valores.defeitoPvMod[cat.id] !== cat.pvModWiki)}</label>`,
+        `<label title="${escapar(cat.efeito)}"><span class="sim-traje-valor-nome">${cat.nome}</span> <span class="sim-traje-valor-campo"><input type="number" min="-5" max="10" value="${valores.defeitoPvMod[cat.id]}" data-valor="defeito" data-indice="${cat.id}"> <span class="sim-traje-wiki">wiki: ${cat.pvModWiki > 0 ? "+" : ""}${cat.pvModWiki}</span>${seloEditado(valores.defeitoPvMod[cat.id] !== cat.pvModWiki)}</span></label>`,
     ).join("");
 
     raiz.innerHTML = `
@@ -987,6 +1175,7 @@ function setupSimuladorTraje() {
         <button type="button" data-acao="adicionar-traje">Adicionar traje</button>
         <button type="button" data-acao="exemplo-qualidade">Exemplo: PV 4 + qualidades 5 e 6</button>
         <button type="button" data-acao="exemplo-dois">Exemplo: dois trajes PV 7</button>
+        <button type="button" data-acao="copiar-resumo">Copiar resumo dos trajes</button>
         <button type="button" data-acao="resetar">Limpar / resetar simulação</button>
       </div>
       <div class="sim-traje-cartoes">${cartoes || "<p>Nenhum traje montado.</p>"}</div>
@@ -1127,6 +1316,71 @@ function setupSimuladorTraje() {
       } else {
         traje.defeitosPersonalizados.splice(Number(alvo.dataset.indice), 1);
       }
+    } else if (acao === "copiar-resumo") {
+      const calculados = trajes.map((t) => calcularTraje(t, valores));
+      const exigido = pvExigido(calculados.map((c) => c.custo));
+      const fortunaTotal = calculados.reduce(
+        (total, c) => total + c.fortunaNecessarias,
+        0,
+      );
+      const wiki = valoresDaWiki();
+      const valoresEditados =
+        valores.ntPv.some((v, i) => v !== wiki.ntPv[i]) ||
+        QUALIDADES_TRAJE.some(
+          (q) => valores.ajuste[q.id] !== wiki.ajuste[q.id],
+        ) ||
+        CATALOGO_WIKI.some(
+          (q) => valores.qualidadePv[q.id] !== wiki.qualidadePv[q.id],
+        ) ||
+        DEFEITOS_WIKI.some(
+          (d) => valores.defeitoPvMod[d.id] !== wiki.defeitoPvMod[d.id],
+        );
+      const detalheAcumulo = exigido.fusoes.length
+        ? exigido.fusoes
+            .map(([custo, n]) =>
+              n === 1
+                ? `1 par de custo PV ${custo} fundido em patamar PV ${custo + 1}`
+                : `${n} pares de custo PV ${custo} fundidos em patamar PV ${custo + 1}`,
+            )
+            .join("; ")
+        : "sem acúmulo (nenhum par de mesmo custo)";
+      const texto = montarResumoTexto(
+        calculados,
+        exigido,
+        fortunaTotal,
+        detalheAcumulo,
+        calculados.some((c) => c.invalido),
+        valoresEditados,
+      );
+      const confirmar = (ok: boolean) => {
+        aviso = ok
+          ? "Resumo dos trajes copiado."
+          : "Não foi possível copiar automaticamente; selecione o resumo na página.";
+        render();
+      };
+      if (navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText(texto).then(
+          () => confirmar(true),
+          () => confirmar(false),
+        );
+      } else {
+        const area = document.createElement("textarea");
+        area.value = texto;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        let ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch {
+          ok = false;
+        }
+        area.remove();
+        confirmar(ok);
+      }
+      return;
     } else return;
     if (
       acao !== "exemplo-qualidade" &&
@@ -1186,6 +1440,17 @@ function setupSimuladorTraje() {
         traje.qualidades = marcada
           ? [...new Set([...traje.qualidades, qid])]
           : traje.qualidades.filter((q) => q !== qid);
+      }
+    } else if (acao === "mascara-basica" && traje) {
+      const marcada = (alvo as HTMLInputElement).checked;
+      if (marcada && !temMascaraBasica(traje) && !podeAdicionarQualidade(traje)) {
+        aviso =
+          "Até Superior, escolha um defeito antes de outra qualidade.";
+      } else if (!marcada && temNivelMascara(traje)) {
+        aviso =
+          "A máscara básica está incluída pelo Nível de Ocultação escolhido; remova os níveis para tirá-la.";
+      } else {
+        traje.mascaraBasica = marcada;
       }
     } else if (acao === "defeito" && traje) {
       const did = alvo.dataset.defeito as string;
