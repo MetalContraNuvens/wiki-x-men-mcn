@@ -27,11 +27,7 @@ A manifestação varia com a forma. Na empatia, a máquina responde como um ser 
 
 ## Limites e custos conhecidos
 
-- **Cada forma tem seu alcance.** Quem tem empatia por mecanismos não decifra registradores; quem decifra registradores não dá vontade a uma máquina a vapor. O canal define o que pode ser alcançado — e um tecnopata não entende automaticamente o poder de outro.
-- **Escala é complexidade.** Na forma bioelétrica, um dispositivo simples de baixa voltagem — calculadora de bolso, relógio digital — é quase transparente; pagers, rádios e telefones fixos já exigem mais; computadores pessoais, sistemas de segurança predial e centrais telefônicas, muito mais; mainframes, servidores privados, robôs e aeronaves estão no topo da escala.
-- **Sem fonte, sem sinal.** Para a bioeletricidade, um aparelho fora da tomada e sem bateria carregada não tem corrente para decifrar: a ausência de fonte de energia torna tudo mais difícil. A forma empática não tem esse limite, porque não depende de eletricidade.
-- **O contato abre o caminho.** Na forma bioelétrica, o primeiro aparelho precisa ser tocado; a partir dele, o acesso se estende aos aparelhos conectados por fiação física.
-- **O sinal pode se dissipar e o excesso queima.** Quando a comutação bioelétrica falha, o sinal simplesmente se perde na carcaça do aparelho, sem tocar os registradores lógicos; e micropicos destrutivos podem apagar permanentemente uma funcionalidade original do aparelho — ou o hardware inteiro.
+Não há um limite único para a tecnopatia: eles mudam significativamente conforme o canal pelo qual ela se manifesta. A forma empática, por exemplo, não depende de eletricidade, mas também não decifra registradores; já a bioelétrica esbarra na escala e na complexidade do aparelho, precisa de fonte e de um primeiro contato, e um excesso pode queimar o hardware que tentava alcançar.
 
 ## Quem a manifesta
 

@@ -30,11 +30,7 @@ A profundidade também varia. Telepatia superficial lê a camada afetiva e para 
 
 ## Limites e custos conhecidos
 
-- **Cada forma tem seu alcance.** Quem lê emoção nem sempre lê memória; quem conversa sem voz nem sempre comanda. O canal define o que pode ser alcançado.
-- **A mente alcançada pode reagir.** Há mentes que refletem o contato de volta: quem entra para ler pode se ver preso, exposto ou devolvido ao próprio corpo pelo caminho inverso.
-- **Nem todo contato é percebido — e nem todo é invisível.** Há telepatia que a pessoa sente acontecendo e telepatia que só aparece pelo efeito; confundir as duas é erro comum de quem tenta se defender.
-- **Profundidade cobra exposição.** Ir fundo na mente do outro é também se abrir para ela: o canal que leva, traz.
-- **Comum não quer dizer disponível.** Mesmo sendo um fenômeno relativamente comum, telepatas conhecidos são poucos em cada lugar e época — a [[faccoes/corps/x-corp|X-Corp]], por exemplo, já declarou não ter um telepata entre os seus desde Morro Bay.
+Também na telepatia, limite e custo dependem significativamente da forma de manifestação: ler uma emoção não é ler uma memória, e conversar sem voz não é comandar. Há contatos que a pessoa percebe acontecendo e outros que só aparecem pelo efeito, e ir fundo na mente do outro cobra exposição, porque o canal que leva também traz — inclusive uma mente capaz de refletir o contato de volta.
 
 ## Quem a manifesta
 

@@ -26,11 +26,7 @@ A manifestação varia com a forma. Há mimetismo de transformação visível, e
 
 ## Limites e custos conhecidos
 
-- **A precisão depende da conexão.** Quanto mais profunda a leitura da assinatura, mais fiel a reprodução; imitação rasa copia a superfície e falha no detalhe.
-- **O eco tende a ser temporário.** A assimilação comum é instável: o corpo retorna ao estado anterior, e uma nova sintonia desfaz a anterior.
-- **O permanente cobra sobrecarga.** Fixar uma imitação de forma duradoura exige situações extremas e cobra um período de plasticidade reduzida.
-- **O desvio é possível.** Uma sintonia que falha pode copiar justamente o que não se queria da assinatura alheia — inclusive o sabor emocional ou o trauma que serve de âncora para o poder daquela pessoa — ou simplesmente não acontecer, como ruído branco.
-- **A fascinação não é inofensiva.** Quem é sintonizado pela ressonância emocional pode relevar absurdos ou desenvolver obsessão por quem emite o pulso.
+Os limites do mimetismo variam significativamente com a forma que ele assume em cada mutante. Uma imitação rasa de aparência pode falhar justamente no detalhe, um eco de capacidade tende a se desfazer com o tempo, e fixá-lo de forma duradoura cobra sobrecarga e um período de plasticidade reduzida; já a sintonia emocional pode desviar para o trauma que ancora o poder alheio ou deixar fascinação em quem foi alcançado.
 
 ## Quem o manifesta
 
