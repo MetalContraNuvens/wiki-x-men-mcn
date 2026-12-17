@@ -161,7 +161,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Odiado
 
-**Desvantagem de Status de Nível II:** Você é conhecido por atos hediondos que o torna um pária em toda Coronado City.
+**Desvantagem de Status de Nível II:** Você é conhecido por atos hediondos que o tornam um pária em toda Coronado City.
 
 - **Defeito I:** Decadente(Inabilidade) ou Inimigo ou [aberto a sugestões]
 - **Defeito II:** +1R6 em testes de Status para cada pessoa que conhece seus pecados na cena.
@@ -189,7 +189,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Vício
 
-**Desvantagem de Vigor de Nível II:** Você é dependente físico e mentalmente de algum entorpecente, como Bebida, ópio, Pó de Caranguejo...
+**Desvantagem de Vigor de Nível II:** Você é dependente físico e mentalmente de algum entorpecente, como bebida, ópio, Pó de Caranguejo...
 
 - **Defeito I:** Franzino(Inabilidade) ou Imunossuprimido(Guarda Baixa) ou [aberto a sugestões]
 - **Defeito II:** Gatilho quando não estiver sob efeito de seu vício. Caso não possa mais sofrer frustrações desta maneira, sofre 1 Ferimento ou lesão por abstinência.
@@ -316,7 +316,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 - **Defeito II:** Abusado(Impulsivo) ou Caolho(Guarda Baixa) ou Carente(Impulsivo) ou Cicatriz Horrenda ou Fúria Assassina ou Hábito Perturbador
 - **Defeito III:** Você falha automaticamente em todos os testes que exigem Percepção com Empatia, tornando-se incapaz de ler as emoções dos outros ou de se envolver em interações emocionais significativas. Por outro lado, você pode aceitar Frustrações para reduzir a Influência de Charme contra você.
 
-### Transtorno Obsessivo Compulsivo
+### Transtorno Obsessivo-Compulsivo
 
 **Desvantagem de Vontade de Nível III:** Pensamentos repetitivos e intrusivos que forçam comportamentos compulsivos.
 

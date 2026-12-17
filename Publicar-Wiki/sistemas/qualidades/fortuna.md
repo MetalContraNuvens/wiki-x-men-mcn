@@ -229,7 +229,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Exige_ **CURANDEIRO** _e_ **[[#ofício|OFÍCIO]]** _com alguma especialidade de **CURA**_
 >
-> Você é filiado a alguma corporação da Medical Row, como a TTI, Biotechnica para exercer legalmente a medicina.
+> Você é filiado a alguma corporação da Medical Row, como a TTI ou a Biotechnica, para exercer legalmente a medicina.
 >
 > _Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em qualquer especialidade de Cura (Máximo PV 7 - Elite Local).
 >
