@@ -658,7 +658,7 @@ function setupSimuladorTraje() {
         const personalizadas = t.personalizadas
           .map(
             (p, i) =>
-              `<li>${escapar(p.nome)} — PV mínimo ${p.pv} <button type="button" data-acao="remover-personalizada" data-traje="${t.id}" data-indice="${i}">remover</button></li>`,
+              `<li>${escapar(p.nome)} — PV mínimo ${p.pv} <button type="button" data-acao="remover-personalizada" data-traje="${t.id}" data-indice="${i}" aria-label="Remover qualidade ${escapar(p.nome)}">remover ${escapar(p.nome)}</button></li>`,
           )
           .join("");
         const defeitosPersonalizados = t.defeitosPersonalizados
@@ -666,7 +666,7 @@ function setupSimuladorTraje() {
             const bloqueado =
               t.qualidade !== "extraordinario" &&
               c.totalQualidades > c.totalDefeitos - 1;
-            return `<li>${escapar(nome)} <button type="button" data-acao="remover-defeito-personalizado" data-traje="${t.id}" data-indice="${i}"${bloqueado ? " disabled" : ""}>remover</button></li>`;
+            return `<li>${escapar(nome)} <button type="button" data-acao="remover-defeito-personalizado" data-traje="${t.id}" data-indice="${i}"${bloqueado ? " disabled" : ""} aria-label="Remover defeito ${escapar(nome)}">remover ${escapar(nome)}</button></li>`;
           })
           .join("");
         const itens = c.itens

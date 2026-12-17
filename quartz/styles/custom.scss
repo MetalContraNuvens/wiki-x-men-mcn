@@ -1817,3 +1817,128 @@ article {
 .global-graph-container {
   contain: layout paint;
 }
+
+/* ===== Simulador de Traje: checkboxes e catálogo (#502) ===== */
+.sim-traje-catalogo ul {
+  padding-left: 0;
+  margin: 0.4rem 0;
+}
+
+.sim-traje-catalogo li {
+  break-inside: avoid;
+  padding: 0.15rem 0 0.15rem 0.1rem;
+  box-sizing: border-box;
+}
+
+.sim-traje-catalogo label {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  max-width: 100%;
+}
+
+.sim-traje input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: 0 0 auto;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin: 0.12rem 0 0;
+  padding: 0;
+  border: 2px solid var(--darkgray);
+  border-radius: 3px;
+  background: var(--light);
+  cursor: pointer;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.sim-traje input[type="checkbox"]:checked {
+  background: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.sim-traje input[type="checkbox"]:checked::after {
+  content: "✓";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--light);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.sim-traje input[type="checkbox"]:disabled {
+  cursor: not-allowed;
+}
+
+[saved-theme="dark"] .sim-traje input[type="checkbox"] {
+  border-color: var(--cp-border, var(--darkgray));
+  border-radius: 0;
+  background: var(--cp-surface-2, var(--light));
+}
+
+[saved-theme="dark"] .sim-traje input[type="checkbox"]:checked {
+  background: var(--secondary);
+  border-color: var(--secondary);
+}
+
+[saved-theme="dark"] .sim-traje input[type="checkbox"]:checked::after {
+  color: #0a0a0a;
+}
+
+.sim-traje-catalogo summary,
+.sim-traje-valores summary {
+  list-style: none;
+}
+
+.sim-traje-catalogo summary::-webkit-details-marker,
+.sim-traje-valores summary::-webkit-details-marker {
+  display: none;
+}
+
+.sim-traje-catalogo summary::before,
+.sim-traje-valores summary::before {
+  content: "▶ ";
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.sim-traje-catalogo[open] summary::before,
+.sim-traje-valores[open] summary::before {
+  transform: rotate(90deg);
+}
+
+.sim-traje-aviso {
+  font-weight: 600;
+}
+
+.sim-traje-aviso::before {
+  content: "⚠ ";
+}
+
+[saved-theme="dark"] .sim-traje-aviso {
+  color: #ff8fa3;
+}
+
+.sim-traje-nota,
+.sim-traje-wiki {
+  color: var(--darkgray);
+}
+
+[saved-theme="dark"] .sim-traje-nota,
+[saved-theme="dark"] .sim-traje-wiki {
+  color: var(--gray);
+}
+
+@media (max-width: 640px) {
+  .sim-traje-cartao {
+    padding: 0.75rem;
+  }
+
+  .sim-traje-catalogo ul {
+    columns: 1;
+  }
+}
