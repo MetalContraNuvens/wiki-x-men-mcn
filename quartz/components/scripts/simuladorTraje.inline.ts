@@ -77,6 +77,8 @@ interface QualidadeCatalogo {
   exigeId?: string;
   /** Qualidade que exige traje Extraordinário (#527: Computador Portátil). */
   exigeExtraordinario?: boolean;
+  /** Qualidade que exige Volume 0 calculado do traje (#562: Sobreroupa). */
+  exigeVolumeZero?: boolean;
 }
 
 interface QualidadePersonalizada {
@@ -106,6 +108,8 @@ interface TrajeSim {
   mascaraBasica: boolean;
   comprasResistente: number;
   tiposResistente: string[];
+  comprasVulneravel: number;
+  tiposVulneravel: string[];
   personalizadas: QualidadePersonalizada[];
   defeitosPersonalizados: string[];
 }
@@ -411,6 +415,38 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
       "Integração: +1D em testes de Sobrevivência com Orientar para cada 3 PV.",
     exigeId: "computador-portatil",
   },
+  {
+    id: "camuflagem-termica",
+    nome: "Camuflagem Térmica",
+    pvWiki: 6,
+    requisito: "qualquer NT",
+    efeito:
+      "A assinatura de calor do traje se mistura ao ambiente para Infravermelha e Sensores Biométricos.",
+  },
+  {
+    id: "camuflagem-eletromagnetica",
+    nome: "Camuflagem Eletromagnética",
+    pvWiki: 6,
+    requisito: "qualquer NT",
+    efeito:
+      "As emissões do traje se misturam ao ruído eletromagnético ambiente para Scanner de Frequências.",
+  },
+  {
+    id: "rapido-para-vestir",
+    nome: "Rápido para Vestir",
+    pvWiki: 3,
+    requisito: "qualquer NT",
+    efeito: "Vestir o traje completo é uma Ação Primária.",
+  },
+  {
+    id: "sobreroupa",
+    nome: "Sobreroupa",
+    pvWiki: 3,
+    requisito: "Volume 0 do traje",
+    efeito:
+      "O traje veste por baixo de roupa comum, ficando oculto sob ela.",
+    exigeVolumeZero: true,
+  },
 ];
 
 const DEFEITOS_WIKI: DefeitoCatalogo[] = [
@@ -465,6 +501,52 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     efeito:
       "A Durabilidade do traje é metade da indicada na tabela QA para a qualidade dele, arredondada para baixo.",
   },
+  {
+    id: "vulneravel-a-tipo",
+    nome: "Vulnerável a [Tipo de Dano]",
+    pvModWiki: 0,
+    requisito: "qualquer NT",
+    efeito:
+      "Só contra o tipo escolhido, o VA é calculado como se o traje tivesse −1 NT e −1 Nível de Qualidade de Material. Uma compra para cada tipo comum na campanha; o mesmo tipo fica fora de Resistente a [Tipo de Dano] neste traje.",
+  },
+  {
+    id: "sem-bolsos",
+    nome: "Sem Bolsos",
+    pvModWiki: 0,
+    requisito: "qualquer NT",
+    efeito:
+      "Sacar ou guardar item no traje custa uma ação a mais que o normal.",
+  },
+  {
+    id: "visor-estreito",
+    nome: "Visor Estreito",
+    pvModWiki: 0,
+    requisito: "qualquer NT",
+    efeito:
+      "−1B em Percepção para notar fora do campo frontal. Mesmo defeito de Audição Abafada, uma compra por sentido.",
+  },
+  {
+    id: "audicao-abafada",
+    nome: "Audição Abafada",
+    pvModWiki: 0,
+    requisito: "qualquer NT",
+    efeito:
+      "−1B em testes de ouvir. Mesmo defeito de Visor Estreito, uma compra por sentido.",
+  },
+  {
+    id: "volumoso",
+    nome: "Volumoso",
+    pvModWiki: 0,
+    requisito: "qualquer NT",
+    efeito: "+1 Volume.",
+  },
+  {
+    id: "suporte-para-vestir",
+    nome: "Suporte para Vestir",
+    pvModWiki: 0,
+    requisito: "qualquer NT",
+    efeito: "Vestir e tirar o traje exige ajuda de outra pessoa.",
+  },
 ];
 
 function valoresDaWiki(): ValoresSim {
@@ -514,7 +596,7 @@ interface TrajeCalculado {
   volume: number;
   durabilidade: number;
   vaDetalhe: string[];
-  vaContraTipos: Array<{ tipo: string; va: number }>;
+  vaContraTipos: Array<{ tipo: string; va: number; origem: string }>;
 }
 
 const IDS_MASCARA = [
@@ -570,7 +652,29 @@ function plural(n: number, singular: string, pluralForma: string): string {
 }
 
 function contarDefeitos(traje: TrajeSim): number {
-  return traje.defeitos.length + traje.defeitosPersonalizados.length;
+  const vulneravelExtra = traje.defeitos.includes("vulneravel-a-tipo")
+    ? traje.comprasVulneravel - 1
+    : 0;
+  return (
+    traje.defeitos.length + vulneravelExtra + traje.defeitosPersonalizados.length
+  );
+}
+
+/** Volume calculado do traje (#562): NT, qualidade, Sem Elmo, Volumoso e
+ * o acréscimo do Computador Portátil pela fórmula publicada, usando o PV
+ * de referência informado. Nunca abaixo de zero. */
+function volumeCalculado(traje: TrajeSim, pvReferencia: number): number {
+  const computador = traje.qualidades.includes("computador-portatil")
+    ? Math.max(0, 3 - Math.floor(pvReferencia / 4))
+    : 0;
+  return Math.max(
+    0,
+    NT_VOLUME_WIKI[traje.nt] +
+      VOLUME_MOD_QA[traje.qualidade] -
+      (traje.defeitos.includes("sem-elmo") ? 1 : 0) +
+      (traje.defeitos.includes("volumoso") ? 1 : 0) +
+      computador,
+  );
 }
 
 /** Só Extraordinário passa dos defeitos: 1 Qualidade de Fortuna por qualidade a mais. */
@@ -641,6 +745,8 @@ function motivoBloqueioQualidade(
     return "Exige traje Extraordinário.";
   if (cat.exigeId && !traje.qualidades.includes(cat.exigeId))
     return "Exige Computador Portátil: escolha ele antes desta compra.";
+  if (cat.exigeVolumeZero && volumeCalculado(traje, 6) > 0)
+    return `Exige Volume 0 do traje (Volume calculado ${volumeCalculado(traje, 6)}).`;
   return motivoEconomiaQualidade(traje, vagasDaQualidade(traje, cat.id));
 }
 
@@ -677,6 +783,7 @@ function sanearTraje(traje: TrajeSim): void {
     if (id === "escorregadio" && traje.defeitos.includes("com-pegada"))
       return false;
     if (cat.exigeId && !traje.qualidades.includes(cat.exigeId)) return false;
+    if (cat.exigeVolumeZero && volumeCalculado(traje, 6) > 0) return false;
     return true;
   });
   traje.defeitos = traje.defeitos.filter((id) => {
@@ -691,6 +798,8 @@ function sanearTraje(traje: TrajeSim): void {
     traje.personalizadas = [];
     traje.comprasResistente = 1;
     traje.tiposResistente = [""];
+    traje.comprasVulneravel = 1;
+    traje.tiposVulneravel = [""];
     if (traje.qualidade === "comum") {
       traje.defeitos = [];
       traje.defeitosPersonalizados = [];
@@ -728,8 +837,18 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
   for (const id of traje.defeitos) {
     const cat = DEFEITOS_WIKI.find((d) => d.id === id);
     if (!cat) continue;
+    const tiposVuln =
+      id === "vulneravel-a-tipo"
+        ? traje.tiposVulneravel
+            .slice(0, traje.comprasVulneravel)
+            .map((tipo, i) => tipo.trim() || `tipo ${i + 1} não nomeado`)
+            .join(", ")
+        : "";
     defeitosItens.push({
-      nome: cat.nome,
+      nome:
+        id === "vulneravel-a-tipo"
+          ? `Vulnerável a [Tipo de Dano]: ${tiposVuln}`
+          : cat.nome,
       pvMod: valores.defeitoPvMod[id] ?? cat.pvModWiki,
       requisitoOk:
         (cat.ntMin === undefined || traje.nt >= cat.ntMin) &&
@@ -834,12 +953,7 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
     vaDetalhe.push("Sem Elmo −6 VA e −1 Volume");
   }
   va = Math.max(0, va);
-  const volume = Math.max(
-    0,
-    NT_VOLUME_WIKI[traje.nt] +
-      VOLUME_MOD_QA[traje.qualidade] -
-      (temSemElmo ? 1 : 0),
-  );
+  const volume = volumeCalculado(traje, custo);
   const vaContraTipos = traje.qualidades.includes("resistente-a-tipo")
     ? Array.from({ length: traje.comprasResistente }, (_, i) => {
         const qualidadeAcimaAtual = qualidadeAcima(traje.qualidade);
@@ -850,9 +964,26 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
         return {
           tipo: traje.tiposResistente[i]?.trim() || `tipo ${i + 1} não nomeado`,
           va: Math.max(0, vaTipo),
+          origem: "Resistente a [Tipo de Dano]",
         };
       })
     : [];
+  const qualidadeAbaixo = (qualidade: QualidadeTraje): QualidadeTraje =>
+    ORDEM_QUALIDADE[Math.max(0, ORDEM_QUALIDADE.indexOf(qualidade) - 1)];
+  if (traje.defeitos.includes("vulneravel-a-tipo")) {
+    for (let i = 0; i < traje.comprasVulneravel; i++) {
+      const qualidadeAbaixoAtual = qualidadeAbaixo(traje.qualidade);
+      let vaTipo = vaBase(traje.nt - 1, qualidadeAbaixoAtual);
+      if (temSubcamada) vaTipo += SUBCAMADA_VA[qualidadeAbaixoAtual];
+      if (temBrechas) vaTipo -= 3;
+      if (temSemElmo) vaTipo -= 6;
+      vaContraTipos.push({
+        tipo: traje.tiposVulneravel[i]?.trim() || `tipo ${i + 1} não nomeado`,
+        va: Math.max(0, vaTipo),
+        origem: "Vulnerável a [Tipo de Dano]",
+      });
+    }
+  }
   const durabilidadeBase = DURABILIDADE_QA[traje.qualidade];
   const durabilidade = traje.defeitos.includes("fragil")
     ? Math.floor(durabilidadeBase / 2)
@@ -877,6 +1008,30 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
     traje.defeitos.includes("com-pegada")
   )
     motivosInvalidos.push("Escorregadio e Com Pegada não podem coexistir");
+  if (traje.qualidades.includes("sobreroupa") && volume > 0)
+    motivosInvalidos.push(
+      `Sobreroupa exige Volume 0 do traje (Volume calculado ${volume})`,
+    );
+  const tiposResistentes = new Set(
+    traje.tiposResistente
+      .slice(0, traje.comprasResistente)
+      .map((tipo) => normalizarNome(tipo))
+      .filter(Boolean),
+  );
+  const tipoConflitante = traje.tiposVulneravel
+    .slice(0, traje.comprasVulneravel)
+    .find(
+      (tipo) =>
+        tipo.trim() && tiposResistentes.has(normalizarNome(tipo)),
+    );
+  if (
+    traje.qualidades.includes("resistente-a-tipo") &&
+    traje.defeitos.includes("vulneravel-a-tipo") &&
+    tipoConflitante
+  )
+    motivosInvalidos.push(
+      `O tipo ${tipoConflitante.trim()} está em Resistente e Vulnerável no mesmo traje`,
+    );
   return {
     traje,
     ntAjustado,
@@ -969,6 +1124,8 @@ function novoTraje(parcial: Partial<TrajeSim> = {}): TrajeSim {
     mascaraBasica: false,
     comprasResistente: 1,
     tiposResistente: [""],
+    comprasVulneravel: 1,
+    tiposVulneravel: [""],
     personalizadas: [],
     defeitosPersonalizados: [],
     ...parcial,
@@ -1029,7 +1186,7 @@ function montarResumoTexto(
         ),
       );
     for (const r of c.vaContraTipos)
-      linhas.push(`VA contra ${r.tipo} (Resistente a [Tipo de Dano]): ${r.va}`);
+      linhas.push(`VA contra ${r.tipo} (${r.origem}): ${r.va}`);
     if (c.invalido)
       linhas.push(`Inválido: ${c.motivosInvalidos.join("; ")}.`);
   }
@@ -1071,6 +1228,11 @@ function setupSimuladorTraje() {
           mascaraBasica: t.mascaraBasica === true,
           tiposResistente: Array.isArray(t.tiposResistente)
             ? t.tiposResistente
+            : [""],
+          comprasVulneravel:
+            typeof t.comprasVulneravel === "number" ? t.comprasVulneravel : 1,
+          tiposVulneravel: Array.isArray(t.tiposVulneravel)
+            ? t.tiposVulneravel
             : [""],
           personalizadas: Array.isArray(t.personalizadas)
             ? t.personalizadas
@@ -1241,7 +1403,16 @@ function setupSimuladorTraje() {
           const tooltipDefeito = motivo
             ? `${motivo} Efeito: ${cat.efeito}`
             : `${cat.nome} — requisito: ${cat.requisito}. ${cat.efeito}`;
-          return `<li><label class="sim-traje-opcao${motivoBloqueio ? " sim-traje-opcao-bloqueada" : ""}"${motivo ? ` tabindex="0"` : ""} data-tooltip="${escapar(tooltipDefeito)}"><input type="checkbox" data-acao="defeito" data-traje="${t.id}" data-defeito="${cat.id}"${marcado ? " checked" : ""}${motivo ? ` disabled aria-label="${escapar(`${cat.nome} — ${motivo}`)}"` : ""}> <span>${cat.nome}${pvMod !== 0 ? ` — PV ${pvMod > 0 ? "+" : ""}${pvMod}` : ""} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></span></label></li>`;
+          const comprasVuln =
+            cat.id === "vulneravel-a-tipo" && marcado
+              ? ` <label class="sim-traje-compras">compras <input type="number" min="1" max="20" value="${t.comprasVulneravel}" data-acao="compras-vulneravel" data-traje="${t.id}"></label>` +
+                Array.from(
+                  { length: t.comprasVulneravel },
+                  (_, i) =>
+                    ` <label class="sim-traje-compras">tipo ${i + 1} <input type="text" placeholder="tipo de dano" value="${escapar(t.tiposVulneravel[i] ?? "")}" data-acao="tipo-vulneravel" data-traje="${t.id}" data-indice="${i}"></label>`,
+                ).join("")
+              : "";
+          return `<li><label class="sim-traje-opcao${motivoBloqueio ? " sim-traje-opcao-bloqueada" : ""}"${motivo ? ` tabindex="0"` : ""} data-tooltip="${escapar(tooltipDefeito)}"><input type="checkbox" data-acao="defeito" data-traje="${t.id}" data-defeito="${cat.id}"${marcado ? " checked" : ""}${motivo ? ` disabled aria-label="${escapar(`${cat.nome} — ${motivo}`)}"` : ""}> <span>${cat.nome}${pvMod !== 0 ? ` — PV ${pvMod > 0 ? "+" : ""}${pvMod}` : ""} <span class="sim-traje-nota">(requisito: ${cat.requisito})</span></span></label>${comprasVuln}</li>`;
         }).join("");
         const personalizadas = t.personalizadas
           .map(
@@ -1281,8 +1452,8 @@ function setupSimuladorTraje() {
           </div>
           ${avisoLocal(`${t.id}:qualidade-traje`)}
           <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.some((i) => i.pv !== null) ? Math.max(...c.itens.map((i) => i.pv).filter((pv): pv is number => pv !== null)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${plural(c.fortunaNecessarias, "Qualidade de Fortuna", "Qualidades de Fortuna")}</strong>` : ""}</p>
-          <p class="sim-traje-va"><strong>VA ${c.va}</strong> · <strong>Volume ${c.volume}</strong> <span class="sim-traje-nota">(${c.vaDetalhe.map(escapar).join("; ")}; Volume do NT ${NT_VOLUME_WIKI[t.nt]} com qualidade ${t.qualidade}${t.defeitos.includes("sem-elmo") ? " e Sem Elmo −1" : ""}, nunca abaixo de zero.${t.qualidades.includes("computador-portatil") ? " Computador Portátil adiciona Volume 3, −1 para cada 4 PV do personagem (mínimo 0): sem PV do personagem na simulação, o Volume exibido soma o traje sem esse acréscimo." : ""} Valores do <a href="/sistemas/recursos/trajes">Sistema de Trajes</a>; editar PV mínimo não altera VA/Volume.)</span></p>
-          ${c.vaContraTipos.length ? `<p class="sim-traje-va-tipo">VA contra o tipo (Resistente a [Tipo de Dano], +1 NT e +1 Nível de Qualidade de Material, à parte do VA geral): ${c.vaContraTipos.map((r) => `<strong>${escapar(r.tipo)}: VA ${r.va}</strong>`).join(" · ")}</p>` : ""}
+          <p class="sim-traje-va"><strong>VA ${c.va}</strong> · <strong>Volume ${c.volume}</strong> <span class="sim-traje-nota">(${c.vaDetalhe.map(escapar).join("; ")}; Volume do NT ${NT_VOLUME_WIKI[t.nt]} com qualidade ${t.qualidade}${t.defeitos.includes("sem-elmo") ? ", Sem Elmo −1" : ""}${t.defeitos.includes("volumoso") ? ", Volumoso +1" : ""}, nunca abaixo de zero.${t.qualidades.includes("computador-portatil") ? " Computador Portátil adiciona Volume 3, −1 para cada 4 PV (mínimo 0), calculado pelo custo PV do traje." : ""} Valores do <a href="/sistemas/recursos/trajes">Sistema de Trajes</a>; editar PV mínimo não altera VA/Volume.)</span></p>
+          ${c.vaContraTipos.length ? `<p class="sim-traje-va-tipo">VA contra o tipo (à parte do VA geral): ${c.vaContraTipos.map((r) => `<strong>${escapar(r.tipo)} (${escapar(r.origem)}): VA ${r.va}</strong>`).join(" · ")}</p>` : ""}
           <p class="sim-traje-durabilidade"><strong>Durabilidade ${c.durabilidade}</strong> <span class="sim-traje-nota">(tabela QA de Combate para traje ${t.qualidade}${t.defeitos.includes("fragil") ? `, metade de ${DURABILIDADE_QA[t.qualidade]} arredondada para baixo pelo defeito Frágil` : ""}.)</span></p>
           <p class="sim-traje-tracos">${tracosTexto}</p>
           ${c.invalido ? `<p class="sim-traje-aviso" role="alert">Traje inválido: ${c.motivosInvalidos.map(escapar).join("; ")}.</p>` : ""}
@@ -1666,6 +1837,19 @@ function setupSimuladorTraje() {
           "Cada compra conta como qualidade: em Superior, escolha um defeito antes de outra compra.";
     } else if (acao === "tipo-resistente" && traje) {
       traje.tiposResistente[Number(alvo.dataset.indice)] = alvo.value;
+    } else if (acao === "compras-vulneravel" && traje) {
+      traje.comprasVulneravel = Math.max(
+        1,
+        Math.min(20, Number(alvo.value) || 1),
+      );
+      while (traje.tiposVulneravel.length < traje.comprasVulneravel)
+        traje.tiposVulneravel.push("");
+      traje.tiposVulneravel = traje.tiposVulneravel.slice(
+        0,
+        traje.comprasVulneravel,
+      );
+    } else if (acao === "tipo-vulneravel" && traje) {
+      traje.tiposVulneravel[Number(alvo.dataset.indice)] = alvo.value;
     } else if (alvo.dataset.valor) {
       const numero = Number(alvo.value);
       const minimo = Number((alvo as HTMLInputElement).min);
