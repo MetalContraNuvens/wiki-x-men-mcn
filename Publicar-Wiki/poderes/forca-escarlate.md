@@ -9,8 +9,6 @@ A **Força Escarlate** é o fenômeno — a força entrópica que molda o univer
 
 Diferente de poderes que manipulam partículas existentes — moldar fogo, mover metais, gerar eletricidade —, a Força Escarlate edita o próprio estado ontológico das coisas. Para a percepção de quem a canaliza, o mundo físico se revela como uma malha tecida por fios de probabilidade em constante movimento, onde eventos passados, presentes e futuros se entrelaçam em tensão contínua.
 
-**Sobrescrita Entrópica** é a técnica: o que [[personagens/jogadores/dante|Dante Alighieri]] faz ao manipulá-la. Esta página trata da força, não da técnica nem da biografia de quem a canaliza.
-
 ## As seis vertentes
 
 A força entrópica molda o universo em seis vertentes: **espaço, mente, alma, realidade, poder e tempo**. Não são seis forças separadas — são os eixos pelos quais a mesma entropia livre alcança a trama do mundo.
@@ -29,7 +27,7 @@ A alma é uma das seis vertentes da força entrópica. É a vertente menos descr
 
 ### Realidade
 
-A vertente da realidade é a mais visível: a edição do estado ontológico da matéria e das probabilidades. Composição, forma, densidade e estado de objetos e ambientes podem ser alterados sem troca equivalente de massa; e a trama de causas e efeitos pode ser distorcida — mecanismos falhando, trajetórias desviando, eventos improváveis ocorrendo em cadeia. Alterações sutis ou sob baixo controle tendem a se desfazer quando a energia se dissipa, com a matéria retornando ao estado original; alterações impelidas por vontade extrema solidificam-se permanentemente na linha do tempo, apagando qualquer vestígio histórico do estado anterior.
+A vertente da realidade é a mais visível: a edição do estado ontológico da matéria. Composição, forma, densidade e estado de objetos e ambientes podem ser alterados sem troca equivalente de massa; e a trama de causas e efeitos pode ser distorcida — mecanismos falhando, trajetórias desviando, eventos improváveis ocorrendo em cadeia. Alterações sutis ou sob baixo controle tendem a se desfazer quando a energia se dissipa, com a matéria retornando ao estado original; alterações impelidas por vontade extrema solidificam-se permanentemente na linha do tempo, apagando qualquer vestígio histórico do estado anterior.
 
 ### Poder
 
@@ -41,11 +39,7 @@ A vertente do tempo aparece na trama em que passado, presente e futuro se entrel
 
 ## Como se manifesta
 
-A ativação tem uma assinatura inconfundível, densa e visceral, distante da leveza de energias puramente luminosas:
-
-- **Aparência e textura:** manifesta-se como uma substância de brilho vermelho-escuro, com comportamento híbrido entre líquido e gás. Nos momentos de despertar ou de descarga descontrolada, escorre pelos poros de quem a canaliza como um "mercúrio vermelho" que desafia a gravidade, espalhando-se em pulsos sobre superfícies próximas. Quando projetada intencionalmente, condensa-se em feixes densos que envolvem o alvo antes de remodelá-lo.
-- **Acústica da transmutação:** a reescrita da matéria nunca é silenciosa. Enquanto a energia escarlate desmonta e remonta a estrutura molecular de um objeto, o ambiente é tomado pelo som da matéria gemendo — madeira estalando e se retorcendo, metal rangendo sob pressão invisível, tecido sendo rasgado e recosturado, vidro se estilhaçando ao revés.
-- **Dissipação:** concluída a alteração, o fluido escarlate evapora no ar como uma fumaça química pesada, retornando à entropia ambiental com um ruído de sucção inversa.
+- **Aparência e textura:** manifesta-se como uma substância de brilho vermelho-escuro, com comportamento híbrido entre líquido e gás que se espalhanda em pulsos ou condensar em feixes densos.
 
 ## Limites e riscos conhecidos
 
