@@ -30,9 +30,9 @@ Observe a escassez de tecnologia nos níveis baixos. Ter um Pager em 1997 é sin
 | 9          | **Novo Rico.** Propriedade Murada.                     | AV-4 Pessoal (Civil). Iate.                  | Telefone Satelital. Internet Dedicada (T1).         | Guarda-costas pessoal armado (Solo).   | $ 150.000           |
 | 10         | **Magnata.** Arranha-céu (Andar Inteiro).              | Jato Privado. Frota de AVs.                  | Servidor Privado. Sala de Vigilância completa.      | Clínica Clandestina de ponta em casa.  | $ 500.000           |
 | 11         | **Olimpo Menor.** Ilha Particular.                     | Acesso irrestrito a qualquer veículo.        | I.A. dedicada. Acesso a Satélite.                   | Equipe TTI exclusiva 24h.              | Milhões             |
-| 12         | **Olimpo Maior.** Bunker Corporativo.                  | Veículos Militares Táticos                   | Satélite Exclusivo                                  | Grupo Paramilitar                      | Centenas de Milhões |
-| 13         | **Potência.**                                          | Submarino                                    | Rede de Satélites                                   | Força Armada                           | Bilhões             |
-| 14         | **Lenda.**                                             | Porta-aviões, Submarino Nuclear              | —                                                   | Forças Armadas                         | Trilhões            |
+| 12         | **Olimpo Maior.** Bunker Corporativo.                  | Veículos Militares Táticos.                  | Satélite Exclusivo.                                 | Grupo Paramilitar.                     | Centenas de Milhões |
+| 13         | **Potência.**                                          | Submarino.                                   | Rede de Satélites.                                  | Força Armada.                          | Bilhões             |
+| 14         | **Lenda.**                                             | Porta-aviões, Submarino Nuclear.             | —                                                   | Forças Armadas.                        | Trilhões            |
 | 15         | **Imperador.**                                         | O que quiser.                                | O que ele quiser.                                   | Imortalidade (Teórica).                | Infinito            |
 
 ## A Mecânica de Gastos (Regras de Jogo)
@@ -45,7 +45,7 @@ Não desconte dinheiro. Apenas compare o PV.
 - **Descrição:** O personagem paga sem pensar. "Fica com o troco".
 - _Exemplo:_ Um **PV 6** (Classe Média Alta) comprando um **Pager (PV 4)** para um informante ou pagando um **TTI Silver (PV 4)** para um amigo ferido.
 
-### B. Gasto Significativo (PV do Item = PV do Personagem - 1 OU Igual)
+### B. Gasto Significativo (PV do Item = PV do Personagem - 1 ou PV do Item = PV do Personagem)
 
 - **Limite:** 1 vez por sessão.
 - **Descrição:** O personagem usa suas economias do mês. Se fizer de novo na mesma sessão, cai na regra de _Crash_.
@@ -55,11 +55,11 @@ Não desconte dinheiro. Apenas compare o PV.
 
 Tentativa de comprar algo acima da sua classe social.
 
-|Diferença (Gap)|Consequência|Explicação|
-|:--|:--|:--|
-|+1 Nível|**PV -1 Temporário**|Dívida de 1 ano (Empréstimo bancário / Agiota leve). Seu padrão de vida cai para pagar as parcelas.|
-|+2 Níveis|**PV -1 Permanente**|Liquidação de bens. Você vendeu sua casa ou carro atual para comprar esse item superior.|
-|+3 Níveis|**Impossível**|O banco ri da sua cara. O agiota te ameaça de morte só de pedir.|
+| Diferença (Gap) | Consequência          | Explicação                                                                                           |
+| :-------------- | :-------------------- | :--------------------------------------------------------------------------------------------------- |
+| +1 Nível        | **PV -1 Temporário**  | Dívida de 1 ano (Empréstimo bancário / Agiota leve). Seu padrão de vida cai para pagar as parcelas.  |
+| +2 Níveis       | **PV -1 Permanente**  | Liquidação de bens. Você vendeu sua casa ou carro atual para comprar esse item superior.             |
+| +3 Níveis       | **Impossível**        | O banco ri da sua cara. O agiota te ameaça de morte só de pedir.                                     |
 
 ## Notas sobre os Planos TTI (Trauma Team)
 
