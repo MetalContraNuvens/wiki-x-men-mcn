@@ -84,6 +84,32 @@ const NT_NOMES_WIKI = [
   "Pesado",
 ];
 const NT_PV_WIKI = [2, 3, 4, 5, 6, 7];
+const NT_VA_WIKI = [0, 6, 12, 18, 24, 30];
+const NT_VOLUME_WIKI = [0, 1, 2, 3, 4, 5];
+const ORDEM_QUALIDADE: QualidadeTraje[] = [
+  "improvisado",
+  "comum",
+  "superior",
+  "extraordinario",
+];
+const VA_FATOR_QA: Record<QualidadeTraje, number> = {
+  improvisado: -1 / 3,
+  comum: 0,
+  superior: 1 / 3,
+  extraordinario: 2 / 3,
+};
+const VOLUME_MOD_QA: Record<QualidadeTraje, number> = {
+  improvisado: 1,
+  comum: 0,
+  superior: -1,
+  extraordinario: -2,
+};
+const SUBCAMADA_VA: Record<QualidadeTraje, number> = {
+  improvisado: 2,
+  comum: 3,
+  superior: 4,
+  extraordinario: 5,
+};
 
 const QUALIDADES_TRAJE: Array<{
   id: QualidadeTraje;
@@ -288,6 +314,10 @@ interface TrajeCalculado {
   fortunaNecessarias: number;
   invalido: boolean;
   motivosInvalidos: string[];
+  va: number;
+  volume: number;
+  vaDetalhe: string[];
+  vaContraTipos: Array<{ tipo: string; va: number }>;
 }
 
 const IDS_MASCARA = [
@@ -417,6 +447,58 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
     ntAjustado,
     ...itens.map((i) => i.pv).filter((pv): pv is number => pv !== null),
   );
+  const vaBase = (nt: number, qualidade: QualidadeTraje): number =>
+    Math.round(
+      NT_VA_WIKI[Math.min(5, Math.max(0, nt))] * (1 + VA_FATOR_QA[qualidade]),
+    );
+  const qualidadeAcima = (qualidade: QualidadeTraje): QualidadeTraje =>
+    ORDEM_QUALIDADE[
+      Math.min(
+        ORDEM_QUALIDADE.length - 1,
+        ORDEM_QUALIDADE.indexOf(qualidade) + 1,
+      )
+    ];
+  const temSubcamada = traje.qualidades.includes("subcamada-de-protecao");
+  const temBrechas = traje.defeitos.includes("brechas");
+  const temSemElmo = traje.defeitos.includes("sem-elmo");
+  const vaDetalhe: string[] = [
+    `NT ${traje.nt} com qualidade ${traje.qualidade}: VA ${vaBase(traje.nt, traje.qualidade)}`,
+  ];
+  let va = vaBase(traje.nt, traje.qualidade);
+  if (temSubcamada) {
+    va += SUBCAMADA_VA[traje.qualidade];
+    vaDetalhe.push(
+      `Subcamada de Proteção +${SUBCAMADA_VA[traje.qualidade]} VA`,
+    );
+  }
+  if (temBrechas) {
+    va -= 3;
+    vaDetalhe.push("Brechas −3 VA");
+  }
+  if (temSemElmo) {
+    va -= 6;
+    vaDetalhe.push("Sem Elmo −6 VA e −1 Volume");
+  }
+  va = Math.max(0, va);
+  const volume = Math.max(
+    0,
+    NT_VOLUME_WIKI[traje.nt] +
+      VOLUME_MOD_QA[traje.qualidade] -
+      (temSemElmo ? 1 : 0),
+  );
+  const vaContraTipos = traje.qualidades.includes("resistente-a-tipo")
+    ? Array.from({ length: traje.comprasResistente }, (_, i) => {
+        const qualidadeAcimaAtual = qualidadeAcima(traje.qualidade);
+        let vaTipo = vaBase(traje.nt + 1, qualidadeAcimaAtual);
+        if (temSubcamada) vaTipo += SUBCAMADA_VA[qualidadeAcimaAtual];
+        if (temBrechas) vaTipo -= 3;
+        if (temSemElmo) vaTipo -= 6;
+        return {
+          tipo: traje.tiposResistente[i]?.trim() || `tipo ${i + 1} não nomeado`,
+          va: Math.max(0, vaTipo),
+        };
+      })
+    : [];
   const motivosInvalidos: string[] = [];
   for (const i of itens)
     if (!i.requisitoOk)
@@ -444,6 +526,10 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
     fortunaNecessarias: fortunaNecessarias(traje),
     invalido: motivosInvalidos.length > 0,
     motivosInvalidos,
+    va,
+    volume,
+    vaDetalhe,
+    vaContraTipos,
   };
 }
 
@@ -751,6 +837,8 @@ function setupSimuladorTraje() {
           </div>
           ${avisoLocal(`${t.id}:qualidade-traje`)}
           <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.some((i) => i.pv !== null) ? Math.max(...c.itens.map((i) => i.pv).filter((pv): pv is number => pv !== null)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${c.fortunaNecessarias} Qualidade(s) de Fortuna</strong>` : ""}</p>
+          <p class="sim-traje-va"><strong>VA ${c.va}</strong> · <strong>Volume ${c.volume}</strong> <span class="sim-traje-nota">(${c.vaDetalhe.map(escapar).join("; ")}; Volume do NT ${NT_VOLUME_WIKI[t.nt]} com qualidade ${t.qualidade}${t.defeitos.includes("sem-elmo") ? " e Sem Elmo −1" : ""}, nunca abaixo de zero. Valores do <a href="/sistemas/recursos/trajes">Sistema de Trajes</a>; editar PV mínimo não altera VA/Volume.)</span></p>
+          ${c.vaContraTipos.length ? `<p class="sim-traje-va-tipo">VA contra o tipo (Resistente, +1 NT e +1 Nível de Qualidade de Material, à parte do VA geral): ${c.vaContraTipos.map((r) => `<strong>${escapar(r.tipo)}: VA ${r.va}</strong>`).join(" · ")}</p>` : ""}
           <p class="sim-traje-tracos">${tracosTexto}</p>
           ${c.invalido ? `<p class="sim-traje-aviso" role="alert">Traje inválido: ${c.motivosInvalidos.map(escapar).join("; ")}.</p>` : ""}
           ${c.itens.length ? `<p class="sim-traje-nota">Qualidades:</p><ul class="sim-traje-itens">${itens}</ul>` : ""}
