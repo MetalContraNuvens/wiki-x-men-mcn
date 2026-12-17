@@ -540,7 +540,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### ALTIVEZ PLUVIAL - AS ÁGUAS CELESTIAIS
 
-**Desvantagem III:** Altivez Pluvial: A manifestação das Águas Celestiais exige uma postura solene, ritualística e orgulhosa que drena as capacidades de Mael de lidar com provocações mundanas e o torna refém das condições atmosféricas do ambiente.
+**Desvantagem III:** Altivez Pluvial: A manifestação das Águas Celestiais exige uma postura solene, ritualística e orgulhosa que drena as capacidades de [[personagens/jogadores/mael|Mael]] de lidar com provocações mundanas e o torna refém das condições atmosféricas do ambiente.
 
 - **Defeito I:** Fetiche - Umidade Atmosférica: Mael é incapaz de gerar água espontaneamente do vácuo ou do nada celular. Ele depende da umidade real presente no ar para sintonizar a sua mutação. (Persuasão)
 - **Defeito II:** Orgulho Altivo (Guarda Baixa de Percepção para Provocar): Guarda Baixa de Percepção na Defesa de Intriga (DI) especificamente para resistir à manobra Provocar (não soma sua graduação de Percepção para calcular seu valor passivo de DI contra provocações). (Percepção)

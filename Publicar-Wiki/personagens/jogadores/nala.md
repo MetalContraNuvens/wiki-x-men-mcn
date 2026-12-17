@@ -13,7 +13,7 @@ aliases:
 Desde muito cedo, Nala Wayland aprendeu que o silêncio não era vazio.
 Era convite.
 Ela não precisava levantar a voz. Bastava estar ali. Um olhar que demorava meio segundo a mais, um sorriso contido, a postura firme demais para alguém da sua idade. As pessoas falavam. Ajudavam. Cediam. Não porque fossem fracas — mas porque queriam ser vistas por ela.
-Nala nasceu no Haiti, em 1981. Suas primeiras lembranças não eram de ruas ou nomes, mas de sensações: o calor constante, o peso do ar antes da chuva, a tensão invisível entre adultos. Quando o país ruiu de vez, ela e o irmão gêmeo, Mael, tinham idade suficiente para entender que algo precioso estava sendo arrancado — e jovens demais para impedir.
+Nala nasceu no Haiti, em 1981. Suas primeiras lembranças não eram de ruas ou nomes, mas de sensações: o calor constante, o peso do ar antes da chuva, a tensão invisível entre adultos. Quando o país ruiu de vez, ela e o irmão gêmeo, [[personagens/jogadores/mael|Mael]], tinham idade suficiente para entender que algo precioso estava sendo arrancado — e jovens demais para impedir.
 Vieram os anos de trânsito. Campos improvisados. Barcos lotados. Esperas longas demais. Ali, Nala aprendeu outra coisa importante: sobrevivência não é força bruta — é adaptação. Quem sabia ler o humor do ambiente vivia melhor. Quem sabia agradar sem implorar, passava despercebido.
 Coronado City, 1994.
 Pacífica ainda era promessa pintada em placas gigantes. O que encontraram foi concreto cru, ferrugem e prédios abandonados pela ambição das corporações. O lar deles era um resort inacabado, alto demais para conforto e baixo demais para dignidade. Sem elevador. Sem água constante. Luz roubada da rua.
