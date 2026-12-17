@@ -37,6 +37,8 @@ Todo traje tem uma qualidade: **improvisado**, **comum**, **superior** ou **extr
 | Superior       |   +⅓ do VA   |   -1   |      +1      |
 | Extraordinário |   +⅔ do VA   |   -2   |      +2      |
 
+A **Durabilidade** do traje é a indicada na [[sistemas/resolucao-de-cenas/combate#tabela-de-qualidades-de-armas-e-armaduras-qa|tabela QA]] para a qualidade dele: Improvisado 6, Comum 12, Superior 15 e Extraordinário 21. Só com o defeito [[sistemas/recursos/qualidades-e-defeitos-de-traje#frágil|Frágil]] ela é metade desse valor, arredondada para baixo.
+
 ### NT por qualidade
 
 Selecione a qualidade do traje: a tabela abaixo, igual à tabela de NT, mostra todos os NT já com VA, Volume e PV requisito modificados pela qualidade selecionada.
@@ -60,7 +62,7 @@ Todos os níveis já consideram traje completo, com máscara/elmo/capacete. Pode
 
 Trajes podem ter qualidades e defeitos próprios. O peso dos traços é **1:1**: uma qualidade se paga com um defeito. A economia depende da qualidade do traje:
 
-- **Improvisado:** sem qualidade e com um defeito.
+- **Improvisado:** sem qualidade e com mais defeitos que qualidades — ao menos um defeito.
 - **Comum:** sem traços.
 - **Superior:** saldo zero — cada qualidade é comprada com um defeito.
 - **Extraordinário:** pode ter defeitos, mas é possível adquirir qualidades além da quantidade de defeitos, através de Legados para adquirir Qualidades de Fortuna para o Traje.

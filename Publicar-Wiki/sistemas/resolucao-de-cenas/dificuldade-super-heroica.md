@@ -9,7 +9,7 @@ aliases:
 
 Quando modificadores de poder, expansões de alcance ou tentativas de feitos extraordinários elevam a Dificuldade do teste para um patamar superior ao teto humano de **Heroico (21)**, o teste entra obrigatoriamente na **Dificuldade Super-Heroica (DSH)**.
 
-A DSH progride em módulos de 6 (arredondamento para cima):
+A DSH progride em módulos de 6, sempre arredondando para cima: dificuldade de 22 a 27 vale 27 (DSH 1), e o mesmo arredondamento vale para os outros níveis — de 28 a 33 vale 33 (DSH 2), de 34 a 39 vale 39 (DSH 3) e de 40 a 45 vale 45 (DSH 4).
 
 | Dificuldade | Nível | Nome | Feitos |
 | :---: | :---: | :--- | :--- |

@@ -4,13 +4,18 @@
  * com o acúmulo entre trajes de mesmo custo. Não há escolha de PV do
  * personagem nem perdas por queda de PV (ajuste do Roque, 2026-12-16).
  *
- * Economia de traços (ajuste do Roque, 2026-12-16): até Superior, uma
- * qualidade só pode ser escolhida escolhendo primeiro um defeito —
- * qualidades não passam defeitos. Apenas Extraordinário permite mais
- * qualidades que defeitos, e cada qualidade a mais exige 1 Qualidade de
- * Fortuna, mostrada ao lado do PV mínimo exigido. Divergência declarada
- * na #494: a regra escrita diz Improvisado sem qualidade e Comum sem
- * traços; aqui vale o teto ditado, sem esses bloqueios especiais.
+ * Economia de traços (decisão do Roque, 2026-12-17, #554 a partir da
+ * #498): Improvisado sem qualidade e com mais defeitos que qualidades
+ * (ao menos um defeito, inválido sem defeito); Comum sem traços;
+ * Superior saldo zero, cada qualidade comprada com um defeito; apenas
+ * Extraordinário permite mais qualidades que defeitos, e cada qualidade
+ * a mais exige 1 Qualidade de Fortuna, mostrada ao lado do PV mínimo
+ * exigido. Trocar para Improvisado/Comum remove os traços incompatíveis.
+ *
+ * Durabilidade (decisão do Roque, 2026-12-17, #554): igual à tabela QA
+ * de Combate para a qualidade do traje (6/12/15/21); só com o defeito
+ * Frágil é metade, arredondada para baixo. Exibida no cartão e no
+ * resumo copiado, sem afetar PV.
  *
  * Valores da wiki conferidos ao vivo em 2026-12-16 nas páginas
  * "Sistema de Trajes" (NT 0–5 com PV 2–7; qualidade do traje ajusta o PV
@@ -33,8 +38,8 @@
  * duplicar), tooltips com o efeito mecânico publicado em "Qualidades e
  * Defeitos de Traje", botão de copiar o resumo em texto, layout
  * responsivo dos avisos/valores e pluralização sem "(s)". Economia
- * Improvisado/Comum e Durabilidade não mudam aqui (decisão/sem fonte
- * para cálculo próprio no simulador).
+ * Economia Improvisado/Comum e Durabilidade entraram depois, na #554
+ * (decisão do Roque registrada na #498).
  *
  * Computador Portátil (#527, correção do Roque em 2026-12-17): traje
  * Extraordinário, PV mínimo 6, Volume +3 −1 para cada 4 PV (mínimo 0) —
@@ -146,6 +151,13 @@ const SUBCAMADA_VA: Record<QualidadeTraje, number> = {
   comum: 3,
   superior: 4,
   extraordinario: 5,
+};
+
+const DURABILIDADE_QA: Record<QualidadeTraje, number> = {
+  improvisado: 6,
+  comum: 12,
+  superior: 15,
+  extraordinario: 21,
 };
 
 const QUALIDADES_TRAJE: Array<{
@@ -500,6 +512,7 @@ interface TrajeCalculado {
   motivosInvalidos: string[];
   va: number;
   volume: number;
+  durabilidade: number;
   vaDetalhe: string[];
   vaContraTipos: Array<{ tipo: string; va: number }>;
 }
@@ -567,10 +580,35 @@ function fortunaNecessarias(traje: TrajeSim): number {
 }
 
 function podeAdicionarQualidade(traje: TrajeSim, vagas = 1): boolean {
+  if (traje.qualidade === "improvisado" || traje.qualidade === "comum")
+    return false;
   return (
     traje.qualidade === "extraordinario" ||
     contarQualidades(traje) + vagas <= contarDefeitos(traje)
   );
+}
+
+/** Motivo do bloqueio de economia para uma qualidade nova, ou null. */
+function motivoEconomiaQualidade(traje: TrajeSim, vagas = 1): string | null {
+  if (traje.qualidade === "improvisado")
+    return "Improvisado não tem qualidade: precisa ter mais defeitos que qualidades.";
+  if (traje.qualidade === "comum") return "Comum não tem traços.";
+  if (podeAdicionarQualidade(traje, vagas)) return null;
+  return vagas === 2
+    ? "O primeiro Nível de Ocultação conta a compra básica + o nível: em Superior, escolha 2 defeitos livres antes (ou Extraordinário)."
+    : "Em Superior, escolha um defeito antes de outra qualidade.";
+}
+
+/** Defeito que sustenta a economia não pode sair. */
+function defeitoNaoPodeSair(traje: TrajeSim): string | null {
+  if (traje.qualidade === "improvisado" && contarDefeitos(traje) <= 1)
+    return "Improvisado precisa ter ao menos um defeito.";
+  if (
+    traje.qualidade === "superior" &&
+    contarQualidades(traje) > contarDefeitos(traje) - 1
+  )
+    return "Remova uma qualidade antes de tirar este defeito.";
+  return null;
 }
 
 function requisitoNtOk(
@@ -603,12 +641,7 @@ function motivoBloqueioQualidade(
     return "Exige traje Extraordinário.";
   if (cat.exigeId && !traje.qualidades.includes(cat.exigeId))
     return "Exige Computador Portátil: escolha ele antes desta compra.";
-  const vagas = vagasDaQualidade(traje, cat.id);
-  if (!podeAdicionarQualidade(traje, vagas))
-    return vagas === 2
-      ? "O primeiro Nível de Ocultação conta a compra básica + o nível: até Superior, escolha 2 defeitos livres antes (ou Extraordinário)."
-      : "Até Superior, escolha um defeito antes de outra qualidade.";
-  return null;
+  return motivoEconomiaQualidade(traje, vagasDaQualidade(traje, cat.id));
 }
 
 function motivoBloqueioDefeito(
@@ -616,6 +649,7 @@ function motivoBloqueioDefeito(
   cat: DefeitoCatalogo,
 ): string | null {
   if (traje.defeitos.includes(cat.id)) return null;
+  if (traje.qualidade === "comum") return "Comum não tem traços.";
   if (!requisitoNtOk(cat, traje.nt))
     return `Não pode ser escolhido neste NT: requisito ${cat.requisito} (NT atual ${traje.nt}).`;
   if (cat.id === "com-pegada" && traje.qualidades.includes("escorregadio"))
@@ -649,6 +683,20 @@ function sanearTraje(traje: TrajeSim): void {
     const cat = DEFEITOS_WIKI.find((d) => d.id === id);
     return cat !== undefined && requisitoNtOk(cat, traje.nt);
   });
+  // Bloqueios Improvisado/Comum (#554): traço incompatível sai, como
+  // opção que se torna incompatível já marcada (#524).
+  if (traje.qualidade === "improvisado" || traje.qualidade === "comum") {
+    traje.qualidades = [];
+    traje.mascaraBasica = false;
+    traje.personalizadas = [];
+    traje.comprasResistente = 1;
+    traje.tiposResistente = [""];
+    if (traje.qualidade === "comum") {
+      traje.defeitos = [];
+      traje.defeitosPersonalizados = [];
+    }
+    return;
+  }
   if (traje.qualidade === "extraordinario") return;
   while (contarQualidades(traje) > contarDefeitos(traje)) {
     if (
@@ -805,7 +853,15 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
         };
       })
     : [];
+  const durabilidadeBase = DURABILIDADE_QA[traje.qualidade];
+  const durabilidade = traje.defeitos.includes("fragil")
+    ? Math.floor(durabilidadeBase / 2)
+    : durabilidadeBase;
   const motivosInvalidos: string[] = [];
+  if (traje.qualidade === "improvisado" && contarDefeitos(traje) === 0)
+    motivosInvalidos.push(
+      "Improvisado precisa ter mais defeitos que qualidades: escolha ao menos um defeito",
+    );
   for (const i of itens)
     if (!i.requisitoOk)
       motivosInvalidos.push(
@@ -834,6 +890,7 @@ function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
     motivosInvalidos,
     va,
     volume,
+    durabilidade,
     vaDetalhe,
     vaContraTipos,
   };
@@ -952,7 +1009,7 @@ function montarResumoTexto(
     linhas.push(
       "",
       `${t.nome} — NT ${t.nt} ${NT_NOMES_WIKI[t.nt]}, ${qualidadeNome}`,
-      `Custo PV ${c.custo} · NT ajustado PV ${c.ntAjustado} · VA ${c.va} · Volume ${c.volume}`,
+      `Custo PV ${c.custo} · NT ajustado PV ${c.ntAjustado} · VA ${c.va} · Volume ${c.volume} · Durabilidade ${c.durabilidade}${t.defeitos.includes("fragil") ? " (Frágil: metade da QA, arredondada para baixo)" : " (tabela QA)"}`,
       `Traços: ${plural(c.totalQualidades, "qualidade", "qualidades")} e ${plural(c.totalDefeitos, "defeito", "defeitos")}${c.fortunaNecessarias > 0 ? ` · ${plural(c.fortunaNecessarias, "Qualidade de Fortuna necessária", "Qualidades de Fortuna necessárias")}` : ""}`,
     );
     if (c.itens.length)
@@ -991,7 +1048,7 @@ function setupSimuladorTraje() {
     novoTraje({
       nome: "Traje de exemplo",
       nt: 2,
-      qualidade: "comum",
+      qualidade: "superior",
       qualidades: ["intimidador", "mascara-anti-escaneamento"],
       defeitos: ["chamativo", "com-pegada", "brechas"],
     });
@@ -1114,7 +1171,11 @@ function setupSimuladorTraje() {
             ? c.fortunaNecessarias > 0
               ? `Extraordinário: ${plural(c.totalQualidades, "qualidade", "qualidades")} e ${plural(c.totalDefeitos, "defeito", "defeitos")} — <strong>${plural(c.fortunaNecessarias, "Qualidade de Fortuna necessária", "Qualidades de Fortuna necessárias")}</strong> (1 por qualidade a mais que defeitos).`
               : `Extraordinário: ${plural(c.totalQualidades, "qualidade", "qualidades")} e ${plural(c.totalDefeitos, "defeito", "defeitos")} — nenhuma Qualidade de Fortuna necessária.`
-            : `Até Superior, cada qualidade exige um defeito: ${plural(c.totalQualidades, "qualidade", "qualidades")} e ${plural(c.totalDefeitos, "defeito", "defeitos")}${podeQualidade ? "." : " — escolha um defeito antes de outra qualidade."}`;
+            : t.qualidade === "improvisado"
+              ? `Improvisado: sem qualidade e com mais defeitos que qualidades — ${plural(c.totalDefeitos, "defeito", "defeitos")}${c.totalDefeitos === 0 ? " — escolha ao menos um defeito." : "."}`
+              : t.qualidade === "comum"
+                ? `Comum: sem traços.`
+                : `Superior: saldo zero, cada qualidade exige um defeito: ${plural(c.totalQualidades, "qualidade", "qualidades")} e ${plural(c.totalDefeitos, "defeito", "defeitos")}${podeQualidade ? "." : " — escolha um defeito antes de outra qualidade."}`;
         const opcoesNt = NT_NOMES_WIKI.map(
           (nome, nt) =>
             `<option value="${nt}"${nt === t.nt ? " selected" : ""}>NT ${nt} ${nome} — PV ${valores.ntPv[nt]}</option>`,
@@ -1164,9 +1225,9 @@ function setupSimuladorTraje() {
           const basicaTooltip = basicaTravada
             ? `Máscara: básica (1ª compra) já incluída pelo Nível de Ocultação escolhido. ${EFEITO_MASCARA_BASICA}`
             : basicaBloqueada
-              ? `Até Superior, escolha um defeito antes de outra qualidade. Efeito: ${EFEITO_MASCARA_BASICA}`
+              ? `${motivoEconomiaQualidade(t)} Efeito: ${EFEITO_MASCARA_BASICA}`
               : `Máscara: básica (1ª compra) — requisito: qualquer NT. ${EFEITO_MASCARA_BASICA}`;
-          const linhaBasica = `<li><label class="sim-traje-opcao${basicaBloqueada ? " sim-traje-opcao-bloqueada" : ""}"${basicaTravada || basicaBloqueada ? ` tabindex="0"` : ""} data-tooltip="${escapar(basicaTooltip)}"><input type="checkbox" data-acao="mascara-basica" data-traje="${t.id}"${basicaMarcada ? " checked" : ""}${basicaTravada || basicaBloqueada ? ` disabled aria-label="${escapar(`Máscara: básica (1ª compra) — ${basicaTravada ? "já incluída pelo nível escolhido" : "escolha um defeito antes"}`)}"` : ""}> <span>Máscara: básica (1ª compra) — sem PV mínimo publicado <span class="sim-traje-nota">(requisito: qualquer NT)</span></span></label></li>`;
+          const linhaBasica = `<li><label class="sim-traje-opcao${basicaBloqueada ? " sim-traje-opcao-bloqueada" : ""}"${basicaTravada || basicaBloqueada ? ` tabindex="0"` : ""} data-tooltip="${escapar(basicaTooltip)}"><input type="checkbox" data-acao="mascara-basica" data-traje="${t.id}"${basicaMarcada ? " checked" : ""}${basicaTravada || basicaBloqueada ? ` disabled aria-label="${escapar(`Máscara: básica (1ª compra) — ${basicaTravada ? "já incluída pelo nível escolhido" : motivoEconomiaQualidade(t)}`)}"` : ""}> <span>Máscara: básica (1ª compra) — sem PV mínimo publicado <span class="sim-traje-nota">(requisito: qualquer NT)</span></span></label></li>`;
           return linhaBasica + linha;
         }).join("");
         const caixasDefeitos = DEFEITOS_WIKI.map((cat) => {
@@ -1175,12 +1236,7 @@ function setupSimuladorTraje() {
           const motivoBloqueio = motivoBloqueioDefeito(t, cat);
           // Defeito marcado que sustenta a economia não pode sair: continua
           // válido (sem vermelho), desabilitado com o motivo em tooltip.
-          const motivoNaoSai =
-            marcado &&
-            t.qualidade !== "extraordinario" &&
-            c.totalQualidades > c.totalDefeitos - 1
-              ? "Remova uma qualidade antes de tirar este defeito."
-              : null;
+          const motivoNaoSai = marcado ? defeitoNaoPodeSair(t) : null;
           const motivo = motivoBloqueio ?? motivoNaoSai;
           const tooltipDefeito = motivo
             ? `${motivo} Efeito: ${cat.efeito}`
@@ -1195,10 +1251,8 @@ function setupSimuladorTraje() {
           .join("");
         const defeitosPersonalizados = t.defeitosPersonalizados
           .map((nome, i) => {
-            const bloqueado =
-              t.qualidade !== "extraordinario" &&
-              c.totalQualidades > c.totalDefeitos - 1;
-            return `<li${bloqueado ? ` tabindex="0" data-tooltip="Remova uma qualidade antes de tirar este defeito."` : ""}>${escapar(nome)} <button type="button" data-acao="remover-defeito-personalizado" data-traje="${t.id}" data-indice="${i}"${bloqueado ? " disabled" : ""} aria-label="Remover defeito ${escapar(nome)}">remover ${escapar(nome)}</button></li>`;
+            const motivoNaoSai = defeitoNaoPodeSair(t);
+            return `<li${motivoNaoSai ? ` tabindex="0" data-tooltip="${escapar(motivoNaoSai)}"` : ""}>${escapar(nome)} <button type="button" data-acao="remover-defeito-personalizado" data-traje="${t.id}" data-indice="${i}"${motivoNaoSai ? " disabled" : ""} aria-label="Remover defeito ${escapar(nome)}">remover ${escapar(nome)}</button></li>`;
           })
           .join("");
         const itens = c.itens
@@ -1229,6 +1283,7 @@ function setupSimuladorTraje() {
           <p class="sim-traje-custo">NT ajustado PV ${c.ntAjustado} · maior qualidade PV ${c.itens.some((i) => i.pv !== null) ? Math.max(...c.itens.map((i) => i.pv).filter((pv): pv is number => pv !== null)) : "—"} · <strong>custo PV ${c.custo}</strong>${c.fortunaNecessarias > 0 ? ` · <strong>${plural(c.fortunaNecessarias, "Qualidade de Fortuna", "Qualidades de Fortuna")}</strong>` : ""}</p>
           <p class="sim-traje-va"><strong>VA ${c.va}</strong> · <strong>Volume ${c.volume}</strong> <span class="sim-traje-nota">(${c.vaDetalhe.map(escapar).join("; ")}; Volume do NT ${NT_VOLUME_WIKI[t.nt]} com qualidade ${t.qualidade}${t.defeitos.includes("sem-elmo") ? " e Sem Elmo −1" : ""}, nunca abaixo de zero.${t.qualidades.includes("computador-portatil") ? " Computador Portátil adiciona Volume 3, −1 para cada 4 PV do personagem (mínimo 0): sem PV do personagem na simulação, o Volume exibido soma o traje sem esse acréscimo." : ""} Valores do <a href="/sistemas/recursos/trajes">Sistema de Trajes</a>; editar PV mínimo não altera VA/Volume.)</span></p>
           ${c.vaContraTipos.length ? `<p class="sim-traje-va-tipo">VA contra o tipo (Resistente a [Tipo de Dano], +1 NT e +1 Nível de Qualidade de Material, à parte do VA geral): ${c.vaContraTipos.map((r) => `<strong>${escapar(r.tipo)}: VA ${r.va}</strong>`).join(" · ")}</p>` : ""}
+          <p class="sim-traje-durabilidade"><strong>Durabilidade ${c.durabilidade}</strong> <span class="sim-traje-nota">(tabela QA de Combate para traje ${t.qualidade}${t.defeitos.includes("fragil") ? `, metade de ${DURABILIDADE_QA[t.qualidade]} arredondada para baixo pelo defeito Frágil` : ""}.)</span></p>
           <p class="sim-traje-tracos">${tracosTexto}</p>
           ${c.invalido ? `<p class="sim-traje-aviso" role="alert">Traje inválido: ${c.motivosInvalidos.map(escapar).join("; ")}.</p>` : ""}
           ${c.itens.length ? `<p class="sim-traje-nota">Qualidades:</p><ul class="sim-traje-itens">${itens}</ul>` : ""}
@@ -1238,15 +1293,15 @@ function setupSimuladorTraje() {
             <h4>Defeitos (escolha primeiro)</h4>
             <ul>${caixasDefeitos}</ul>
             ${defeitosPersonalizados ? `<ul>${defeitosPersonalizados}</ul>` : ""}
-            <div class="sim-traje-personalizada">
-              <input type="text" placeholder="Defeito personalizado" data-campo="nome-defeito-personalizado" data-traje="${t.id}">
-              <button type="button" data-acao="adicionar-defeito-personalizado" data-traje="${t.id}">Adicionar defeito</button>
+            <div class="sim-traje-personalizada${t.qualidade === "comum" ? " sim-traje-opcao-bloqueada" : ""}"${t.qualidade === "comum" ? ` tabindex="0" data-tooltip="Comum não tem traços."` : ""}>
+              <input type="text" placeholder="Defeito personalizado" data-campo="nome-defeito-personalizado" data-traje="${t.id}"${t.qualidade === "comum" ? " disabled" : ""}>
+              <button type="button" data-acao="adicionar-defeito-personalizado" data-traje="${t.id}"${t.qualidade === "comum" ? " disabled" : ""}>Adicionar defeito</button>
             </div>
             ${avisoLocal(`${t.id}:defeito-personalizado`)}
             <h4>Qualidades</h4>
             <ul>${caixas}</ul>
             ${personalizadas ? `<ul>${personalizadas}</ul>` : ""}
-            <div class="sim-traje-personalizada${podeQualidade ? "" : " sim-traje-opcao-bloqueada"}"${podeQualidade ? "" : ` tabindex="0" data-tooltip="Até Superior, escolha um defeito antes de adicionar outra qualidade."`}>
+            <div class="sim-traje-personalizada${podeQualidade ? "" : " sim-traje-opcao-bloqueada"}"${podeQualidade ? "" : ` tabindex="0" data-tooltip="${escapar(motivoEconomiaQualidade(t) ?? "")}"`}>
               <input type="text" placeholder="Qualidade personalizada" data-campo="nome-personalizada" data-traje="${t.id}"${podeQualidade ? "" : " disabled"}>
               <input type="number" min="0" max="20" value="4" data-campo="pv-personalizada" data-traje="${t.id}" aria-label="PV mínimo da qualidade personalizada"${podeQualidade ? "" : " disabled"}>
               <button type="button" data-acao="adicionar-personalizada" data-traje="${t.id}"${podeQualidade ? "" : " disabled"}>Adicionar</button>
@@ -1354,8 +1409,7 @@ function setupSimuladorTraje() {
       alterada = false;
     } else if (acao === "adicionar-personalizada" && traje) {
       if (!podeAdicionarQualidade(traje)) {
-        aviso =
-          "Até Superior, escolha um defeito antes de adicionar outra qualidade.";
+        aviso = motivoEconomiaQualidade(traje) ?? "";
       } else {
         const nome = raiz
           .querySelector<HTMLInputElement>(
@@ -1398,6 +1452,11 @@ function setupSimuladorTraje() {
     } else if (acao === "remover-personalizada" && traje) {
       traje.personalizadas.splice(Number(alvo.dataset.indice), 1);
     } else if (acao === "adicionar-defeito-personalizado" && traje) {
+      if (traje.qualidade === "comum") {
+        aviso = "Comum não tem traços.";
+        render();
+        return;
+      }
       const nome = raiz
         .querySelector<HTMLInputElement>(
           `[data-campo="nome-defeito-personalizado"][data-traje="${id}"]`,
@@ -1423,11 +1482,9 @@ function setupSimuladorTraje() {
         traje.defeitosPersonalizados.push(nome);
       }
     } else if (acao === "remover-defeito-personalizado" && traje) {
-      if (
-        traje.qualidade !== "extraordinario" &&
-        contarQualidades(traje) > contarDefeitos(traje) - 1
-      ) {
-        aviso = "Remova uma qualidade antes de tirar este defeito.";
+      const motivoNaoSai = defeitoNaoPodeSair(traje);
+      if (motivoNaoSai) {
+        aviso = motivoNaoSai;
       } else {
         traje.defeitosPersonalizados.splice(Number(alvo.dataset.indice), 1);
       }
@@ -1515,18 +1572,10 @@ function setupSimuladorTraje() {
     if (acao === "nome" && traje) traje.nome = alvo.value;
     else if (acao === "nt" && traje) traje.nt = Number(alvo.value);
     else if (acao === "qualidade-traje" && traje) {
-      const nova = alvo.value as QualidadeTraje;
-      if (
-        nova !== "extraordinario" &&
-        contarQualidades(traje) > contarDefeitos(traje)
-      ) {
-        aviso =
-          "Até Superior, qualidades não passam defeitos: remova qualidades ou adicione defeitos antes de sair de Extraordinário.";
-        avisosLocais.set(`${id}:qualidade-traje`, aviso);
-      } else {
-        avisosLocais.delete(`${id}:qualidade-traje`);
-        traje.qualidade = nova;
-      }
+      // Trocar a qualidade vale sempre; sanearTraje remove no render os
+      // traços incompatíveis com a nova economia (#554).
+      avisosLocais.delete(`${id}:qualidade-traje`);
+      traje.qualidade = alvo.value as QualidadeTraje;
     } else if (acao === "qualidade" && traje) {
       const qid = alvo.dataset.qualidade as string;
       const marcada = (alvo as HTMLInputElement).checked;
@@ -1548,9 +1597,7 @@ function setupSimuladorTraje() {
         !podeAdicionarQualidade(traje, vagasDaQualidade(traje, qid))
       ) {
         aviso =
-          vagasDaQualidade(traje, qid) === 2
-            ? "O primeiro Nível de Ocultação conta a compra básica + o nível: até Superior, escolha 2 defeitos livres antes."
-            : "Até Superior, escolha um defeito antes de outra qualidade.";
+          motivoEconomiaQualidade(traje, vagasDaQualidade(traje, qid)) ?? "";
       } else {
         traje.qualidades = marcada
           ? [...new Set([...traje.qualidades, qid])]
@@ -1559,8 +1606,7 @@ function setupSimuladorTraje() {
     } else if (acao === "mascara-basica" && traje) {
       const marcada = (alvo as HTMLInputElement).checked;
       if (marcada && !temMascaraBasica(traje) && !podeAdicionarQualidade(traje)) {
-        aviso =
-          "Até Superior, escolha um defeito antes de outra qualidade.";
+        aviso = motivoEconomiaQualidade(traje) ?? "";
       } else if (!marcada && temNivelMascara(traje)) {
         aviso =
           "A máscara básica está incluída pelo Nível de Ocultação escolhido; remova os níveis para tirá-la.";
@@ -1583,12 +1629,10 @@ function setupSimuladorTraje() {
         traje.qualidades.includes("escorregadio")
       ) {
         aviso = "Com Pegada não pode ser adquirido junto com Escorregadio.";
-      } else if (
-        !marcado &&
-        traje.qualidade !== "extraordinario" &&
-        contarQualidades(traje) > contarDefeitos(traje) - 1
-      ) {
-        aviso = "Remova uma qualidade antes de tirar este defeito.";
+      } else if (marcado && traje.qualidade === "comum") {
+        aviso = "Comum não tem traços.";
+      } else if (!marcado && defeitoNaoPodeSair(traje)) {
+        aviso = defeitoNaoPodeSair(traje) ?? "";
       } else {
         traje.defeitos = marcado
           ? [...new Set([...traje.defeitos, did])]
@@ -1619,7 +1663,7 @@ function setupSimuladorTraje() {
       );
       if (pedidas > maximo)
         aviso =
-          "Cada compra conta como qualidade: até Superior, escolha um defeito antes de outra compra.";
+          "Cada compra conta como qualidade: em Superior, escolha um defeito antes de outra compra.";
     } else if (acao === "tipo-resistente" && traje) {
       traje.tiposResistente[Number(alvo.dataset.indice)] = alvo.value;
     } else if (alvo.dataset.valor) {
