@@ -36,6 +36,10 @@
  * Improvisado/Comum e Durabilidade não mudam aqui (decisão/sem fonte
  * para cálculo próprio no simulador).
  *
+ * Computador Portátil (#527, 2026-12-17): qualquer NT, PV mínimo 8;
+ * IA assistente é segunda compra (PV mínimo 10, exige o computador,
+ * bloqueada sem ele e removida junto), contando 2 qualidades no total.
+ *
  * Cinto de Utilidades (#526, 2026-12-17): qualidade nova do catálogo,
  * qualquer NT, PV mínimo 3, uma compra — entra na economia como as outras.
  *
@@ -59,6 +63,8 @@ interface QualidadeCatalogo {
   efeito: string;
   ntMin?: number;
   ntMax?: number;
+  /** Compra que exige outra qualidade do catálogo antes (#527: IA exige o computador). */
+  exigeId?: string;
 }
 
 interface QualidadePersonalizada {
@@ -307,6 +313,24 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     efeito:
       "Até 4 itens de Volume 0 declarados antes da cena; sacar ou guardar um item do cinto usa SAQUE RÁPIDO (Reação), mesmo não sendo arma leve. Não concede item, não oculta nada e não muda Volume nem carga. Uma compra só.",
   },
+  {
+    id: "computador-portatil",
+    nome: "Computador Portátil",
+    pvWiki: 8,
+    requisito: "qualquer NT",
+    efeito:
+      "Computação embarcada offline: banco de dados local, cálculos, registro e interface com os equipamentos do traje. Não dá B nem D; comunicação e internet não vêm inclusas. Uma compra só.",
+  },
+  {
+    id: "computador-ia-assistente",
+    nome: "IA assistente",
+    grupo: "Computador Portátil",
+    pvWiki: 10,
+    requisito: "qualquer NT, com Computador Portátil",
+    efeito:
+      "Segunda compra: organiza e cruza dados já disponíveis, monitora sensores do traje e executa rotinas pré-programadas. Não rola pelo personagem, não concede B/D e não transforma B em D.",
+    exigeId: "computador-portatil",
+  },
 ];
 
 const DEFEITOS_WIKI: DefeitoCatalogo[] = [
@@ -507,6 +531,8 @@ function motivoBloqueioQualidade(
     return `Não pode ser escolhida neste NT: requisito ${cat.requisito} (NT atual ${traje.nt}).`;
   if (cat.id === "escorregadio" && traje.defeitos.includes("com-pegada"))
     return "Não pode ser escolhida junto com Com Pegada.";
+  if (cat.exigeId && !traje.qualidades.includes(cat.exigeId))
+    return "Exige Computador Portátil: escolha ele antes desta compra.";
   const vagas = vagasDaQualidade(traje, cat.id);
   if (!podeAdicionarQualidade(traje, vagas))
     return vagas === 2
@@ -544,6 +570,7 @@ function sanearTraje(traje: TrajeSim): void {
     if (!cat || !requisitoNtOk(cat, traje.nt)) return false;
     if (id === "escorregadio" && traje.defeitos.includes("com-pegada"))
       return false;
+    if (cat.exigeId && !traje.qualidades.includes(cat.exigeId)) return false;
     return true;
   });
   traje.defeitos = traje.defeitos.filter((id) => {
@@ -569,6 +596,11 @@ function sanearTraje(traje: TrajeSim): void {
       traje.personalizadas.pop();
     } else break;
   }
+  // Se a economia tirou a compra exigida, a dependente sai junto (#527).
+  traje.qualidades = traje.qualidades.filter((id) => {
+    const cat = CATALOGO_WIKI.find((q) => q.id === id);
+    return !cat?.exigeId || traje.qualidades.includes(cat.exigeId);
+  });
 }
 
 function calcularTraje(traje: TrajeSim, valores: ValoresSim): TrajeCalculado {
