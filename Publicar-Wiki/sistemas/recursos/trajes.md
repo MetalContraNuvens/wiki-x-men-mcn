@@ -73,10 +73,12 @@ A lista de traços está em [[sistemas/recursos/qualidades-e-defeitos-de-traje|Q
 
 O custo de um traje é o maior PV mínimo entre o NT (já com os ajustes da qualidade e dos defeitos do traje) e as qualidades dele. Para acumular vários trajes, **para cada 2 trajes com o mesmo custo, aumenta-se 1 de PV** para sustentar os dois. Exemplo: quem tiver 2 trajes de PV 7 (considerando NT e qualidades) precisa ter PV 8 para sustentar os 2. Traje de custo menor que o maior não aumenta o PV, e os pares se acumulam: 4 trajes do mesmo custo aumentam 2 de PV.
 
+Para montar trajes e descobrir o PV necessário, use o [[sistemas/recursos/simulador-de-traje|Simulador de Traje]].
+
 ## Poderes de traje
 
 Trajes podem ter "poderes" — voar, imunidades, superforça. Isso custa muito além de PV: é necessário adquirir estes poderes para o traje através de legados (assim como é feito para adquirir poderes mutantes).
 
 ## Navegação
 
-[[sistemas/recursos/index|Recursos]] · [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] · [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]] · [[sistemas/index|Sistemas]]
+[[sistemas/recursos/index|Recursos]] · [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] · [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]] · [[sistemas/recursos/simulador-de-traje|Simulador de Traje]] · [[sistemas/index|Sistemas]]

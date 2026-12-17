@@ -112,4 +112,4 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 
 ## Navegação
 
-[[sistemas/recursos/index|Recursos]] · [[sistemas/recursos/trajes|Sistema de Trajes]] · [[sistemas/index|Sistemas]]
+[[sistemas/recursos/index|Recursos]] · [[sistemas/recursos/trajes|Sistema de Trajes]] · [[sistemas/recursos/simulador-de-traje|Simulador de Traje]] · [[sistemas/index|Sistemas]]
