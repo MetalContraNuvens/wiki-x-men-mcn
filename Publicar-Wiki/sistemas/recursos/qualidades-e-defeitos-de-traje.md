@@ -98,7 +98,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > - **Câmera:** grava imagem, som e os recursos das [[#visões-especiais|Visões Especiais]] do traje. **PV mínimo:** 6.
 > - **Projetor:** exibe os dados do computador e adiciona [Modificador Situacional](/sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di) em testes de [Convencer](/sistemas/resolucao-de-cenas/intriga#convencer). **PV mínimo:** 7.
 > - **GPS:** +1D em testes de Sobrevivência com Orientar para cada 3 PV. **PV mínimo:** 7.
->
+
 > [!note]- Defeitos de traje
 >
 > ### Chamativo
