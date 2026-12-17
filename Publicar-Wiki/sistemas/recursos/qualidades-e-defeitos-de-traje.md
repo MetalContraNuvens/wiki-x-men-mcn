@@ -89,7 +89,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > ### Cinto de Utilidades
 >
 > Bolsos e presilhas no traje para itens pequenos à mão. 
-> **Sistema:** numa única ação de [[sistemas/resolucao-de-cenas/combate#saque-rápido|⚔ SAQUE RÁPIDO]], saca um item de Volume 0 a mais. Compra única. **Requisito:** qualquer NT. **PV mínimo:** 3.
+> **Sistema:** numa única ação de [[sistemas/resolucao-de-cenas/combate#saque-rápido|⚔️ SAQUE RÁPIDO]], saca um item de Volume 0 a mais. Compra única. **Requisito:** qualquer NT. **PV mínimo:** 3.
 >
 > ### Computador Portátil
 >
