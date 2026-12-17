@@ -137,7 +137,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 - Na mesma manhã, em Heywood: Greeze conduz Joane Aux pelo tempo congelado (Dong-Jing) para recuperar a câmera de Mag Mendoza e planejar a infiltração fotográfica no Mosteiro.
 - Nala entra no sonho do Senhor X, é designada para missão médica solo em Pacífica e convence [[personagens/npcs/santorua|Santorua]] a visitar Bastien na X-Corp.
 
-### [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de mundos distintos]] — 02/12/2026
+### [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de Mundos Distintos]] — 02/12/2026
 
 - O grupo invade uma abadia improvisada e resgata Eva, noviça mantida prisioneira há mais de um mês, revelada como mutante.
 - No nivelamento conduzido por Lin Mei, Eva (a Mímica) mostra corpo elástico e regeneração rápida.
