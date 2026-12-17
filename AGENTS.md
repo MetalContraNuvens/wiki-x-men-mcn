@@ -31,6 +31,14 @@ Todo o conteúdo em `Publicar-Wiki/` é destinado aos jogadores. Não incluir se
 - A ambientação acompanha uma cronologia móvel: 1997 é o começo da campanha, não seu limite. Coronado City é o nome da cidade antes da morte de Richard Night; depois, ela se chama Night City.
 - O conteúdo deve refletir apenas material público aprovado pelo Narrador.
 
+## Padrão de transcrição de sessão (#480)
+
+Toda página de sessão com transcrição publicada nasce com três camadas:
+
+- **Tag no início da linha:** `[?] Nome:` marca atribuição de falante provável, sem certeza; `[off] Nome:` marca fala fora de cena. Fala com as duas: `[off] [?] Nome:`. Nunca `Nome (?):`.
+- **Nota metodológica modular:** callout `> [!note] Nota metodológica` logo abaixo de `## Transcrição`, fora do bloco `<details>`. Base (pós-processada por IA, saneamento) + atribuição (S01: fonte só YouTube, toda atribuição inferida mesmo sem tag; S02: nome sem tag é a atribuição da fonte) + sentença de loop só em episódio classificado no inventário do resgate (#384–#390 e consolidado), com redação por classe (`resgatado` × `resgatado-parcial` × `inconclusivo`), nunca presumida + sentença `[off]` só onde há `[off]`.
+- **Frontmatter de estado:** `transcricao_atribuicao: fonte|inferida`, `transcricao_loop: nao-detectado|resgatado|resgatado-parcial|inconclusivo`, `transcricao_off: sim|nao`. `nao-detectado` significa sem loop no inventário, não garantia de ausência.
+
 ## Precedência da verdade
 
 1. Sessão mais recente (`SxxEyy`), vinda do NBLM (publicada em `Publicar-Wiki/Sessões/`).
