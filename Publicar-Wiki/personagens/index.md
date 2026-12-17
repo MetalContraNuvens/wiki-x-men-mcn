@@ -22,6 +22,7 @@ Protagonistas da campanha, com as lores liberadas para leitura na wiki.
 Personagens não jogadores com página na wiki.
 
 - [[personagens/npcs/bart|Bart]]
+- [[personagens/npcs/bastien-valois|Bastien Valois]]
 - [[personagens/npcs/elastic-girl|Elastic Girl]]
 - [[personagens/npcs/graves|Graves]]
 - [[personagens/npcs/inkeyes|Inkeyes]]

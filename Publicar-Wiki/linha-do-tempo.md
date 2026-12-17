@@ -8,7 +8,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ## Navegação
 
-[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes/index|Facções]] · [[sessoes/index|Sessões]] · [[personagens/index|Personagens de Jogador]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]] · [[glossario|Glossário]]
+[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes/index|Facções]] · [[sessoes/index|Sessões]] · [[personagens/jogadores/index|Personagens de Jogador]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]] · [[glossario|Glossário]]
 
 ### [[sessoes/2a-temporada/s02e01|S02E01 - Renascimento]] — 29/05/2026
 
