@@ -504,7 +504,7 @@ aliases:
 >
 > - Representa cortes superficiais, contusões musculares e desgaste tecidual.
 > - Cada ponto de Ferimento reduz **3 pontos de Dano Líquido** (proporção 1:3).
-> - Ferimentos acumulam penalidades de desgaste que afetam o [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]], [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] e testes ativos.
+> - **Penalidade:** Cada Ferimento impõe **-1 em todos os testes e valores passivos**, incluindo o [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] e a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]].
 >
 > #### Barra de Lesões (Vigor - 1)
 >
@@ -512,6 +512,7 @@ aliases:
 > - Cada Lesão reduz **uma quantidade de Dano Líquido igual à graduação inteira de Vigor** do personagem (proporção 1:Vigor).
 > - **Penalidade Severa:** Cada Lesão ativa impõe **-1D em TODOS os testes ativos** e **-4 em todos os valores passivos** de Atributos e Especialidades.
 > - **Morte:** Ao acumular uma quantidade de Lesões igual à sua graduação no atributo **Vigor**, o personagem **MORRE IMEDIATAMENTE**.
+> - **Remoção:** Ferimentos e Lesões são removidos pela regra de [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]] — repouso, atividade, Pontos de Cura e cuidados médicos.
 >
 > ### Efeitos de Dano Especial por Tipo de Arma
 >

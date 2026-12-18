@@ -171,21 +171,23 @@ Células com — indicam que não há registro para aquele nível na tabela de o
 | Difícil (15) | Identifica doenças/venenos incomuns e se alguém sem lesões aparentes está morto | — | — |
 | Heroico (21) | Identifica doenças/venenos raros e há quanto tempo alguém está morto | — | — |
 
-### Cuidados
+### Tratar Ferimentos
 
 **Ferramenta:** Kit de primeiros socorros
 
 | Dificuldade | Descrição | Efeitos | Modificadores |
 | :--- | :--- | :--- | :--- |
 | Fácil (3) | Pressionar uma Lesão para interromper um sangramento em 1 turno / gs | — | — |
-| Rotineiro (6) | Cuidados de pacientes que passou o dia em repouso total | — | — |
-| Desafiador (9) | Cuidados de pacientes que passou o dia com atividades leves ou Lesão em repouso total | — | — |
-| Formidável (12) | Cuidados de pacientes que passou o dia em esforço intenso ou remover uma arma empalada | — | — |
+| Rotineiro (6) | Tratar Ferimentos de pacientes que passou o dia em repouso total | — | — |
+| Desafiador (9) | Tratar Ferimentos de pacientes que passou o dia com atividades leves ou Lesão em repouso total | — | — |
+| Formidável (12) | Tratar Ferimentos de pacientes que passou o dia em esforço intenso ou remover uma arma empalada | — | — |
 | Difícil (15) | Tratar Lesões por uma semana de pacientes em atividades leves | — | — |
 | Muito Difícil (18) | Extrair sangue causando quantidade exata de Ferimento/Lesão por sangria (min 0, max 1 / gs ) | — | — |
 | Heroico (21) | Tratar Lesões por uma semana de pacientes em esforço intenso | — | — |
 
-### Tratar Doença
+A dificuldade acima é a mesma do teste de recuperação do paciente, conforme a atividade dele no período. O efeito dos GS do médico — ignorar penalidades no teste do paciente, bônus excedente e encurtamento do intervalo da Lesão — está em [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
+
+### Tratar Doenças
 
 **Ferramenta:** Kit de primeiros socorros
 

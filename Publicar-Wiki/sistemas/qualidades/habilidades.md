@@ -140,7 +140,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Você conhece várias técnicas e remédios para ajudar seus pacientes._
 >
-> _Sistema:_ Ao rolar um teste de **Cura**, receba +1R1 igual a metade da sua graduação em **Cura**. Além disso aumente seu **Passivo** de **Diagnóstico** em um valor igual a sua graduação em **Conhecimento**. (**Passivo** de **Diagnóstico** é usado quando alguém tenta esconder um ferimento ou doença com um teste de Vigor com Mesclar).
+> _Sistema:_ Ao rolar um teste de **Cura**, receba +1R1 igual a metade da sua graduação em **Cura**. Além disso aumente seu **Passivo** de **Diagnóstico** em um valor igual a sua graduação em **Conhecimento**. (**Passivo** de **Diagnóstico** é usado quando alguém tenta esconder um ferimento ou doença com um teste de Vigor com Mesclar). O efeito dos GS desse teste na recuperação do paciente está em [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
 >
 > ### MILAGREIRO
 >
@@ -148,7 +148,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Você é capaz de salvar a vida de pacientes que seriam dados como mortos por qualquer curandeiro comum._
 >
-> _Sistema:_ Você pode transformar os **B**s em **D**s ao testar **Tratar Ferimentos** ou **Tratar Doenças**.
+> _Sistema:_ Você pode transformar os **B**s em **D**s ao testar **Tratar Ferimentos** ou **Tratar Doenças**. O efeito dos GS de Tratar Ferimentos na recuperação do paciente está em [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
 >
 
 > [!note]- 📚 Conhecimento
@@ -289,7 +289,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Você é excepcionalmente saudável e pode se recuperar de ferimentos com rapidez._
 >
-> _Sistema:_ Ao rolar um teste de **Vitalidade**, receba +1R1 igual a sua graduação na especialidade **Vitalidade**. Além disso, aumente seu **Passivo de Resistência** em um valor igual a sua graduação de **Atletismo**.
+> _Sistema:_ Ao rolar um teste de **Vitalidade**, receba +1R1 igual a sua graduação na especialidade **Vitalidade**. Além disso, aumente seu **Passivo de Resistência** em um valor igual a sua graduação de **Atletismo**. O teste de recuperação de Ferimentos e Lesões com Vitalidade está em [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
 >
 > ### RECUPERAÇÃO MILAGROSA
 >
@@ -297,7 +297,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Você consegue se recuperar de ferimentos graves sem ajuda de médicos._
 >
-> _Sistema:_ Você pode ignorar metade das penalidades dos **[[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]** (arredondado para cima) e uma **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]** (-1D) em seu teste de **Vigor com Vitalidade** para curar-se.
+> _Sistema:_ Você pode ignorar metade das penalidades dos **[[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]** (arredondado para cima) e uma **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]** (-1D) em seu **[[sistemas/resolucao-de-cenas/cura-e-recuperacao|teste de Vigor com Vitalidade]]** para curar-se.
 >
 
 > [!note]- 🔥 Vontade
