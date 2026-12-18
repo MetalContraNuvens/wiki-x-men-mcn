@@ -6,14 +6,7 @@ aliases:
   - "sistemas/resolução-de-cenas/cura-e-recuperação"
 ---
 
-Esta é a regra de remoção de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] e [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]]. Quem cura é o corpo do paciente, num teste de **Vigor com Vitalidade**; o médico, com o teste de **Cura**, anula penalidades nesse teste e pode encurtar o intervalo da recuperação de Lesão. As dificuldades por atividade também estão tabeladas em [[sistemas/resolucao-de-cenas/dificuldades-padrao#tratar-ferimentos|Dificuldades Padrão]].
-
-## Penalidades e limites
-
-- Cada [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimento]] impõe **−1 em todos os testes e valores passivos**. O máximo de Ferimentos acumulados é a graduação em Vigor, e cada Ferimento aceito reduz 3 pontos de Dano Líquido, como definido em [[sistemas/resolucao-de-cenas/combate|Combate]].
-- Cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] impõe **−1D em todos os testes ativos** e **−4 em todos os valores passivos**. Cada Lesão aceita reduz Dano Líquido igual à graduação em Vigor. Ao acumular Lesões em número igual ao Vigor, o personagem morre imediatamente.
-- As penalidades de Ferimentos e Lesões valem também nos testes de recuperação do próprio personagem. É essa espiral — quanto pior, pior rola para melhorar — que os cuidados médicos quebram.
-- [[sistemas/resolucao-de-cenas/combate#barra-de-saúde-3x-vigor|Saúde]] e [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] são sistemas vizinhos e não mudam: a Saúde volta com Recuperar o Fôlego e por inteiro minutos após o combate; estabilizar sangramento em cena segue a tabela de [[sistemas/resolucao-de-cenas/dificuldades-padrao#tratar-ferimentos|Dificuldades Padrão]] e não remove Lesão.
+Esta é a regra de remoção de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] e [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]]: quem cura é o corpo do paciente, num teste de **Vigor com Vitalidade**, e as penalidades dos Ferimentos e Lesões que ele carrega valem também nesse teste — é essa espiral que os cuidados médicos quebram.
 
 ## Atividade no período
 
@@ -48,13 +41,13 @@ A rolagem de cura de Lesão é um teste de **Vigor com Vitalidade** por período
 | Esforço intenso | 21 |
 
 - Cada GS gera **1 Ponto de Cura (PC)**. Ao rolar, enquanto houver 3 PC acumulados e Lesões restantes, gastar 3 PC remove 1 Lesão. PC não gasto acumula de um período para outro enquanto houver Lesão; curada a última Lesão, o PC restante zera, não fica guardado para a próxima.
-- Falha não gera PC. **Falha Crítica causa 1 Lesão adicional imediatamente**, com morte se o total igualar o Vigor.
+- Falha não gera PC. **Falha Crítica causa 1 Lesão adicional imediatamente**.
 - Com cuidados médicos durante o período, o médico faz o teste de Cura no início do período de cuidados, contra a dificuldade da atividade declarada para o paciente, e os GS dele encurtam o intervalo até a rolagem do paciente em **1 dia por GS, até o mínimo de 3 dias**: intervalo = 7 − GS dias, nunca abaixo de 3. Com 4 GS, por exemplo, o intervalo volta para três dias. Falha ou Falha Crítica do médico não encurta nada: intervalo de 7 dias.
 - Se os cuidados começarem no meio do período, o intervalo encurtado conta do início dos cuidados, sem passar da data original de 7 dias. Quebrar o regime declarado, com atividade acima da declarada, perde o encurtamento e a dificuldade do paciente passa a ser a da atividade real mais intensa do período.
 
 ## Cuidados médicos
 
-O médico não cura no lugar do corpo: quem cura continua sendo o Vigor com Vitalidade do paciente. O teste de **Cura** do médico, contra a mesma dificuldade do teste de recuperação do paciente, anula penalidades nesse teste e, com sucesso sobrando, empurra a rolagem.
+O teste de **Cura** do médico é contra a mesma dificuldade do teste de recuperação do paciente.
 
 **Tempo do médico:** cuidar de paciente só com Ferimentos toma algumas horas do dia e permite outras atividades. Cuidar de paciente com Lesão é tratamento intensivo em cada dia do período, e fazer qualquer outra coisa no mesmo dia custa **1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]]** ao médico. Cada paciente exige seu próprio teste e seu próprio tempo.
 
@@ -71,12 +64,12 @@ Resultado do teste de Cura do médico:
 
 - A escada é cumulativa. GS além do necessário para ignorar as penalidades presentes vira **+1B por GS excedente** no teste do paciente. Exemplo: paciente com 1 Lesão e nenhum Ferimento, médico com 4 GS — 2 GS cobrem a Lesão e os outros 2 viram +2B. Penalidade já ignorada por outro efeito, como [[sistemas/qualidades/habilidades#recuperação-milagrosa|RECUPERAÇÃO MILAGROSA]] ou veneno, não consome GS do médico; esse GS conta como excedente.
 - Os mesmos GS do médico valem para as duas coisas no período de Lesão: encurtar o intervalo e ignorar penalidades ou dar bônus na rolagem do paciente.
-- Os [[sistemas/resolucao-de-cenas/dificuldades-padrao#modificadores-de-ferramenta|modificadores de ferramenta]] valem no teste do médico: sem equipamento ou equipamento improvisado/baixa qualidade **+3** na dificuldade, qualidade comum **0**, superior ou extraordinário **−3**. É por aí que hospital e medicina moderna entram: equipamento melhor, mais GS, intervalo mais curto.
-- **Autocuidado não gera teste de Cura para si mesmo:** sem outro personagem cuidando, valem só o teste de Vigor com Vitalidade do paciente, suas penalidades e o intervalo de 7 dias na Lesão. Primeiros socorros em cena, como estancar sangramento e remover arma empalada, seguem as regras já publicadas.
+- Os [[sistemas/resolucao-de-cenas/dificuldades-padrao#modificadores-de-ferramenta|modificadores de ferramenta]] valem no teste do médico: é por aí que hospital e medicina moderna entram — equipamento melhor, mais GS, intervalo mais curto.
+- **Autocuidado não gera teste de Cura para si mesmo:** sem outro personagem cuidando, valem só o teste do paciente, suas penalidades e o intervalo de 7 dias na Lesão.
 
 ## Ferimento e Lesão ao mesmo tempo
 
-- São testes separados, cada um na sua cadência e dificuldade: Ferimento todo dia, Lesão ao fim do intervalo. Se caírem no mesmo dia, rolam os dois.
+- São testes separados; se caírem no mesmo dia, rolam os dois.
 - O médico faz um teste de Cura correspondente a cada teste de recuperação que assiste. No mesmo paciente e no mesmo dia, o cuidado dos Ferimentos está incluído no tratamento intensivo da Lesão, sem Fadiga adicional por isso.
 
 ## Exemplo trabalhado
