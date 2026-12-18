@@ -73,7 +73,7 @@ A lista de traços está em [[sistemas/recursos/qualidades-e-defeitos-de-traje|Q
 
 ## Vários trajes
 
-O custo de um traje é o maior PV mínimo entre o NT (já com os ajustes da qualidade e dos defeitos do traje) e as qualidades dele. Para acumular vários trajes, **para cada 2 trajes com o mesmo custo, aumenta-se 1 de PV** para sustentar os dois. Exemplo: quem tiver 2 trajes de PV 7 (considerando NT e qualidades) precisa ter PV 8 para sustentar os 2. Traje de custo menor que o maior não aumenta o PV, e os pares se acumulam: 4 trajes do mesmo custo aumentam 2 de PV.
+O custo de um traje é o maior PV mínimo entre o NT (já com os ajustes da qualidade e dos defeitos do traje) e as qualidades dele. **O PV mínimo exigido nunca fica abaixo de 1**: defeitos reduzem o custo, mas não tornam um traje gratuito. Para acumular vários trajes, **para cada 2 trajes com o mesmo custo, aumenta-se 1 de PV** para sustentar os dois. Exemplo: quem tiver 2 trajes de PV 7 (considerando NT e qualidades) precisa ter PV 8 para sustentar os 2. Traje de custo menor que o maior não aumenta o PV, e os pares se acumulam: 4 trajes do mesmo custo aumentam 2 de PV.
 
 Para montar trajes e descobrir o PV necessário, use o [[sistemas/recursos/simulador-de-traje|Simulador de Traje]].
 
