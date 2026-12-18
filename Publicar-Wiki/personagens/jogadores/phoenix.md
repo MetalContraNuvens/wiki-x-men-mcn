@@ -6,6 +6,8 @@ aliases:
   - "Phoenix"
 ---
 
+![Phoenix Wright Morgan — Renascimento, Volume II](../../imagens/personagens/jogadores/phoenix/hq-phoenix-renascimento-capa.jpg)
+
 <details>
 <summary>0–18 anos (1916–1934) — Origem</summary>
 
