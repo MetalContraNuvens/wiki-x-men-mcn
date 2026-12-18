@@ -53,8 +53,20 @@ function expandAncestorsForId(id: string) {
     window.scrollTo({ top: Math.max(0, y), behavior: "instant" as ScrollBehavior })
   }
   rolar()
-  for (const atraso of [150, 450]) {
+  // Retentativas de assentamento: na primeira carga, imagem/fonte ainda
+  // deslocam o layout depois da rolagem inicial e o pouso passa do título
+  // (#572). Repetir por mais tempo, mas nunca disputar com o usuário: se
+  // ele rolar manualmente, as retentativas param.
+  let usuarioRolou = false
+  const marcarRolagem = () => {
+    usuarioRolou = true
+  }
+  window.addEventListener("wheel", marcarRolagem, { passive: true, once: true })
+  window.addEventListener("touchmove", marcarRolagem, { passive: true, once: true })
+  window.addEventListener("keydown", marcarRolagem, { once: true })
+  for (const atraso of [150, 450, 1000, 2000]) {
     window.setTimeout(() => {
+      if (usuarioRolou) return
       const r = target.getBoundingClientRect()
       if (r.bottom < 0 || r.top > window.innerHeight || r.top < MARGEM_TOPO - 16) rolar()
     }, atraso)
