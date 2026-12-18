@@ -43,12 +43,20 @@ function expandAncestorsForId(id: string) {
   // antes da expansão. Rolagem instantânea (a suave do CSS disputava com a
   // animação de abertura do callout e parava no meio do caminho — #399) e
   // repetida após a expansão assentar, se o alvo ainda estiver fora da tela.
-  const rolar = () => target.scrollIntoView({ behavior: "instant" as ScrollBehavior })
+  // Margem acima do alvo: quando a âncora é um <span id> dentro do título
+  // de um callout (grupo de era, #572), pousar rente ao span corta a barra
+  // do grupo na borda superior da tela. Rolar para o alvo ficar abaixo da
+  // margem mantém a barra inteira visível.
+  const MARGEM_TOPO = 96
+  const rolar = () => {
+    const y = target.getBoundingClientRect().top + window.scrollY - MARGEM_TOPO
+    window.scrollTo({ top: Math.max(0, y), behavior: "instant" as ScrollBehavior })
+  }
   rolar()
   for (const atraso of [150, 450]) {
     window.setTimeout(() => {
       const r = target.getBoundingClientRect()
-      if (r.bottom < 0 || r.top > window.innerHeight) rolar()
+      if (r.bottom < 0 || r.top > window.innerHeight || r.top < MARGEM_TOPO - 16) rolar()
     }, atraso)
   }
 }
