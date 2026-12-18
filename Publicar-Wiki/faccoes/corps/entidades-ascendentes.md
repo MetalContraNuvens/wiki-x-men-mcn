@@ -8,12 +8,7 @@ Nem toda corporação de [[cenario|Coronado City]] pesa o mesmo. A escala corpor
 
 ## Megacorps
 
-As megacorporações citadas no [[cenario|Cenário]] tentam ampliar seu controle dentro da cidade. As tradicionais tratam mutantes como “[[faccoes/index|Ativos Biológicos]]” ou “Propriedade Intelectual”.
-
-- [[faccoes/corps/arasaka|Arasaka]] — megacorporação.
-- **[[faccoes/corps/militech|Militech]]**
-- **[[faccoes/corps/biotechnica|Biotechnica]]**
-- **[[faccoes/corps/petrochem|Petrochem]]**
+As megacorps estão descritas em [[faccoes/corps/index|Corps]].
 
 ## Ascendentes
 
