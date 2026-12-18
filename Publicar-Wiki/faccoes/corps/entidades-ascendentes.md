@@ -6,10 +6,6 @@ aliases: []
 
 Nem toda corporação de [[cenario|Coronado City]] pesa o mesmo. A escala corporativa tem três degraus: as **Megacorps** no topo; as **Corporações Ascendentes**, ou só **Ascendentes**, subindo e disputando virar megacorp; e, abaixo delas, o resto — empresa comum.
 
-## Megacorps
-
-As megacorps estão descritas em [[faccoes/corps/index|Corps]].
-
 ## Ascendentes
 
 Corporações de segundo escalão que preenchem os nichos que as Megacorps consideram infraestruturais ou puramente estéticos, mas que são vitais para a manutenção da cidade.
