@@ -596,7 +596,7 @@ aliases:
 >
 > ### Tabela de Qualidades de Armas e Armaduras (QA)
 >
-> | Atributo de Equipamento                                   |        Improvisado         |                                   Padrão                                   | Superior | Extraordinária |
+> | Atributo de Equipamento                                   |        Improvisado         |                                   Padrão                                   | Superior | Extraordinário |
 > | :-------------------------------------------------------- | :------------------------: | :------------------------------------------------------------------------: | :------: | :------------: |
 > | **Dano da Arma (A)**                                      |             -1             |                                     0                                      |    +1    |       +2       |
 > | **Modificador de Ataque**                                 |             -1             |                                     0                                      |    +1    |       +2       |

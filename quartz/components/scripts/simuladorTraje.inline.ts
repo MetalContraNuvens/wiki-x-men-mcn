@@ -1246,7 +1246,28 @@ function setupSimuladorTraje() {
         }));
         proximoId = trajes.reduce((maior, t) => Math.max(maior, t.id), 0) + 1;
       }
-      if (dados.valores) valores = { ...valoresDaWiki(), ...dados.valores };
+      if (dados.valores) {
+        // Merge profundo (#567): valores salvos antes de um traço novo
+        // entrar no catálogo não têm o id dele; o merge raso apagava os
+        // valores publicados dos traços novos (rótulo `undefined` e badge
+        // "valores editados" no carregamento). Cada mapa salvo é completado
+        // com os valores da wiki, preservando só o que foi editado.
+        const wiki = valoresDaWiki();
+        valores = {
+          ntPv: Array.isArray(dados.valores.ntPv)
+            ? wiki.ntPv.map((v, i) => dados.valores?.ntPv[i] ?? v)
+            : wiki.ntPv,
+          ajuste: { ...wiki.ajuste, ...(dados.valores.ajuste ?? {}) },
+          qualidadePv: {
+            ...wiki.qualidadePv,
+            ...(dados.valores.qualidadePv ?? {}),
+          },
+          defeitoPvMod: {
+            ...wiki.defeitoPvMod,
+            ...(dados.valores.defeitoPvMod ?? {}),
+          },
+        };
+      }
       alterada = dados.alterada === true;
     }
   } catch {

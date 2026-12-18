@@ -16,7 +16,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 - [[personagens/jogadores/dante|Dante]] é atacado por mendigos no cinturão industrial e vai ao Hospital Geral da Night Corp.
 - Phoenix chega ao hospital após o acidente; Avo causa confusão com a segurança. Dante intervém usando o crachá da [[faccoes/corps/arasaka|Arasaka]] e blefando sobre a identidade de Phoenix.
-- Phoenix contrata Dante como motorista pessoal ("Jarbas") e revela que Dante é mutante com Gen X inativo, encarregando Avo de ajudá-lo a despertar.
+- Phoenix contrata Dante como motorista pessoal ("Jarbas") e revela que Dante é mutante com Gene X inativo, encarregando Avo de ajudá-lo a despertar.
 
 ### [[sessoes/2a-temporada/s02e03|S02E03 - Propostas Opostas]] — 18/06/2026
 

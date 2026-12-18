@@ -7,8 +7,6 @@ aliases:
 
 Locais de [[cenario|Coronado City]] que aparecem nas sessões publicadas ou nos arquivos de cânone aprovados. Cada local traz uma descrição curta e a fonte indicada — a sessão publicada ou o arquivo de cânone aprovado. Nenhum local foi inventado e nenhum local está sem fonte.
 
-> **Lacuna:** as sessões S02E05–S02E16 ainda não estão publicadas e por isso os locais que só aparecem nelas não estão aqui. Serão acrescentados quando as sessões forem publicadas.
-
 ## Bairros e regiões
 
 - **Centro Corporativo** — Selva de aço, vidro e neon; cérebro comercial e tecnológico da cidade, dominado pela Praça de Tungstênio. Sede da [[faccoes/corps/x-corp|X-Corp]] ([[faccoes/corps/x-corp|Torre X]]), IBM, EBM e [[faccoes/index#humanity-first|Humanity First]]. Fontes: Dossiê Regiões; [[faccoes/corps/x-corp|X-CORP (Torre X)]]; [[glossario|Glossário]].
