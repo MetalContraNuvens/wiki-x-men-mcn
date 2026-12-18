@@ -6,6 +6,8 @@ aliases:
   - "Dante"
 ---
 
+![Capa arcano 2 rua](../../imagens/personagens/jogadores/dante/capa-arcano-2-rua.jpg)
+
 ## O Homem do Outdoor
 
 <details>
@@ -177,5 +179,3 @@ Dante manipula a [[poderes/forca-escarlate|Força Escarlate]] — a força entr�
 - [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de mundos distintos]]
 
 ![Capa arcano 2 bruxo](../../imagens/personagens/jogadores/dante/capa-arcano-2-bruxo.jpg)
-
-![Capa arcano 2 rua](../../imagens/personagens/jogadores/dante/capa-arcano-2-rua.jpg)
