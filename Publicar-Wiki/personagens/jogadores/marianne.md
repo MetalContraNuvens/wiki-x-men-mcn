@@ -40,9 +40,9 @@ Ela ainda carrega culpa por influenciar emoções. Ainda teme que as pessoas nun
 
 Marianne não quer controlar o mundo. Ela só quer existir nele — sem ser distorcida pelo olhar dos outros.
 
-## Fenômeno manipulado
+## Mutação
 
-Marianne manipula [[poderes/as-cores|As Cores]] — as cores do mundo carregadas de impulso emocional, e a tinta bio-emocional que pode ser extraída de alguém — através das técnicas da **Sinestesia Psico-Cromática** e da **Morfogênese Psico-Cromática**.
+Marianne é uma mutante. Sua mutação é [[poderes/as-cores|As Cores]] — as cores do mundo carregadas de impulso emocional, e a tinta bio-emocional que pode ser extraída de alguém —, que ela exerce através das técnicas da **Sinestesia Psico-Cromática** e da **Morfogênese Psico-Cromática**.
 
 ## Sessões em que aparece
 
