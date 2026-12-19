@@ -115,6 +115,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Inabilidade** — Tipo de Defeito de nível variável que prejudica ativo e passivo de forma mais leve (–1 graduação num atributo). [[sistemas/defeitos/sistema-de-desvantagens#inabilidade|Sistema de Desvantagens]]
 
 ### Desvantagens (catálogo)
+- **Altivez Pluvial - As Águas Celestiais (Nível III)** — A manifestação das Águas Celestiais exige uma postura solene, ritualística e orgulhosa que drena as capacidades de [[personagens/jogadores/mael|Mael]] de lidar com provocações mundanas e o torna refém das condições atmosféricas do ambiente. [[sistemas/defeitos/lista-de-desvantagens#altivez-pluvial-as-águas-celestiais|Lista de Desvantagens]]
 - **Alvo (Nível II)** — Você tem alcançado um nível considerável de influência, mas isso trouxe olhares indesejados. [[sistemas/defeitos/lista-de-desvantagens#alvo|Lista de Desvantagens]]
 - **Amnésia Dissociativa (Nível III)** — Perda repentina de memórias importantes, especialmente ligadas a eventos traumáticos. [[sistemas/defeitos/lista-de-desvantagens#amnésia-dissociativa|Lista de Desvantagens]]
 - **Anão (Nível III)** — Você tem estatura anormalmente baixa. [[sistemas/defeitos/lista-de-desvantagens#anão|Lista de Desvantagens]]
@@ -157,6 +158,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Piromaníaco (Nível III)** — Você sente uma compulsão perigosa e obsessiva por fogo, frequentemente colocando você e outros em risco. [[sistemas/defeitos/lista-de-desvantagens#piromaníaco|Lista de Desvantagens]]
 - **Protegido Indefeso (Nível I)** — Você carrega o fardo de proteger alguém que não pode cuidar de si. [[sistemas/defeitos/lista-de-desvantagens#protegido-indefeso|Lista de Desvantagens]]
 - **Psicopatia (Nível III)** — Você é incapaz de compreender ou se conectar emocionalmente com os outros devido a uma condição psicológica subjacente, como psicopatia ou falta de empatia. [[sistemas/defeitos/lista-de-desvantagens#psicopatia|Lista de Desvantagens]]
+- **Revolta de Mael - Ventos da Revolta (Nível III)** — A pressão emocional de [[personagens/jogadores/mael|Mael]] rompe sua contenção psicológica, tornando suas reações transparentes e vulneráveis a provocações. [[sistemas/defeitos/lista-de-desvantagens#revolta-de-mael-ventos-da-revolta|Lista de Desvantagens]]
 - **Saúde Fraca (Nível II)** — Você possui pouco empenho, ânimo ou fôlego. [[sistemas/defeitos/lista-de-desvantagens#saúde-fraca|Lista de Desvantagens]]
 - **Tímido (Nível II)** — Você teme ser o centro das atenções. [[sistemas/defeitos/lista-de-desvantagens#tímido|Lista de Desvantagens]]
 - **Transtorno Obsessivo-Compulsivo (Nível III)** — Pensamentos repetitivos e intrusivos que forçam comportamentos compulsivos. [[sistemas/defeitos/lista-de-desvantagens#transtorno-obsessivo-compulsivo|Lista de Desvantagens]]
@@ -182,10 +184,12 @@ Qualidades relacionadas a recursos, reputação e influência. Podem ser perdida
 - **Devoto** — Você acredita cegamente na Causa (seja Deus, a Evolução Mutante ou a Pureza Humana). [[sistemas/qualidades/fortuna#devoto|Qualidades Fortuna]]
 - **Diva** — Você não é apenas bonito; você acumulou admiradores que se inspiram em você. [[sistemas/qualidades/fortuna#diva|Qualidades Fortuna]]
 - **Executivo Chefe / Líder de Gangue / Líder de Família** — Você manda no pedaço. [[sistemas/qualidades/fortuna#executivo-chefe-líder-de-gangue-líder-de-família|Qualidades Fortuna]]
+- **Famoso** — Seu nome e rosto são reconhecidos em nichos específicos. [[sistemas/qualidades/fortuna#famoso|Qualidades Fortuna]]
 - **Ídolo Pop** — Você é uma estrela do show business. [[sistemas/qualidades/fortuna#ídolo-pop|Qualidades Fortuna]]
 - **Influenciador** — Você possui um público interessado no que você tem a dizer e que segue suas recomendações. [[sistemas/qualidades/fortuna#influenciador|Qualidades Fortuna]]
 - **Investidor** — Você vive de renda, ações da bolsa ou lavagem de dinheiro eficiente. [[sistemas/qualidades/fortuna#investidor|Qualidades Fortuna]]
 - **Juramentado** — Você fez um voto solene (Voto de Silêncio, Código Bushido, Juramento à Bandeira). [[sistemas/qualidades/fortuna#juramentado|Qualidades Fortuna]]
+- **Jurista** — Você é um mestre dos labirintos burocráticos e contratos predatórios de Coronado City. [[sistemas/qualidades/fortuna#jurista|Qualidades Fortuna]]
 - **Marginal** — Você conhece o idioma do asfalto sujo e as regras invisíveis de quem a cidade decidiu esquecer, onde o respeito é conquistado pela postura e não pelo título. [[sistemas/qualidades/fortuna#marginal|Qualidades Fortuna]]
 - **Médico** — Você é filiado a alguma corporação da Medical Row, como a TTI ou a Biotechnica, para exercer legalmente a medicina. [[sistemas/qualidades/fortuna#médico|Qualidades Fortuna]]
 - **Modelo** — Você trabalha como modelo em Coronado City, com contratos de moda, publicidade e mídia. [[sistemas/qualidades/fortuna#modelo|Qualidades Fortuna]]
