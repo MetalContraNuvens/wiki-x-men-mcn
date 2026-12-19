@@ -81,9 +81,9 @@ E outro que ele ainda não consegue consertar.
 No Castelo Vazio, ele tem controle
 Mas o Mundo fora de seu castelo... segue selvagem.
 
-## Fenômeno manipulado
+## Mutação
 
-Greeze acessa [[poderes/dong-jing|Dong-jing, o Castelo Vazio]] — a dimensão espelhada e inerte onde o tempo dilata até quase parar — através da técnica da **Sobreposição de Horizonte de Eventos**.
+Greeze é um mutante. Sua mutação acessa [[poderes/dong-jing|Dong-jing, o Castelo Vazio]] — a dimensão espelhada e inerte onde o tempo dilata até quase parar — através da técnica da **Sobreposição de Horizonte de Eventos**.
 
 ## Sessões em que aparece
 
