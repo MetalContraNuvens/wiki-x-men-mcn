@@ -31,9 +31,9 @@ aliases:
 >
 > Em maio de 1997, aos 21 anos, Alec retornou aos palcos com a banda. O show de comeback na Fundição Guilhotina não era apenas entretenimento, mas o manifesto de uma frequência viva prestes a abalar os alicerces de Coronado City. Alec respirou fundo, ajustou o figurino e caminhou em direção ao brilho do neon, pronto para soltar a primeira nota que mudaria a realidade para sempre.
 
-## Fenômeno manipulado
+## Mutação
 
-Alec manipula o [[poderes/mimetismo|Mimetismo]] — as assinaturas biológicas e emocionais dos outros, sua arquitetura fisiológica e seu sistema límbico — através das técnicas do **Mimetismo Empático** e da **Ressonância Límbica**.
+Alec é um mutante. Sua mutação é o [[poderes/mimetismo|Mimetismo]] — as assinaturas biológicas e emocionais dos outros, sua arquitetura fisiológica e seu sistema límbico —, que ele exerce através das técnicas do **Mimetismo Empático** e da **Ressonância Límbica**.
 
 ## Sessões em que aparece
 
