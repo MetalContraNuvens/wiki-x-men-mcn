@@ -14,6 +14,7 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 - [[sistemas/resolucao-de-cenas/testes|Testes]] — resolução de testes.
 - [[sistemas/resolucao-de-cenas/dificuldades-padrao|Dificuldades Padrão]] — exemplos de dificuldade por especialidade e modificadores de ferramenta.
 - [[sistemas/resolucao-de-cenas/combate|Combate]] — cenas de combate.
+- [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]] — remoção de Ferimentos e Lesões.
 - [[sistemas/resolucao-de-cenas/intriga|Intriga]] — cenas sociais e de influência.
 - [[sistemas/resolucao-de-cenas/dificuldade-super-heroica|Dificuldade Super-Heroica]] — dificuldades além do nível heroico.
 - [[sistemas/resolucao-de-cenas/sistema-de-gravidez|Sistema de Gravidez]] — gravidez e gestação.
@@ -34,6 +35,7 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 - [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] — padrão de vida e capital do personagem.
 - [[sistemas/recursos/trajes|Sistema de Trajes]] — trajes e armaduras do personagem.
 - [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]] — lista de traços de traje.
+- [[sistemas/recursos/simulador-de-traje|Simulador de Traje]] — monte trajes e descubra o PV necessário.
 
 ### Defeitos
 
