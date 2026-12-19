@@ -816,9 +816,9 @@ aliases:
 > Ficou olhando para o teto por um longo tempo.
 > Depois fechou os olhos e dormiu.
 
-## Fenômeno manipulado
+## Mutação
 
-Phoenix manifesta a [[poderes/tecnopatia|Tecnopatia]] na forma bioelétrica — a eletricidade em escala de milivolts que percorre neurônios, chips e placas, o alfabeto binário do silício — através da técnica da **Tecnopatia Bioelétrica** (tecnopatia por decifração de registradores).
+Phoenix é um mutante. Sua mutação é a [[poderes/tecnopatia|Tecnopatia]] na forma bioelétrica — a eletricidade em escala de milivolts que percorre neurônios, chips e placas, o alfabeto binário do silício —, que ele exerce através da técnica da **Tecnopatia Bioelétrica** (tecnopatia por decifração de registradores).
 
 ## Sessões em que aparece
 
