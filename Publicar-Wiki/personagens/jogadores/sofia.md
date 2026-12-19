@@ -80,9 +80,9 @@ Daniel e Sofia sempre tiveram aquela dinâmica clássica de irmãos: ele a provo
 
 ![Ficha de Sofia Holloway — Neon](../../imagens/personagens/jogadores/sofia/sofia-neon-ficha.jpg)
 
-## Fenômeno manipulado
+## Mutação
 
-Sofia manipula a [[poderes/dobra-dimensional|Dobra Dimensional]] — o tecido da realidade dobrado até dois pontos distantes se tocarem — através da técnica do **Portal Neon**.
+Sofia é uma mutante. Sua mutação é a [[poderes/dobra-dimensional|Dobra Dimensional]] — o tecido da realidade dobrado até dois pontos distantes se tocarem —, que ela exerce através da técnica do **Portal Neon**.
 
 ## Sessões em que aparece
 
