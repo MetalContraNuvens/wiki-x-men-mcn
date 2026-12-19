@@ -341,7 +341,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Exige Agilidade 4_
 >
 > _Sistema:_ Você pode substituir seu teste de Atletismo com Força por Agilidade com Rapidez ao Coagir alguém utilizando sua agilidade ao manipular objetos cortantes. Além disso, com 3 Graus de sucesso você pode fazer Intriga Rápida com Agilidade.
-> _Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-matria.travelrpg.com/p/qualidades-social.html), adaptado para X-Men 97 / Coronado City 1997._
 >
 > ### ARGUMENTADOR
 >
@@ -424,4 +423,4 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Sistema:_ Exibindo sua superioridade intelectual sobre seus oponentes, você pode fazer uma Intimidação rolando Astúcia com Intimidar.
 >
 ---
-_Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-matria.travelrpg.com/p/qualidades-social.html)_
+_Fonte: [Qualidades Social — Nove Reinos de Mátria](https://nove-reinos-de-matria.travelrpg.com/p/qualidades-social.html), adaptado para X-Men 97 / Coronado City 1997._
