@@ -74,7 +74,7 @@ Células com — indicam que não há registro para aquele nível na tabela de o
 | :--- | :--- | :--- | :--- |
 | Automático (0) | Lembrar de algo muito importante ou que foi muito marcante na sua vida | Recebe +1B ou +1D caso tenha 3+ graus de sucesso | — |
 | Rotineiro (6) | Lembrar de algo que faz parte da sua rotina ou de grande interesse no momento que ocorreu | — | — |
-| Difícil (15) | Lembrar de algo que você não deu importância no passado ou que ocorreu só algumas vezes | — | — |
+| Difícil (15) | Lembrar de algo ao qual você deu pouca importância no passado ou que ocorreu só algumas vezes | — | — |
 | Heroico (21) | Lembrar de algo pouco praticado no passado, irrelevante ou desinteressante | — | — |
 
 ## Atletismo
@@ -206,7 +206,7 @@ A dificuldade acima é a mesma do teste de recuperação do paciente, conforme a
 
 | Dificuldade | Descrição | Efeitos | Modificadores |
 | :--- | :--- | :--- | :--- |
-| Fácil (3) | Agir como você mesmo, dissimulando algum comportamento plausível mas não sincero | — | — |
+| Fácil (3) | Agir como você mesmo, dissimulando algum comportamento plausível | — | — |
 | Desafiador (9) | Dissimular emoções básicas com pequenos detalhes e com pouca complexidade emocional | — | — |
 | Difícil (15) | Assumir o papel de outra pessoa do mesmo gênero e status emulando alguns comportamentos simples | — | — |
 | Heroico (21) | Papéis com emoções complexas e contraditórias, motivações ocultas, de qualquer gênero ou status | — | — |
@@ -217,7 +217,7 @@ A dificuldade acima é a mesma do teste de recuperação do paciente, conforme a
 
 | Dificuldade | Descrição | Efeitos | Modificadores |
 | :--- | :--- | :--- | :--- |
-| Fácil (3) | Como alguém do mesmo status, gênero e características físicas semelhantes. Sem detalhes precisos | — | — |
+| Fácil (3) | Como alguém do mesmo status, gênero e características físicas semelhantes. Com detalhes vagos | — | — |
 | Desafiador (9) | Como alguém ou de status ou gênero distinto ou traços físicos diferentes. Com algum detalhe específico | — | — |
 | Difícil (15) | Como alguém ou de status ou gênero distinto ou traços físicos, mas não todos ao mesmo tempo | — | — |
 | Heroico (21) | Como alguém completamente diferente tanto em classe social, traços físicos detalhados e específicos | — | — |

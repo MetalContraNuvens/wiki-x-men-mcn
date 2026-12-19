@@ -8,7 +8,7 @@ aliases:
 
 Legado é o impacto que um personagem deixa no mundo e um registro para cada mudança na sua ficha. Reflete tanto as conquistas de um personagem quanto as falhas e momentos dramáticos que moldam sua história. Legados são ações memoráveis e significativas durante as sessões de jogo e podem ser usados para adquirir **Pontos de Destino (PD)**, **Experiência (XP)**, **[[sistemas/qualidades/index|Qualidades]] (Qd)** e **[[sistemas/defeitos/sistema-de-desvantagens|Defeitos]] (Df)**.
 
-Um momento só vira Legado se for memorável para a mesa. O que não é lembrado é parte do fluxo narrativo ordinário e não gera evolução de ficha.
+Um momento só vira Legado se for memorável para a mesa.
 
 > [!note]- CRITÉRIOS DE LEGADO
 >
@@ -32,7 +32,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > ### Feito Extraordinário (FE)
 >
-> Quando um evento desafia a compreensão comum, onde o limite entre o misterioso e o impossível se torna tênue. São momentos em que um personagem realiza algo que parece tocar o limiar do sobrenatural, seja por uma manifestação do [[gene-x|Gene X]] ainda não completamente compreendida ou por circunstâncias excepcionais que conspiram a seu favor.
+> Quando um evento desafia a compreensão comum, onde o limite entre o misterioso e o impossível se torna tênue. São momentos em que um personagem realiza algo que parece tocar o limiar do sobrenatural, seja por uma manifestação do [[gene-x|Gene X]] compreendida apenas em parte ou por circunstâncias excepcionais que conspiram a seu favor.
 >
 > ### Fracasso Catastrófico (FC)
 >
@@ -40,7 +40,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > ### Derrota Irreversível (DI)
 >
-> Quando o personagem falha em alcançar um grande objetivo pessoal, resultando em uma derrota que encerra sua jornada de forma devastadora. Esta derrota deve estar alinhada com os traços de personalidade do personagem, principalmente no que diz respeito a Objetivo e Motivação. O desfecho deve ser claro e definitivo, deixando o personagem com uma sensação de fracasso absoluto, acreditando que suas ações não foram suficientes para evitar o colapso.
+> Quando o personagem falha em alcançar um grande objetivo pessoal, resultando em uma derrota que encerra sua jornada de forma devastadora. Esta derrota deve estar alinhada com os traços de personalidade do personagem, principalmente no que diz respeito a Objetivo e Motivação. O desfecho deve ser claro e definitivo, deixando o personagem com uma sensação de fracasso absoluto, acreditando que suas ações foram insuficientes para evitar o colapso.
 >
 > ### Maldição Sombria (MS)
 >
@@ -48,7 +48,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > ### Meme (MM)
 >
-> Quando o personagem realiza uma ação inusitada, absurda ou cômica que foge completamente das expectativas dos outros jogadores, causando risos ou espanto generalizado. Esse momento, por mais trivial que possa parecer, acaba sendo lembrado e repetido dentro e fora do jogo, tornando-se parte da cultura da mesa. Um meme não precisa ser grandioso ou planejado, mas sua ressonância com os outros jogadores é o que o torna uma parte icônica da história do personagem, criando uma lembrança duradoura e muitas vezes inesperada.
+> Quando o personagem realiza uma ação inusitada, absurda ou cômica que foge completamente das expectativas dos outros jogadores, causando risos ou espanto generalizado. Esse momento, por mais trivial que possa parecer, acaba sendo lembrado e repetido dentro e fora do jogo, tornando-se parte da cultura da mesa. Grandiosidade e planejamento são dispensáveis para um meme; sua ressonância com os outros jogadores é o que o torna uma parte icônica da história do personagem, criando uma lembrança duradoura e muitas vezes inesperada.
 
 > [!note]- RECONHECIMENTO, PROPOSTA E ADJUDICAÇÃO
 >
@@ -112,7 +112,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > - **Primeira queima:** consequência grave — o personagem obtém o efeito desejado, mas sofre um revés significativo imediato (queda séria, perda de posição, exposição ao perigo, atraso significativo etc.).
 > - **Segunda queima:** consequência leve — o efeito acontece, mas acompanhado de um incômodo menor (tropeço, barulho, falha cômica, distração etc.).
-> - **Terceira queima:** consequência neutra — nenhum efeito negativo adicional ocorre.
+> - **Terceira queima:** consequência neutra.
 > - **Da quarta queima em diante:** efeitos positivos extras — além do benefício normal, o destino se inclina a favor do personagem, concedendo um bônus adicional definido pelo narrador (o oponente pode sofrer uma consequência leve, você receber uma vantagem circunstancial ou oportunidade narrativa etc.).
 >
 > Um Ponto de Destino queimado pode realizar qualquer um dos seguintes efeitos:
@@ -120,7 +120,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 > - Converter todos os **B**s em **D**s em um [[sistemas/resolucao-de-cenas/testes|teste]].
 > - Adicionar +5 ao resultado do seu teste.
 > - Conceder um grau de sucesso automático em um teste, como se você tirasse um resultado exatamente igual à Dificuldade.
-> - Remover todos os [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimentos]] (mas não [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|lesões]]) em um teste para curar ferimentos.
+> - Remover todos os [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimentos]], só ferimentos, em um teste para curar ferimentos.
 > - Quando você é derrotado em [[sistemas/resolucao-de-cenas/combate|combate]], decidir as consequências de sua derrota.
 > - Anular uma derrota de [[sistemas/resolucao-de-cenas/intriga|Intriga]].
 > - Transformar o teste bem-sucedido de outro personagem em uma falha ou uma falha em falha crítica.
@@ -183,11 +183,11 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 
 > [!note]- DURABILIDADE DO LEGADO
 >
-> Nem todo Legado dura para sempre; sua vigência persiste enquanto ele for lembrado pela mesa. A importância de um evento, e o impacto que ele deixou na história, determinam a longevidade do Legado.
+> Sua vigência persiste enquanto ele for lembrado pela mesa. A importância de um evento, e o impacto que ele deixou na história, determinam a longevidade do Legado.
 >
 > Na prática, para atribuir um novo Legado à ficha do personagem na forma de **XP**, **PD** ou **Qd**, é necessário que os Legados prévios que sustentam essa nova aquisição sejam relembrados. Por exemplo, se um jogador deseja usar um Legado para adicionar +30 XP e aumentar a habilidade Astúcia de nível 3 para 4, então o grupo deve recordar o Legado que anteriormente elevou a Astúcia para o nível 3. Outro exemplo: se um Legado é designado para conceder a qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]], que tem como requisito a qualidade [[sistemas/qualidades/sociais#carismático|Carismático]], que por sua vez exige Persuasão 3 e Enganação 3, então estes Legados devem ser evocados para validar a nova qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]].
 >
-> Quando um Legado é esquecido pela mesa, as modificações na ficha atribuídas a ele precisam ser sustentadas por um novo Legado ou são perdidas, refletindo a efemeridade das conquistas e falhas que não deixam uma marca duradoura na narrativa coletiva.
+> Quando um Legado é esquecido pela mesa, as modificações na ficha atribuídas a ele precisam ser sustentadas por um novo Legado ou são perdidas, refletindo a efemeridade das conquistas e falhas.
 
 ## Navegação
 

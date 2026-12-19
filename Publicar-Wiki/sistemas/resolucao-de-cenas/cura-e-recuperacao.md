@@ -73,4 +73,4 @@ Resultado do teste de Cura do médico:
 
 ## Exemplo trabalhado
 
-Paciente com 2 Lesões, em repouso total sob cuidados médicos. Dificuldade 9 para os dois. Médico com 4 GS: o intervalo até a rolagem do paciente cai de 7 para 3 dias; 3 GS ignoram a penalidade das 2 Lesões e o GS excedente dá +1B ao paciente. O paciente rola Vigor com Vitalidade contra 9 com +1B e sem as penalidades das Lesões, tira 2 GS e gera 2 PC. No período seguinte, com 1 GS ou mais, completa 3 PC e remove 1 Lesão, sobrando o PC excedente para a próxima.
+Paciente com 2 Lesões, em repouso total sob cuidados médicos. Dificuldade 9 para os dois. Médico com 4 GS: o intervalo até a rolagem do paciente cai de 7 para 3 dias; 3 GS ignoram a penalidade das 2 Lesões e o GS excedente dá +1B ao paciente. O paciente rola Vigor com Vitalidade contra 9 com +1B, tira 2 GS e gera 2 PC. No período seguinte, com 1 GS ou mais, completa 3 PC e remove 1 Lesão, sobrando o PC excedente para a próxima.

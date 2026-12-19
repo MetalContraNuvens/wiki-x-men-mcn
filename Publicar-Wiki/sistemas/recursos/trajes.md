@@ -7,7 +7,7 @@ aliases:
 
 ![Trajes do Eco](../../imagens/sistemas/recursos/trajes/trajes-eco.jpg)
 
-O traje não é apenas a proteção do personagem: mais do que [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]], ele define Volume, custo de acesso e o que a tecnologia pode — e não pode — fazer. A base é uma escala direta de 6 Níveis de Traje (NT); variações só ocorrem via defeitos e qualidade de Fortuna próprios para Trajes.
+O traje vai além da proteção do personagem: mais do que [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]], ele define Volume, custo de acesso e o alcance da tecnologia. A base é uma escala direta de 6 Níveis de Traje (NT); variações só ocorrem via defeitos e qualidade de Fortuna próprios para Trajes.
 
 ## Níveis de Traje (NT)
 
@@ -23,7 +23,7 @@ O traje não é apenas a proteção do personagem: mais do que [[sistemas/resolu
 - **NT:** numera os níveis de 0 a 5 e serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou faixa (ex.: traje silencioso só em NT 0 a 2).
 - **Nível de Traje:** nome de cada patamar na escala de NT 0 a 5.
 - **VA:** entra na [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|equação matriz de dano]] do sistema de combate.
-- **Volume:** efeito mecânico em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume|Regras de Carga e Volume]], não redefinido aqui.
+- **Volume:** efeito mecânico em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume|Regras de Carga e Volume]].
 - **PV:** [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para criar e manter o traje; manter o traje é sustentar o patamar, e quem cai abaixo do PV requisito não sustenta mais o traje naquele nível de qualidade: ele decai.
 
 ## Qualidade
@@ -67,13 +67,13 @@ Trajes podem ter qualidades e defeitos próprios. O peso dos traços é **1:1**:
 - **Superior:** saldo zero — cada qualidade é comprada com um defeito.
 - **Extraordinário:** pode ter defeitos, mas é possível adquirir qualidades além da quantidade de defeitos, através de Legados para adquirir Qualidades de Fortuna para o Traje.
 
-Qualidade de traje não aumenta o PV requisito do traje: o **PV mínimo** de uma qualidade é o patamar de [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] do personagem, desconectado do PV mínimo do NT — são patamares independentes e vale o maior dos dois. Um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra de PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade de PV mínimo 6, não o traje nem as outras qualidades. O PV mínimo dos NTs na tabela acima não muda.
+Qualidade de traje não aumenta o PV requisito do traje: o **PV mínimo** de uma qualidade é o patamar de [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] do personagem, desconectado do PV mínimo do NT — são patamares independentes e vale o maior dos dois. Um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra de PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade de PV mínimo 6.
 
 A lista de traços está em [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]].
 
 ## Vários trajes
 
-O custo de um traje é o maior PV mínimo entre o NT (já com os ajustes da qualidade e dos defeitos do traje) e as qualidades dele. **O PV mínimo exigido nunca fica abaixo de 1**: defeitos reduzem o custo, mas não tornam um traje gratuito. Para acumular vários trajes, **para cada 2 trajes com o mesmo custo, aumenta-se 1 de PV** para sustentar os dois. Exemplo: quem tiver 2 trajes de PV 7 (considerando NT e qualidades) precisa ter PV 8 para sustentar os 2. Traje de custo menor que o maior não aumenta o PV, e os pares se acumulam: 4 trajes do mesmo custo aumentam 2 de PV.
+O custo de um traje é o maior PV mínimo entre o NT (já com os ajustes da qualidade e dos defeitos do traje) e as qualidades dele. **O PV mínimo exigido nunca fica abaixo de 1**: defeitos reduzem o custo. Para acumular vários trajes, **para cada 2 trajes com o mesmo custo, aumenta-se 1 de PV** para sustentar os dois. Exemplo: quem tiver 2 trajes de PV 7 (considerando NT e qualidades) precisa ter PV 8 para sustentar os 2. Traje de custo menor que o maior não aumenta o PV, e os pares se acumulam: 4 trajes do mesmo custo aumentam 2 de PV.
 
 Para montar trajes e descobrir o PV necessário, use o [[sistemas/recursos/simulador-de-traje|Simulador de Traje]].
 

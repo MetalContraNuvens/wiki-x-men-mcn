@@ -5,13 +5,13 @@ aliases:
   - "Qualidades e Defeitos de Traje"
 ---
 
-As qualidades possuem um **PV mínimo** totalmente independente entre si e também quanto ao PV mínimo do NT no [[sistemas/recursos/trajes|Sistema de Trajes]]: o personagem precisa sustentar o maior deles para ter acesso a todos. Exemplo: um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra qualidade com PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade de PV mínimo 6, não o traje nem as outras qualidades.
+As qualidades possuem um **PV mínimo** totalmente independente entre si e também quanto ao PV mínimo do NT no [[sistemas/recursos/trajes|Sistema de Trajes]]: o personagem precisa sustentar o maior deles para ter acesso a todos. Exemplo: um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra qualidade com PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade de PV mínimo 6.
 
 > [!note]- Qualidades de traje
 >
 > ### Camuflado
 >
-> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para não serem notadas.
+> O traje se mistura ao ambiente: cores, textura e silhueta pensadas para passar despercebidas.
 >
 > **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo visual. Pode ser comprado separadamente de [[#silencioso|Silencioso]]; a acumulação na cena é a critério do narrador. **Requisito:** qualquer NT. **PV mínimo:** 2.
 >
@@ -50,7 +50,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > ### Escorregadio
 >
-> Superfície lisa, sem onde segurar. 
+> Superfície lisa, que escapa de qualquer pegada. 
 >
 > **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#️-libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#️-agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **PV mínimo:** 3.
 >
@@ -70,7 +70,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > Compartimentos que ocultam lâminas no traje. 
 >
-> **Sistema:** esta qualidade não compra uma arma — integra até duas armas brancas ao traje de forma discreta, e elas se retraem. Comprada junto com [[#garras|Garras]], as garras são retráteis; junto com uma arma adaptada ao traje (adagas, espadas), oculta essas armas. As lâminas são exatamente as armas da tabela de armas brancas; a qualidade só dá a capacidade de ocultá-las no traje. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
+> **Sistema:** integra até duas armas brancas ao traje de forma discreta, e elas se retraem. Comprada junto com [[#garras|Garras]], as garras são retráteis; junto com uma arma adaptada ao traje (adagas, espadas), oculta essas armas. As lâminas são exatamente as armas da tabela de armas brancas; a qualidade só dá a capacidade de ocultá-las no traje. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 >
 > ### Máscara
 >
@@ -105,11 +105,11 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > Reforço na blindagem calibrado para um único tipo de dano, escolhido na compra.
 >
-> **Sistema:** só contra esse tipo, o VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material — Volume e os demais valores não mudam. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **PV mínimo:** 4 nas duas primeiras compras, +1 PV a cada duas compras seguintes.
+> **Sistema:** só contra esse tipo, o VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material — Volume e os demais valores ficam como estão. Pode ser comprada mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **PV mínimo:** 4 nas duas primeiras compras, +1 PV a cada duas compras seguintes.
 >
 > ### Silencioso
 >
-> Materiais e articulações que não fazem barulho ao se mover.
+> Materiais e articulações que se movem em silêncio.
 >
 > **Sistema:** não dá B — conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som. Pode ser comprado separadamente de [[#camuflado|Camuflado]]; a acumulação na cena é a critério do narrador. **Requisito:** NT 0 a 2. **PV mínimo:** 3.
 >
@@ -136,7 +136,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > - **Scanner de frequências:** detecta transmissões, escutas e câmeras ativas. **PV mínimo:** 6.
 > - **Sensores biométricos:** lê sinais vitais ao alcance da visão. **PV mínimo:** 6.
 >
-> A lista não é fechada: outra visão específica pode ser comprada pelo mesmo padrão, com o PV mínimo definido na compra — ótica 4, eletrônica 5, tecnologia de elite 6.
+> A lista é aberta: outra visão específica pode ser comprada pelo mesmo padrão, com o PV mínimo definido na compra — ótica 4, eletrônica 5, tecnologia de elite 6.
 >
 
 > [!note]- Defeitos de traje

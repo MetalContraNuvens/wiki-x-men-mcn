@@ -43,7 +43,7 @@ Este sistema define como a gravidez entra em jogo: os limites de fertilidade, o 
 >
 > ### Meses 7 a 9
 >
-> Agora é evidente para qualquer um que a mulher está grávida: a barriga aparente é impossível de esconder e as roupas que ela usava antes talvez passem a não caber mais. Nesta fase, a mulher recebe **-1B nos testes físicos (exceto Vigor)**, pois o tamanho da barriga atrapalha completamente seus movimentos, e apenas poderá usar **metade do seu deslocamento normal**.
+> Agora é evidente para qualquer um que a mulher está grávida, com a barriga aparente. Nesta fase, a mulher recebe **-1B nos testes físicos (exceto Vigor)**, pois o tamanho da barriga atrapalha completamente seus movimentos, e apenas poderá usar **metade do seu deslocamento normal**.
 >
 > Esta fase é a mais segura para o feto e tem uma regra mais específica: no 7º e no 8º mês, ao receber 1 [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimento]], a mulher deverá fazer um teste de **Vigor com Resistência** de dificuldade **Rotineiro (6)** para cada nível de ferimento que receber, ou **Formidável (12)** para cada nível de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]. Caso falhe, acarretará o início do parto.
 
@@ -67,7 +67,7 @@ Este sistema define como a gravidez entra em jogo: os limites de fertilidade, o 
 >
 > ### Mortalidade infantil
 >
-> Muitas crianças não sobrevivem ao primeiro ano. O recém-nascido é um NPC de apenas **1 de Vigor** na ficha. A mãe (ou quem estiver cuidando) rola um teste de **Vigor com Diagnóstico** todos os dias e pode receber auxílio de outros personagens. A dificuldade depende da idade do bebê e do nível de cuidados que a criança recebeu (qualidade do berço, da alimentação, das roupas e da higiene):
+> Muitas crianças morrem antes de completar o primeiro ano. O recém-nascido é um NPC de apenas **1 de Vigor** na ficha. A mãe (ou quem estiver cuidando) rola um teste de **Vigor com Diagnóstico** todos os dias e pode receber auxílio de outros personagens. A dificuldade depende da idade do bebê e do nível de cuidados que a criança recebeu (qualidade do berço, da alimentação, das roupas e da higiene):
 >
 > | Período | Todos os cuidados possíveis | Cuidados parciais | Cuidados mínimos |
 > | :--- | :---: | :---: | :---: |

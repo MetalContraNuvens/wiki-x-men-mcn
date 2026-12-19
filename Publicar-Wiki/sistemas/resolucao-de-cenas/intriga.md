@@ -119,7 +119,7 @@ aliases:
 > | **1** | **Afetuoso** | **Persuasão** | Ama ou sente grande afeto pelo interlocutor. |
 > | **2** | **Amigável** | **Persuasão** | Considera o interlocutor um aliado próximo ou amigo. |
 > | **3** | **Afável** | **Persuasão** | Possui alguma consideração positiva pelo interlocutor. |
-> | **4** | **Indiferente** | **Persuasão ou Manipulação** | Sem opinião formada; postura neutra. |
+> | **4** | **Indiferente** | **Persuasão ou Manipulação** | Opinião indefinida; postura neutra. |
 > | **5** | **Desgostoso** | **Manipulação** | Possui desconfiança ou desapreço ("pé atrás"). |
 > | **6** | **Inamistoso** | **Manipulação** | Sente raiva, desprezo ou hostilidade declarada. |
 > | **7** | **Malicioso** | **Manipulação** | Ódio profundo, desejo de arruinar o interlocutor. |
@@ -150,7 +150,6 @@ aliases:
 > * **Função:** Intimidação física ostensiva. Substitui atributos de Influência pelo **Dano da Arma** empunhada.
 > * **Resultados por GS:**
 >   * <span class="gs-fc">Falha Crítica:</span> $-1B$ até o final da intriga.
->   * <span class="gs-f">Falha:</span> Sem efeito.
 >   * <span class="gs-1">1 GS:</span> Um grande machado é também um grande argumento. Você pode usar o Dano da Arma como Influência das Manobras que você utilizar.
 >   * <span class="gs-2">2 GS:</span> Quanto mais próximo do perigo, pior. Some seu Dano da Arma nos testes de Persuasão/Manipulação, mas a partir do alcance da sua arma, receba $-1$ para cada metro de distância do oponente (mín. 0).
 >   * <span class="gs-3">3 GS:</span> Os brutamontes podem oprimir os pequenos. Você pode fazer uma *Intriga Rápida com Atletismo*.
@@ -205,7 +204,7 @@ aliases:
 >   * <span class="gs-1">1 GS:</span> $+1\text{ DI}$ por Grau de Sucesso obtido.
 >   * <span class="gs-2">2 GS:</span> Aceita 1 ponto de [[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]] desvinculado dos seus Traços de Personalidade.
 >   * <span class="gs-3">3 GS:</span> Sempre que o interlocutor sofrer Falha Crítica ao tentar influenciá-lo, recupere toda a [[sistemas/resolucao-de-cenas/intriga#compostura|Compostura]].
->   * <span class="gs-4">4 GS:</span> Aceita [[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]] adicional sem relação com Traços de Personalidade.
+>   * <span class="gs-4">4 GS:</span> Aceita [[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]] adicional desvinculada dos Traços de Personalidade.
 >
 > ### Ponderar
 > * **Teste:** `Astúcia + Lógica` vs. Dificuldade por Perturbação Ambiental (Desafiador 9 a Heroico 21).
@@ -215,7 +214,7 @@ aliases:
 >   * <span class="gs-f">Falha:</span> Perde apenas o primeiro turno da intriga.
 >   * <span class="gs-1">1 GS:</span> Perde o primeiro turno; ganha $+2B$ em todos os testes de Manobras por GS.
 >   * <span class="gs-2">2 GS:</span> Obtém sacadas lógicas sobre o Diálogo atual.
->   * <span class="gs-3">3 GS:</span> Não perde o turno de ação; os dados Bônus ganhos podem exceder o teto padrão.
+>   * <span class="gs-3">3 GS:</span> Mantém o turno de ação; os dados Bônus ganhos podem exceder o teto padrão.
 >   * <span class="gs-4">4 GS:</span> Obtém sacadas lógicas abrangentes para além da cena; $+1D$ em todos os testes de Manobras.
 >
 > ### Tagarelar
@@ -271,8 +270,8 @@ aliases:
 > * **Efeitos por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
 >   * **1 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um mau negócio; cumprirá até encontrar a primeira oportunidade de abandonar o acordo.
 >   * **2 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera uma troca justa; só voltará atrás se descobrir fraude ou engano.
->   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um bom negócio; não desistirá da transação por reveses menores.
->   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um negócio excelente; justifica o acordo por motivos não citados na negociação.
+>   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um bom negócio; persistirá na transação apesar de reveses menores.
+>   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um negócio excelente; justifica o acordo por motivos além dos citados na negociação.
 >
 > ---
 >
@@ -301,12 +300,12 @@ aliases:
 >   * $+6$: Argumentos sustentados por provas físicas ou evidências irrefutáveis.
 >   * $+3$: Argumentos reforçam as crenças fundamentais do alvo.
 >   * $\text{DI}+3$: Argumentos enfraquecem as crenças fundamentais do alvo.
->   * $\text{DI}+6$: Argumentos não desqualificam as contraprovas que o alvo possui.
+>   * $\text{DI}+6$: Argumentos deixam intactas as contraprovas que o alvo possui.
 > * **Efeitos por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]] Sofrido:**
->   * **1 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Enxerga sentido parcial; segue a lógica até surgir a primeira variável não citada.
+>   * **1 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Enxerga sentido parcial; segue a lógica até surgir a primeira variável fora do argumento.
 >   * **2 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Acredita na razão das palavras; segue o raciocínio até que a lógica seja desacreditada.
 >   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Aceita a tese integralmente; mantém a posição até que cada ponto seja desconstruído.
->   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Apoia a posição ostensivamente e concede auxílio mesmo em pontos não debatidos na intriga.
+>   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Apoia a posição ostensivamente e concede auxílio mesmo em pontos além dos debatidos na intriga.
 >
 > ---
 >
@@ -375,7 +374,7 @@ aliases:
 >   * **1 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Encantado; mantém pudor e cortesia formal, oferecendo pequenas gentilezas.
 >   * **2 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Excitado; mantém tom formal, mas concede favores maiores em até 2 horas.
 >   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Entrega-se à atração; reduz o pudor ao nível Informal e aceita riscos moderados até o fim do dia.
->   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Apaixonado/Descontrolado; atua sob tom Animalesco, pronto para cumprir qualquer exigência sem hesitação até a noite seguinte.
+>   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Apaixonado/Descontrolado; atua sob tom Animalesco, pronto para cumprir qualquer exigência até a noite seguinte.
 >
 > ---
 >
@@ -492,7 +491,7 @@ aliases:
 > | **Desonesto** | Propensão a mentir, enganar ou trair acordos. | **Honesto** | Integridade absoluta, fala e age com verdade. |
 > | **Arrogante** | Orgulho desmedido, desvalorizando terceiros. | **Humilde** | Visão modesta quanto à própria importância. |
 > | **Preconceituoso** | Julgamento injusto e aversão a certos grupos. | **Justo** | Equidade e busca imparcial pelo que é certo. |
-> | **Bruto** | Comportamento insensível, rude e sem modos. | **Gentil** | Trata terceiros com afabilidade e consideração. |
+> | **Bruto** | Comportamento insensível, rude. | **Gentil** | Trata terceiros com afabilidade e consideração. |
 > | **Impiedoso** | Crueldade e ausência total de compaixão. | **Piedoso** | Misericórdia e facilidade em oferecer o perdão. |
 > | **Traiçoeiro** | Propenso a violar a confiança alheia por ganho. | **Devoto** | Lealdade inabalável a uma causa ou pessoa. |
 > | **Tolo** | Imprudência, inocência ou julgamento falho. | **Sábio** | Discernimento, prudência e vasto julgamento. |

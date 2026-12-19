@@ -42,7 +42,7 @@ Não desconte dinheiro. Apenas compare o PV.
 ### A. Gasto Trivial (PV do Item ≤ PV do Personagem - 2)
 
 - **Custo:** Zero.
-- **Descrição:** O personagem paga sem pensar. "Fica com o troco".
+- **Descrição:** O personagem paga despreocupadamente. "Fica com o troco".
 - _Exemplo:_ Um **PV 6** (Classe Média Alta) comprando um **Pager (PV 4)** para um informante ou pagando um **TTI Silver (PV 4)** para um amigo ferido.
 
 ### B. Gasto Significativo (PV do Item = PV do Personagem - 1 ou PV do Item = PV do Personagem)

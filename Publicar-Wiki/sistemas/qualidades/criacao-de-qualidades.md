@@ -16,9 +16,9 @@ Diretrizes de criação e evolução de qualidades e poderes mutantes (Gene X). 
 
 O sistema de Poderes Mutantes (Gene X) rege a manifestação de capacidades sobre-humanas no cenário. A criação e o desenvolvimento de qualquer dom mutante devem obedecer a um modelo funcional padronizado (**Delta-Design**), garantindo simetria mecânica, coerência narrativa e sustentabilidade do jogo.
 
-1. **A Lei da Compensação Fisiológica (Ancoragem do Dom):** Nenhuma mutação ocorre sem custo. Todo Poder Mutante nasce obrigatoriamente atrelado a uma **Desvantagem** (com até 3 Defeitos) que reflete o estresse físico, psicológico ou social causado pelo despertar do Gene X. A remoção ou atenuação dessa Desvantagem altera a estabilidade do poder.
-2. **O Princípio do Delta-Design (Herança Silenciosa):** A documentação de expansões ou níveis superiores de um poder só deve descrever o que foi adicionado/modificado com relação aos níveis anteriores, isto é, **não deve repetir** as regras já estabelecidos na Raiz (Nível 1) ou em qualquer outro nível anterior. O documento de cada nível superior declara exclusivamente o seu **Delta** (a modificação ou novidade mecânica). Tudo o que não for expressamente alterado continua regido estritamente pelas regras dos níveis anteriores.
-3. **Harmonização com o Sistema Base:** Poderes mutantes não criam subsistemas isolados. Eles utilizam a estrutura vigente de testes (`Atributo + Especialidade`), a economia de ações de combate/intriga (Ações Primárias, Secundárias, Reações, Foco, Saque, Fala) e as tabelas de referência de Dificuldade, Resolução por Graus de Sucesso (GS).
+1. **A Lei da Compensação Fisiológica (Ancoragem do Dom):** Todo Poder Mutante nasce obrigatoriamente atrelado a uma **Desvantagem** (com até 3 Defeitos) que reflete o estresse físico, psicológico ou social causado pelo despertar do Gene X. A remoção ou atenuação dessa Desvantagem altera a estabilidade do poder.
+2. **O Princípio do Delta-Design (Herança Silenciosa):** A documentação de expansões ou níveis superiores de um poder só deve descrever o que foi adicionado/modificado com relação aos níveis anteriores, isto é, **deve omitir** as regras já estabelecidas na Raiz (Nível 1) ou em qualquer outro nível anterior. O documento de cada nível superior declara exclusivamente o seu **Delta** (a modificação ou novidade mecânica). Alterações valem apenas quando expressas; o restante continua regido estritamente pelas regras dos níveis anteriores.
+3. **Harmonização com o Sistema Base:** Poderes mutantes operam integrados ao sistema base. Eles utilizam a estrutura vigente de testes (`Atributo + Especialidade`), a economia de ações de combate/intriga (Ações Primárias, Secundárias, Reações, Foco, Saque, Fala) e as tabelas de referência de Dificuldade, Resolução por Graus de Sucesso (GS).
 
 ---
 
@@ -38,7 +38,7 @@ Toda Raiz de Poder concede, para uma Especialidade central associada à sua mani
 - **Expansão de Limite de Dados:** +3 Dados adicionados ao limite de dados de idade para rolagens na especialidade-chave.
 - **Quebra de Teto (5º GS):** Permissão explícita para alcançar e aplicar os benefícios do 5º Grau de Sucesso (GS) em testes ativos da especialidade-chave.
 - **Bônus Fixo:** Bônus numérico fixo de +2 no resultado final de todas as rolagens ativas da especialidade-chave.
-- **Exclusividade dos Poderes:** apenas qualidades de Poderes concedem estes benefícios — o 5º GS e a expansão do teto de dados (+3, +7 ou +15). Nenhuma outra categoria de qualidade concede 5º GS ou expande o teto de dados.
+- **Exclusividade dos Poderes:** apenas qualidades de Poderes concedem estes benefícios — o 5º GS e a expansão do teto de dados (+3, +7 ou +15).
 
 ### 3. Mecânica de Execução Base
 
@@ -104,7 +104,7 @@ A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expan
     - **Não é incentivo de efeito:** ter mais dados e obter melhores resultados no teste. Se a graduação apenas melhora o resultado do teste de ativação, vale o patamar base. Ex.: o PROTETOR INSTANTÂNEO exige Lógica 3B (mesma especialidade da Raiz) — embora mais Lógica melhore o teste de Astúcia com Lógica, isso não é incentivo de efeito.
     - Exemplos de redução: LEVITAÇÃO AÉREA exige Voo 1B (diferente da Raiz, base 2B, menos 1 pelo incentivo); ÂNCORA ONÍRICA exige Manha 1B (diferente, base 2B, menos 1 pelo incentivo e pela transformação de B em D).
 - **Graduação irrelevante para o efeito:** quando elevar a graduação não torna o efeito mais forte, vale o patamar base, sem redução. Ex.: SONHO REPARADOR exige Convencer 2B — ter 3B ou 4B não alteraria o efeito, e o jogador não tem incentivo da própria qualidade para elevar Convencer.
-- **Mínimo 1:** qualidades que adicionam ou transformam a graduação (transformam B em D, transformam dados bônus em dados de teste, somam a graduação a um valor) exigem no mínimo 1B na graduação envolvida, para que o efeito sempre conceda um benefício e não precise prever o caso de 0B no texto. Ex.: Teimoso exige 1B em Dedicação — com 1B no mínimo, ele ganha 2 em Compostura.
+- **Mínimo 1:** qualidades que adicionam ou transformam a graduação (transformam B em D, transformam dados bônus em dados de teste, somam a graduação a um valor) exigem no mínimo 1B na graduação envolvida, para que o efeito sempre conceda um benefício. Ex.: Teimoso exige 1B em Dedicação — com 1B no mínimo, ele ganha 2 em Compostura.
 
 - **Exemplos fora de Poderes (Habilidades, Sociais e Fortuna):**
     - **Patamar inicial:** [[sistemas/qualidades/habilidades#ágil|ÁGIL]] exige Agilidade 4 e [[sistemas/qualidades/habilidades#astuto|ASTUTO]] exige Astúcia 4 — o patamar de atributo com que uma qualidade de Habilidade começa.
@@ -115,13 +115,13 @@ A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expan
 ### 5. Regra por Categoria: Raízes, Habilidades e Marciais
 
 - **A categoria determina a regra:** a categoria de uma qualidade determina qual regra de requisito se aplica a ela. As categorias relevantes incluem Qualidades de Poder, Herança, Habilidades e Marciais, entre outras.
-- **Duas raízes:** apenas Qualidades de Poder ou de Herança podem ter duas raízes, ou seja, exigir 2 qualidades diferentes como pré-requisito. As demais qualidades podem exigir mais de um atributo ou especialidade, mas nunca duas qualidades como requisito — a árvore de qualidades é linear (cada qualidade tem no máximo uma qualidade pré-requisito).
+- **Duas raízes:** apenas Qualidades de Poder ou de Herança podem ter duas raízes, ou seja, exigir 2 qualidades diferentes como pré-requisito. As demais qualidades podem exigir mais de um atributo ou especialidade — a árvore de qualidades é linear (cada qualidade tem no máximo uma qualidade pré-requisito).
 - **Habilidades:** começam com 4 de Atributo ou 2 de Especialidade (ou 1B quando há incentivo de graduação, conforme o item 4).
 - **Marciais:** exigem sempre, ao mesmo tempo, um Atributo e uma Especialidade. Começam com 4 de Atributo e 1B de Especialidade.
-- **Escalonamento por nível:** a partir do patamar inicial, todas as evoluções, quando pedem atributo ou especialidade, pedem um a mais do que o nível anterior pedia — mesmo quando "trocam" a especialidade ou o atributo. Ex.: em Marciais, DIPLOMATA CAUTELOSO exige Empático e Astúcia 5 — é nível 2 (exige uma qualidade de nível 1); mesmo que o nível 1 peça Empatia, o nível 2 mudar para Astúcia não impede que exija 5.
+- **Escalonamento por nível:** a partir do patamar inicial, todas as evoluções, quando pedem atributo ou especialidade, pedem um a mais do que o nível anterior pedia — mesmo quando "trocam" a especialidade ou o atributo. Ex.: em Marciais, DIPLOMATA CAUTELOSO exige Empático e Astúcia 5 — é nível 2 (exige uma qualidade de nível 1); mesmo que o nível 1 peça Empatia, o nível 2 muda para Astúcia e mantém a exigência de 5.
 
 - **Exemplos fora de Poderes (Habilidades, Sociais e Fortuna):**
-    - **Árvore linear:** [[sistemas/qualidades/fortuna#casca-grossa|CASCA GROSSA]] exige uma única qualidade prévia, [[sistemas/qualidades/fortuna#sinistro|SINISTRO]], além de atributo e especialidade; [[sistemas/qualidades/fortuna#técnico|TÉCNICO]] exige [[sistemas/qualidades/fortuna#ofício|OFÍCIO]] com Conduzir e Sobrevivência 5. Nenhuma das duas exige duas qualidades — duas raízes são exclusivas de Poder e Herança.
+    - **Árvore linear:** [[sistemas/qualidades/fortuna#casca-grossa|CASCA GROSSA]] exige uma única qualidade prévia, [[sistemas/qualidades/fortuna#sinistro|SINISTRO]], além de atributo e especialidade; [[sistemas/qualidades/fortuna#técnico|TÉCNICO]] exige [[sistemas/qualidades/fortuna#ofício|OFÍCIO]] com Conduzir e Sobrevivência 5. Duas raízes são exclusivas de Poder e Herança.
     - **Começo das Habilidades:** [[sistemas/qualidades/habilidades#ágil|ÁGIL]] começa no patamar de Atributo 4; [[sistemas/qualidades/habilidades#acrobata|ACROBATA]] ilustra o começo por 1B quando há incentivo de graduação.
     - **Exceções sem requisito:** [[sistemas/qualidades/habilidades#sortudo|SORTUDO]], [[sistemas/qualidades/habilidades#talentoso|TALENTOSO]] e [[sistemas/qualidades/fortuna#atraente|ATRAENTE]] não têm requisito algum — são exceções expressas, não modelo para qualidades novas.
 
@@ -141,11 +141,11 @@ Para evitar a poluição de novas qualidades na ficha quando o jogador deseja ap
 
 ## V. HORIZONTES DE EXPANSÃO
 
-Este capítulo reúne as mecânicas de expansão dos níveis avançados (Nível 2 e superiores) nas árvores de poderes mutantes. Tais mecânicas expandem os limites da ficha sem violar a estabilidade do sistema base.
+Este capítulo reúne as mecânicas de expansão dos níveis avançados (Nível 2 e superiores) nas árvores de poderes mutantes. Tais mecânicas expandem os limites da ficha.
 
 ### 1. Atribuição de Outras Especialidades (Multidisciplinaridade do Dom)
 
-Nenhum Poder Mutante está restrito a operar exclusivamente com a especialidade-chave definida em sua Raiz (Nível 1). Em níveis de evolução 2 ou superiores, o poder pode expandir seu escopo para abrigar **outras especialidades**, concedendo a elas os mesmos privilégios do Tríptico de Herança (+2 de Bônus Fixo no teste e +3 no Teto de Dados de Idade).
+Em níveis de evolução 2 ou superiores, o poder pode expandir seu escopo para abrigar **outras especialidades**, concedendo a elas os mesmos privilégios do Tríptico de Herança (+2 de Bônus Fixo no teste e +3 no Teto de Dados de Idade).
 
 - **Pré-requisitos de Aquisição:** Para que uma Qualidade de Expansão (Nível 2+) incorpore uma nova especialidade à árvore do poder, ela deve exigir obrigatoriamente, além da validação do nível anterior:
     1. Uma Qualidade Básica prévia que conceda bônus numérico fixo (+2) na especialidade pretendida (ex: `⚡ TALENTOSO` ou `🎭 CARISMÁTICO`); **OU**
@@ -161,7 +161,7 @@ Quando um personagem atinge patamares elevados de maestria ou canalização ener
 - **Teto Expandido Nível I (+7 no Teto):** Exige Nível 2 ou 3 do Poder + Atributo Requisito 6. O limite de dados de idade para rolagens com a especialidade-chave é ampliado de +3 para **+7 Dados**.
 - **Teto Expandido Nível II (+15 no Teto):** Exige Nível 3 ou 4 do Poder + Atributo Requisito 7. O limite de dados de idade atinge o patamar extraordinário de **+15 Dados**, reservado para manifestações de impacto geográfico ou cósmico.
 
-A expansão do teto de dados é exclusiva de qualidades de Poderes: nenhuma outra categoria de qualidade expande o teto de dados.
+A expansão do teto de dados é exclusiva de qualidades de Poderes.
 
 ---
 
@@ -182,4 +182,4 @@ No ecossistema do Gene X, a obtenção do 5º Grau de Sucesso (GS) ou picos mass
 
 - **Funcionamento:** Após a rolagem dos dados de um teste ativo de poder, o jogador possuidor de uma Qualidade de Controle pode optar por rerolar voluntariamente uma quantidade de dados que resultaram em **"6"**, com o objetivo de buscar intencionalmente resultados mais baixos para calibrar ou reduzir os Graus de Sucesso (GS) e atingir um patamar de efeito mais seguro e cirúrgico.
 - **Regra de Proporção Padrão:** O jogador pode rerolar até **+1R6 para cada 2 Dados de Teste (Ds) rolados** no teste original do poder.
-- **Efeito Prático:** A rerrolagem permite calibrar o resultado final após a visualização dos dados, evitando que um ataque, contenção, cura ou alteração de realidade transborde para uma catástrofe não intencionada pelo personagem.
+- **Efeito Prático:** A rerrolagem permite calibrar o resultado final após a visualização dos dados.

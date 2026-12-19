@@ -319,7 +319,7 @@ aliases:
 > | :------------------- | :--------------------: | :---------------------------------------------------------------------- |
 > | **IND Base**         | **12 / 9 / 6 / 3 / 0** | Base por Nível (Legião / Companhia / Tropa / Destacamento / Indivíduo). |
 > | **Origem Militar**   |       **+0 IND**       | Tropa profissional disciplinada.                                        |
-> | **Origem Civil**     |       **+3 IND**       | Recrutas e civis sem costume com rigor militar.                         |
+> | **Origem Civil**     |       **+3 IND**       | Recrutas e civis.                                                       |
 > | **Origem Criminosa** |       **+6 IND**       | Bandoleiros e mercenários avessos a ordens rígidas.                     |
 > | **Nível Verde**      |       **+3 IND**       | Unidades inexperientes e assustadiças.                                  |
 > | **Nível Treinado**   |       **+0 IND**       | Soldados regulares preparados para a guerra.                            |
@@ -617,7 +617,7 @@ aliases:
 > - **Furtivo:** +1D no Ataque e ignora a Percepção na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Inimigo Indefeso:** +1D no Ataque e ignora a Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Submerso:** -2D em Luta e -1D em Pontaria (impossível arremessar armas).
-> - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta (não afeta Pontaria).
+> - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta.
 > - **Falta de Treinamento:** -1B para cada nível de Treinamento exigido pela arma que o personagem não possuir.
 >
 > #### Modificadores de Dano

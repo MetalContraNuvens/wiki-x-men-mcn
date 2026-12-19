@@ -16,7 +16,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Exige Charme 1B_
 >
-> _Você consegue ser agradável até com quem não gosta muito._
+> _Você consegue ser agradável até com quem lhe desagrada._
 >
 > _Sistema:_ Sempre que você rolar um teste de Persuasão, receba +1R1 para cada graduação em Charme. Além disso, você pode influenciar com Persuasão mesmo quando estiver Desgostoso com o Interlocutor.
 >
@@ -162,7 +162,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Exige [[#impassível|Impassível]]_
 >
-> _Você conduz artimanhas sem deixar rastros, costurando pistas verdadeiras e falsas para manter seus aliados e inimigos na sombra._
+> _Você conduz artimanhas de forma imperceptível, costurando pistas verdadeiras e falsas para manter seus aliados e inimigos na sombra._
 >
 > _Sistema:_ Se alguém usar Lógica para desvendar uma trama que você está envolvido e não superar também sua Atuação Passiva, mesmo quando bem sucedido contra a dificuldade padrão para entender a trama, jamais ligará o esquema a você. Além disso, caso um jogador queime 1PD para passar neste teste, você pode fazer um teste Entrópico de Manipulação com Atuar para Negar os efeitos queima de um Ponto de Destino de outro personagem.
 >
@@ -256,7 +256,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Exige [[#empático|Empático]], Astúcia 5_
 >
-> _Você é guiado pela sua lógica e não pela suas emoções ao lidar com as pessoas. O que lhe da a clareza de prestar atenção a suas motivações e naturezas._
+> _Você é guiado pela sua lógica ao lidar com as pessoas. O que lhe da a clareza de prestar atenção a suas motivações e naturezas._
 >
 > _Sistema:_ Você pode rolar Astúcia com Empatia no lugar da Percepção com Empatia para Sentir Motivação ou qualquer outra iniciativa de intriga com Percepção com Empatia que não houver dificuldade situacional por visibilidade do interlocutor.
 >
@@ -266,7 +266,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você consegue determinar a personalidade de uma pessoa com base em suas ações._
 >
-> _Sistema:_ Você desvenda um traço de personalidade (motivação/objetivo/vicio/virtude) do interlocutor por grau de sucesso na iniciativa de [[#diplomata-cauteloso|Diplomata Cauteloso]]. A ordem que é revelado é a característica mais proeminente do interlocutor no Diálogo. Além disso, sempre que o oponente aceitar frustrações em uma intriga, você descobre o traço de personalidade que usado mesmo se ainda não havia sido revelado. Sempre que você souber todos os traços de personalidade de um interlocutor em uma intriga favorável a estes traços, ignore as Astúcia na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|DI]] do interlocutor.
+> _Sistema:_ Você desvenda um traço de personalidade (motivação/objetivo/vicio/virtude) do interlocutor por grau de sucesso na iniciativa de [[#diplomata-cauteloso|Diplomata Cauteloso]]. A ordem que é revelado é a característica mais proeminente do interlocutor no Diálogo. Além disso, sempre que o oponente aceitar frustrações em uma intriga, você descobre o traço de personalidade que usado, passando a conhecê-lo. Sempre que você souber todos os traços de personalidade de um interlocutor em uma intriga favorável a estes traços, ignore as Astúcia na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|DI]] do interlocutor.
 >
 
 > [!note]- 🔥 Vontade
@@ -282,7 +282,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Exige Vontade 4_
 >
-> _Você não se deixa afetar por gritaria, exaltação ou emoções afloradas._
+> _Você mantém a compostura diante de gritaria, exaltação ou emoções afloradas._
 >
 > _Sistema:_ Você sempre terá ao mínimo 3 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]], mesmo quando tratado de forma emocional ou animalesca.
 >
@@ -306,7 +306,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Exige [[#nervos-de-aço|Nervos de Aço]], Vontade 5_
 >
-> _Você não se deixa levar por retórica._
+> _Você permanece firme diante de retórica._
 >
 > _Sistema:_ Sua [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] não pode ser reduzida por Etiqueta ou qualquer outra forma.
 >
@@ -332,7 +332,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Exige Reputação 2B_
 >
-> _Você se orgulha de como é visto e não aceita que sua reputação seja manchada._
+> _Você se orgulha de como é visto e defende sua reputação._
 >
 > _Sistema:_ Você pode aceitar uma frustração por turno de intriga para resistir a influências de intriga, mesmo quando não for contrário aos seus traços de personalidade (motivação/objetivo/vicio/virtude), quando você acreditar que o resultado da intriga manchará sua reputação. Além disso você pode recuperar uma frustração sempre que reforçar sua reputação.
 >
@@ -411,7 +411,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Exige [[#respeitado|Respeitado]], Reputação 3B_
 >
-> _Você se orgulha de sua força e não aceita ser visto como um fraco._
+> _Você se orgulha de sua força e defende sua imagem de forte._
 >
 > _Sistema:_ Você pode aceitar uma frustração por turno de intriga para resistir a influências de intriga, mesmo quando não for contrário aos seus traços de personalidade (motivação/objetivo/vicio/virtude), quando você acreditar que o resultado é um sinal de fraqueza. Além disso você pode recuperar uma frustração sempre que reforçar o temor das pessoas em relação a você.
 >

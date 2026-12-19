@@ -184,7 +184,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Exige Mesclar 1B_
 >
-> _Sua presença é silenciosa, agindo sem chamar atenção para si._
+> _Sua presença é silenciosa, agindo discretamente._
 >
 > _Sistema:_ Ao rolar um teste de **Mesclar**, receba +1R1 igual a sua graduação na especialidade **Mesclar**. Além disso, aumente seu **Passivo** de **Mesclar** em um valor igual a sua graduação em **Ladinagem**.
 >
@@ -295,7 +295,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Exige [[#saúde-de-ferro|SAÚDE DE FERRO]], Vitalidade 2B_
 >
-> _Você consegue se recuperar de ferimentos graves sem ajuda de médicos._
+> _Você consegue se recuperar de ferimentos graves por conta própria._
 >
 > _Sistema:_ Você pode ignorar metade das penalidades dos **[[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]** (arredondado para cima) e uma **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]** (-1D) em seu **[[sistemas/resolucao-de-cenas/cura-e-recuperacao|teste de Vigor com Vitalidade]]** para curar-se.
 >
@@ -306,7 +306,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Exige Coragem 1B_
 >
-> _Sua bravura ultrapassa os limites da racionalidade, enfrentando perigos sem hesitação._
+> _Sua bravura ultrapassa os limites da racionalidade, enfrentando perigos de imediato._
 >
 > _Sistema:_ Ao rolar um teste de **Coragem**, receba +1R1 igual a sua graduação na especialidade **Coragem**. Além disso aumente seu **Passivo** de **Coragem** em um valor igual a sua graduação em **Sobrevivência**.
 >
@@ -338,7 +338,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Exige Coragem 1B_
 >
-> _Sua coragem é silenciosa, agindo heroicamente sem chamar atenção para si._
+> _Sua coragem é silenciosa, agindo heroicamente de forma discreta._
 >
 > _Sistema:_ Ao rolar um teste de **Coragem**, receba +1R1 igual a sua graduação na especialidade **Coragem**. Além disso aumente seu **Passivo** de **Coragem** em um valor igual a sua graduação em **Furtividade**.
 >

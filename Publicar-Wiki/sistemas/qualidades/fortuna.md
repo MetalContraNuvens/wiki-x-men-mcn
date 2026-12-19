@@ -1,6 +1,6 @@
 ---
 title: "Qualidades Fortuna"
-description: "Lista pública de qualidades de Fortuna disponíveis para compra (sem poderes mutantes)."
+description: "Lista pública de qualidades de Fortuna disponíveis para compra, distintas dos poderes mutantes."
 aliases: ["Qualidades", "Sistemas/Qualidades Fortuna"]
 ---
 
@@ -28,7 +28,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Exige Intimidar 2B_
 >
-> Você conhece o idioma do asfalto sujo e as regras invisíveis de quem a cidade decidiu esquecer, onde o respeito é conquistado pela postura e não pelo título.
+> Você conhece o idioma do asfalto sujo e as regras invisíveis de quem a cidade decidiu esquecer, onde o respeito é conquistado pela postura.
 >
 > _Sistema:_ Pode realizar a iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] utilizando um teste de **Persuasão com Intimidar** ao lidar com outros marginais ou gangues. Você substitui a polidez social pela "moral" e imposição de rua para ser aceito ou ouvido no ambiente. Pode se comunicar como se tivesse o idioma **Gírias de Rua** já com 1 graduação para cada duas graduações em **Ladinagem**.
 >
@@ -169,7 +169,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Exige_ **[[#ofício|OFÍCIO]]** _artístico e Reputação 2B_
 >
-> Você é músico, pintor ou ator. Sua arte abre portas que o dinheiro não abre.
+> Você é músico, pintor ou ator. Sua arte abre portas.
 >
 > _Sistema:_ Defina um teste de Atributo com Especialidade para sua arte. Você pode substituir sua iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|**Etiqueta**]] pelo teste desta qualidade ao apresentar sua arte em uma intriga. Receba **+1 Nível de PV para cada duas graduações em Reputação** (Máximo PV 7 - Elite Local).
 >
@@ -251,7 +251,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Exige Reputação 1B_
 >
-> Seu nome e rosto são reconhecidos em nichos específicos. Ser famoso não garante uma boa reputação, mas impede que você passe despercebido. Esta qualidade pode ser adquirida várias vezes; cada compra representa a expansão de sua influência para um novo nicho.
+> Seu nome e rosto são reconhecidos em nichos específicos. Sua fama torna você prontamente reconhecido, com reputação boa ou má. Esta qualidade pode ser adquirida várias vezes; cada compra representa a expansão de sua influência para um novo nicho.
 >
 > _Sistema:_ Receba +1B de **Reputação** para cada vez que comprar esta qualidade. Transforme todos os **B**s em **D**s em qualquer teste de **Reputação** realizado contra um interlocutor que conheça a sua fama. Mas você é reconhecido facilmente, para cada graduação em Reputação você sofre um redutor de -1B em **Mesclar** onde for reconhecido.
 >
@@ -312,7 +312,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Exige_ **[[#atraente|ATRAENTE]]** e **[[#influenciador|INFLUENCIADOR]]**
 >
-> Você não é apenas bonito; você acumulou admiradores que se inspiram em você. As pessoas não apenas gostam de você; elas ficam obcecadas.
+> Você acumulou admiradores que se inspiram em você. As pessoas ficam obcecadas.
 >
 > _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**. Você recebe uma nova iniciativa de intriga "**Divar**". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|**Escudo de Reputação**]] e [[sistemas/resolucao-de-cenas/intriga#imposição|**Imposição**]]. Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] e [[sistemas/resolucao-de-cenas/intriga#teimar|Teimar]]. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo)
 >
