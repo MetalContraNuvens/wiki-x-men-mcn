@@ -45,7 +45,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 > - **Descriptografia:** pelo Plug, dá ao Computador um teste de Astúcia com Decifrar com 2D + 1B para cada 2 PV para acessar o terminal conectado.
 > - <span id="mira-assistida"></span>**Mira Assistida:** sensores e mira integrada ao traje, +1B para Tiro Longo para cada 4 PV.
 > - **Câmera:** grava imagem, som e os recursos das [[#visões-especiais|Visões Especiais]] do traje.
-> - **Projetor:** exibe os dados do computador e adiciona [Modificador Situacional](/sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di) em testes de [Convencer](/sistemas/resolucao-de-cenas/intriga#convencer). **PV mínimo:** 7.
+> - **Projetor:** exibe os dados do computador e adiciona [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Modificador Situacional]] em testes de [[sistemas/resolucao-de-cenas/intriga#convencer|Convencer]]. **PV mínimo:** 7.
 > - **GPS:** O usuário recebe +1D em testes de Sobrevivência com Orientar para cada 4 PV.
 >
 > ### Escorregadio
@@ -64,7 +64,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > O traje impõe presença — silhueta, máscara, símbolos.
 >
-> **Sistema:** permite rolar [Coagir](/sistemas/resolucao-de-cenas/intriga#coagir) com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
+> **Sistema:** permite rolar [[sistemas/resolucao-de-cenas/intriga#coagir|Coagir]] com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
 >
 > ### Lâminas Retráteis
 >
