@@ -163,9 +163,9 @@ E nesse momento, num apartamento de Heywood ou num corredor da Arasaka ou numa e
 
 </details>
 
-## Fenômeno manipulado
+## Mutação
 
-Dante manipula a [[poderes/forca-escarlate|Força Escarlate]] — a força entrópica que molda o universo em seis vertentes: espaço, mente, alma, realidade, poder e tempo — através da técnica da **Sobrescrita Entrópica**.
+Dante é um mutante. Sua mutação é a [[poderes/forca-escarlate|Força Escarlate]] — a força entrópica que molda o universo em seis vertentes: espaço, mente, alma, realidade, poder e tempo —, que ele exerce através da técnica da **Sobrescrita Entrópica**.
 
 ## Sessões em que aparece
 
