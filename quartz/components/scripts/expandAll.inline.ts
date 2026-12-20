@@ -22,6 +22,8 @@ function setupExpandAll() {
   const isPilot = slug === EXPAND_ALL_PILOT_SLUG
   if (!isPilot || !article) {
     container.hidden = true
+    const stale = container.querySelector<HTMLButtonElement>("[data-expand-all-button]")
+    if (stale) stale.onclick = null
     return
   }
 
@@ -75,10 +77,12 @@ function setupExpandAll() {
   }
 
   refreshLabel()
-  button.addEventListener("click", onClick)
-  window.addCleanup?.(() => {
-    button.removeEventListener("click", onClick)
-  })
+  // Handler único e idempotente: setup roda no carregamento e de novo no
+  // evento "nav" inicial do roteador SPA. Com addEventListener, os dois
+  // registros alternavam em sequência no mesmo clique (expande + recolhe
+  // = nada acontece, teste do Roque 20/12/2026). Atribuir onclick
+  // substitui o handler anterior em vez de acumular.
+  button.onclick = onClick
 }
 
 document.addEventListener("nav", setupExpandAll)
