@@ -19,7 +19,7 @@ const ExpandAll: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     <div class="expand-all" data-expand-all hidden={!isPilot}>
       <button
         type="button"
-        class="expand-all-button"
+        class="copy-session-button expand-all-button"
         data-expand-all-button
         title="Expandir todos os trechos recolhidos"
         aria-expanded="false"
