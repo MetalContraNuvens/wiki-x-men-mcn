@@ -56,7 +56,7 @@ Selecione a qualidade do traje: a tabela abaixo, igual à tabela de NT, mostra t
 
 ## Traje completo e elmo
 
-Todos os níveis já consideram traje completo, com máscara/elmo/capacete. Pode ser removido em cena pela manobra [[sistemas/resolucao-de-cenas/combate#soltar-parte-de-armadura|⚔ SOLTAR PARTE DE ARMADURA]] do sistema de combate.
+Todos os níveis já consideram traje completo, com máscara/elmo/capacete. Pode ser removido em cena pela manobra [[sistemas/resolucao-de-cenas/combate#remover-parte-do-traje|⚔ REMOVER PARTE DO TRAJE]] do sistema de combate.
 
 ## Traços: qualidades e defeitos do traje
 

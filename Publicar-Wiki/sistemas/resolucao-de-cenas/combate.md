@@ -158,7 +158,7 @@ aliases:
 > - **Custo:** Reação.
 > - **Efeito:** Equipa ou guarda uma única arma leve de Alcance 0 e Volume 0 (como facas ou canivetes).
 >
-> #### ⚔️ SOLTAR PARTE DE ARMADURA
+> #### ⚔️ REMOVER PARTE DO TRAJE
 >
 > - **Custo:** Ação Primária.
 > - **Efeito:** Desprende componentes de proteção rígida (capacete, placas de torso, joelheiras) para recuperar mobilidade. Reduz **6 de [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]] para cada ponto de Volume de armadura removido**. Não pode reduzir o Volume da armadura a zero.

@@ -181,7 +181,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > O traje não tem elmo/capacete, ou ele foi removido de forma permanente.
 >
-> **Sistema:** efeito permanente de [[sistemas/resolucao-de-cenas/combate#️-soltar-parte-de-armadura|⚔ SOLTAR PARTE DE ARMADURA]] sobre a cabeça: −6 de VA permanente e reduz 1 de Volume. **Requisito:** qualquer NT. **Modificador de PV:** −1.
+> **Sistema:** efeito permanente de [[sistemas/resolucao-de-cenas/combate#️-remover-parte-do-traje|⚔ REMOVER PARTE DO TRAJE]] sobre a cabeça: −6 de VA permanente e reduz 1 de Volume. **Requisito:** qualquer NT. **Modificador de PV:** −1.
 >
 > ### Suporte para Vestir
 >
