@@ -251,7 +251,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Exige Reputação 1B_
 >
-> Seu nome e rosto são reconhecidos em nichos específicos. Sua fama torna você prontamente reconhecido, com reputação boa ou má. Esta qualidade pode ser adquirida várias vezes; cada compra representa a expansão de sua influência para um novo nicho.
+> Seu nome e rosto são reconhecidos em nichos específicos. Ser famoso não garante uma boa reputação, mas impede que você passe despercebido. Esta qualidade pode ser adquirida várias vezes; cada compra representa a expansão de sua influência para um novo nicho.
 >
 > _Sistema:_ Receba +1B de **Reputação** para cada vez que comprar esta qualidade. Transforme todos os **B**s em **D**s em qualquer teste de **Reputação** realizado contra um interlocutor que conheça a sua fama. Mas você é reconhecido facilmente, para cada graduação em Reputação você sofre um redutor de -1B em **Mesclar** onde for reconhecido.
 >

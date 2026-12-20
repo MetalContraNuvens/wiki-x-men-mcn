@@ -18,7 +18,7 @@ O sistema de Poderes Mutantes (Gene X) rege a manifestação de capacidades sobr
 
 1. **A Lei da Compensação Fisiológica (Ancoragem do Dom):** Nenhuma mutação ocorre sem custo. Todo Poder Mutante nasce obrigatoriamente atrelado a uma **Desvantagem** (com até 3 Defeitos) que reflete o estresse físico, psicológico ou social causado pelo despertar do Gene X. A remoção ou atenuação dessa Desvantagem altera a estabilidade do poder.
 2. **O Princípio do Delta-Design (Herança Silenciosa):** A documentação de expansões ou níveis superiores de um poder só deve descrever o que foi adicionado/modificado com relação aos níveis anteriores, isto é, **deve omitir** as regras já estabelecidas na Raiz (Nível 1) ou em qualquer outro nível anterior. O documento de cada nível superior declara exclusivamente o seu **Delta** (a modificação ou novidade mecânica). Alterações valem apenas quando expressas; o restante continua regido estritamente pelas regras dos níveis anteriores.
-3. **Harmonização com o Sistema Base:** Poderes mutantes operam integrados ao sistema base. Eles utilizam a estrutura vigente de testes (`Atributo + Especialidade`), a economia de ações de combate/intriga (Ações Primárias, Secundárias, Reações, Foco, Saque, Fala) e as tabelas de referência de Dificuldade, Resolução por Graus de Sucesso (GS).
+3. **Harmonização com o Sistema Base:** Poderes mutantes não criam subsistemas isolados. Eles utilizam a estrutura vigente de testes (`Atributo + Especialidade`), a economia de ações de combate/intriga (Ações Primárias, Secundárias, Reações, Foco, Saque, Fala) e as tabelas de referência de Dificuldade, Resolução por Graus de Sucesso (GS).
 
 ---
 
@@ -38,7 +38,7 @@ Toda Raiz de Poder concede, para uma Especialidade central associada à sua mani
 - **Expansão de Limite de Dados:** +3 Dados adicionados ao limite de dados de idade para rolagens na especialidade-chave.
 - **Quebra de Teto (5º GS):** Permissão explícita para alcançar e aplicar os benefícios do 5º Grau de Sucesso (GS) em testes ativos da especialidade-chave.
 - **Bônus Fixo:** Bônus numérico fixo de +2 no resultado final de todas as rolagens ativas da especialidade-chave.
-- **Exclusividade dos Poderes:** apenas qualidades de Poderes concedem estes benefícios — o 5º GS e a expansão do teto de dados (+3, +7 ou +15).
+- **Exclusividade dos Poderes:** apenas qualidades de Poderes concedem estes benefícios — o 5º GS e a expansão do teto de dados (+3, +7 ou +15). Nenhuma outra categoria de qualidade concede 5º GS ou expande o teto de dados.
 
 ### 3. Mecânica de Execução Base
 
@@ -115,7 +115,7 @@ A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expan
 ### 5. Regra por Categoria: Raízes, Habilidades e Marciais
 
 - **A categoria determina a regra:** a categoria de uma qualidade determina qual regra de requisito se aplica a ela. As categorias relevantes incluem Qualidades de Poder, Herança, Habilidades e Marciais, entre outras.
-- **Duas raízes:** apenas Qualidades de Poder ou de Herança podem ter duas raízes, ou seja, exigir 2 qualidades diferentes como pré-requisito. As demais qualidades podem exigir mais de um atributo ou especialidade — a árvore de qualidades é linear (cada qualidade tem no máximo uma qualidade pré-requisito).
+- **Duas raízes:** apenas Qualidades de Poder ou de Herança podem ter duas raízes, ou seja, exigir 2 qualidades diferentes como pré-requisito. As demais qualidades podem exigir mais de um atributo ou especialidade, mas nunca duas qualidades como requisito — a árvore de qualidades é linear (cada qualidade tem no máximo uma qualidade pré-requisito).
 - **Habilidades:** começam com 4 de Atributo ou 2 de Especialidade (ou 1B quando há incentivo de graduação, conforme o item 4).
 - **Marciais:** exigem sempre, ao mesmo tempo, um Atributo e uma Especialidade. Começam com 4 de Atributo e 1B de Especialidade.
 - **Escalonamento por nível:** a partir do patamar inicial, todas as evoluções, quando pedem atributo ou especialidade, pedem um a mais do que o nível anterior pedia — mesmo quando "trocam" a especialidade ou o atributo. Ex.: em Marciais, DIPLOMATA CAUTELOSO exige Empático e Astúcia 5 — é nível 2 (exige uma qualidade de nível 1); mesmo que o nível 1 peça Empatia, o nível 2 muda para Astúcia e mantém a exigência de 5.
@@ -141,7 +141,7 @@ Para evitar a poluição de novas qualidades na ficha quando o jogador deseja ap
 
 ## V. HORIZONTES DE EXPANSÃO
 
-Este capítulo reúne as mecânicas de expansão dos níveis avançados (Nível 2 e superiores) nas árvores de poderes mutantes. Tais mecânicas expandem os limites da ficha.
+Este capítulo reúne as mecânicas de expansão dos níveis avançados (Nível 2 e superiores) nas árvores de poderes mutantes. Tais mecânicas expandem os limites da ficha sem violar a estabilidade do sistema base.
 
 ### 1. Atribuição de Outras Especialidades (Multidisciplinaridade do Dom)
 

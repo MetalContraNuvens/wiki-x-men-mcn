@@ -112,7 +112,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > - **Primeira queima:** consequência grave — o personagem obtém o efeito desejado, mas sofre um revés significativo imediato (queda séria, perda de posição, exposição ao perigo, atraso significativo etc.).
 > - **Segunda queima:** consequência leve — o efeito acontece, mas acompanhado de um incômodo menor (tropeço, barulho, falha cômica, distração etc.).
-> - **Terceira queima:** consequência neutra.
+> - **Terceira queima:** consequência neutra — nenhum efeito negativo adicional ocorre.
 > - **Da quarta queima em diante:** efeitos positivos extras — além do benefício normal, o destino se inclina a favor do personagem, concedendo um bônus adicional definido pelo narrador (o oponente pode sofrer uma consequência leve, você receber uma vantagem circunstancial ou oportunidade narrativa etc.).
 >
 > Um Ponto de Destino queimado pode realizar qualquer um dos seguintes efeitos:

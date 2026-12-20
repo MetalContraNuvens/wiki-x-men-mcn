@@ -62,7 +62,7 @@ Cada slot de **Defeito** é preenchido escolhendo UMA opção de **Defeito** daq
 
 ## Referências
 
-Quando um slot aponta para outra **Desvantagem**, a referência é apenas um ponteiro — permitindo definir o efeito uma vez e referenciá-lo em vários lugares. Exemplo: a Desvantagem **Mente Fraca** no slot de Defeito II de outra Desvantagem significa que o efeito **Caracterizado** de Mente Fraca ("Compostura máxima 2x Vontade") conta como um dos defeitos da Desvantagem.
+Quando um slot aponta para outra **Desvantagem**, a referência é um ponteiro, não a Desvantagem inteira — permitindo definir o efeito uma vez e referenciá-lo em vários lugares. Exemplo: a Desvantagem **Mente Fraca** no slot de Defeito II de outra Desvantagem significa que o efeito **Caracterizado** de Mente Fraca ("Compostura máxima 2x Vontade") conta como um dos defeitos da Desvantagem.
 
 ## Limite
 
