@@ -3,13 +3,14 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import script from "./scripts/copySession.inline"
 
 /**
- * "Copiar sessão": botão que copia o texto do <article>.
- * Só aparece em páginas de sessão (slug começando com "sessões/"),
- * exceto a página de índice ("sessões/index").
+ * "Copiar": botão pequeno e discreto ao lado do título da sessão (#600).
+ * Só aparece em página de episódio (slug "sessoes/<temporada>/<episódio>"),
+ * fora os índices. O script posiciona o botão ao lado do título e copia
+ * todo o texto da página, sem imagens nem URLs.
  */
 const CopySession: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
   const slug = fileData.slug ?? ""
-  const isSession = slug.startsWith("sessões/") && slug !== "sessões/index"
+  const isSession = /^sessoes\/[^/]+\/[^/]+$/.test(slug) && !slug.endsWith("/index")
 
   return (
     <div class="copy-session" data-copy-session hidden={!isSession}>
@@ -17,9 +18,10 @@ const CopySession: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
         type="button"
         class="copy-session-button"
         data-copy-session-button
+        title="Copiar todo o texto da sessão"
         aria-live="polite"
       >
-        Copiar sessão
+        Copiar
       </button>
     </div>
   )

@@ -202,11 +202,19 @@ body[data-slug^="sessoes/"] article p {
   white-space: pre-line;
 }
 
-/* Botão "Copiar sessão" */
-.copy-session {
+/* Botão "Copiar" da sessão (#600): pequeno e discreto, ao lado do título */
+.copy-session-row {
   display: flex;
-  justify-content: flex-end;
-  margin: 0.75rem 0;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.copy-session-row .article-title {
+  flex: 1;
+}
+
+.copy-session {
+  flex: none;
 }
 
 .copy-session[hidden] {
@@ -215,8 +223,9 @@ body[data-slug^="sessoes/"] article p {
 
 .copy-session-button {
   font-family: var(--codeFont);
-  font-size: 0.85rem;
-  padding: 0.35rem 0.9rem;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.55rem;
+  opacity: 0.75;
   border: 1px solid color-mix(in srgb, var(--secondary) 50%, transparent);
   border-radius: 4px;
   background: transparent;
@@ -229,6 +238,7 @@ body[data-slug^="sessoes/"] article p {
 
 .copy-session-button:hover {
   background: color-mix(in srgb, var(--secondary) 15%, transparent);
+  opacity: 1;
 }
 
 /* Tabela da página /sessoes/: ícone do YouTube e seta de link externo na

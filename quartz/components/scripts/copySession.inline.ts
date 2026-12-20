@@ -28,32 +28,50 @@ async function copyText(text: string) {
   fallbackCopy(text)
 }
 
+function isSessionSlug(slug: string) {
+  return /^sessoes\/[^/]+\/[^/]+$/.test(slug) && !slug.endsWith("/index")
+}
+
 function setupCopySession() {
   const container = document.querySelector<HTMLElement>("[data-copy-session]")
   if (!container) return
 
   const slug = document.body.dataset.slug ?? ""
-  const isSession = slug.startsWith("sessões/") && slug !== "sessões/index"
+  const isSession = isSessionSlug(slug)
   container.hidden = !isSession
   if (!isSession) return
+
+  // Botão ao lado do título da sessão: título e botão numa linha só.
+  const title = document.querySelector<HTMLElement>("h1.article-title")
+  if (title && title.parentElement && !title.parentElement.classList.contains("copy-session-row")) {
+    const row = document.createElement("div")
+    row.className = "copy-session-row"
+    title.parentElement.insertBefore(row, title)
+    row.appendChild(title)
+    row.appendChild(container)
+  }
 
   const button = container.querySelector<HTMLButtonElement>("[data-copy-session-button]")
   if (!button) return
 
-  const defaultLabel = "Copiar sessão"
+  const defaultLabel = "Copiar"
   let resetTimeout: number | undefined
 
   const onClick = async () => {
     const article = document.querySelector<HTMLElement>("article")
-    // Seções colapsáveis (#51): innerText ignora <details> fechado.
-    // Abre tudo para copiar o texto completo e restaura depois.
-    const closedDetails = article
-      ? Array.from(article.querySelectorAll("details")).filter((d) => !d.open)
-      : []
+    if (!article) return
+    // Grupos recolhidos (callouts da caixa azul e <details>): innerText
+    // ignora conteúdo recolhido. Abre tudo para copiar o texto completo
+    // (resumos, transcrição, citados) e restaura o estado depois.
+    const collapsed = Array.from(article.querySelectorAll<HTMLElement>(".callout.is-collapsed"))
+    collapsed.forEach((c) => c.classList.remove("is-collapsed"))
+    const closedDetails = Array.from(article.querySelectorAll("details")).filter((d) => !d.open)
     closedDetails.forEach((d) => {
       d.open = true
     })
-    const rawText = article?.innerText ?? ""
+    // innerText: só texto — imagem fora, link entra pelo texto, sem URL.
+    const rawText = article.innerText ?? ""
+    collapsed.forEach((c) => c.classList.add("is-collapsed"))
     closedDetails.forEach((d) => {
       d.open = false
     })
@@ -67,9 +85,9 @@ function setupCopySession() {
       lines.shift()
     }
 
-    const title = document.querySelector<HTMLElement>("h1.article-title")?.innerText?.trim() ?? ""
-    if (title && (lines[0]?.trim() ?? "") !== title) {
-      lines.unshift(title, "")
+    const titleText = title?.innerText?.trim() ?? ""
+    if (titleText && (lines[0]?.trim() ?? "") !== titleText) {
+      lines.unshift(titleText, "")
     }
 
     const text = lines.join("\n").trim()
