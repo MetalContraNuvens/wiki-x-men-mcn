@@ -16,7 +16,7 @@ Diretrizes de criação e evolução de qualidades e poderes mutantes (Gene X). 
 
 O sistema de Poderes Mutantes (Gene X) rege a manifestação de capacidades sobre-humanas no cenário. A criação e o desenvolvimento de qualquer dom mutante devem obedecer a um modelo funcional padronizado (**Delta-Design**), garantindo simetria mecânica, coerência narrativa e sustentabilidade do jogo.
 
-1. **A Lei da Compensação Fisiológica (Ancoragem do Dom):** Todo Poder Mutante nasce obrigatoriamente atrelado a uma **Desvantagem** (com até 3 Defeitos) que reflete o estresse físico, psicológico ou social causado pelo despertar do Gene X. A remoção ou atenuação dessa Desvantagem altera a estabilidade do poder.
+1. **A Lei da Compensação Fisiológica (Ancoragem do Dom):** Nenhuma mutação ocorre sem custo. Todo Poder Mutante nasce obrigatoriamente atrelado a uma **Desvantagem** (com até 3 Defeitos) que reflete o estresse físico, psicológico ou social causado pelo despertar do Gene X. A remoção ou atenuação dessa Desvantagem altera a estabilidade do poder.
 2. **O Princípio do Delta-Design (Herança Silenciosa):** A documentação de expansões ou níveis superiores de um poder só deve descrever o que foi adicionado/modificado com relação aos níveis anteriores, isto é, **deve omitir** as regras já estabelecidas na Raiz (Nível 1) ou em qualquer outro nível anterior. O documento de cada nível superior declara exclusivamente o seu **Delta** (a modificação ou novidade mecânica). Alterações valem apenas quando expressas; o restante continua regido estritamente pelas regras dos níveis anteriores.
 3. **Harmonização com o Sistema Base:** Poderes mutantes operam integrados ao sistema base. Eles utilizam a estrutura vigente de testes (`Atributo + Especialidade`), a economia de ações de combate/intriga (Ações Primárias, Secundárias, Reações, Foco, Saque, Fala) e as tabelas de referência de Dificuldade, Resolução por Graus de Sucesso (GS).
 
@@ -145,7 +145,7 @@ Este capítulo reúne as mecânicas de expansão dos níveis avançados (Nível 
 
 ### 1. Atribuição de Outras Especialidades (Multidisciplinaridade do Dom)
 
-Em níveis de evolução 2 ou superiores, o poder pode expandir seu escopo para abrigar **outras especialidades**, concedendo a elas os mesmos privilégios do Tríptico de Herança (+2 de Bônus Fixo no teste e +3 no Teto de Dados de Idade).
+Nenhum Poder Mutante está restrito a operar exclusivamente com a especialidade-chave definida em sua Raiz (Nível 1). Em níveis de evolução 2 ou superiores, o poder pode expandir seu escopo para abrigar **outras especialidades**, concedendo a elas os mesmos privilégios do Tríptico de Herança (+2 de Bônus Fixo no teste e +3 no Teto de Dados de Idade).
 
 - **Pré-requisitos de Aquisição:** Para que uma Qualidade de Expansão (Nível 2+) incorpore uma nova especialidade à árvore do poder, ela deve exigir obrigatoriamente, além da validação do nível anterior:
     1. Uma Qualidade Básica prévia que conceda bônus numérico fixo (+2) na especialidade pretendida (ex: `⚡ TALENTOSO` ou `🎭 CARISMÁTICO`); **OU**

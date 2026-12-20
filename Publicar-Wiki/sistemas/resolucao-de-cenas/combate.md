@@ -617,7 +617,7 @@ aliases:
 > - **Furtivo:** +1D no Ataque e ignora a Percepção na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Inimigo Indefeso:** +1D no Ataque e ignora a Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Submerso:** -2D em Luta e -1D em Pontaria (impossível arremessar armas).
-> - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta; o modificador se aplica apenas aos testes de Luta.
+> - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta (não afeta Pontaria).
 > - **Falta de Treinamento:** -1B para cada nível de Treinamento exigido pela arma que o personagem não possuir.
 >
 > #### Modificadores de Dano

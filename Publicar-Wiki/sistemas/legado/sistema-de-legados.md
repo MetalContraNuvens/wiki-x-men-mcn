@@ -8,7 +8,7 @@ aliases:
 
 Legado é o impacto que um personagem deixa no mundo e um registro para cada mudança na sua ficha. Reflete tanto as conquistas de um personagem quanto as falhas e momentos dramáticos que moldam sua história. Legados são ações memoráveis e significativas durante as sessões de jogo e podem ser usados para adquirir **Pontos de Destino (PD)**, **Experiência (XP)**, **[[sistemas/qualidades/index|Qualidades]] (Qd)** e **[[sistemas/defeitos/sistema-de-desvantagens|Defeitos]] (Df)**.
 
-Um momento só vira Legado se for memorável para a mesa.
+Um momento só vira Legado se for memorável para a mesa. O que não é lembrado é parte do fluxo narrativo ordinário e não gera evolução de ficha.
 
 > [!note]- CRITÉRIOS DE LEGADO
 >
@@ -120,7 +120,7 @@ Um momento só vira Legado se for memorável para a mesa.
 > - Converter todos os **B**s em **D**s em um [[sistemas/resolucao-de-cenas/testes|teste]].
 > - Adicionar +5 ao resultado do seu teste.
 > - Conceder um grau de sucesso automático em um teste, como se você tirasse um resultado exatamente igual à Dificuldade.
-> - Remover todos os [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimentos]], só ferimentos, em um teste para curar ferimentos.
+> - Remover todos os [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimentos]] (mas não [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|lesões]]) em um teste para curar ferimentos.
 > - Quando você é derrotado em [[sistemas/resolucao-de-cenas/combate|combate]], decidir as consequências de sua derrota.
 > - Anular uma derrota de [[sistemas/resolucao-de-cenas/intriga|Intriga]].
 > - Transformar o teste bem-sucedido de outro personagem em uma falha ou uma falha em falha crítica.

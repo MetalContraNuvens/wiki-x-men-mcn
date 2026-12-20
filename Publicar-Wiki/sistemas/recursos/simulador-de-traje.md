@@ -11,7 +11,7 @@ O custo de um traje é o maior PV mínimo entre o NT já ajustado pela qualidade
 
 ## Simulador de Traje
 
-Os valores iniciais são os publicados no [[sistemas/recursos/trajes|Sistema de Trajes]] e nas [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]]. No painel **Valores da simulação**, qualquer PV mínimo pode ser editado para testar uma proposta: a edição vale só nesta simulação. O valor publicado aparece ao lado de cada campo, e **Restaurar valores da wiki** volta ao publicado.
+Os valores iniciais são os publicados no [[sistemas/recursos/trajes|Sistema de Trajes]] e nas [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]]. No painel **Valores da simulação**, qualquer PV mínimo pode ser editado para testar uma proposta: a edição vale só nesta simulação, não é regra aprovada e não altera a wiki. O valor publicado aparece ao lado de cada campo, e **Restaurar valores da wiki** volta ao publicado.
 
 ## Navegação
 
