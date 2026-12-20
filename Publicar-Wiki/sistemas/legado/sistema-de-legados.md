@@ -183,7 +183,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 
 > [!note]- DURABILIDADE DO LEGADO
 >
-> Sua vigência persiste enquanto ele for lembrado pela mesa. A importância de um evento, e o impacto que ele deixou na história, determinam a longevidade do Legado.
+> Um Legado vive enquanto a mesa lembra dele; esquecido, ele se apaga da ficha. A importância de um evento, e o impacto que ele deixou na história, determinam a longevidade do Legado.
 >
 > Na prática, para atribuir um novo Legado à ficha do personagem na forma de **XP**, **PD** ou **Qd**, é necessário que os Legados prévios que sustentam essa nova aquisição sejam relembrados. Por exemplo, se um jogador deseja usar um Legado para adicionar +30 XP e aumentar a habilidade Astúcia de nível 3 para 4, então o grupo deve recordar o Legado que anteriormente elevou a Astúcia para o nível 3. Outro exemplo: se um Legado é designado para conceder a qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]], que tem como requisito a qualidade [[sistemas/qualidades/sociais#carismático|Carismático]], que por sua vez exige Persuasão 3 e Enganação 3, então estes Legados devem ser evocados para validar a nova qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]].
 >

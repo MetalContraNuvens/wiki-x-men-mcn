@@ -9,7 +9,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Inimigo [nome do inimigo]
 
-**Desvantagem de Status de Nível I:** Você tem um inimigo mortal, um indivíduo que sente total desprezo por você, independentemente de merecimento.
+**Desvantagem de Status de Nível I:** Você tem um inimigo mortal, um indivíduo que sente total desprezo por você, quer você mereça isto ou não.
 
 - **Defeito I:** O personagem especificado te odeia e te culpa por tudo que for possível. Caso seu inimigo morra, ou acredite que você esteja morto ou não tenha mais motivo para odiá-lo, você perde esta desvantagem.
 
@@ -26,7 +26,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 **Desvantagem de Status de Nível II:** Você tem alcançado um nível considerável de influência, mas isso trouxe olhares indesejados. Sua posição faz de você um alvo constante de inimigos e rivais que estão dispostos a tudo para enfraquecer sua reputação e poder. Mentiras, conspirações e sabotagens são frequentes, dificultando suas tentativas de expandir ou consolidar seu status. Cada movimento seu é observado, e cada avanço é meticulosamente bloqueado. A pressão só aumenta à medida que seus adversários se multiplicam, tornando cada nova conquista mais difícil e arriscada.
 
 - **Defeito I:** Arrogante(Desbalanceamento) ou Burocrata(Desbalanceamento) ou Egocêntrico(Desbalanceamento) ou Inimigo ou [aberto a sugestões]
-- **Defeito II:** Você reuniu muitos inimigos, incluindo alguns desconhecidos para você.
+- **Defeito II:** Você reuniu muitos inimigos, incluindo alguns que você nem conhece.
 
 ### Cicatriz Horrenda
 
@@ -214,7 +214,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Animaníaco (apenas Wargs)
 
-**Desvantagem de Vontade de Nível III:** Você prefere estar em outra pele à sua.
+**Desvantagem de Vontade de Nível III:** Você prefere estar em outra pele que não a sua.
 
 - **Defeito I:** Avoado(Inabilidade) ou Desasado(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Alguma Guarda Baixa de Astúcia ou Dependência de Vínculo.
@@ -254,7 +254,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Invejado
 
-**Desvantagem de Status de Nível III:** Seu sucesso e influência chamaram a atenção. Você atrai a inveja silenciosa de aliados e figuras importantes. Isso gera desconfiança e hesitação nos que o cercam, tornando cada negociação e tentativa de usar sua influência mais complicada. As pessoas hesitam em lhe conceder favores ou apoiar suas iniciativas, temendo que seu sucesso eclipse o deles.
+**Desvantagem de Status de Nível III:** Seu sucesso e influência chamaram a atenção, mas não no bom sentido. Em vez de inimigos declarados, você atrai a inveja silenciosa de aliados e figuras importantes. Isso gera desconfiança e hesitação nos que o cercam, tornando cada negociação e tentativa de usar sua influência mais complicada. As pessoas hesitam em lhe conceder favores ou apoiar suas iniciativas, temendo que seu sucesso eclipse o deles.
 
 - **Defeito I:** Arrogante(Desbalanceamento) ou Egocêntrico(Desbalanceamento) ou Inimigo ou [aberto a sugestões]
 - **Defeito II:** Alvo ou Visado ou [aberto a sugestões]
@@ -286,7 +286,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### Paranoico
 
-**Desvantagem de Astúcia e Vontade de Nível III:** Sua mente constantemente trabalha contra você, vendo ameaças imaginárias e transformando aliados em potenciais inimigos.
+**Desvantagem de Astúcia e Vontade de Nível III:** Sua mente constantemente trabalha contra você, vendo ameaças onde não existem e transformando aliados em potenciais inimigos.
 
 - **Defeito I:** Desconfiado(Impulsivo) ou Covarde(Guarda Baixa) ou Egocêntrico(Desbalanceamento) ou Ignorante(Desbalanceamento) ou [aberto a sugestões]
 - **Defeito II:** Medroso ou Hábito Perturbador ou Inquieto(Desbalanceamento) ou Mente Fraca ou [aberto a sugestões]
@@ -360,10 +360,10 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 > | Atletismo - Vontade | Dores Fantasmas: Você sente dores de ferimentos que nunca sofreu. |
 > | Conhecimento - Astúcia | Ceticismo Crônico: Você duvida de mais de tudo que estudou/ouviu. |
 > | Conhecimento - Status | Presunçoso: Você coloca sua posição acima da sabedoria. |
-> | Cura - Luta | Mão de Guerreiro: Suas mãos foram feitas para ferir, e a cura lhes escapa. |
+> | Cura - Luta | Mão de Guerreiro: Suas mãos foram feitas para ferir, não para curar. |
 > | Cura - Pontaria | Toque Rígido: Anos de prática de tiro deixaram seus dedos rígidos e insensíveis. |
 > | Guerra - Conhecimento | Pacifista: Você conhece os males que a guerra traz até mesmo para os vencedores. |
-> | Furtividade - Agilidade | Afoito: Sua paciência fica aquém da que uma emboscada exige. |
+> | Furtividade - Agilidade | Afoito: Você não tem a paciência que uma emboscada exige. |
 > | Furtividade - Vontade | Inconsequente: Você confia tanto em si que ignora os cuidados básicos da furtividade. |
 > | Idioma - Conhecimento | Preciosista Intelectual: Você tenta ser tão preciosista em registrar seus pensamentos que se atrapalha. |
 > | Ladinagem - Luta | Honra de Lutador: Você recebeu um treinamento rigoroso na qual exigia disciplina e honra. |
@@ -383,14 +383,14 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 > | Vigor - Vontade | Inquieto: Você não consegue repousar. |
 > | Vontade - Conhecimento | Terror Literal: Você foi abalado por tudo que sabe e que para alguns são apenas lendas. |
 > | Vontade - Status | Responsabilidade Opressora: Você acaba cedendo as pressões diante da sua importância social. |
-> | Vontade - Vigor | Sobrevivente: Você passou martírios que a maioria das pessoas já teria sucumbido, e chegou ao seu limite. |
+> | Vontade - Vigor | Sobrevivente: Você passou martírios que a maioria das pessoas já teria sucumbido, e não aguenta mais. |
 >
 > | Especialidade | Desvantagem |
 > |---|---|
-> | Briga - Astúcia | Antever a Dor: Você hesita ao atacar desarmado na tentativa de poupar suas mãos. |
-> | Caçar - Status | Nojinho: Você lida mal com o trabalho que antecede a carne a chegar ao seu prato. |
+> | Briga - Astúcia | Antever a Dor: Você hesita ao atacar desarmado na tentativa de não machucar suas mãos. |
+> | Caçar - Status | Nojinho: Você não lida bem com o trabalho que antecede a carne a chegar ao seu prato. |
 > | Criação - Sobrevivência | Selvagem: Você tem dificuldade de cumprir os padrões sociais. |
-> | Criação - Vontade | Irreverente: Você faz questão de descumprir os padrões sociais. |
+> | Criação - Vontade | Irreverente: Você faz questão de não atender aos padrões sociais. |
 > | Dedicação - Astúcia | Mente Desfocada: Sua mente rápida que é difícil para você manter o foco. |
 > | Disfarce - Pontaria | Ombros Largos: Anos de treinamento moldaram seu corpo de forma muito característica. |
 > | Diagnóstico - Pontaria | Precipitado: Você tira conclusões rápido demais. |
@@ -411,10 +411,10 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 > |---|---|
 > | DC - Atletismo | Delicado: Você é frágil a qualquer ataque |
 > | DC - Agilidade | Lento: Você não consegue evadir de ataques |
-> | DC - Percepção | Distraído: Você perde os movimentos do oponente |
-> | DI - Astúcia | Ingênuo: Manipulações passam despercebidas por você. |
+> | DC - Percepção | Distraído: Você não acompanha os movimentos do oponente |
+> | DI - Astúcia | Ingênuo: Você não sabe detectar manipulações. |
 > | DI - Percepção | Introspectivo: Você está focado apenas nos seus pensamentos. |
-> | DI - Status | Humilde: Você mantém os pés no chão em sua posição. |
+> | DI - Status | Humilde: Você não deixa sua posição subir a cabeça. |
 
 ### Guarda Baixa
 
@@ -439,23 +439,23 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 > | Incitar | Inflamável: Você dá muito peso a opinião das pessoas sobre as outras. |
 > | Intimidar | Covarde: É fácil te colocarem medo. |
 > | Provocar | Emotivo: Você deixa a emoção sobrepor a razão. |
-> | Seduzir | Lacivo: Você cede aos prazeres da carne. |
+> | Seduzir | Lacivo: Você não resiste aos prazeres da carne. |
 >
 > | Percepção | Desvantagem |
 > |---|---|
 > | Barganha | Ingênuo: Você acredita facilmente nas intenções das outras pessoas, mesmo que sejam desonestas. |
 > | Charme | Desavisado: Você tem dificuldade em perceber segundas intenções em elogios ou atenções. |
-> | Convencer | Crédulo: As motivações por trás dos argumentos das pessoas lhe escapam. |
+> | Convencer | Crédulo: Você não percebe as motivações por trás dos argumentos das pessoas. |
 > | Incitar | Manipulável: Deixa-se levar pelo sentimento dos outros. |
 > | Intimidar | Inseguro: É fácil te abalar com ameaças ou palavras firmes. |
 > | Provocar | Sensível: Você se deixa levar pela emoção. |
-> | Seduzir | Derretido: Você cede a qualquer sinal de interesse. |
+> | Seduzir | Derretido: Você não resiste a qualquer sinal de interesse. |
 >
 > | Status | Desvantagem |
 > |---|---|
 > | Barganha | Mão Aberta: Você não se importa de pagar um pouco mais caro. |
 > | Charme | Vaidoso: Você é facilmente influenciado por elogios ou bajulações, mesmo que falsas. |
-> | Convencer | Imediatista: Você pondera mal os argumentos antes de agir. |
+> | Convencer | Imediatista: Você não pondera bem os argumentos antes de agir. |
 > | Incitar | Impressionável: O que dizem sobre outros te impactam com mais facilidade do que deveriam. |
 > | Intimidar | Submisso: Você tende a se dobrar diante de figuras que exibem poder ou autoridade. |
 > | Provocar | Orgulhoso: Você reage exageradamente a insultos ou provocações, sentindo-se obrigado a revidar. |
@@ -471,8 +471,8 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 >
 > | Especialidade I | Desvantagem |
 > |---|---|
-> | Atuar | Transparente: Suas intenções transparecem. |
-> | Criação | Grosseiro: Você carece de modos. |
+> | Atuar | Transparente: Você não consegue esconder suas intenções. |
+> | Criação | Grosseiro: Você não tem modos. |
 > | Coragem | Assustado: Você toma susto por qualquer coisa. |
 > | Correr | Manco: Você se desloca com dificuldade. |
 > | Equilíbrio | Tontura: Você tem dificuldade de manter o equilíbrio ou andar em linha reta. |
@@ -510,13 +510,13 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 > | Idioma | Ininteligível: Você tem dificuldade de usar as palavras. |
 > | Ladinagem | Culpa: Você possui um limite moral muito rígido. |
 > | Lidar com Animais | Cruel: Você tende a tratar os animais com hostilidade. |
-> | Luta | Inepto: Você se dá mal com armas. |
+> | Luta | Inepto: Você não se dá bem com armas. |
 > | Percepção | Obtuso: Sua visão/audição é turva/baixa. |
 > | Persuasão | Confuso: Você tem dificuldade de se expressar. |
-> | Pontaria | Trêmulo: Seu corpo se move enquanto você mira um alvo. |
-> | Sobrevivência | Dependente: Você se dá mal na natureza |
+> | Pontaria | Trêmulo: Você não consegue ficar parado enquanto mira um alvo. |
+> | Sobrevivência | Dependente: Você não se dá bem na natureza |
 > | Status | Decadente: As pessoas lhe veem abaixo da sua posição de direito. |
-> | Vigor | Franzino: Você está em má condição física. |
+> | Vigor | Franzino: Você não está em boa condição física. |
 > | Vontade | Condescendente: Você se dobra facilmente. |
 >
 > | Atributo (Defeito II) | Desvantagem |
@@ -541,7 +541,7 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 **Desvantagem III:** Dependência Vital: O que deveria ser imortalidade tornou-se uma corrida contra a própria biologia, e você depende de um coquetel medicinal constante para manter as engrenagens girando. Sem ele, o corpo lembra do preço cobrado pelo tempo.
 
 - **Defeito I:** Guarda Baixa Percepção - Imprudente - Você não conta sua percepção na DC (Percepção)
-- **Defeito II:** Derretido (Guarda Baixa Percepção para Seduzir): Você cede a qualquer sinal de interesse. (Astúcia)
+- **Defeito II:** Derretido (Guarda Baixa Percepção para Seduzir): Você não resiste a qualquer sinal de interesse. (Astúcia)
 - **Defeito III:** Dependente/Vício: Você sofre uma frustração por dia que não consumir seu elixir. Quando você não puder mais sofrer frustração desta forma, você sofre um desgaste (fadiga, ferimento ou lesão) (Vigor)
 
 ### DEPENDENTE DE TECNOLOGIA - CONTROLE DE PULSOS ELÉTRICOS
@@ -562,9 +562,9 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 ### INSTINTOS SUPRIMIDOS - SUPER INTELIGÊNCIA
 
-**Desvantagem III:** Instintos Suprimidos: Seus instintos estão suprimidos, cada decisão sua é totalmente racional o que te atrapalha nas funções mais básicas de operar seu corpo. Tendo que tomar cada decisão de como colocar um pé na frente do outro.
+**Desvantagem III:** Instintos Suprimidos: Você não possui instintos, cada decisão sua é totalmente racional o que te atrapalha nas funções mais básicas de operar seu corpo. Tendo que tomar cada decisão de como colocar um pé na frente do outro.
 
-- **Defeito I:** Lento (Guarda Baixa de Agilidade) - Você se move por razão. (Agilidade)
+- **Defeito I:** Lento (Guarda Baixa de Agilidade) - Você se move por razão não por instinto. (Agilidade)
 - **Defeito II:** Inepto (Inabilidade Luta) na intenção de Focar em um combate (Luta)
 - **Defeito III:** Passos Calculados (Desbalanceamento): +1R6 em Correr para cada graduação em Astúcia (Atletismo)
 
@@ -580,6 +580,6 @@ Lista completa de desvantagens e desvantagens de poderes. As regras do sistema e
 
 **Desvantagem III:** Revolta de Mael: A pressão emocional de Mael rompe sua contenção psicológica, tornando suas reações transparentes e vulneráveis a provocações.
 
-- **Defeito I:** Transparente: O que Mael sente fica exposto; reduz o passivo de Atuar pela metade para resistir a leituras de intenção. (Manipulação)
+- **Defeito I:** Transparente: Mael não esconde o que sente; reduz o passivo de Atuar pela metade para resistir a leituras de intenção. (Manipulação)
 - **Defeito II:** Sensível (Guarda Baixa de Percepção para Provocar): Guarda Baixa de Percepção na Defesa de Intriga contra a manobra Provocar (não soma Percepção na DI). (Percepção)
 - **Defeito III:** Ressonância Climática: Aceitar níveis de Frustração gera efeitos climáticos involuntários que refletem a emoção de Mael e podem revelar sua posição aproximada. Em compensação, pode aceitar Frustração para reduzir a influência de Charme usado para acalmá-lo. (Vontade)

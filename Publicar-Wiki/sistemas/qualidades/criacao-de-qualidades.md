@@ -121,7 +121,7 @@ A progressão de um Poder Mutante ocorre pela aquisição de Qualidades de Expan
 - **Escalonamento por nível:** a partir do patamar inicial, todas as evoluções, quando pedem atributo ou especialidade, pedem um a mais do que o nível anterior pedia — mesmo quando "trocam" a especialidade ou o atributo. Ex.: em Marciais, DIPLOMATA CAUTELOSO exige Empático e Astúcia 5 — é nível 2 (exige uma qualidade de nível 1); mesmo que o nível 1 peça Empatia, o nível 2 muda para Astúcia e mantém a exigência de 5.
 
 - **Exemplos fora de Poderes (Habilidades, Sociais e Fortuna):**
-    - **Árvore linear:** [[sistemas/qualidades/fortuna#casca-grossa|CASCA GROSSA]] exige uma única qualidade prévia, [[sistemas/qualidades/fortuna#sinistro|SINISTRO]], além de atributo e especialidade; [[sistemas/qualidades/fortuna#técnico|TÉCNICO]] exige [[sistemas/qualidades/fortuna#ofício|OFÍCIO]] com Conduzir e Sobrevivência 5. Duas raízes são exclusivas de Poder e Herança.
+    - **Árvore linear:** [[sistemas/qualidades/fortuna#casca-grossa|CASCA GROSSA]] exige uma única qualidade prévia, [[sistemas/qualidades/fortuna#sinistro|SINISTRO]], além de atributo e especialidade; [[sistemas/qualidades/fortuna#técnico|TÉCNICO]] exige [[sistemas/qualidades/fortuna#ofício|OFÍCIO]] com Conduzir e Sobrevivência 5. Poder e Herança são as únicas categorias que podem ter mais de uma raiz.
     - **Começo das Habilidades:** [[sistemas/qualidades/habilidades#ágil|ÁGIL]] começa no patamar de Atributo 4; [[sistemas/qualidades/habilidades#acrobata|ACROBATA]] ilustra o começo por 1B quando há incentivo de graduação.
     - **Exceções sem requisito:** [[sistemas/qualidades/habilidades#sortudo|SORTUDO]], [[sistemas/qualidades/habilidades#talentoso|TALENTOSO]] e [[sistemas/qualidades/fortuna#atraente|ATRAENTE]] não têm requisito algum — são exceções expressas, não modelo para qualidades novas.
 
@@ -161,7 +161,7 @@ Quando um personagem atinge patamares elevados de maestria ou canalização ener
 - **Teto Expandido Nível I (+7 no Teto):** Exige Nível 2 ou 3 do Poder + Atributo Requisito 6. O limite de dados de idade para rolagens com a especialidade-chave é ampliado de +3 para **+7 Dados**.
 - **Teto Expandido Nível II (+15 no Teto):** Exige Nível 3 ou 4 do Poder + Atributo Requisito 7. O limite de dados de idade atinge o patamar extraordinário de **+15 Dados**, reservado para manifestações de impacto geográfico ou cósmico.
 
-A expansão do teto de dados é exclusiva de qualidades de Poderes.
+A expansão do teto de dados é exclusiva de qualidades de Poderes: nenhuma outra categoria de qualidade expande o teto de dados.
 
 ---
 
