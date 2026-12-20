@@ -241,6 +241,35 @@ body[data-slug^="sessoes/"] article p {
   opacity: 1;
 }
 
+/* Botão "Expandir/Recolher" tudo (#605, piloto S01E01): mesmo desenho do Copiar */
+.expand-all {
+  flex: none;
+}
+
+.expand-all[hidden] {
+  display: none;
+}
+
+.expand-all-button {
+  font-family: var(--codeFont);
+  font-size: 0.75rem;
+  padding: 0.15rem 0.55rem;
+  opacity: 0.75;
+  border: 1px solid color-mix(in srgb, var(--secondary) 50%, transparent);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--secondary);
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.expand-all-button:hover {
+  background: color-mix(in srgb, var(--secondary) 15%, transparent);
+  opacity: 1;
+}
+
 /* Tabela da página /sessoes/: ícone do YouTube e seta de link externo na
    mesma linha, sem quebra (o slug é sem acento; a regra antiga mirava
    "sessões/index" e nunca casava — #399). */

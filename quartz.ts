@@ -2,6 +2,7 @@ import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/conf
 import {
   CopySession,
   DetailsToggle,
+  ExpandAll,
   ExpandAnchor,
   NtQualidade,
   SimuladorTraje,
@@ -88,6 +89,7 @@ const config = await loadQuartzConfig()
 // existe, quartz.layout.ts é ignorado). Inserimos no beforeBody de todas as
 // páginas, de forma centralizada (um só registro, vale para todas):
 // - "Copiar sessão": o próprio componente só aparece em slugs "sessões/".
+// - ExpandAll: botão Expandir/Recolher tudo ao lado do título (#605, piloto S01E01).
 // - ExpandAnchor: expande callouts recolhidos ao navegar para uma âncora.
 // - DetailsToggle: novo padrão de colapsar (#51) — o título da seção é
 //   clicável e um chevron antes dele indica recolhido/expandido.
@@ -101,6 +103,7 @@ const baseLayout = await loadQuartzLayout()
 const withSharedBeforeBody = (components: QuartzComponent[] | undefined): QuartzComponent[] => [
   ...(components ?? []),
   CopySession(),
+  ExpandAll(),
   ExpandAnchor(),
   DetailsToggle(),
   UiSounds(),
