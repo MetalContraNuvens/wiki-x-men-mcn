@@ -1,5 +1,7 @@
 /**
- * Botão Expandir/Recolher tudo (#605, todos os episódios; item 2 do checklist).
+ * Botão Expandir/Recolher tudo (#605, checklist completo: episódios e
+ * todas as outras páginas com colapsáveis — sistema etc.). Página sem
+ * grupo colapsável fica sem botão (correção do Roque, 20/12/2026).
  * Age em todos os grupos colapsáveis da página: callouts da caixa azul
  * (.callout.is-collapsible) e <details>. Nota expandida comum
  * (.callout sem is-collapsible) fica fora. O rótulo reflete o estado
@@ -11,14 +13,18 @@ function collapsibleCallouts(article: HTMLElement) {
   return Array.from(article.querySelectorAll<HTMLElement>(".callout.is-collapsible"))
 }
 
+function contentDetails(article: HTMLElement) {
+  return Array.from(article.querySelectorAll("details")).filter(
+    (d) => !d.classList.contains("note-properties") && !d.classList.contains("metadata-container"),
+  )
+}
+
 function setupExpandAll() {
   const container = document.querySelector<HTMLElement>("[data-expand-all]")
   if (!container) return
 
-  const slug = document.body.dataset.slug ?? ""
   const article = document.querySelector<HTMLElement>("article")
-  const isEpisode = /^sessoes\/[^/]+\/[^/]+$/.test(slug) && !slug.endsWith("/index")
-  if (!isEpisode || !article) {
+  if (!article) {
     container.hidden = true
     const stale = container.querySelector<HTMLButtonElement>("[data-expand-all-button]")
     if (stale) stale.onclick = null
@@ -26,9 +32,11 @@ function setupExpandAll() {
   }
 
   const callouts = collapsibleCallouts(article)
-  const details = Array.from(article.querySelectorAll("details"))
+  const details = contentDetails(article)
   if (callouts.length === 0 && details.length === 0) {
     container.hidden = true
+    const stale = container.querySelector<HTMLButtonElement>("[data-expand-all-button]")
+    if (stale) stale.onclick = null
     return
   }
   container.hidden = false
@@ -52,7 +60,7 @@ function setupExpandAll() {
 
   const anyCollapsed = () =>
     collapsibleCallouts(article).some((c) => c.classList.contains("is-collapsed")) ||
-    Array.from(article.querySelectorAll("details")).some((d) => !d.open)
+    contentDetails(article).some((d) => !d.open)
 
   const refreshLabel = () => {
     const collapsed = anyCollapsed()
@@ -68,7 +76,7 @@ function setupExpandAll() {
     collapsibleCallouts(article).forEach((c) => {
       c.classList.toggle("is-collapsed", !expand)
     })
-    Array.from(article.querySelectorAll("details")).forEach((d) => {
+    contentDetails(article).forEach((d) => {
       d.open = expand
     })
     refreshLabel()

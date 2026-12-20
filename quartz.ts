@@ -89,7 +89,8 @@ const config = await loadQuartzConfig()
 // existe, quartz.layout.ts é ignorado). Inserimos no beforeBody de todas as
 // páginas, de forma centralizada (um só registro, vale para todas):
 // - "Copiar sessão": o próprio componente só aparece em slugs "sessões/".
-// - ExpandAll: botão Expandir/Recolher tudo ao lado do título (#605, piloto S01E01).
+// - ExpandAll: botão Expandir/Recolher tudo ao lado do título (#605, todas
+//   as páginas com grupo colapsável; sem colapsável, sem botão).
 // - ExpandAnchor: expande callouts recolhidos ao navegar para uma âncora.
 // - DetailsToggle: novo padrão de colapsar (#51) — o título da seção é
 //   clicável e um chevron antes dele indica recolhido/expandido.
