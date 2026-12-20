@@ -7,51 +7,51 @@ aliases:
 
 ## Facções em disputa
 
-## Aldecaldos
+### Aldecaldos
 
 Clã nômade, entre os clãs antagonizados pela Ouroboros Reclamation nas bordas da Fronteira Leste. [[faccoes/nomades/aldecaldos|Página dos Aldecaldos]]
 
-## Arasaka
+### Arasaka
 
 Megacorporação entre as que tentam ampliar seu controle dentro de [[cenario|Coronado City]]. [[faccoes/corps/arasaka|Página da Arasaka]]
 
-## As Cores da Noite
+### As Cores da Noite
 
 Grupo formado por Roxy, Luna, Bia e Nina. [[faccoes/marginais/cores-da-noite|Página de As Cores da Noite]]
 
-## Biotechnica
+### Biotechnica
 
 Megacorporação entre as que tentam ampliar seu controle dentro de Coronado City. [[faccoes/corps/biotechnica|Página da Biotechnica]]
 
-## Entidades Ascendentes
+### Entidades Ascendentes
 
 A escala entre Megacorps, Ascendentes e empresas comuns, e quais corporações citadas ocupam cada posição. [[faccoes/corps/entidades-ascendentes|Página das Entidades Ascendentes]]
 
-## Humanity First
+### Humanity First
 
 Ligada a [[personagens/jogadores/phoenix|Phoenix Wright Morgan]]. Corporação biotecnológica emergente voltada à vanguarda e à regeneração.
 
-## Militech
+### Militech
 
 Megacorporação entre as que tentam ampliar seu controle dentro de Coronado City. [[faccoes/corps/militech|Página da Militech]]
 
-## Morlocks
+### Morlocks
 
 Ligados a Nyx Calder, conhecida como [[personagens/npcs/nobody|Nobody]]. Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis. Operam em mercados cinzas e agoristas e permanecem invisíveis aos bancos de dados. São chamados de “Os invisíveis” e “Os esquecidos”. [[faccoes/nomades/morlocks|Página dos Morlocks]]
 
-## Petrochem
+### Petrochem
 
 Megacorporação entre as que tentam ampliar seu controle dentro de Coronado City. [[faccoes/corps/petrochem|Página da Petrochem]]
 
-## Salvadores / Sindicato da Orla
+### Salvadores / Sindicato da Orla
 
 Ligados a [[personagens/npcs/tritao|Viktor Hale]]. Facção armada e de resistência com controle energético e hídrico e base no porto industrial. Chamam-se “Irmãos de sangue” e “A espécie soberana”.
 
-## The Echoes
+### The Echoes
 
 Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, de Heywood. [[faccoes/marginais/the-echoes|Página de The Echoes]]
 
-## X-Corp
+### X-Corp
 
 Corporação ligada a Elias Ward, o [[personagens/npcs/senhor-x|Senhor X]], sediada na [[faccoes/corps/x-corp|Torre X]]: mídia, tecnologia óptica e proteção de mutantes. [[faccoes/corps/x-corp|Página da X-Corp]]
 
