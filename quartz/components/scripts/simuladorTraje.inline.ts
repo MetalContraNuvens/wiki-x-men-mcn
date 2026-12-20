@@ -774,7 +774,7 @@ function motivoBloqueioDefeito(
  * sai também — primeiro reduzindo compras de Resistente, depois a última
  * qualidade do catálogo escolhida, por fim a última personalizada. Roda no
  * início de cada render (idempotente), então vale para NT, qualidade do
- * traje, duplicar, exemplo e simulação restaurada do navegador; o render
+ * traje, duplicar e simulação restaurada do navegador; o render
  * seguinte já recalcula PV, Fortuna e VA/Volume sem a opção removida.
  */
 function sanearTraje(traje: TrajeSim): void {
@@ -1204,17 +1204,9 @@ function setupSimuladorTraje() {
   if (article.querySelector("[data-simulador-traje]")) return;
 
   const CHAVE_STORAGE = "simulador-traje-v1";
-  const trajeExemplo = (): TrajeSim =>
-    novoTraje({
-      nome: "Traje de exemplo",
-      nt: 2,
-      qualidade: "superior",
-      qualidades: ["intimidador", "mascara-anti-escaneamento"],
-      defeitos: ["chamativo", "com-pegada", "brechas"],
-    });
   let valores = valoresDaWiki();
   let aviso = "";
-  let trajes: TrajeSim[] = [trajeExemplo()];
+  let trajes: TrajeSim[] = [novoTraje()];
   let alterada = false;
   try {
     const salvo = window.localStorage.getItem(CHAVE_STORAGE);
@@ -1538,8 +1530,6 @@ function setupSimuladorTraje() {
       </div>
       <div class="sim-traje-controles">
         <button type="button" data-acao="adicionar-traje">Adicionar traje</button>
-        <button type="button" data-acao="exemplo-qualidade">Exemplo: PV 4 + qualidades 5 e 6</button>
-        <button type="button" data-acao="exemplo-dois">Exemplo: dois trajes PV 7</button>
         <button type="button" data-acao="copiar-resumo">Copiar resumo dos trajes</button>
         <button type="button" data-acao="resetar">Limpar / resetar simulação</button>
       </div>
@@ -1584,24 +1574,13 @@ function setupSimuladorTraje() {
       alterada = true;
     } else if (acao === "resetar") {
       if (!confirmarSubstituir("Resetar")) return;
-      trajes = [trajeExemplo()];
+      trajes = [novoTraje()];
       valores = valoresDaWiki();
       avisosLocais.clear();
       alterada = false;
     } else if (acao === "restaurar-valores") {
       valores = valoresDaWiki();
       alterada = true;
-    } else if (acao === "exemplo-qualidade") {
-      if (!confirmarSubstituir("Carregar o exemplo")) return;
-      trajes = [trajeExemplo()];
-      alterada = false;
-    } else if (acao === "exemplo-dois") {
-      if (!confirmarSubstituir("Carregar o exemplo")) return;
-      trajes = [
-        novoTraje({ nome: "Traje A", nt: 5, qualidade: "comum" }),
-        novoTraje({ nome: "Traje B", nt: 5, qualidade: "comum" }),
-      ];
-      alterada = false;
     } else if (acao === "adicionar-personalizada" && traje) {
       if (!podeAdicionarQualidade(traje)) {
         aviso = motivoEconomiaQualidade(traje) ?? "";
@@ -1749,12 +1728,7 @@ function setupSimuladorTraje() {
       }
       return;
     } else return;
-    if (
-      acao !== "exemplo-qualidade" &&
-      acao !== "exemplo-dois" &&
-      acao !== "resetar"
-    )
-      alterada = true;
+    if (acao !== "resetar") alterada = true;
     render();
   });
 
