@@ -1,5 +1,5 @@
 /**
- * Botão Expandir/Recolher tudo (#605, piloto no S01E01).
+ * Botão Expandir/Recolher tudo (#605, todos os episódios; item 2 do checklist).
  * Age em todos os grupos colapsáveis da página: callouts da caixa azul
  * (.callout.is-collapsible) e <details>. Nota expandida comum
  * (.callout sem is-collapsible) fica fora. O rótulo reflete o estado
@@ -7,8 +7,6 @@
  * diz "Recolher" — assim ele se corrige mesmo se o leitor abrir ou
  * fechar grupos um a um.
  */
-const EXPAND_ALL_PILOT_SLUG = "sessoes/1a-temporada/s01e01"
-
 function collapsibleCallouts(article: HTMLElement) {
   return Array.from(article.querySelectorAll<HTMLElement>(".callout.is-collapsible"))
 }
@@ -19,8 +17,8 @@ function setupExpandAll() {
 
   const slug = document.body.dataset.slug ?? ""
   const article = document.querySelector<HTMLElement>("article")
-  const isPilot = slug === EXPAND_ALL_PILOT_SLUG
-  if (!isPilot || !article) {
+  const isEpisode = /^sessoes\/[^/]+\/[^/]+$/.test(slug) && !slug.endsWith("/index")
+  if (!isEpisode || !article) {
     container.hidden = true
     const stale = container.querySelector<HTMLButtonElement>("[data-expand-all-button]")
     if (stale) stale.onclick = null
