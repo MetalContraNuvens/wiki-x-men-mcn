@@ -42,7 +42,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 ### [[sessoes/2a-temporada/s02e07|S02E07 - Entre Vitrines, Portais e Pesadelos]] — 15/07/2026
 
 - Alec vai à after-party no Compeq Plaza, onde sua empresária negocia uma turnê no Japão com um executivo da [[faccoes/corps/arasaka|Arasaka]].
-- Marianne e Sofia invadem um cativeiro dos Garras de Tigre e resgatam Bia e outras prisioneiras; no mundo dos sonhos, Nala descobre que Valerie Dupont é Simone, espiã da X-Corp de múltiplas faces.
+- Marianne e Sofia invadem um cativeiro dos Garras de Tigre e resgatam Bia e outras prisioneiras; no mundo dos sonhos, Nala descobre que Valerie Dupond é Simone, espiã da X-Corp de múltiplas faces.
 
 ### [[sessoes/2a-temporada/s02e08|S02E08 - A Nova Realidade dos Wayland]] — 24/07/2026
 
@@ -66,7 +66,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e12|S02E12 - Alianças e Ilusões na Torre X]] — 19/08/2026
 
-- Alec é entrevistado por Maya Vance, mutante mimética, e descobre a crise entre Coronado e os Novos Estados Unidos; Dante formaliza a entrada na X-Corp, assume o codinome Arcano e entra para a X-Force.
+- Alec é entrevistado por Maya Vence, mutante mimética, e descobre a crise entre Coronado e os Novos Estados Unidos; Dante formaliza a entrada na X-Corp, assume o codinome Arcano e entra para a X-Force.
 - Elias Ward propõe patrocinar a banda The Echoes em troca de ajuda na revelação suave da causa mutante; Alec aceita e passa pelo nivelamento.
 
 ### [[sessoes/2a-temporada/s02e13|S02E13 - Sussurros do Passado e Portais do Destino]] — 24/08/2026
