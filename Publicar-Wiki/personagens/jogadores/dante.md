@@ -10,11 +10,7 @@ aliases:
 
 ## O Homem do Outdoor
 
-> [!note]- Expandir / recolher
->
-> ### A história de Dante
->
-> ---
+> [!note]- A história de Dante
 >
 > Há uma imagem que Dante não tem mas que conhece de memória.
 >
