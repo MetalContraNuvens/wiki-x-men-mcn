@@ -12,7 +12,7 @@ aliases:
 >
 > ### Origem
 > Ele nasceu Nash Morgan IV no outono de 1916, em Manhattan, no andar inteiro de um edifício que tinha o nome da família gravado na fachada.
-> Os Morgan não eram apenas ricos — eram instituição. O bisavô tinha sido sócio de bancos que financiaram guerras. O avô expandiu o império. O pai, Nash Morgan III, comandava o conselho de um dos maiores bancos de Nova York com a frieza de quem negociava países inteiros como ativos.
+> Os Morgan não eram apenas ricos — eram instituição. O bisavô tinha sido sócio de bancos que financiaram guerras. O avô expandiu o império. O pai, John Morgan III, comandava o conselho de um dos maiores bancos de Nova York com a frieza de quem negociava países inteiros como ativos.
 > Nash cresceu em mansões, teve tutores particulares, aprendeu três idiomas antes dos 10 anos, e nunca tocou numa porta que não fosse aberta por alguém. Mas a casa era um palácio gelado.
 > O pai não era cruel — era ausente. Quando estava presente, falava de números, herança, reputação. A mãe era a mais nova de uma família falida do sul, trocada por um casamento que unia sangue novo a dinheiro velho. Ela segurava a taça de champanhe com força demais nos jantares e ria um tom acima do necessário. Nash aprendia rápido: no mundo dos Morgan, aparência era moeda.
 > Aos 7 anos, numa festa de Natal, o tio-avô Harold — então com 89 anos — chamou Nash num canto. Harold era o patriarca emérito, um homem que já não saía de casa, mas ainda fazia o conselho tremer pelo telefone.
