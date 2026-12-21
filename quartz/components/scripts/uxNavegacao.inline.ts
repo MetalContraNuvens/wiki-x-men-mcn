@@ -699,3 +699,27 @@ document.addEventListener("nav", () => {
 uxConfigurar();
 setTimeout(uxConfigurar, 350);
 setTimeout(uxConfigurar, 1200);
+
+
+// Site em on sempre em aba nova (regra do Roque, 21/12/2026): link para
+// /em-on/ nunca navega na mesma aba, nem pela navegação interna (SPA).
+document.addEventListener(
+  "click",
+  (evento) => {
+    const alvo = evento.target as HTMLElement | null
+    const link = alvo?.closest?.("a[href]") as HTMLAnchorElement | null
+    if (!link) return
+    let url: URL
+    try {
+      url = new URL(link.href, window.location.href)
+    } catch {
+      return
+    }
+    if (url.origin !== window.location.origin) return
+    if (!url.pathname.startsWith("/em-on/")) return
+    evento.preventDefault()
+    evento.stopPropagation()
+    window.open(url.href, "_blank", "noopener")
+  },
+  true,
+)
