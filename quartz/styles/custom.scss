@@ -2214,8 +2214,13 @@ body[data-slug^="em-on/"] {
     0 0 24px #6a1bb0,
     6px 6px 0 #ff2e9a;
   background:
-    radial-gradient(circle at 85% 8%, rgba(255, 46, 154, 0.18), transparent 42%),
-    radial-gradient(circle at 8% 92%, rgba(57, 255, 106, 0.1), transparent 40%), #0a0612;
+    radial-gradient(
+      circle at 85% 8%,
+      rgba(255, 46, 154, 0.18),
+      transparent 42%
+    ),
+    radial-gradient(circle at 8% 92%, rgba(57, 255, 106, 0.1), transparent 40%),
+    #0a0612;
   margin: 18px 0 40px;
 }
 .em-on-topo {
@@ -2556,32 +2561,164 @@ body[data-slug^="em-on/x-corp/"] {
 /* ViewVale em on (1997): zine investigativo / dossiê fotocopiado. */
 body[data-slug^="em-on/viewvale/"] {
   background: #141311;
-  article { color: #1a1815; font-family: Georgia, "Times New Roman", serif; }
+  article {
+    color: #1a1815;
+    font-family: Georgia, "Times New Roman", serif;
+  }
 }
-.em-on-vv { background: #efe6d2; color: #1a1815; margin: 18px 0 40px; box-shadow: 6px 6px 0 rgba(0,0,0,.55); border: 1px solid #4d473d; }
-.em-on-vv-topo { text-align: center; padding: 20px 12px 14px; border-bottom: 3px double #1a1815; }
-.em-on-vv-logo { width: 110px; height: 55px; color: #9e1b1b; }
-.em-on-vv-marca { font-family: "Courier New", Courier, monospace; font-size: 40px; font-weight: bold; letter-spacing: 2px; }
-.em-on-vv-sub { font-style: italic; font-size: 19px; }
-.em-on-vv-aviso { margin-top: 8px; font-family: "Courier New", Courier, monospace; font-size: 12.5px; background: #f2d16b; color: #111111; display: inline-block; padding: 3px 10px; }
-.em-on-vv-corpo { display: flex; }
-.em-on-vv-menu { flex: 0 0 150px; padding: 18px 12px; border-right: 1px dashed #4d473d; display: flex; flex-direction: column; gap: 14px; font-family: "Courier New", Courier, monospace; }
-.em-on-vv-menu span { color: #4d473d; font-size: 12.5px; font-weight: bold; letter-spacing: 1px; cursor: default; }
-.em-on-vv-menu-extra { font-weight: normal !important; line-height: 1.8; }
-.em-on-vv-texto { padding: 6px 24px 24px; min-width: 0; overflow-wrap: anywhere; }
-.em-on-vv-texto h1 { font-family: "Courier New", Courier, monospace; color: #1a1815; font-size: 30px; border-bottom: 2px solid #9e1b1b; padding-bottom: 8px; }
-.em-on-vv-texto h2 { font-family: "Courier New", Courier, monospace; color: #9e1b1b; font-size: 20px; margin-top: 28px; }
-.em-on-vv-texto p, .em-on-vv-texto li { font-size: 16px; line-height: 1.65; color: #1a1815; }
-.em-on-vv-texto strong { color: #1a1815; }
-.em-on-vv-carimbo { display: inline-block; font-family: "Courier New", Courier, monospace; font-weight: bold; color: #9e1b1b; border: 3px solid #9e1b1b; padding: 4px 12px; letter-spacing: 2px; text-transform: uppercase; transform: rotate(-2deg); margin: 14px 0 4px; max-width: 92%; }
-.em-on-vv-meta { font-family: "Courier New", Courier, monospace; font-size: 12.5px; color: #4d473d; border: 1px dashed #4d473d; padding: 7px 10px; margin: 12px 0; }
-.em-on-vv-recorte { font-family: "Courier New", Courier, monospace; font-size: 13.5px; border-left: 4px solid #9e1b1b; background: rgba(242,209,107,.35); color: #111111; padding: 8px 12px; margin: 10px 0; }
-.em-on-vv-dicas { display: flex; flex-direction: column; gap: 12px; font-family: "Courier New", Courier, monospace; font-size: 13.5px; line-height: 1.55; }
-.em-on-vv-rodape { margin-top: 28px; padding-top: 10px; border-top: 1px solid #4d473d; font-family: "Courier New", Courier, monospace; font-size: 11.5px; letter-spacing: 1px; color: #4d473d; text-transform: uppercase; }
+.em-on-vv {
+  background: #efe6d2;
+  color: #1a1815;
+  margin: 18px 0 40px;
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.55);
+  border: 1px solid #4d473d;
+}
+.em-on-vv-topo {
+  text-align: center;
+  padding: 20px 12px 14px;
+  border-bottom: 3px double #1a1815;
+}
+.em-on-vv-logo {
+  width: 110px;
+  height: 55px;
+  color: #9e1b1b;
+}
+.em-on-vv-marca {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.em-on-vv-sub {
+  font-style: italic;
+  font-size: 19px;
+}
+.em-on-vv-aviso {
+  margin-top: 8px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 12.5px;
+  background: #f2d16b;
+  color: #111111;
+  display: inline-block;
+  padding: 3px 10px;
+}
+.em-on-vv-corpo {
+  display: flex;
+}
+.em-on-vv-menu {
+  flex: 0 0 150px;
+  padding: 18px 12px;
+  border-right: 1px dashed #4d473d;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-family: "Courier New", Courier, monospace;
+}
+.em-on-vv-menu span {
+  color: #4d473d;
+  font-size: 12.5px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: default;
+}
+.em-on-vv-menu-extra {
+  font-weight: normal !important;
+  line-height: 1.8;
+}
+.em-on-vv-texto {
+  padding: 6px 24px 24px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.em-on-vv-texto h1 {
+  font-family: "Courier New", Courier, monospace;
+  color: #1a1815;
+  font-size: 30px;
+  border-bottom: 2px solid #9e1b1b;
+  padding-bottom: 8px;
+}
+.em-on-vv-texto h2 {
+  font-family: "Courier New", Courier, monospace;
+  color: #9e1b1b;
+  font-size: 20px;
+  margin-top: 28px;
+}
+.em-on-vv-texto p,
+.em-on-vv-texto li {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #1a1815;
+}
+.em-on-vv-texto strong {
+  color: #1a1815;
+}
+.em-on-vv-carimbo {
+  display: inline-block;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  color: #9e1b1b;
+  border: 3px solid #9e1b1b;
+  padding: 4px 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transform: rotate(-2deg);
+  margin: 14px 0 4px;
+  max-width: 92%;
+}
+.em-on-vv-meta {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 12.5px;
+  color: #4d473d;
+  border: 1px dashed #4d473d;
+  padding: 7px 10px;
+  margin: 12px 0;
+}
+.em-on-vv-recorte {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13.5px;
+  border-left: 4px solid #9e1b1b;
+  background: rgba(242, 209, 107, 0.35);
+  color: #111111;
+  padding: 8px 12px;
+  margin: 10px 0;
+}
+.em-on-vv-dicas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.em-on-vv-rodape {
+  margin-top: 28px;
+  padding-top: 10px;
+  border-top: 1px solid #4d473d;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11.5px;
+  letter-spacing: 1px;
+  color: #4d473d;
+  text-transform: uppercase;
+}
 @media (max-width: 640px) {
-  .em-on-vv-corpo { flex-direction: column; }
-  .em-on-vv-menu { flex-direction: row; flex-wrap: wrap; border-right: none; border-bottom: 1px dashed #4d473d; }
-  .em-on-vv-texto h1 { font-size: 24px; }
-  .em-on-vv-marca { font-size: 32px; }
+  .em-on-vv-corpo {
+    flex-direction: column;
+  }
+  .em-on-vv-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 1px dashed #4d473d;
+  }
+  .em-on-vv-texto h1 {
+    font-size: 24px;
+  }
+  .em-on-vv-marca {
+    font-size: 32px;
+  }
 }
-@media (prefers-reduced-motion: reduce) { .em-on-vv-carimbo { transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .em-on-vv-carimbo {
+    transform: none;
+  }
+}

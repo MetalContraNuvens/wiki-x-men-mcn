@@ -4,9 +4,11 @@ description: Joane Aux, a Testemunha do Vale, noviça infiltrada no monastério 
 aliases: []
 ---
 
-![Joane Aux infiltrada no Vale do Arrependimento](../../imagens/joane-infiltrada.jpg)
+![Joane Aux com a câmera](../../imagens/personagens/npcs/joane-aux/joane-camera.jpg)
 
 Joane Aux, conhecida como a Testemunha do Vale, é uma noviça infiltrada no monastério do [[locais/vale-do-arrependimento|Vale do Arrependimento]] e jornalista investigativa. Ela quer derrubar os Inquisidores com uma matéria, expondo os crimes da igreja/abadia ([[sessoes/2a-temporada/s02e19|S02E19]], [[sessoes/2a-temporada/s02e25|S02E25]], [[sessoes/2a-temporada/s02e27|S02E27]]).
+
+![Joane Aux infiltrada no Vale do Arrependimento](../../imagens/joane-infiltrada.jpg)
 
 > [!note]- Background
 > ![Arquivo secreto](../../imagens/secreto/secreto-inquisidores.jpg)
