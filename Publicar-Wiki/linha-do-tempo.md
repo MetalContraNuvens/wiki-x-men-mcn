@@ -46,7 +46,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e08|S02E08 - A Nova Realidade dos Wayland]] — 24/07/2026
 
-- Nala inicia a rotina na Academia X, compreende a extensão de seus poderes e descobre Baixin em coma na ala médica.
+- Nala inicia a rotina na Academia X, compreende a extensão de seus poderes e descobre Bastien em coma na ala médica.
 - Mael treina suas habilidades climáticas em alto-mar sob a tutela de Viktor.
 
 ### [[sessoes/2a-temporada/s02e09|S02E09 - Nas Garras do Tigre]] — 31/07/2026
