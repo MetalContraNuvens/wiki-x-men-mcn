@@ -24,19 +24,19 @@ unlisted: true
 
 # O que o Vale esconde atrás do muro
 
-<div class="em-on-vv-meta">Vale do Arrependimento :: 1997 :: assinam Joane e Mag, alternando a caneta :: sem nome de verdade nesta página</div>
+<div class="em-on-vv-meta">Vale do Arrependimento :: 1997 :: assinam só codinomes, alternando a caneta :: nenhum nome de verdade nesta página</div>
 
-Eu vi um rapaz ser executado na praça pelo xerife Billy Wilson e vi a mãe dele se manifestar diante de todo mundo. No Vale, chamam isso de justiça e de demônio, nessa ordem, para ninguém perguntar quem apertou o gatilho primeiro. — **Joane**
+Eu vi um rapaz ser executado na praça pelo xerife Billy Wilson e vi a mãe dele se manifestar diante de todo mundo. No Vale, chamam isso de justiça e de demônio, nessa ordem, para ninguém perguntar quem apertou o gatilho primeiro. — **Primeiro V**
 
-A gente não publica boato de esquina. A gente publica o que foi visto, fotografado e conferido duas vezes. O resto fica na caixa de dicas até virar prova. — **Mag**
+A gente não publica boato de esquina. A gente publica o que foi visto, fotografado e conferido duas vezes. O resto fica na caixa de dicas até virar prova. — **Segundo V**
 
 ## Celas no subsolo
 
-Debaixo da comunidade da abadia há celas. Não depósito, não despensa: celas, com indícios de gente que esteve presa ali. Uma noviça chamada Eva foi encontrada trancada numa delas. Quem tranca uma noviça no subsolo não está protegendo a fé de ninguém. Está escondendo uma testemunha. — **Joane**
+Debaixo da comunidade da abadia há celas. Não depósito, não despensa: celas, com indícios de gente que esteve presa ali. Uma noviça chamada Eva foi encontrada trancada numa delas. Quem tranca uma noviça no subsolo não está protegendo a fé de ninguém. Está escondendo uma testemunha. — **Primeiro V**
 
 ## Sacos com logo de corporação
 
-Na mesma incursão foram documentados vegetação anômala, animais geneticamente alterados e sacos de suprimentos da Biotechnica dentro da comunidade. O Vale prega pureza analógica no púlpito e recebe carga de corporação pela porta dos fundos. Pureza para o fiel, contrato para a Ordem. — **Mag**
+Na mesma incursão foram documentados vegetação anômala, animais geneticamente alterados e sacos de suprimentos da Biotechnica dentro da comunidade. O Vale prega pureza analógica no púlpito e recebe carga de corporação pela porta dos fundos. Pureza para o fiel, contrato para a Ordem. — **Segundo V**
 
 ## Arquivo &amp; Recortes
 
