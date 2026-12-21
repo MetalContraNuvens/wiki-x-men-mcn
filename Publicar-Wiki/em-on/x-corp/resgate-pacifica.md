@@ -16,12 +16,15 @@ unlisted: true
 <span>ALA MÉDICA</span>
 <span>FAMÍLIA X</span>
 <span>CONTATO</span>
+<span class="em-on-xcorp-extra">[Pasta] Protocolos 1997<br/>[Doc] Circular Interna nº 19<br/>[Aviso] Política de Confidencialidade</span>
 </div>
 <div class="em-on-xcorp-texto">
 
 # OPERAÇÃO RESGATE PACÍFICA
 
 <span class="em-on-xcorp-selo">MISSÃO CONCLUÍDA · NOVEMBRO DE 1997</span>
+
+<div class="em-on-xcorp-meta">DOC: AX-RES-9711-04 · REVISÃO: 1.2 · ACESSO: NÍVEL 3 — ÁREA X · EMISSOR: Comunicação &amp; Cuidado Familiar</div>
 
 | Campo | Registro |
 | --- | --- |
@@ -52,7 +55,12 @@ Um resgate dependia do outro. Sem a ala médica, o corpo de Bastien não teria t
 
 Na X-Corp, mutante nenhum é tratado como ativo, espécime ou recurso. Cada pessoa que chega até nós chega com nome, história e gente que se importa com ela. O Resgate Pacífica é o que somos: uma família que vai buscar os seus, onde eles estiverem, e não desiste até trazer todo mundo de volta.
 
-<div class="em-on-xcorp-rodape">X-CORP · Torre X · Coronado City · Documento interno da Área X · Uso interno · Não reproduzir · Não compartilhar fora da intranet</div>
+## ANEXOS
+
+- relatorio_medico_resumo.doc (142 KB)
+- comunicado_pacifica_v2.pdf (88 KB)
+
+<div class="em-on-xcorp-rodape">Uso exclusivo em terminais autorizados da Torre X. Acesso registrado. · Última revisão do sistema: 1998 · TI Corporativa — Área X<br/>X-CORP · Torre X · Coronado City · Documento interno da Área X · Uso interno · Não reproduzir · Não compartilhar fora da intranet</div>
 </div>
 </div>
 </div>
