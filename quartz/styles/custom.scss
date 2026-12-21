@@ -2214,13 +2214,8 @@ body[data-slug^="em-on/"] {
     0 0 24px #6a1bb0,
     6px 6px 0 #ff2e9a;
   background:
-    radial-gradient(
-      circle at 85% 8%,
-      rgba(255, 46, 154, 0.18),
-      transparent 42%
-    ),
-    radial-gradient(circle at 8% 92%, rgba(57, 255, 106, 0.1), transparent 40%),
-    #0a0612;
+    radial-gradient(circle at 85% 8%, rgba(255, 46, 154, 0.18), transparent 42%),
+    radial-gradient(circle at 8% 92%, rgba(57, 255, 106, 0.1), transparent 40%), #0a0612;
   margin: 18px 0 40px;
 }
 .em-on-topo {
