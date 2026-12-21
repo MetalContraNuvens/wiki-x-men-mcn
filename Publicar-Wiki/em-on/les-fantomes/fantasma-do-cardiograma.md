@@ -5,16 +5,15 @@ unlisted: true
 
 <div class="em-on-site">
 <div class="em-on-topo">
-<div class="em-on-caveira">☠</div>
-<div class="em-on-nome">LES FANTÒMES</div>
-<div class="em-on-sub">comunicação interna :: pacífica :: não espalha o endereço</div>
+<img class="em-on-arte" src="../../imagens/em-on/les-fantomes/caveira-purpura.jpg" alt="Caveira púrpura dos Les Fantòmes pichada no muro" />
+<div class="em-on-sub">comunicação interna :: pacífica :: não espalha o endereço :: quem printar pra polícia é alvo</div>
 </div>
 <div class="em-on-corpo">
 <div class="em-on-menu">
 <span>INÍCIO</span>
 <span>AVISOS</span>
 <span>QUEM CAIU</span>
-<span>QUEM SE VENDEU</span>
+<span class="em-on-menu-ativo">QUEM SE VENDEU</span>
 <span>ARQUIVO</span>
 <span>CONTATO</span>
 </div>
@@ -22,27 +21,39 @@ unlisted: true
 
 # O FANTASMA DO CARDIOGRAMA
 
-_corre nas ruas, a gente só escreve o que já estão dizendo_
+<span class="em-on-carimbo">LÊ ATÉ O FIM. DEPOIS APAGA O HISTÓRICO.</span>
 
-## O VELHO SE VENDEU?
+## O VELHO SE VENDEU. PONTO.
 
-Dizem por aí que o Raiz Forte voltou a trabalhar pro prefeito Knight. Que o Jean-Baptiste sentou com o prefeito, apertou a mão e entregou Pacífica de bandeja: o bairro inteiro virando curral eleitoral, voto contado antes da eleição, em troca de favor pra família dele. Os mais velhos, saudosos da época em que se dobravam ao governo, teriam se entregado de novo — e arrastado todo mundo junto.
+Não vem com "raiz forte" pra cima da gente. Raiz que se dobra pra prefeito é raiz podre.
 
-Tem quem jure que atrás do prefeito tem gente grande das corporações segurando a coleira. Nome ninguém fala. Ou fala baixo demais pra escrever aqui.
+O Jean-Baptiste sentou com o Knight, apertou a mão do homem e entregou Pacífica de bandeja: o bairro inteiro virando curral eleitoral, voto contado antes da eleição, gente tratada que nem gado marcado. Tudo em troca de favor pra família dele. Pra família dele, ouviu? Não pra gente.
 
-## E O PHANTON, CADÊ?
+E os velhos da laia dele, saudosos da época em que se dobravam ao governo, bateram palma. Saudade de coleira tem nome: covardia.
 
-Pro bairro, o Phanton morreu. Foi o que disseram, foi o que ficou. Aí o povo foi pra praça cobrar resposta e a resposta foi tropa de choque, gás e porrada. Depois disso, dizem, o prefeito cortou o velho de vez: nem conversa, nem favor, nem nada. Se tinha acordo, quebrou na praça. Se não tinha, o velho ficou sozinho do mesmo jeito.
+Atrás do prefeito tem corporação segurando a coleira dos dois. Nome a gente sabe. Nome a gente guarda. Quando cair, cai todo mundo junto.
+
+## CADÊ O PHANTON, VELHO?
+
+Pro bairro, o Phanton morreu. Foi isso que contaram pra gente. Aí o povo foi pra praça cobrar resposta e a resposta foi tropa de choque, gás e porrada.
+
+Depois da praça, o prefeito cortou o velho de vez. Nem conversa, nem favor, nem osso. Se tinha acordo, quebrou na nossa cara. Se não tinha, o velho vendeu a gente por nada, o que é pior.
+
+Responde, Raiz Forte: quanto valeu a gente?
 
 ## O QUINTO ANDAR
 
-E tem a outra história, a que ninguém confirma e ninguém desmente: que o corpo do Phanton não tá em cemitério nenhum. Que tá guardado no quinto andar da Torre X, ligado em máquina, com o cardiograma apitando pra ninguém. Que nem telepata das corporações conseguiu entrar na cabeça dele. Que a neta do velho foi chamada pra lá não por acaso — que ela é a chave, a única que consegue falar com o fantasma no sonho. E que pras corporações ele vale mais dormindo do que muita gente acordada: ativo, espécime, segredo de laboratório.
+Agora escuta a parte que ninguém confirma e ninguém desmente — e presta atenção no silêncio deles, porque silêncio também é resposta:
 
-Verdade? Boato? Em Pacífica, os dois andam de moto juntos.
+O corpo do Phanton não tá em cemitério nenhum. Tá guardado no quinto andar da Torre X, ligado em máquina, cardiograma apitando pra ninguém. Nem a telepata das corporações conseguiu entrar na cabeça dele. A neta do velho foi chamada pra lá não por acaso: ela é a chave, a única que fala com o fantasma no sonho.
 
-**LES FANTÒMES NÃO ESQUECEM. NEM PERDOAM.**
+Pra corporação, ele vale mais dormindo do que muita gente acordada. Ativo. Espécime. Segredo de laboratório.
 
-_última atualização: novembro de 1997 :: espelho 3 :: se caiu, procura outro_
+A gente não aceita. Morto ou dormindo, o Phanton é nosso. E quem entregou ele vai responder na rua, não em gabinete.
+
+<span class="em-on-carimbo">LES FANTÒMES NÃO ESQUECEM. NEM PERDOAM.</span>
+
+_última atualização: novembro de 1997 :: espelho 3 :: se caiu, procura outro :: picha o muro, não picha o bairro_
 
 </div>
 </div>
