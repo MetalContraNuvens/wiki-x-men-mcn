@@ -4,7 +4,7 @@ description: Corporação ligada a Elias Ward, o Senhor X, sediada na Torre X.
 aliases: []
 ---
 
-![Torre X no Centro Corporativo](../../imagens/faccoes/corps/x-corp/torre-x.png)
+![Torre X no Centro Corporativo](../../imagens/faccoes/corps/x-corp/torre-x.jpg)
 
 Ligada a Elias Ward, conhecido como [[personagens/npcs/senhor-x|Senhor X]]. Atua em mídia, tecnologia óptica e vigilância. Protege mutantes por meio de camuflagem financeira, dados e apaziguamento; seu vocabulário inclui “Portadores do [[gene-x|Gene X]]”, “Homo superior” e “Dons”.
 
@@ -31,4 +31,4 @@ Na hierarquia da torre: pacientes e refugiados em observação ou abrigo, alunos
 ![X corp card](../../imagens/faccoes/corps/x-corp/x-corp-card.jpg)
 
 > [!note]- Lore
-> ![Lore secreta](../../imagens/secreto/secreto-x-corp.png)
+> ![Lore secreta](../../imagens/secreto/secreto-x-corp.jpg)

@@ -4,4 +4,4 @@ aliases: []
 ---
 
 > [!note]- Lore
-> ![Lore secreta](../../imagens/secreto/secreto-biotechnica.png)
+> ![Lore secreta](../../imagens/secreto/secreto-biotechnica.jpg)

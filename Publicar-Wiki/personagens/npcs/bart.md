@@ -6,4 +6,4 @@ aliases: []
 ![Bart](../../imagens/personagens/npcs/bart/bart.jpg)
 
 > [!note]- Lore
-> ![Arquivo secreto](../../imagens/secreto/secreto-the-echoes.png)
+> ![Arquivo secreto](../../imagens/secreto/secreto-the-echoes.jpg)
