@@ -2174,9 +2174,10 @@ article {
 }
 
 /* Página em on (site dentro do jogo, 1997) — fora da estética da wiki off.
-   Só acessível pelo link dentro da lore; unlisted: true tira do Explorador/busca. */
+   Só acessível pelo link dentro da lore; unlisted: true tira do Explorador/busca.
+   Visual: site clandestino punk dos Les Fantòmes, caveira púrpura, pichação. */
 body[data-slug^="em-on/"] {
-  background: #050505;
+  background: #0d0514;
   .sidebar,
   footer,
   .breadcrumb-container,
@@ -2199,55 +2200,62 @@ body[data-slug^="em-on/"] {
     padding: 0 12px;
   }
   article {
-    color: #c9c9c9;
+    color: #e8dff2;
     font-family: "Courier New", Courier, monospace;
   }
   article a {
-    color: #b26bff;
+    color: #ff4fd8;
   }
 }
 .em-on-site {
-  border: 2px solid #6a1bb0;
-  background: #0a0a0a;
+  border: 3px solid #a64dff;
+  box-shadow:
+    0 0 0 2px #0d0514,
+    0 0 24px #6a1bb0,
+    6px 6px 0 #ff2e9a;
+  background:
+    radial-gradient(
+      circle at 85% 8%,
+      rgba(255, 46, 154, 0.18),
+      transparent 42%
+    ),
+    radial-gradient(circle at 8% 92%, rgba(57, 255, 106, 0.1), transparent 40%),
+    #0a0612;
   margin: 18px 0 40px;
 }
 .em-on-topo {
   text-align: center;
-  padding: 26px 10px 14px;
-  border-bottom: 1px dashed #6a1bb0;
+  padding: 18px 10px 12px;
+  border-bottom: 2px dashed #ff2e9a;
 }
-.em-on-caveira {
-  font-size: 64px;
-  line-height: 1;
-  color: #a64dff;
-  text-shadow: 0 0 14px #6a1bb0;
-}
-.em-on-nome {
-  font-size: 34px;
-  letter-spacing: 6px;
-  color: #d9b3ff;
-  font-weight: bold;
+.em-on-arte {
+  max-width: 420px;
+  width: 88%;
+  border: 2px solid #2a1544;
+  transform: rotate(-1deg);
 }
 .em-on-sub {
   font-size: 12px;
   color: #39ff6a;
   letter-spacing: 1px;
-  margin-top: 6px;
+  margin-top: 10px;
+  text-transform: uppercase;
 }
 .em-on-corpo {
   display: flex;
   gap: 0;
 }
 .em-on-menu {
-  flex: 0 0 150px;
+  flex: 0 0 160px;
   padding: 18px 12px;
-  border-right: 1px dashed #6a1bb0;
+  border-right: 2px dashed #6a1bb0;
   display: flex;
   flex-direction: column;
   gap: 14px;
   span {
-    color: #8a8a8a;
+    color: #9a8ab0;
     font-size: 13px;
+    font-weight: bold;
     letter-spacing: 1px;
     cursor: default;
   }
@@ -2255,28 +2263,61 @@ body[data-slug^="em-on/"] {
     content: "▸ ";
     color: #a64dff;
   }
+  .em-on-menu-ativo {
+    color: #0a0612;
+    background: #ff2e9a;
+    padding: 2px 6px;
+    transform: rotate(-1.5deg);
+  }
+  .em-on-menu-ativo::before {
+    color: #0a0612;
+  }
 }
 .em-on-texto {
   padding: 6px 22px 22px;
   min-width: 0;
   h1 {
+    font-family: Impact, "Arial Black", sans-serif;
     color: #d9b3ff;
-    font-size: 26px;
+    font-size: 34px;
     letter-spacing: 2px;
-    border-bottom: 1px solid #333;
+    text-transform: uppercase;
+    transform: skewX(-6deg);
+    text-shadow:
+      3px 3px 0 #6a1bb0,
+      -2px -2px 0 rgba(255, 46, 154, 0.55);
+    border-bottom: 2px solid #ff2e9a;
     padding-bottom: 8px;
   }
   h2 {
+    font-family: Impact, "Arial Black", sans-serif;
     color: #39ff6a;
-    font-size: 18px;
+    font-size: 23px;
     letter-spacing: 1px;
-    margin-top: 26px;
+    text-transform: uppercase;
+    transform: skewX(-6deg);
+    text-shadow: 2px 2px 0 #123d1e;
+    margin-top: 30px;
   }
   p,
   li {
-    font-size: 15px;
+    font-size: 15.5px;
     line-height: 1.65;
   }
+  strong {
+    color: #ffb3e6;
+  }
+}
+.em-on-carimbo {
+  display: inline-block;
+  font-family: Impact, "Arial Black", sans-serif;
+  color: #ff2e9a;
+  border: 3px solid #ff2e9a;
+  padding: 4px 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transform: rotate(-2deg);
+  margin: 10px 0;
 }
 @media (max-width: 640px) {
   .em-on-corpo {
@@ -2286,9 +2327,9 @@ body[data-slug^="em-on/"] {
     flex-direction: row;
     flex-wrap: wrap;
     border-right: none;
-    border-bottom: 1px dashed #6a1bb0;
+    border-bottom: 2px dashed #6a1bb0;
   }
-  .em-on-nome {
-    font-size: 24px;
+  .em-on-texto h1 {
+    font-size: 26px;
   }
 }
