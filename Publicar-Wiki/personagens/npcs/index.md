@@ -12,6 +12,7 @@ Personagens não jogadores com página na wiki.
 - [[personagens/npcs/elastic-girl|Elastic Girl, Lin Mei, Lian]]
 - [[personagens/npcs/graves|Graves, Silas Grave, Clara Grave]]
 - [[personagens/npcs/inkeyes|Inkeyes, Yuriko Sato, Olhos de Tinta]]
+- [[personagens/npcs/jean-baptiste-wayland|Jean-Baptiste Wayland, Hougan do Concreto, Raiz Forte]]
 - [[personagens/npcs/jade|Jade, Viúva Negra]]
 - [[personagens/npcs/julian-vane|Julian Vane]]
 - [[personagens/npcs/mimica|Mímica, Valérie Dupond, Dra. Simone Laveau, Maya Vence, Billy Ender]]

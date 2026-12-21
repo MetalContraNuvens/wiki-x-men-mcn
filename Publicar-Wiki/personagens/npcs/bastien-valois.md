@@ -43,9 +43,79 @@ Bastien Valois, conhecido como Phanton, é o líder dos Les Fantòmes de [[locai
 >
 > Na ala médica do quinto andar da Torre X, Nala reencontrou Bastien ainda em coma, respirando por aparelhos. Ele possui o [[gene-x|Gene X]] latente, de nível Zeta, e o quadro era grave, com risco de não voltar a andar ([[sessoes/2a-temporada/s02e08|S02E08]]).
 >
-> ## O Fantasma do Cardiograma
+> ## O Fantasma do Cardiograma (novembro de 1997)
 >
-> Entre o tiro em Pacífica e o despertar na Torre X, Bastien ficou em coma profundo, preso aos aparelhos que monitoravam o coração dele — o fantasma do cardiograma. Jean-Baptiste usou contatos na cidade para tentar uma transferência do Hospital Geral da Night Corp ([[sessoes/1a-temporada/s01e04|S01E04]]); no sonho da Nala, homens armados confirmaram o nome dele e desligaram os aparelhos, e ela anotou "quinto andar" para não esquecer o lugar ([[sessoes/1a-temporada/s01e06|S01E06]]). Foi na ala médica do quinto andar da Torre X que Nala o reencontrou, ainda em coma e respirando por aparelhos, com o [[gene-x|Gene X]] latente de nível Zeta ([[sessoes/2a-temporada/s02e08|S02E08]]) — e foi pelo sonho, não pelos aparelhos, que ela conseguiu alcançá-lo ([[sessoes/2a-temporada/s02e15|S02E15]]).
+> ### Evento: O Atentado — Chumbo contra Silício (Outubro 1997)
+>
+> O equilíbrio de poder nas ruelas úmidas e nos galpões abandonados de Pacífica foi rompido pelo retorno de Ives Lorage, conhecido entre as velhas feições da rua como "Chumbo". Veterano calejado das obras pesadas de reconstituição de Morro Bay e assaltante reincidente de cargas corporativas, Ives retornou do Complexo Penitenciário de San Quentin sob a expectativa inabalável de retomar o comando absoluto de *Les Fantòmes*. No entanto, durante seus três anos de reclusão, a gangue fora profundamente reorganizada. Sob a liderança intelectual, silenciosa e carismática de Bastien Valois — o prodígio hacker conhecido nas redes agoristas como *Phanton* —, a gangue migrou dos assaltos braçais para a guerra de informação, clonagem de credenciais digitais e extorsão cibernética.
+>
+> A relação entre ambos, outrora fundamentada no complementar binômio "Silício e Chumbo", degradou-se em hostilidade terminal. Anos antes, fora Ives quem fornecera a Bastien seu primeiro computador — um terminal mainframe IBM/Kyosei fruto de um roubo a um galpão da EBM no porto, equipamento improvisado que permitiu ao jovem hacker mutante ascender tecnologicamente. Contudo, a dívida de gratidão foi pervertida pelo orgulho brutal das ruas: Ives interpretou a crescente popularidade de Bastien entre a juventude haitiana e a adoção do codinome "Phanton" (uma derivação direta do nome histórico da gangue) não como uma homenagem, mas como um ato insuflado de traição e usurpação de trono.
+>
+> O estopim para o derramamento de sangue foi um amargo paradoxo de lealdade. Bastien Valois utilizou suas capacidades mutantes de penetração digital em bancos de dados corporativos e fundos desviados para pagar a caríssima fiança de Ives, arrancando-o da prisão. Em vez de gratidão, o "Chumbo" sentiu-se mortalmente humilhado por depender da caridade financeira de quem considerava um mero garoto de recados. No reencontro físico sob a névoa salobra do Parque Desativado de Pacífica, Ives sacou um revólver pesado de calibre .44 sem numeração e disparou à queima-roupa no peito de Bastien. Para Ives, a lei da rua é absoluta e não aceita mestres de silício: Bastien tentou ser maior do que quem o criou e pagou o preço em chumbo.
+>
+> - **Contexto:** Retorno de Ives Lorage ("Chumbo") da prisão de San Quentin visando restaurar a antiga hierarquia violenta de *Les Fantòmes*, confrontando a modernização tecnológica e o prestígio alcançados por Bastien Valois ("Phanton") durante sua ausência.
+> - **Ocorrido:** Ives confrontou e disparou contra Bastien no Parque Desativado de Pacífica após interpretar a quitação de sua própria fiança — realizada via fundos hackers de Bastien — como uma humilhação pessoal e insubordinação.
+> - **Envolvidos:**
+>   - **Bastien Valois ("Phanton"):** Hacker mutante e líder de *Les Fantòmes*; atingido no tórax por projétil calibre .44 e socorrido em estado agonizante ao Hospital Geral de Pacífica.
+>   - **Ives Lorage ("Chumbo"):** Assaltante tradicional de Morro Bay e fundador de *Les Fantòmes*; atirou contra seu ex-protegido para reafirmar a autoridade da força física sobre o silício.
+> - **Repercussão:** Comoção e indignação violenta entre a juventude de Pacífica; pânico imediato nos circuitos agoristas e corrida ao Hospital Geral.
+> - **Desdobramentos:** Internamento em UTI precária de Pacífica sem suporte cirúrgico avançado, disparando a intervenção de emergência da liderança comunitária.
+>
+> ---
+>
+> ### Evento: O Pacto Natimorto da Prefeitura
+>
+> Diante da iminente morte cerebral e hemodinâmica de Bastien no leito decrépito do Hospital Geral de Pacífica — onde os monitores cardíacos falhavam por falta de energia estabilizada —, [[personagens/npcs/jean-baptiste-wayland|Jean-Baptiste Wayland]], o *Hougan do Concreto*, assumiu a linha de frente como a instância máxima de governança e proteção do bairro. O líder espiritual e ideológico de Pacífica não hesitou: atravessou as barreiras policiais e foi pessoalmente à Prefeitura de Coronado City solicitar audiência de emergência com o Prefeito Richard Night.
+>
+> Nos bastidores protegidos do Gabinete Executivo da Prefeitura, selou-se um pacto de alta tensão política. O acordo previa a transferência imediata e sigilosa de Bastien para a Ala Médica de Quinto Andar da Torre X (sob a tutela de [[personagens/npcs/senhor-x|Elias Ward]], o parceiro corporativo oculto do prefeito). Em contrapartida pela UTI de tecnologia quântica da X-Corp, Jean-Baptiste empenhou sua palavra sagrada e autoridade sobre a comunidade haitiana para garantir que Pacífica atuasse como um curral eleitoral unificado, mobilizando milhares de votos periféricos para viabilizar e apoiar o terceiro mandato consecutivo de Richard Night nas eleições de 1998.
+>
+> - **Contexto:** Falência iminente dos sistemas vitais de Bastien Valois no Hospital Geral e impossibilidade de cirurgia torácica de alta complexidade na periferia.
+> - **Ocorrido:** Reunião secreta na Prefeitura de Coronado City entre Jean-Baptiste Wayland e Richard Night. O prefeito conceded a internação no setor confidencial da X-Corp em troca da garantia do eleitorado de Pacífica para sua reeleição.
+> - **Envolvidos:**
+>   - **Jean-Baptiste Wayland (Hougan do Concreto):** Guardião espiritual e comunitário de Pacífica; empenhou o capital político do bairro pela vida do jovem hacker.
+>   - **Richard Night:** Prefeito de Coronado City; utilizou a influência hospitalar corporativa para selar apoio eleitoral estratégico.
+>   - **Elias Ward (Senhor X / X-Corp):** Receptador hospitalar de ponta e fiador da infraestrutura médica.
+>   - **Bastien Valois:** Paciente inconsciente transferido em ambulância blindada sigilosa.
+> - **Repercussão:** Segredo Ontológico (Acordo de bastidores restrito exclusivamente à alta cúpula da Prefeitura, X-Corp e liderança de Pacífica).
+> - **Desdobramentos:** Transferência bem-sucedida de Bastien sob escolta discreta para o Quinto Andar da Torre X.
+>
+> ---
+>
+> ### Evento: A Revolta da Praça de Tungstênio e a Ruptura Político-Diplomática
+>
+> Enquanto as tratativas políticas ocorriam sob o ar-condicionado silencioso do Centro Corporativo, as ruas de Pacífica entravam em ebulição. Sem saber que Jean-Baptiste havia conseguido a transferência de Bastien e antes que o *Hougan* pudesse retornar com as diretrizes do acordo, a revolta estudantil e cultural, convocada e liderada pelo poeta e ativista Santorua, tomou de assalto a Praça de Tungstênio.
+>
+> O show clandestino, alimentado por amplificadores remendados e geradores a CHOOH2, transformou-se rapidamente em um manifesto de luto, fúria e resistência. Através dos versos viscerais da música "Quantos", Santorua denunciou o abandono sistêmico de Pacífica, a truculência do NCPD e a frieza dos arranha-céus corporativos, expondo a desumanização histórica dos jovens haitianos frente às torres de vidro do centro. As letras inflamaram uma multidão de mais de 300 jovens, transformando um ato de despedida em um levante político explícito contra a cúpula de Coronado City.
+>
+> A resposta da prefeitura foi fulminante. Bastien Valois já fora acomodado no quinto andar da Torre X quando Richard Night recebeu os relatórios de inteligência sobre o protesto na Praça de Tungstênio. O prefeito interpretou o manifesto e as ofensas públicas como um descumprimento imediato do pacto de lealdade e um ato de insubordinação intolerável por parte de Jean-Baptiste. Furioso, Night ordenou que a Tropa de Choque e unidades blindadas da NCPD avançassem com violência desmedida sobre a praça, dispersando a multidão a cassetetes, gás lacrimogêneo e projétis de borracha. Desde essa noite de repressão sanguinária, o diálogo entre Richard Night e Jean-Baptiste foi cortado em definitivo. Em Pacífica, sem notícias do paradeiro do hacker, Bastien Valois é tido como morto — duplamente vitimizado: primeiramente pela ganância cega de Ives e, em seguida, pela traição governamental de Night.
+>
+> - **Contexto:** Falha de comunicação comunitária provocada pelo sigilo da negociação e tensão popular no bairro de Pacífica.
+> - **Ocorrido:** Manifestação artística e levante estudantil liderado por Santorua na Praça de Tungstênio com a canção "Quantos". Richard Night encarou o ato como quebra de contrato e enviou a Tropa de Choque para esmagar o protesto, rompendo laços com Jean-Baptiste.
+> - **Envolvidos:**
+>   - **Santorua:** Poeta e líder estudantil; voz da denúncia contra o abandono corporativo e a repressão policial.
+>   - **Richard Night:** Prefeito de Coronado City; ordenou o ataque violento da Tropa de Choque e cancelou as vias diplomáticas.
+>   - **Jean-Baptiste Wayland:** Teve o pacto político destruído pela repressão e viu sua mediação pacificadora ser anulada.
+>   - **Juventude de Pacífica:** Cerca de 300 manifestantes reprimidos violentamente em praça pública.
+> - **Repercussão:** Noticiado pela mídia corporativa como distúrbio civil reprimido por razões de ordem pública; indignação e boato de morte de Bastien consolidado em Pacífica.
+> - **Desdobramentos:** Rompimento diplomático definitivo entre a Prefeitura e a liderança de Pacífica; isolamento político do bairro.
+>
+> ---
+>
+> ### Evento: O Protocolo do Quinto Andar (Novembro 1997)
+>
+> No ambiente hiper-estéril do Quinto Andar da Torre X, alheio ao caos de Pacífica, Bastien Valois permanece em estado de coma profundo sob monitoramento de suporte de vida bio-sintético. Scanners genéticos de última geração da X-Corp confirmaram a presença ativa do Gene X em sua estrutura de DNA, classificando o hacker como um ativo biológico e tecnológico de valor incalculável para Elias Ward. Contudo, a mente de Bastien tornou-se um abismo inacessível: nem mesmo a telepata de elite Valérie Dupond (conhecida como *Mímica*) conseguiu estabelecer uma sintonização neural estável, encontrando apenas um vácuo estático gerado pelo trauma físico e choque elétrico do projétil.
+>
+> Diante do impasse técnico, a contratação de Nala Wayland pela X-Corp foi estrategicamente recalibrada. Originalmente captada e trazida aos laboratórios corporativos sob a justificativa de ser a irmã gêmea do mutante de alto potencial Mael Wayland, Nala revelou durante os testes de triagem possuir raras capacidades oniromânticas e manipulação de tecido de sonhos. Para Elias Ward e a cúpula da X-Corp, Nala tornou-se a única chave capaz de projetar sua consciência para dentro do Espaço Onírico de Bastien, navegando pelos escombros de sua mente em coma para resgatá-lo da inércia neural e trazer de volta o "Fantasma".
+>
+> - **Contexto:** Internamento sigiloso de Bastien Valois na Ala de Pesquisa Médica Avançada da Torre X.
+> - **Ocorrido:** Diagnóstico do Gene X em Bastien e constatação de bloqueio telepático intransponível por Valérie Dupond. Redirecionamento da missão de Nala Wayland para invasão oniromântica do coma de Bastien.
+> - **Envolvidos:**
+>   - **Bastien Valois ("Phanton"):** Portador do Gene X em coma vegetativo com psiquismo isolado.
+>   - **Elias Ward (Senhor X):** Diretor da X-Corp; enxerga Bastien como ativo de inteligência valioso.
+>   - **Valérie Dupond ("Mímica"):** Telepata da X-Corp que atestou a ineficácia da telepatia tradicional no paciente.
+>   - **Nala Wayland:** Mutante oniromântica escalada para a operação de resgate mental no Espaço Onírico.
+> - **Repercussão:** Conhecimento restrito aos envolvidos (Protocolo de Segurança Nível 5 dentro da Torre X).
+> - **Desdobramentos:** Preparação dos procedimentos de sintonização oniromântica de Nala Wayland no Quinto Andar.
 >
 > ## Despertar e poderes de sombra
 >
