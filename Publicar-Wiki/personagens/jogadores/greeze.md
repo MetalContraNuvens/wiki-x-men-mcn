@@ -69,9 +69,9 @@ Sua personalidade é marcada por uma confiança silenciosa. Ele acredita que o t
 quando as coisas saem do controle para Greeze, tudo pode ser resolvido com tempo suficiente.
 Moralmente, ele não acredita em pureza. Não existem famílias perfeitas nem pessoas incorruptíveis. Qualquer indivíduo pode quebrar sob as circunstâncias certas. Por isso, ele testa os limites das pessoas ao seu redor, pressionando vínculos e observando até onde resistem, Greeze Odeia misturar Profissional e Particular, tentando ao máximo manter as coisas separadas assim como o tempo parado e o continuo....
 Ainda assim, existe algo pessoal alem de sua irmã que o ancora ao passado.
-Joane Aux.
+[[personagens/npcs/joane-aux|Joane Aux]].
 Uma "Crush" de adolescência que, na época, havia permanecido no Colorado e se tornado freira em um convento. Joane Aux representa algo que Greeze não consegue medir, calcular ou controlar. O sentimento que ele nutre por ela permanece indefinido, mas forte o suficiente para junto de sua irmã fazerem com que ele queira verdadeiramente retornar...
-Joane é uma ancora moral para Greeze, alguem que o mantem humano quando ele pensa em maneirismos divinos... ele nunca parou de trocar cartas com ela, mesmo na China.
+[[personagens/npcs/joane-aux|Joane]] é uma ancora moral para Greeze, alguem que o mantem humano quando ele pensa em maneirismos divinos... ele nunca parou de trocar cartas com ela, mesmo na China.
 Cafeteria.
 Greeze é viciado em café, entende a respeito e frequenta Cafeterias, é a forma mais facil de acha-lo pois ele dificilmente pula 1 dia sem ir em uma, o gosto amargo do Café lhe faz pensar em toda a cadeia de produção da mesma, conectando-o com
 uma humanidade que ele costuma ignorar, no fundo de caça xicara Greeze ve seu reflexo sem certeza a respeito de sua bondade ou maldade, ele verdadeiramente prefere não pensar a respeito.
