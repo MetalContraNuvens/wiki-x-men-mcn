@@ -1,12 +1,12 @@
 ---
 title: Pacífica
-description: Antigo projeto de turismo de luxo abandonado após o colapso de 1994 e ocupado pela diáspora haitiana; favela vertical autogovernada, território de Les Fantômes.
+description: Antigo projeto de turismo de luxo abandonado após o colapso de 1994 e ocupado pela diáspora haitiana; favela vertical autogovernada, território de Les Fantòmes.
 aliases: []
 ---
 
 ![Costa de Pacífica](../imagens/locais/pacifica/costa-de-pacifica.jpg)
 
-Pacífica é a diáspora haitiana de [[cenario|Coronado City]]: uma mancha de concreto inacabado e neon magenta, favela vertical autogovernada e território de Les Fantômes. Geograficamente isolada, é tratada como zona de risco pela NCPD, que raramente cruza suas fronteiras.
+Pacífica é a diáspora haitiana de [[cenario|Coronado City]]: uma mancha de concreto inacabado e neon magenta, favela vertical autogovernada e território de Les Fantòmes. Geograficamente isolada, é tratada como zona de risco pela NCPD, que raramente cruza suas fronteiras.
 
 ## Do Projeto Pacífica ao abandono
 
