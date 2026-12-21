@@ -22,7 +22,7 @@ unlisted: true
 
 # O FANTASMA DO CARDIOGRAMA
 
-*corre nas ruas, a gente só escreve o que já estão dizendo*
+_corre nas ruas, a gente só escreve o que já estão dizendo_
 
 ## O VELHO SE VENDEU?
 
@@ -42,7 +42,7 @@ Verdade? Boato? Em Pacífica, os dois andam de moto juntos.
 
 **LES FANTÒMES NÃO ESQUECEM. NEM PERDOAM.**
 
-*última atualização: novembro de 1997 :: espelho 3 :: se caiu, procura outro*
+_última atualização: novembro de 1997 :: espelho 3 :: se caiu, procura outro_
 
 </div>
 </div>
