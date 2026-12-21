@@ -16,10 +16,15 @@ unlisted: true
 <span class="em-on-menu-ativo">QUEM SE VENDEU</span>
 <span>ARQUIVO</span>
 <span>CONTATO</span>
+<span class="em-on-menu-extra">[mirror 1: OFFLINE]<br/>[mirror 2: 404]<br/>[mirror 3: ATIVO]</span>
 </div>
 <div class="em-on-texto">
 
+<div class="em-on-alerta">!! AVISO: NÃO ABRA ESTE ENDEREÇO EM REDE DA X-CORP !!</div>
+
 # O FANTASMA DO CARDIOGRAMA
+
+<div class="em-on-post">De: fantasma@mirror3<br/>Assunto: LÊ ATÉ O FIM<br/>Data: 14 Nov 1997 02:41<br/>Hash/ID: #0047</div>
 
 <span class="em-on-carimbo">LÊ ATÉ O FIM. DEPOIS APAGA O HISTÓRICO.</span>
 
@@ -52,6 +57,16 @@ Pra corporação, ele vale mais dormindo do que muita gente acordada. Ativo. Esp
 A gente não aceita. Morto ou dormindo, o Phanton é nosso. E quem entregou ele vai responder na rua, não em gabinete.
 
 <span class="em-on-carimbo">LES FANTÒMES NÃO ESQUECEM. NEM PERDOAM.</span>
+
+<div class="em-on-respostas">
+<div><b>anonimo_07 :: 15 Nov 1997 01:12</b><br/>tá caindo o link, espelho 2 morreu de vez</div>
+<div><b>rua_sem_nome :: 15 Nov 1997 03:58</b><br/>vi viatura perto da praça, apaga o histórico</div>
+<div><b>fantasma@mirror3 :: 15 Nov 1997 04:02</b><br/>mirror 3 segue ativo. picha o muro, não picha o bairro</div>
+</div>
+
+<div class="em-on-ascii">==== // ==== // EOF // ==== // ====</div>
+
+<div class="em-on-pgp">-----BEGIN PGP PUBLIC KEY BLOCK-----<br/>mQENAzK7... [chave truncada de propósito]<br/>-----END PGP PUBLIC KEY BLOCK-----</div>
 
 _acessos: 00142 :: melhor visto em 800x600 :: última atualização: novembro de 1997 :: espelho 3 :: se caiu, procura outro :: picha o muro, não picha o bairro_
 

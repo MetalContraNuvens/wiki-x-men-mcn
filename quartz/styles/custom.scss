@@ -2481,3 +2481,74 @@ body[data-slug^="em-on/x-corp/"] {
 .em-on-xcorp-texto th {
   color: #0d3568;
 }
+
+/* Em on 1997: detalhes estruturais Web 1.0 (sugestões do Gemini, 21/12/2026). */
+.em-on-alerta {
+  border: 1px solid #39ff6a;
+  color: #39ff6a;
+  font-size: 12px;
+  letter-spacing: 1px;
+  padding: 6px 10px;
+  margin: 14px 0 6px;
+  overflow-wrap: anywhere;
+}
+.em-on-post,
+.em-on-pgp {
+  border: 1px dashed #6a1bb0;
+  color: #9a8ab0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  padding: 8px 12px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+.em-on-respostas {
+  border-top: 1px dashed #6a1bb0;
+  margin-top: 26px;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  b {
+    color: #39ff6a;
+  }
+}
+.em-on-ascii {
+  color: #a64dff;
+  text-align: center;
+  letter-spacing: 2px;
+  margin: 22px 0 6px;
+  overflow-wrap: anywhere;
+}
+.em-on-menu .em-on-menu-extra {
+  margin-top: 18px;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #6f5d8a;
+}
+.em-on-xcorp {
+  border: 3px outset #c0c0c0;
+}
+.em-on-xcorp-meta {
+  border: 2px inset #c0c0c0;
+  background: #f4f6f9;
+  color: #33506e;
+  font-size: 11.5px;
+  letter-spacing: 0.5px;
+  padding: 7px 10px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+.em-on-xcorp-texto table {
+  border: 2px outset #c0c0c0;
+}
+.em-on-xcorp-menu .em-on-xcorp-extra {
+  margin-top: 18px;
+  font-size: 11px;
+  line-height: 1.9;
+  color: #5a718c;
+  font-weight: normal;
+  letter-spacing: 0;
+}
