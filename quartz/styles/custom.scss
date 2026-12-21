@@ -2328,3 +2328,134 @@ body[data-slug^="em-on/"] {
     font-size: 26px;
   }
 }
+
+body[data-slug^="em-on/x-corp/"] {
+  background: #dfe7f2;
+  article {
+    color: #1c2b3a;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+  article a {
+    color: #14509e;
+  }
+}
+.em-on-xcorp {
+  border: 1px solid #8fa8c4;
+  box-shadow: 4px 4px 0 rgba(20, 60, 110, 0.25);
+  background: #ffffff;
+  margin: 18px 0 40px;
+}
+.em-on-xcorp-topo {
+  background: linear-gradient(180deg, #14509e, #0d3568);
+  color: #ffffff;
+  padding: 16px 20px 12px;
+}
+.em-on-xcorp-logo {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 30px;
+  letter-spacing: 4px;
+}
+.em-on-xcorp-sub {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #bcd2ec;
+  margin-top: 4px;
+}
+.em-on-xcorp-corpo {
+  display: flex;
+  gap: 0;
+}
+.em-on-xcorp-menu {
+  flex: 0 0 150px;
+  padding: 18px 12px;
+  background: #eef3fa;
+  border-right: 1px solid #c4d3e6;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  span {
+    color: #33506e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: default;
+  }
+  .em-on-xcorp-ativo {
+    color: #ffffff;
+    background: #14509e;
+    padding: 3px 8px;
+  }
+}
+.em-on-xcorp-texto {
+  padding: 6px 24px 24px;
+  min-width: 0;
+  h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0d3568;
+    font-size: 26px;
+    letter-spacing: 1px;
+    border-bottom: 3px solid #14509e;
+    padding-bottom: 8px;
+  }
+  h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #14509e;
+    font-size: 17px;
+    letter-spacing: 1px;
+    margin-top: 28px;
+  }
+  p,
+  li {
+    font-size: 14.5px;
+    line-height: 1.65;
+  }
+  table {
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 13.5px;
+  }
+  th,
+  td {
+    border: 1px solid #c4d3e6;
+    padding: 6px 10px;
+    text-align: left;
+  }
+  th {
+    background: #eef3fa;
+    color: #0d3568;
+  }
+}
+.em-on-xcorp-selo {
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: #14509e;
+  border: 2px solid #14509e;
+  padding: 4px 12px;
+  letter-spacing: 2px;
+  font-size: 12px;
+  margin: 8px 0;
+}
+.em-on-xcorp-rodape {
+  margin-top: 28px;
+  padding-top: 10px;
+  border-top: 1px solid #c4d3e6;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #5a718c;
+  text-transform: uppercase;
+}
+@media (max-width: 640px) {
+  .em-on-xcorp-corpo {
+    flex-direction: column;
+  }
+  .em-on-xcorp-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 1px solid #c4d3e6;
+  }
+  .em-on-xcorp-texto h1 {
+    font-size: 21px;
+  }
+}
