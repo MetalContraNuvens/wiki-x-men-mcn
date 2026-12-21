@@ -61,6 +61,7 @@ Marianne é uma mutante. Sua mutação é [[poderes/as-cores|As Cores]] — as c
 - [[sessoes/2a-temporada/s02e22|S02E22 - Cacos de Realidade]]
 - [[sessoes/2a-temporada/s02e24|S02E24 - Depois do Ataque]]
 - [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de mundos distintos]]
+- [[sessoes/2a-temporada/s02e27|S02E27 - Segredos sob a Abadia]]
 
 ![Hq chroma 1 capa](../../imagens/personagens/jogadores/marianne/hq-chroma-1-capa.jpg)
 
