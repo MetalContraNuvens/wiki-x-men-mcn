@@ -60,3 +60,4 @@ Nala é uma mutante. Sua mutação é a Oniromancia (Soberania e Projeção Oní
 - [[sessoes/2a-temporada/s02e20|S02E20 - Sombra no Espelho]]
 - [[sessoes/2a-temporada/s02e22|S02E22 - Cacos de Realidade]]
 - [[sessoes/2a-temporada/s02e25|S02E25 - Tempos Diferentes]]
+- [[sessoes/2a-temporada/s02e28|S02E28 - A Dança da Sombra e do Trovão]]
