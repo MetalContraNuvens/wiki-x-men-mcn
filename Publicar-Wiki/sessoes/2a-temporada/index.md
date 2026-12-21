@@ -29,6 +29,7 @@ aliases: []
 - [[sessoes/2a-temporada/s02e24|S02E24 — Depois do Ataque]]
 - [[sessoes/2a-temporada/s02e25|S02E25 — Tempos Diferentes]]
 - [[sessoes/2a-temporada/s02e26|S02E26 — Prisioneiras de Mundos Distintos]]
+- [[sessoes/2a-temporada/s02e27|S02E27 — Segredos sob a Abadia]]
 
 ## Navegação
 

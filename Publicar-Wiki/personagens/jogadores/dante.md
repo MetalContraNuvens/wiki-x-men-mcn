@@ -168,5 +168,6 @@ Dante é um mutante. Sua mutação é a [[poderes/forca-escarlate|Força Escarla
 - [[sessoes/2a-temporada/s02e22|S02E22 - Cacos de Realidade]]
 - [[sessoes/2a-temporada/s02e25|S02E25 - Tempos Diferentes]]
 - [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de mundos distintos]]
+- [[sessoes/2a-temporada/s02e27|S02E27 - Segredos sob a Abadia]]
 
 ![Capa arcano 2 bruxo](../../imagens/personagens/jogadores/dante/capa-arcano-2-bruxo.jpg)

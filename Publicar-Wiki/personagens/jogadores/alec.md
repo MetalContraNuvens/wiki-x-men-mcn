@@ -43,3 +43,4 @@ Alec é um mutante. Sua mutação é o [[poderes/mimetismo|Mimetismo]] — as as
 - [[sessoes/2a-temporada/s02e22|S02E22 - Cacos de Realidade]]
 - [[sessoes/2a-temporada/s02e24|S02E24 - Depois do Ataque]]
 - [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de mundos distintos]]
+- [[sessoes/2a-temporada/s02e27|S02E27 - Segredos sob a Abadia]]
