@@ -30,6 +30,7 @@ unlisted: true
 | Resgatados | Bastien Valois e Nala Wayland |
 | Destino | Ala médica da Torre X, quinto andar |
 | Status | Os dois em recuperação, sob cuidados da família X |
+| Registro atualizado em | 1998, após os primeiros passos de Bastien no jardim interno |
 
 ## POR QUE DOIS RESGATES AO MESMO TEMPO
 
@@ -51,7 +52,7 @@ Um resgate dependia do outro. Sem a ala médica, o corpo de Bastien não teria t
 
 Na X-Corp, mutante nenhum é tratado como ativo, espécime ou recurso. Cada pessoa que chega até nós chega com nome, história e gente que se importa com ela. O Resgate Pacífica é o que somos: uma família que vai buscar os seus, onde eles estiverem, e não desiste até trazer todo mundo de volta.
 
-<div class="em-on-xcorp-rodape">X-CORP · Torre X · Coronado City · Documento interno da Área X · Não compartilhar fora da intranet</div>
+<div class="em-on-xcorp-rodape">X-CORP · Torre X · Coronado City · Documento interno da Área X · Uso interno · Não reproduzir · Não compartilhar fora da intranet</div>
 </div>
 </div>
 </div>

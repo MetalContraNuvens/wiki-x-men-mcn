@@ -31,7 +31,7 @@ Bastien Valois, conhecido como Phanton, é o líder dos Les Fantòmes de [[locai
 >
 > ## A disputa com [[personagens/npcs/ives-lorage|Ives]], o tiro e o coma
 >
-> [[personagens/npcs/ives-lorage|Ives]], recém-saído de três anos no Complexo Penitenciário de San Quentin e armado, chegou ao parque naquela noite; nos anos de ausência dele, Bastien tinha reorganizado os Les Fantòmes, tirando a gangue dos assaltos braçais e levando para a guerra de informação, clonagem de credenciais e extorsão cibernética — e [[personagens/npcs/ives-lorage|Ives]], veterano das obras de reconstituição de Morro Bay e assaltante reincidente de cargas corporativas, voltou esperando retomar o comando. até Bastien congelou. Ele explicou que Mael é neto de [[personagens/npcs/jean-baptiste-wayland|Jean-Baptiste]], pediu que os irmãos pudessem ir, e [[personagens/npcs/ives-lorage|Ives]] permitiu — ficando para acertar contas com ele. No caminho de volta, os irmãos ouviram um tiro vindo do parque.
+> [[personagens/npcs/ives-lorage|Ives]], recém-saído de três anos no Complexo Penitenciário de San Quentin e armado, chegou ao parque naquela noite; nos anos de ausência dele, Bastien tinha reorganizado os Les Fantòmes, tirando a gangue dos assaltos braçais e levando para a guerra de informação, clonagem de credenciais e extorsão cibernética — e [[personagens/npcs/ives-lorage|Ives]], veterano das obras de reconstituição de Morro Bay e assaltante reincidente de cargas corporativas, voltou esperando retomar o comando — até Bastien congelou. Ele explicou que Mael é neto de [[personagens/npcs/jean-baptiste-wayland|Jean-Baptiste]], pediu que os irmãos pudessem ir, e [[personagens/npcs/ives-lorage|Ives]] permitiu — ficando para acertar contas com ele. No caminho de volta, os irmãos ouviram um tiro vindo do parque.
 >
 > Na segunda-feira, a notícia correu pela escola: Bastien levou um tiro e estava em coma no Hospital Geral da Night Corp, em estado grave, o tórax enfaixado, numa enfermaria com seis camas num espaço feito para quatro. [[personagens/npcs/jean-baptiste-wayland|Jean-Baptiste]] usou contatos para tentar uma transferência e arranjou uma visita de dois minutos; Nala passou os dedos pelas tatuagens do braço dele e contou, baixo, a história do mundo alado que inventava para Zuri: um lugar onde ninguém nasce devendo nada, as casas não têm portas e as pessoas ganham asas quando entendem quem são — ninguém voa sozinho. Na escola, [[personagens/npcs/santorua|Santorua]] fez um grafite em homenagem a ele, chamando-o de Phanton.
 >
@@ -39,7 +39,7 @@ Bastien Valois, conhecido como Phanton, é o líder dos Les Fantòmes de [[locai
 >
 > ## A Revolta da Praça de Tungstênio
 >
-> Sem notícias do paradeiro de Bastien após o atentado, a revolta estudantil e cultural convocada pelo poeta e ativista [[personagens/npcs/santorua|Santorua]] tomou a Praça de Tungstênio. O show clandestino, alimentado por amplificadores remendados e geradores a CHOOH2, virou manifesto de luto, fúria e resistência: nos versos de "Quantos", [[personagens/npcs/santorua|Santorua]] denunciou o abandono de Pacífica, a truculência do NCPD e a frieza das torres corporativas, inflamando mais de 300 jovens.
+> Sem notícias do paradeiro de Bastien após o atentado, a revolta estudantil e cultural convocada pelo poeta e ativista [[personagens/npcs/santorua|Santorua]] tomou a Praça de Tungstênio. O show clandestino, alimentado por amplificadores remendados e geradores a CHOOH2, virou manifesto de luto, fúria e resistência: nos versos de "Quantos", [[personagens/npcs/santorua|Santorua]] denunciou o abandono de Pacífica, a truculência da NCPD e a frieza das torres corporativas, inflamando mais de 300 jovens.
 >
 > A resposta da prefeitura foi fulminante: Tropa de Choque e unidades blindadas da NCPD avançaram sobre a praça, dispersando a multidão a cassetetes, gás lacrimogêneo e projéteis de borracha. A mídia corporativa noticiou um distúrbio civil reprimido por razões de ordem pública. Em Pacífica, sem notícias do paradeiro do hacker, Bastien Valois passou a ser tido como morto.
 >
@@ -47,9 +47,9 @@ Bastien Valois, conhecido como Phanton, é o líder dos Les Fantòmes de [[locai
 >
 > Como Bastien saiu de Pacífica e foi parar na ala médica da Torre X, a lore não conta. Contam duas versões de dentro do mundo, que brigam entre si:
 >
-> [[em-on/les-fantomes/fantasma-do-cardiograma|▸ Fantasma do Cardiograma — o que corre no site clandestino dos Les Fantòmes]]
+> <a href="/em-on/les-fantomes/fantasma-do-cardiograma" target="_blank" rel="noopener">▸ Fantasma do Cardiograma — o que corre no site clandestino dos Les Fantòmes</a>
 >
-> [[em-on/x-corp/resgate-pacifica|▸ Operação Resgate Pacífica — o registro na intranet da X-Corp]]
+> <a href="/em-on/x-corp/resgate-pacifica" target="_blank" rel="noopener">▸ Operação Resgate Pacífica — o registro na intranet da X-Corp</a>
 >
 > ## O sonho e o quinto andar
 >
