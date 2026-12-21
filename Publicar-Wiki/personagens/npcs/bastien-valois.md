@@ -45,6 +45,8 @@ Bastien Valois, conhecido como Phanton, é o líder dos Les Fantòmes de [[locai
 >
 > ## O Fantasma do Cardiograma (novembro de 1997)
 >
+> [[em-on/les-fantomes/fantasma-do-cardiograma|▸ Fantasma do Cardiograma — o que corre no site clandestino dos Les Fantòmes]]
+>
 > ### Evento: O Atentado — Chumbo contra Silício (Outubro 1997)
 >
 > O equilíbrio de poder nas ruelas úmidas e nos galpões abandonados de Pacífica foi rompido pelo retorno de [[personagens/npcs/ives-lorage|Ives Lorage]], conhecido entre as velhas feições da rua como "[[personagens/npcs/ives-lorage|Chumbo]]". Veterano calejado das obras pesadas de reconstituição de Morro Bay e assaltante reincidente de cargas corporativas, [[personagens/npcs/ives-lorage|Ives]] retornou do Complexo Penitenciário de San Quentin sob a expectativa inabalável de retomar o comando absoluto de *Les Fantòmes*. No entanto, durante seus três anos de reclusão, a gangue fora profundamente reorganizada. Sob a liderança intelectual, silenciosa e carismática de Bastien Valois — o prodígio hacker conhecido nas redes agoristas como *Phanton* —, a gangue migrou dos assaltos braçais para a guerra de informação, clonagem de credenciais digitais e extorsão cibernética.
