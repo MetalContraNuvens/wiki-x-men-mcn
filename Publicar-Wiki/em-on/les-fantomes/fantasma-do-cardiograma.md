@@ -53,7 +53,7 @@ A gente não aceita. Morto ou dormindo, o Phanton é nosso. E quem entregou ele 
 
 <span class="em-on-carimbo">LES FANTÒMES NÃO ESQUECEM. NEM PERDOAM.</span>
 
-_última atualização: novembro de 1997 :: espelho 3 :: se caiu, procura outro :: picha o muro, não picha o bairro_
+_acessos: 00142 :: melhor visto em 800x600 :: última atualização: novembro de 1997 :: espelho 3 :: se caiu, procura outro :: picha o muro, não picha o bairro_
 
 </div>
 </div>
