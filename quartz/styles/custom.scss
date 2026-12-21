@@ -2459,3 +2459,25 @@ body[data-slug^="em-on/x-corp/"] {
     font-size: 21px;
   }
 }
+
+/* Callout recolhido: bordas dos filhos (hr, títulos) vazavam como linhas
+   soltas sob o título (visto no Interlúdio do Bastien, 21/12/2026). */
+.callout.is-collapsed .callout-content > * {
+  border: none !important;
+  visibility: hidden;
+}
+
+/* Intranet X-Corp: fundo claro pede letra escura, mesmo no tema escuro
+   da wiki (títulos amarelos e corpo claro vazavam do tema). */
+.em-on-xcorp-texto,
+.em-on-xcorp-texto p,
+.em-on-xcorp-texto li,
+.em-on-xcorp-texto td,
+.em-on-xcorp-texto strong {
+  color: #1c2b3a;
+}
+.em-on-xcorp-texto h1,
+.em-on-xcorp-texto h2,
+.em-on-xcorp-texto th {
+  color: #0d3568;
+}

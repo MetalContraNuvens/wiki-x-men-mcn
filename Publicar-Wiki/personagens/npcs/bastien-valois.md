@@ -79,7 +79,7 @@ Bastien Valois, conhecido como Phanton, é o líder dos Les Fantòmes de [[locai
 > - **Ocorrido:** Manifestação artística e levante estudantil liderado por Santorua na Praça de Tungstênio com a canção "Quantos", reprimida pela Tropa de Choque.
 > - **Envolvidos:**
 >   - **Santorua:** Poeta e líder estudantil; voz da denúncia contra o abandono corporativo e a repressão policial.
-> > >   - **Juventude de Pacífica:** Cerca de 300 manifestantes reprimidos violentamente em praça pública.
+>   - **Juventude de Pacífica:** Cerca de 300 manifestantes reprimidos violentamente em praça pública.
 > - **Repercussão:** Noticiado pela mídia corporativa como distúrbio civil reprimido por razões de ordem pública; indignação e boato de morte de Bastien consolidado em Pacífica.
 > - **Desdobramentos:** Isolamento político do bairro; em Pacífica, Bastien passou a ser tido como morto.
 >
