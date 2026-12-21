@@ -8,4 +8,4 @@ aliases: []
 ![Inkeyes](../../imagens/personagens/npcs/inkeyes/inkeyes-rock.jpg)
 
 > [!note]- Lore
-> ![Arquivo secreto](../../imagens/secreto/secreto-arasaka.png)
+> ![Arquivo secreto](../../imagens/secreto/secreto-arasaka.jpg)

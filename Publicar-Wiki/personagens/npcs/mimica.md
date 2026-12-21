@@ -27,4 +27,4 @@ Mutante ligada à [[faccoes/corps/x-corp|X-Corp]], guia da Área X e mentora de 
 > Persona citada nas sessões ([[sessoes/2a-temporada/s02e08|S02E08]]), ainda sem imagem nesta página.
 
 > [!note]- Lore
-> ![Arquivo secreto](../../imagens/secreto/secreto-x-corp.png)
+> ![Arquivo secreto](../../imagens/secreto/secreto-x-corp.jpg)

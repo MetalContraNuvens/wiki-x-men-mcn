@@ -4,7 +4,7 @@ description: Bastien Valois, o Phanton, líder dos Les Fantòmes de Pacífica, e
 aliases: []
 ---
 
-![Bastien Valois, o Phanton, em Pacífica](../../imagens/personagens/npcs/bastien-valois/bastien-phanton-moto.png)
+![Bastien Valois, o Phanton, em Pacífica](../../imagens/personagens/npcs/bastien-valois/bastien-phanton-moto.jpg)
 
 Bastien Valois, conhecido como Phanton, é o líder dos Les Fantòmes de [[locais/pacifica|Pacífica]] e ex-aluno da Academia Toussaint. Depois de ser baleado e passar um período em coma, está em recuperação na ala médica da [[faccoes/corps/x-corp|X-Corp]], onde o [[gene-x|Gene X]] latente dele despertou como manipulação de sombras.
 
@@ -63,5 +63,5 @@ Nala entrou no sonho de Bastien e moldou o vazio da mente dele num universo cybe
 
 Na ala médica, Bastien começou a condensar sombras involuntárias. Sofia e Nala consultaram o [[personagens/npcs/senhor-x|Senhor X]] para entender a mutação latente manifestada após o atentado em Pacífica ([[sessoes/2a-temporada/s02e20|S02E20]]). [[personagens/npcs/santorua|Santorua]] foi convencido por Nala a visitá-lo na X-Corp ([[sessoes/2a-temporada/s02e25|S02E25]]); quando apareceu na ala médica e foi barrado pela segurança, Nala emitiu aviso para tratá-lo como convidado. No jardim interno da X-Corp, testando os poderes com Nala, a sombra de Bastien interagiu com o mundo físico, colheu flores, projetou-se como figura tridimensional e serviu de suporte para ele se erguer da cadeira de rodas e dar os primeiros passos ([[sessoes/2a-temporada/s02e28|S02E28]]).
 
-![Bastien Valois, o Phanton](../../imagens/personagens/npcs/bastien-valois/bastien-phanton-beco.png)
+![Bastien Valois, o Phanton](../../imagens/personagens/npcs/bastien-valois/bastien-phanton-beco.jpg)
 
