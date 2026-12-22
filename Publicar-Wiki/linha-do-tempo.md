@@ -71,7 +71,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e13|S02E13 - Sussurros do Passado e Portais do Destino]] — 24/08/2026
 
-- Greeze reencontra Joane no Vale do Arrependimento e marca um encontro em Heywood; Alec discute política e facções mutantes com o Senhor X.
+- Greeze reencontra [[personagens/npcs/joane-aux|Joane]] no Vale do Arrependimento e marca um encontro em Heywood; Alec discute política e facções mutantes com o Senhor X.
 - Uma emergência num lixão mobiliza o grupo e termina em desvio inesperado de portal para os esgotos.
 
 ### [[sessoes/2a-temporada/s02e14|S02E14 - Fogo Subterrâneo]] — 02/09/2026
@@ -101,8 +101,8 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e19|S02E19 - Salto de Fé]] — 13/10/2026
 
-- Greeze paralisa o tempo no Roster Café para revelar sua mutação a Joane Aux e investigar crimes do clero em Heywood.
-- Mael e Viktor apoiam a vingança de [[personagens/npcs/jade|Jade]] contra os [[locais/vale-do-arrependimento|inquisidores]] que mataram o filho dela; Jade mata Billy Wilson.
+- Greeze paralisa o tempo no Roster Café para revelar sua mutação a [[personagens/npcs/joane-aux|Joane Aux]] e investigar crimes do clero em Heywood.
+- Mael e Viktor apoiam a vingança de [[personagens/npcs/jade|Jade]] contra os [[locais/vale-do-arrependimento|inquisidores]] que mataram o filho dela; [[personagens/npcs/jade|Jade]] mata Billy Wilson.
 - Dante e [[personagens/jogadores/marianne|Marianne]] descobrem o Mercado Cinza e que [[personagens/npcs/nobody|Nobody]] é Nyx Calder, avó de Marianne.
 
 ### [[sessoes/2a-temporada/s02e20|S02E20 - Sombra no Espelho]] — 21/10/2026
@@ -112,7 +112,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]] — 30/10/2026
 
-- Mael e os Salvadores interceptam um comboio nas Terras Baldias após o sepultamento do filho de Jade.
+- Mael e os Salvadores interceptam um comboio nas Terras Baldias após o sepultamento do filho de [[personagens/npcs/jade|Jade]].
 - Marianne e Nobody resgatam vítimas de tráfico humano e a mutante [[personagens/npcs/elastic-girl|Lin Mei]]; Viktor Hale recua diante da autoridade de Nobody (trégua histórica).
 - Nobody revela a Marianne a natureza de seu dom (invisível, intangível, esquecida) e as duas se abraçam.
 
@@ -134,7 +134,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e25|S02E25 - Tempos Diferentes]] — 25/11/2026
 
-- Na mesma manhã, em Heywood: Greeze conduz Joane Aux pelo tempo congelado (Dong-Jing) para recuperar a câmera de Mag Mendoza e planejar a infiltração fotográfica no Mosteiro.
+- Na mesma manhã, em Heywood: Greeze conduz [[personagens/npcs/joane-aux|Joane Aux]] pelo tempo congelado (Dong-Jing) para recuperar a câmera de Mag Mendoza e planejar a infiltração fotográfica no Mosteiro.
 - Nala entra no sonho do Senhor X, é designada para missão médica solo em Pacífica e convence [[personagens/npcs/santorua|Santorua]] a visitar Bastien na X-Corp.
 
 ### [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de Mundos Distintos]] — 02/12/2026
