@@ -1,5 +1,6 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import {
+  ConditionalRender,
   CopySession,
   DetailsToggle,
   ExpandAll,
@@ -126,21 +127,57 @@ const withDarkDefaultRight = (components: QuartzComponent[] | undefined): Quartz
   DarkDefault(),
 ]
 
+// Isolamento em-on (#648): página em-on (site de 1997 dentro do jogo) não
+// renderiza NENHUM componente da wiki off — sidebar, busca, breadcrumb,
+// grafo, backlinks, título/meta e controles somem do HTML servido, não só
+// da tela via CSS. Antes o CSS escondia, mas o HTML bruto ainda trazia os
+// backlinks com nomes off (Joane Aux no ViewVale, Bastien Valois nos Les
+// Fantòmes), quebrando a regra "em on, só codinomes". O CSS continua como
+// cinto de segurança visual; quem garante o isolamento é esta condição,
+// valendo para toda página em-on presente e futura.
+const foraDoEmOn = (component: QuartzComponent): QuartzComponent =>
+  ConditionalRender({
+    component,
+    condition: ({ fileData }) => !(fileData.slug ?? "").startsWith("em-on/"),
+  })
+
+const semEmOn = (components: QuartzComponent[] | undefined): QuartzComponent[] =>
+  (components ?? []).map(foraDoEmOn)
+
+type LayoutSlots = {
+  header?: QuartzComponent[]
+  left?: QuartzComponent[]
+  right?: QuartzComponent[]
+  beforeBody?: QuartzComponent[]
+  afterBody?: QuartzComponent[]
+  footer?: QuartzComponent[]
+}
+
+const isolarEmOn = <T extends LayoutSlots>(pageLayout: T): T => ({
+  ...pageLayout,
+  header: semEmOn(pageLayout.header),
+  left: semEmOn(pageLayout.left),
+  right: semEmOn(pageLayout.right),
+  beforeBody: semEmOn(pageLayout.beforeBody),
+  afterBody: semEmOn(pageLayout.afterBody),
+  footer: semEmOn(pageLayout.footer),
+})
+
 export const layout = {
   ...baseLayout,
-  defaults: {
+  defaults: isolarEmOn({
     ...baseLayout.defaults,
     beforeBody: withSharedBeforeBody(baseLayout.defaults.beforeBody),
     right: withDarkDefaultRight(baseLayout.defaults.right),
-  },
+  }),
   byPageType: Object.fromEntries(
     Object.entries(baseLayout.byPageType).map(([pageType, pageLayout]) => [
       pageType,
-      {
+      isolarEmOn({
         ...pageLayout,
         beforeBody: withSharedBeforeBody(pageLayout.beforeBody),
         right: withDarkDefaultRight(pageLayout.right),
-      },
+      }),
     ]),
   ),
 }
