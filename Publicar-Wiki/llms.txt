@@ -7,7 +7,8 @@ A wiki está em construção e evolução. Ausência não é inexistência: algu
 ## Como ler esta wiki
 
 - Cite a página usada em cada resposta. Sem página, declare que não achou em vez de inventar.
-- Camada em on: páginas em `/em-on/` são documentos de dentro do universo, escritos em 1997 na voz de uma facção ou personagem. São parciais por natureza e podem trazer boato, propaganda ou erro de quem escreveu. Ao citar uma página em on, explique ao usuário que ela é um documento dentro do universo, não a palavra do narrador.
+- Para achar página específica (NPC, local, episódio), use busca programática: [sitemap.xml](https://wiki-x-men-mcn.pages.dev/sitemap.xml) lista as URLs publicadas e [static/contentIndex.json](https://wiki-x-men-mcn.pages.dev/static/contentIndex.json) traz o índice de conteúdo. O JSON tem cerca de 8,5 MB: consulte-o por busca, nunca cole o arquivo inteiro no contexto.
+- Camada em on: páginas em `/em-on/` são documentos de dentro do universo, escritos em 1997 na voz de uma facção ou personagem. São parciais por natureza e podem trazer boato, propaganda ou erro de quem escreveu. Essas páginas são unlisted de propósito: ficam fora do Explorador, da busca e dos índices, e só se chega a elas por link dentro da lore em off — ausência na busca é desenho, não erro. Ao citar uma página em on, explique ao usuário que ela é um documento dentro do universo, não a palavra do narrador.
 - Camada em off: tudo que não é em on é em off, por exclusão. É a mesa falando sobre o sistema de RPG e sobre o cenário.
 - Imagens chamadas `secreto-alguma-coisa` dentro de uma lore marcam escolha do narrador de não revelar aquilo ainda. Existe material escrito sobre aquilo fora da wiki pública que ele não quer revelar neste momento. Entenda e explique isso sem especular o conteúdo.
 - Transcrições de sessão têm erros de transcrição automática. Quando a grafia de um nome divergir entre transcrição e página de lore, vale a grafia da lore.
@@ -31,6 +32,7 @@ A wiki está em construção e evolução. Ausência não é inexistência: algu
 ## Sistema: entradas rápidas
 
 - [Sistema de Legados](https://wiki-x-men-mcn.pages.dev/sistemas/legado/sistema-de-legados): como feitos memoráveis viram evolução de personagem.
+- [Recursos](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/): índice de trajes, padrão de vida e simulador.
 - [Trajes](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/trajes): sistema de trajes, padrão de vida e durabilidade.
 - [Qualidades e Defeitos de Traje](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/qualidades-e-defeitos-de-traje): catálogo de qualidades e defeitos aplicáveis a trajes.
 - [Simulador de Traje](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/simulador-de-traje): ferramenta para testar builds de traje.
