@@ -342,14 +342,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_ Ao rolar um teste de **Coragem**, receba +1R1 igual a sua graduação na especialidade **Coragem**. Além disso aumente seu **Passivo** de **Coragem** em um valor igual a sua graduação em **Furtividade**.
 >
-> ### NOBRE DEDICADO
->
-> _Exige Dedicação 1B_
->
-> _Seu senso de dever nasce da posição que ocupa, sustentado pela honra, pela responsabilidade e pela expectativa de ser exemplo para os demais._
->
-> _Sistema:_ Ao rolar um teste de **Dedicação**, receba +1R1 igual a sua graduação na especialidade **Dedicação**. Além disso aumente seu **Passivo** de **Dedicação** em um valor igual a sua graduação em **Status**.
->
 > ### VALENTE
 >
 > _Exige Coragem 1B_
