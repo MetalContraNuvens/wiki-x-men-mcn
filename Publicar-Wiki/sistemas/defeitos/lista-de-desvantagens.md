@@ -5,7 +5,7 @@ aliases: ["Sistemas/Lista de Desvantagens"]
 
 Lista completa de desvantagens e desvantagens de poderes. As regras do sistema estão em [[sistemas/defeitos/sistema-de-desvantagens|Sistema de Desvantagens]].
 
-Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica própria dela, vinculada só a ela, em qualquer encaixe (I, II ou III). Os demais encaixes são variáveis: os defeitos citados são sugestões de montagem, e vale uma das opções citadas ou outra daquele nível, com aprovação do narrador, desde que sustente a mesma interpretação. Desbalanceamento e Inabilidade são peças de encaixe, fora da regra do ★. As regras estão em [[sistemas/defeitos/sistema-de-desvantagens|Sistema de Desvantagens]].
+Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica própria dela, vinculada só a ela, em qualquer encaixe (I, II ou III). Os demais encaixes são variáveis: os defeitos citados são sugestões de montagem, e vale uma das opções citadas ou outra daquele nível, com aprovação do narrador, desde que sustente a mesma interpretação. Desbalanceamento e Inabilidade são peças de encaixe, fora da regra do ★. Nas desvantagens de poderes, as peças comuns são Fetiche, Sempre ativo, Monstruoso e Preço, além das peças gerais: o ★ sai por eliminação, no encaixe que sobra fora das peças. Desvantagem montada só com peças comuns fica sem ★. As regras estão em [[sistemas/defeitos/sistema-de-desvantagens|Sistema de Desvantagens]].
 
 > [!note]- Desvantagens de Nível I
 >
@@ -543,9 +543,9 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem III:** Altivez Pluvial: A manifestação das Águas Celestiais exige uma postura solene, ritualística e orgulhosa que drena as capacidades de [[personagens/jogadores/mael|Mael]] de lidar com provocações mundanas e o torna refém das condições atmosféricas do ambiente.
 >
-> - **Defeito I:** Fetiche - Umidade Atmosférica: Mael é incapaz de gerar água espontaneamente do vácuo ou do nada celular. Ele depende da umidade real presente no ar para sintonizar a sua mutação. (Persuasão)
+> - **Defeito I (Fetiche):** Fetiche - Umidade Atmosférica: Mael é incapaz de gerar água espontaneamente do vácuo ou do nada celular. Ele depende da umidade real presente no ar para sintonizar a sua mutação. (Persuasão)
 > - **Defeito II:** Orgulho Altivo (Guarda Baixa de Percepção para Provocar): Guarda Baixa de Percepção na Defesa de Intriga (DI) especificamente para resistir à manobra Provocar (não soma sua graduação de Percepção para calcular seu valor passivo de DI contra provocações). (Percepção)
-> - **Defeito III:** Liturgia de Conjuração Opressora: Mael precisa comandar os céus em um ato sagrado de autoridade e intimidação. Mael recebe 1 nível de Frustração ao final de qualquer cena de combate em que NÃO tenha tentado intimidar ou coagir seus oponentes ao menos uma vez. Em compensação, devido à imponência da manifestação destes poderes, Mael recebe +1 de Influência ao Intimidar. (Persuasão)
+> - **Defeito III (Preço):** Liturgia de Conjuração Opressora: Mael precisa comandar os céus em um ato sagrado de autoridade e intimidação. Mael recebe 1 nível de Frustração ao final de qualquer cena de combate em que NÃO tenha tentado intimidar ou coagir seus oponentes ao menos uma vez. Em compensação, devido à imponência da manifestação destes poderes, Mael recebe +1 de Influência ao Intimidar. (Persuasão)
 >
 > ### DEPENDÊNCIA VITAL - LONGEVIDADE
 >
@@ -553,7 +553,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > - **Defeito I:** Guarda Baixa Percepção - Imprudente - Você não conta sua percepção na DC (Percepção)
 > - **Defeito II:** Derretido (Guarda Baixa Percepção para Seduzir): Você não resiste a qualquer sinal de interesse. (Astúcia)
-> - **Defeito III:** Dependente/Vício: Você sofre uma frustração por dia que não consumir seu elixir. Quando você não puder mais sofrer frustração desta forma, você sofre um desgaste (fadiga, ferimento ou lesão) (Vigor)
+> - **Defeito III (Preço):** Dependente/Vício: Você sofre uma frustração por dia que não consumir seu elixir. Quando você não puder mais sofrer frustração desta forma, você sofre um desgaste (fadiga, ferimento ou lesão) (Vigor)
 >
 > ### DEPENDENTE DE TECNOLOGIA - CONTROLE DE PULSOS ELÉTRICOS
 >
@@ -561,15 +561,15 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > - **Defeito I:** (Desajeitado - Inabilidade em Agilidade): Você possui uma rigidez robótica em seus movimentos. (Agilidade)
 > - **Defeito II:** Engenhosidade Preguiçosa (Desbalanceamento Força - Astúcia) (Atletismo)
-> - **Defeito III:** Você se sente mal quando a energia não está fluindo ao seu redor. Para cada cena longe de aparelhos eletrônicos você recebe uma frustração. Quando você não puder mais sofrer frustração desta forma você sofre uma intriga de Intimidar de 4 NEI; Em compensação recebe +1 de Influência em intrigas por meios eletrônicos. (Vontade).
+> - **Defeito III (Fetiche):** Você se sente mal quando a energia não está fluindo ao seu redor. Para cada cena longe de aparelhos eletrônicos você recebe uma frustração. Quando você não puder mais sofrer frustração desta forma você sofre uma intriga de Intimidar de 4 NEI; Em compensação recebe +1 de Influência em intrigas por meios eletrônicos. (Vontade).
 >
 > ### GENOMANCIA ELETROMAGNÉTICA
 >
 > **Desvantagem III:** Seus pensamentos emitem campos bioelétricos que funcionam como uma ressonância magnética para analisar pessoas.
 >
-> - **Defeito I:** Cruel (Inabilidade em LcA): Sua presença incomoda os animais.
-> - **Defeito II:** Chamativo (Guarda Baixa II Mesclar): Você se destaca na multidão.
-> - **Defeito III:** Desbalanceamento(+1R6 em Encantar para cada graduação em Astúcia). Os animais sentem hostilidade do seu campo eletromagnético.
+> - **Defeito I (Monstruoso):** Cruel (Inabilidade em LcA): Sua presença incomoda os animais.
+> - **Defeito II (Monstruoso):** Chamativo (Guarda Baixa II Mesclar): Você se destaca na multidão.
+> - **Defeito III (Sempre ativo):** Desbalanceamento(+1R6 em Encantar para cada graduação em Astúcia). Os animais sentem hostilidade do seu campo eletromagnético.
 >
 > ### INSTINTOS SUPRIMIDOS - SUPER INTELIGÊNCIA
 >
@@ -584,13 +584,13 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > **Desvantagem III:** Parte dos seus pensamentos se formam fora do seu corpo.
 >
 > - **Defeito I:** Desatento (Guarda Baixa de Notar) (Percepção)
-> - **Defeito II:** Impulsivo Desconfiado recebe uma frustração por cena de intriga que não utilizar Sentir Motivação (Vontade)
-> - **Defeito III:** Cérebro Faminto - Você tem que comer o dobro do que as pessoas comem. Sofre fome na metade do tempo. (Vigor)
+> - **Defeito II (Preço):** Impulsivo Desconfiado recebe uma frustração por cena de intriga que não utilizar Sentir Motivação (Vontade)
+> - **Defeito III (Preço):** Cérebro Faminto - Você tem que comer o dobro do que as pessoas comem. Sofre fome na metade do tempo. (Vigor)
 >
 > ### REVOLTA DE MAEL - VENTOS DA REVOLTA
 >
 > **Desvantagem III:** Revolta de Mael: A pressão emocional de Mael rompe sua contenção psicológica, tornando suas reações transparentes e vulneráveis a provocações.
 >
-> - **Defeito I:** Transparente: Mael não esconde o que sente; reduz o passivo de Atuar pela metade para resistir a leituras de intenção. (Manipulação)
+> - **Defeito I (Guarda Baixa):** Transparente: Mael não esconde o que sente; reduz o passivo de Atuar pela metade para resistir a leituras de intenção. (Manipulação)
 > - **Defeito II:** Sensível (Guarda Baixa de Percepção para Provocar): Guarda Baixa de Percepção na Defesa de Intriga contra a manobra Provocar (não soma Percepção na DI). (Percepção)
-> - **Defeito III:** Ressonância Climática: Aceitar níveis de Frustração gera efeitos climáticos involuntários que refletem a emoção de Mael e podem revelar sua posição aproximada. Em compensação, pode aceitar Frustração para reduzir a influência de Charme usado para acalmá-lo. (Vontade)
+> - **Defeito III (Sempre ativo):** Ressonância Climática: Aceitar níveis de Frustração gera efeitos climáticos involuntários que refletem a emoção de Mael e podem revelar sua posição aproximada. Em compensação, pode aceitar Frustração para reduzir a influência de Charme usado para acalmá-lo. (Vontade)
