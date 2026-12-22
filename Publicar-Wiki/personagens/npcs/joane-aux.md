@@ -10,8 +10,6 @@ Joane Aux, conhecida como a Testemunha do Vale, é uma noviça infiltrada no mon
 
 ![Joane Aux infiltrada no Vale do Arrependimento](../../imagens/joane-infiltrada.jpg)
 
-> [!note]- ViewVale: os nomes falsos
-> Joane e Mag decidiram juntas assinar o [[em-on/viewvale/a-verdade-do-vale|ViewVale — A Verdade do Vale]] com nomes falsos masculinos — **Vincent Pride** e **Victor Blosson** — como tantas escritoras já fizeram historicamente: para serem levadas a sério em um mundo machista. Em-on, só os nomes falsos aparecem; quem escreve são elas.
 
 > [!note]- Background
 > ![Arquivo secreto](../../imagens/secreto/secreto-inquisidores.jpg)
@@ -25,6 +23,8 @@ Joane Aux, conhecida como a Testemunha do Vale, é uma noviça infiltrada no mon
 > No encontro no Roster Café, em Heywood, Joane contou a [[personagens/jogadores/greeze|Greeze]] que estava infiltrada no monastério e relatou, em choque, a execução sumária do filho nômade de [[personagens/npcs/jade|Jade]] pelo xerife Billy Wilson e a manifestação de [[personagens/npcs/jade|Jade]] na praça. Ela disse que tiraram ela da faculdade, mas que isso não a impede de escrever: tem um contato esperando para digitar e publicar no blog independente de jornalismo dela, e precisa ir a Heywood para publicar porque no Vale não há computador ([[sessoes/2a-temporada/s02e19|S02E19]]).
 >
 > [[personagens/jogadores/greeze|Greeze]] congelou o tempo no café e revelou a ela sua mutação temporal, para desconstruir o dogma de maldição demoníaca pregado pelo Padre Kevin King. Ele ofereceu refúgio; Joane insistiu em voltar ao Vale para coletar as provas e encerrar o trabalho que deixou pela metade. Firmaram o pacto de usar o [[poderes/dong-jing|Dong-Jing]] para infiltrar os arquivos sigilosos do mosteiro e fotografar documentos e evidências sem mover nada do lugar ([[sessoes/2a-temporada/s02e19|S02E19]]).
+>
+> É desse relato — a execução do filho de [[personagens/npcs/jade|Jade]] e a manifestação dela na praça — que nasce a denúncia principal do ViewVale. Joane e Mag decidiram juntas assinar a página com nomes falsos masculinos — **Vincent Pride** e **Victor Blosson** — como tantas escritoras já fizeram historicamente: para serem levadas a sério em um mundo machista. Em-on, só os nomes falsos aparecem; quem escreve são elas, e o caso é contado sob a ótica de Joane, a testemunha.
 >
 > <a href="/em-on/viewvale/a-verdade-do-vale" target="_blank" rel="noopener noreferrer">▸ ViewVale — A Verdade do Vale, o dossiê de Joane e Mag</a>
 
