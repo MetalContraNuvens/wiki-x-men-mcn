@@ -22,27 +22,35 @@ unlisted: true
 
 <span class="em-on-vv-carimbo">Dossiê em aberto</span>
 
-# O que o Vale esconde atrás do muro
+# O caso Jade: executaram o filho, chamaram a mãe de demônio
 
-<div class="em-on-vv-meta">Vale do Arrependimento :: 1997 :: assinam só codinomes, alternando a caneta :: nenhum nome de verdade nesta página</div>
+<div class="em-on-vv-meta">Vale do Arrependimento :: 1997 :: relato de testemunha ocular, nome guardado :: assinam só nomes falsos, alternando a caneta</div>
 
-Eu vi um rapaz ser executado na praça pelo xerife Billy Wilson e vi a mãe dele se manifestar diante de todo mundo. No Vale, chamam isso de justiça e de demônio, nessa ordem, para ninguém perguntar quem apertou o gatilho primeiro. — **Vincent Pride**
+Eu estava na praça. Vi o xerife Billy Wilson executar um rapaz nômade diante de todo mundo, sem julgamento, sem defesa, sem nome lido em voz alta. Depois vi a mãe dele, Jade, se manifestar no meio da multidão — e vi o Vale fazer o que sempre faz: chamar a reação de demônio para ninguém perguntar quem apertou o gatilho primeiro. — **Vincent Pride**
 
-A gente não publica boato de esquina. A gente publica o que foi visto, fotografado e conferido duas vezes. O resto fica na caixa de dicas até virar prova. — **Victor Blosson**
+A ordem dos fatos importa, e é ela que a Ordem inverte no púlpito. Primeiro um filho morto pelo braço armado do Vale. Depois uma mãe em fúria. Quem conta só a segunda metade não está pregando: está escondendo a primeira. — **Victor Blosson**
 
-## Celas no subsolo
+## O que a testemunha viu
 
-Debaixo da comunidade da abadia há celas. Não depósito, não despensa: celas, com indícios de gente que esteve presa ali. Uma noviça chamada Eva foi encontrada trancada numa delas. Quem tranca uma noviça no subsolo não está protegendo a fé de ninguém. Está escondendo uma testemunha. — **Vincent Pride**
+Um rapaz arrancado da família, uma praça cheia, um xerife que não precisou explicar nada a ninguém. No Vale, a execução de um nômade não vira processo, não vira notícia, não vira luto público: vira sermão. O sermão diz que o mal foi contido. A testemunha diz outra coisa: o mal foi cometido, à luz do dia, por quem usa distintivo. — **Vincent Pride**
 
-## Sacos com logo de corporação
+E quando Jade se manifestou, o medo da praça foi usado como prova. Prova de quê? De que a mãe era o monstro da história. Ninguém perguntou por que uma mãe precisou virar monstro para ser ouvida, nem quantas vezes ela pediu justiça antes de perder o filho. — **Victor Blosson**
 
-Na mesma incursão foram documentados vegetação anômala, animais geneticamente alterados e sacos de suprimentos da Biotechnica dentro da comunidade. O Vale prega pureza analógica no púlpito e recebe carga de corporação pela porta dos fundos. Pureza para o fiel, contrato para a Ordem. — **Victor Blosson**
+## As perguntas que o Vale não responde
+
+Quem deu a ordem a Billy Wilson? Com que acusação o rapaz foi morto? Onde está o registro, o corpo, a certidão? Por que a família nômade não pôde enterrar o próprio filho em paz? Enquanto essas perguntas não tiverem resposta, qualquer sermão sobre o caso Jade é encenação. — **Vincent Pride**
+
+A gente não publica boato de esquina. Publica o que foi visto por testemunha, conferido duas vezes e guardado em espelho. Se você viu a praça naquele dia, a caixa de dicas abaixo recebe pseudônimo. Nome de verdade, aqui, ninguém pede — e ninguém entrega. — **Victor Blosson**
+
+## Notas do dossiê
+
+Debaixo da comunidade da abadia há celas, com indícios de gente que esteve presa ali; uma noviça foi encontrada trancada numa delas. E na mesma comunidade foram documentados vegetação anômala, animais geneticamente alterados e sacos de suprimentos da Biotechnica. O Vale prega pureza analógica no púlpito e recebe carga de corporação pela porta dos fundos. O caso Jade não é exceção: é o método. — **Vincent Pride**
 
 ## Arquivo &amp; Recortes
 
 <div class="em-on-vv-recorte">Recorte 01 — execução na praça, relato de testemunha ocular. Nome da testemunha guardado.</div>
-<div class="em-on-vv-recorte">Recorte 02 — celas no subsolo da abadia, registro fotográfico em andamento.</div>
-<div class="em-on-vv-recorte">Recorte 03 — suprimentos da Biotechnica na comunidade, origem e destino por confirmar.</div>
+<div class="em-on-vv-recorte">Recorte 02 — manifestação de Jade diante da multidão, versão do púlpito contra a ordem dos fatos.</div>
+<div class="em-on-vv-recorte">Recorte 03 — celas no subsolo da abadia e suprimentos da Biotechnica, registro em andamento.</div>
 
 ## Caixa de Dicas / Pseudônimos
 
