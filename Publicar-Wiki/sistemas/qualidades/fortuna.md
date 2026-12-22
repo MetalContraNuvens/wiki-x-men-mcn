@@ -102,13 +102,14 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### PARCEIRO
 >
-> _Exige a exigência do tipo escolhido (PET, GUARDA-COSTAS ou CRIADO/ASSISTENTE, abaixo)_
+> _Exige a exigência do tipo escolhido (PET, GUARDA-COSTAS, CRIADO/ASSISTENTE ou ALIADO, abaixo)_
 >
 > _Sistema:_ O parceiro pode evoluir em XP e Qualidades através de Legados conjuntos sem competir com os seus. Companheiros não podem acumular **PD**'s, mas você pode queimar um **PD** para livrar seu companheiro da morte certa, quando aplicável.
 >
 > - **PET:** Cão de guarda ou algo assim (Lidar c/ Animais maior que a Vontade do Animal).
 > - **GUARDA-COSTAS:** Um Segurança | Exige PV 7+.
 > - **CRIADO/ASSISTENTE:** Um empregado para funções gerais | Exige PV 6+.
+> - **ALIADO:** Uma pessoa ligada a você por confiança e proximidade emocional, com vida, agenda e opinião próprias, que ajuda você onde os objetivos de vocês convergem | Exige Proximidade Emocional **Amigável** ou **Afetuoso** do aliado por você.
 >
 > _Perda:_ Morte ou rompimento da relação.
 >
