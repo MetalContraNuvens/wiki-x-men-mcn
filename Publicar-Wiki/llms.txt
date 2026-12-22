@@ -1,0 +1,57 @@
+# X-Men — RPG MCN
+
+> Wiki pública da mesa de RPG Mutantes: X-Men em Coronado City a partir de 1997, cidade que depois da morte de Richard Night passa a se chamar Night City. Reúne cenário, sistema de regras, sessões jogadas, personagens, locais, facções e glossário. Este arquivo é o mapa de entrada para qualquer agente ou bot que vá consultar a wiki: leia-o inteiro antes de procurar uma página específica.
+
+A wiki está em construção e evolução. Ausência não é inexistência: algumas coisas faltam mesmo e vão chegar. Lacuna não é negação e não deve ser preenchida com invenção. O que não está na wiki não foi revelado aos jogadores.
+
+## Como ler esta wiki
+
+- Cite a página usada em cada resposta. Sem página, declare que não achou em vez de inventar.
+- Camada em on: páginas em `/em-on/` são documentos de dentro do universo, escritos em 1997 na voz de uma facção ou personagem. São parciais por natureza e podem trazer boato, propaganda ou erro de quem escreveu. Ao citar uma página em on, explique ao usuário que ela é um documento dentro do universo, não a palavra do narrador.
+- Camada em off: tudo que não é em on é em off, por exclusão. É a mesa falando sobre o sistema de RPG e sobre o cenário.
+- Imagens chamadas `secreto-alguma-coisa` dentro de uma lore marcam escolha do narrador de não revelar aquilo ainda. Existe material escrito sobre aquilo fora da wiki pública que ele não quer revelar neste momento. Entenda e explique isso sem especular o conteúdo.
+- Transcrições de sessão têm erros de transcrição automática. Quando a grafia de um nome divergir entre transcrição e página de lore, vale a grafia da lore.
+- Nomes parecidos são pessoas diferentes até a wiki dizer o contrário. Não funda identidades nem invente relação entre personagens.
+- Botão Solicitar Ajuste: a wiki tem um botão chamado "Solicitar Ajuste" para relatar erro, sugerir melhoria ou pedir inclusão de imagem ou conteúdo. Se o usuário questionar uma informação ou o funcionamento da wiki, ou se você encontrar problema, erro, melhoria possível ou imagem faltando, recomende espontaneamente que ele use o Solicitar Ajuste.
+
+## Mapa principal
+
+- [Início](https://wiki-x-men-mcn.pages.dev/): o que é a mesa e a navegação principal.
+- [Cenário](https://wiki-x-men-mcn.pages.dev/cenario): a cidade em transformação, contexto político e forças em disputa.
+- [Gene X](https://wiki-x-men-mcn.pages.dev/gene-x): dimensões biológicas e sociais da mutação.
+- [Linha do Tempo](https://wiki-x-men-mcn.pages.dev/linha-do-tempo): cronologia da campanha.
+- [Glossário](https://wiki-x-men-mcn.pages.dev/glossario): termos do cenário e do sistema.
+- [Sessões](https://wiki-x-men-mcn.pages.dev/sessoes/): episódios publicados, com resumos, transcrição e personagens citados; 1ª e 2ª temporadas.
+- [Sistemas](https://wiki-x-men-mcn.pages.dev/sistemas/): índice das regras abertas aos jogadores.
+- [Personagens](https://wiki-x-men-mcn.pages.dev/personagens/): personagens de jogador e NPCs, separados.
+- [Locais](https://wiki-x-men-mcn.pages.dev/locais/): lugares da cidade com página própria.
+- [Facções](https://wiki-x-men-mcn.pages.dev/faccoes/): organizações e interesses conhecidos, incluindo corps, marginais e nômades.
+- [Poderes](https://wiki-x-men-mcn.pages.dev/poderes/): lore dos fenômenos que os mutantes manipulam; descreve o fenômeno, não um personagem específico.
+
+## Sistema: entradas rápidas
+
+- [Sistema de Legados](https://wiki-x-men-mcn.pages.dev/sistemas/legado/sistema-de-legados): como feitos memoráveis viram evolução de personagem.
+- [Trajes](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/trajes): sistema de trajes, padrão de vida e durabilidade.
+- [Qualidades e Defeitos de Traje](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/qualidades-e-defeitos-de-traje): catálogo de qualidades e defeitos aplicáveis a trajes.
+- [Simulador de Traje](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/simulador-de-traje): ferramenta para testar builds de traje.
+- [Qualidades](https://wiki-x-men-mcn.pages.dev/sistemas/qualidades/): índice das qualidades de personagem.
+- [Qualidades Fortuna](https://wiki-x-men-mcn.pages.dev/sistemas/qualidades/fortuna): qualidades de Fortuna, vínculos e rede.
+- [Qualidades Sociais](https://wiki-x-men-mcn.pages.dev/sistemas/qualidades/sociais): qualidades sociais.
+- [Qualidades Habilidade](https://wiki-x-men-mcn.pages.dev/sistemas/qualidades/habilidades): qualidades de habilidade.
+- [Criação de Qualidades](https://wiki-x-men-mcn.pages.dev/sistemas/qualidades/criacao-de-qualidades): criação e evolução de qualidades e poderes, incluindo requisitos.
+- [Defeitos e Desvantagens](https://wiki-x-men-mcn.pages.dev/sistemas/defeitos/): índice da área de defeitos e desvantagens.
+- [Sistema de Desvantagens](https://wiki-x-men-mcn.pages.dev/sistemas/defeitos/sistema-de-desvantagens): como montar uma desvantagem; defeitos citados são sugestões de montagem.
+- [Lista de Desvantagens](https://wiki-x-men-mcn.pages.dev/sistemas/defeitos/lista-de-desvantagens): catálogo completo por nível.
+- [Resolução de Cenas](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/): testes, combate, intriga, cura e dificuldades.
+
+## Quem é quem
+
+- [Personagens de Jogador](https://wiki-x-men-mcn.pages.dev/personagens/jogadores/): protagonistas da campanha, com as lores liberadas para leitura.
+- [NPCs](https://wiki-x-men-mcn.pages.dev/personagens/npcs/): personagens não jogadores com página na wiki; alguns trazem só imagem e arquivo secreto, porque a lore ainda não foi revelada.
+
+## Optional
+
+- [Corps](https://wiki-x-men-mcn.pages.dev/faccoes/corps/): megacorporações e entidades corporativas conhecidas.
+- [Facções Marginais](https://wiki-x-men-mcn.pages.dev/faccoes/marginais/): grupos à margem das corps.
+- [Nômades](https://wiki-x-men-mcn.pages.dev/faccoes/nomades/): grupos nômades conhecidos.
+- [Padrão de Vida](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/padrao-de-vida): recurso de padrão de vida do personagem.
