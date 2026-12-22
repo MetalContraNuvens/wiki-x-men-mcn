@@ -110,25 +110,6 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > - ★ **Defeito I:** Gatilho quando mentir em uma intriga. Se não puder mais receber frustrações desta maneira, você é consumido pela culpa e sofre uma intriga de Provocar de 4 NEI para se redimir sobre todas as intrigas que você fez.
 > - **Defeito II:** Desbalanceamento II (Pessoa de Palavra ou Rigidez militar ou Taquifemia ou Ombros Largos) ou [aberto a sugestões].
 >
-> ### Impulsivo
->
-> **Desvantagem de Persuasão e Manipulação de Nível II**
->
-> - **Defeito I:** Gatilho até utilizar a manobra que sacia seu impulso pela primeira vez. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no próximo turno.
-> - **Defeito II:** Gatilho até utilizar a manobra que sacia seu impulso. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no próximo turno.
->
-> | Atributo | Desvantagem |
-> |---|---|
-> | Barganha | Inconveniente: Você põe um preço em tudo. |
-> | Charme | Carente: Você precisa que as pessoas gostem de você. |
-> | Convencer | Palestrinha: Você precisa convencer as pessoas. |
-> | Incitar | Fofoqueiro: Você sempre tem uma opinião forte sobre algo ou alguém. |
-> | Intimidar | Valentão: A melhor intriga é a força. |
-> | Provocar | Implicante: Você explora os sentimentos das pessoas. |
-> | Seduzir | Abusado: Você sempre está flertando. |
-> | Reputação | Convencido: Você precisa relembrar a todos os seus títulos. |
-> | Sentir Motivação | Desconfiado: Você está sempre preocupado com o que as pessoas escondem. |
->
 > ### Intolerante
 >
 > **Desvantagem de Vontade de Nível II:** Você é incapaz de tolerar ideias, culturas ou comportamentos que considera inadequados. Podendo agir com hostilidade.
@@ -497,6 +478,26 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Mesclar | Chamativo: Você se destaca em uma multidão. |
 > > | Esgueirar | Atrapalhado: Você não consegue ser discreto. |
 > > | Notar | Caolho: Você perdeu a visão de um dos olhos. |
+>
+"> ### Impulsivo
+>
+> **Desvantagem de Persuasão e Manipulação de Nível variável:** Você tem um impulso que precisa saciar. Escolha a frequência: por turno ou por cena de intriga.
+>
+> - ★ **Defeito I:** Gatilho por turno de intriga até utilizar a manobra que sacia seu impulso. Intrigas longas dão mais frustrações, intrigas curtas dão menos. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no próximo turno.
+> - ★ **Defeito II:** Gatilho por cena de intriga inteira até utilizar a manobra que sacia seu impulso. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no próximo turno.
+>
+> | Atributo | Desvantagem |
+> |---|---|
+> | Barganha | Inconveniente: Você põe um preço em tudo. |
+> | Charme | Carente: Você precisa que as pessoas gostem de você. |
+> | Convencer | Palestrinha: Você precisa convencer as pessoas. |
+> | Incitar | Fofoqueiro: Você sempre tem uma opinião forte sobre algo ou alguém. |
+> | Intimidar | Valentão: A melhor intriga é a força. |
+> | Provocar | Implicante: Você explora os sentimentos das pessoas. |
+> | Seduzir | Abusado: Você sempre está flertando. |
+> | Reputação | Convencido: Você precisa relembrar a todos os seus títulos. |
+> | Sentir Motivação | Desconfiado: Você está sempre preocupado com o que as pessoas escondem. |
+>
 >
 > ### Inabilidade
 >
