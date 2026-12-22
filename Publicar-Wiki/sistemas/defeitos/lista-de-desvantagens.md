@@ -479,7 +479,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Esgueirar | Atrapalhado: Você não consegue ser discreto. |
 > > | Notar | Caolho: Você perdeu a visão de um dos olhos. |
 >
-"> ### Impulsivo
+> ### Impulsivo
 >
 > **Desvantagem de Persuasão e Manipulação de Nível variável:** Você tem um impulso que precisa saciar. Escolha a frequência: por turno ou por cena de intriga.
 >
