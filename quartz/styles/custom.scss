@@ -2467,6 +2467,26 @@ body[data-slug^="em-on/x-corp/"] {
   visibility: hidden;
 }
 
+/* Caixa azul colapsável compacta (#661, teste do Roque 22/12/2026): a barra
+   do título somava margem de blockquote (1rem) + padding do título
+   (1rem em cima e embaixo), deixando cada grupo recolhido muito alto.
+   Vale para todo grupo colapsável, em qualquer página. */
+.callout.is-collapsible {
+  margin: 0.45rem 0;
+}
+
+.callout.is-collapsible > .callout-title {
+  padding: 0.45rem 0;
+}
+
+.callout.is-collapsible.is-collapsed .callout-content > :first-child {
+  margin-top: -0.45rem;
+}
+
+.callout .callout.is-collapsible {
+  margin: 0.35rem 0;
+}
+
 /* Intranet X-Corp: fundo claro pede letra escura, mesmo no tema escuro
    da wiki (títulos amarelos e corpo claro vazavam do tema). */
 .em-on-xcorp-texto,
