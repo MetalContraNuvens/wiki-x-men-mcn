@@ -2467,24 +2467,48 @@ body[data-slug^="em-on/x-corp/"] {
   visibility: hidden;
 }
 
-/* Caixa azul colapsável compacta (#661, teste do Roque 22/12/2026): a barra
-   do título somava margem de blockquote (1rem) + padding do título
-   (1rem em cima e embaixo), deixando cada grupo recolhido muito alto.
+/* Caixa azul colapsável compacta (#661, testes do Roque 22/12/2026): a
+   primeira compactação (margem/padding 0.45rem) ainda deixava a barra
+   recolhida alta e estranha. O que sobrava: padding do título, o
+   line-height de parágrafo (1.6rem) do <p> interno do título, o padding
+   vertical do chevron e o conteúdo recolhido ainda no layout (grid com
+   filhos em height 0, que tabela/aninhado podem segurar). Agora a barra
+   é só o título, centrado, e o conteúdo recolhido sai do layout.
    Vale para todo grupo colapsável, em qualquer página. */
 .callout.is-collapsible {
-  margin: 0.45rem 0;
+  margin: 0.35rem 0;
+  padding: 0 0.8rem;
 }
 
 .callout.is-collapsible > .callout-title {
-  padding: 0.45rem 0;
+  padding: 0.3rem 0;
+  align-items: center;
 }
 
-.callout.is-collapsible.is-collapsed .callout-content > :first-child {
-  margin-top: -0.45rem;
+.callout.is-collapsible > .callout-title .callout-title-inner > p {
+  line-height: 1.3;
+}
+
+.callout.is-collapsible > .callout-title .fold-callout-icon {
+  padding: 0;
+}
+
+.callout.is-collapsible.is-collapsed > .callout-content {
+  display: none;
 }
 
 .callout .callout.is-collapsible {
-  margin: 0.35rem 0;
+  margin: 0.3rem 0;
+}
+
+/* Expandido, a caixa não termina em respiro sobrando: a margem do último
+   filho e a margem cheia da tabela aninhada inflavam o fim do grupo. */
+.callout.is-collapsible:not(.is-collapsed) > .callout-content > :last-child {
+  margin-bottom: 0.5rem;
+}
+
+.callout .table-container > table {
+  margin: 0.5rem 0;
 }
 
 /* Intranet X-Corp: fundo claro pede letra escura, mesmo no tema escuro
