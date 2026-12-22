@@ -17,7 +17,9 @@
  *   é CSS (custom.scss).
  * - Filtros: Glossário, Sessões e Lista de Desvantagens ganham busca
  *   interna (sem acento) + filtro por categoria/temporada, com
- *   contagem e estado vazio.
+ *   contagem e estado vazio. Sessões ganha ainda filtro por
+ *   personagem (jogador ou NPC) e papel (participante ou citado),
+ *   lido das listas que cada episódio já traz (#669).
  */
 
 interface UxPagina {
@@ -415,6 +417,128 @@ interface UxItemFiltro {
   elementos: HTMLElement[];
   texto: string;
   categoria: string;
+  slugSessao?: string;
+}
+
+/* Personagens de cada sessão (#669), lidos do índice de conteúdo:
+ * a linha "Personagens: Nome (Jogador), ..." e a caixa "Personagens
+ * citados nesta sessão" (NPCs que tiveram cena / NPCs apenas citados /
+ * personagens de jogador citados). Participante = jogador na linha
+ * Personagens ou NPC que teve cena; citado = apenas mencionado.
+ * Variantes de grafia do mesmo nome seguem opções distintas, fiéis ao
+ * que está escrito nos episódios. */
+interface UxPersonagensSessao {
+  jogadoresParticipantes: Set<string>;
+  jogadoresCitados: Set<string>;
+  npcsParticipantes: Set<string>;
+  npcsCitados: Set<string>;
+}
+
+interface UxOpcaoPersonagem {
+  valor: string;
+  rotulo: string;
+}
+
+function uxListaNomes(linha: string | undefined): string[] {
+  if (!linha) return [];
+  return linha
+    .split(",")
+    .map((nome) => nome.trim().replace(/\.$/, ""))
+    .filter((nome) => nome && uxNormalizar(nome) !== "nenhum");
+}
+
+async function uxPersonagensDasSessoes(): Promise<{
+  porSessao: Map<string, UxPersonagensSessao>;
+  jogadores: UxOpcaoPersonagem[];
+  npcs: UxOpcaoPersonagem[];
+}> {
+  const indice = await uxIndice();
+  const porSessao = new Map<string, UxPersonagensSessao>();
+  const rotuloJogador = new Map<string, Map<string, number>>();
+  const rotuloNpc = new Map<string, Map<string, number>>();
+  const jogadorDoPersonagem = new Map<string, string>();
+  const contar = (
+    mapa: Map<string, Map<string, number>>,
+    chave: string,
+    rotulo: string,
+  ) => {
+    if (!mapa.has(chave)) mapa.set(chave, new Map());
+    const contagens = mapa.get(chave)!;
+    contagens.set(rotulo, (contagens.get(rotulo) ?? 0) + 1);
+  };
+  const episodios = Object.entries(indice).filter(([slug]) =>
+    /^sessoes\/[12]a-temporada\/s0[12]e\d+$/.test(slug),
+  );
+  // Primeira passada: jogadores participantes, para mapear o nome do
+  // personagem (como aparece na lista de citados) ao jogador.
+  for (const [slug, pagina] of episodios) {
+    const conteudo = pagina.content ?? "";
+    const linha = conteudo.match(/Personagens:\s*([^\n]+)/)?.[1];
+    const dados: UxPersonagensSessao = {
+      jogadoresParticipantes: new Set(),
+      jogadoresCitados: new Set(),
+      npcsParticipantes: new Set(),
+      npcsCitados: new Set(),
+    };
+    for (const entrada of uxListaNomes(linha)) {
+      const partes = entrada.match(/^(.+?)\s*\(([^)]+)\)$/);
+      const personagem = (partes?.[1] ?? entrada).trim();
+      const jogador = (partes?.[2] ?? personagem).trim();
+      const chave = uxNormalizar(jogador);
+      dados.jogadoresParticipantes.add(chave);
+      contar(rotuloJogador, chave, `${personagem} (${jogador})`);
+      for (const apelido of personagem.split("/")) {
+        jogadorDoPersonagem.set(
+          uxNormalizar(apelido.trim().split(/\s+/)[0]),
+          chave,
+        );
+      }
+    }
+    porSessao.set(slug, dados);
+  }
+  // Segunda passada: citados e NPCs.
+  for (const [slug, pagina] of episodios) {
+    const conteudo = pagina.content ?? "";
+    const dados = porSessao.get(slug)!;
+    const cena = conteudo.match(/NPCs que tiveram cena:\s*([^\n]+)/)?.[1];
+    const citados = conteudo.match(/NPCs apenas citados:\s*([^\n]+)/)?.[1];
+    const pjCitados = conteudo.match(
+      /Personagens de jogador que não participaram mas foram citados:\s*([^\n]+)/,
+    )?.[1];
+    for (const nome of uxListaNomes(cena)) {
+      const chave = uxNormalizar(nome);
+      dados.npcsParticipantes.add(chave);
+      contar(rotuloNpc, chave, nome);
+    }
+    for (const nome of uxListaNomes(citados)) {
+      const chave = uxNormalizar(nome);
+      dados.npcsCitados.add(chave);
+      contar(rotuloNpc, chave, nome);
+    }
+    for (const nome of uxListaNomes(pjCitados)) {
+      const chave =
+        jogadorDoPersonagem.get(uxNormalizar(nome.split(/\s+/)[0])) ??
+        uxNormalizar(nome);
+      dados.jogadoresCitados.add(chave);
+    }
+  }
+  const opcoes = (
+    mapa: Map<string, Map<string, number>>,
+    prefixo: string,
+  ): UxOpcaoPersonagem[] =>
+    [...mapa.entries()]
+      .map(([chave, contagens]) => ({
+        valor: `${prefixo}:${chave}`,
+        rotulo: [...contagens.entries()].sort(
+          (a, b) => b[1] - a[1] || a[0].length - b[0].length,
+        )[0][0],
+      }))
+      .sort((a, b) => a.rotulo.localeCompare(b.rotulo, "pt-BR"));
+  return {
+    porSessao,
+    jogadores: opcoes(rotuloJogador, "jogador"),
+    npcs: opcoes(rotuloNpc, "npc"),
+  };
 }
 
 const UX_PAGINAS_COM_FILTRO: Record<string, string> = {
@@ -439,10 +563,15 @@ function uxColetarItens(artigo: HTMLElement, slug: string): UxItemFiltro[] {
     artigo.querySelectorAll<HTMLElement>("table tbody tr").forEach((linha) => {
       const texto = linha.textContent ?? "";
       const temporada = texto.match(/S0([12])E/i);
+      const href = linha.querySelector("a")?.getAttribute("href") ?? "";
+      const slugSessao = href
+        .replace(/^\/+|\/+$/g, "")
+        .match(/sessoes\/[12]a-temporada\/s0[12]e\d+/)?.[0];
       itens.push({
         elementos: [linha],
         texto,
         categoria: temporada ? `Temporada ${temporada[1]}` : "Outras",
+        slugSessao,
       });
     });
     return itens;
@@ -534,6 +663,41 @@ function uxAprimorarFiltroPagina() {
   }
   rotuloCategoria.appendChild(seletor);
 
+  // Sessões (#669): personagem (jogador ou NPC) + papel
+  // (participante ou citado), combináveis com busca e temporada.
+  const ehSessoes = slug === "sessoes/index";
+  const rotuloPersonagem = document.createElement("label");
+  rotuloPersonagem.className = "ux-filtro-rotulo";
+  rotuloPersonagem.textContent = "Personagem";
+  const seletorPersonagem = document.createElement("select");
+  seletorPersonagem.className = "ux-filtro-categoria ux-filtro-personagem";
+  const todosPersonagens = document.createElement("option");
+  todosPersonagens.value = "";
+  todosPersonagens.textContent = "Carregando personagens…";
+  seletorPersonagem.appendChild(todosPersonagens);
+  seletorPersonagem.disabled = true;
+  rotuloPersonagem.appendChild(seletorPersonagem);
+
+  const rotuloPapel = document.createElement("label");
+  rotuloPapel.className = "ux-filtro-rotulo";
+  rotuloPapel.textContent = "Papel";
+  const seletorPapel = document.createElement("select");
+  seletorPapel.className = "ux-filtro-categoria ux-filtro-papel";
+  for (const [valor, rotulo] of [
+    ["", "Participante ou citado"],
+    ["participante", "Participante"],
+    ["citado", "Apenas citado"],
+  ]) {
+    const opcao = document.createElement("option");
+    opcao.value = valor;
+    opcao.textContent = rotulo;
+    seletorPapel.appendChild(opcao);
+  }
+  seletorPapel.disabled = true;
+  rotuloPapel.appendChild(seletorPapel);
+
+  let personagensPorSessao: Map<string, UxPersonagensSessao> | null = null;
+
   const limpar = document.createElement("button");
   limpar.type = "button";
   limpar.className = "ux-filtro-limpar";
@@ -549,7 +713,16 @@ function uxAprimorarFiltroPagina() {
     "Nenhum item corresponde ao filtro. Limpe a busca ou escolha outra categoria.";
   vazio.hidden = true;
 
-  barra.append(rotuloBusca, rotuloCategoria, limpar, contagem);
+  if (ehSessoes)
+    barra.append(
+      rotuloBusca,
+      rotuloCategoria,
+      rotuloPersonagem,
+      rotuloPapel,
+      limpar,
+      contagem,
+    );
+  else barra.append(rotuloBusca, rotuloCategoria, limpar, contagem);
   const ancora = artigo.querySelector<HTMLElement>("h2, table");
   if (ancora?.parentElement) ancora.parentElement.insertBefore(barra, ancora);
   else artigo.prepend(barra);
@@ -562,10 +735,38 @@ function uxAprimorarFiltroPagina() {
   const aplicar = () => {
     const termo = uxNormalizar(campo.value.trim());
     const categoria = seletor.value;
+    const personagem = ehSessoes ? seletorPersonagem.value : "";
+    const papel = ehSessoes ? seletorPapel.value : "";
     let visiveis = 0;
     const categoriasVisiveis = new Set<string>();
     for (const item of itens) {
+      let mostrarPersonagem = true;
+      if (personagem) {
+        const [tipo, chave] = personagem.split(/:(.*)/s).filter(Boolean);
+        const dados = item.slugSessao
+          ? personagensPorSessao?.get(item.slugSessao)
+          : undefined;
+        if (!dados) mostrarPersonagem = false;
+        else if (tipo === "jogador") {
+          mostrarPersonagem =
+            papel === "participante"
+              ? dados.jogadoresParticipantes.has(chave)
+              : papel === "citado"
+                ? dados.jogadoresCitados.has(chave)
+                : dados.jogadoresParticipantes.has(chave) ||
+                  dados.jogadoresCitados.has(chave);
+        } else {
+          mostrarPersonagem =
+            papel === "participante"
+              ? dados.npcsParticipantes.has(chave)
+              : papel === "citado"
+                ? dados.npcsCitados.has(chave)
+                : dados.npcsParticipantes.has(chave) ||
+                  dados.npcsCitados.has(chave);
+        }
+      }
       const mostrar =
+        mostrarPersonagem &&
         (!categoria || item.categoria === categoria) &&
         (!termo ||
           uxNormalizar(`${item.texto} ${item.categoria}`).includes(termo));
@@ -577,7 +778,7 @@ function uxAprimorarFiltroPagina() {
         categoriasVisiveis.add(item.categoria);
       }
     }
-    const filtrando = Boolean(termo || categoria);
+    const filtrando = Boolean(termo || categoria || personagem);
     for (const cabecalho of cabecalhos) {
       const nome = (cabecalho.textContent ?? "").trim();
       cabecalho.hidden = filtrando && !categoriasVisiveis.has(nome);
@@ -606,13 +807,41 @@ function uxAprimorarFiltroPagina() {
 
   campo.addEventListener("input", aplicar);
   seletor.addEventListener("change", aplicar);
+  seletorPersonagem.addEventListener("change", aplicar);
+  seletorPapel.addEventListener("change", aplicar);
   limpar.addEventListener("click", () => {
     campo.value = "";
     seletor.value = "";
+    seletorPersonagem.value = "";
+    seletorPapel.value = "";
     aplicar();
     campo.focus();
   });
   aplicar();
+  if (ehSessoes) {
+    void uxPersonagensDasSessoes().then(({ porSessao, jogadores, npcs }) => {
+      personagensPorSessao = porSessao;
+      todosPersonagens.textContent = "Todos os personagens";
+      for (const [rotuloGrupo, opcoes] of [
+        ["Jogadores", jogadores],
+        ["NPCs", npcs],
+      ] as const) {
+        const grupo = document.createElement("optgroup");
+        grupo.label = rotuloGrupo;
+        for (const opcao of opcoes) {
+          const elemento = document.createElement("option");
+          elemento.value = opcao.valor;
+          elemento.textContent = opcao.rotulo;
+          grupo.appendChild(elemento);
+        }
+        seletorPersonagem.appendChild(grupo);
+      }
+      seletorPersonagem.disabled = false;
+      seletorPapel.disabled = false;
+      aplicar();
+    });
+  }
+
 }
 
 /* ------------------------------------------------------------------ */
