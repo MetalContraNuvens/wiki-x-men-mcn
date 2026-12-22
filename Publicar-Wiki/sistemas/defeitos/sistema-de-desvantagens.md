@@ -58,6 +58,8 @@ Uma Desvantagem é um conjunto de Defeitos que representam limitações mecânic
 
 ## Como montar uma Desvantagem
 
+Os defeitos citados no catálogo são sugestões de montagem para cada slot.
+
 Cada slot de **Defeito** é preenchido escolhendo UMA opção de **Defeito** daquele nível. A mesma **Desvantagem** pode ser montada de muitas formas: dois personagens podem ter a mesma **Desvantagem** com conjuntos diferentes de **Defeitos**, desde que a interpretação permaneça a mesma. Da mesma forma, um **Defeito** pode ser alocado como nível I, II ou III, mudando o impacto mecânico que ele causa na ficha.
 
 ## Referências
