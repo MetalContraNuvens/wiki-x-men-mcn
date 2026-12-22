@@ -86,8 +86,8 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem de Vigor de Nível II:** Seus ossos se quebram como galhos secos e sua pele se corta com facilidade.
 >
-> - **Defeito I:** Lesões reduzem 1 para cada graduação de Vigor.
-> - **Defeito II:** Ferimentos reduzem apenas 1 de dano.
+> - ★ **Defeito I:** Lesões reduzem 1 para cada graduação de Vigor e ferimentos reduzem apenas 1 de dano.
+> - **Defeito II:** Delicado(Guarda Baixa) ou Franzino(Inabilidade) ou Imunossuprimido(Guarda Baixa) ou [aberto a sugestões]
 >
 > ### Fúria Assassina
 >
