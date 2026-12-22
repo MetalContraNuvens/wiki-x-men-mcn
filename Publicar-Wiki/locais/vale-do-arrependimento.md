@@ -39,7 +39,7 @@ Os **Inquisidores** são o braço de vigilância e repressão dessa ordem — fa
 - **Monastério de San Kevin** — Maior estrutura isolada do bairro, erguida sobre as fundações do que seria o centro administrativo original de Richard Night, cercada por muros altos de alvenaria. Quartel-general dos Inquisidores, residência do Padre Kevin King e depósito central de grãos e sementes.
 - **Templos da Terra Redimida** — Grandes galpões de teto alto com vigas de aço reciclado: centros de distribuição de rações, tribunais de costumes presididos pelos diáconos e locais de culto obrigatório.
 - **Escolas Paroquiais da Ordem** — Únicos centros de alfabetização e instrução permitidos no bairro, em concreto bruto, com educação estritamente religiosa e foco no trabalho manual. Instrução técnica ou digital é proibida e punida como heresia.
-- **Mosteiro do Vale do Arrependimento** — Alvo do plano de infiltração fotográfica de [[personagens/jogadores/greeze|Greeze]] e Joane Aux, para fotografar documentos e evidências sem mover nada do lugar. Pode ser o mesmo lugar que o Monastério de San Kevin; nenhuma fonte confirma.
+- **Mosteiro do Vale do Arrependimento** — Alvo do plano de infiltração fotográfica de [[personagens/jogadores/greeze|Greeze]] e [[personagens/npcs/joane-aux|Joane Aux]], para fotografar documentos e evidências sem mover nada do lugar. Pode ser o mesmo lugar que o Monastério de San Kevin; nenhuma fonte confirma.
 
 ## Nas sessões
 
