@@ -51,7 +51,7 @@ Ligados a [[personagens/npcs/tritao|Viktor Hale]]. Facção armada e de resistê
 
 ### The Echoes
 
-Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, de Heywood. [[faccoes/marginais/the-echoes|Página de The Echoes]]
+Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, de [[locais/heywood|Heywood]]. [[faccoes/marginais/the-echoes|Página de The Echoes]]
 
 ### X-Corp
 
