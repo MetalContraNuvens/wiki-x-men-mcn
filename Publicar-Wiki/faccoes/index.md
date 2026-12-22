@@ -7,6 +7,8 @@ aliases:
 
 ## Facções em disputa
 
+Índices por tipo: [[faccoes/corps/index|Corps]] · [[faccoes/marginais/index|Marginais]] · [[faccoes/nomades/index|Nômades]]
+
 ### Aldecaldos
 
 Clã nômade, entre os clãs antagonizados pela Ouroboros Reclamation nas bordas da Fronteira Leste. [[faccoes/nomades/aldecaldos|Página dos Aldecaldos]]
