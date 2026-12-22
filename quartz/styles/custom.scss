@@ -2717,3 +2717,18 @@ body[data-slug^="em-on/viewvale/"] {
     transform: none;
   }
 }
+
+.imagens-lado-a-lado {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.imagens-lado-a-lado img {
+  width: calc(50% - 0.25rem);
+  max-width: calc(50% - 0.25rem);
+  height: auto;
+  min-width: 0;
+  box-sizing: border-box;
+}
