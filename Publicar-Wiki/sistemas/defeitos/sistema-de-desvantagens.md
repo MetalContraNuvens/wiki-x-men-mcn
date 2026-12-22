@@ -51,6 +51,38 @@ Os demais encaixes são variáveis. O catálogo sugere peças para cada um, e a 
 > - **Defeito II:** Defeito I de Inabilidade quando em uma condição específica.
 > - **Defeito III:** Defeito I de Inabilidade, mas com alguma compensação.
 
+> [!note]- Defeitos de poder
+>
+> Peças comuns das desvantagens de poder. Nomeadas as peças, o Caracterizado sai por eliminação: o encaixe que sobra fora das peças é o único daquela desvantagem e recebe ★. Desvantagem montada só com peças comuns fica sem ★.
+>
+> ### Fetiche
+> (o poder depende de uma condição do mundo)
+>
+> - **Defeito I:** O poder só se manifesta com a condição presente na cena: umidade no ar, energia fluindo, substância consumida. Sem a condição, o poder fica indisponível.
+> - **Defeito II:** Sem a condição, manifestar o poder custa uma frustração por cena.
+> - **Defeito III:** Sem a condição, manifestar o poder custa uma frustração por dia, ou o custo vem com uma compensação.
+>
+> ### Sempre ativo
+> (o poder vaza sem querer)
+>
+> - **Defeito I:** O vazamento é constante e revela posição, emoção ou natureza do personagem a cada rodada em que ele tenta se conter.
+> - **Defeito II:** O vazamento aparece uma vez por cena, em condição ligada ao poder: emoção forte, uso recente, presença de quem o percebe.
+> - **Defeito III:** O vazamento aparece uma vez por dia, ou vem com uma compensação que o personagem aproveita.
+>
+> ### Monstruoso
+> (o corpo ou a presença denuncia)
+>
+> - **Defeito I:** A presença afeta quem está ao redor: animais se incomodam, pessoas recuam, o personagem se destaca em qualquer multidão.
+> - **Defeito II:** O sinal aparece em situação específica: multidão, contato próximo, uso do poder.
+> - **Defeito III:** O sinal é sutil e aparece com uma compensação, como imponência ou intimidação.
+>
+> ### Preço
+> (custo de uso: frustração ou desgaste por usar ou por deixar de usar)
+>
+> - **Defeito I:** Você sofre uma frustração por rodada de uso, ou por rodada em que deixa de cumprir o ritual do poder. Sem espaço para frustração, sofre desgaste: fadiga, ferimento ou lesão.
+> - **Defeito II:** Você sofre uma frustração por cena de uso, ou por cena em que deixa de cumprir o ritual do poder.
+> - **Defeito III:** Você sofre uma frustração por dia, ou o custo vem com uma compensação, como +1 de Influência no uso ligado ao poder.
+
 > [!note]- Montar uma Desvantagem
 >
 > Cada encaixe variável é preenchido com uma peça daquele nível: uma das sugeridas no catálogo ou outra que sustente a mesma interpretação, com aprovação do narrador. Um Defeito pode ser alocado como nível I, II ou III, mudando o impacto mecânico que ele causa na ficha.
