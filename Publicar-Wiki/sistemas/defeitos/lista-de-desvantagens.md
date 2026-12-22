@@ -58,8 +58,8 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem de Persuasão e Enganação de Nível II:** Talvez você seja gago, tenha a língua presa ou outra dificuldade de fala.
 >
-> - **Defeito I:** Confuso(Inabilidade) ou [aberto a sugestões]
-> - **Defeito II:** Taquifemia(Desbalanceamento) ou Animalesco(Desbalanceamento) ou [aberto a sugestões]
+> - ★ **Defeito I:** Reduz em 1 o número de rolagens de influência (ataques) na intriga.
+> - **Defeito II:** Confuso, só quando falar (Inabilidade), ou Taquifemia(Desbalanceamento) ou Animalesco(Desbalanceamento) ou [aberto a sugestões]
 >
 > ### Escritor Aflito
 >
