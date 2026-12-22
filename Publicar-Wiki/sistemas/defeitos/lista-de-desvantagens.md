@@ -5,6 +5,8 @@ aliases: ["Sistemas/Lista de Desvantagens"]
 
 Lista completa de desvantagens e desvantagens de poderes. As regras do sistema estão em [[sistemas/defeitos/sistema-de-desvantagens|Sistema de Desvantagens]].
 
+Os defeitos citados em cada desvantagem são sugestões de montagem: cada slot é preenchido com uma opção daquele nível, escolhida entre as citadas ou outra que sustente a mesma interpretação.
+
 ## Desvantagens de Nível I
 
 ### Inimigo [nome do inimigo]
