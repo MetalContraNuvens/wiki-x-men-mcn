@@ -502,7 +502,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem de Atributo de Nível I**
 >
-
+>
 > > [!note]- Ver lista completa de Inabilidade
 > >
 > > | Atributo | Desvantagem |
@@ -536,6 +536,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Vontade | Carne Fraca: Sua vontade enfraquece enquanto excitado. |
 > > | Vontade | Ansiedade de Batalha: Sua vontade enfraquece em combate. |
 >
+
 > [!note]- Desvantagens de Poderes
 >
 >
