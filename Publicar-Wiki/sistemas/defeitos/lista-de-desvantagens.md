@@ -503,9 +503,6 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > **Desvantagem de Atributo de Nível I**
 >
 
-> [!note]- Desvantagens de Poderes
->
->
 > > [!note]- Ver lista completa de Inabilidade
 > >
 > > | Atributo | Desvantagem |
@@ -538,6 +535,9 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Cura | Hemofóbico: Você tem receio de piorar a situação de um paciente que está perdendo muito sangue. |
 > > | Vontade | Carne Fraca: Sua vontade enfraquece enquanto excitado. |
 > > | Vontade | Ansiedade de Batalha: Sua vontade enfraquece em combate. |
+>
+> [!note]- Desvantagens de Poderes
+>
 >
 > ### ALTIVEZ PLUVIAL - AS ÁGUAS CELESTIAIS
 >
