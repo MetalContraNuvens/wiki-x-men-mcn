@@ -5,7 +5,7 @@ aliases: ["Sistemas/Lista de Desvantagens"]
 
 Lista completa de desvantagens e desvantagens de poderes. As regras do sistema estão em [[sistemas/defeitos/sistema-de-desvantagens|Sistema de Desvantagens]].
 
-Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica própria dela, vinculada só a ela, em qualquer encaixe (I, II ou III). Os demais encaixes são variáveis: os defeitos citados são sugestões de montagem, e vale uma das opções citadas ou outra daquele nível, com aprovação do narrador, desde que sustente a mesma interpretação. As regras estão em [[sistemas/defeitos/sistema-de-desvantagens|Sistema de Desvantagens]].
+Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica própria dela, vinculada só a ela, em qualquer encaixe (I, II ou III). Os demais encaixes são variáveis: os defeitos citados são sugestões de montagem, e vale uma das opções citadas ou outra daquele nível, com aprovação do narrador, desde que sustente a mesma interpretação. Desbalanceamento e Inabilidade são peças de encaixe, fora da regra do ★. As regras estão em [[sistemas/defeitos/sistema-de-desvantagens|Sistema de Desvantagens]].
 
 > [!note]- Desvantagens de Nível I
 >
@@ -79,7 +79,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem de Vigor de Nível II:** Você teme profundamente alguma coisa ou situação. Escolha um foco para o seu medo - fogo, cobras, lobos, mulheres, multidão, altura, mar, etc.
 >
-> - **Defeito I:** Gatilho na presença do foco do seu medo. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Intimidar de 4 NEI.
+> - ★ **Defeito I:** Gatilho na presença do foco do seu medo. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Intimidar de 4 NEI.
 > - **Defeito II:** Assustado(Guarda Baixa).
 >
 > ### Frágil
@@ -273,7 +273,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > - **Defeito I:** Inepto(Inabilidade) ou [aberto a sugestões]
 > - **Defeito II:** Inabilidade em Atletismo, exceto ao andar/correr.
-> - **Defeito III:** Você é incapaz de usar arco e flecha, armas de duas mãos, ou duas armas.
+> - ★ **Defeito III:** Você é incapaz de usar arco e flecha, armas de duas mãos, ou duas armas.
 >
 > ### Mudo
 >
@@ -289,7 +289,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > - **Defeito I:** Chamativo(Guarda Baixa) ou [aberto a sugestões]
 > - **Defeito II:** Marcante(Guarda Baixa) ou [aberto a sugestões].
-> - **Defeito III:** Orgulhoso(Guarda Baixa). Recebe +1 influência para Intimidar
+> - ★ **Defeito III:** Orgulhoso(Guarda Baixa). Recebe +1 influência para Intimidar
 >
 > ### Paranoico
 >
