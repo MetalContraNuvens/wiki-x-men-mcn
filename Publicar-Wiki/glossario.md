@@ -206,4 +206,4 @@ Qualidades relacionadas a recursos, reputação e influência. Podem ser perdida
 
 ## Navegação
 
-[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes/index|Facções]] · [[locais/index|Locais]] · [[poderes/index|Poderes]] · [[linha-do-tempo|Linha do tempo]] · [[sessoes/index|Sessões]] · [[personagens/index|Personagens de Jogador]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]]
+[[index|Voltar ao início]] · [[cenario|Cenário]] · [[gene-x|Gene X]] · [[faccoes/index|Facções]] · [[locais/index|Locais]] · [[poderes/index|Poderes]] · [[linha-do-tempo|Linha do tempo]] · [[sessoes/index|Sessões]] · [[personagens/index|Personagens]] · [[personagens/npcs/index|NPCs]] · [[sistemas/index|Sistemas]]
