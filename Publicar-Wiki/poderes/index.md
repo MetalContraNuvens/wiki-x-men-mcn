@@ -25,4 +25,4 @@ Lore dos fenômenos e forças manipulados pelos mutantes — o que a força é, 
 
 ## Navegação
 
-[[index|Voltar ao início]] · [[gene-x|Gene X]] · [[personagens/index|Personagens de Jogador]]
+[[index|Voltar ao início]] · [[gene-x|Gene X]] · [[personagens/index|Personagens]]
