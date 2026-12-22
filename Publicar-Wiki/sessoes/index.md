@@ -9,6 +9,7 @@ aliases:
 
 | Data | Sessão | YouTube |
 | --- | --- | --- |
+| 18/12/2026 | [[sessoes/2a-temporada/s02e29\|S02E29 - Onde o Tempo Hesita]] |  |
 | 11/12/2026 | [[sessoes/2a-temporada/s02e28\|S02E28 - A Dança da Sombra e do Trovão]] |  |
 | 02/12/2026 | [[sessoes/2a-temporada/s02e27\|S02E27 - Segredos sob a Abadia]] | <a href="https://www.youtube.com/watch?v=rAXGSiGKq6w" target="_blank" rel="noopener" aria-label="Assistir à gravação de S02E27 - Segredos sob a Abadia no YouTube (abre em nova guia)"><img src="https://cdn.simpleicons.org/youtube" alt="" width="24"></a> |
 | 02/12/2026 | [[sessoes/2a-temporada/s02e26\|S02E26 - Prisioneiras de Mundos Distintos]] | <a href="https://www.youtube.com/watch?v=QOIrru61Sb8" target="_blank" rel="noopener" aria-label="Assistir à gravação de S02E26 - Prisioneiras de Mundos Distintos no YouTube (abre em nova guia)"><img src="https://cdn.simpleicons.org/youtube" alt="" width="24"></a> |

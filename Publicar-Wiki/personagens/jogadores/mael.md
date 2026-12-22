@@ -35,5 +35,6 @@ Mas o céu, lentamente, parece lembrar.
 - [[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]]
 - [[sessoes/2a-temporada/s02e23|S02E23 - Fundações Invisíveis]]
 - [[sessoes/2a-temporada/s02e28|S02E28 - A Dança da Sombra e do Trovão]]
+- [[sessoes/2a-temporada/s02e29|S02E29 - Onde o Tempo Hesita]]
 
 ![Mael atmos ficha](../../imagens/personagens/jogadores/mael/mael-atmos-ficha.jpg)
