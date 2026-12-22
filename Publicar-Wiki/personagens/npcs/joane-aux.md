@@ -10,6 +10,9 @@ Joane Aux, conhecida como a Testemunha do Vale, é uma noviça infiltrada no mon
 
 ![Joane Aux infiltrada no Vale do Arrependimento](../../imagens/joane-infiltrada.jpg)
 
+> [!note]- ViewVale: os nomes falsos
+> Joane e Mag decidiram juntas assinar o [[em-on/viewvale/a-verdade-do-vale|ViewVale — A Verdade do Vale]] com nomes falsos masculinos — **Vincent Pride** e **Victor Blosson** — como tantas escritoras já fizeram historicamente: para serem levadas a sério em um mundo machista. Em-on, só os nomes falsos aparecem; quem escreve são elas.
+
 > [!note]- Background
 > ![Arquivo secreto](../../imagens/secreto/secreto-inquisidores.jpg)
 
