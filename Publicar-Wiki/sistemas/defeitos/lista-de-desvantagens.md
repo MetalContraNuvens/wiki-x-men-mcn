@@ -482,7 +482,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > ### Impulsivo
 >
 > **Desvantagem de Persuasão e Manipulação de Nível variável:** Você tem um impulso que precisa saciar.
-
+>
 > Impulsivo é **um defeito só**, da categoria **gatilho**. Escolha **um** encaixe, e só ele vale:
 >
 > - ★ **Defeito I — gatilho por turno:** Gatilho por turno de intriga até utilizar a manobra que sacia seu impulso. Intrigas longas dão mais frustrações, intrigas curtas dão menos. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no próximo turno.
