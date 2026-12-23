@@ -9,6 +9,7 @@ Personagens não jogadores com página na wiki.
 
 - [[personagens/npcs/bart|Bart, Bartholomeu Galvani]]
 - [[personagens/npcs/bastien-valois|Bastien Valois, Phanton]]
+- [[personagens/npcs/don-matteo-mendoza|Don Matteo Mendoza]]
 - [[personagens/npcs/elastic-girl|Elastic Girl, Lin Mei, Lian]]
 - [[personagens/npcs/graves|Graves, Silas Grave, Clara Grave]]
 - [[personagens/npcs/inkeyes|Inkeyes, Yuriko Sato, Olhos de Tinta]]
