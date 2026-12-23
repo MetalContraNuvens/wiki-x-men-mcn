@@ -490,17 +490,19 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > Escolher um encaixe exclui o outro. Na versão por cena (Defeito II), o Impulsivo vale 1 defeito e conta como nível I para Destino, limite da idade e pré-requisito.
 >
-> | Atributo | Desvantagem |
-> |---|---|
-> | Barganha | Inconveniente: Você põe um preço em tudo. |
-> | Charme | Carente: Você precisa que as pessoas gostem de você. |
-> | Convencer | Palestrinha: Você precisa convencer as pessoas. |
-> | Incitar | Fofoqueiro: Você sempre tem uma opinião forte sobre algo ou alguém. |
-> | Intimidar | Valentão: A melhor intriga é a força. |
-> | Provocar | Implicante: Você explora os sentimentos das pessoas. |
-> | Seduzir | Abusado: Você sempre está flertando. |
-> | Reputação | Convencido: Você precisa relembrar a todos os seus títulos. |
-> | Sentir Motivação | Desconfiado: Você está sempre preocupado com o que as pessoas escondem. |
+> > [!note]- Ver lista completa de Impulsivo
+> >
+> > | Atributo | Desvantagem |
+> > |---|---|
+> > | Barganha | Inconveniente: Você põe um preço em tudo. |
+> > | Charme | Carente: Você precisa que as pessoas gostem de você. |
+> > | Convencer | Palestrinha: Você precisa convencer as pessoas. |
+> > | Incitar | Fofoqueiro: Você sempre tem uma opinião forte sobre algo ou alguém. |
+> > | Intimidar | Valentão: A melhor intriga é a força. |
+> > | Provocar | Implicante: Você explora os sentimentos das pessoas. |
+> > | Seduzir | Abusado: Você sempre está flertando. |
+> > | Reputação | Convencido: Você precisa relembrar a todos os seus títulos. |
+> > | Sentir Motivação | Desconfiado: Você está sempre preocupado com o que as pessoas escondem. |
 >
 >
 > ### Inabilidade
