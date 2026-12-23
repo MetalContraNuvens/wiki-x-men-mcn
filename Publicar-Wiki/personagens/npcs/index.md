@@ -17,6 +17,7 @@ Personagens não jogadores com página na wiki.
 - [[personagens/npcs/jade|Jade, Viúva Negra]]
 - [[personagens/npcs/joane-aux|Joane Aux, Testemunha do Vale]]
 - [[personagens/npcs/julian-vane|Julian Vane]]
+- [[personagens/npcs/julie|Julie]]
 - [[personagens/npcs/luna|Luna]]
 - [[personagens/npcs/mari-luce|Marie-Luce Wayland]]
 - [[personagens/npcs/michael|Michael]]
