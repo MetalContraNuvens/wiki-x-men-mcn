@@ -220,7 +220,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem de Percepção de Nível III:** Você é incapaz de enxergar.
 >
-> - **Defeito I:** Obtuso(Inabilidade) ou Baixo Reflexo(Guarda Baixa) ou [aberto a sugestões]
+> - **Defeito I:** Obtuso(Inabilidade) ou Distraído(Guarda Baixa) ou [aberto a sugestões]
 > - **Defeito II:** Caolho(Guarda Baixa) ou Cicatriz Horrenda
 > - ★ **Defeito III:** Você falha automaticamente em todos os testes que exigem Percepção com Notar relacionados a visão.
 >
