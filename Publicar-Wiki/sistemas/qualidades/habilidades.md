@@ -175,7 +175,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Você é um especialista em um assunto específico._
 >
-> _Sistema:_ Escolha uma área de estudo entre arquitetura, astronomia, geografia, história e lendas, natureza, religião e submundo. Trate os **B**s como **D**s nos testes de **Educação** ou **Pesquisa** sobre o tema escolhido. Você pode escolher esta qualidade várias vezes. A cada vez, escolha uma nova área de estudo.
+> _Sistema:_ **Educação** é uma especialidade ampla: cobre o conhecimento geral de quem estudou um pouco de tudo, como um aluno na escola. **Foco em Conhecimento** sempre exige uma área específica da ciência, escrita junto da qualidade: **Foco em Conhecimento (Astronomia)**, **(Biologia)**, **(Antropologia)** etc. A área é só o nome do campo de estudo — não é atributo, especialidade nem requisito próprio na ficha. Em teste de **Educação** ou **Pesquisa** dentro da área escolhida, trate os **B**s como **D**s; fora dela, o teste é normal. Você pode escolher esta qualidade várias vezes. A cada vez, escolha uma nova área.
 >
 
 > [!note]- 🕵️ Furtividade
