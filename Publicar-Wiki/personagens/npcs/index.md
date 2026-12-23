@@ -19,6 +19,7 @@ Personagens não jogadores com página na wiki.
 - [[personagens/npcs/julian-vane|Julian Vane]]
 - [[personagens/npcs/julie|Julie]]
 - [[personagens/npcs/luna|Luna]]
+- [[personagens/npcs/mag|Mag, Margarida Mendoza]]
 - [[personagens/npcs/mari-luce|Marie-Luce Wayland]]
 - [[personagens/npcs/michael|Michael]]
 - [[personagens/npcs/mimica|Mímica, Valérie Dupond, Dra. Simone Laveau, Maya Vence, Billy Ender]]
