@@ -27,6 +27,7 @@ Personagens não jogadores com página na wiki.
 - [[personagens/npcs/teph|Teph, Stephanie Germanotta]]
 - [[personagens/npcs/tritao|Tritão, Viktor Hale]]
 - [[personagens/npcs/vic|Vic, Victoria Gallo]]
+- [[personagens/npcs/zuri|Zuri]]
 
 ## Navegação
 
