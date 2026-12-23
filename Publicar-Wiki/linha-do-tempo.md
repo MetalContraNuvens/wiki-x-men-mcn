@@ -91,7 +91,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e17|S02E17 - Sob a Pele]] — 28/09/2026
 
-- [[personagens/jogadores/sofia|Sofia]] tenta purgar o pânico de Michael com um portal de filtragem extrema e o mutila severamente; o Dr. [[personagens/jogadores/greeze|Greeze]] opera Michael no quinto andar da [[faccoes/corps/x-corp|Torre X]].
+- [[personagens/jogadores/sofia|Sofia]] tenta purgar o pânico de [[personagens/npcs/michael|Michael]] com um portal de filtragem extrema e o mutila severamente; o Dr. [[personagens/jogadores/greeze|Greeze]] opera [[personagens/npcs/michael|Michael]] no quinto andar da [[faccoes/corps/x-corp|Torre X]].
 - Nala e Greeze mergulham no plano dos sonhos para desbloquear a mente de Bastien, em coma após ser baleado.
 
 ### [[sessoes/2a-temporada/s02e18|S02E18 - Onde os Sonhos Escapam]] — 07/10/2026
