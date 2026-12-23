@@ -488,7 +488,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > - ★ **Defeito I — gatilho por turno:** Gatilho por turno de intriga até utilizar a manobra que sacia seu impulso. Intrigas longas dão mais frustrações, intrigas curtas dão menos. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no próximo turno.
 > - **OU** ★ **Defeito II — gatilho por cena:** Gatilho por cena de intriga inteira até utilizar a manobra que sacia seu impulso. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no próximo turno.
 >
-> Os dois encaixes são alternativas do mesmo defeito: quem escolhe o Defeito II **não** tem também o Defeito I, e vice-versa. Impulsivo nunca conta como dois defeitos. Na versão por cena (Defeito II), ele vale 1 defeito e conta como nível I para Destino, limite da idade e pré-requisito.
+> Escolher um encaixe exclui o outro. Na versão por cena (Defeito II), o Impulsivo vale 1 defeito e conta como nível I para Destino, limite da idade e pré-requisito.
 >
 > | Atributo | Desvantagem |
 > |---|---|
