@@ -245,14 +245,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 
 > [!note]- 🏕️ Sobrevivência
 >
-> ### GUIA NOTURNO
->
-> _Exige Astronomia 1B_
->
-> _Você é capaz de se guiar apenas pelas estrelas._
->
-> _Sistema:_ Você pode fazer um teste de Conhecimento com Orientar-se transformando todos os **B**s em **D**s para se guiar apenas pelo seu noturno. *(Frase truncada na referência — ver issue #93.)*
->
 > ### SOBREVIVENCIALISTA
 >
 > _Exige Sobrevivência 4_
