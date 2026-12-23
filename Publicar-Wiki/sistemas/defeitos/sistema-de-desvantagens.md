@@ -17,6 +17,10 @@ Um dos encaixes é o **Defeito Caracterizado**: a mecânica própria daquela Des
 
 Os demais encaixes são variáveis. O catálogo sugere peças para cada um, e a montagem pode usar uma das sugeridas ou outra peça daquele nível, com aprovação do narrador, desde que sustente a mesma interpretação. Dois personagens com a mesma Desvantagem podem ter encaixes variáveis diferentes; o Caracterizado é o mesmo.
 
+**Nível variável** é a desvantagem cujo defeito caracterizado pode ocupar encaixes diferentes, à escolha na montagem. A escolha é exclusiva: vale só o encaixe escolhido, e a desvantagem continua contando como um defeito só naquele encaixe. Exemplo: Impulsivo entra no Defeito I (gatilho por turno de intriga) **ou** no Defeito II (gatilho por cena), nunca nos dois. Encaixado no II, vale 1 defeito e conta como nível I para Destino, limite da idade e pré-requisito.
+
+**Categoria** é o tipo de peça do defeito: gatilho, desbalanceamento, guarda baixa, inabilidade e as peças de poder. Uma mesma desvantagem não repete a mesma categoria em encaixes diferentes: uma desvantagem III com gatilho no Defeito I preenche os Defeitos II e III com peças de outras categorias, sem segundo gatilho. O número do encaixe (I, II, III) diz a gravidade daquela peça; a quantidade de defeitos da desvantagem é o número de encaixes preenchidos.
+
 > [!note]- Peças de encaixe
 >
 > ### Desbalanceamento
