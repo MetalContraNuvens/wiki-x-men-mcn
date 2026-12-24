@@ -100,7 +100,7 @@ arremessar do que para furar com ela.
 Na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Fórmula de Dano]] do Combate, DANO = (DnA × GS) + DnB, onde DnB é o atributo do
 atacante mais o Cruel. O atributo do dano, por padrão, é Atletismo em ataque de Luta e
 Agilidade em ataque de Pontaria; Luta e Pontaria são só o teste para
-acertar. Design pode dizer o contrário: Acuidade troca o atributo do
+acertar. Design pode dizer o contrário: [[#design-especial-por-último|Acuidade]] troca o atributo do
 dano para Agilidade. Dano líquido = DANO − VA efetivo.
 DnA é teto e precisão; Cruel é piso de trauma. Crítico entra em 4+
 Graus de Sucesso.
@@ -151,13 +151,13 @@ modificadores diretos sobre esse resultado.
 
 ### Rápido
 
-Rápido (Rap) = 1 − V − 1 se A ≥ 2. O Rápido age no ataque dividido (duplo, ou mais
+Rápido (Rap) = 1 − V − 1 se A ≥ 2. O Rápido age no [[sistemas/resolucao-de-cenas/combate#ataque-duplo|ataque dividido]] (duplo, ou mais
 instâncias por qualidade/poder): primeiro dividem-se os dados do
 ataque, depois cada instância ganha +Rap B.
 
 **Arma lenta:** Rápido negativo é arma lenta. Cada instância do ataque dividido perde B igual ao valor negativo do Rápido.
 
-Poderoso é característica do ataque, não da arma: abandona-se B de
+[[sistemas/resolucao-de-cenas/combate#ataque-poderoso|Poderoso]] é característica do ataque, não da arma: abandona-se B de
 precisão na rolagem e soma-se Força ao dano por B abandonado. Outras
 versões da mesma mecânica vêm de poder ou qualidade, trocando a
 especialidade somada — golpe acrobático abandona B e soma Acrobacia.
@@ -167,14 +167,14 @@ Sem limite de B abandonado: o custo é o ataque ficar mais difícil de acertar.
 
 Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, Crítico, Penetrante, Estilhaçador e Rápido. O seletor de qualidade acima da tabela vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
 
-Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. Def: +1 defesa de combate. Natural: não precisa ser sacada. Maleável: +2 T, sem aumentar DnA nem Crí. Denso: Cruel e Est como se V fosse +1. Acuidade: atributo do dano é Agilidade.
+Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. [[#design-especial-por-último|Def]]: +1 defesa de combate. [[#design-especial-por-último|Natural]]: não precisa ser sacada. [[#design-especial-por-último|Maleável]]: +2 T, sem aumentar DnA nem Crí. [[#design-especial-por-último|Denso]]: Cruel e Est como se V fosse +1. [[#design-especial-por-último|Acuidade]]: atributo do dano é Agilidade. [[#design-especial-por-último|Ocultável]], [[#design-especial-por-último|Derrubar]], [[#design-especial-por-último|Retorno]], [[#design-especial-por-último|Exótica]] e [[#design-especial-por-último|Condição]]: ver Design especial.
 
 <div data-tabela-armas>
 
 | Arma | V/A | Ataque | DnA | Cru | Crí | Pen | Est | Rap | Design |
 |---|---|---|---|---|---|---|---|---|---|
 | Punho | V0/A0 | Contusão T0 | 2 | +0 | +0 | +0 | +0 | +1 | Natural |
-| Cassetete | V0/A1 | Contusão T0 | 4 | +2 | +0 | +0 | +0 | +1 | Def |
+| Cassetete | V0/A1 | Contusão T0 | 4 | +2 | +0 | +0 | +0 | +1 |  |
 | Bastão | V0/A2 | Contusão T0 | 4 | +4 | +0 | +0 | +0 | +0 | Def |
 | Nunchaku | V0/A1 | Contusão T2 | 4 | +2 | +0 | +0 | +0 | +1 | Maleável |
 | Corrente | V2/A3 | Contusão T2 | 4 | +10 | +0 | +0 | +8 | -2 | Maleável |
@@ -182,17 +182,35 @@ Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. 
 | Martelo | V0/A0 | Contusão T0 | 2 | +2 | +0 | +0 | +4 | +1 | Denso |
 | Marreta | V2/A1 | Contusão T0 | 4 | +8 | +0 | +0 | +12 | -1 | Denso |
 | Escudo | V1/A0 | Contusão T0 | 2 | +2 | +0 | +0 | +4 | +0 | Def |
-| Faca | V0/A0 | Corte T2 | 5 | -4 | +10 | +9 | +0 | +1 |  |
+| Faca | V0/A0 | Corte T2 | 5 | -4 | +10 | +9 | +0 | +1 | Ocultável |
 | Garra | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 | Natural |
-| Chakram | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 |  |
-| Kama | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 |  |
+| Chakram | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 | Retorno |
+| Kama | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 | Derrubar |
 | Machadinha | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 |  |
 | Machado | V2/A1 | Corte T0 | 5 | +2 | +4 | +9 | +4 | -1 |  |
-| Sabre | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 |  |
-| Wakizashi | V0/A1 | Corte T1 | 6 | -2 | +7 | +9 | +0 | +1 |  |
+| Sabre | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 | Acuidade |
+| Wakizashi | V0/A1 | Corte T1 | 6 | -2 | +7 | +9 | +0 | +1 | Acuidade |
 | Espada | V1/A1 | Corte T1 | 6 | +0 | +7 | +9 | +2 | +0 |  |
-| Katana | V0/A1 | Corte T1 | 6 | -2 | +7 | +9 | +0 | +1 |  |
-| Tridente | V3/A2 | Perfuração T1 | 6 | +8 | +9 | +12 | +6 | -3 |  |
+| Katana | V0/A1 | Corte T1 | 6 | -2 | +7 | +9 | +0 | +1 | Acuidade |
+| Tridente | V3/A2 | Perfuração T1 | 6 | +8 | +9 | +12 | +6 | -3 | Desarmar |
+
+| Soco inglês | V0/A0 | Contusão T0 | 2 | 0 | 0 | 0 | 0 | +1 | Natural, Mão livre |
+| Tonfa | V0/A1 | Contusão T0 | 4 | +2 | 0 | 0 | 0 | +1 | Def |
+| Pé de cabra | V1/A1 | Contusão T0 | 4 | +6 | 0 | 0 | +8 | 0 | Denso |
+| Estilete | V0/A0 | Perfuração T1 | 4 | -2 | +9 | +12 | 0 | +1 | Ocultável |
+| Sai | V0/A0 | Perfuração T0 | 3 | -2 | +6 | +12 | 0 | +1 | Desarmar, Def |
+| Lança curta | V1/A2 | Perfuração T1 | 6 | +4 | +9 | +12 | +2 | -1 |  |
+| Foice curta | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | 0 | +1 | Derrubar |
+| Garrote | V0/A0 | Contusão T2 | 2 | 0 | 0 | 0 | 0 | +1 | Exótica, Condição: estrangulado |
+| Rede | V1/A0 | Arremesso T3 | 4 | +2 | +9 | +6 | 0 | 0 | Exótica, Condição: preso |
+| Shuriken | V0/A0 | Arremesso T0 | 3 | 0 | +6 | +6 | 0 | +1 | Ocultável |
+| Bumerangue | V0/A0 | Arremesso T0 | 3 | 0 | +6 | +6 | 0 | +1 | Retorno |
+| Motosserra | V3/A1 | Corte T0 | 5 | +6 | +4 | +9 | +8 | -2 | Denso |
+| Lâmina retrátil | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | 0 | +1 | Natural, Ocultável |
+| Bastão de choque | V0/A1 | Contusão T0 | 4 | +2 | 0 | 0 | 0 | +1 | Condição: atordoado |
+| Spray de pimenta | V0/A0 | Arremesso T0 | 3 | +0 | +9 | +6 | 0 | +1 | Condição: cego |
+| Bengala-espada | V0/A1 | Perfuração T0 | 5 | 0 | +6 | +12 | 0 | +1 | Ocultável |
+| Leque de guerra | V0/A0 | Contusão T0 | 2 | 0 | 0 | 0 | 0 | +1 | Def, Ocultável |
 
 </div>
 
@@ -205,4 +223,14 @@ Características únicas de cada arma entram aqui, corrigindo o que a montagem c
 - **Maleável:** +2 T, sem aumentar DnA nem Crí.
 - **Denso:** Cruel e Estilhaçador como se o Volume fosse +1.
 - **Acuidade:** o atributo do dano é Agilidade.
-- **Desarmar:** +1D na manobra Desarmar.
+- **Desarmar:** +1D na manobra [[sistemas/resolucao-de-cenas/combate#desarmar|Desarmar]].
+- **Ocultável:** pode ser carregada escondida e sacada sem ser vista com teste de Esgueirar ou Prestidigitação contra a Percepção de quem observa.
+- **Derrubar:** +1D na manobra de derrubar o alvo.
+- **Retorno:** no arremesso, a arma volta para a mão de quem arremessou ao fim do ataque.
+- **Mão livre:** a mão que empunha continua livre para agarrar, sacar e usar objetos.
+- **Exótica:** +2 T, sem aumentar DnA nem Crí; a perícia de uso é outra.
+- **Condição:** o ataque impõe a condição indicada (preso, atordoado, cego, estrangulado) em vez de dano; os valores da tabela são a referência do ataque para acertar e resistir.
+
+## Pontaria: categorias pesquisadas (Etapa 2)
+
+Arco, besta e zarabatana, e as armas de fogo por categoria — pistola leve/ocultável, pistola pesada/revólver, SMG, rifle de assalto, shotgun (slug e cartucho), rifle de precisão, metralhadora leve, lança-granadas, granadas (fragmentação, fumaça, flash e gás), taser de disparo, arma de rede/cola, tranquilizante, lança-chamas, railgun/arma de energia, microwaver/PEM, sônica e ácido/paintball — entram na Etapa 2, com os valores calculados pelo mesmo modelo: categoria e modo definem o ataque, o modelo é a pele, e arma não-letal impõe condição.
