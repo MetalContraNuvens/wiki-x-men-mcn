@@ -413,7 +413,12 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > > - **Atributo do DnB:** Atletismo em ataque de Luta, Agilidade em ataque de Pontaria. O design [[sistemas/resolucao-de-cenas/armas#design-especial-por-último|Acuidade]] troca o atributo do dano para Agilidade.
 > > - **[[#fórmula-de-dano|VA]] efetivo:** o Valor de Armadura (VA) do alvo reduzido pelo **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do ataque.
 > > - **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]:** o ataque reduz o [[#fórmula-de-dano|VA]] do alvo pelo seu [[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]], conforme a manobra usada.
->
+>>
+> - **[[sistemas/resolucao-de-cenas/armas#cruel|Cruel]]** — dano que sempre entra no DnB; o atacante não escolhe omitir.
+> - **[[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]** — dano que entra no DnB a partir do quarto Grau de Sucesso.
+> - **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** — no [[#ataque-preciso|Ataque Preciso]], ignora VA em valor igual ao Penetrante.
+> - **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** — no [[#ataque-poderoso|Ataque Poderoso]], reduz o VA do alvo pelo seu valor.
+
 > #### Dano: Tamanho e Porte (TP)
 >
 > [[#dano-tamanho-e-porte-tp|Tamanho e Porte]] influencia o dano causado e o dano recebido, entrando na Fórmula de Dano acima.
@@ -481,9 +486,8 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > ### 🗡️ ATAQUE DUPLO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Executa um ataque de Ação Secundária guardando dados, bônus e penalidades para um segundo ataque imediato realizado com OUTRA arma equipada.
->   - O segundo ataque não pode ter diferença maior que 1D, 1B e -1 F F F em relação ao primeiro.
->   - Cada instância ganha **+[[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] B**, o [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] do ataque calculado em [[sistemas/resolucao-de-cenas/armas|Armas]]. [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] negativo perde B por instância.
+> - **Efeito:** Dois ataques, o segundo imediato com OUTRA arma equipada. Dados, bônus e penalidades são divididos entre os dois ataques, com diferença máxima de 1D, 1B e -1 F F F entre eles.
+>   - O modificador de [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] é a exceção: entra inteiro em cada ataque, positivo ou negativo, fora da divisão.
 >
 > ### 🗡️ AGARRAR
 >
@@ -522,7 +526,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > ### 🗡️ ATAQUE LEVE
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Ataque rápido e controlado com **-1 DnA**.
+> - **Efeito:** Ataque controlado com **-1 DnA**, sem dano [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]: o [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]] não entra, mesmo com 4 ou mais Graus de Sucesso.
 >
 > ### 🗡️ CONTRA-ATAQUE
 >
@@ -572,16 +576,14 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita contra dano de ataque de Corte, fogo ou veneno, o personagem recebe **1 Defeito permanente** imediatamente (escolhido pelo Narrador). Além disso, sofre **1 de Dano Líquido automático por sangramento/queimadura** ao final de cada um dos seus turnos enquanto a [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] persistir.
 >
-> ### Tabela de Capacidade de Absorção por Graduação em Vigor
++"> ### Capacidade de Absorção por Graduação em Vigor
 >
-> Leia assim: ache a linha do seu Vigor. Cada coluna mostra quantos pontos a barra tem e, entre parênteses, quanto Dano Líquido ela absorve no total. Exemplo: Vigor 3 tem 9 de Saúde, 3 Ferimentos e 2 Lesões; somando tudo, absorve até 24 de dano.
+> Cada ponto da barra tem a mesma largura: <span style="color:#2e9e4f">■</span> Saúde, <span style="color:#8e44ad">■</span> Ferimentos, <span style="color:#c0392b">■</span> Lesões. Os números ao fim são os pontos de cada barra.
 >
-> | Vigor | [Saúde](#barra-de-saúde-3x-vigor) — cada ponto absorve 1 | [Ferimentos](#barra-de-ferimentos-1x-vigor) — cada ponto absorve 3 | [Lesões](#barra-de-lesões-vigor-1) — cada ponto absorve o Vigor | Total absorvido |
-> | :---: | :---: | :---: | :---: | :---: |
-> | **1** | 3 pontos (absorve 3) | 1 ponto (absorve 3) | 0 — morre na 1ª Lesão | **6** |
-> | **2** | 6 pontos (absorve 6) | 2 pontos (absorve 6) | 1 ponto (absorve 2) | **14** |
-> | **3** | 9 pontos (absorve 9) | 3 pontos (absorve 9) | 2 pontos (absorve 6) | **24** |
-> | **4** | 12 pontos (absorve 12) | 4 pontos (absorve 12) | 3 pontos (absorve 12) | **36** |
-> | **5** | 15 pontos (absorve 15) | 5 pontos (absorve 15) | 4 pontos (absorve 20) | **50** |
-> | **6** | 18 pontos (absorve 18) | 6 pontos (absorve 18) | 5 pontos (absorve 30) | **66** |
-> | **7** | 21 pontos (absorve 21) | 7 pontos (absorve 21) | 6 pontos (absorve 42) | **84** |
+> <div style="display:flex;align-items:center;gap:.5rem;margin:.25rem 0"><span style="width:4.5rem;flex:none">Vigor 1</span><span style="display:flex;height:1rem;width:11.8%;border:1px solid #888;overflow:hidden"><span title="Saúde 3" style="flex:3;background:#2e9e4f;min-width:0"></span><span title="Ferimentos 1" style="flex:1;background:#8e44ad;min-width:0"></span></span><span style="flex:none">3/1/0</span></div>
+> <div style="display:flex;align-items:center;gap:.5rem;margin:.25rem 0"><span style="width:4.5rem;flex:none">Vigor 2</span><span style="display:flex;height:1rem;width:26.5%;border:1px solid #888;overflow:hidden"><span title="Saúde 6" style="flex:6;background:#2e9e4f;min-width:0"></span><span title="Ferimentos 2" style="flex:2;background:#8e44ad;min-width:0"></span><span title="Lesões 1" style="flex:1;background:#c0392b;min-width:0"></span></span><span style="flex:none">6/2/1</span></div>
+> <div style="display:flex;align-items:center;gap:.5rem;margin:.25rem 0"><span style="width:4.5rem;flex:none">Vigor 3</span><span style="display:flex;height:1rem;width:41.2%;border:1px solid #888;overflow:hidden"><span title="Saúde 9" style="flex:9;background:#2e9e4f;min-width:0"></span><span title="Ferimentos 3" style="flex:3;background:#8e44ad;min-width:0"></span><span title="Lesões 2" style="flex:2;background:#c0392b;min-width:0"></span></span><span style="flex:none">9/3/2</span></div>
+> <div style="display:flex;align-items:center;gap:.5rem;margin:.25rem 0"><span style="width:4.5rem;flex:none">Vigor 4</span><span style="display:flex;height:1rem;width:55.9%;border:1px solid #888;overflow:hidden"><span title="Saúde 12" style="flex:12;background:#2e9e4f;min-width:0"></span><span title="Ferimentos 4" style="flex:4;background:#8e44ad;min-width:0"></span><span title="Lesões 3" style="flex:3;background:#c0392b;min-width:0"></span></span><span style="flex:none">12/4/3</span></div>
+> <div style="display:flex;align-items:center;gap:.5rem;margin:.25rem 0"><span style="width:4.5rem;flex:none">Vigor 5</span><span style="display:flex;height:1rem;width:70.6%;border:1px solid #888;overflow:hidden"><span title="Saúde 15" style="flex:15;background:#2e9e4f;min-width:0"></span><span title="Ferimentos 5" style="flex:5;background:#8e44ad;min-width:0"></span><span title="Lesões 4" style="flex:4;background:#c0392b;min-width:0"></span></span><span style="flex:none">15/5/4</span></div>
+> <div style="display:flex;align-items:center;gap:.5rem;margin:.25rem 0"><span style="width:4.5rem;flex:none">Vigor 6</span><span style="display:flex;height:1rem;width:85.3%;border:1px solid #888;overflow:hidden"><span title="Saúde 18" style="flex:18;background:#2e9e4f;min-width:0"></span><span title="Ferimentos 6" style="flex:6;background:#8e44ad;min-width:0"></span><span title="Lesões 5" style="flex:5;background:#c0392b;min-width:0"></span></span><span style="flex:none">18/6/5</span></div>
+> <div style="display:flex;align-items:center;gap:.5rem;margin:.25rem 0"><span style="width:4.5rem;flex:none">Vigor 7</span><span style="display:flex;height:1rem;width:100.0%;border:1px solid #888;overflow:hidden"><span title="Saúde 21" style="flex:21;background:#2e9e4f;min-width:0"></span><span title="Ferimentos 7" style="flex:7;background:#8e44ad;min-width:0"></span><span title="Lesões 6" style="flex:6;background:#c0392b;min-width:0"></span></span><span style="flex:none">21/7/6</span></div>
