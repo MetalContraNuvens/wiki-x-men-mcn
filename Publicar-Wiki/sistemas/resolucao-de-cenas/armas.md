@@ -26,7 +26,7 @@ mesma arma permite usar para atacar. Faca tem E 3: corte, perfuração e
 arremesso. Espada tem E 2: corte e perfuração. Nenhuma arma passa de
 3. É do design da arma, e o nome é o mesmo do teste que o jogador rola
 para acertar. No ataque, E entra no treinamento: T = (E − 1) +
-modificador (especialidade) − 2 se V + A = 0, mínimo 0.
+modificador (especialidade), mínimo 0.
 Cada nível de T remove 1B da rolagem, soma +1 DnA e +3 Crítico.
 
 ### Especialidade (base)
@@ -72,12 +72,9 @@ leve de carregar, não no impacto.
 
 ### Volume
 
-| Modifica | V0 | V1 | V2 | V3 | V4 | V5 | Fórmula |
-|---|---|---|---|---|---|---|---|---|
-| Cru | −2 | 0 | +2 | +4 | +6 | +8 | 2V − 2 |
-| Est | 0 | 3–6 | 6–12 | 9–18 | 12–24 | 15–30 | 3V ou 6V |
-| Rap | +1 | 0 | −1 | −2 | −3 | −4 | 1 − V |
-
+- **Cruel:** 2V − 2 (V0 −2 até V5 +8).
+- **Estilhaçador:** 6V em Contusão, 3V em Perfuração e Corte, 0 em Arremesso.
+- **Rápido:** 1 − V (V0 +1 até V5 −4); Rápido negativo é arma lenta.
 
 **A, Alcance**: metros além do tamanho de quem usa. No ataque, A
 aumenta o Cruel: Cruel += 2A. Arma com A 2 ou mais é de duas mãos e
@@ -85,12 +82,9 @@ recebe +2 DnA. No arremesso, A não é distância de voo.
 
 ### Alcance
 
-| Modifica | A0 | A1 | A2 | A3 | Fórmula |
-|---|---|---|---|---|---|
-| Cru | +0 | +2 | +4 | +6 | 2A |
-| DnA | 0 | 0–2 | 0–2 | 2 | 2 se 2 mãos |
-| Rap | 0 | 0 | −1 | −1 | −1 se A ≥ 2 |
-
+- **Cruel:** +2A.
+- **DnA:** +2 com duas mãos (A3 sempre duas mãos; A1 e A2 podem ser; A0 não pode).
+- **Rápido:** −1 se A ≥ 2.
 
 Toda arma pode ter características especiais únicas de design. Isso
 vem por último: primeiro o que é comum a todas, depois o design
@@ -113,8 +107,7 @@ Graus de Sucesso.
 
 ### Treinamento
 
-T = (E − 1) + modificador (especialidade) − 2 se V + A = 0,
-mínimo 0. Modificador (especialidade): Contusão, Perfuração e Corte 0T,
+T = (E − 1) + modificador (especialidade), mínimo 0. Modificador (especialidade): Contusão, Perfuração e Corte 0T,
 Arremesso +1T.
 
 | Modifica | T0 | T1 | T2 | T3 | Fórmula |
@@ -172,7 +165,7 @@ Sem limite de B abandonado: o custo é o ataque ficar mais difícil de acertar.
 
 ## Montagem com design especial
 
-Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, Crítico, Penetrante, Estilhaçador e Rápido. O seletor de qualidade acima da tabela vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por DnA, Cruel ou Penetrante.
+Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, Crítico, Penetrante, Estilhaçador e Rápido. O seletor de qualidade acima da tabela vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
 
 Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. Def: +1 defesa de combate. Natural: não precisa ser sacada. Maleável: +2 T, sem aumentar DnA nem Crí. Denso: Cruel e Est como se V fosse +1. Acuidade: atributo do dano é Agilidade.
 
@@ -189,11 +182,11 @@ Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. 
 | Martelo | V0/A0 | Contusão T0 | 2 | +2 | +0 | +0 | +4 | +1 | Denso |
 | Marreta | V2/A1 | Contusão T0 | 4 | +8 | +0 | +0 | +12 | -1 | Denso |
 | Escudo | V1/A0 | Contusão T0 | 2 | +2 | +0 | +0 | +4 | +0 | Def |
-| Faca | V0/A0 | Corte T0 | 3 | -4 | +4 | +9 | +0 | +1 |  |
-| Garra | V0/A0 | Corte T0 | 3 | -4 | +4 | +9 | +0 | +1 | Natural |
-| Chakram | V0/A0 | Corte T0 | 3 | -4 | +4 | +9 | +0 | +1 |  |
+| Faca | V0/A0 | Corte T2 | 5 | -4 | +10 | +9 | +0 | +1 |  |
+| Garra | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 | Natural |
+| Chakram | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 |  |
 | Kama | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 |  |
-| Machadinha | V0/A0 | Corte T0 | 3 | -4 | +4 | +9 | +0 | +1 |  |
+| Machadinha | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 |  |
 | Machado | V2/A1 | Corte T0 | 5 | +2 | +4 | +9 | +4 | -1 |  |
 | Sabre | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 |  |
 | Wakizashi | V0/A1 | Corte T1 | 6 | -2 | +7 | +9 | +0 | +1 |  |
