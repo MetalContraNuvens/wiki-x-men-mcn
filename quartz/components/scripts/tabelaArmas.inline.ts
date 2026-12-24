@@ -34,11 +34,14 @@ const ARMAS: Arma[] = [
   { nome: "Bengala-espada", v: 0, a: 1, specs: ["Perfuração"], design: "Ocultável" },
   { nome: "Leque de guerra", v: 0, a: 0, specs: ["Contusão"], design: "Def, Ocultável" },
 ]
-const BASE: Record<string, { dna: number; cru: number; cri: number; pen: number; estV: number; t: number }> = {
-  "Contusão": { dna: 2, cru: 2, cri: 0, pen: 0, estV: 6, t: 0 },
-  "Perfuração": { dna: 3, cru: 0, cri: 6, pen: 12, estV: 3, t: 0 },
-  "Corte": { dna: 3, cru: -2, cri: 4, pen: 9, estV: 3, t: 0 },
-  "Arremesso": { dna: 3, cru: 2, cri: 6, pen: 6, estV: 0, t: 1 },
+const BASE: Record<
+  string,
+  { dna: number; cru: number; cri: number; pen: number; estV: number; t: number }
+> = {
+  Contusão: { dna: 2, cru: 2, cri: 0, pen: 0, estV: 6, t: 0 },
+  Perfuração: { dna: 3, cru: 0, cri: 6, pen: 12, estV: 3, t: 0 },
+  Corte: { dna: 3, cru: -2, cri: 4, pen: 9, estV: 3, t: 0 },
+  Arremesso: { dna: 3, cru: 2, cri: 6, pen: 6, estV: 0, t: 1 },
 }
 function calcular(arma: Arma, spec: string, q: number) {
   const b = BASE[spec]
@@ -58,14 +61,24 @@ function calcular(arma: Arma, spec: string, q: number) {
     rap: 1 - arma.v - (arma.a >= 2 ? 1 : 0),
   }
 }
-const MANOBRAS: Record<string,string> = { Derrubar:"derrubar", Desarmar:"desarmar" }
-const designHtml = (d: string) => !d ? "" : d.split(", ").map((parte) => {
-  const manobra = MANOBRAS[parte]
-  if (manobra) return `<a href="../combate#${manobra}">${parte}</a>`
-  return `<a href="#design-especial-por-último">${parte}</a>`
-}).join(", ")
+const MANOBRAS: Record<string, string> = { Derrubar: "derrubar", Desarmar: "desarmar" }
+const designHtml = (d: string) =>
+  !d
+    ? ""
+    : d
+        .split(", ")
+        .map((parte) => {
+          const manobra = MANOBRAS[parte]
+          if (manobra) return `<a href="../combate#${manobra}">${parte}</a>`
+          return `<a href="#design-especial-por-último">${parte}</a>`
+        })
+        .join(", ")
 const sinal = (n: number) => (n > 0 ? `+${n}` : `${n}`)
-const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+const norm = (s: string) =>
+  s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
 
 function setupTabelaArmas() {
   const raiz = document.querySelector<HTMLElement>("[data-tabela-armas]")
@@ -114,19 +127,30 @@ function setupTabelaArmas() {
         (!estado.busca || norm(a.nome).includes(norm(estado.busca))) &&
         (!estado.spec || a.specs.includes(estado.spec)),
     ).map((a) => {
-      const spec = estado.spec && a.specs.includes(estado.spec) ? estado.spec : estado.specs.get(a.nome)!
+      const spec =
+        estado.spec && a.specs.includes(estado.spec) ? estado.spec : estado.specs.get(a.nome)!
       return { a, spec, v: calcular(a, spec, estado.q) }
     })
     if (estado.ordem) {
       const chave = estado.ordem
       const valor = (l: (typeof linhas)[number]): number | string =>
-        chave === "nome" ? l.a.nome : chave === "design" ? l.a.design || "￿"
-        : chave === "v" ? l.v.vFinal : chave === "a" ? l.a.a
-        : l.v[chave as "t" | "dna" | "cru" | "cri" | "pen" | "est" | "rap"]
+        chave === "nome"
+          ? l.a.nome
+          : chave === "design"
+            ? l.a.design || "￿"
+            : chave === "v"
+              ? l.v.vFinal
+              : chave === "a"
+                ? l.a.a
+                : l.v[chave as "t" | "dna" | "cru" | "cri" | "pen" | "est" | "rap"]
       linhas.sort((x, y) => {
-        const vx = valor(x), vy = valor(y)
-        return (typeof vx === "string" ? vx.localeCompare(vy as string, "pt-BR") : (vy as number) - vx)
-          || x.a.nome.localeCompare(y.a.nome, "pt-BR")
+        const vx = valor(x),
+          vy = valor(y)
+        return (
+          (typeof vx === "string"
+            ? vx.localeCompare(vy as string, "pt-BR")
+            : (vy as number) - vx) || x.a.nome.localeCompare(y.a.nome, "pt-BR")
+        )
       })
     }
     corpo.replaceChildren(
@@ -169,7 +193,10 @@ function setupTabelaArmas() {
     render()
   }
   controles.querySelector<HTMLButtonElement>("[data-ta-limpar]")!.onclick = () => {
-    estado.q = 1; estado.busca = ""; estado.spec = ""; estado.ordem = ""
+    estado.q = 1
+    estado.busca = ""
+    estado.spec = ""
+    estado.ordem = ""
     ARMAS.forEach((a) => estado.specs.set(a.nome, a.specs[0]))
     controles.querySelector<HTMLInputElement>("[data-ta-busca]")!.value = ""
     controles.querySelector<HTMLSelectElement>("[data-ta-spec]")!.value = ""
@@ -191,7 +218,7 @@ const LETRAS: Record<string, string> = {
   DnA: "DnA — dano que multiplica pelos Graus de Sucesso: DANO = (DnA × GS) + DnB.",
   DnB: "DnB — dano que soma direto: atributo do atacante, Cruel, Crítico e bônus da manobra.",
   Cru: "Cruel — piso de trauma do ataque, soma no DnB.",
-  "Crí": "Crítico — soma no DnB em acerto crítico (4+ Graus de Sucesso).",
+  Crí: "Crítico — soma no DnB em acerto crítico (4+ Graus de Sucesso).",
   Pen: "Penetrante — reduz o VA efetivo do alvo no Ataque Preciso.",
   Est: "Estilhaçador — reduz o VA do alvo no Ataque Poderoso e soma contra a Durabilidade no Quebrar Objeto.",
   Rap: "Rápido — B por instância no ataque dividido; negativo é arma lenta.",
@@ -209,12 +236,16 @@ function setupLetrasSistema() {
   const artigo = document.querySelector("article")
   if (!artigo || (artigo as HTMLElement).dataset.letrasSistema) return
   ;(artigo as HTMLElement).dataset.letrasSistema = "1"
-  const padrao = /\b(DnA|DnB|Cru|Crí|Pen|Est|Rap|VA|DC|MOV|GS|TP|NT|PV)\b|\b([EQVAT])(\d)\b|(?<=[\s(=+\-−×/])([EQVAT])(?=[\s,)=+\-−×/])/g
+  const padrao =
+    /\b(DnA|DnB|Cru|Crí|Pen|Est|Rap|VA|DC|MOV|GS|TP|NT|PV)\b|\b([EQVAT])(\d)\b|(?<=[\s(=+\-−×/])([EQVAT])(?=[\s,)=+\-−×/])/g
   const walker = document.createTreeWalker(artigo, NodeFilter.SHOW_TEXT)
   const nos: Text[] = []
   while (walker.nextNode()) {
     const no = walker.currentNode as Text
-    if (no.parentElement?.closest("a, code, pre, select, option, script, style, .katex, h1, h2, h3")) continue
+    if (
+      no.parentElement?.closest("a, code, pre, select, option, script, style, .katex, h1, h2, h3")
+    )
+      continue
     if (padrao.test(no.data)) nos.push(no)
     padrao.lastIndex = 0
   }
@@ -268,15 +299,20 @@ function setupBoxesArmas() {
     }
     boxes.push(box)
   })
-  barra.querySelector("[data-boxes-expandir]")!.addEventListener("click", () =>
-    boxes.forEach((b) => (b.open = true)))
-  barra.querySelector("[data-boxes-colapsar]")!.addEventListener("click", () =>
-    boxes.forEach((b) => (b.open = false)))
+  barra
+    .querySelector("[data-boxes-expandir]")!
+    .addEventListener("click", () => boxes.forEach((b) => (b.open = true)))
+  barra
+    .querySelector("[data-boxes-colapsar]")!
+    .addEventListener("click", () => boxes.forEach((b) => (b.open = false)))
   const abrirDestino = () => {
     const id = decodeURIComponent(location.hash.slice(1))
     const alvo = id && document.getElementById(id)
     const box = alvo?.closest("details.armas-box") as HTMLDetailsElement | null
-    if (box) { box.open = true; alvo?.scrollIntoView() }
+    if (box) {
+      box.open = true
+      alvo?.scrollIntoView()
+    }
   }
   abrirDestino()
   window.addEventListener("hashchange", abrirDestino)
