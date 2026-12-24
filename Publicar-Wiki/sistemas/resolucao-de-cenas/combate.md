@@ -9,9 +9,7 @@ aliases:
 
 Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações, Iniciativa, Intriga, Saque, Foco, Deslocamento, Defesa e Ataque por último. Cada etapa fica recolhida num grupo azul; clique no grupo para abrir, ou num link interno para ir direto à seção já expandida. Use o filtro no topo da página para achar uma manobra ou regra sem rolar a página inteira. Os valores de cada ataque vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
 
-## Turno e Economia de Ações
-
-> [!note]- Turno e Economia de Ações
+> [!note]- <span id="turno-e-economia-de-ações"></span>Turno e Economia de Ações
 > O Sistema de Combate é estruturado em rodadas e turnos contínuos. Cada participante gerencia uma economia rígida de ações para atacar, defender, movimentar-se e executar manobras táticas.
 >
 > ### Economia de Ações por Rodada
@@ -44,9 +42,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - _Exemplo 1:_ Se o combatente realizou um **Contra-ataque 🗡️** (Reação do Tipo Ataque), não pode executar outra manobra do Tipo Ataque (como _Ataque Poderoso_ ou _Ataque Leve_) como Ação Primária ou Secundária na mesma rodada.
 > - _Exemplo 2:_ Se o combatente executou uma **Corrida 🏃** (Ação Primária do Tipo Deslocamento), não pode estender seu movimento realizando outra manobra do Tipo Deslocamento (como _Movimento_) como Ação Secundária ou Reação.
 
-## 🚦 Iniciativa
-
-> [!note]- 🚦 Iniciativa
+> [!note]- <span id="iniciativa"></span>🚦 Iniciativa
 > ### 🚦 Iniciativa de Combate
 >
 > A Iniciativa determina a ordem cronológica de atuação no turno. No início do combate (ou ao mudar de postura), cada combatente realiza o teste ativo especificado pela sua **Intenção de Combate**.
@@ -83,9 +79,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > | **Surpreender**<br><small>Move-se oculto e silencioso para pegar o inimigo sem guarda.</small> | _Agilidade com Esgueirar_ | [Saque ⚔️](#saque)️ ou [Ataque 🗡️](#ataque)️ ou [Foco 🎯](#foco) |
 > | **Liderar**<br><small>Emite comandos e coordena a atuação do grupo ou tropa.</small> | _Conhecimento com Guerra/Coordenar_ | [Saque ⚔️](#saque)️ ou [Intriga 🎭](#intriga-no-combate) |
 
-## 🎭 Intriga no Combate
-
-> [!note]- 🎭 Intriga no Combate
+> [!note]- <span id="intriga-no-combate"></span>🎭 Intriga no Combate
 > ### 🎭 COORDENAR CAMPO DE BATALHA
 >
 > - **Custo:** Efeito de Iniciativa (Intenção Liderar).
@@ -111,9 +105,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Comunicado de uma única palavra ou grito de alerta (ex: "Corra!", "Cuidado!", "Lute!").
 
-## ⚔️ Saque
-
-> [!note]- ⚔️ Saque
+> [!note]- <span id="saque"></span>⚔️ Saque
 > ### ⚔️ Regras de Carga e Volume
 >
 > A soma do volume final dos itens portados — o Volume com o modificador de qualidade de [[sistemas/resolucao-de-cenas/armas|Armas]] — determina a penalidade de mobilidade e ações do personagem.
@@ -187,9 +179,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Larga no solo ou entrega nas mãos de um aliado até dois itens equipados na distância de 0 metros.
 
-## 🎯 Foco
-
-> [!note]- 🎯 Foco
+> [!note]- <span id="foco"></span>🎯 Foco
 > ### 🎯 AÇÃO FURTIVA
 >
 > - **Custo:** Efeito de Iniciativa (Intenção Surpreender).
@@ -258,13 +248,13 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >   - **-1 GS:** O alvo cai no mesmo lugar, mas amortece a queda (soma Agilidade na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] do impacto).
 >   - **-2 GS:** O alvo cai sem jeito (não soma Agilidade na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]).
 >   - **-3 GS:** O alvo é arremessado a 2 metros de distância para cada 6 nos Dados Válidos (-1m para cada 2 graduações em Atletismo+Vigor do alvo).
->   - **-4 GS:** O alvo cai de mau jeito e sofre 1 Ferimento ou 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] imediata.
+>   - **-4 GS:** O alvo cai de mau jeito e sofre 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] imediata.
 >
 > ### 🎯 DISTRAIR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Arremessa poeira, líquido ou panos no rosto do inimigo. Teste de **Ladinagem com Prestidigitação** contra o _Passivo de Notar_ do alvo.
->   - **1 GS:** O alvo perde sua primeira Reação do turno (pode aceitar [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] para ter outra).
+>   - **1 GS:** O alvo perde sua primeira [[#economia-de-ações-por-rodada|Reação]] do turno (pode aceitar [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] para ter outra).
 >   - **2 GS:** O alvo fica impossibilitado de realizar Reações contra o atacante neste turno.
 >   - **3 GS:** O alvo perde a Percepção em sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] até o final do seu próximo turno.
 >   - **4 GS:** O alvo perde TODAS as Reações durante a rodada inteira.
@@ -272,7 +262,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🎯 FINTAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Caso uma ação do combatente esteja para ser cancelada por uma Reação adversária (como um Contra-ataque), o combatente pode usar _Fintar_ para abortar sua própria ação como blefe, aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] e realizar outra Ação Primária ou Secundária no mesmo turno.
+> - **Efeito:** Caso uma ação do combatente esteja para ser cancelada por uma Reação adversária (como um Contra-ataque), o combatente pode usar _Fintar_ para abortar sua própria ação como blefe, aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] e realizar outra [[#economia-de-ações-por-rodada|Ação Primária]] ou [[#economia-de-ações-por-rodada|Secundária]] no mesmo turno.
 >
 > ### 🎯 ADAPTAÇÃO
 >
@@ -284,15 +274,13 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Executa a manobra _Adaptação_ imediatamente em resposta às ações de outros combatentes fora do seu turno.
 
-## 🏃 Deslocamento
-
-> [!note]- 🏃 Deslocamento
+> [!note]- <span id="deslocamento"></span>🏃 Deslocamento
 > ### Movimento Passivo (MOV)
 >
 > O deslocamento base por ação é calculado pela fórmula:
 > $$\mathbf{MOV = 3m + \left\lfloor \frac{\text{Atletismo} + \text{Correr}}{2} \right\rfloor}$$
 >
-> - **Reduções:** Cada 4 pontos no total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]+Frustração+[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cada 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] reduz o MOV em -1m.
+> - **Reduções:** Cada 4 pontos no total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]+[[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]]+[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cada 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] reduz o MOV em -1m.
 > - **Morfologia:** Bípedes perdem -1m de MOV para cada 2 de Volume Carregado. Quadrúpedes perdem -1m de MOV para cada 4 de Volume Carregado.
 > - **Arrastar:** Para mover um inimigo preso por _Agarrar_, faça um teste de **Atletismo com Força** contra o _Passivo de Força_ do oponente. Move ambos em 1m por GS (limitado ao MOV máximo). Se arrastado 1m além do seu MOV, o oponente cai.
 >
@@ -313,7 +301,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Caso não tenha realizado manobra de deslocamento na rodada, pode mover-se até $\frac{1}{2} \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] ou jogar-se no chão para evitar um ataque.
 >   - Teste de **Agilidade com Rapidez** com modificadores de [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]]. O resultado substitui a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o ataque.
->   - Se a esquiva não provocar uma Falha Crítica no atacante, o personagem deve aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cair no chão sofrendo 1 Ferimento/[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
+>   - Se a esquiva não provocar uma Falha Crítica no atacante, o personagem deve aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cair no chão sofrendo 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]]/[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >
 > ### 🏃 PROTEGER
 >
@@ -335,7 +323,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > - Ataques contra alvos em voo sofrem **-1D no teste de Ataque**.
 > - Volume/[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] reduz o VOO em -4m por ponto.
-> - [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]/Frustração/[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] reduzem o VOO em -1m por ponto.
+> - [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]/[[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]]/[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] reduzem o VOO em -1m por ponto.
 >
 > ### Queda Livre e Tabela de Dano de Impacto
 >
@@ -366,9 +354,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > Na água, o corpo afunda 1m por turno (+1m por ponto de Volume). O deslocamento aquático é de 1m para cada 2 níveis em Atletismo + 2m para cada nível na especialidade Nadar.
 
-## 🛡️ Defesa
-
-> [!note]- 🛡️ Defesa
+> [!note]- <span id="defesa"></span>🛡️ Defesa
 > ### Defesa de Combate (DC) Passiva
 >
 > A Dificuldade base para ser atingido por qualquer ataque é calculada por:
@@ -379,7 +365,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Obstáculo Menor:** +2 [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] (objeto menor do mesmo TP do alvo).
 > - **Obstáculo Médio:** +4 [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] (objeto maior do mesmo TP do alvo).
 > - **Obstáculo Maior:** +8 [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] (objeto de TP maior que o alvo, mas ainda visível).
-> - **Penalidade por F F F:** -1 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para cada 2 pontos acumulados em Ferimento+Frustração+[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]].
+> - **Penalidade por F F F:** -1 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para cada 2 pontos acumulados em [[#barra-de-ferimentos-1x-vigor|Ferimento]]+[[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]]+[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]].
 > - **Penalidade por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]:** -3 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] ativa.
 > - **Penalidade por Volume:** -1 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para cada 2 de Volume Carregado na luta.
 > - **[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] Defensiva:** O combatente pode aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] para ignorar [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]], [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]], PA ou Volume na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] durante 1 rodada.
@@ -401,7 +387,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🛡️ BLOQUEIO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Executa a manobra _Deflexão_ imediatamente e aceita 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] (se impossibilitado de aceitar [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]], sofre 1 Ferimento ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] voluntária).
+> - **Efeito:** Executa a manobra _Deflexão_ imediatamente e aceita 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] (se impossibilitado de aceitar [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]], sofre 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] voluntária).
 >
 > ### 🛡️ RECUPERAR O FÔLEGO
 >
@@ -411,9 +397,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >   - A manobra é cancelada se o personagem receber qualquer [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] na mesma rodada.
 >   - _Modificadores:_ Volume (-1B a cada 2 de Volume); Deitado (+2B); Sentado/Montado (+1B); Sequencial (+1D por turno seguido dedicando-se a esta manobra); Local Quente/Elevado (-1B).
 
-## 🗡️ Ataque
-
-> [!note]- 🗡️ Ataque
+> [!note]- <span id="ataque"></span>🗡️ Ataque
 > ### Fórmula de Dano
 >
 > Arma é objeto; quem tem dano é o **ataque**. A mesma arma tem danos diferentes em ataques diferentes, e os valores de cada ataque — DnA, Cruel, Crítico, Penetrante, Estilhaçador e Rápido — vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
@@ -430,7 +414,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > > - **VA efetivo:** o Valor de Armadura (VA) do alvo reduzido pelo **Penetrante** do ataque.
 > > - **Estilhaçador:** o ataque reduz o VA do alvo pelo seu Estilhaçador, conforme a manobra usada.
 >
-> #### Tamanho e Porte (TP) no dano
+> #### Dano: Tamanho e Porte (TP)
 >
 > Tamanho e Porte influencia o dano causado e o dano recebido, entrando na Fórmula de Dano acima.
 >
@@ -440,9 +424,9 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **TP 2 (Grande):** +2 DnA / +4 DnB / +12 [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]].
 > - **TP 3 (Extrema):** +4 DnA / +8 DnB / +24 [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]].
 >
-> ### Haste de perto
+> #### Dano: Coletivos
 >
-> Alvo mais perto que o alcance máximo da haste exige **Ataque Desajeitado** ou ataque com o bastão da haste.
+> Grandes massas de combatentes são tratadas como entidades únicas que operam sob a mesma economia de ações de um indivíduo. O dano de um coletivo entra na Fórmula de Dano acima, com o Tamanho e Porte do coletivo.
 >
 > ### Modificadores Situacionais de Ataque e Dano
 >
@@ -450,6 +434,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > - **Ajudar:** Múltiplos atacantes contra o mesmo alvo. Cada ajudante reduz a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo em valor igual à sua graduação em Luta/Pontaria (até o mínimo de 0).
 > - **Derrubado:** -1B na rolagem de Ataque enquanto estiver jogado no chão.
+> - **Haste:** Alvo mais perto que o alcance máximo da haste exige [[#ataque-desajeitado|Ataque Desajeitado]] ou ataque com o bastão da haste.
 > - **Furtivo:** +1D no Ataque e ignora a Percepção na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Inimigo Indefeso:** +1D no Ataque e ignora a Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Submerso:** -2D em Luta e -1D em Pontaria (impossível arremessar armas).
@@ -467,7 +452,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🗡️ ATAQUE AMPLO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Executa um _Ataque Desajeitado_ com a especialidade do ataque (Corte ou Contusão) varrendo um arco de 180º contra múltiplos alvos adjacentes.
+> - **Efeito:** Executa um [[#ataque-desajeitado|Ataque Desajeitado]] com a especialidade do ataque (Corte ou Contusão) varrendo um arco de 180º contra múltiplos alvos adjacentes.
 >   - Compara o resultado do ataque com a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do primeiro alvo; se atingir ou passar, resolve o dano e segue para o próximo alvo da linha.
 >   - A varredura atinge todos no arco (incluindo aliados).
 >
@@ -527,7 +512,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🗡️ ATAQUE DESAJEITADO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Realiza um ataque aplicando o dobro do T do ataque (ou -1B se o T for 0).
+> - **Efeito:** Realiza um ataque aplicando o dobro de [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] do ataque (ou -1B se o Treinamento for 0).
 >
 > ### 🗡️ ATAQUE CURTO
 >
@@ -543,13 +528,11 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Ataque com **-2D** que subtrai a Agilidade da [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do combatente até seu próximo turno.
->   - Se causar 1 Ferimento, pode interromper uma ação adversária que NÃO seja Ação Primária.
->   - Se causar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]], pode interromper QUALQUER ação adversária (inclusive Ação Primária).
+>   - Se causar 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]], pode interromper uma ação adversária que NÃO seja [[#economia-de-ações-por-rodada|Ação Primária]].
+>   - Se causar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]], pode interromper QUALQUER ação adversária (inclusive [[#economia-de-ações-por-rodada|Ação Primária]]).
 >   - Se o alvo estava em movimento, aplica o DnB de _Carga_.
 
-## Barras de Vida e Lesões
-
-> [!note]- Barras de Vida e Lesões
+> [!note]- <span id="barras-de-vida-e-lesões"></span>Barras de Vida e Lesões
 > ### Estrutura das Barras de Vitalidade
 >
 > O sistema divide o desgaste biológico em três camadas progressivas de integridade física: **Saúde**, **[[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]** e **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]]**.
@@ -579,7 +562,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > ### 🗡️ ATORDOAR (Contusão)
 >
-> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita para reduzir dano de ataque de Contusão, o alvo perde metade de sua Saúde atual (arredondado para cima) e perde **1 Ação Primária, Secundária ou Reação** no seu próximo turno por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] atordoante sofrida de uma só vez.
+> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita para reduzir dano de ataque de Contusão, o alvo perde metade de sua Saúde atual (arredondado para cima) e perde **1 [[#economia-de-ações-por-rodada|Ação Primária]], [[#economia-de-ações-por-rodada|Secundária]] ou [[#economia-de-ações-por-rodada|Reação]]** no seu próximo turno por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] atordoante sofrida de uma só vez.
 >
 > ### 🗡️ EMPALAR (Perfuração)
 >
@@ -601,9 +584,3 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > | **Vigor 6** | 18 | 18 (6x3) | 5 (5x6) | **66 Dano** |
 > | **Vigor 7** | 21 | 21 (7x3) | 6 (6x7) | **84 Dano** |
 
-## Coletivos
-
-> [!note]- Coletivos
-> ### 👨‍👨‍👦‍👦 Regras de Coletivos
->
-> Grandes massas de combatentes são tratadas como entidades únicas que operam sob a mesma economia de ações de um indivíduo.
