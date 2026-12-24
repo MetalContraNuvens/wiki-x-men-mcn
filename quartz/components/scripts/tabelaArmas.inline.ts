@@ -97,7 +97,7 @@ function setupTabelaArmas() {
       </select></label>`
   const tabela = document.createElement("table")
   tabela.className = "tabela-armas"
-  tabela.innerHTML = `<thead><tr><th>Arma</th><th>V/A</th><th>Ataque</th><th>DnA</th><th>Cru</th><th>Crí</th><th>Pen</th><th>Est</th><th>Rap</th><th>Design</th></tr></thead><tbody></tbody>`
+  tabela.innerHTML = `<thead><tr><th>Arma</th><th>Ataque</th><th>V/A/T</th><th>DnA</th><th>Cru</th><th>Crí</th><th>Pen</th><th>Est</th><th>Rap</th><th>Design</th></tr></thead><tbody></tbody>`
   const contagem = document.createElement("p")
   contagem.className = "ux-filtro-contagem"
   contagem.setAttribute("aria-live", "polite")
@@ -134,8 +134,8 @@ function setupTabelaArmas() {
                 .map((s) => `<option${s === spec ? " selected" : ""}>${s}</option>`)
                 .join("")}</select>`
             : spec
-        tr.innerHTML = `<td><strong>${a.nome}</strong></td><td>V${a.v}/A${a.a}</td>
-          <td>${seletor} T${v.t}</td><td>${v.dna}</td><td>${sinal(v.cru)}</td><td>${sinal(v.cri)}</td>
+        tr.innerHTML = `<td><strong>${a.nome}</strong></td><td>${seletor}</td>
+          <td>V${a.v}/A${a.a}/T${v.t}</td><td>${v.dna}</td><td>${sinal(v.cru)}</td><td>${sinal(v.cri)}</td>
           <td>${sinal(v.pen)}</td><td>${sinal(v.est)}</td><td>${sinal(v.rap)}</td><td>${a.design}</td>`
         return tr
       }),
