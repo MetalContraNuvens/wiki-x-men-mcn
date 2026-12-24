@@ -73,15 +73,15 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > | Intenção | Teste de Iniciativa | Ação Primária Possível |
 > | :--- | :--- | :--- |
-> | **Desprevenido**<br><small>Tranquilo, reage aos eventos sem preparo prévio.</small> | _Notar Passivo_ | [[#saque|Saque ⚔️]]️ |
-> | **Defender**<br><small>Preparado para lutar minimizando danos sofridos.</small> | _Agilidade com Rapidez_ | [[#saque|Saque ⚔️]]️ ou [[#ataque|Ataque 🗡️]]️ ou [[#defesa|Defesa 🛡️]]️ |
-> | **Matar**<br><small>Ímpeto agressivo focado em eliminar o oponente.</small> | _Agilidade com Rapidez_ | [[#saque|Saque ⚔️]]️ ou [[#ataque|Ataque 🗡️]]️ ou [[#deslocamento|Deslocamento 🏃]] |
-> | **Conter**<br><small>Emprega meios físicos para imobilizar sem ferir gravemente.</small> | _Agilidade com Rapidez_ | [[#saque|Saque ⚔️]]️ ou [[#foco|Foco 🎯]] ou [[#deslocamento|Deslocamento 🏃]] |
-> | **Focar**<br><small>Esforço para ignorar o entorno e focar em uma tarefa.</small> | _Dedicação Passivo_ | [[#saque|Saque ⚔️]]️ ou [[#foco|Foco 🎯]] |
-> | **Guardar**<br><small>Posiciona-se para proteger uma pessoa, objeto ou passagem.</small> | _Percepção com Notar_ | [[#saque|Saque ⚔️]]️ ou [[#defesa|Defesa 🛡️]]️ ou [[#deslocamento|Deslocamento 🏃]] |
-> | **Fugir**<br><small>Afasta-se da zona de engajamento buscando segurança.</small> | _Atletismo com Correr_ | [[#saque|Saque ⚔️]]️ ou [[#deslocamento|Deslocamento 🏃]] |
-> | **Surpreender**<br><small>Move-se oculto e silencioso para pegar o inimigo sem guarda.</small> | _Agilidade com Esgueirar_ | [[#saque|Saque ⚔️]]️ ou [[#ataque|Ataque 🗡️]]️ ou [[#foco|Foco 🎯]] |
-> | **Liderar**<br><small>Emite comandos e coordena a atuação do grupo ou tropa.</small> | _Conhecimento com Guerra/Coordenar_ | [[#saque|Saque ⚔️]]️ ou [[#intriga-no-combate|Intriga 🎭]] |
+> | **Desprevenido**<br><small>Tranquilo, reage aos eventos sem preparo prévio.</small> | _Notar Passivo_ | [Saque ⚔️](#saque)️ |
+> | **Defender**<br><small>Preparado para lutar minimizando danos sofridos.</small> | _Agilidade com Rapidez_ | [Saque ⚔️](#saque)️ ou [Ataque 🗡️](#ataque)️ ou [Defesa 🛡️](#defesa)️ |
+> | **Matar**<br><small>Ímpeto agressivo focado em eliminar o oponente.</small> | _Agilidade com Rapidez_ | [Saque ⚔️](#saque)️ ou [Ataque 🗡️](#ataque)️ ou [Deslocamento 🏃](#deslocamento) |
+> | **Conter**<br><small>Emprega meios físicos para imobilizar sem ferir gravemente.</small> | _Agilidade com Rapidez_ | [Saque ⚔️](#saque)️ ou [Foco 🎯](#foco) ou [Deslocamento 🏃](#deslocamento) |
+> | **Focar**<br><small>Esforço para ignorar o entorno e focar em uma tarefa.</small> | _Dedicação Passivo_ | [Saque ⚔️](#saque)️ ou [Foco 🎯](#foco) |
+> | **Guardar**<br><small>Posiciona-se para proteger uma pessoa, objeto ou passagem.</small> | _Percepção com Notar_ | [Saque ⚔️](#saque)️ ou [Defesa 🛡️](#defesa)️ ou [Deslocamento 🏃](#deslocamento) |
+> | **Fugir**<br><small>Afasta-se da zona de engajamento buscando segurança.</small> | _Atletismo com Correr_ | [Saque ⚔️](#saque)️ ou [Deslocamento 🏃](#deslocamento) |
+> | **Surpreender**<br><small>Move-se oculto e silencioso para pegar o inimigo sem guarda.</small> | _Agilidade com Esgueirar_ | [Saque ⚔️](#saque)️ ou [Ataque 🗡️](#ataque)️ ou [Foco 🎯](#foco) |
+> | **Liderar**<br><small>Emite comandos e coordena a atuação do grupo ou tropa.</small> | _Conhecimento com Guerra/Coordenar_ | [Saque ⚔️](#saque)️ ou [Intriga 🎭](#intriga-no-combate) |
 
 ## 🎭 Intriga no Combate
 

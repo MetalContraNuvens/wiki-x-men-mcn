@@ -26,6 +26,15 @@ function expandAncestorsForId(id: string) {
     if (normalizado && normalizado !== decoded) {
       target = document.getElementById(normalizado)
     }
+    if (!target) {
+      // Id com seletor de variação do emoji (#699): "#ataque" deve achar o
+      // h2 "🗡️ Ataque", cujo id gerado é "️-ataque".
+      const alvo = decoded.replace(/\uFE0F/g, "").replace(/^-+/, "")
+      target =
+        Array.from(document.querySelectorAll<HTMLElement>("[id]")).find(
+          (el) => el.id.replace(/\uFE0F/g, "").replace(/^-+/, "") === alvo,
+        ) ?? null
+    }
   }
   if (!target) return
   // Âncora de etapa (#699): o alvo é o h2 e o grupo colapsável é o irmão
