@@ -28,12 +28,9 @@ const ARMAS: Arma[] = [
   { nome: "Sai", v: 0, a: 0, specs: ["Perfuração"], design: "Desarmar, Def" },
   { nome: "Lança curta", v: 1, a: 2, specs: ["Perfuração", "Arremesso"], design: "" },
   { nome: "Foice curta", v: 0, a: 1, specs: ["Corte"], design: "Derrubar" },
-  { nome: "Garrote", v: 0, a: 0, specs: ["Contusão"], design: "Exótica, Condição: estrangulado" },
-  { nome: "Rede", v: 1, a: 0, specs: ["Arremesso"], design: "Exótica, Condição: preso" },
   { nome: "Shuriken", v: 0, a: 0, specs: ["Arremesso"], design: "Ocultável" },
   { nome: "Bumerangue", v: 0, a: 0, specs: ["Arremesso"], design: "Retorno" },
   { nome: "Motosserra", v: 3, a: 1, specs: ["Corte"], design: "Denso" },
-  { nome: "Bastão de choque", v: 0, a: 1, specs: ["Contusão"], design: "Condição: atordoado" },
   { nome: "Bengala-espada", v: 0, a: 1, specs: ["Perfuração"], design: "Ocultável" },
   { nome: "Leque de guerra", v: 0, a: 0, specs: ["Contusão"], design: "Def, Ocultável" },
 ]
@@ -54,13 +51,19 @@ function calcular(arma: Arma, spec: string, q: number) {
     vFinal: Math.max(0, arma.v + (1 - q)),
     t: tExibido,
     dna: b.dna + t + (q - 1) + (arma.a >= 1 ? 2 : 0),
-    cru: b.cru + (2 * vEf - 2) + 2 * arma.a,
+    cru: (b.cru + (2 * vEf - 2) + 2 * arma.a) / (arma.design.includes("Maleável") ? 2 : 1),
     cri: b.cri + 3 * t,
     pen: (b.pen * (q + 2)) / 3,
     est: spec === "Arremesso" ? 0 : (b.estV * vEf * (q + 1)) / 3,
     rap: 1 - arma.v - (arma.a >= 2 ? 1 : 0),
   }
 }
+const MANOBRAS: Record<string,string> = { Derrubar:"derrubar", Desarmar:"desarmar" }
+const designHtml = (d: string) => !d ? "" : d.split(", ").map((parte) => {
+  const manobra = MANOBRAS[parte]
+  if (manobra) return `<a href="../combate#${manobra}">${parte}</a>`
+  return `<a href="#design-especial-por-último">${parte}</a>`
+}).join(", ")
 const sinal = (n: number) => (n > 0 ? `+${n}` : `${n}`)
 const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
 
@@ -94,7 +97,8 @@ function setupTabelaArmas() {
       <select class="ux-filtro-categoria" data-ta-qualidade>
         <option value="0">Improvisada</option><option value="1" selected>Comum</option>
         <option value="2">Superior</option><option value="3">Extraordinária</option>
-      </select></label>`
+      </select></label>
+    <button type="button" class="ux-filtro-limpar" data-ta-limpar>Limpar filtros</button>`
   const tabela = document.createElement("table")
   tabela.className = "tabela-armas"
   tabela.innerHTML = `<thead><tr><th>Arma</th><th>Ataque</th><th>V/A/T</th><th>DnA</th><th>Cru</th><th>Crí</th><th>Pen</th><th>Est</th><th>Rap</th><th>Design</th></tr></thead><tbody></tbody>`
@@ -136,7 +140,7 @@ function setupTabelaArmas() {
             : spec
         tr.innerHTML = `<td><strong>${a.nome}</strong></td><td>${seletor}</td>
           <td>V${v.vFinal}/A${a.a}/T${v.t}</td><td>${v.dna}</td><td>${sinal(v.cru)}</td><td>${sinal(v.cri)}</td>
-          <td>${sinal(v.pen)}</td><td>${sinal(v.est)}</td><td>${sinal(v.rap)}</td><td>${a.design}</td>`
+          <td>${sinal(v.pen)}</td><td>${sinal(v.est)}</td><td>${sinal(v.rap)}</td><td>${designHtml(a.design)}</td>`
         return tr
       }),
     )
@@ -162,6 +166,15 @@ function setupTabelaArmas() {
   }
   controles.querySelector<HTMLSelectElement>("[data-ta-ordem]")!.onchange = (ev) => {
     estado.ordem = (ev.target as HTMLSelectElement).value
+    render()
+  }
+  controles.querySelector<HTMLButtonElement>("[data-ta-limpar]")!.onclick = () => {
+    estado.q = 1; estado.busca = ""; estado.spec = ""; estado.ordem = ""
+    ARMAS.forEach((a) => estado.specs.set(a.nome, a.specs[0]))
+    controles.querySelector<HTMLInputElement>("[data-ta-busca]")!.value = ""
+    controles.querySelector<HTMLSelectElement>("[data-ta-spec]")!.value = ""
+    controles.querySelector<HTMLSelectElement>("[data-ta-ordem]")!.value = ""
+    controles.querySelector<HTMLSelectElement>("[data-ta-qualidade]")!.value = "1"
     render()
   }
   render()
@@ -225,3 +238,55 @@ function setupLetrasSistema() {
 }
 document.addEventListener("nav", setupLetrasSistema)
 setupLetrasSistema()
+
+function setupBoxesArmas() {
+  const slug = document.querySelector<HTMLElement>("[data-tabela-armas-marker]")?.dataset.slug ?? ""
+  if (!slug.endsWith("armas")) return
+  const artigo = document.querySelector("article")
+  if (!artigo || (artigo as HTMLElement).dataset.boxesArmas) return
+  ;(artigo as HTMLElement).dataset.boxesArmas = "1"
+  const titulos = Array.from(artigo.querySelectorAll(":scope > h2")) as HTMLElement[]
+  if (!titulos.length) return
+  const barra = document.createElement("div")
+  barra.className = "armas-boxes-controles"
+  barra.innerHTML = `<button type="button" data-boxes-expandir>Expandir todas</button>
+    <button type="button" data-boxes-colapsar>Colapsar todas</button>`
+  titulos[0].before(barra)
+  const boxes: HTMLDetailsElement[] = []
+  titulos.forEach((h2) => {
+    const box = document.createElement("details")
+    box.className = "armas-box"
+    const summary = document.createElement("summary")
+    h2.before(box)
+    summary.append(h2)
+    box.append(summary)
+    let no = box.nextSibling
+    while (no && !(no instanceof HTMLElement && no.tagName === "H2")) {
+      const prox = no.nextSibling
+      box.append(no)
+      no = prox
+    }
+    boxes.push(box)
+  })
+  barra.querySelector("[data-boxes-expandir]")!.addEventListener("click", () =>
+    boxes.forEach((b) => (b.open = true)))
+  barra.querySelector("[data-boxes-colapsar]")!.addEventListener("click", () =>
+    boxes.forEach((b) => (b.open = false)))
+  const abrirDestino = () => {
+    const id = decodeURIComponent(location.hash.slice(1))
+    const alvo = id && document.getElementById(id)
+    const box = alvo?.closest("details.armas-box") as HTMLDetailsElement | null
+    if (box) { box.open = true; alvo?.scrollIntoView() }
+  }
+  abrirDestino()
+  window.addEventListener("hashchange", abrirDestino)
+  artigo.addEventListener("click", (ev) => {
+    const a = (ev.target as HTMLElement).closest?.('a[href^="#"]') as HTMLAnchorElement | null
+    if (!a) return
+    const alvo = document.getElementById(decodeURIComponent(a.getAttribute("href")!.slice(1)))
+    const box = alvo?.closest("details.armas-box") as HTMLDetailsElement | null
+    if (box) box.open = true
+  })
+}
+document.addEventListener("nav", setupBoxesArmas)
+setupBoxesArmas()

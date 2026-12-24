@@ -2821,3 +2821,14 @@ body[data-slug^="em-on/viewvale/"] {
   box-shadow: 0 4px 16px rgb(0 0 0 / 25%);
   pointer-events: none;
 }
+
+/* Boxes colapsáveis de Armas (#699): tooltip das letras acima do box. */
+.armas-boxes-controles { display:flex; gap:.5rem; margin:1rem 0; }
+.armas-boxes-controles button, .ux-filtro-limpar { cursor:pointer; }
+details.armas-box { overflow:visible; border:1px solid var(--lightgray); border-radius:.5rem; padding:.25rem 1rem; margin:.75rem 0; }
+details.armas-box > summary { cursor:pointer; }
+details.armas-box > summary h2 { display:inline-block; margin:.5rem 0; }
+details.armas-box .letra-sistema:hover::after,
+details.armas-box .letra-sistema:focus-visible::after { z-index:200; }
+.callout .letra-sistema:hover::after,
+.callout .letra-sistema:focus-visible::after { z-index:200; }
