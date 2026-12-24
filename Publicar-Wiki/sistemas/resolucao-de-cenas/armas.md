@@ -128,17 +128,25 @@ quando o resultado da fórmula ficar esquisito frente à realidade.
 
 ### Cruel
 
+Dano que sempre entra no DnB; o atacante não escolhe omitir.
+
 Cruel = base (especialidade) + (2V − 2) + 2A.
 
 ### Crítico
+
+Dano que entra no DnB a partir do quarto Grau de Sucesso.
 
 Crí = base (especialidade) + 3T.
 
 ### Penetrante
 
+No Ataque Preciso, ignora VA em valor igual ao Penetrante.
+
 Pen = base (especialidade) × (Q + 2) / 3.
 
 ### Estilhaçador
+
+No Ataque Poderoso, reduz o VA do alvo pelo seu valor.
 
 Est = base (especialidade) × (Q + 1) / 3.
 
