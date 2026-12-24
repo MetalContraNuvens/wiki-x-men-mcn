@@ -31,7 +31,7 @@ const BASE: Record<string, { dna: number; cru: number; cri: number; pen: number;
 function calcular(arma: Arma, spec: string, q: number) {
   const b = BASE[spec]
   const e = arma.specs.length
-  let t = Math.max(0, e - 1 + b.t - (arma.v + arma.a === 0 ? 2 : 0))
+  let t = Math.max(0, e - 1 + b.t - (arma.v + arma.a === 0 && e === 1 ? 2 : 0))
   const tExibido = t + (arma.design === "Maleável" ? 2 : 0)
   const vEf = arma.v + (arma.design === "Denso" ? 1 : 0)
   return {
@@ -42,7 +42,6 @@ function calcular(arma: Arma, spec: string, q: number) {
     pen: (b.pen * (q + 2)) / 3,
     est: spec === "Arremesso" ? 0 : (b.estV * vEf * (q + 1)) / 3,
     rap: 1 - arma.v - (arma.a >= 2 ? 1 : 0),
-    volFinal: Math.max(0, arma.v + 1 - q),
   }
 }
 const sinal = (n: number) => (n > 0 ? `+${n}` : `${n}`)
@@ -72,12 +71,16 @@ function setupTabelaArmas() {
       </select></label>
     <label class="ux-filtro-rotulo">Ordenar por
       <select class="ux-filtro-categoria" data-ta-ordem>
-        <option value="">Ordem da lista</option><option value="dna">DnA (maior)</option>
-        <option value="cru">Cruel (maior)</option><option value="pen">Penetrante (maior)</option>
+        <option value="">Ordem da lista</option><option value="nome">Arma (A–Z)</option>
+        <option value="v">Volume (maior)</option><option value="a">Alcance (maior)</option>
+        <option value="t">Treinamento (maior)</option><option value="dna">DnA (maior)</option>
+        <option value="cru">Cruel (maior)</option><option value="cri">Crítico (maior)</option>
+        <option value="pen">Penetrante (maior)</option><option value="est">Estilhaçador (maior)</option>
+        <option value="rap">Rápido (maior)</option><option value="design">Design (A–Z)</option>
       </select></label>`
   const tabela = document.createElement("table")
   tabela.className = "tabela-armas"
-  tabela.innerHTML = `<thead><tr><th>Arma</th><th>V/A</th><th>Vol. final</th><th>Ataque</th><th>DnA</th><th>Cru</th><th>Crí</th><th>Pen</th><th>Est</th><th>Rap</th><th>Design</th></tr></thead><tbody></tbody>`
+  tabela.innerHTML = `<thead><tr><th>Arma</th><th>V/A</th><th>Ataque</th><th>DnA</th><th>Cru</th><th>Crí</th><th>Pen</th><th>Est</th><th>Rap</th><th>Design</th></tr></thead><tbody></tbody>`
   const contagem = document.createElement("p")
   contagem.className = "ux-filtro-contagem"
   contagem.setAttribute("aria-live", "polite")
@@ -94,8 +97,16 @@ function setupTabelaArmas() {
       return { a, spec, v: calcular(a, spec, estado.q) }
     })
     if (estado.ordem) {
-      const chave = estado.ordem as "dna" | "cru" | "pen"
-      linhas.sort((x, y) => y.v[chave] - x.v[chave] || x.a.nome.localeCompare(y.a.nome, "pt-BR"))
+      const chave = estado.ordem
+      const valor = (l: (typeof linhas)[number]): number | string =>
+        chave === "nome" ? l.a.nome : chave === "design" ? l.a.design || "￿"
+        : chave === "v" ? l.a.v : chave === "a" ? l.a.a
+        : l.v[chave as "t" | "dna" | "cru" | "cri" | "pen" | "est" | "rap"]
+      linhas.sort((x, y) => {
+        const vx = valor(x), vy = valor(y)
+        return (typeof vx === "string" ? vx.localeCompare(vy as string, "pt-BR") : (vy as number) - vx)
+          || x.a.nome.localeCompare(y.a.nome, "pt-BR")
+      })
     }
     corpo.replaceChildren(
       ...linhas.map(({ a, spec, v }) => {
@@ -106,7 +117,7 @@ function setupTabelaArmas() {
                 .map((s) => `<option${s === spec ? " selected" : ""}>${s}</option>`)
                 .join("")}</select>`
             : spec
-        tr.innerHTML = `<td><strong>${a.nome}</strong></td><td>V${a.v}/A${a.a}</td><td>${v.volFinal}</td>
+        tr.innerHTML = `<td><strong>${a.nome}</strong></td><td>V${a.v}/A${a.a}</td>
           <td>${seletor} T${v.t}</td><td>${v.dna}</td><td>${sinal(v.cru)}</td><td>${sinal(v.cri)}</td>
           <td>${sinal(v.pen)}</td><td>${sinal(v.est)}</td><td>${sinal(v.rap)}</td><td>${a.design}</td>`
         return tr
