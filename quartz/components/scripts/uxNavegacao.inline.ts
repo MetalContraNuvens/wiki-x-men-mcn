@@ -548,6 +548,9 @@ const UX_PAGINAS_COM_FILTRO: Record<string, string> = {
   "sessoes/index": "sessoes/index",
   "sistemas/defeitos/lista-de-desvantagens":
     "sistemas/defeitos/lista-de-desvantagens",
+  "sistemas/resolucao-de-cenas/combate":
+    "sistemas/resolucao-de-cenas/combate",
+  "sistemas/resolucao-de-cenas/armas": "sistemas/resolucao-de-cenas/armas",
 };
 
 function uxSlugPagina(): string {
@@ -599,7 +602,7 @@ function uxColetarItens(artigo: HTMLElement, slug: string): UxItemFiltro[] {
     });
     return itens;
   }
-  // Lista de Desvantagens: cada h3 é um item, com os irmãos seguintes
+  // Lista de Desvantagens, Combate e Armas (#699): cada h3 é um item, com os irmãos seguintes
   // até o próximo h2/h3.
   artigo.querySelectorAll<HTMLElement>("h2, h3").forEach((el) => {
     if (el.tagName === "H2") {
