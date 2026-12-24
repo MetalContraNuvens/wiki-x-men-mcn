@@ -44,7 +44,7 @@ A wiki está em construção e evolução. Ausência não é inexistência: algu
 - [Defeitos e Desvantagens](https://wiki-x-men-mcn.pages.dev/sistemas/defeitos/): índice da área de defeitos e desvantagens.
 - [Sistema de Desvantagens](https://wiki-x-men-mcn.pages.dev/sistemas/defeitos/sistema-de-desvantagens): como montar uma desvantagem; defeitos citados são sugestões de montagem.
 - [Lista de Desvantagens](https://wiki-x-men-mcn.pages.dev/sistemas/defeitos/lista-de-desvantagens): catálogo completo por nível.
-- [Resolução de Cenas](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/): testes, combate, intriga, cura e dificuldades.
+- [Resolução de Cenas](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/): testes, combate, armas corpo a corpo e arremesso, intriga, cura e dificuldades.
 
 ## Quem é quem
 
