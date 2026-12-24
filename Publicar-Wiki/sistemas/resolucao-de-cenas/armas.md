@@ -78,8 +78,7 @@ comuns, e o resto é cálculo ou design especial.
 > - **Rápido:** 1 − V (V0 +1 até V5 −4); Rápido negativo é arma lenta.
 >
 > **A, [[#alcance|Alcance]]**: metros além do tamanho de quem usa. No ataque, A
-> aumenta o [[#cruel|Cruel]]: Cruel += 2A. Arma com A 2 ou mais é de duas mãos e
-> recebe +2 DnA. No arremesso, A não é distância de voo.
+> aumenta o [[#cruel|Cruel]]: Cruel += 2A. Empunhar com duas mãos soma +2 DnA: A3 é sempre duas mãos, A1 e A2 podem ser, A0 não pode. No arremesso, A não é distância de voo.
 >
 > ### Alcance
 >
@@ -122,7 +121,7 @@ comuns, e o resto é cálculo ou design especial.
 >
 > ### DnA
 >
-> DnA = base (especialidade) + T + (Q − 1) + 2 se A ≥ 2.
+> DnA = base (especialidade) + T + (Q − 1) + 2 se empunhada com duas mãos (A3 sempre duas mãos; A1 e A2 podem ser; A0 não pode).
 >
 > Arma de 1,5 mãos sofre −2 DnA quando empunhada com uma mão só.
 > Na montagem, o DnA é sempre o de duas mãos. A fórmula do [[#alcance|Alcance]] é a
@@ -206,7 +205,6 @@ comuns, e o resto é cálculo ou design especial.
 > | Espada | Corte | V1/A1/T1 | 6 | 0 | +7 | +9 | +2 | 0 |  |
 > | Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Acuidade]] |
 > | Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | [[#design-especial-por-último\|Desarmar]] |
->
 > | Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | Mão livre |
 > | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Def]] |
 > | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | [[#design-especial-por-último\|Denso]] |
