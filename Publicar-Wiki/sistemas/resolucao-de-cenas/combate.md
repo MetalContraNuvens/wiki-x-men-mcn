@@ -202,7 +202,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > ### 🎯 FADIGA
 >
 > - **Custo:** Passivo (Máximo 1 vez por rodada).
-> - **Efeito:** Aceita 1 ponto de **[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]]** (impondo penalidade cumulativa de -1 em todos os testes ativos/passivos). O limite máximo de [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] acumulável é igual à graduação no atributo **Vigor**. Usos imediatos de Fadiga em combate:
+> - **Efeito:** Aceita 1 ponto de **Fadiga** (impondo penalidade cumulativa de -1 em todos os testes ativos/passivos). O limite máximo de Fadiga acumulável é igual à graduação no atributo **Vigor**. Usos imediatos de Fadiga em combate:
 >   - Ignorar metade do Volume Total (arredondado para baixo) por 1 rodada.
 >   - Ignorar a Penalidade de Armadura (PA) por 1 rodada.
 >   - Ignorar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] ativa por 1 rodada.
@@ -475,7 +475,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Designa uma área anatômica específica ou fenda na armadura. Sacrifica Graus de Sucesso (GS) do Dano para restringir a absorção do alvo:
 >   - **-1 GS:** Aplica o **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do ataque contra o VA do alvo.
->   - **-2 GS:** O alvo fica impossibilitado de reduzir o dano utilizando a barra de Saúde.
+>   - **-2 GS:** O alvo fica impossibilitado de reduzir o dano utilizando a barra de [[#barra-de-saúde-3x-vigor|Saúde]].
 >   - **-3 GS:** O alvo só pode reduzir o dano utilizando a barra de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]].
 >
 > ### 🗡️ ATAQUE DUPLO
@@ -535,7 +535,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > [!note]- <span id="barras-de-vida-e-lesões"></span>Barras de Vida e [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]]
 > ### Estrutura das Barras de Vitalidade
 >
-> O sistema divide o desgaste biológico em três camadas progressivas de integridade física: **Saúde**, **[[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]** e **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]]**.
+> O sistema divide o desgaste biológico em três camadas progressivas de integridade física: **Saúde**, **Ferimentos** e **Lesões**.
 >
 > ### Barra de Saúde (3x Vigor)
 >
@@ -553,16 +553,16 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > ### Barra de Lesões (Vigor - 1)
 >
 > - Representa fraturas expostas, hemorragias graves e danos a órgãos vitais.
-> - Cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] reduz **uma quantidade de Dano Líquido igual à graduação inteira de Vigor** do personagem (proporção 1:Vigor).
-> - **Penalidade Severa:** Cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] ativa impõe **-1D em TODOS os testes ativos** e **-4 em todos os valores passivos** de Atributos e Especialidades.
-> - **Morte:** Ao acumular uma quantidade de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] igual à sua graduação no atributo **Vigor**, o personagem **MORRE IMEDIATAMENTE**.
-> - **Remoção:** [[#barra-de-ferimentos-1x-vigor|Ferimentos]] e [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] são removidos pela regra de [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]] — repouso, atividade, Pontos de Cura e cuidados médicos.
+> - Cada Lesão reduz **uma quantidade de Dano Líquido igual à graduação inteira de Vigor** do personagem (proporção 1:Vigor).
+> - **Penalidade Severa:** Cada Lesão ativa impõe **-1D em TODOS os testes ativos** e **-4 em todos os valores passivos** de Atributos e Especialidades.
+> - **Morte:** Ao acumular uma quantidade de Lesões igual à sua graduação no atributo **Vigor**, o personagem **MORRE IMEDIATAMENTE**.
+> - **Remoção:** Ferimentos e Lesões são removidos pela regra de [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]] — repouso, atividade, Pontos de Cura e cuidados médicos.
 >
 > ### Tipos de Lesão por Especialidade do Ataque
 >
 > ### 🗡️ ATORDOAR (Contusão)
 >
-> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita para reduzir dano de ataque de Contusão, o alvo perde metade de sua Saúde atual (arredondado para cima) e perde **1 [[#economia-de-ações-por-rodada|Ação Primária]], [[#economia-de-ações-por-rodada|Secundária]] ou [[#economia-de-ações-por-rodada|Reação]]** no seu próximo turno por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] atordoante sofrida de uma só vez.
+> Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita para reduzir dano de ataque de Contusão, o alvo perde metade de sua [[#barra-de-saúde-3x-vigor|Saúde]] atual (arredondado para cima) e perde **1 [[#economia-de-ações-por-rodada|Ação Primária]], [[#economia-de-ações-por-rodada|Secundária]] ou [[#economia-de-ações-por-rodada|Reação]]** no seu próximo turno por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] atordoante sofrida de uma só vez.
 >
 > ### 🗡️ EMPALAR (Perfuração)
 >
@@ -574,13 +574,14 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > ### Tabela de Capacidade de Absorção por Graduação em Vigor
 >
-> | Graduação em Vigor | Saúde (3x Vig) | [[[#barra-de-ferimentos-1x-vigor|Ferimentos]]](#barra-de-ferimentos-1x-vigor) (Max Vig) | [Lesões](#barra-de-lesões-vigor-1) Máximas (Vig - 1) | Capacidade Máxima de Abs. de Dano |
-> | :----------------: | :------------: | :------------------: | :----------------------: | :-------------------------------: |
-> | **Vigor 1** | 3 | 3 (1x3) | 0 (Morte na 1ª [[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]](#barra-de-lesões-vigor-1)) | **6 Dano** |
-> | **Vigor 2** | 6 | 6 (2x3) | 1 (1x2) | **14 Dano** |
-> | **Vigor 3** | 9 | 9 (3x3) | 2 (2x3) | **24 Dano** |
-> | **Vigor 4** | 12 | 12 (4x3) | 3 (3x4) | **36 Dano** |
-> | **Vigor 5** | 15 | 15 (5x3) | 4 (4x5) | **50 Dano** |
-> | **Vigor 6** | 18 | 18 (6x3) | 5 (5x6) | **66 Dano** |
-> | **Vigor 7** | 21 | 21 (7x3) | 6 (6x7) | **84 Dano** |
-
+> Leia assim: ache a linha do seu Vigor. Cada coluna mostra quantos pontos a barra tem e, entre parênteses, quanto Dano Líquido ela absorve no total. Exemplo: Vigor 3 tem 9 de Saúde, 3 Ferimentos e 2 Lesões; somando tudo, absorve até 24 de dano.
+>
+> | Vigor | [Saúde](#barra-de-saúde-3x-vigor) — cada ponto absorve 1 | [Ferimentos](#barra-de-ferimentos-1x-vigor) — cada ponto absorve 3 | [Lesões](#barra-de-lesões-vigor-1) — cada ponto absorve o Vigor | Total absorvido |
+> | :---: | :---: | :---: | :---: | :---: |
+> | **1** | 3 pontos (absorve 3) | 1 ponto (absorve 3) | 0 — morre na 1ª Lesão | **6** |
+> | **2** | 6 pontos (absorve 6) | 2 pontos (absorve 6) | 1 ponto (absorve 2) | **14** |
+> | **3** | 9 pontos (absorve 9) | 3 pontos (absorve 9) | 2 pontos (absorve 6) | **24** |
+> | **4** | 12 pontos (absorve 12) | 4 pontos (absorve 12) | 3 pontos (absorve 12) | **36** |
+> | **5** | 15 pontos (absorve 15) | 5 pontos (absorve 15) | 4 pontos (absorve 20) | **50** |
+> | **6** | 18 pontos (absorve 18) | 6 pontos (absorve 18) | 5 pontos (absorve 30) | **66** |
+> | **7** | 21 pontos (absorve 21) | 7 pontos (absorve 21) | 6 pontos (absorve 42) | **84** |
