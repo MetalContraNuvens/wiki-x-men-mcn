@@ -13,6 +13,7 @@ Esta seção reúne as regras gerais do sistema abertas aos jogadores. Listas in
 
 - [[sistemas/resolucao-de-cenas/testes|Testes]] — resolução de testes.
 - [[sistemas/resolucao-de-cenas/dificuldades-padrao|Dificuldades Padrão]] — exemplos de dificuldade por especialidade e modificadores de ferramenta.
+- [[sistemas/resolucao-de-cenas/armas|Armas]] — armas corpo a corpo e arremesso.
 - [[sistemas/resolucao-de-cenas/combate|Combate]] — cenas de combate.
 - [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]] — remoção de Ferimentos e Lesões.
 - [[sistemas/resolucao-de-cenas/intriga|Intriga]] — cenas sociais e de influência.
