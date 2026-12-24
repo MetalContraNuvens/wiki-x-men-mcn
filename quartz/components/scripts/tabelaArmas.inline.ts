@@ -21,7 +21,7 @@ const ARMAS: Arma[] = [
   { nome: "Espada", v: 1, a: 1, specs: ["Corte", "Perfuração"], design: "" },
   { nome: "Katana", v: 0, a: 1, specs: ["Corte", "Perfuração"], design: "Acuidade" },
   { nome: "Tridente", v: 3, a: 2, specs: ["Perfuração", "Arremesso"], design: "Desarmar" },
-  { nome: "Soco inglês", v: 0, a: 0, specs: ["Contusão"], design: "Natural, Mão livre" },
+  { nome: "Soco inglês", v: 0, a: 0, specs: ["Contusão"], design: "Mão livre" },
   { nome: "Tonfa", v: 0, a: 1, specs: ["Contusão"], design: "Def" },
   { nome: "Pé de cabra", v: 1, a: 1, specs: ["Contusão"], design: "Denso" },
   { nome: "Estilete", v: 0, a: 0, specs: ["Perfuração", "Corte"], design: "Ocultável" },
@@ -33,9 +33,7 @@ const ARMAS: Arma[] = [
   { nome: "Shuriken", v: 0, a: 0, specs: ["Arremesso"], design: "Ocultável" },
   { nome: "Bumerangue", v: 0, a: 0, specs: ["Arremesso"], design: "Retorno" },
   { nome: "Motosserra", v: 3, a: 1, specs: ["Corte"], design: "Denso" },
-  { nome: "Lâmina retrátil", v: 0, a: 0, specs: ["Corte", "Perfuração"], design: "Natural, Ocultável" },
   { nome: "Bastão de choque", v: 0, a: 1, specs: ["Contusão"], design: "Condição: atordoado" },
-  { nome: "Spray de pimenta", v: 0, a: 0, specs: ["Arremesso"], design: "Condição: cego" },
   { nome: "Bengala-espada", v: 0, a: 1, specs: ["Perfuração"], design: "Ocultável" },
   { nome: "Leque de guerra", v: 0, a: 0, specs: ["Contusão"], design: "Def, Ocultável" },
 ]
@@ -47,11 +45,13 @@ const BASE: Record<string, { dna: number; cru: number; cri: number; pen: number;
 }
 function calcular(arma: Arma, spec: string, q: number) {
   const b = BASE[spec]
-  const e = arma.specs.length
-  let t = Math.max(0, e - 1 + b.t - (arma.v + arma.a === 0 && e === 1 ? 2 : 0))
-  const tExibido = t + (arma.design.includes("Maleável") || arma.design.includes("Exótica") ? 2 : 0)
+  const e = arma.specs.filter((x) => x !== "Arremesso").length
+  let t = Math.max(0, e - 1 + b.t)
+  const tExibido =
+    t + (arma.design.includes("Maleável") ? 2 : 0) + (arma.design.includes("Exótica") ? 1 : 0)
   const vEf = arma.v + (arma.design.includes("Denso") ? 1 : 0)
   return {
+    vFinal: Math.max(0, arma.v + (1 - q)),
     t: tExibido,
     dna: b.dna + t + (q - 1) + (arma.a >= 1 ? 2 : 0),
     cru: b.cru + (2 * vEf - 2) + 2 * arma.a,
@@ -74,11 +74,6 @@ function setupTabelaArmas() {
   const controles = document.createElement("div")
   controles.className = "ux-filtro tabela-armas-controles"
   controles.innerHTML = `
-    <label class="ux-filtro-rotulo">Qualidade (todas as armas)
-      <select class="ux-filtro-categoria" data-ta-qualidade>
-        <option value="0">Improvisada</option><option value="1" selected>Comum</option>
-        <option value="2">Superior</option><option value="3">Extraordinária</option>
-      </select></label>
     <label class="ux-filtro-rotulo">Buscar arma
       <input type="search" class="ux-filtro-busca" data-ta-busca placeholder="Ex.: faca"></label>
     <label class="ux-filtro-rotulo">Especialidade
@@ -94,6 +89,11 @@ function setupTabelaArmas() {
         <option value="cru">Cruel (maior)</option><option value="cri">Crítico (maior)</option>
         <option value="pen">Penetrante (maior)</option><option value="est">Estilhaçador (maior)</option>
         <option value="rap">Rápido (maior)</option><option value="design">Design (A–Z)</option>
+      </select></label>
+    <label class="ux-filtro-rotulo tabela-armas-qualidade">Qualidade (todas as armas)
+      <select class="ux-filtro-categoria" data-ta-qualidade>
+        <option value="0">Improvisada</option><option value="1" selected>Comum</option>
+        <option value="2">Superior</option><option value="3">Extraordinária</option>
       </select></label>`
   const tabela = document.createElement("table")
   tabela.className = "tabela-armas"
@@ -117,7 +117,7 @@ function setupTabelaArmas() {
       const chave = estado.ordem
       const valor = (l: (typeof linhas)[number]): number | string =>
         chave === "nome" ? l.a.nome : chave === "design" ? l.a.design || "￿"
-        : chave === "v" ? l.a.v : chave === "a" ? l.a.a
+        : chave === "v" ? l.v.vFinal : chave === "a" ? l.a.a
         : l.v[chave as "t" | "dna" | "cru" | "cri" | "pen" | "est" | "rap"]
       linhas.sort((x, y) => {
         const vx = valor(x), vy = valor(y)
@@ -135,7 +135,7 @@ function setupTabelaArmas() {
                 .join("")}</select>`
             : spec
         tr.innerHTML = `<td><strong>${a.nome}</strong></td><td>${seletor}</td>
-          <td>V${a.v}/A${a.a}/T${v.t}</td><td>${v.dna}</td><td>${sinal(v.cru)}</td><td>${sinal(v.cri)}</td>
+          <td>V${v.vFinal}/A${a.a}/T${v.t}</td><td>${v.dna}</td><td>${sinal(v.cru)}</td><td>${sinal(v.cri)}</td>
           <td>${sinal(v.pen)}</td><td>${sinal(v.est)}</td><td>${sinal(v.rap)}</td><td>${a.design}</td>`
         return tr
       }),

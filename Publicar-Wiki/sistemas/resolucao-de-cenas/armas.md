@@ -17,16 +17,17 @@ comuns, e o resto é cálculo ou design especial.
 | Letra | Característica | Varia |
 |---|---|---|
 | E | Especialidades | 1 a 3 |
-| Q | [[#qualidade-qa|Qualidade]] | 0 a 3 |
-| V | [[#volume|Volume]] | 0 a 5 |
-| A | [[#alcance|Alcance]] | 0 a 3 |
+| Q | [[#qualidade-qa\|Qualidade]] | 0 a 3 |
+| V | [[#volume\|Volume]] | 0 a 5 |
+| A | [[#alcance\|Alcance]] | 0 a 3 |
 
-**E, Especialidades**: quantas especialidades de Luta e Pontaria a
-mesma arma permite usar para atacar. Faca tem E 3: corte, perfuração e
-arremesso. Espada tem E 2: corte e perfuração. Nenhuma arma passa de
-3. É do design da arma, e o nome é o mesmo do teste que o jogador rola
-para acertar. No ataque, E entra no treinamento: T = (E − 1) +
-modificador (especialidade), mínimo 0.
+**E, Especialidades**: quantas especialidades de Luta a mesma arma
+permite usar para atacar. Arremesso não conta em E: arremessar soma
++1 T só no ataque de arremesso. Faca tem E 2: corte e perfuração, e
+ainda pode ser arremessada. Espada tem E 2: corte e perfuração.
+Nenhuma arma passa de 3. É do design da arma, e o nome é o mesmo do
+teste que o jogador rola para acertar. No ataque, E entra no
+treinamento: T = (E − 1) + modificador (especialidade), mínimo 0.
 Cada nível de T remove 1B da rolagem, soma +1 DnA e +3 [[#crítico|Crítico]].
 
 ### Especialidade (base)
@@ -59,10 +60,10 @@ são multiplicação da base (especialidade).
 | Q | 0 | 1 | 2 | 3 | — |
 | DnA | −1 | 0 | +1 | +2 | Q − 1 |
 | Mod. Ataque | −1 | 0 | +1 | +2 | Q − 1 |
-| [[#volume|Volume]] final | +1 | 0 | −1 | −2 | 1 − Q |
+| [[#volume\|Volume]] final | +1 | 0 | −1 | −2 | 1 − Q |
 | Pen | −1/3 | 0 | +1/3 | +2/3 | × (Q + 2) / 3 |
 | Est | −2/3 | −1/3 | 0 | +1/3 | × (Q + 1) / 3 |
-| [[#qualidade-qa|Durabilidade]] | 12 | 15 | 18 | 21 | 12 + 3Q |
+| [[#qualidade-qa\|Durabilidade]] | 12 | 15 | 18 | 21 | 12 + 3Q |
 
 **V, [[#volume|Volume]]**: tamanho e massa do objeto. Nenhuma arma passa de 5. No
 ataque, V aumenta o [[#cruel|Cruel]]: Cruel = 2V − 2, antes da base (especialidade). V também dá
@@ -74,7 +75,7 @@ leve de carregar, não no impacto.
 
 - **Cruel:** 2V − 2 (V0 −2 até V5 +8).
 - **Estilhaçador:** 6V em Contusão, 3V em Perfuração e Corte, 0 em Arremesso.
-- **Rápido:** 1 − V (V0 +1 até V5 −4); Rápido negativo é [[#rápido|arma lenta]].
+- **Rápido:** 1 − V (V0 +1 até V5 −4); Rápido negativo é arma lenta.
 
 **A, [[#alcance|Alcance]]**: metros além do tamanho de quem usa. No ataque, A
 aumenta o [[#cruel|Cruel]]: Cruel += 2A. Arma com A 2 ou mais é de duas mãos e
@@ -107,8 +108,10 @@ Graus de Sucesso.
 
 ### Treinamento
 
-T = (E − 1) + modificador (especialidade), mínimo 0. Modificador (especialidade): Contusão, Perfuração e Corte 0T,
-Arremesso +1T.
+T = (E − 1) + modificador (especialidade), mínimo 0. Arremesso não
+conta em E; o modificador dele é +1T, só no ataque de arremesso.
+Contusão, Perfuração e Corte têm modificador 0T. Faca, E 2, tem T 1
+no corpo a corpo e T 2 arremessando.
 
 | Modifica | T0 | T1 | T2 | T3 | Fórmula |
 |---|---|---|---|---|---|
@@ -159,11 +162,11 @@ modificadores diretos sobre esse resultado.
 
 ### Rápido
 
-[[#rápido|Rápido]] (Rap) = 1 − V − 1 se A ≥ 2. O Rápido age no [[sistemas/resolucao-de-cenas/combate#ataque-duplo|ataque dividido]] (duplo, ou mais
+Rápido (Rap) = 1 − V − 1 se A ≥ 2. O Rápido age no [[sistemas/resolucao-de-cenas/combate#ataque-duplo|ataque dividido]] (duplo, ou mais
 instâncias por qualidade/poder): primeiro dividem-se os dados do
 ataque, depois cada instância ganha +Rap B.
 
-**Arma lenta:** [[#rápido|Rápido]] negativo é [[#rápido|arma lenta]]. Cada instância do ataque dividido perde B igual ao valor negativo do Rápido.
+**Arma lenta:** Rápido negativo é arma lenta. Cada instância do ataque dividido perde B igual ao valor negativo do Rápido.
 
 [[sistemas/resolucao-de-cenas/combate#ataque-poderoso|Poderoso]] é característica do ataque, não da arma: abandona-se B de
 precisão na rolagem e soma-se Força ao dano por B abandonado. Outras
@@ -173,7 +176,7 @@ Sem limite de B abandonado: o custo é o ataque ficar mais difícil de acertar.
 
 ## Montagem com design especial
 
-Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido. O seletor de qualidade acima da tabela vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
+Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido. O seletor de qualidade abaixo dos filtros vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
 
 Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. [[#design-especial-por-último|Def]]: +1 defesa de combate. [[#design-especial-por-último|Natural]]: não precisa ser sacada. [[#design-especial-por-último|Maleável]]: +2 T, sem aumentar DnA nem Crí. [[#design-especial-por-último|Denso]]: Cruel e Est como se V fosse +1. [[#design-especial-por-último|Acuidade]]: atributo do dano é Agilidade. [[#design-especial-por-último|Ocultável]], [[#design-especial-por-último|Derrubar]], [[#design-especial-por-último|Retorno]], [[#design-especial-por-último|Exótica]] e [[#design-especial-por-último|Condição]]: ver Design especial.
 
@@ -181,42 +184,40 @@ Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. 
 
 | Arma | Ataque | V/A/T | DnA | Cru | Crí | Pen | Est | Rap | Design |
 |---|---|---|---|---|---|---|---|---|---|
-| Punho | Contusão | V0/A0/T0 | 2 | +0 | +0 | +0 | +0 | +1 | [[#design-especial-por-último|Natural]] |
-| Cassetete | Contusão | V0/A1/T0 | 4 | +2 | +0 | +0 | +0 | +1 |  |
-| Bastão | Contusão | V0/A2/T0 | 4 | +4 | +0 | +0 | +0 | +0 | [[#design-especial-por-último|Def]] |
-| Nunchaku | Contusão | V0/A1/T2 | 4 | +2 | +0 | +0 | +0 | +1 | [[#design-especial-por-último|Maleável]] |
-| Corrente | Contusão | V2/A3/T2 | 4 | +10 | +0 | +0 | +8 | -2 | [[#design-especial-por-último|Maleável]] |
-| Chicote | Contusão | V0/A3/T2 | 4 | +6 | +0 | +0 | +0 | +0 | [[#design-especial-por-último|Maleável]] |
-| Martelo | Contusão | V0/A0/T0 | 2 | +2 | +0 | +0 | +4 | +1 | [[#design-especial-por-último|Denso]] |
-| Marreta | Contusão | V2/A1/T0 | 4 | +8 | +0 | +0 | +12 | -1 | [[#design-especial-por-último|Denso]] |
-| Escudo | Contusão | V1/A0/T0 | 2 | +2 | +0 | +0 | +4 | +0 | [[#design-especial-por-último|Def]] |
-| Faca | Corte | V0/A0/T2 | 5 | -4 | +10 | +9 | +0 | +1 | [[#design-especial-por-último|Ocultável]] |
-| Garra | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | +0 | +1 | [[#design-especial-por-último|Natural]] |
-| Chakram | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | +0 | +1 | Retorno |
-| Kama | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | +0 | +1 | Derrubar |
-| Machadinha | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | +0 | +1 |  |
+| Punho | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Natural]] |
+| Cassetete | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 |  |
+| Bastão | Contusão | V0/A2/T0 | 4 | +4 | 0 | 0 | 0 | 0 | [[#design-especial-por-último\|Def]] |
+| Nunchaku | Contusão | V0/A1/T2 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Maleável]] |
+| Corrente | Contusão | V2/A3/T2 | 4 | +10 | 0 | 0 | +8 | -2 | [[#design-especial-por-último\|Maleável]] |
+| Chicote | Contusão | V0/A3/T2 | 4 | +6 | 0 | 0 | 0 | 0 | [[#design-especial-por-último\|Maleável]] |
+| Martelo | Contusão | V0/A0/T0 | 2 | +2 | 0 | 0 | +4 | +1 | [[#design-especial-por-último\|Denso]] |
+| Marreta | Contusão | V2/A1/T0 | 4 | +8 | 0 | 0 | +12 | -1 | [[#design-especial-por-último\|Denso]] |
+| Escudo | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | [[#design-especial-por-último\|Def]] |
+| Faca | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Ocultável]] |
+| Garra | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Natural]] |
+| Chakram | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | Retorno |
+| Kama | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | Derrubar |
+| Machadinha | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 |  |
 | Machado | Corte | V2/A1/T0 | 5 | +2 | +4 | +9 | +4 | -1 |  |
-| Sabre | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | +0 | +1 | [[#design-especial-por-último|Acuidade]] |
-| Wakizashi | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | +0 | +1 | [[#design-especial-por-último|Acuidade]] |
-| Espada | Corte | V1/A1/T1 | 6 | +0 | +7 | +9 | +2 | +0 |  |
-| Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | +0 | +1 | [[#design-especial-por-último|Acuidade]] |
-| Tridente | Perfuração | V3/A2/T1 | 6 | +8 | +9 | +12 | +6 | -3 | [[#design-especial-por-último|Desarmar]] |
+| Sabre | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | [[#design-especial-por-último\|Acuidade]] |
+| Wakizashi | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Acuidade]] |
+| Espada | Corte | V1/A1/T1 | 6 | 0 | +7 | +9 | +2 | 0 |  |
+| Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Acuidade]] |
+| Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | [[#design-especial-por-último\|Desarmar]] |
 
-| Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | [[#design-especial-por-último|Natural]], Mão livre |
-| Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial-por-último|Def]] |
-| Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | [[#design-especial-por-último|Denso]] |
-| Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | [[#design-especial-por-último|Ocultável]] |
-| Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | [[#design-especial-por-último|Desarmar]], Def |
-| Lança curta | Perfuração | V1/A2/T1 | 6 | +4 | +9 | +12 | +2 | -1 |  |
+| Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | Mão livre |
+| Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Def]] |
+| Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | [[#design-especial-por-último\|Denso]] |
+| Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | [[#design-especial-por-último\|Ocultável]] |
+| Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | [[#design-especial-por-último\|Desarmar]], Def |
+| Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 |  |
 | Foice curta | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | Derrubar |
-| Garrote | Contusão | V0/A0/T2 | 2 | 0 | 0 | 0 | 0 | +1 | Exótica, Condição: estrangulado |
-| Rede | Arremesso | V1/A0/T3 | 4 | +2 | +9 | +6 | 0 | 0 | Exótica, Condição: preso |
-| Shuriken | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | [[#design-especial-por-último|Ocultável]] |
+| Garrote | Contusão | V0/A0/T1 | 2 | 0 | 0 | 0 | 0 | +1 | Exótica, Condição: estrangulado |
+| Rede | Arremesso | V1/A0/T1 | 3 | +2 | +6 | +6 | 0 | 0 | Exótica, Condição: preso |
+| Shuriken | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | [[#design-especial-por-último\|Ocultável]] |
 | Bumerangue | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | Retorno |
 | Motosserra | Corte | V3/A1/T0 | 5 | +6 | +4 | +9 | +8 | -2 | Denso |
-| Lâmina retrátil | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | Natural, Ocultável |
 | Bastão de choque | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | Condição: atordoado |
-| Spray de pimenta | Arremesso | V0/A0/T0 | 3 | +0 | +9 | +6 | 0 | +1 | Condição: cego |
 | Bengala-espada | Perfuração | V0/A1/T0 | 5 | 0 | +6 | +12 | 0 | +1 | Ocultável |
 | Leque de guerra | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | Def, Ocultável |
 
@@ -232,12 +233,12 @@ Características únicas de cada arma entram aqui, corrigindo o que a montagem c
 - **Denso:** Cruel e [[#estilhaçador|Estilhaçador]] como se o Volume fosse +1.
 - **Acuidade:** o atributo do dano é Agilidade.
 - **Desarmar:** +1D na manobra [[sistemas/resolucao-de-cenas/combate#desarmar|Desarmar]].
-- **Ocultável:** pode ser carregada escondida e sacada sem ser vista com teste de Esgueirar ou Prestidigitação contra a Percepção de quem observa.
+- **Ocultável:** ao sacar a arma furtivamente, ganha +1B de Precisão no ataque.
 - **Derrubar:** +1D na manobra de derrubar o alvo.
 - **Retorno:** no arremesso, a arma volta para a mão de quem arremessou ao fim do ataque.
 - **Mão livre:** a mão que empunha continua livre para agarrar, sacar e usar objetos.
-- **Exótica:** +2 T, sem aumentar DnA nem Crí; a perícia de uso é outra.
-- **Condição:** o ataque impõe a condição indicada (preso, atordoado, cego, estrangulado) em vez de dano; os valores da tabela são a referência do ataque para acertar e resistir.
+- **Exótica:** +1 T, sem aumentar DnA nem Crí; a perícia de uso é outra.
+- **Condição:** o ataque impõe a condição indicada (preso, atordoado, estrangulado) em vez de dano; os valores da tabela são a referência do ataque para acertar e resistir.
 
 ## Pontaria: categorias pesquisadas (Etapa 2)
 
