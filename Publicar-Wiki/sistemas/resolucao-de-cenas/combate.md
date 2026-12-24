@@ -438,7 +438,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > - **Ajudar:** Múltiplos atacantes contra o mesmo alvo. Cada ajudante reduz a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo em valor igual à sua graduação em Luta/Pontaria (até o mínimo de 0).
 > - **Derrubado:** -1B na rolagem de Ataque enquanto estiver jogado no chão.
-> - **Haste:** Alvo mais perto que o alcance máximo da haste exige [[#ataque-desajeitado|Ataque Desajeitado]] ou ataque com o bastão da haste.
+> - **[[sistemas/resolucao-de-cenas/armas#design-especial-por-último|Haste]]:** Alvo mais perto que o alcance máximo da haste exige [[#ataque-desajeitado|Ataque Desajeitado]] ou ataque com o bastão da haste.
 > - **Furtivo:** +1D no Ataque e ignora a Percepção na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Inimigo Indefeso:** +1D no Ataque e ignora a Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Submerso:** -2D em Luta e -1D em Pontaria (impossível arremessar armas).
