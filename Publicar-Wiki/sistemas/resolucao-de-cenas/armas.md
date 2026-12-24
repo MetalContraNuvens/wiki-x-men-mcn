@@ -168,18 +168,14 @@ comuns, e o resto é cálculo ou design especial.
 >
 > **Arma lenta:** Rápido negativo é arma lenta. Cada instância do ataque dividido perde B igual ao valor negativo do Rápido.
 >
-> [[sistemas/resolucao-de-cenas/combate#ataque-poderoso|Poderoso]] é característica do ataque, não da arma: abandona-se B de
-> precisão na rolagem e soma-se Força ao dano por B abandonado. Outras
-> versões da mesma mecânica vêm de poder ou qualidade, trocando a
-> especialidade somada — golpe acrobático abandona B e soma Acrobacia.
-> Sem limite de B abandonado: o custo é o ataque ficar mais difícil de acertar.
+> [[sistemas/resolucao-de-cenas/combate#ataque-poderoso|Ataque Poderoso]]
 >
 
 > [!note]- <span id="montagem-com-design-especial"></span>Montagem com design especial
 >
 > Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido. O seletor de qualidade abaixo dos filtros vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
 >
-> Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. [[#design-especial-por-último|Def]]: +1 defesa de combate. [[#design-especial-por-último|Natural]]: não precisa ser sacada. [[#design-especial-por-último|Maleável]]: +2 T, sem aumentar DnA nem Crí, [[#cruel|Cruel]] pela metade e sem penalidade de T em [[sistemas/resolucao-de-cenas/combate#estrangular|Estrangular]]. [[#design-especial-por-último|Denso]]: Cruel e Est como se V fosse +1. [[#design-especial-por-último|Acuidade]]: atributo do dano é Agilidade. [[#design-especial-por-último|Ocultável]], [[#design-especial-por-último|Derrubar]], [[#design-especial-por-último|Retorno]], [[#design-especial-por-último|Exótica]] e [[#design-especial-por-último|Condição]]: ver Design especial.
+> Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. [[#design-especial-por-último|Def]]: +1 defesa de combate. [[#design-especial-por-último|Natural]]: não precisa ser sacada. [[#design-especial-por-último|Maleável]]: +2 T, sem aumentar DnA nem Crí, [[#cruel|Cruel]] pela metade e sem penalidade de T em [[sistemas/resolucao-de-cenas/combate#estrangular|Estrangular]]. [[#design-especial-por-último|Denso]]: Cruel e Est como se V fosse +1. [[#design-especial-por-último|Acuidade]]: atributo do dano é Agilidade. [[#design-especial-por-último|Haste]]: cabo comprido, regra de alvo perto no Combate. [[#design-especial-por-último|Ocultável]], [[#design-especial-por-último|Derrubar]], [[#design-especial-por-último|Retorno]], [[#design-especial-por-último|Exótica]] e [[#design-especial-por-último|Condição]]: ver Design especial.
 >
 > <div data-tabela-armas>
 >
@@ -187,7 +183,7 @@ comuns, e o resto é cálculo ou design especial.
 > |---|---|---|---|---|---|---|---|---|---|
 > | Punho | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Natural]] |
 > | Cassetete | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 |  |
-> | Bastão | Contusão | V0/A2/T0 | 4 | +4 | 0 | 0 | 0 | 0 | [[#design-especial-por-último\|Def]] |
+> | Bastão | Contusão | V0/A2/T0 | 4 | +4 | 0 | 0 | 0 | 0 | [[#design-especial-por-último\|Def]], [[#design-especial-por-último\|Haste]] |
 > | Nunchaku | Contusão | V0/A1/T2 | 4 | +1 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Maleável]] |
 > | Corrente | Contusão | V2/A3/T2 | 4 | +5 | 0 | 0 | +8 | -2 | [[#design-especial-por-último\|Maleável]] |
 > | Chicote | Contusão | V0/A3/T2 | 4 | +3 | 0 | 0 | 0 | 0 | [[#design-especial-por-último\|Maleável]] |
@@ -204,13 +200,13 @@ comuns, e o resto é cálculo ou design especial.
 > | Wakizashi | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Acuidade]] |
 > | Espada | Corte | V1/A1/T1 | 6 | 0 | +7 | +9 | +2 | 0 |  |
 > | Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Acuidade]] |
-> | Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | [[#design-especial-por-último\|Desarmar]] |
+> | Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | [[#design-especial-por-último\|Desarmar]], [[#design-especial-por-último\|Haste]] |
 > | Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | Mão livre |
 > | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Def]] |
 > | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | [[#design-especial-por-último\|Denso]] |
 > | Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | [[#design-especial-por-último\|Ocultável]] |
 > | Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | [[#design-especial-por-último\|Desarmar]], Def |
-> | Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 |  |
+> | Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 | [[#design-especial-por-último\|Haste]] |
 > | Foice curta | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
 > | Shuriken | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | [[#design-especial-por-último\|Ocultável]] |
 > | Bumerangue | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | Retorno |
@@ -236,6 +232,7 @@ comuns, e o resto é cálculo ou design especial.
 > - **Retorno:** no arremesso, a arma volta para a mão de quem arremessou ao fim do ataque.
 > - **Mão livre:** a mão que empunha continua livre para [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]], [[sistemas/resolucao-de-cenas/combate#saque--guardar|sacar]] e usar objetos.
 > - **Exótica:** +1 T, sem aumentar DnA nem Crí; a perícia de uso é outra.
+> - **Haste:** cabo comprido; alvo mais perto que o alcance máximo da haste segue a regra de [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Haste]] no Combate.
 > - **Condição:** o ataque impõe a condição indicada em vez de dano; os valores da tabela são a referência do ataque para acertar e resistir.
 >
 
