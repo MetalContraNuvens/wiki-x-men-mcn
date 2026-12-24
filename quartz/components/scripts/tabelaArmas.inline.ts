@@ -2,7 +2,7 @@
 type Arma = { nome: string; v: number; a: number; specs: string[]; design: string }
 const ARMAS: Arma[] = [
   { nome: "Punho", v: 0, a: 0, specs: ["Contusão"], design: "Natural" },
-  { nome: "Cassetete", v: 0, a: 1, specs: ["Contusão"], design: "Def" },
+  { nome: "Cassetete", v: 0, a: 1, specs: ["Contusão"], design: "" },
   { nome: "Bastão", v: 0, a: 2, specs: ["Contusão"], design: "Def" },
   { nome: "Nunchaku", v: 0, a: 1, specs: ["Contusão"], design: "Maleável" },
   { nome: "Corrente", v: 2, a: 3, specs: ["Contusão"], design: "Maleável" },
@@ -10,17 +10,34 @@ const ARMAS: Arma[] = [
   { nome: "Martelo", v: 0, a: 0, specs: ["Contusão"], design: "Denso" },
   { nome: "Marreta", v: 2, a: 1, specs: ["Contusão"], design: "Denso" },
   { nome: "Escudo", v: 1, a: 0, specs: ["Contusão"], design: "Def" },
-  { nome: "Faca", v: 0, a: 0, specs: ["Corte", "Perfuração", "Arremesso"], design: "" },
+  { nome: "Faca", v: 0, a: 0, specs: ["Corte", "Perfuração", "Arremesso"], design: "Ocultável" },
   { nome: "Garra", v: 0, a: 0, specs: ["Corte", "Perfuração"], design: "Natural" },
-  { nome: "Chakram", v: 0, a: 0, specs: ["Corte", "Arremesso"], design: "" },
-  { nome: "Kama", v: 0, a: 1, specs: ["Corte"], design: "" },
+  { nome: "Chakram", v: 0, a: 0, specs: ["Corte", "Arremesso"], design: "Retorno" },
+  { nome: "Kama", v: 0, a: 1, specs: ["Corte"], design: "Derrubar" },
   { nome: "Machadinha", v: 0, a: 0, specs: ["Corte", "Arremesso"], design: "" },
   { nome: "Machado", v: 2, a: 1, specs: ["Corte"], design: "" },
-  { nome: "Sabre", v: 0, a: 1, specs: ["Corte"], design: "" },
-  { nome: "Wakizashi", v: 0, a: 1, specs: ["Corte", "Perfuração"], design: "" },
+  { nome: "Sabre", v: 0, a: 1, specs: ["Corte"], design: "Acuidade" },
+  { nome: "Wakizashi", v: 0, a: 1, specs: ["Corte", "Perfuração"], design: "Acuidade" },
   { nome: "Espada", v: 1, a: 1, specs: ["Corte", "Perfuração"], design: "" },
-  { nome: "Katana", v: 0, a: 1, specs: ["Corte", "Perfuração"], design: "" },
-  { nome: "Tridente", v: 3, a: 2, specs: ["Perfuração", "Arremesso"], design: "" },
+  { nome: "Katana", v: 0, a: 1, specs: ["Corte", "Perfuração"], design: "Acuidade" },
+  { nome: "Tridente", v: 3, a: 2, specs: ["Perfuração", "Arremesso"], design: "Desarmar" },
+  { nome: "Soco inglês", v: 0, a: 0, specs: ["Contusão"], design: "Natural, Mão livre" },
+  { nome: "Tonfa", v: 0, a: 1, specs: ["Contusão"], design: "Def" },
+  { nome: "Pé de cabra", v: 1, a: 1, specs: ["Contusão"], design: "Denso" },
+  { nome: "Estilete", v: 0, a: 0, specs: ["Perfuração", "Corte"], design: "Ocultável" },
+  { nome: "Sai", v: 0, a: 0, specs: ["Perfuração"], design: "Desarmar, Def" },
+  { nome: "Lança curta", v: 1, a: 2, specs: ["Perfuração", "Arremesso"], design: "" },
+  { nome: "Foice curta", v: 0, a: 1, specs: ["Corte"], design: "Derrubar" },
+  { nome: "Garrote", v: 0, a: 0, specs: ["Contusão"], design: "Exótica, Condição: estrangulado" },
+  { nome: "Rede", v: 1, a: 0, specs: ["Arremesso"], design: "Exótica, Condição: preso" },
+  { nome: "Shuriken", v: 0, a: 0, specs: ["Arremesso"], design: "Ocultável" },
+  { nome: "Bumerangue", v: 0, a: 0, specs: ["Arremesso"], design: "Retorno" },
+  { nome: "Motosserra", v: 3, a: 1, specs: ["Corte"], design: "Denso" },
+  { nome: "Lâmina retrátil", v: 0, a: 0, specs: ["Corte", "Perfuração"], design: "Natural, Ocultável" },
+  { nome: "Bastão de choque", v: 0, a: 1, specs: ["Contusão"], design: "Condição: atordoado" },
+  { nome: "Spray de pimenta", v: 0, a: 0, specs: ["Arremesso"], design: "Condição: cego" },
+  { nome: "Bengala-espada", v: 0, a: 1, specs: ["Perfuração"], design: "Ocultável" },
+  { nome: "Leque de guerra", v: 0, a: 0, specs: ["Contusão"], design: "Def, Ocultável" },
 ]
 const BASE: Record<string, { dna: number; cru: number; cri: number; pen: number; estV: number; t: number }> = {
   "Contusão": { dna: 2, cru: 2, cri: 0, pen: 0, estV: 6, t: 0 },
@@ -32,8 +49,8 @@ function calcular(arma: Arma, spec: string, q: number) {
   const b = BASE[spec]
   const e = arma.specs.length
   let t = Math.max(0, e - 1 + b.t - (arma.v + arma.a === 0 && e === 1 ? 2 : 0))
-  const tExibido = t + (arma.design === "Maleável" ? 2 : 0)
-  const vEf = arma.v + (arma.design === "Denso" ? 1 : 0)
+  const tExibido = t + (arma.design.includes("Maleável") || arma.design.includes("Exótica") ? 2 : 0)
+  const vEf = arma.v + (arma.design.includes("Denso") ? 1 : 0)
   return {
     t: tExibido,
     dna: b.dna + t + (q - 1) + (arma.a >= 1 ? 2 : 0),
@@ -151,3 +168,60 @@ function setupTabelaArmas() {
 }
 document.addEventListener("nav", setupTabelaArmas)
 setupTabelaArmas()
+
+const LETRAS: Record<string, string> = {
+  E: "E — Especialidades da arma (1 a 3): quantas especialidades ela permite usar.",
+  Q: "Q — Qualidade da arma (0 Improvisada a 3 Extraordinária).",
+  V: "V — Volume da arma (0 a 5): tamanho e massa; alimenta Cruel, Estilhaçador e Rápido.",
+  A: "A — Alcance da arma (0 a 3): metros além do tamanho de quem usa.",
+  T: "T — Treinamento do ataque: cada nível é −1B na rolagem, +1 DnA e +3 Crítico.",
+  DnA: "DnA — dano que multiplica pelos Graus de Sucesso: DANO = (DnA × GS) + DnB.",
+  DnB: "DnB — dano que soma direto: atributo do atacante, Cruel, Crítico e bônus da manobra.",
+  Cru: "Cruel — piso de trauma do ataque, soma no DnB.",
+  "Crí": "Crítico — soma no DnB em acerto crítico (4+ Graus de Sucesso).",
+  Pen: "Penetrante — reduz o VA efetivo do alvo no Ataque Preciso.",
+  Est: "Estilhaçador — reduz o VA do alvo no Ataque Poderoso e soma contra a Durabilidade no Quebrar Objeto.",
+  Rap: "Rápido — B por instância no ataque dividido; negativo é arma lenta.",
+  VA: "VA — Valor de Armadura do alvo, reduzido pelo Penetrante.",
+  DC: "DC — Defesa de Combate do alvo.",
+  GS: "GS — Graus de Sucesso da rolagem acima da DC.",
+  MOV: "MOV — Movimento do personagem.",
+  TP: "TP — Tamanho e Porte: influencia o dano causado e o recebido.",
+  NT: "NT — Nível Tecnológico.",
+  PV: "PV — Pontos de Vida / valor do traje conforme a seção.",
+}
+function setupLetrasSistema() {
+  const slug = document.querySelector<HTMLElement>("[data-tabela-armas-marker]")?.dataset.slug ?? ""
+  if (!slug.endsWith("combate") && !slug.endsWith("armas")) return
+  const artigo = document.querySelector("article")
+  if (!artigo || (artigo as HTMLElement).dataset.letrasSistema) return
+  ;(artigo as HTMLElement).dataset.letrasSistema = "1"
+  const padrao = /\b(DnA|DnB|Cru|Crí|Pen|Est|Rap|VA|DC|MOV|GS|TP|NT|PV)\b|\b([EQVAT])(\d)\b|(?<=[\s(=+\-−×/])([EQVAT])(?=[\s,)=+\-−×/])/g
+  const walker = document.createTreeWalker(artigo, NodeFilter.SHOW_TEXT)
+  const nos: Text[] = []
+  while (walker.nextNode()) {
+    const no = walker.currentNode as Text
+    if (no.parentElement?.closest("a, code, pre, select, option, script, style, .katex, h1, h2, h3")) continue
+    if (padrao.test(no.data)) nos.push(no)
+    padrao.lastIndex = 0
+  }
+  nos.forEach((no) => {
+    const frag = document.createDocumentFragment()
+    let ultimo = 0
+    for (const m of no.data.matchAll(padrao)) {
+      const letra = m[1] ?? m[2] ?? m[4]
+      frag.append(no.data.slice(ultimo, m.index))
+      const span = document.createElement("span")
+      span.className = "letra-sistema"
+      span.tabIndex = 0
+      span.dataset.tooltip = LETRAS[letra]
+      span.textContent = m[0]
+      frag.append(span)
+      ultimo = m.index + m[0].length
+    }
+    frag.append(no.data.slice(ultimo))
+    no.replaceWith(frag)
+  })
+}
+document.addEventListener("nav", setupLetrasSistema)
+setupLetrasSistema()
