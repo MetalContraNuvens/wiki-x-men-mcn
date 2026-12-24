@@ -171,46 +171,46 @@ Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. 
 
 <div data-tabela-armas>
 
-| Arma | V/A | Ataque | DnA | Cru | Crí | Pen | Est | Rap | Design |
+| Arma | Ataque | V/A/T | DnA | Cru | Crí | Pen | Est | Rap | Design |
 |---|---|---|---|---|---|---|---|---|---|
-| Punho | V0/A0 | Contusão T0 | 2 | +0 | +0 | +0 | +0 | +1 | [[#design-especial-por-último|Natural]] |
-| Cassetete | V0/A1 | Contusão T0 | 4 | +2 | +0 | +0 | +0 | +1 |  |
-| Bastão | V0/A2 | Contusão T0 | 4 | +4 | +0 | +0 | +0 | +0 | [[#design-especial-por-último|Def]] |
-| Nunchaku | V0/A1 | Contusão T2 | 4 | +2 | +0 | +0 | +0 | +1 | [[#design-especial-por-último|Maleável]] |
-| Corrente | V2/A3 | Contusão T2 | 4 | +10 | +0 | +0 | +8 | -2 | [[#design-especial-por-último|Maleável]] |
-| Chicote | V0/A3 | Contusão T2 | 4 | +6 | +0 | +0 | +0 | +0 | [[#design-especial-por-último|Maleável]] |
-| Martelo | V0/A0 | Contusão T0 | 2 | +2 | +0 | +0 | +4 | +1 | [[#design-especial-por-último|Denso]] |
-| Marreta | V2/A1 | Contusão T0 | 4 | +8 | +0 | +0 | +12 | -1 | [[#design-especial-por-último|Denso]] |
-| Escudo | V1/A0 | Contusão T0 | 2 | +2 | +0 | +0 | +4 | +0 | [[#design-especial-por-último|Def]] |
-| Faca | V0/A0 | Corte T2 | 5 | -4 | +10 | +9 | +0 | +1 | [[#design-especial-por-último|Ocultável]] |
-| Garra | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 | [[#design-especial-por-último|Natural]] |
-| Chakram | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 | Retorno |
-| Kama | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 | Derrubar |
-| Machadinha | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | +0 | +1 |  |
-| Machado | V2/A1 | Corte T0 | 5 | +2 | +4 | +9 | +4 | -1 |  |
-| Sabre | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 | [[#design-especial-por-último|Acuidade]] |
-| Wakizashi | V0/A1 | Corte T1 | 6 | -2 | +7 | +9 | +0 | +1 | [[#design-especial-por-último|Acuidade]] |
-| Espada | V1/A1 | Corte T1 | 6 | +0 | +7 | +9 | +2 | +0 |  |
-| Katana | V0/A1 | Corte T1 | 6 | -2 | +7 | +9 | +0 | +1 | [[#design-especial-por-último|Acuidade]] |
-| Tridente | V3/A2 | Perfuração T1 | 6 | +8 | +9 | +12 | +6 | -3 | [[#design-especial-por-último|Desarmar]] |
+| Punho | Contusão | V0/A0/T0 | 2 | +0 | +0 | +0 | +0 | +1 | [[#design-especial-por-último|Natural]] |
+| Cassetete | Contusão | V0/A1/T0 | 4 | +2 | +0 | +0 | +0 | +1 |  |
+| Bastão | Contusão | V0/A2/T0 | 4 | +4 | +0 | +0 | +0 | +0 | [[#design-especial-por-último|Def]] |
+| Nunchaku | Contusão | V0/A1/T2 | 4 | +2 | +0 | +0 | +0 | +1 | [[#design-especial-por-último|Maleável]] |
+| Corrente | Contusão | V2/A3/T2 | 4 | +10 | +0 | +0 | +8 | -2 | [[#design-especial-por-último|Maleável]] |
+| Chicote | Contusão | V0/A3/T2 | 4 | +6 | +0 | +0 | +0 | +0 | [[#design-especial-por-último|Maleável]] |
+| Martelo | Contusão | V0/A0/T0 | 2 | +2 | +0 | +0 | +4 | +1 | [[#design-especial-por-último|Denso]] |
+| Marreta | Contusão | V2/A1/T0 | 4 | +8 | +0 | +0 | +12 | -1 | [[#design-especial-por-último|Denso]] |
+| Escudo | Contusão | V1/A0/T0 | 2 | +2 | +0 | +0 | +4 | +0 | [[#design-especial-por-último|Def]] |
+| Faca | Corte | V0/A0/T2 | 5 | -4 | +10 | +9 | +0 | +1 | [[#design-especial-por-último|Ocultável]] |
+| Garra | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | +0 | +1 | [[#design-especial-por-último|Natural]] |
+| Chakram | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | +0 | +1 | Retorno |
+| Kama | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | +0 | +1 | Derrubar |
+| Machadinha | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | +0 | +1 |  |
+| Machado | Corte | V2/A1/T0 | 5 | +2 | +4 | +9 | +4 | -1 |  |
+| Sabre | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | +0 | +1 | [[#design-especial-por-último|Acuidade]] |
+| Wakizashi | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | +0 | +1 | [[#design-especial-por-último|Acuidade]] |
+| Espada | Corte | V1/A1/T1 | 6 | +0 | +7 | +9 | +2 | +0 |  |
+| Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | +0 | +1 | [[#design-especial-por-último|Acuidade]] |
+| Tridente | Perfuração | V3/A2/T1 | 6 | +8 | +9 | +12 | +6 | -3 | [[#design-especial-por-último|Desarmar]] |
 
-| Soco inglês | V0/A0 | Contusão T0 | 2 | 0 | 0 | 0 | 0 | +1 | [[#design-especial-por-último|Natural]], Mão livre |
-| Tonfa | V0/A1 | Contusão T0 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial-por-último|Def]] |
-| Pé de cabra | V1/A1 | Contusão T0 | 4 | +6 | 0 | 0 | +8 | 0 | [[#design-especial-por-último|Denso]] |
-| Estilete | V0/A0 | Perfuração T1 | 4 | -2 | +9 | +12 | 0 | +1 | [[#design-especial-por-último|Ocultável]] |
-| Sai | V0/A0 | Perfuração T0 | 3 | -2 | +6 | +12 | 0 | +1 | [[#design-especial-por-último|Desarmar]], Def |
-| Lança curta | V1/A2 | Perfuração T1 | 6 | +4 | +9 | +12 | +2 | -1 |  |
-| Foice curta | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | 0 | +1 | Derrubar |
-| Garrote | V0/A0 | Contusão T2 | 2 | 0 | 0 | 0 | 0 | +1 | Exótica, Condição: estrangulado |
-| Rede | V1/A0 | Arremesso T3 | 4 | +2 | +9 | +6 | 0 | 0 | Exótica, Condição: preso |
-| Shuriken | V0/A0 | Arremesso T0 | 3 | 0 | +6 | +6 | 0 | +1 | [[#design-especial-por-último|Ocultável]] |
-| Bumerangue | V0/A0 | Arremesso T0 | 3 | 0 | +6 | +6 | 0 | +1 | Retorno |
-| Motosserra | V3/A1 | Corte T0 | 5 | +6 | +4 | +9 | +8 | -2 | Denso |
-| Lâmina retrátil | V0/A0 | Corte T1 | 4 | -4 | +7 | +9 | 0 | +1 | Natural, Ocultável |
-| Bastão de choque | V0/A1 | Contusão T0 | 4 | +2 | 0 | 0 | 0 | +1 | Condição: atordoado |
-| Spray de pimenta | V0/A0 | Arremesso T0 | 3 | +0 | +9 | +6 | 0 | +1 | Condição: cego |
-| Bengala-espada | V0/A1 | Perfuração T0 | 5 | 0 | +6 | +12 | 0 | +1 | Ocultável |
-| Leque de guerra | V0/A0 | Contusão T0 | 2 | 0 | 0 | 0 | 0 | +1 | Def, Ocultável |
+| Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | [[#design-especial-por-último|Natural]], Mão livre |
+| Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial-por-último|Def]] |
+| Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | [[#design-especial-por-último|Denso]] |
+| Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | [[#design-especial-por-último|Ocultável]] |
+| Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | [[#design-especial-por-último|Desarmar]], Def |
+| Lança curta | Perfuração | V1/A2/T1 | 6 | +4 | +9 | +12 | +2 | -1 |  |
+| Foice curta | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | Derrubar |
+| Garrote | Contusão | V0/A0/T2 | 2 | 0 | 0 | 0 | 0 | +1 | Exótica, Condição: estrangulado |
+| Rede | Arremesso | V1/A0/T3 | 4 | +2 | +9 | +6 | 0 | 0 | Exótica, Condição: preso |
+| Shuriken | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | [[#design-especial-por-último|Ocultável]] |
+| Bumerangue | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | Retorno |
+| Motosserra | Corte | V3/A1/T0 | 5 | +6 | +4 | +9 | +8 | -2 | Denso |
+| Lâmina retrátil | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | Natural, Ocultável |
+| Bastão de choque | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | Condição: atordoado |
+| Spray de pimenta | Arremesso | V0/A0/T0 | 3 | +0 | +9 | +6 | 0 | +1 | Condição: cego |
+| Bengala-espada | Perfuração | V0/A1/T0 | 5 | 0 | +6 | +12 | 0 | +1 | Ocultável |
+| Leque de guerra | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | Def, Ocultável |
 
 </div>
 
