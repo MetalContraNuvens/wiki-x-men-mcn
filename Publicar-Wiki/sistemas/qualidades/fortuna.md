@@ -20,7 +20,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você utiliza o peso do seu sobrenome, cargo e conhecimento do protocolo para oprimir o interlocutor socialmente.
 >
-> _Sistema:_ Você faz parte de uma das grandes corporações. Pode somar sua graduação em **Criação** em todas as suas rolagens de **Manha** sobre as grandes corporações. Pode fazer um teste de **Status com Criação** em vez de Atletismo com Força quando fizer uma [[sistemas/resolucao-de-cenas/intriga#coação|Coação]] em alguém com **PV** menor que o seu. Considerando o **PV** como Dano da Arma. Recebe +1 **PV** para cada duas graduações em **Criação** (Máximo PV 9 - Novo Rico).
+> _Sistema:_ Você faz parte de uma das grandes corporações. Pode somar sua graduação em **Criação** em todas as suas rolagens de **Manha** sobre as grandes corporações. Pode fazer um teste de **Status com Criação** em vez de Atletismo com Força quando fizer uma [[sistemas/resolucao-de-cenas/intriga#coação|Coação]] em alguém com **PV** menor que o seu. Considerando o **PV** como DnA do ataque. Recebe +1 **PV** para cada duas graduações em **Criação** (Máximo PV 9 - Novo Rico).
 >
 > _Perda:_ Ficar muito tempo longe do ambiente corporativo.
 >
