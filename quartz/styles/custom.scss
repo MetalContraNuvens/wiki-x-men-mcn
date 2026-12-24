@@ -2776,3 +2776,16 @@ body[data-slug^="em-on/viewvale/"] {
   min-width: 0;
   box-sizing: border-box;
 }
+
+/* Tabela dinâmica de Armas (#699) */
+.tabela-armas-controles {
+  flex-wrap: wrap;
+}
+.tabela-armas-spec {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  padding: 0.1rem 0.25rem;
+}

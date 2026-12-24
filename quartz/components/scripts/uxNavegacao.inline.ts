@@ -782,6 +782,13 @@ function uxAprimorarFiltroPagina() {
       }
     }
     const filtrando = Boolean(termo || categoria || personagem);
+    // Combate (#699): etapas recolhidas em grupo azul abrem durante a
+    // filtragem, senão o item achado fica escondido dentro do grupo.
+    if (filtrando) {
+      artigo
+        .querySelectorAll<HTMLElement>(".callout.is-collapsible.is-collapsed")
+        .forEach((grupo) => grupo.classList.remove("is-collapsed"));
+    }
     for (const cabecalho of cabecalhos) {
       const nome = (cabecalho.textContent ?? "").trim();
       cabecalho.hidden = filtrando && !categoriasVisiveis.has(nome);

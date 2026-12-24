@@ -7,6 +7,7 @@ import {
   ExpandAnchor,
   NtQualidade,
   SimuladorTraje,
+  TabelaArmas,
   SolicitarAjuste,
   UiSounds,
   UxNavegacao,
@@ -113,6 +114,7 @@ const withSharedBeforeBody = (components: QuartzComponent[] | undefined): Quartz
   UxNavegacao(),
   NtQualidade(),
   SimuladorTraje(),
+  TabelaArmas(),
 ]
 
 // DarkDefault vai no `right`, NÃO no `beforeBody`: os scripts `beforeDOMLoaded`

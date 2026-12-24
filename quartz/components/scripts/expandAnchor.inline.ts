@@ -28,6 +28,12 @@ function expandAncestorsForId(id: string) {
     }
   }
   if (!target) return
+  // Âncora de etapa (#699): o alvo é o h2 e o grupo colapsável é o irmão
+  // seguinte — clicar em "Ataque" na tabela de intenções abre o grupo.
+  const irmao = target.nextElementSibling as HTMLElement | null
+  if (irmao?.classList.contains("callout") && irmao.classList.contains("is-collapsed")) {
+    irmao.classList.remove("is-collapsed")
+  }
   let el: HTMLElement | null = target
   while (el) {
     if (el.classList && el.classList.contains("callout") && el.classList.contains("is-collapsed")) {
@@ -79,18 +85,20 @@ function expandForCurrentHash() {
   expandAncestorsForId(hash.slice(1))
 }
 
+let expandAnchorInstalado = false
 function setupExpandAnchor() {
-  // link direto / refresh com hash
   expandForCurrentHash()
+  if (expandAnchorInstalado) return
+  expandAnchorInstalado = true
   // voltar/avançar e navegação por hash
   window.addEventListener("hashchange", expandForCurrentHash)
   // clique em link interno com âncora: expande antes do navegador rolar
   document.addEventListener("click", (ev) => {
-    const anchor = (ev.target as HTMLElement).closest?.('a[href^="#"]') as HTMLAnchorElement | null
+    const anchor = (ev.target as HTMLElement).closest?.("a[href]") as HTMLAnchorElement | null
     if (!anchor) return
-    const href = anchor.getAttribute("href") ?? ""
-    if (href.length < 2) return
-    expandAncestorsForId(href.slice(1))
+    const url = new URL(anchor.href, window.location.href)
+    if (url.pathname !== window.location.pathname || url.hash.length < 2) return
+    expandAncestorsForId(url.hash.slice(1))
   })
 }
 

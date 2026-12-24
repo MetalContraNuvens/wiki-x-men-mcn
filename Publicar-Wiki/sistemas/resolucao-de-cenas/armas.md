@@ -66,7 +66,7 @@ são multiplicação da base (especialidade).
 
 **V, Volume**: tamanho e massa do objeto. Nenhuma arma passa de 5. No
 ataque, V aumenta o Cruel: Cruel = 2V − 2, antes da base (especialidade). V também dá
-Est = 6V na contusão, 3V na perfuração e no corte e 0 no arremesso e Rap = 1 − V. O V que alimenta Cruel e Est
+Est = 6V na contusão, 3V na perfuração e no corte e 0 no arremesso e Rápido = 1 − V. O V que alimenta Cruel e Est
 é o original, sem o modificador de Q: qualidade deixa a arma mais
 leve de carregar, não no impacto.
 
@@ -156,12 +156,13 @@ Qualidade vem antes de qualquer modificador direto de soma ou
 subtração — primeiro base × fator da Qualidade, depois os
 modificadores diretos sobre esse resultado.
 
-### Rapidez
+### Rápido
 
-Rap = 1 − V − 1 se A ≥ 2. Rap age no ataque dividido (duplo, ou mais
+Rápido (Rap) = 1 − V − 1 se A ≥ 2. O Rápido age no ataque dividido (duplo, ou mais
 instâncias por qualidade/poder): primeiro dividem-se os dados do
-ataque, depois cada instância ganha +Rap B. Rap negativo é arma
-lenta: cada instância perde B ao dividir.
+ataque, depois cada instância ganha +Rap B.
+
+**Arma lenta:** Rápido negativo é arma lenta. Cada instância do ataque dividido perde B igual ao valor negativo do Rápido.
 
 Poderoso é característica do ataque, não da arma: abandona-se B de
 precisão na rolagem e soma-se Força ao dano por B abandonado. Outras
@@ -171,40 +172,36 @@ Sem limite de B abandonado: o custo é o ataque ficar mais difícil de acertar.
 
 ## Montagem com design especial
 
-Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. Def: +1 defesa de combate. Natural: não precisa ser sacada. Maleável: +2 T, sem aumentar DnA nem Crí. Denso: Cruel e Est como se V fosse +1. Acuidade: atributo do dano é Agilidade. Valor entre parênteses é o
-da lista original, quando desvia; sem parênteses, bateu igual.
+Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, Crítico, Penetrante, Estilhaçador e Rápido. O seletor de qualidade acima da tabela vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por DnA, Cruel ou Penetrante.
 
-| Arma | Ata | DnA | Cru | Crí | Pen | Est | Rap | Design |
-|---|---|---|---|---|---|---|---|---|
-| Punho | Con T0 | 2 | +0 | +0 | +0 | +0 | +1 | Natural |
-| Cassetete | Con T0 | 4 | +2 | +0 | +0 | +0 | +1 | Def |
-| Bastão | Con T0 | 4 | +4 | +0 | +0 | +0 | +0 | Def |
-| Nunchaku | Con T2 | 4 | +2 | +0 | +0 | +0 | +1 | Maleável |
-| Corrente | Con T2 | 4 | +10 | +0 | +0 | +8 | -2 | Maleável |
-| Chicote | Con T2 | 4 | +6 | +0 | +0 | +0 | +0 | Maleável |
-| Martelo | Con T0 | 2 | +2 | +0 | +0 | +4 | +1 | Denso |
-| Marreta | Con T0 | 4 | +8 | +0 | +0 | +12 | -1 | Denso |
-| Escudo | Con T0 | 2 | +2 | +0 | +0 | +4 | +0 | Def |
-| Faca | Cor T0 | 3 | -4 | +4 | +9 | +0 | +1 |  |
-| Faca | Per T0 | 3 | -2 | +6 | +12 | +0 | +1 |  |
-| Faca | Arr T1 | 4 | +0 | +9 | +6 | +0 | +1 |  |
-| Garra | Cor T0 | 3 | -4 | +4 | +9 | +0 | +1 | Natural |
-| Garra | Per T0 | 3 | -2 | +6 | +12 | +0 | +1 | Natural |
-| Chakram | Cor T0 | 3 | -4 | +4 | +9 | +0 | +1 |  |
-| Chakram | Arr T0 | 3 | +0 | +6 | +6 | +0 | +1 |  |
-| Kama | Cor T0 | 5 | -2 | +4 | +9 | +0 | +1 |  |
-| Machadinha | Cor T0 | 3 | -4 | +4 | +9 | +0 | +1 |  |
-| Machadinha | Arr T0 | 3 | +0 | +6 | +6 | +0 | +1 |  |
-| Machado | Cor T0 | 5 | +2 | +4 | +9 | +4 | -1 |  |
-| Sabre | Cor T0 | 5 | -2 | +4 | +9 | +0 | +1 |  |
-| Wakizashi | Cor T1 | 6 | -2 | +7 | +9 | +0 | +1 |  |
-| Wakizashi | Per T1 | 6 | +0 | +9 | +12 | +0 | +1 |  |
-| Espada | Cor T1 | 6 | +0 | +7 | +9 | +2 | +0 |  |
-| Espada | Per T1 | 6 | +2 | +9 | +12 | +2 | +0 |  |
-| Katana | Cor T1 | 6 | -2 | +7 | +9 | +0 | +1 |  |
-| Katana | Per T1 | 6 | +0 | +9 | +12 | +0 | +1 |  |
-| Tridente | Per T1 | 6 | +8 | +9 | +12 | +6 | -3 |  |
-| Tridente | Arr T2 | 7 | +10 | +12 | +6 | +0 | -3 |  |
+Qualidade comum, sempre 2 mãos quando pode, para comparar com o modelo antigo. Def: +1 defesa de combate. Natural: não precisa ser sacada. Maleável: +2 T, sem aumentar DnA nem Crí. Denso: Cruel e Est como se V fosse +1. Acuidade: atributo do dano é Agilidade.
+
+<div data-tabela-armas>
+
+| Arma | V/A | Ataque | DnA | Cru | Crí | Pen | Est | Rap | Design |
+|---|---|---|---|---|---|---|---|---|---|
+| Punho | V0/A0 | Contusão T0 | 2 | +0 | +0 | +0 | +0 | +1 | Natural |
+| Cassetete | V0/A1 | Contusão T0 | 4 | +2 | +0 | +0 | +0 | +1 | Def |
+| Bastão | V0/A2 | Contusão T0 | 4 | +4 | +0 | +0 | +0 | +0 | Def |
+| Nunchaku | V0/A1 | Contusão T2 | 4 | +2 | +0 | +0 | +0 | +1 | Maleável |
+| Corrente | V2/A3 | Contusão T2 | 4 | +10 | +0 | +0 | +8 | -2 | Maleável |
+| Chicote | V0/A3 | Contusão T2 | 4 | +6 | +0 | +0 | +0 | +0 | Maleável |
+| Martelo | V0/A0 | Contusão T0 | 2 | +2 | +0 | +0 | +4 | +1 | Denso |
+| Marreta | V2/A1 | Contusão T0 | 4 | +8 | +0 | +0 | +12 | -1 | Denso |
+| Escudo | V1/A0 | Contusão T0 | 2 | +2 | +0 | +0 | +4 | +0 | Def |
+| Faca | V0/A0 | Corte T0 | 3 | -4 | +4 | +9 | +0 | +1 |  |
+| Garra | V0/A0 | Corte T0 | 3 | -4 | +4 | +9 | +0 | +1 | Natural |
+| Chakram | V0/A0 | Corte T0 | 3 | -4 | +4 | +9 | +0 | +1 |  |
+| Kama | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 |  |
+| Machadinha | V0/A0 | Corte T0 | 3 | -4 | +4 | +9 | +0 | +1 |  |
+| Machado | V2/A1 | Corte T0 | 5 | +2 | +4 | +9 | +4 | -1 |  |
+| Sabre | V0/A1 | Corte T0 | 5 | -2 | +4 | +9 | +0 | +1 |  |
+| Wakizashi | V0/A1 | Corte T1 | 6 | -2 | +7 | +9 | +0 | +1 |  |
+| Espada | V1/A1 | Corte T1 | 6 | +0 | +7 | +9 | +2 | +0 |  |
+| Katana | V0/A1 | Corte T1 | 6 | -2 | +7 | +9 | +0 | +1 |  |
+| Tridente | V3/A2 | Perfuração T1 | 6 | +8 | +9 | +12 | +6 | -3 |  |
+
+</div>
 
 ## Design especial (por último)
 
