@@ -7,7 +7,7 @@ aliases:
 
 ![Trajes do Eco](../../imagens/sistemas/recursos/trajes/trajes-eco.jpg)
 
-O traje vai além da proteção do personagem: mais do que [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|VA]], ele define Volume, custo de acesso e o alcance da tecnologia. A base é uma escala direta de 6 Níveis de Traje (NT); variações só ocorrem via defeitos e qualidade de Fortuna próprios para Trajes.
+O traje vai além da proteção do personagem: mais do que [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]], ele define Volume, custo de acesso e o alcance da tecnologia. A base é uma escala direta de 6 Níveis de Traje (NT); variações só ocorrem via defeitos e qualidade de Fortuna próprios para Trajes.
 
 ## Níveis de Traje (NT)
 
@@ -22,13 +22,13 @@ O traje vai além da proteção do personagem: mais do que [[sistemas/resolucao-
 
 - **NT:** numera os níveis de 0 a 5 e serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou faixa (ex.: traje silencioso só em NT 0 a 2).
 - **Nível de Traje:** nome de cada patamar na escala de NT 0 a 5.
-- **VA:** entra na [[sistemas/resolucao-de-cenas/combate#a-equação-matriz-de-dano|equação matriz de dano]] do sistema de combate.
+- **VA:** entra na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|equação matriz de dano]] do sistema de combate.
 - **Volume:** efeito mecânico em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume|Regras de Carga e Volume]].
 - **PV:** [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para criar e manter o traje; manter o traje é sustentar o patamar, e quem cai abaixo do PV requisito não sustenta mais o traje naquele nível de qualidade: ele decai.
 
 ## Qualidade
 
-Todo traje tem uma qualidade: **improvisado**, **comum**, **superior** ou **extraordinário**. A qualidade afeta o VA como descrito na [[sistemas/resolucao-de-cenas/combate#tabela-de-qualidades-de-armas-e-armaduras-qa|Tabela de Qualidades de Armas e Armaduras (QA)]] do sistema de combate — improvisado perde um terço do VA, superior ganha um terço, extraordinário ganha dois terços — e afeta o PV requisito do traje:
+Todo traje tem uma qualidade: **improvisado**, **comum**, **superior** ou **extraordinário**. A qualidade afeta o VA — improvisado perde um terço do VA, superior ganha um terço, extraordinário ganha dois terços — e afeta o PV requisito do traje:
 
 | Qualidade      |   VA (QA)    | Volume | PV requisito |
 | :------------- | :----------: | :----: | :----------: |
@@ -37,7 +37,7 @@ Todo traje tem uma qualidade: **improvisado**, **comum**, **superior** ou **extr
 | Superior       |   +⅓ do VA   |   -1   |      +1      |
 | Extraordinário |   +⅔ do VA   |   -2   |      +2      |
 
-A **Durabilidade** do traje é a indicada na [[sistemas/resolucao-de-cenas/combate#tabela-de-qualidades-de-armas-e-armaduras-qa|tabela QA]] para a qualidade dele: Improvisado 6, Comum 12, Superior 15 e Extraordinário 21. Só com o defeito [[sistemas/recursos/qualidades-e-defeitos-de-traje#frágil|Frágil]] ela é metade desse valor, arredondada para baixo.
+A **Durabilidade** do traje segue a qualidade dele: Improvisado 6, Comum 12, Superior 15 e Extraordinário 21. Só com o defeito [[sistemas/recursos/qualidades-e-defeitos-de-traje#frágil|Frágil]] ela é metade desse valor, arredondada para baixo.
 
 ### NT por qualidade
 
