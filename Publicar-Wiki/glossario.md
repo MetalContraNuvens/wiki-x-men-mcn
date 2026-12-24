@@ -100,6 +100,17 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Movimento Passivo (MOV)** — Deslocamento base por ação: 3m + (Atletismo + Correr) / 2. [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|Combate]]
 - **Saúde** — Barra de vitalidade (3× Vigor); absorve o Dano Líquido na proporção 1:1; ao zerar, o combatente cai inconsciente. [[sistemas/resolucao-de-cenas/combate#barra-de-saúde-3x-vigor|Combate]]
 - **VA (Valor de Armadura)** — Valor que reduz o dano: Dano Líquido = Dano – VA. [[sistemas/resolucao-de-cenas/combate|Combate]]
+- **DnA** — Eixo A do dano do ataque: multiplica pelos Graus de Sucesso na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Fórmula de Dano]]. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **DnB** — Eixo B do dano do ataque: atributo, Cruel, Crítico e bônus da manobra, somados direto. [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Combate]]
+- **Cruel** — Valor do ataque somado ao DnB: piso de trauma do golpe. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **Crítico** — Valor do ataque somado ao DnB em acerto crítico (4+ GS). [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **Penetrante** — Valor do ataque que reduz o VA efetivo do alvo. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **Estilhaçador** — Valor do ataque que reduz o VA do alvo e soma contra a Durabilidade de objetos. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **Rápido** — Valor do ataque no Ataque Duplo: cada instância ganha +Rápido B. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **Treinamento (T)** — Custo de precisão do ataque: cada T remove 1B da rolagem, soma +1 DnA e +3 Crítico. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **Poderoso** — Ataque com duas mãos que abandona B de precisão e soma Força ao DnB por B abandonado. [[sistemas/resolucao-de-cenas/combate|Combate]]
+- **Especialidade de ataque** — Contusão, Perfuração e Corte (Luta) e Arremesso (Pontaria): a base dos valores de cada ataque. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **E, Q, V, A** — As quatro características da arma: Especialidades, Qualidade, Volume e Alcance. [[sistemas/resolucao-de-cenas/armas|Armas]]
 
 ## Desvantagens e Defeitos
 
