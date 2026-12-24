@@ -7,22 +7,22 @@ aliases:
   - "sistemas/resolução-de-cenas/combate"
 ---
 
-Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações, Iniciativa, Intriga, Saque, Foco, Deslocamento, Defesa e Ataque por último. Cada etapa fica recolhida num grupo azul; clique no grupo para abrir, ou num link interno para ir direto à seção já expandida. Use o filtro no topo da página para achar uma manobra ou regra sem rolar a página inteira. Os valores de cada ataque vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
+Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-temporal|Turno]] e Economia de Ações, [[#iniciativa-de-combate|Iniciativa]], Intriga, Saque, Foco, Deslocamento, Defesa e Ataque por último. Cada etapa fica recolhida num grupo azul; clique no grupo para abrir, ou num link interno para ir direto à seção já expandida. Use o filtro no topo da página para achar uma manobra ou regra sem rolar a página inteira. Os valores de cada ataque vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
 
-> [!note]- <span id="turno-e-economia-de-ações"></span>Turno e Economia de Ações
+> [!note]- <span id="turno-e-economia-de-ações"></span>[[#definições-de-escala-temporal|Turno]] e Economia de Ações
 > O Sistema de Combate é estruturado em rodadas e turnos contínuos. Cada participante gerencia uma economia rígida de ações para atacar, defender, movimentar-se e executar manobras táticas.
 >
 > ### Economia de Ações por Rodada
 >
-> Cada combatente tem direito a **3 Ações por Rodada**, distribuídas da seguinte forma:
+> Cada combatente tem direito a **3 Ações por [[#definições-de-escala-temporal|Rodada]]**, distribuídas da seguinte forma:
 >
-> - **Configuração Padrão:** 1 Ação Primária + 1 Ação Secundária + 1 Reação.
-> - **Configuração Alternativa:** 2 Ações Secundárias + 1 Reação.
+> - **Configuração Padrão:** 1 [[#economia-de-ações-por-rodada|Ação Primária]] + 1 [[#economia-de-ações-por-rodada|Ação Secundária]] + 1 [[#economia-de-ações-por-rodada|Reação]].
+> - **Configuração Alternativa:** 2 Ações Secundárias + 1 [[#economia-de-ações-por-rodada|Reação]].
 >
 > ### Definições de Escala Temporal
 >
 > - **Turno:** A janela de atuação ativa do personagem. Ocorre quando chega a sua vez na ordem de iniciativa.
-> - **Rodada:** O ciclo de tempo individual de CADA combatente. A rodada de um personagem começa no início de seu Turno e encerra imediatamente antes do início do seu próximo Turno na ordem de iniciativa. Como cada combatente possui sua própria ordem, existem múltiplas rodadas ocorrendo simultaneamente na cena.
+> - **Rodada:** O ciclo de tempo individual de CADA combatente. A rodada de um personagem começa no início de seu [[#definições-de-escala-temporal|Turno]] e encerra imediatamente antes do início do seu próximo Turno na ordem de iniciativa. Como cada combatente possui sua própria ordem, existem múltiplas rodadas ocorrendo simultaneamente na cena.
 >
 > ### Classificação e Tipos de Ações
 >
@@ -37,15 +37,15 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > ### Regra de Exclusividade do Tipo de Ação
 >
-> **É terminantemente proibido realizar o mesmo tipo de ação como Ação Primária, Secundária e Reação dentro da mesma rodada**, salvo permissão explícita de uma [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Qualidade]].
+> **É terminantemente proibido realizar o mesmo tipo de ação como [[#economia-de-ações-por-rodada|Ação Primária]], Secundária e [[#economia-de-ações-por-rodada|Reação]] dentro da mesma rodada**, salvo permissão explícita de uma [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Qualidade]].
 >
-> - _Exemplo 1:_ Se o combatente realizou um **Contra-ataque 🗡️** (Reação do Tipo Ataque), não pode executar outra manobra do Tipo Ataque (como _Ataque Poderoso_ ou _Ataque Leve_) como Ação Primária ou Secundária na mesma rodada.
-> - _Exemplo 2:_ Se o combatente executou uma **Corrida 🏃** (Ação Primária do Tipo Deslocamento), não pode estender seu movimento realizando outra manobra do Tipo Deslocamento (como _Movimento_) como Ação Secundária ou Reação.
+> - _Exemplo 1:_ Se o combatente realizou um **[[#contra-ataque|Contra-ataque]] 🗡️** (Reação do Tipo Ataque), não pode executar outra manobra do Tipo Ataque (como _Ataque Poderoso_ ou _Ataque Leve_) como [[#economia-de-ações-por-rodada|Ação Primária]] ou Secundária na mesma rodada.
+> - _Exemplo 2:_ Se o combatente executou uma **[[#corrida|Corrida]] 🏃** (Ação Primária do Tipo Deslocamento), não pode estender seu movimento realizando outra manobra do Tipo Deslocamento (como _Movimento_) como [[#economia-de-ações-por-rodada|Ação Secundária]] ou Reação.
 
-> [!note]- <span id="iniciativa"></span>🚦 Iniciativa
+> [!note]- <span id="iniciativa"></span>🚦 [[#iniciativa-de-combate|Iniciativa]]
 > ### 🚦 Iniciativa de Combate
 >
-> A Iniciativa determina a ordem cronológica de atuação no turno. No início do combate (ou ao mudar de postura), cada combatente realiza o teste ativo especificado pela sua **Intenção de Combate**.
+> A [[#iniciativa-de-combate|Iniciativa]] determina a ordem cronológica de atuação no turno. No início do combate (ou ao mudar de postura), cada combatente realiza o teste ativo especificado pela sua **Intenção de Combate**.
 >
 > ### Critérios de Desempate na Iniciativa
 >
@@ -108,11 +108,11 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > [!note]- <span id="saque"></span>⚔️ Saque
 > ### ⚔️ Regras de Carga e Volume
 >
-> A soma do volume final dos itens portados — o Volume com o modificador de qualidade de [[sistemas/resolucao-de-cenas/armas|Armas]] — determina a penalidade de mobilidade e ações do personagem.
+> A soma do volume final dos itens portados — o [[sistemas/resolucao-de-cenas/armas#volume|Volume]] com o modificador de qualidade de [[sistemas/resolucao-de-cenas/armas|Armas]] — determina a penalidade de mobilidade e ações do personagem.
 >
 > - **Carregar / Equipar (Passivo):** Todo item Equipado está sendo Carregado, mas nem todo item Carregado está Equipado.
-> - **Limite de Equipamento:** Não é possível Equipar um item cujo Volume seja superior à graduação em **Atletismo + Força** do personagem.
-> - **Penalidades por Volume:** Para cada nível de Volume Total mantido, o personagem sofre **-1 em todos os Passivos** e em [[sistemas/resolucao-de-cenas/testes|testes]] ativos de Agilidade, Atletismo e Percepção.
+> - **Limite de Equipamento:** Não é possível Equipar um item cujo [[sistemas/resolucao-de-cenas/armas#volume|Volume]] seja superior à graduação em **Atletismo + Força** do personagem.
+> - **Penalidades por [[sistemas/resolucao-de-cenas/armas#volume|Volume]]:** Para cada nível de Volume Total mantido, o personagem sofre **-1 em todos os Passivos** e em [[sistemas/resolucao-de-cenas/testes|testes]] ativos de Agilidade, Atletismo e Percepção.
 > - **Colapso por Volume:** Se o [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] (Deslocamento) for reduzido a menos de 0 devido ao Volume, o personagem é obrigado a largar itens imediatamente até que seu [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] se reatribua a 0.
 >
 > ### ⚔️ CARREGAR / EQUIPAR
@@ -145,13 +145,13 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Custo:** Passivo (no momento do Saque).
 > - **Efeito:** Para remover uma arma cravada em um corpo ou objeto durante um Saque, faça um teste de **Atletismo com Força** contra Dificuldade igual à _Durabilidade_ do item/armadura.
 >   - Cada tentativa causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] no alvo empalado.
->   - Cada GS adicional causa mais 1 Ferimento ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
+>   - Cada GS adicional causa mais 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >
 > ### ⚔️ REMOVER ARMA EMPALADA
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Tratar Ferimento** (Dificuldade $9 + \frac{1}{3}$ [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]).
->   - A tentativa bem-sucedida causa 1 Ferimento ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
+> - **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Tratar [[#barra-de-ferimentos-1x-vigor|Ferimento]]** (Dificuldade $9 + \frac{1}{3}$ [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]).
+>   - A tentativa bem-sucedida causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >   - Uma **Falha Crítica** causa obrigatoriamente 1 **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]**.
 >
 > ### ⚔️ SAQUE / GUARDAR
@@ -202,12 +202,12 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🎯 FADIGA
 >
 > - **Custo:** Passivo (Máximo 1 vez por rodada).
-> - **Efeito:** Aceita 1 ponto de **[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]]** (impondo penalidade cumulativa de -1 em todos os testes ativos/passivos). O limite máximo de Fadiga acumulável é igual à graduação no atributo **Vigor**. Usos imediatos de Fadiga em combate:
+> - **Efeito:** Aceita 1 ponto de **[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]]** (impondo penalidade cumulativa de -1 em todos os testes ativos/passivos). O limite máximo de [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] acumulável é igual à graduação no atributo **Vigor**. Usos imediatos de Fadiga em combate:
 >   - Ignorar metade do Volume Total (arredondado para baixo) por 1 rodada.
 >   - Ignorar a Penalidade de Armadura (PA) por 1 rodada.
 >   - Ignorar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] ativa por 1 rodada.
 >   - Ignorar todos os [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] ativos por 1 rodada.
->   - Ganhar 1 Ação Secundária ou 1 Reação EXTRA no turno.
+>   - Ganhar 1 [[#economia-de-ações-por-rodada|Ação Secundária]] ou 1 Reação EXTRA no turno.
 >
 > ### 🎯 PROCURAR
 >
@@ -262,7 +262,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🎯 FINTAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Caso uma ação do combatente esteja para ser cancelada por uma Reação adversária (como um Contra-ataque), o combatente pode usar _Fintar_ para abortar sua própria ação como blefe, aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] e realizar outra [[#economia-de-ações-por-rodada|Ação Primária]] ou [[#economia-de-ações-por-rodada|Secundária]] no mesmo turno.
+> - **Efeito:** Caso uma ação do combatente esteja para ser cancelada por uma Reação adversária (como um [[#contra-ataque|Contra-ataque]]), o combatente pode usar _Fintar_ para abortar sua própria ação como blefe, aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] e realizar outra [[#economia-de-ações-por-rodada|Ação Primária]] ou [[#economia-de-ações-por-rodada|Secundária]] no mesmo turno.
 >
 > ### 🎯 ADAPTAÇÃO
 >
@@ -280,9 +280,9 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > O deslocamento base por ação é calculado pela fórmula:
 > $$\mathbf{MOV = 3m + \left\lfloor \frac{\text{Atletismo} + \text{Correr}}{2} \right\rfloor}$$
 >
-> - **Reduções:** Cada 4 pontos no total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]+[[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]]+[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cada 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] reduz o MOV em -1m.
-> - **Morfologia:** Bípedes perdem -1m de MOV para cada 2 de Volume Carregado. Quadrúpedes perdem -1m de MOV para cada 4 de Volume Carregado.
-> - **Arrastar:** Para mover um inimigo preso por _Agarrar_, faça um teste de **Atletismo com Força** contra o _Passivo de Força_ do oponente. Move ambos em 1m por GS (limitado ao MOV máximo). Se arrastado 1m além do seu MOV, o oponente cai.
+> - **Reduções:** Cada 4 pontos no total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]+[[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]]+[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cada 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] reduz o [[#movimento-passivo-mov|MOV]] em -1m.
+> - **Morfologia:** Bípedes perdem -1m de [[#movimento-passivo-mov|MOV]] para cada 2 de Volume Carregado. Quadrúpedes perdem -1m de MOV para cada 4 de Volume Carregado.
+> - **Arrastar:** Para mover um inimigo preso por _Agarrar_, faça um teste de **Atletismo com Força** contra o _Passivo de Força_ do oponente. Move ambos em 1m por GS (limitado ao [[#movimento-passivo-mov|MOV]] máximo). Se arrastado 1m além do seu MOV, o oponente cai.
 >
 > ### 🏃 CORRIDA
 >
@@ -301,7 +301,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Caso não tenha realizado manobra de deslocamento na rodada, pode mover-se até $\frac{1}{2} \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] ou jogar-se no chão para evitar um ataque.
 >   - Teste de **Agilidade com Rapidez** com modificadores de [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]]. O resultado substitui a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o ataque.
->   - Se a esquiva não provocar uma Falha Crítica no atacante, o personagem deve aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cair no chão sofrendo 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]]/[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
+>   - Se a esquiva não provocar uma [[#falha-crítica-do-atacante-na-dc|Falha Crítica]] no atacante, o personagem deve aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cair no chão sofrendo 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]]/[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >
 > ### 🏃 PROTEGER
 >
@@ -392,8 +392,8 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🛡️ RECUPERAR O FÔLEGO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]] + [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Pausa para recuperar Saúde. Teste de **Vigor com Vitalidade** (Dificuldade Automática 0).
->   - Cada GS recupera **3 pontos de Saúde**.
+> - **Efeito:** Pausa para recuperar [[#barra-de-saúde-3x-vigor|Saúde]]. Teste de **Vigor com Vitalidade** (Dificuldade Automática 0).
+>   - Cada GS recupera **3 pontos de [[#barra-de-saúde-3x-vigor|Saúde]]**.
 >   - A manobra é cancelada se o personagem receber qualquer [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] na mesma rodada.
 >   - _Modificadores:_ Volume (-1B a cada 2 de Volume); Deitado (+2B); Sentado/Montado (+1B); Sequencial (+1D por turno seguido dedicando-se a esta manobra); Local Quente/Elevado (-1B).
 
@@ -411,12 +411,12 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > > - **DnB** — soma direto: atributo do atacante, **[[sistemas/resolucao-de-cenas/armas#cruel|Cruel]]** do ataque, **[[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]** do ataque em acerto crítico (4+ GS), bônus da manobra e modificadores situacionais de dano.
 > > - **GS (Graus de Sucesso):** sucessos da rolagem de Ataque acima da [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] do alvo.
 > > - **Atributo do DnB:** Atletismo em ataque de Luta, Agilidade em ataque de Pontaria. O design [[sistemas/resolucao-de-cenas/armas#design-especial-por-último|Acuidade]] troca o atributo do dano para Agilidade.
-> > - **VA efetivo:** o Valor de Armadura (VA) do alvo reduzido pelo **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do ataque.
-> > - **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]:** o ataque reduz o VA do alvo pelo seu Estilhaçador, conforme a manobra usada.
+> > - **[[#fórmula-de-dano|VA]] efetivo:** o Valor de Armadura (VA) do alvo reduzido pelo **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do ataque.
+> > - **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]:** o ataque reduz o [[#fórmula-de-dano|VA]] do alvo pelo seu [[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]], conforme a manobra usada.
 >
 > #### Dano: Tamanho e Porte (TP)
 >
-> Tamanho e Porte influencia o dano causado e o dano recebido, entrando na Fórmula de Dano acima.
+> [[#dano-tamanho-e-porte-tp|Tamanho e Porte]] influencia o dano causado e o dano recebido, entrando na Fórmula de Dano acima.
 >
 > A diferença significativa de tamanho entre combatentes aplica modificadores proporcionais na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]], no Dano infligido, no Volume do corpo e na manobra _Atropelar_.
 >
@@ -426,7 +426,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > #### Dano: Coletivos
 >
-> Grandes massas de combatentes são tratadas como entidades únicas que operam sob a mesma economia de ações de um indivíduo. O dano de um coletivo entra na Fórmula de Dano acima, com o Tamanho e Porte do coletivo.
+> Grandes massas de combatentes são tratadas como entidades únicas que operam sob a mesma economia de ações de um indivíduo. O dano de um coletivo entra na Fórmula de Dano acima, com o [[#dano-tamanho-e-porte-tp|Tamanho e Porte]] do coletivo.
 >
 > ### Modificadores Situacionais de Ataque e Dano
 >
@@ -446,7 +446,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Montado:** Em investida montada, adiciona o _Nível de Tração_ como DnB para cada ponto de Força da montaria.
 > - **Atropelar:** Guiar montaria sobre inimigos. Teste de **Lidar c/ Animais com Cavalgar** contra a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] dos alvos.
 >   - DnA = TP (+1/+2/+4).
->   - DnB = TP (+4/+8/+16) + Carga + Atletismo+Vigor da montaria.
+>   - DnB = TP (+4/+8/+16) + [[#regras-de-carga-e-volume|Carga]] + Atletismo+Vigor da montaria.
 >   - A montaria perde -2m de [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] e o atacante sofre -1D no teste para cada alvo atropelado após o primeiro.
 >
 > ### 🗡️ ATAQUE AMPLO
@@ -460,15 +460,15 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Golpe com duas mãos. Abandona B de precisão na rolagem, sem limite, e soma a graduação em **Força ao DnB por B abandonado**.
->   - Aplica o **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque, reduzindo o VA do alvo.
+>   - Aplica o **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque, reduzindo o [[#fórmula-de-dano|VA]] do alvo.
 >   - Variantes por poder ou qualidade trocam a especialidade somada: o golpe acrobático abandona B e soma Acrobacia.
 >
 > ### 🗡️ QUEBRAR OBJETO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Manobra que mira o objeto como alvo. Vale para objeto solto, arma e traje vestido — rasgar a roupa, arrancar um pedaço da armadura com as mãos.
->   - A [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] do objeto atua como DC, Saúde e VA dele. O **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque soma contra a Durabilidade.
->   - O objeto é destruído ao ter a Durabilidade reduzida a Zero.
+>   - A [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] do objeto atua como [[#defesa-de-combate-dc-passiva|DC]], [[#barra-de-saúde-3x-vigor|Saúde]] e VA dele. O **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque soma contra a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]].
+>   - O objeto é destruído ao ter a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] reduzida a Zero.
 >
 > ### 🗡️ ATAQUE PRECISO
 >
@@ -483,7 +483,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Executa um ataque de Ação Secundária guardando dados, bônus e penalidades para um segundo ataque imediato realizado com OUTRA arma equipada.
 >   - O segundo ataque não pode ter diferença maior que 1D, 1B e -1 F F F em relação ao primeiro.
->   - Cada instância ganha **+[[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] B**, o Rápido do ataque calculado em [[sistemas/resolucao-de-cenas/armas|Armas]]. Rápido negativo perde B por instância.
+>   - Cada instância ganha **+[[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] B**, o [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] do ataque calculado em [[sistemas/resolucao-de-cenas/armas|Armas]]. [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] negativo perde B por instância.
 >
 > ### 🗡️ AGARRAR
 >
@@ -502,7 +502,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🗡️ ESTRANGULAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Realiza ataque com design Agarrar contra alvo _Indefeso_. O alvo não pode aceitar [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] para reduzir o dano nem usar _Recuperar o Fôlego_. [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] de estrangulamento são limpas ao recuperar o fôlego após libertar-se.
+> - **Efeito:** Realiza ataque com design [[#agarrar|Agarrar]] contra alvo _Indefeso_. O alvo não pode aceitar [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] para reduzir o dano nem usar _Recuperar o Fôlego_. [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] de estrangulamento são limpas ao recuperar o fôlego após libertar-se.
 >
 > ### 🗡️ ATAQUE RÁPIDO
 >
@@ -532,7 +532,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >   - Se causar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]], pode interromper QUALQUER ação adversária (inclusive [[#economia-de-ações-por-rodada|Ação Primária]]).
 >   - Se o alvo estava em movimento, aplica o DnB de _Carga_.
 
-> [!note]- <span id="barras-de-vida-e-lesões"></span>Barras de Vida e Lesões
+> [!note]- <span id="barras-de-vida-e-lesões"></span>Barras de Vida e [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]]
 > ### Estrutura das Barras de Vitalidade
 >
 > O sistema divide o desgaste biológico em três camadas progressivas de integridade física: **Saúde**, **[[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]** e **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]]**.
@@ -554,9 +554,9 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > - Representa fraturas expostas, hemorragias graves e danos a órgãos vitais.
 > - Cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] reduz **uma quantidade de Dano Líquido igual à graduação inteira de Vigor** do personagem (proporção 1:Vigor).
-> - **Penalidade Severa:** Cada Lesão ativa impõe **-1D em TODOS os testes ativos** e **-4 em todos os valores passivos** de Atributos e Especialidades.
-> - **Morte:** Ao acumular uma quantidade de Lesões igual à sua graduação no atributo **Vigor**, o personagem **MORRE IMEDIATAMENTE**.
-> - **Remoção:** Ferimentos e Lesões são removidos pela regra de [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]] — repouso, atividade, Pontos de Cura e cuidados médicos.
+> - **Penalidade Severa:** Cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] ativa impõe **-1D em TODOS os testes ativos** e **-4 em todos os valores passivos** de Atributos e Especialidades.
+> - **Morte:** Ao acumular uma quantidade de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] igual à sua graduação no atributo **Vigor**, o personagem **MORRE IMEDIATAMENTE**.
+> - **Remoção:** [[#barra-de-ferimentos-1x-vigor|Ferimentos]] e [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] são removidos pela regra de [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]] — repouso, atividade, Pontos de Cura e cuidados médicos.
 >
 > ### Tipos de Lesão por Especialidade do Ataque
 >
@@ -574,9 +574,9 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > ### Tabela de Capacidade de Absorção por Graduação em Vigor
 >
-> | Graduação em Vigor | Saúde (3x Vig) | [Ferimentos](#barra-de-ferimentos-1x-vigor) (Max Vig) | [Lesões](#barra-de-lesões-vigor-1) Máximas (Vig - 1) | Capacidade Máxima de Abs. de Dano |
+> | Graduação em Vigor | Saúde (3x Vig) | [[[#barra-de-ferimentos-1x-vigor|Ferimentos]]](#barra-de-ferimentos-1x-vigor) (Max Vig) | [Lesões](#barra-de-lesões-vigor-1) Máximas (Vig - 1) | Capacidade Máxima de Abs. de Dano |
 > | :----------------: | :------------: | :------------------: | :----------------------: | :-------------------------------: |
-> | **Vigor 1** | 3 | 3 (1x3) | 0 (Morte na 1ª [Lesão](#barra-de-lesões-vigor-1)) | **6 Dano** |
+> | **Vigor 1** | 3 | 3 (1x3) | 0 (Morte na 1ª [[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]](#barra-de-lesões-vigor-1)) | **6 Dano** |
 > | **Vigor 2** | 6 | 6 (2x3) | 1 (1x2) | **14 Dano** |
 > | **Vigor 3** | 9 | 9 (3x3) | 2 (2x3) | **24 Dano** |
 > | **Vigor 4** | 12 | 12 (4x3) | 3 (3x4) | **36 Dano** |
