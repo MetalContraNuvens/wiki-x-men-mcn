@@ -147,12 +147,12 @@ aliases:
 >
 > ### <span id="coagir"></span>Coação
 > * **Teste:** `Atletismo + Força` vs. `Passivo de Coragem`.
-> * **Função:** Intimidação física ostensiva. Substitui atributos de Influência pelo **Dano da Arma** empunhada.
+> * **Função:** Intimidação física ostensiva. Substitui atributos de Influência pelo **DnA do ataque** da arma empunhada.
 > * **Resultados por GS:**
 >   * <span class="gs-fc">Falha Crítica:</span> $-1B$ até o final da intriga.
 >   * <span class="gs-f">Falha:</span> Sem efeito.
->   * <span class="gs-1">1 GS:</span> Um grande machado é também um grande argumento. Você pode usar o Dano da Arma como Influência das Manobras que você utilizar.
->   * <span class="gs-2">2 GS:</span> Quanto mais próximo do perigo, pior. Some seu Dano da Arma nos testes de Persuasão/Manipulação, mas a partir do alcance da sua arma, receba $-1$ para cada metro de distância do oponente (mín. 0).
+>   * <span class="gs-1">1 GS:</span> Um grande machado é também um grande argumento. Você pode usar o DnA do ataque como Influência das Manobras que você utilizar.
+>   * <span class="gs-2">2 GS:</span> Quanto mais próximo do perigo, pior. Some seu DnA do ataque nos testes de Persuasão/Manipulação, mas a partir do alcance da sua arma, receba $-1$ para cada metro de distância do oponente (mín. 0).
 >   * <span class="gs-3">3 GS:</span> Os brutamontes podem oprimir os pequenos. Você pode fazer uma *Intriga Rápida com Atletismo*.
 >   * <span class="gs-4">4 GS:</span> Seu oponente treme tanto que se perde nas palavras. Receba $+1\text{ DI}$ para cada ponto de VA que recebeu.
 >
