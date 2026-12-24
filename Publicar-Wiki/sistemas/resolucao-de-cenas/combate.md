@@ -106,7 +106,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Efeito:** Comunicado de uma única palavra ou grito de alerta (ex: "Corra!", "Cuidado!", "Lute!").
 
 > [!note]- <span id="saque"></span>⚔️ Saque
-> ### ⚔️ Regras de Carga e Volume
+> ### ⚔️ <span id="regras-de-carga-e-volume"></span>Regras de Carga e Volume
 >
 > A soma do volume final dos itens portados — o [[sistemas/resolucao-de-cenas/armas#volume|Volume]] com o modificador de qualidade de [[sistemas/resolucao-de-cenas/armas|Armas]] — determina a penalidade de mobilidade e ações do personagem.
 >
@@ -115,66 +115,66 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Penalidades por [[sistemas/resolucao-de-cenas/armas#volume|Volume]]:** Para cada nível de Volume Total mantido, o personagem sofre **-1 em todos os Passivos** e em [[sistemas/resolucao-de-cenas/testes|testes]] ativos de Agilidade, Atletismo e Percepção.
 > - **Colapso por Volume:** Se o [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] (Deslocamento) for reduzido a menos de 0 devido ao Volume, o personagem é obrigado a largar itens imediatamente até que seu [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] se reatribua a 0.
 >
-> ### ⚔️ CARREGAR / EQUIPAR
+> ### ⚔️ <span id="carregar-equipar"></span>CARREGAR / EQUIPAR
 >
 > - **Custo:** Passivo.
 > - **Efeito:** Apenas itens devidamente **Equipados** podem ser usados como arma para realizar Ataques ou conceder bônus de [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]].
 >
-> ### ⚔️ RECARREGAR
+> ### ⚔️ <span id="recarregar"></span>RECARREGAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação de Saque]].
 > - **Efeito:** Recarrega a arma de Pontaria. A munição se conta; as características do disparo já estão na arma como item só, em [[sistemas/resolucao-de-cenas/armas|Armas]].
 >
-> ### ⚔️ DESEMPACOTAR
+> ### ⚔️ <span id="desempacotar"></span>DESEMPACOTAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Permite vasculhar e equipar ou guardar um ou mais itens que estejam protegidos/guardados em mochilas, baús ou recipientes no corpo ou no ambiente imediato.
 >
-> ### ⚔️ SAQUE DUPLO
+> ### ⚔️ <span id="saque-duplo"></span>SAQUE DUPLO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Equipa ou guarda até duas armas simultaneamente (uma em cada mão) ao alcance dos braços.
 >
-> ### ⚔️ PEGAR DO CHÃO
+> ### ⚔️ <span id="pegar-do-chão"></span>PEGAR DO CHÃO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Abaixa-se e equipa ou guarda até dois itens caídos no solo (um em cada mão) e retorna à postura em pé.
 >
-> ### ⚔️ SOLTAR / DESEMPALAR
+> ### ⚔️ <span id="soltar-desempalar"></span>SOLTAR / DESEMPALAR
 >
 > - **Custo:** Passivo (no momento do Saque).
 > - **Efeito:** Para remover uma arma cravada em um corpo ou objeto durante um Saque, faça um teste de **Atletismo com Força** contra Dificuldade igual à _Durabilidade_ do item/armadura.
 >   - Cada tentativa causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] no alvo empalado.
 >   - Cada GS adicional causa mais 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >
-> ### ⚔️ REMOVER ARMA EMPALADA
+> ### ⚔️ <span id="remover-arma-empalada"></span>REMOVER ARMA EMPALADA
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Tratar [[#barra-de-ferimentos-1x-vigor|Ferimento]]** (Dificuldade $9 + \frac{1}{3}$ [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]).
 >   - A tentativa bem-sucedida causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >   - Uma **Falha Crítica** causa obrigatoriamente 1 **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]**.
 >
-> ### ⚔️ SAQUE / GUARDAR
+> ### ⚔️ <span id="saque--guardar"></span>SAQUE / GUARDAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Equipa ou guarda uma única arma ou item ao alcance das mãos.
 >
-> ### ⚔️ SAQUE RÁPIDO
+> ### ⚔️ <span id="saque-rápido"></span>SAQUE RÁPIDO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Equipa ou guarda uma única arma leve de [[sistemas/resolucao-de-cenas/armas#alcance|Alcance]] 0 e Volume 0 (como facas ou canivetes). Arma com design **Natural** já está equipada.
 >
-> ### ⚔️ REMOVER PARTE DO TRAJE
+> ### ⚔️ <span id="remover-parte-do-traje"></span>REMOVER PARTE DO TRAJE
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Desprende componentes de proteção rígida (capacete, placas de torso, joelheiras) para recuperar mobilidade. Reduz **6 de [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] para cada ponto de Volume de armadura removido**. Não pode reduzir o Volume da armadura a zero.
 >
-> ### ⚔️ PEGAR NO AR
+> ### ⚔️ <span id="pegar-no-ar"></span>PEGAR NO AR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Intercepta, equipa ou guarda um objeto arremessado ou lançado na direção do alcance das mãos.
 >
-> ### ⚔️ LARGAR / ENTREGAR
+> ### ⚔️ <span id="largar-entregar"></span>LARGAR / ENTREGAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Larga no solo ou entrega nas mãos de um aliado até dois itens equipados na distância de 0 metros.
@@ -374,22 +374,22 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > Quando um atacante tira uma **Falha Crítica** ao tentar superar a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] em ataques de Luta, o defensor ganha **+1D em qualquer Ataque contra aquele oponente em seu próximo turno**. Falhas Críticas em Pontaria podem atingir alvos involuntários na cena com dano de 1 GS.
 >
-> ### 🛡️ LEVANTAR A GUARDA
+> ### 🛡️ <span id="levantar-a-guarda"></span>LEVANTAR A GUARDA
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Abre mão da Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para preparar a absorção. Executa a manobra _Deflexão_ e ganha **+1 de [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] até o final da rodada para cada graduação em Atletismo + especialidade do ataque equipado**. Perde o bônus se trocar de arma.
 >
-> ### 🛡️ DEFLEXÃO
+> ### 🛡️ <span id="deflexão"></span>DEFLEXÃO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Recupera o design **[[sistemas/resolucao-de-cenas/armas#design-especial-por-último|Def]]** das armas equipadas — +1 de defesa de combate (mesmo que já tenha atacado com elas no turno). Escudos passam a atuar como _Obstáculos_ contra ataques de Pontaria.
 >
-> ### 🛡️ BLOQUEIO
+> ### 🛡️ <span id="bloqueio"></span>BLOQUEIO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Executa a manobra _Deflexão_ imediatamente e aceita 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] (se impossibilitado de aceitar [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]], sofre 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] voluntária).
 >
-> ### 🛡️ RECUPERAR O FÔLEGO
+> ### 🛡️ <span id="recuperar-o-fôlego"></span>RECUPERAR O FÔLEGO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]] + [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Pausa para recuperar [[#barra-de-saúde-3x-vigor|Saúde]]. Teste de **Vigor com Vitalidade** (Dificuldade Automática 0).
@@ -398,11 +398,10 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >   - _Modificadores:_ Volume (-1B a cada 2 de Volume); Deitado (+2B); Sentado/Montado (+1B); Sequencial (+1D por turno seguido dedicando-se a esta manobra); Local Quente/Elevado (-1B).
 
 > [!note]- <span id="ataque"></span>🗡️ Ataque
-> ### Fórmula de Dano
 >
 > Arma é objeto; quem tem dano é o **ataque**. A mesma arma tem danos diferentes em ataques diferentes, e os valores de cada ataque — [[sistemas/resolucao-de-cenas/armas#dna|DnA]], [[sistemas/resolucao-de-cenas/armas#cruel|Cruel]], [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]], [[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]], [[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]] e [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] — vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
 >
-> > [!note] Fórmula de Dano
+> > [!note] <span id="fórmula-de-dano"></span>Fórmula de Dano
 > > $$\mathbf{DANO = (DnA \times GS) + DnB}$$
 > >
 > > $$\mathbf{DANO\ LÍQUIDO = DANO - VA\ EFETIVO}$$
@@ -454,28 +453,28 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >   - DnB = TP (+4/+8/+16) + [[#regras-de-carga-e-volume|Carga]] + Atletismo+Vigor da montaria.
 >   - A montaria perde -2m de [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] e o atacante sofre -1D no teste para cada alvo atropelado após o primeiro.
 >
-> ### 🗡️ ATAQUE AMPLO
+> ### 🗡️ <span id="ataque-amplo"></span>ATAQUE AMPLO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Executa um [[#ataque-desajeitado|Ataque Desajeitado]] com a especialidade do ataque (Corte ou Contusão) varrendo um arco de 180º contra múltiplos alvos adjacentes.
 >   - Compara o resultado do ataque com a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do primeiro alvo; se atingir ou passar, resolve o dano e segue para o próximo alvo da linha.
 >   - A varredura atinge todos no arco (incluindo aliados).
 >
-> ### 🗡️ ATAQUE PODEROSO
+> ### 🗡️ <span id="ataque-poderoso"></span>ATAQUE PODEROSO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Golpe com duas mãos. Abandona B de precisão na rolagem, sem limite, e soma a graduação em **Força ao DnB por B abandonado**.
 >   - Aplica o **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque, reduzindo o [[#fórmula-de-dano|VA]] do alvo.
 >   - Variantes por poder ou qualidade trocam a especialidade somada: o golpe acrobático abandona B e soma Acrobacia.
 >
-> ### 🗡️ QUEBRAR OBJETO
+> ### 🗡️ <span id="quebrar-objeto"></span>QUEBRAR OBJETO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Manobra que mira o objeto como alvo. Vale para objeto solto, arma e traje vestido — rasgar a roupa, arrancar um pedaço da armadura com as mãos.
 >   - A [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] do objeto atua como [[#defesa-de-combate-dc-passiva|DC]], [[#barra-de-saúde-3x-vigor|Saúde]] e VA dele. O **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque soma contra a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]].
 >   - O objeto é destruído ao ter a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] reduzida a Zero.
 >
-> ### 🗡️ ATAQUE PRECISO
+> ### 🗡️ <span id="ataque-preciso"></span>ATAQUE PRECISO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Designa uma área anatômica específica ou fenda na armadura. Sacrifica Graus de Sucesso (GS) do Dano para restringir a absorção do alvo:
@@ -483,13 +482,13 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >   - **-2 GS:** O alvo fica impossibilitado de reduzir o dano utilizando a barra de [[#barra-de-saúde-3x-vigor|Saúde]].
 >   - **-3 GS:** O alvo só pode reduzir o dano utilizando a barra de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]].
 >
-> ### 🗡️ ATAQUE DUPLO
+> ### 🗡️ <span id="ataque-duplo"></span>ATAQUE DUPLO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Dois ataques, o segundo imediato com OUTRA arma equipada. Dados, bônus e penalidades são divididos entre os dois ataques, com diferença máxima de 1D, 1B e -1 F F F entre eles.
 >   - O modificador de [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] é a exceção: entra inteiro em cada ataque, positivo ou negativo, fora da divisão.
 >
-> ### 🗡️ AGARRAR
+> ### 🗡️ <span id="agarrar"></span>AGARRAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Ataca e sacrifica pelo menos 1 GS para prender um membro ou o corpo do oponente. Na Intenção _Conter_, ganha +1D por GS na Iniciativa.
@@ -498,37 +497,37 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >   - **-3 GS:** Prende o corpo do oponente ao seu. Ambos são considerados _Indefesos_.
 >   - **-4 GS:** Imobilização total. O alvo não pode realizar ações (exceto _Libertar_). O atacante mantém a imobilização nos turnos seguintes sem precisar rolar novos ataques.
 >
-> ### 🗡️ LIBERTAR
+> ### 🗡️ <span id="libertar"></span>LIBERTAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Teste de **Atletismo com Força** ou **Ladinagem com Contorcionismo** contra o _Passivo de Força_ do opressor. Cada GS anula 1 GS da imobilização. Libertar-se de garras causa dano equivalente aos GS anulados.
 >
-> ### 🗡️ ESTRANGULAR
+> ### 🗡️ <span id="estrangular"></span>ESTRANGULAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Realiza ataque com design [[#agarrar|Agarrar]] contra alvo _Indefeso_. O alvo não pode aceitar [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] para reduzir o dano nem usar _Recuperar o Fôlego_. [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] de estrangulamento são limpas ao recuperar o fôlego após libertar-se.
 >
-> ### 🗡️ ATAQUE RÁPIDO
+> ### 🗡️ <span id="ataque-rápido"></span>ATAQUE RÁPIDO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Ataque veloz que ganha **+1B para cada GS de vitória na Iniciativa de Combate** em relação à Iniciativa do alvo.
 >
-> ### 🗡️ ATAQUE DESAJEITADO
+> ### 🗡️ <span id="ataque-desajeitado"></span>ATAQUE DESAJEITADO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Realiza um ataque aplicando o dobro de [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] do ataque (ou -1B se o [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] for 0).
 >
-> ### 🗡️ ATAQUE CURTO
+> ### 🗡️ <span id="ataque-curto"></span>ATAQUE CURTO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Ataque de Luta com alcance do ataque -1m; ou ataque de Pontaria reduzindo as categorias de distância (Longa passa a Média; Média passa a Curta; Curta sofre -1B).
 >
-> ### 🗡️ ATAQUE LEVE
+> ### 🗡️ <span id="ataque-leve"></span>ATAQUE LEVE
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Ataque controlado com **-1 DnA**, sem dano [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]: o [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]] não entra, mesmo com 4 ou mais Graus de Sucesso.
 >
-> ### 🗡️ CONTRA-ATAQUE
+> ### 🗡️ <span id="contra-ataque"></span>CONTRA-ATAQUE
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
 > - **Efeito:** Ataque com **-2D** que subtrai a Agilidade da [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do combatente até seu próximo turno.
@@ -564,15 +563,15 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > ### Tipos de Lesão por Especialidade do Ataque
 >
-> ### 🗡️ ATORDOAR (Contusão)
+> ### 🗡️ <span id="atordoar-contusão"></span>ATORDOAR (Contusão)
 >
 > Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita para reduzir dano de ataque de Contusão, o alvo perde metade de sua [[#barra-de-saúde-3x-vigor|Saúde]] atual (arredondado para cima) e perde **1 [[#economia-de-ações-por-rodada|Ação Primária]], [[#economia-de-ações-por-rodada|Secundária]] ou [[#economia-de-ações-por-rodada|Reação]]** no seu próximo turno por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] atordoante sofrida de uma só vez.
 >
-> ### 🗡️ EMPALAR (Perfuração)
+> ### 🗡️ <span id="empalar-perfuração"></span>EMPALAR (Perfuração)
 >
 > Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita contra dano de ataque de Perfuração, a arma atravessa o corpo do alvo (podendo atingir quem está a 0m atrás) e fica empalada. Armas empaladas aplicam o **dobro do seu Volume no corpo do alvo** (itens de Volume 0 passam a contar como Volume 1).
 >
-> ### 🗡️ VORPAL (Corte)
+> ### 🗡️ <span id="vorpal-corte"></span>VORPAL (Corte)
 >
 > Para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] aceita contra dano de ataque de Corte, fogo ou veneno, o personagem recebe **1 Defeito permanente** imediatamente (escolhido pelo Narrador). Além disso, sofre **1 de Dano Líquido automático por sangramento/queimadura** ao final de cada um dos seus turnos enquanto a [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] persistir.
 >
