@@ -58,7 +58,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > Lâminas integradas às mãos do traje.
 >
-> **Sistema:** adiciona a arma "garras" do mesmo nível de qualidade do Traje. Como se fossem armas naturais, *NÃO* requer [[sistemas/resolucao-de-cenas/combate#️-saque-guardar|Saque]]. Dano da Arma = 3, Cruel = 2× NT, Crítico = 2x PV; Causa dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#️-agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
+> **Sistema:** adiciona o ataque Garra de [[sistemas/resolucao-de-cenas/armas|Armas]], na qualidade do traje, com design Natural: já está equipada, sem Saque. Corte: DnA 3, Cruel −4, Crítico +4, Penetrante +9. Perfuração: DnA 3, Cruel −2, Crítico +6, Penetrante +12. Causa dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#️-agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 >
 > ### Intimidador
 >
@@ -70,7 +70,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > Compartimentos que ocultam lâminas no traje. 
 >
-> **Sistema:** integra até duas armas brancas ao traje de forma discreta, e elas se retraem. Comprada junto com [[#garras|Garras]], as garras são retráteis; junto com uma arma adaptada ao traje (adagas, espadas), oculta essas armas. As lâminas são exatamente as armas da tabela de armas brancas; a qualidade só dá a capacidade de ocultá-las no traje. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
+> **Sistema:** integra até duas armas brancas ao traje de forma discreta, e elas se retraem. Comprada junto com [[#garras|Garras]], as garras são retráteis; junto com uma arma adaptada ao traje (adagas, espadas), oculta essas armas. As lâminas são exatamente as armas da lista de [[sistemas/resolucao-de-cenas/armas|Armas]]; a qualidade só dá a capacidade de ocultá-las no traje. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 >
 > ### Máscara
 >
@@ -163,7 +163,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > Materiais leves ou mal acabados que cedem sob impacto.
 >
-> **Sistema:** a Durabilidade do traje é metade da indicada na [[sistemas/resolucao-de-cenas/combate#tabela-de-qualidades-de-armas-e-armaduras-qa|tabela QA]] para a qualidade dele, arredondada para baixo. **Requisito:** qualquer NT. **Modificador de PV:** −1.
+> **Sistema:** a Durabilidade do traje é metade da indicada em [[sistemas/recursos/trajes#qualidade|Trajes]] para a qualidade dele, arredondada para baixo. **Requisito:** qualquer NT. **Modificador de PV:** −1.
 >
 > ### Ruidoso
 >
