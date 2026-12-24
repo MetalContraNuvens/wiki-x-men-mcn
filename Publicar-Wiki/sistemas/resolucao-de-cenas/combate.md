@@ -418,7 +418,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **[[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]** — dano que entra no DnB a partir do quarto Grau de Sucesso.
 > - **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** — no [[#ataque-preciso|Ataque Preciso]], ignora VA em valor igual ao Penetrante.
 > - **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** — no [[#ataque-poderoso|Ataque Poderoso]], reduz o VA do alvo pelo seu valor.
-
+>
 > #### Dano: Tamanho e Porte (TP)
 >
 > [[#dano-tamanho-e-porte-tp|Tamanho e Porte]] influencia o dano causado e o dano recebido, entrando na Fórmula de Dano acima.
