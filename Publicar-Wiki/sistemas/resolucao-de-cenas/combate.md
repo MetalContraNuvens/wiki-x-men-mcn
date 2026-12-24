@@ -9,7 +9,7 @@ aliases:
 
 Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-temporal|Turno]] e Economia de Ações, [[#iniciativa-de-combate|Iniciativa]], Intriga, Saque, Foco, Deslocamento, Defesa e Ataque por último. Cada etapa fica recolhida num grupo azul; clique no grupo para abrir, ou num link interno para ir direto à seção já expandida. Use o filtro no topo da página para achar uma manobra ou regra sem rolar a página inteira. Os valores de cada ataque vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
 
-> [!note]- <span id="turno-e-economia-de-ações"></span>Turno e Economia de Ações
+> [!note]- <span id="turno-e-economia-de-ações"></span>⏳ Turno e Economia de Ações
 > O Sistema de Combate é estruturado em rodadas e turnos contínuos. Cada participante gerencia uma economia rígida de ações para atacar, defender, movimentar-se e executar manobras táticas.
 >
 > ### Economia de Ações por Rodada
@@ -536,7 +536,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >   - Se causar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]], pode interromper QUALQUER ação adversária (inclusive [[#economia-de-ações-por-rodada|Ação Primária]]).
 >   - Se o alvo estava em movimento, aplica o DnB de _Carga_.
 
-> [!note]- <span id="barras-de-vida-e-lesões"></span>Barras de Vida e Lesões
+> [!note]- <span id="barras-de-vida-e-lesões"></span>❤️‍🩹 Barras de Vida e Lesões
 > ### Estrutura das Barras de Vitalidade
 >
 > O sistema divide o desgaste biológico em três camadas progressivas de integridade física: **Saúde**, **Ferimentos** e **Lesões**.
