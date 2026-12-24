@@ -37,7 +37,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > ### Regra de Exclusividade do Tipo de Ação
 >
-> **É terminantemente proibido realizar o mesmo tipo de ação como Ação Primária, Secundária e Reação dentro da mesma rodada**, salvo permissão explícita de uma Qualidade.
+> **É terminantemente proibido realizar o mesmo tipo de ação como Ação Primária, Secundária e Reação dentro da mesma rodada**, salvo permissão explícita de uma [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Qualidade]].
 >
 > - _Exemplo 1:_ Se o combatente realizou um **Contra-ataque 🗡️** (Reação do Tipo Ataque), não pode executar outra manobra do Tipo Ataque (como _Ataque Poderoso_ ou _Ataque Leve_) como Ação Primária ou Secundária na mesma rodada.
 > - _Exemplo 2:_ Se o combatente executou uma **Corrida 🏃** (Ação Primária do Tipo Deslocamento), não pode estender seu movimento realizando outra manobra do Tipo Deslocamento (como _Movimento_) como Ação Secundária ou Reação.
@@ -54,7 +54,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > 1. Maior Resultado no Teste Ativo.
 > 2. Maior Resultado no Teste Ativo, somando os Dados Bônus (**Bs**) descartados.
 > 3. Repetição do Teste Ativo.
-> 4. Maior Valor Passivo da Especialidade utilizada.
+> 4. Maior Valor [[#economia-de-ações-por-rodada|Passivo]] da Especialidade utilizada.
 > 5. Maior Graduação no Atributo exigido pela Iniciativa.
 > 6. Maior Graduação na Especialidade exigida pela Iniciativa.
 > 7. Rolagem de dado puro (desempate aleatório).
@@ -144,7 +144,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > - **Custo:** Passivo (no momento do Saque).
 > - **Efeito:** Para remover uma arma cravada em um corpo ou objeto durante um Saque, faça um teste de **Atletismo com Força** contra Dificuldade igual à _Durabilidade_ do item/armadura.
->   - Cada tentativa causa 1 Ferimento ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] no alvo empalado.
+>   - Cada tentativa causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] no alvo empalado.
 >   - Cada GS adicional causa mais 1 Ferimento ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >
 > ### ⚔️ REMOVER ARMA EMPALADA
@@ -162,7 +162,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### ⚔️ SAQUE RÁPIDO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Equipa ou guarda uma única arma leve de Alcance 0 e Volume 0 (como facas ou canivetes). Arma com design **Natural** já está equipada.
+> - **Efeito:** Equipa ou guarda uma única arma leve de [[sistemas/resolucao-de-cenas/armas#alcance|Alcance]] 0 e Volume 0 (como facas ou canivetes). Arma com design **Natural** já está equipada.
 >
 > ### ⚔️ REMOVER PARTE DO TRAJE
 >
@@ -202,7 +202,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🎯 FADIGA
 >
 > - **Custo:** Passivo (Máximo 1 vez por rodada).
-> - **Efeito:** Aceita 1 ponto de **Fadiga** (impondo penalidade cumulativa de -1 em todos os testes ativos/passivos). O limite máximo de Fadiga acumulável é igual à graduação no atributo **Vigor**. Usos imediatos de Fadiga em combate:
+> - **Efeito:** Aceita 1 ponto de **[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]]** (impondo penalidade cumulativa de -1 em todos os testes ativos/passivos). O limite máximo de Fadiga acumulável é igual à graduação no atributo **Vigor**. Usos imediatos de Fadiga em combate:
 >   - Ignorar metade do Volume Total (arredondado para baixo) por 1 rodada.
 >   - Ignorar a Penalidade de Armadura (PA) por 1 rodada.
 >   - Ignorar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] ativa por 1 rodada.
@@ -382,7 +382,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🛡️ DEFLEXÃO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Recupera o design **Def** das armas equipadas — +1 de defesa de combate (mesmo que já tenha atacado com elas no turno). Escudos passam a atuar como _Obstáculos_ contra ataques de Pontaria.
+> - **Efeito:** Recupera o design **[[sistemas/resolucao-de-cenas/armas#design-especial-por-último|Def]]** das armas equipadas — +1 de defesa de combate (mesmo que já tenha atacado com elas no turno). Escudos passam a atuar como _Obstáculos_ contra ataques de Pontaria.
 >
 > ### 🛡️ BLOQUEIO
 >
@@ -400,19 +400,19 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > [!note]- <span id="ataque"></span>🗡️ Ataque
 > ### Fórmula de Dano
 >
-> Arma é objeto; quem tem dano é o **ataque**. A mesma arma tem danos diferentes em ataques diferentes, e os valores de cada ataque — DnA, Cruel, Crítico, Penetrante, Estilhaçador e Rápido — vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
+> Arma é objeto; quem tem dano é o **ataque**. A mesma arma tem danos diferentes em ataques diferentes, e os valores de cada ataque — [[sistemas/resolucao-de-cenas/armas#dna|DnA]], [[sistemas/resolucao-de-cenas/armas#cruel|Cruel]], [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]], [[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]], [[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]] e [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] — vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
 >
 > > [!note] Fórmula de Dano
 > > $$\mathbf{DANO = (DnA \times GS) + DnB}$$
 > >
 > > $$\mathbf{DANO\ LÍQUIDO = DANO - VA\ EFETIVO}$$
 > >
-> > - **Eixo A** — multiplica pelos Graus de Sucesso: o **DnA** do ataque, já com a qualidade e os demais efeitos calculados da arma.
-> > - **Eixo B** — soma direto, é o **DnB**: atributo do atacante, **Cruel** do ataque, **Crítico** do ataque em acerto crítico (4+ GS), bônus da manobra e modificadores situacionais de dano.
+> > - **[[sistemas/resolucao-de-cenas/armas#dna|DnA]]** — multiplica pelos Graus de Sucesso: o DnA do ataque, já com a qualidade e os demais efeitos calculados da arma.
+> > - **DnB** — soma direto: atributo do atacante, **[[sistemas/resolucao-de-cenas/armas#cruel|Cruel]]** do ataque, **[[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]** do ataque em acerto crítico (4+ GS), bônus da manobra e modificadores situacionais de dano.
 > > - **GS (Graus de Sucesso):** sucessos da rolagem de Ataque acima da [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] do alvo.
-> > - **Atributo do DnB:** Atletismo em ataque de Luta, Agilidade em ataque de Pontaria. O design Acuidade troca o atributo do dano para Agilidade.
-> > - **VA efetivo:** o Valor de Armadura (VA) do alvo reduzido pelo **Penetrante** do ataque.
-> > - **Estilhaçador:** o ataque reduz o VA do alvo pelo seu Estilhaçador, conforme a manobra usada.
+> > - **Atributo do DnB:** Atletismo em ataque de Luta, Agilidade em ataque de Pontaria. O design [[sistemas/resolucao-de-cenas/armas#design-especial-por-último|Acuidade]] troca o atributo do dano para Agilidade.
+> > - **VA efetivo:** o Valor de Armadura (VA) do alvo reduzido pelo **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do ataque.
+> > - **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]:** o ataque reduz o VA do alvo pelo seu Estilhaçador, conforme a manobra usada.
 >
 > #### Dano: Tamanho e Porte (TP)
 >
@@ -460,21 +460,21 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Golpe com duas mãos. Abandona B de precisão na rolagem, sem limite, e soma a graduação em **Força ao DnB por B abandonado**.
->   - Aplica o **Estilhaçador** do ataque, reduzindo o VA do alvo.
+>   - Aplica o **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque, reduzindo o VA do alvo.
 >   - Variantes por poder ou qualidade trocam a especialidade somada: o golpe acrobático abandona B e soma Acrobacia.
 >
 > ### 🗡️ QUEBRAR OBJETO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Manobra que mira o objeto como alvo. Vale para objeto solto, arma e traje vestido — rasgar a roupa, arrancar um pedaço da armadura com as mãos.
->   - A Durabilidade do objeto atua como DC, Saúde e VA dele. O **Estilhaçador** do ataque soma contra a Durabilidade.
+>   - A [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] do objeto atua como DC, Saúde e VA dele. O **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque soma contra a Durabilidade.
 >   - O objeto é destruído ao ter a Durabilidade reduzida a Zero.
 >
 > ### 🗡️ ATAQUE PRECISO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Designa uma área anatômica específica ou fenda na armadura. Sacrifica Graus de Sucesso (GS) do Dano para restringir a absorção do alvo:
->   - **-1 GS:** Aplica o **Penetrante** do ataque contra o VA do alvo.
+>   - **-1 GS:** Aplica o **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do ataque contra o VA do alvo.
 >   - **-2 GS:** O alvo fica impossibilitado de reduzir o dano utilizando a barra de Saúde.
 >   - **-3 GS:** O alvo só pode reduzir o dano utilizando a barra de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]].
 >
@@ -483,7 +483,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Executa um ataque de Ação Secundária guardando dados, bônus e penalidades para um segundo ataque imediato realizado com OUTRA arma equipada.
 >   - O segundo ataque não pode ter diferença maior que 1D, 1B e -1 F F F em relação ao primeiro.
->   - Cada instância ganha **+Rápido B**, o Rápido do ataque calculado em [[sistemas/resolucao-de-cenas/armas|Armas]]. Rápido negativo perde B por instância.
+>   - Cada instância ganha **+[[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] B**, o Rápido do ataque calculado em [[sistemas/resolucao-de-cenas/armas|Armas]]. Rápido negativo perde B por instância.
 >
 > ### 🗡️ AGARRAR
 >
@@ -512,7 +512,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### 🗡️ ATAQUE DESAJEITADO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Realiza um ataque aplicando o dobro de [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] do ataque (ou -1B se o Treinamento for 0).
+> - **Efeito:** Realiza um ataque aplicando o dobro de [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] do ataque (ou -1B se o [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] for 0).
 >
 > ### 🗡️ ATAQUE CURTO
 >
@@ -553,7 +553,7 @@ Combate se resolve por tipo de ação, nesta ordem: Turno e Economia de Ações,
 > ### Barra de Lesões (Vigor - 1)
 >
 > - Representa fraturas expostas, hemorragias graves e danos a órgãos vitais.
-> - Cada Lesão reduz **uma quantidade de Dano Líquido igual à graduação inteira de Vigor** do personagem (proporção 1:Vigor).
+> - Cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] reduz **uma quantidade de Dano Líquido igual à graduação inteira de Vigor** do personagem (proporção 1:Vigor).
 > - **Penalidade Severa:** Cada Lesão ativa impõe **-1D em TODOS os testes ativos** e **-4 em todos os valores passivos** de Atributos e Especialidades.
 > - **Morte:** Ao acumular uma quantidade de Lesões igual à sua graduação no atributo **Vigor**, o personagem **MORRE IMEDIATAMENTE**.
 > - **Remoção:** Ferimentos e Lesões são removidos pela regra de [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]] — repouso, atividade, Pontos de Cura e cuidados médicos.
