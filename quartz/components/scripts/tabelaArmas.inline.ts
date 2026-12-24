@@ -307,7 +307,7 @@ function setupBoxesArmas() {
     .addEventListener("click", () => boxes.forEach((b) => (b.open = false)))
   const abrirDestino = () => {
     const id = decodeURIComponent(location.hash.slice(1))
-    const alvo = id && document.getElementById(id)
+    const alvo = id ? document.getElementById(id) : null
     const box = alvo?.closest("details.armas-box") as HTMLDetailsElement | null
     if (box) {
       box.open = true
