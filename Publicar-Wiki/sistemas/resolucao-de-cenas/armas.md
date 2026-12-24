@@ -91,6 +91,7 @@ comuns, e o resto é cálculo ou design especial.
 > vem por último: primeiro o que é comum a todas, depois o design
 > corrige o que sair fora do esperado.
 >
+
 > [!note]- <span id="o-ataque-características-calculadas"></span>O ataque: características calculadas
 >
 > Cada especialidade de E é um ataque, com valores próprios calculados a
@@ -174,6 +175,7 @@ comuns, e o resto é cálculo ou design especial.
 > especialidade somada — golpe acrobático abandona B e soma Acrobacia.
 > Sem limite de B abandonado: o custo é o ataque ficar mais difícil de acertar.
 >
+
 > [!note]- <span id="montagem-com-design-especial"></span>Montagem com design especial
 >
 > Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido. O seletor de qualidade abaixo dos filtros vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
@@ -220,6 +222,7 @@ comuns, e o resto é cálculo ou design especial.
 >
 > </div>
 >
+
 > [!note]- <span id="design-especial-por-último"></span>Design especial (por último)
 >
 > Características únicas de cada arma entram aqui, corrigindo o que a montagem comum deixar fora do esperado. Arma maleável de contusão é tudo ou nada de propósito: no golpe perfeito, toda a velocidade vai no alvo.
@@ -237,6 +240,7 @@ comuns, e o resto é cálculo ou design especial.
 > - **Exótica:** +1 T, sem aumentar DnA nem Crí; a perícia de uso é outra.
 > - **Condição:** o ataque impõe a condição indicada em vez de dano; os valores da tabela são a referência do ataque para acertar e resistir.
 >
+
 > [!note]- <span id="pontaria-categorias-pesquisadas-etapa-2"></span>Pontaria: categorias pesquisadas (Etapa 2)
 >
 > Arco, besta e zarabatana, e as armas de fogo por categoria — pistola leve/ocultável, pistola pesada/revólver, SMG, rifle de assalto, shotgun (slug e cartucho), rifle de precisão, metralhadora leve, lança-granadas, granadas (fragmentação, fumaça, flash e gás), taser de disparo, arma de rede/cola, tranquilizante, lança-chamas, railgun/arma de energia, microwaver/PEM, sônica e ácido/paintball — entram na Etapa 2, com os valores calculados pelo mesmo modelo: categoria e modo definem o ataque, o modelo é a pele, e arma não-letal impõe condição.
