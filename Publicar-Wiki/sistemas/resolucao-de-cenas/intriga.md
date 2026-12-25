@@ -139,7 +139,7 @@ aliases:
 > * **Teste:** `Persuasão ou Manipulação + Empatia` vs. Dificuldade Situacional de Sinergia (Rotineiro 6 a Muito Difícil 18).
 > * **Função:** Abre mão de agir para conceder bônus diretos a um aliado na cena.
 > * **Resultados por GS:**
->   * <span class="gs-fc">Falha Crítica:</span> $-2B$ nas Manobras do aliado até o fim da intriga.
+>   * <span class="gs-fc">Falha Crítica:</span> $-2B$ nas Manobras do aliado até o fim da cena de intriga.
 >   * <span class="gs-1">1 GS:</span> Soma metade da graduação em Persuasão/Manipulação (arredondado para baixo) por GS nas rolagens do aliado.
 >   * <span class="gs-2">2 GS:</span> $+1B$ de Apoio para cada graduação que você possuir na especialidade utilizada pelo aliado.
 >   * <span class="gs-3">3 GS:</span> O interlocutor passa a ser afetado pelo menor [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] da dupla.
@@ -149,7 +149,7 @@ aliases:
 > * **Teste:** `Atletismo + Força` vs. `Passivo de Coragem`.
 > * **Função:** Intimidação física ostensiva. Substitui atributos de Influência pelo **DnA do ataque** da arma empunhada.
 > * **Resultados por GS:**
->   * <span class="gs-fc">Falha Crítica:</span> $-1B$ até o final da intriga.
+>   * <span class="gs-fc">Falha Crítica:</span> $-1B$ até o fim da cena de intriga.
 >   * <span class="gs-f">Falha:</span> Sem efeito.
 >   * <span class="gs-1">1 GS:</span> Um grande machado é também um grande argumento. Você pode usar o DnA do ataque como Influência das Manobras que você utilizar.
 >   * <span class="gs-2">2 GS:</span> Quanto mais próximo do perigo, pior. Some seu DnA do ataque nos testes de Persuasão/Manipulação, mas a partir do alcance da sua arma, receba $-1$ para cada metro de distância do oponente (mín. 0).
@@ -160,7 +160,7 @@ aliases:
 > * **Teste:** `Status + Criação` vs. `Defesa de Intriga (DI)`.
 > * **Função:** Utiliza polidez e protocolo para anular o [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|Valor de Postura (VP)]] do alvo.
 > * **Resultados por GS:**
->   * <span class="gs-fc">Falha Crítica:</span> $-1B$ até o fim da intriga.
+>   * <span class="gs-fc">Falha Crítica:</span> $-1B$ até o fim da cena de intriga.
 >   * <span class="gs-1">1 GS:</span> Ignora 1 ponto de [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Permite *Intriga Rápida com Status*.
 >   * <span class="gs-2">2 GS:</span> Ignora 2 pontos de [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Recebe [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]] no comum.
 >   * <span class="gs-3">3 GS:</span> Ignora 3 pontos de [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do oponente. Ignora a Astúcia na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|DI]] do interlocutor.
