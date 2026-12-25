@@ -117,7 +117,7 @@ const BASE: Record<
   Arremesso: { dna: 3, cru: 2, cri: 6, pen: 6, estV: 0, t: 1 },
 };
 function calcular(arma: Arma, spec: string, q: number, maosSel: number) {
-  const maos = arma.a === 0 ? 1 : arma.a === 3 ? 2 : maosSel;
+  const maos = arma.v + arma.a >= 4 ? 2 : maosSel;
   const b = BASE[spec];
   const e = arma.specs.filter((x) => x !== "Arremesso").length;
   let t = Math.max(0, e - 1 + b.t);
@@ -203,12 +203,12 @@ function setupTabelaArmas() {
       </select></label>
     <label class="ux-filtro-rotulo">Empunhadura
       <select class="ux-filtro-categoria" data-ta-maos>
-        <option value="2" selected>2 mãos quando pode</option><option value="1">1 mão</option>
+        <option value="2" selected>2 mãos (obrigatório se V+A ≥ 4)</option><option value="1">1 mão (2 se V+A ≥ 4)</option>
       </select></label>
     <label class="ux-filtro-rotulo">Filtro de mãos
       <select class="ux-filtro-categoria" data-ta-filtro-maos>
-        <option value="">Todas</option><option value="1">Só 1 mão (A0)</option>
-        <option value="2">Só 2 mãos (A3)</option><option value="ambas">1 ou 2 mãos (A1–A2)</option>
+        <option value="">Todas</option><option value="1">1 ou 2 mãos (V+A &lt; 4)</option>
+        <option value="2">Só 2 mãos obrigatório (V+A ≥ 4)</option>
       </select></label>
     <button type="button" class="ux-filtro-limpar" data-ta-limpar>Limpar filtros</button>`;
   const tabela = document.createElement("table");
@@ -226,11 +226,7 @@ function setupTabelaArmas() {
         (!estado.busca || norm(a.nome).includes(norm(estado.busca))) &&
         (!estado.spec || a.specs.includes(estado.spec)) &&
         (!estado.filtroMaos ||
-          (estado.filtroMaos === "1"
-            ? a.a === 0
-            : estado.filtroMaos === "2"
-              ? a.a === 3
-              : a.a === 1 || a.a === 2)),
+          (estado.filtroMaos === "2" ? a.v + a.a >= 4 : a.v + a.a < 4)),
     ).map((a) => {
       const spec =
         estado.spec && a.specs.includes(estado.spec)
