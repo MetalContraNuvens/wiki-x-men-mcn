@@ -18,6 +18,8 @@ O distrito nasceu como o "Projeto Pacífica" da Coronado Partnership — [[facco
 
 A infraestrutura é inteiramente baseada em "gatos" de eletricidade e sistemas de água por gravidade, mantidos coletivamente pelas milhares de famílias da diáspora. A economia é cinza, girando em torno da Feira Noturna, e a manutenção do bairro é coletiva.
 
+![Feira Noturna de Pacífica](../imagens/locais/pacifica/feira-noturna.jpg)
+
 O epicentro social é o Centro Educacional Toussaint, o CET: uma escola de ponta que sofreu cortes orçamentários terminais, mas continua operando, com o pátio onde a comunidade se reúne ([[sessoes/2a-temporada/s02e25|S02E25]]).
 
 ![Centro Educacional Toussaint](../imagens/locais/pacifica/centro-educacional-toussant.jpg)
