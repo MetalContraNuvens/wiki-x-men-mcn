@@ -116,8 +116,15 @@ const BASE: Record<
   Corte: { dna: 3, cru: -2, cri: 4, pen: 9, estV: 3, t: 0 },
   Arremesso: { dna: 3, cru: 2, cri: 6, pen: 6, estV: 0, t: 1 },
 };
+function categoriaMaos(arma: Arma): number {
+  const a = arma.design.includes("Maleável") ? 0 : arma.a;
+  if (arma.v === 0 && a === 0) return 1;
+  if (a >= 2 || arma.v + a >= 3) return 2;
+  return 1.5;
+}
 function calcular(arma: Arma, spec: string, q: number, maosSel: number) {
-  const maos = arma.v + arma.a >= 4 ? 2 : maosSel;
+  const categoria = categoriaMaos(arma);
+  const maos = categoria === 1.5 ? maosSel : categoria;
   const b = BASE[spec];
   const e = arma.specs.filter((x) => x !== "Arremesso").length;
   let t = Math.max(0, e - 1 + b.t);
@@ -129,7 +136,7 @@ function calcular(arma: Arma, spec: string, q: number, maosSel: number) {
   return {
     vFinal: Math.max(0, arma.v + (1 - q)),
     t: tExibido,
-    maos,
+    maos: categoria,
     dna: b.dna + t + (q - 1) + (maos === 2 ? 2 : 0),
     cru:
       (b.cru + (2 * vEf - 2) + 2 * arma.a) /
@@ -203,12 +210,12 @@ function setupTabelaArmas() {
       </select></label>
     <label class="ux-filtro-rotulo">Empunhadura
       <select class="ux-filtro-categoria" data-ta-maos>
-        <option value="2" selected>2 mãos (obrigatório se V+A ≥ 4)</option><option value="1">1 mão (2 se V+A ≥ 4)</option>
+        <option value="2" selected>2 mãos nas de 1,5</option><option value="1">1 mão nas de 1,5</option>
       </select></label>
     <label class="ux-filtro-rotulo">Filtro de mãos
       <select class="ux-filtro-categoria" data-ta-filtro-maos>
-        <option value="">Todas</option><option value="1">1 ou 2 mãos (V+A &lt; 4)</option>
-        <option value="2">Só 2 mãos obrigatório (V+A ≥ 4)</option>
+        <option value="">Todas</option><option value="1">Só 1 mão</option>
+        <option value="1.5">Só 1,5 mãos</option><option value="2">Só 2 mãos</option>
       </select></label>
     <button type="button" class="ux-filtro-limpar" data-ta-limpar>Limpar filtros</button>`;
   const tabela = document.createElement("table");
@@ -226,7 +233,7 @@ function setupTabelaArmas() {
         (!estado.busca || norm(a.nome).includes(norm(estado.busca))) &&
         (!estado.spec || a.specs.includes(estado.spec)) &&
         (!estado.filtroMaos ||
-          (estado.filtroMaos === "2" ? a.v + a.a >= 4 : a.v + a.a < 4)),
+          categoriaMaos(a) === Number(estado.filtroMaos)),
     ).map((a) => {
       const spec =
         estado.spec && a.specs.includes(estado.spec)
@@ -272,7 +279,7 @@ function setupTabelaArmas() {
             : spec;
         tr.innerHTML = `<td><strong>${a.nome}</strong></td><td>${seletor}</td>
           <td>V${v.vFinal}/A${a.a}/T${v.t}</td><td>${v.dna}</td><td>${sinal(v.cru)}</td><td>${sinal(v.cri)}</td>
-          <td>${sinal(v.pen)}</td><td>${sinal(v.est)}</td><td>${sinal(v.rap)}</td><td>${v.maos}</td><td>${designHtml(a.design)}</td>`;
+          <td>${sinal(v.pen)}</td><td>${sinal(v.est)}</td><td>${sinal(v.rap)}</td><td>${String(v.maos).replace(".", ",")}</td><td>${designHtml(a.design)}</td>`;
         return tr;
       }),
     );
