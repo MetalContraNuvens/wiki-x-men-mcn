@@ -551,6 +551,8 @@ const UX_PAGINAS_COM_FILTRO: Record<string, string> = {
   "sistemas/resolucao-de-cenas/combate":
     "sistemas/resolucao-de-cenas/combate",
   "sistemas/resolucao-de-cenas/armas": "sistemas/resolucao-de-cenas/armas",
+  "sistemas/resolucao-de-cenas/intriga":
+    "sistemas/resolucao-de-cenas/intriga",
 };
 
 function uxSlugPagina(): string {
@@ -602,13 +604,17 @@ function uxColetarItens(artigo: HTMLElement, slug: string): UxItemFiltro[] {
     });
     return itens;
   }
-  // Lista de Desvantagens, Combate e Armas (#699): cada h3 é um item, com os irmãos seguintes
+  // Lista de Desvantagens, Combate, Armas e Intriga (#699/#704): cada h3 é um item, com os irmãos seguintes
   // até o próximo h2/h3.
   artigo.querySelectorAll<HTMLElement>("h2, h3").forEach((el) => {
     if (el.tagName === "H2") {
       categoria = (el.textContent ?? "").trim();
       return;
     }
+    const grupo = el.closest(".callout");
+    const tituloGrupo = grupo
+      ?.querySelector(".callout-title-inner, .callout-title")
+      ?.textContent?.trim();
     const elementos = [el];
     let texto = el.textContent ?? "";
     let seguinte = el.nextElementSibling as HTMLElement | null;
@@ -617,7 +623,7 @@ function uxColetarItens(artigo: HTMLElement, slug: string): UxItemFiltro[] {
       texto += ` ${seguinte.textContent ?? ""}`;
       seguinte = seguinte.nextElementSibling as HTMLElement | null;
     }
-    itens.push({ elementos, texto, categoria });
+    itens.push({ elementos, texto, categoria: tituloGrupo || categoria });
   });
   return itens;
 }

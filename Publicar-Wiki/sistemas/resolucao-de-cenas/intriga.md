@@ -7,10 +7,9 @@ aliases:
   - "sistemas/resolução-de-cenas/intriga"
 ---
 
----
+Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e Fluxo da Cena]], [[#tratamento-e-valor-de-postura-vp|Tratamento e Valor de Postura]], [[#defesas-da-intriga-e-tolerância-psíquica|Defesas]], [[#proximidade-emocional-e-escolha-de-perícia|Proximidade Emocional]], [[#tipos-de-iniciativa|Iniciativa]], [[#manobras-de-intriga|Manobras]], [[#modalidades-especiais-de-intriga|Modalidades Especiais]], [[#regras-complementares-e-idiomas|Regras Complementares]] e [[#matriz-de-traços-de-personalidade|Traços de Personalidade]]. Cada etapa fica recolhida num grupo azul; clique no grupo para abrir, ou num link interno para ir direto à seção já expandida. Use o filtro no topo da página para achar uma manobra ou regra sem rolar a página inteira.
 
-> [!note]- ESTRUTURA GERAL E FLUXO DA CENA
->
+> [!note]- <span id="estrutura-geral-e-fluxo-da-cena"></span>🎭 Estrutura Geral e Fluxo da Cena
 > Toda cena de interação interpessoal, conflito político ou negociação entre personagens possui uma dimensão narrativa/interpretativa e uma dimensão mecânica/sistêmica. A aplicação das regras visa resolver os impasses operacionais mantendo a imersão do jogo.
 >
 > ```
@@ -23,17 +22,13 @@ aliases:
 >
 > 1. **Introdução:** Os personagens são apresentados e descritos quanto às suas vestimentas, postura física, linguagem corporal e expressões iniciais.
 > 2. **Diálogo:** Interação interpretativa livre entre os interlocutores até o encerramento da cena ou ocorrência de um **Impasse**. O Narrador avalia a intenção, a estratégia e a Proximidade Emocional adotada.
-> 3. **Intriga:** Inicia-se mediante um **Impasse** ou ao término natural do Diálogo. O Narrador estabelece a duração da intriga (geralmente de **2 a 5 turnos**), determina a **Proximidade Emocional** e o **Tratamento** oferecido, e os jogadores rolam suas **Iniciativas** e **Manobras**.
+> 3. **Intriga:** Inicia-se mediante um **Impasse** ou ao término natural do Diálogo. O Narrador estabelece a duração da intriga (geralmente de **2 a 5 turnos**), determina a **Proximidade Emocional** e o [[#tratamento-e-valor-de-postura-vp|**Tratamento**]] oferecido, e os jogadores rolam suas [[#tipos-de-iniciativa|**Iniciativas**]] e [[#manobras-de-intriga|**Manobras**]].
 >
-> **Impasse:** Ocorre quando se torna inviável prosseguir com a interpretação pura sem antes definir sistematicamente as consequências de influência e impacto psicológico entre as partes.
+> **Impasse:** Ocorre quando se torna inviável prosseguir com a interpretação pura sem antes definir sistematicamente as consequências de [[#manobras-de-intriga|influência]] e impacto psicológico entre as partes.
 >
-> ---
 >
 
-> [!note]- <span id="tratamento-e-valor-de-postura-vp"></span>TRATAMENTO E VALOR DE POSTURA (VP)
->
->
->
+> [!note]- <span id="tratamento-e-valor-de-postura-vp"></span>🗣️ Tratamento e Valor de Postura (VP)
 > O tom percebido durante a fase de Diálogo converte-se no **Tratamento** mecânico da intriga. Ele estabelece o **Valor de Postura (VP)** do personagem, atuando como uma proteção passiva (análoga à armadura física em [[sistemas/resolucao-de-cenas/combate|combate]]) derivada do grau de cortesia e formalidade da interação.
 >
 > ### Tabela de Níveis de Tratamento
@@ -52,24 +47,19 @@ aliases:
 >
 > Qualquer **Influência** (dano psíquico) aplicada por uma Manobra só reduz a **[[sistemas/resolucao-de-cenas/intriga#compostura|Compostura]]** do alvo na quantidade em que **exceder** o seu Valor de Postura (VP).
 >
-> ---
 >
 >
 >
 
-> [!note]- DEFESAS DA INTRIGA E TOLERÂNCIA PSÍQUICA
->
->
->
+> [!note]- <span id="defesas-da-intriga-e-tolerância-psíquica"></span>🛡️ Defesas da Intriga e Tolerância Psíquica
 > ### Defesa de Intriga (DI)
 >
-> A **Defesa de Intriga (DI)** representa a dificuldade passiva que o oponente precisa superar em um teste de Manobra para infligir Influência.
+> A **Defesa de Intriga (DI)** representa a dificuldade passiva que o oponente precisa superar em um teste de [[#manobras-de-intriga|Manobra]] para infligir [[#manobras-de-intriga|Influência]].
 >
 > $$\mathbf{DI = Astúcia + Percepção + Status + Situacional}$$
 >
 > - **Modificador Situacional:** Varia conforme a adequação do local, vestimenta ou contexto (geralmente $+3$ para inadequado, $+6$ para grande peso, $+12$ para totalmente inapropriado).
 >
-> ---
 >
 > ### Compostura
 >
@@ -80,7 +70,6 @@ aliases:
 > - **Perda de Compostura:** Quando a Influência de um ataque excede o [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do alvo, a Compostura é reduzida pelo valor excedente.
 > - **Derrota em Intriga:** Quando a Compostura chega a **zero (0)**, o personagem é derrotado e sofre os efeitos dos **Níveis de Efetividade da Intriga ([[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]])**. A Compostura não atinge valores negativos e retorna ao total após a resolução das consequências.
 >
-> ---
 >
 > ### Frustração
 >
@@ -92,7 +81,6 @@ aliases:
 > - **Limite Extremo:** Se a Frustração acumulada exceder a graduação em Vontade, o personagem é derrotado imediatamente e recebe um **[[sistemas/defeitos/lista-de-desvantagens|Defeito permanente]]**.
 > - **Recuperação:** A Frustração é removida ao final de um turno de intriga ou combate em que o jogador interprete devidamente seu Vício/Virtude ou declare uma ação prolongada de descanso.
 >
-> ---
 >
 > ### Níveis de Efetividade da Intriga (NEI)
 >
@@ -105,14 +93,12 @@ aliases:
 >
 > **Obrigatoriedade Interpretativa:** Ao aceitar um NEI, o jogador fica estritamente vinculado à consequência da Manobra. O descumprimento ou má interpretação das obrigações do NEI autoriza o Narrador a impor pontos de [[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]] adicionais na narrativa.
 >
-> ---
 >
 >
 >
 
-> [!note]- PROXIMIDADE EMOCIONAL E ESCOLHA DE PERÍCIA
->
-> A **Proximidade Emocional** equivale ao "deslocamento" em intriga. Ela dita se o teste da Manobra utilizará a perícia **Persuasão** ou **Manipulação**.
+> [!note]- <span id="proximidade-emocional-e-escolha-de-perícia"></span>💞 Proximidade Emocional e Escolha de Perícia
+> A **Proximidade Emocional** equivale ao "deslocamento" em intriga. Ela dita se o teste da [[#manobras-de-intriga|Manobra]] utilizará a perícia **Persuasão** ou **Manipulação**.
 >
 > | Passo | Estado Emocional | Perícia Exigida | Descrição da Proximidade |
 > | :---: | :--- | :---: | :--- |
@@ -126,13 +112,9 @@ aliases:
 >
 > **Nota de Sistema:** A perícia **Manipulação** representa o uso de distância psíquica e manobras indiretas, não se limitando a mentiras ou desonestidade.
 >
-> ---
 >
 
-> [!note]- TIPOS DE INICIATIVA
->
->
->
+> [!note]- <span id="tipos-de-iniciativa"></span>🚦 Tipos de Iniciativa
 > O teste ativo de Iniciativa estabelece a ordem dos Turnos de Intriga. O resultado do teste e a Dificuldade superada concedem bônus ou efeitos táticos adicionais.
 >
 > ### Apoiar
@@ -147,14 +129,14 @@ aliases:
 >
 > ### <span id="coagir"></span>Coação
 > * **Teste:** `Atletismo + Força` vs. `Passivo de Coragem`.
-> * **Função:** Intimidação física ostensiva. Substitui atributos de Influência pelo **DnA do ataque** da arma empunhada.
+> * **Função:** Intimidação física ostensiva. Substitui atributos de Influência pelo **[[sistemas/resolucao-de-cenas/armas#dna|DnA do ataque]]** da arma empunhada.
 > * **Resultados por GS:**
 >   * <span class="gs-fc">Falha Crítica:</span> $-1B$ até o fim da cena de intriga.
 >   * <span class="gs-f">Falha:</span> Sem efeito.
->   * <span class="gs-1">1 GS:</span> Um grande machado é também um grande argumento. Você pode usar o DnA do ataque como Influência das Manobras que você utilizar.
+>   * <span class="gs-1">1 GS:</span> Um grande machado é também um grande argumento. Você pode usar o [[sistemas/resolucao-de-cenas/armas#dna|DnA]] do ataque como [[#manobras-de-intriga|Influência]] das Manobras que você utilizar.
 >   * <span class="gs-2">2 GS:</span> Quanto mais próximo do perigo, pior. Some seu DnA do ataque nos testes de Persuasão/Manipulação, mas a partir do alcance da sua arma, receba $-1$ para cada metro de distância do oponente (mín. 0).
 >   * <span class="gs-3">3 GS:</span> Os brutamontes podem oprimir os pequenos. Você pode fazer uma *Intriga Rápida com Atletismo*.
->   * <span class="gs-4">4 GS:</span> Seu oponente treme tanto que se perde nas palavras. Receba $+1\text{ DI}$ para cada ponto de VA que recebeu.
+>   * <span class="gs-4">4 GS:</span> Seu oponente treme tanto que se perde nas palavras. Receba $+1\text{ DI}$ para cada ponto de [[sistemas/resolucao-de-cenas/combate#barras-de-vida-e-lesões|VA]] que recebeu.
 >
 > ### Etiqueta
 > * **Teste:** `Status + Criação` vs. `Defesa de Intriga (DI)`.
@@ -239,25 +221,19 @@ aliases:
 >   * <span class="gs-3">3 GS:</span> $-2$ Turnos na intriga.
 >   * <span class="gs-4">4 GS:</span> $-3$ Turnos na intriga (encerra a intriga imediatamente se os turnos chegarem a 0).
 >
-> ---
 >
 > ### Mecânica de Intriga Rápida
 > Quando a superioridade de um Atributo entre os interlocutores for igual ou superior a **3 graduações** e a consequência não interferir em acordos históricos vitais, o alvo vulnerável inicia a intriga com apenas **1 de [[sistemas/resolucao-de-cenas/intriga#compostura|Compostura]]**. A disputa é resolvida em uma **única rolagem de Manobra**.
 >
-> ---
 >
 >
 >
 
-> [!note]- <span id="manobras-de-intriga"></span>MANOBRAS DE INTRIGA
->
->
->
+> [!note]- <span id="manobras-de-intriga"></span>🎯 Manobras de Intriga
 >  As Manobras representam os ataques dialéticos direcionados à [[sistemas/resolucao-de-cenas/intriga#compostura|Compostura]] do oponente. A Influência básica é calculada multiplicando a graduação do **Atributo de Influência** da Manobra pelos **[[sistemas/resolucao-de-cenas/testes#graus-de-sucesso-gs|Graus de Sucesso]] (GS)** obtidos no teste.
 >
 > $$\mathbf{Influ\hat{e}ncia = Atributo_{Influ\hat{e}ncia} \times GS}$$
 >
-> ---
 >
 > ### Barganha
 > * **Atributo de Influência:** **Astúcia**
@@ -274,7 +250,6 @@ aliases:
 >   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um bom negócio; persistirá na transação apesar de reveses menores.
 >   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Considera um negócio excelente; justifica o acordo por motivos além dos citados na negociação.
 >
-> ---
 >
 > ### Charme
 > * **Atributo de Influência:** **Persuasão**
@@ -291,7 +266,6 @@ aliases:
 >   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Apazigua nervosismo, ignora ofensas graves ou desiste de iniciar um combate; acompanha-o por 1 dia.
 >   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Apazigua fúria cega e desenvolve afeto duradouro; interpreta ofensas como brincadeira e acompanha-o por até 1 semana.
 >
-> ---
 >
 > ### Convencer
 > * **Atributo de Influência:** **Astúcia**
@@ -308,7 +282,6 @@ aliases:
 >   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Aceita a tese integralmente; mantém a posição até que cada ponto seja desconstruído.
 >   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Apoia a posição ostensivamente e concede auxílio mesmo em pontos além dos debatidos na intriga.
 >
-> ---
 >
 > ### Incitar
 > * **Atributo de Influência:** **Vontade**
@@ -325,7 +298,6 @@ aliases:
 >   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Atua com grande esforço pessoal, aceitando riscos moderados.
 >   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Atua com empenho total, custe o que custar, independente dos perigos.
 >
-> ---
 >
 > ### Intimidar
 > * **Atributo de Influência:** **Vontade**
@@ -342,7 +314,6 @@ aliases:
 >   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Paralisado pelo medo; não consegue fugir nem atacar (apenas defende-se se for atacado).
 >   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Paralisado e totalmente indefeso, incapaz de reagir ou prestar auxílio de forma consciente.
 >
-> ---
 >
 > ### Provocar
 > * **Atributo de Influência:** **Percepção**
@@ -359,7 +330,6 @@ aliases:
 >   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Impulsionado a agir em algum momento da semana, aceitando risco elevado (Coragem 15).
 >   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Reage de forma imediata e totalmente irracional até o final do dia.
 >
-> ---
 >
 > ### Seduzir
 > * **Atributo de Influência:** **Manipulação**
@@ -377,15 +347,11 @@ aliases:
 >   * **3 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Entrega-se à atração; reduz o pudor ao nível Informal e aceita riscos moderados até o fim do dia.
 >   * **4 [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]]:** Apaixonado/Descontrolado; atua sob tom Animalesco, pronto para cumprir qualquer exigência até a noite seguinte.
 >
-> ---
 >
 >
 >
 
-> [!note]- MODALIDADES ESPECIAIS DE INTRIGA
->
->
->
+> [!note]- <span id="modalidades-especiais-de-intriga"></span>✉️ Modalidades Especiais de Intriga
 > ### Intriga com Animais
 > Aplicam-se integralmente as regras do sistema padrão, efetuando a substituição dos Atributos e Perícias:
 >
@@ -406,7 +372,6 @@ aliases:
 > | **Difícil (15)** | $3$ ou $4$ |
 > | **Heroica (21)** | $5$ ou mais |
 >
-> ---
 >
 > ### Intriga por Texto
 > Utilizada em comunicações à distância por texto (mensagens, e-mail). O remetente estabelece o Tipo de Iniciativa (**[[sistemas/resolucao-de-cenas/intriga#ponderar|Ponderar]]**, **[[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]]** ou **[[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]]**) e o Tratamento da mensagem com base na sua **Graduação no Idioma**.
@@ -423,7 +388,6 @@ aliases:
 > * **Restrições:** O remetente não pode utilizar Tratamento Animalesco e rola a perícia `Idioma` no lugar de Persuasão/Manipulação.
 > * **Reação do Destinatário:** Ao ler a mensagem, o destinatário pode aceitar a intriga, **[[sistemas/resolucao-de-cenas/intriga#teimar|Teimar]]** para resistir, ou tentar **[[sistemas/resolucao-de-cenas/intriga#sair-da-intriga-iniciar-combate|Sair da Intriga]]** (substituindo Agilidade+Rapidez por `Idioma + Dedicação` contra Dificuldade Desafiadora 9). Se a mensagem possuir o Tratamento adequado, a intriga nunca é reduzida a menos de 1 turno.
 >
-> ---
 >
 > ### Intriga com Fontes Escritas
 > Ocorre quando um personagem estuda uma fonte escrita (livro, artigo, site, revista) para extrair conhecimento. O autor da fonte atua como o interlocutor passivo.
@@ -438,32 +402,25 @@ aliases:
 > * **Falha Crítica:** O leitor absorve conclusões distorcidas transmitidas por uma projeção mental fictícia ("vozes da sua cabeça").
 > * **Bônus de Erudição:** Recebe $+1B$ no teste para cada 2 graduações que possuir no Idioma da fonte.
 >
-> ---
 >
 >
 >
 
-> [!note]- REGRAS COMPLEMENTARES E IDIOMAS
->
+> [!note]- <span id="regras-complementares-e-idiomas"></span>📚 Regras Complementares e Idiomas
 > ### Efeitos de Idioma
 > * **Barreira Linguística:** Se o interlocutor não compreender o idioma utilizado pelo atacante, o atacante sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação e fica impedido de participar de intrigas por Texto ou Fontes Escritas.
 > * **Idioma Natal:** A graduação no idioma natal do personagem equivale à sua graduação total na perícia `Idioma - 1`.
 > * **Bônus de Erudição:** Demonstrar domínio de idiomas acadêmicos ou rituais concede $+1B$ durante toda a intriga para cada 2 graduações no idioma utilizado nos Diálogos.
 >
-> ---
 >
 > ### Memória em Intriga
 > Quando o personagem realiza um teste de **Memória** durante a fase de Diálogo e recorda dados cruciais para a negociação:
 > * **1 GS em Memória:** Concede $+1B$ na Iniciativa ou em todas as Manobras nas quais a informação lembrada seja relevante.
 > * **3+ GS em Memória:** Concede $+1D$ na Iniciativa ou nas Manobras aplicáveis.
 >
-> ---
 >
 
-> [!note]- MATRIZ DE TRAÇOS DE PERSONALIDADE
->
->
->
+> [!note]- <span id="matriz-de-traços-de-personalidade"></span>🧭 Matriz de Traços de Personalidade
 > ### Objetivos e Motivações
 >
 > | Objetivo | Descrição do Objetivo | Motivação | Descrição da Motivação |
@@ -480,7 +437,6 @@ aliases:
 > | **Liberdade** | Viver sem restrições ou amarras externas. | **Independência** | Desejo de autossuficiência e autonomia total. |
 > | **Redenção** | Redimir erros passados através de boas ações. | **Culpa** | Remorso por falhas prévias e busca de perdão. |
 >
-> ---
 >
 > ### Vícios e Virtudes
 >

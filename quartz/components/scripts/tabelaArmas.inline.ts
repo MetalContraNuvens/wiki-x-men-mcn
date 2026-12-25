@@ -373,17 +373,21 @@ const LETRAS: Record<string, string> = {
   TP: "TP — Tamanho e Porte: influencia o dano causado e o recebido.",
   NT: "NT — Nível Tecnológico.",
   PV: "PV — Pontos de Vida / valor do traje conforme a seção.",
+  VP: "VP — Valor de Postura: a Influência só reduz a Compostura no que exceder o VP.",
+  DI: "DI — Defesa de Intriga: Astúcia + Percepção + Status + situacional.",
+  NEI: "NEI — Níveis de Efetividade da Intriga: absorvem a Influência excedente na derrota.",
 };
 function setupLetrasSistema() {
   const slug =
     document.querySelector<HTMLElement>("[data-tabela-armas-marker]")?.dataset
       .slug ?? "";
-  if (!slug.endsWith("combate") && !slug.endsWith("armas")) return;
+  if (!slug.endsWith("combate") && !slug.endsWith("armas") && !slug.endsWith("intriga"))
+    return;
   const artigo = document.querySelector("article");
   if (!artigo || (artigo as HTMLElement).dataset.letrasSistema) return;
   (artigo as HTMLElement).dataset.letrasSistema = "1";
   const padrao =
-    /\b(DnA|DnB|Cru|Crí|Pen|Est|Rap|VA|DC|MOV|GS|TP|NT|PV)\b|\b([EQVAT])(\d)\b|(?<=[\s(=+\-−×/])([EQVAT])(?=[\s,)=+\-−×/])/g;
+    /\b(DnA|DnB|Cru|Crí|Pen|Est|Rap|VA|DC|MOV|GS|TP|NT|PV|VP|DI|NEI)\b|\b([EQVAT])(\d)\b|(?<=[\s(=+\-−×/])([EQVAT])(?=[\s,)=+\-−×/])/g;
   const walker = document.createTreeWalker(artigo, NodeFilter.SHOW_TEXT);
   const nos: Text[] = [];
   while (walker.nextNode()) {
