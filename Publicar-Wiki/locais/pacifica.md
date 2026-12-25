@@ -32,7 +32,7 @@ Antes da [[faccoes/corps/x-corp|X-Corp]], a história dos irmãos [[personagens/
 
 Em casa, Nala ajuda a mãe Marie-Luce a preparar as roupas do brechó para a feira noturna, juntando dinheiro para o remédio sintético do irmão menor, Zuri, doente e dependente de oxigênio. É na feira que ela recebe o bilhete de [[personagens/npcs/bastien-valois|Bastien]], o Phanton, veterano da escola agora ligado aos Les Fantòmes, chamando para um encontro no parque abandonado que a gangue ocupou e reacendeu ([[sessoes/1a-temporada/s01e01|S01E01]], [[sessoes/1a-temporada/s01e02|S01E02]]).
 
-Na feira fica também o quiosque da Madelane — na placa, Madame Laveau —, ao lado da antiga piscina de resort que virou pista de skate ([[sessoes/1a-temporada/s01e01|S01E01]], [[sessoes/1a-temporada/s01e02|S01E02]]).
+Na feira fica também o quiosque da Madelane — na placa, Madame Laveau —, amiga da mãe de Nala e Mael, ao lado da antiga piscina de resort que virou pista de skate ([[sessoes/1a-temporada/s01e01|S01E01]], [[sessoes/1a-temporada/s01e02|S01E02]]).
 
 ![Barraca da Madame Laveau, na Feira Noturna de Pacífica](../imagens/locais/pacifica/barraca-madame-laveaus.jpg)
 
