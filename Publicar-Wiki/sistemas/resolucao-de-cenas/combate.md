@@ -382,7 +382,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > ### 🛡️ <span id="deflexão"></span>DEFLEXÃO
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Recupera o design **[[sistemas/resolucao-de-cenas/armas#design-especial-por-último|Def]]** das armas equipadas — +1 de defesa de combate (mesmo que já tenha atacado com elas no turno). Escudos passam a atuar como _Obstáculos_ contra ataques de Pontaria.
+> - **Efeito:** Recupera o design **[[sistemas/resolucao-de-cenas/armas#design-especial|Def]]** das armas equipadas — +1 de defesa de combate (mesmo que já tenha atacado com elas no turno). Escudos passam a atuar como _Obstáculos_ contra ataques de Pontaria.
 >
 > ### 🛡️ <span id="bloqueio"></span>BLOQUEIO
 >
@@ -409,7 +409,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > > - **[[sistemas/resolucao-de-cenas/armas#dna|DnA]]** — multiplica pelos Graus de Sucesso: o DnA do ataque, já com a qualidade e os demais efeitos calculados da arma.
 > > - **DnB** — soma direto: atributo do atacante, **[[sistemas/resolucao-de-cenas/armas#cruel|Cruel]]** do ataque, **[[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]** do ataque em acerto crítico (4+ GS), bônus da manobra e modificadores situacionais de dano.
 > > - **GS (Graus de Sucesso):** sucessos da rolagem de Ataque acima da [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] do alvo.
-> > - **Atributo do DnB:** Atletismo em ataque de Luta, Agilidade em ataque de Pontaria. O design [[sistemas/resolucao-de-cenas/armas#design-especial-por-último|Acuidade]] troca o atributo do dano para Agilidade.
+> > - **Atributo do DnB:** Atletismo em ataque de Luta, Agilidade em ataque de Pontaria. O design [[sistemas/resolucao-de-cenas/armas#design-especial|Acuidade]] troca o atributo do dano para Agilidade.
 > > - **[[#fórmula-de-dano|VA]] efetivo:** o Valor de Armadura (VA) do alvo reduzido pelo **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do ataque.
 > > - **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]:** o ataque reduz o [[#fórmula-de-dano|VA]] do alvo pelo seu [[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]], conforme a manobra usada.
 >>
@@ -438,7 +438,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > - **Ajudar:** Múltiplos atacantes contra o mesmo alvo. Cada ajudante reduz a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo em valor igual à sua graduação em Luta/Pontaria (até o mínimo de 0).
 > - **Derrubado:** -1B na rolagem de Ataque enquanto estiver jogado no chão.
-> - **[[sistemas/resolucao-de-cenas/armas#design-especial-por-último|Haste]]:** Alvo mais perto que o alcance máximo da haste exige [[#ataque-desajeitado|Ataque Desajeitado]] ou ataque com o bastão da haste.
+> - **[[sistemas/resolucao-de-cenas/armas#design-especial|Haste]]:** Alvo mais perto que o alcance máximo da haste exige [[#ataque-desajeitado|Ataque Desajeitado]] ou ataque com o bastão da haste.
 > - **Furtivo:** +1D no Ataque e ignora a Percepção na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Inimigo Indefeso:** +1D no Ataque e ignora a Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Submerso:** -2D em Luta e -1D em Pontaria (impossível arremessar armas).
