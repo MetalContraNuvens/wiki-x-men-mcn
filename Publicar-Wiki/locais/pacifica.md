@@ -32,6 +32,10 @@ Antes da [[faccoes/corps/x-corp|X-Corp]], a história dos irmãos [[personagens/
 
 Em casa, Nala ajuda a mãe Marie-Luce a preparar as roupas do brechó para a feira noturna, juntando dinheiro para o remédio sintético do irmão menor, Zuri, doente e dependente de oxigênio. É na feira que ela recebe o bilhete de [[personagens/npcs/bastien-valois|Bastien]], o Phanton, veterano da escola agora ligado aos Les Fantòmes, chamando para um encontro no parque abandonado que a gangue ocupou e reacendeu ([[sessoes/1a-temporada/s01e01|S01E01]], [[sessoes/1a-temporada/s01e02|S01E02]]).
 
+Na feira fica também o quiosque da Madelane — na placa, Madame Laveau —, ao lado da antiga piscina de resort que virou pista de skate ([[sessoes/1a-temporada/s01e01|S01E01]], [[sessoes/1a-temporada/s01e02|S01E02]]).
+
+![Barraca da Madame Laveau, na Feira Noturna de Pacífica](../imagens/locais/pacifica/barraca-madame-laveaus.jpg)
+
 Mael, por sua vez, defende o muro da escola das pichações dos Les Fantòmes, seguindo o ensinamento do avô de preservar a escola, e discute com Bastien na feira: para Mael, a escola é território aberto a todos, sem símbolo de gangue. Na mesma noite, Nala sela com Bastien, num beijo na roda-gigante, a promessa do remédio de Zuri — e no dia seguinte Bastien leva um tiro e [[personagens/npcs/ives-lorage|Ives]] assume os Les Fantòmes ([[sessoes/1a-temporada/s01e02|S01E02]], [[sessoes/1a-temporada/s01e04|S01E04]]).
 
 É também de Pacífica que os irmãos saem para o centro no show de [[personagens/npcs/santorua|Santorua]], cuja repressão policial desperta a manifestação do vento de Mael na praça e o coloca sob a proteção de [[personagens/npcs/tritao|Viktor Hale]], o Tritão. Mael decide ficar longe de casa para não atrair os perseguidores para a família, e é Nala quem o encontra e o ajuda a dominar o vento ([[sessoes/1a-temporada/s01e06|S01E06]], [[sessoes/1a-temporada/s01e10|S01E10]]).
