@@ -101,7 +101,7 @@ comuns, e o resto é cálculo ou design especial.
 > Na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Fórmula de Dano]] do Combate, DANO = (DnA × GS) + DnB, onde DnB é o atributo do
 > atacante mais o Cruel. O atributo do dano, por padrão, é Atletismo em ataque de Luta e
 > Agilidade em ataque de Pontaria; Luta e Pontaria são só o teste para
-> acertar. Design pode dizer o contrário: [[#design-especial-por-último|Acuidade]] troca o atributo do
+> acertar. Design pode dizer o contrário: [[#design-especial|Acuidade]] troca o atributo do
 > dano para Agilidade. Dano líquido = DANO − VA efetivo.
 > DnA é teto e precisão; Cruel é piso de trauma. [[#crítico|Crítico]] entra em 4+
 > Graus de Sucesso.
@@ -174,49 +174,46 @@ comuns, e o resto é cálculo ou design especial.
 >
 > Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido. O seletor de qualidade abaixo dos filtros vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final. O seletor de empunhadura troca entre 1 e 2 mãos e recalcula o DnA (+2 só com duas mãos; 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos), e o filtro de mãos mostra só as de 1 mão, só as de 1,5 mãos ou só as de 2 mãos. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
 >
-> Qualidade comum, 2 mãos, para comparar com o modelo antigo. [[#design-especial-por-último|Def]]: +1 defesa de combate. [[#design-especial-por-último|Natural]]: não precisa ser sacada. [[#design-especial-por-último|Maleável]]: conta A0 no cálculo de mãos; +2 T, sem aumentar DnA nem Crí, [[#cruel|Cruel]] pela metade e sem penalidade de T em [[sistemas/resolucao-de-cenas/combate#estrangular|Estrangular]]. [[#design-especial-por-último|Denso]]: Cruel e Est como se V fosse +1. [[#design-especial-por-último|Acuidade]]: atributo do dano é Agilidade. [[#design-especial-por-último|Haste]]: cabo comprido, regra de alvo perto no Combate. [[#design-especial-por-último|Ocultável]], [[#design-especial-por-último|Derrubar]], [[#design-especial-por-último|Retorno]], [[#design-especial-por-último|Exótica]] e [[#design-especial-por-último|Condição]]: ver Design especial.
+> Qualidade comum, 2 mãos, para comparar com o modelo antigo.
 >
 > <div data-tabela-armas>
 >
 > | Arma | Ataque | V/A/T | DnA | Cru | Crí | Pen | Est | Rap | Design |
 > |---|---|---|---|---|---|---|---|---|---|
-> | Punho | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Natural]] |
+> | Punho | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | [[#design-especial\|Natural]] |
 > | Cassetete | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 |  |
-> | Bastão | Contusão | V0/A2/T0 | 4 | +4 | 0 | 0 | 0 | 0 | [[#design-especial-por-último\|Def]], [[#design-especial-por-último\|Haste]] |
-> | Nunchaku | Contusão | V0/A1/T2 | 4 | +1 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Maleável]] |
-> | Corrente | Contusão | V2/A3/T2 | 4 | +5 | 0 | 0 | +8 | -2 | [[#design-especial-por-último\|Maleável]] |
-> | Chicote | Contusão | V0/A3/T2 | 4 | +3 | 0 | 0 | 0 | 0 | [[#design-especial-por-último\|Maleável]] |
-> | Martelo | Contusão | V0/A0/T0 | 2 | +2 | 0 | 0 | +4 | +1 | [[#design-especial-por-último\|Denso]] |
-> | Marreta | Contusão | V2/A1/T0 | 4 | +8 | 0 | 0 | +12 | -1 | [[#design-especial-por-último\|Denso]] |
-> | Escudo | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | [[#design-especial-por-último\|Def]] |
-> | Faca | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Ocultável]] |
-> | Garra | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Natural]] |
+> | Bastão | Contusão | V0/A2/T0 | 4 | +4 | 0 | 0 | 0 | 0 | [[#design-especial\|Def]], [[#design-especial\|Haste]] |
+> | Nunchaku | Contusão | V0/A1/T2 | 4 | +1 | 0 | 0 | 0 | +1 | [[#design-especial\|Maleável]] |
+> | Corrente | Contusão | V2/A3/T2 | 4 | +5 | 0 | 0 | +8 | -2 | [[#design-especial\|Maleável]] |
+> | Chicote | Contusão | V0/A3/T2 | 4 | +3 | 0 | 0 | 0 | 0 | [[#design-especial\|Maleável]] |
+> | Martelo | Contusão | V0/A0/T0 | 2 | +2 | 0 | 0 | +4 | +1 | [[#design-especial\|Denso]] |
+> | Marreta | Contusão | V2/A1/T0 | 4 | +8 | 0 | 0 | +12 | -1 | [[#design-especial\|Denso]] |
+> | Escudo | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | [[#design-especial\|Def]] |
+> | Faca | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | [[#design-especial\|Ocultável]] |
+> | Garra | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | [[#design-especial\|Natural]] |
 > | Chakram | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | Retorno |
 > | Kama | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
 > | Machadinha | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 |  |
 > | Machado | Corte | V2/A1/T0 | 5 | +2 | +4 | +9 | +4 | -1 |  |
-> | Sabre | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | [[#design-especial-por-último\|Acuidade]] |
-> | Wakizashi | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Acuidade]] |
+> | Sabre | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | [[#design-especial\|Acuidade]] |
+> | Wakizashi | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial\|Acuidade]] |
 > | Espada | Corte | V1/A1/T1 | 6 | 0 | +7 | +9 | +2 | 0 |  |
-> | Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial-por-último\|Acuidade]] |
-> | Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | [[#design-especial-por-último\|Desarmar]], [[#design-especial-por-último\|Haste]] |
+> | Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial\|Acuidade]] |
+> | Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | [[#design-especial\|Desarmar]], [[#design-especial\|Haste]] |
 > | Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | Mão livre |
-> | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial-por-último\|Def]] |
-> | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | [[#design-especial-por-último\|Denso]] |
-> | Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | [[#design-especial-por-último\|Ocultável]] |
-> | Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | [[#design-especial-por-último\|Desarmar]], Def |
-> | Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 | [[#design-especial-por-último\|Haste]] |
+> | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial\|Def]] |
+> | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | [[#design-especial\|Denso]] |
+> | Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | [[#design-especial\|Ocultável]] |
+> | Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | [[#design-especial\|Desarmar]], Def |
+> | Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 | [[#design-especial\|Haste]] |
 > | Foice curta | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
-> | Shuriken | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | [[#design-especial-por-último\|Ocultável]] |
-> | Bumerangue | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | Retorno |
+> | Shuriken | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | [[#design-especial\|Ocultável]] |
 > | Motosserra | Corte | V3/A1/T0 | 5 | +6 | +4 | +9 | +8 | -2 | Denso |
-> | Bengala-espada | Perfuração | V0/A1/T0 | 5 | 0 | +6 | +12 | 0 | +1 | Ocultável |
 > | Leque de guerra | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | Def, Ocultável |
 >
 > </div>
 >
-
-> [!note]- <span id="design-especial-por-último"></span>Design especial (por último)
+> <span id="design-especial"></span>
 >
 > Características únicas de cada arma entram aqui, corrigindo o que a montagem comum deixar fora do esperado. Arma maleável de contusão é tudo ou nada de propósito: no golpe perfeito, toda a velocidade vai no alvo.
 >
@@ -233,6 +230,7 @@ comuns, e o resto é cálculo ou design especial.
 > - **Exótica:** +1 T, sem aumentar DnA nem Crí; a perícia de uso é outra.
 > - **Haste:** cabo comprido; alvo mais perto que o alcance máximo da haste segue a regra de [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Haste]] no Combate.
 > - **Condição:** o ataque impõe a condição indicada em vez de dano; os valores da tabela são a referência do ataque para acertar e resistir.
+>
 >
 
 > [!note]- <span id="pontaria-categorias-pesquisadas-etapa-2"></span>Pontaria: categorias pesquisadas (Etapa 2)
