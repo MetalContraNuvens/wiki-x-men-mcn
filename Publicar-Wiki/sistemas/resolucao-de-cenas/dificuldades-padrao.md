@@ -6,7 +6,7 @@ aliases:
   - "sistemas/resolução-de-cenas/dificuldades-padrão"
 ---
 
-Exemplos práticos do que cada nível da [[sistemas/resolucao-de-cenas/testes|escada de dificuldade]] significa para cada especialidade: Automático (0), Fácil (3), Rotineiro (6), Desafiador (9), Formidável (12), Difícil (15), Muito Difícil (18) e Heroico (21). Para dificuldades além do Heroico, veja [[sistemas/resolucao-de-cenas/dificuldade-super-heroica|Dificuldade Super-Heroica]].
+Exemplos práticos do que cada nível da [[sistemas/resolucao-de-cenas/testes|escada de dificuldade]] significa para cada [[sistemas/resolucao-de-cenas/atributos-e-especialidades|especialidade]]: Automático (0), Fácil (3), Rotineiro (6), Desafiador (9), Formidável (12), Difícil (15), Muito Difícil (18) e Heroico (21). Para dificuldades além do Heroico, veja [[sistemas/resolucao-de-cenas/dificuldade-super-heroica|Dificuldade Super-Heroica]].
 
 Células com — indicam que não há registro para aquele nível na tabela de origem.
 
