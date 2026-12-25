@@ -60,12 +60,12 @@ Usado em [[sistemas/resolucao-de-cenas/testes|Testes]] e nas qualidades de [[sis
 ## Cura
 
 - **Diagnóstico** — identificar o que a pessoa tem.
-- **Cuidados** — cuidar de ferida, fratura e trauma.
 - **Farmacologia** — remédio, droga, veneno e doença: o que usar e em que dose.
+- **Cuidados** — cuidar de ferida, fratura e trauma.
 
 Usado em [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
 
-## Enganação
+## Manipulação
 
 - **Atuar** — fingir ser outra pessoa ou sentir o que não sente.
 - **Disfarce** — mudar a aparência para não ser reconhecido.
@@ -79,22 +79,21 @@ Usado em [[sistemas/resolucao-de-cenas/intriga|Intriga]].
 
 Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] (ataque furtivo) e em [[sistemas/resolucao-de-cenas/testes|Testes]] passivos contra Percepção.
 
+## Liderança
+
+- **Estratégia** — planejar a ação do grupo, ler o campo e posicionar cada um.
+- **Coordenar** — comandar o grupo em ação, cada um no seu papel.
+
+Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] e em [[sistemas/resolucao-de-cenas/intriga|Intriga]].
+
 ## Ladinagem
 
 - **Arrombar** — abrir fechadura e cadeado sem a chave.
 - **Contorcionismo** — dobrar o corpo por passagem estreita e sair de amarra.
-- **Escapismo** — soltar-se de corda, algema e amarra.
 - **Furtar** — tirar objeto do bolso e da bolsa sem ser percebido.
 - **Prestidigitação** — mão leve: furtar, plantar, esconder objeto na mão.
 
 Usado em [[sistemas/resolucao-de-cenas/testes|Testes]].
-
-## Liderança
-
-- **Coordenar** — comandar o grupo em ação, cada um no seu papel.
-- **Estratégia** — planejar a ação do grupo, ler o campo e posicionar cada um.
-
-Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] e em [[sistemas/resolucao-de-cenas/intriga|Intriga]].
 
 ## Lidar com Animais
 
@@ -111,15 +110,9 @@ Usado em [[sistemas/qualidades/sociais|Qualidades Sociais]] e em [[sistemas/reso
 
 Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] e em [[sistemas/resolucao-de-cenas/armas|Armas]], onde cada ataque tem seus valores.
 
-## Manipulação
-
-- **Empatia** — ler o que o outro sente e quer.
-- **Provocar** — tirar o outro do sério, forçar reação.
-
-Usado em [[sistemas/resolucao-de-cenas/intriga|Intriga]], como atributo de influência e na defesa.
-
 ## Percepção
 
+- **Empatia** — ler o que o outro sente e quer.
 - **Notar** — perceber o detalhe, o movimento, o que mudou na cena.
 
 Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] (iniciativa) e nos testes passivos de [[sistemas/resolucao-de-cenas/testes|Testes]].
@@ -131,6 +124,7 @@ Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] (iniciativa) e nos test
 - **Convencer** — mudar a opinião do outro com argumento.
 - **Incitar** — mover o outro e a multidão a agir.
 - **Intimidar** — impor medo e respeito pela ameaça.
+- **Provocar** — tirar o outro do sério, forçar reação.
 - **Seduzir** — atrair e prender a atenção do outro.
 
 Usado em [[sistemas/resolucao-de-cenas/intriga|Intriga]], como atributo de influência.
@@ -149,7 +143,7 @@ Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] e em [[sistemas/resoluc
 - **Coletar** — achar água, comida e material na natureza.
 - **Conduzir** — conduzir veículo em estrada e perseguição.
 - **Mecânica** — consertar e manter máquina e veículo.
-- **Orientar-se** — saber onde está e para onde ir sem mapa.
+- **Orientar** — saber onde está e para onde ir sem mapa.
 - **Rastrear** — seguir pegada e rastro de quem passou.
 
 Usado em [[sistemas/resolucao-de-cenas/testes|Testes]].
