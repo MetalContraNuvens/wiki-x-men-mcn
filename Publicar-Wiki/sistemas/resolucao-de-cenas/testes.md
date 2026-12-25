@@ -11,7 +11,7 @@ aliases:
 ## A rolagem básica e o sistema de dificuldade.
 
 1. O jogador declara a ação.
-2. O narrador escolhe o atributo.
+2. O narrador escolhe o [[sistemas/resolucao-de-cenas/atributos-e-especialidades|atributo]].
 3. O narrador determina a Dificuldade.
 4. O jogador rola **dados de teste** em número igual à graduação do atributo, mais os **dados de bônus**.
 5. Rola-se novamente o valores de Rerolls obtidos em cada dado.
