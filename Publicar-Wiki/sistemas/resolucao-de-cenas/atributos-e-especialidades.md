@@ -26,6 +26,7 @@ A graduação do atributo define quantos dados de teste se rola, e a especialida
 
 - **Acrobacia** — saltar, rolar, parkour, cair sem se machucar.
 - **Equilíbrio** — manter-se de pé, andar em superfície estreita ou instável.
+- **Rapidez** — reagir e se mover depressa, agir antes dos outros.
 
 Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] (iniciativa, defesa, deslocamento) e no dano de ataques de [[sistemas/resolucao-de-cenas/armas|Armas]] com design Acuidade.
 
@@ -39,10 +40,12 @@ Usado em [[sistemas/resolucao-de-cenas/testes|Testes]] de investigação e nas q
 
 ## Atletismo
 
+- **Correr** — correr distância e velocidade.
 - **Escalar** — subir parede, corda, estrutura.
 - **Força** — levantar, empurrar, lançar peso.
 - **Nadar** — nadar e se manter na água.
 - **Saltar** — saltar distância e altura.
+- **Voo** — voar e manobrar no ar.
 
 Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] (deslocamento e dano corpo a corpo) e em [[sistemas/resolucao-de-cenas/armas|Armas]].
 
@@ -57,8 +60,8 @@ Usado em [[sistemas/resolucao-de-cenas/testes|Testes]] e nas qualidades de [[sis
 ## Cura
 
 - **Diagnóstico** — identificar o que a pessoa tem.
-- **Tratar Ferimentos** — cuidar de ferida, fratura e trauma.
-- **Tratar Doenças** — cuidar de doença, veneno e infecção.
+- **Cuidados** — cuidar de ferida, fratura e trauma.
+- **Farmacologia** — remédio, droga, veneno e doença: o que usar e em que dose.
 
 Usado em [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
 
@@ -79,22 +82,25 @@ Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] (ataque furtivo) e em [
 ## Ladinagem
 
 - **Arrombar** — abrir fechadura e cadeado sem a chave.
+- **Contorcionismo** — dobrar o corpo por passagem estreita e sair de amarra.
 - **Escapismo** — soltar-se de corda, algema e amarra.
+- **Furtar** — tirar objeto do bolso e da bolsa sem ser percebido.
 - **Prestidigitação** — mão leve: furtar, plantar, esconder objeto na mão.
 
 Usado em [[sistemas/resolucao-de-cenas/testes|Testes]].
 
 ## Liderança
 
+- **Coordenar** — comandar o grupo em ação, cada um no seu papel.
 - **Estratégia** — planejar a ação do grupo, ler o campo e posicionar cada um.
 
 Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] e em [[sistemas/resolucao-de-cenas/intriga|Intriga]].
 
 ## Lidar com Animais
 
-- **Treinar** — ensinar comando e comportamento ao animal.
 - **Cavalgar** — montar e conduzir o animal montado.
-
+- **Encantar** — acalmar e ganhar a confiança do animal.
+- **Treinar** — ensinar comando e comportamento ao animal.
 Usado em [[sistemas/qualidades/sociais|Qualidades Sociais]] e em [[sistemas/resolucao-de-cenas/testes|Testes]].
 
 ## Luta
@@ -120,9 +126,12 @@ Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] (iniciativa) e nos test
 
 ## Persuasão
 
+- **Barganha** — negociar preço, troca e acordo.
 - **Charme** — agradar, encantar, conquistar pela presença.
-- **Encantar** — seduzir e prender a atenção do outro.
+- **Convencer** — mudar a opinião do outro com argumento.
+- **Incitar** — mover o outro e a multidão a agir.
 - **Intimidar** — impor medo e respeito pela ameaça.
+- **Seduzir** — atrair e prender a atenção do outro.
 
 Usado em [[sistemas/resolucao-de-cenas/intriga|Intriga]], como atributo de influência.
 
@@ -138,6 +147,8 @@ Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] e em [[sistemas/resoluc
 
 - **Caçar** — rastrear e abater caça para comer.
 - **Coletar** — achar água, comida e material na natureza.
+- **Conduzir** — conduzir veículo em estrada e perseguição.
+- **Mecânica** — consertar e manter máquina e veículo.
 - **Orientar-se** — saber onde está e para onde ir sem mapa.
 - **Rastrear** — seguir pegada e rastro de quem passou.
 
@@ -153,6 +164,7 @@ Usado em [[sistemas/resolucao-de-cenas/intriga|Intriga]] e em [[sistemas/recurso
 
 ## Vigor
 
+- **Resistência** — aguentar esforço prolongado sem cair.
 - **Vitalidade** — aguentar esforço, doença, veneno e dano; é a base das barras de Saúde, Ferimentos e Lesões.
 
 Usado em [[sistemas/resolucao-de-cenas/combate|Combate]] (barras de vida) e em [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
