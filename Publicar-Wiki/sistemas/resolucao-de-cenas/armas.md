@@ -78,12 +78,12 @@ comuns, e o resto é cálculo ou design especial.
 > - **Rápido:** 1 − V (V0 +1 até V5 −4); Rápido negativo é arma lenta.
 >
 > **A, [[#alcance|Alcance]]**: metros além do tamanho de quem usa. No ataque, A
-> aumenta o [[#cruel|Cruel]]: Cruel += 2A. Empunhar com duas mãos soma +2 DnA. Duas mãos é obrigatório onde V + A ≥ 4. No arremesso, A não é distância de voo.
+> aumenta o [[#cruel|Cruel]]: Cruel += 2A. Empunhar com duas mãos soma +2 DnA. 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos. No arremesso, A não é distância de voo.
 >
 > ### Alcance
 >
 > - **Cruel:** +2A.
-> - **DnA:** +2 com duas mãos; duas mãos é obrigatório onde V + A ≥ 4.
+> - **DnA:** +2 com duas mãos; 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos.
 > - **Rápido:** −1 se A ≥ 2.
 >
 > Toda arma pode ter características especiais únicas de design. Isso
@@ -121,11 +121,11 @@ comuns, e o resto é cálculo ou design especial.
 >
 > ### DnA
 >
-> DnA = base (especialidade) + T + (Q − 1) + 2 se empunhada com duas mãos. Duas mãos é obrigatório onde V + A ≥ 4.
+> DnA = base (especialidade) + T + (Q − 1) + 2 se empunhada com duas mãos. 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos.
 >
 > Arma de 1,5 mãos sofre −2 DnA quando empunhada com uma mão só.
 > Na montagem, o DnA é o de duas mãos. A regra vale para todas as armas,
-> sem marcar arma por arma: duas mãos é obrigatório onde V + A ≥ 4. Design
+> sem marcar arma por arma: 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos. Design
 > só entra como exceção quando o resultado ficar esquisito frente à realidade.
 >
 > ### Cruel
@@ -172,9 +172,9 @@ comuns, e o resto é cálculo ou design especial.
 
 > [!note]- <span id="montagem-com-design-especial"></span>Montagem com design especial
 >
-> Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido. O seletor de qualidade abaixo dos filtros vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final. O seletor de empunhadura troca entre 1 e 2 mãos e recalcula o DnA (+2 só com duas mãos; duas mãos é obrigatório onde V + A ≥ 4), e o filtro de mãos mostra só as de 2 mãos obrigatório ou só as de 1 ou 2 mãos. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
+> Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido. O seletor de qualidade abaixo dos filtros vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final. O seletor de empunhadura troca entre 1 e 2 mãos e recalcula o DnA (+2 só com duas mãos; 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos), e o filtro de mãos mostra só as de 1 mão, só as de 1,5 mãos ou só as de 2 mãos. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
 >
-> Qualidade comum, 2 mãos, para comparar com o modelo antigo. [[#design-especial-por-último|Def]]: +1 defesa de combate. [[#design-especial-por-último|Natural]]: não precisa ser sacada. [[#design-especial-por-último|Maleável]]: +2 T, sem aumentar DnA nem Crí, [[#cruel|Cruel]] pela metade e sem penalidade de T em [[sistemas/resolucao-de-cenas/combate#estrangular|Estrangular]]. [[#design-especial-por-último|Denso]]: Cruel e Est como se V fosse +1. [[#design-especial-por-último|Acuidade]]: atributo do dano é Agilidade. [[#design-especial-por-último|Haste]]: cabo comprido, regra de alvo perto no Combate. [[#design-especial-por-último|Ocultável]], [[#design-especial-por-último|Derrubar]], [[#design-especial-por-último|Retorno]], [[#design-especial-por-último|Exótica]] e [[#design-especial-por-último|Condição]]: ver Design especial.
+> Qualidade comum, 2 mãos, para comparar com o modelo antigo. [[#design-especial-por-último|Def]]: +1 defesa de combate. [[#design-especial-por-último|Natural]]: não precisa ser sacada. [[#design-especial-por-último|Maleável]]: conta A0 no cálculo de mãos; +2 T, sem aumentar DnA nem Crí, [[#cruel|Cruel]] pela metade e sem penalidade de T em [[sistemas/resolucao-de-cenas/combate#estrangular|Estrangular]]. [[#design-especial-por-último|Denso]]: Cruel e Est como se V fosse +1. [[#design-especial-por-último|Acuidade]]: atributo do dano é Agilidade. [[#design-especial-por-último|Haste]]: cabo comprido, regra de alvo perto no Combate. [[#design-especial-por-último|Ocultável]], [[#design-especial-por-último|Derrubar]], [[#design-especial-por-último|Retorno]], [[#design-especial-por-último|Exótica]] e [[#design-especial-por-último|Condição]]: ver Design especial.
 >
 > <div data-tabela-armas>
 >
