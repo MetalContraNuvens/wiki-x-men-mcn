@@ -6,6 +6,7 @@ aliases: []
 
 Regras de resolução de cenas.
 
+- [[sistemas/resolucao-de-cenas/atributos-e-especialidades|Atributos e Especialidades]] — o que cada atributo e especialidade significa, na escala de 1 (deficiência) a 7 (ápice humano).
 - [[sistemas/resolucao-de-cenas/armas|Armas]] — armas corpo a corpo e arremesso: E, Q, V, A, valores do ataque e lista de armas.
 - [[sistemas/resolucao-de-cenas/combate|Combate]] — iniciativa, economia de ações, manobras, dano e as barras de Saúde, Ferimentos e Lesões em cena de ação.
 - [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]] — como Ferimentos e Lesões são removidos: repouso, atividade, Pontos de Cura e cuidados médicos.
