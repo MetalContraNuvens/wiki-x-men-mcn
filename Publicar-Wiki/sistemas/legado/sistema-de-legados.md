@@ -181,6 +181,14 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > `FE: -Df (Cura Inexplicável) = Removido defeito Cegueira`
 
+> [!note]- REBUILD
+>
+> Quando o sistema muda e a ficha precisa ser refeita, o rebuild é compensação pelo transtorno da mudança: o jogador tem liberdade para refazer o personagem e usar como quiser os pontos e o XP liberados.
+>
+> - **Prejudicado pela mudança (nerf):** negocia com o narrador a realização ou compensação que mais compensar para ele.
+> - **Beneficiado pela mudança (buff):** segue a orientação do narrador para converter o que a mudança deslocou.
+> - **Defeito órfão:** defeito que ficou sem atributo, especialidade ou casa na regra nova é removido da ficha.
+>
 > [!note]- DURABILIDADE DO LEGADO
 >
 > Um Legado vive enquanto a mesa lembra dele; esquecido, ele se apaga da ficha. A importância de um evento, e o impacto que ele deixou na história, determinam a longevidade do Legado.

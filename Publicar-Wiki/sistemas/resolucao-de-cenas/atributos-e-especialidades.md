@@ -123,9 +123,9 @@ Combate padrão: —. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escr
 
 - **Arremesso** — lançar arma e objeto no alvo.
 - **Disparo** — atirar com arma de mira: arma de fogo, arco, besta. A distância é categoria do ataque — Curta, Média ou Longa, pelo Alcance da arma —, não especialidade.
-- **Supressão** — fogo de cobertura sobre uma área, sem alvo único.
+- **Supressão** — fogo de cobertura sobre uma área, sem alvo único. A manobra de Supressão será criada depois, com a de Ricochete.
 
-**Combate — ativo:** ataques de Arremesso, Disparo e Supressão, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; graduação reduz a DC do alvo ao Ajudar; [[sistemas/resolucao-de-cenas/combate#recarregar|Recarregar]]. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é modificador de dificuldade alta para Disparo e Arremesso. Intriga padrão: —.
+**Combate — ativo:** ataques de Arremesso, Disparo e Supressão, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; graduação reduz a DC do alvo ao Ajudar; [[sistemas/resolucao-de-cenas/combate#recarregar|Recarregar]]. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é manobra de Disparo e Arremesso a ser criada depois, como a manobra de Supressão. Intriga padrão: —.
 
 ## Sobrevivência
 
@@ -144,7 +144,7 @@ Sobrevivência é autonomia: se virar com as próprias coisas, na cidade e na ma
 
 - **Administração** — lidar com burocracia, papelada e instituição.
 - **Criação** — berço e modos: as maneiras de quem foi criado naquele meio.
-- **Idiomas** — cada idioma é uma especialidade de Status, de lista aberta e nomeada pelo jogador (francês, inglês, crioulo, gírias de rua, sinais). A graduação num idioma é passiva, consultada nos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]]. O idioma natal é registrado na criação e sua graduação é igual ao Status atual, nos dois sentidos.
+- **Idiomas** — cada idioma é uma especialidade de Status, de lista aberta e nomeada pelo jogador (francês, inglês, crioulo, gírias de rua, sinais). A graduação num idioma é passiva, consultada nos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]]: 0 não compreende, 1 compreende sem bônus, cada 2 graduações concedem $+1B$. O idioma natal é registrado na criação e sua graduação é igual ao Status atual, nos dois sentidos. Analfabetismo é defeito de Status, na [[sistemas/defeitos/lista-de-desvantagens#inabilidade|Inabilidade]].
 - **Reputação** — o peso do nome do personagem onde ele é conhecido.
 
 **Intriga — ativo e passivo:** passivo na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|DI]]; ativo em Criação em [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]], Reputação em [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] e na Intriga Rápida com Status; idiomas entram pelos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]]. **Combate — ativo:** [[sistemas/resolucao-de-cenas/combate#intriga-no-combate|Liderar]] e Coordenar Campo de Batalha rolam Status com Reputação. Fora de cena, [[sistemas/recursos/padrao-de-vida|Padrão de Vida]].

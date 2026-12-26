@@ -401,7 +401,7 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 >   * **Heroica (21):** Mínimo de 1 hora de leitura contínua $\implies$ O Autor executa **1 Manobra**.
 > * **Mecânica de Resolução:** Cada GS obtido no teste de Pesquisa autoriza o leitor a fazer **1 pergunta direta** ao conteúdo da fonte. O leitor não pode influenciar o autor, mas pode ter sua [[sistemas/resolucao-de-cenas/intriga#compostura|Compostura]] reduzida pelas ideias da fonte.
 > * **Falha Crítica:** O leitor absorve conclusões distorcidas transmitidas por uma projeção mental fictícia ("vozes da sua cabeça").
-> * **[[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Bônus de Erudição]]:** Recebe $+1B$ no teste para cada 2 graduações que possuir no idioma da fonte — no idioma natal, a graduação é o Status atual.
+> * **[[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Bônus de Erudição]]:** Recebe $+1B$ no teste para cada 2 graduações que possuir no idioma da fonte — graduação 1 compreende sem bônus, graduação 0 é Barreira Linguística; no idioma natal, a graduação é o Status atual.
 >
 >
 >
@@ -412,8 +412,10 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 > Cada idioma é uma especialidade passiva de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Status]], de lista aberta e nomeada pelo jogador: francês, inglês, crioulo, gírias de rua, sinais. A graduação num idioma é consultada nestes efeitos; as rolagens da intriga são de Persuasão ou Manipulação com a especialidade da Manobra.
 > * **Idioma Natal:** Registrado na criação da ficha. Sua graduação é igual ao Status atual do personagem, gratuita e nos dois sentidos: subiu o Status, o natal sobe; caiu o Status, o natal cai. Exigência de 4B num idioma é cumprida pelo natal quando o Status é 4 ou mais.
 > * **Idioma comprado:** A graduação é a investida na especialidade daquele idioma, sob Status.
-> * **Barreira Linguística:** Se o interlocutor não compreender o idioma utilizado pelo atacante, o atacante sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação e fica impedido de participar de intrigas por Texto ou Fontes Escritas.
-> * **Bônus de Erudição:** Demonstrar domínio de idiomas acadêmicos ou rituais concede $+1B$ durante toda a intriga para cada 2 graduações no idioma utilizado nos Diálogos. Gírias de Rua é idioma de rua: evita a Barreira Linguística com quem fala gíria.
+> * **Graduação:** 0, não compreende o idioma e vale a Barreira Linguística; 1, compreende, sem bônus de Erudição; cada 2 graduações concedem $+1B$ de Erudição — graduações 2–3, $+1B$; 4–5, $+2B$; 6–7, $+3B$.
+> * **Barreira Linguística:** Com graduação 0 no idioma utilizado pelo atacante, o atacante sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação e fica impedido de participar de intrigas por Texto ou Fontes Escritas.
+> * **Bônus de Erudição:** Demonstrar domínio de idiomas acadêmicos ou rituais concede o bônus da graduação durante toda a intriga. Gírias de Rua é idioma de rua: com graduação 1 ou mais, compreende quem fala gíria e afasta a Barreira Linguística.
+> * **Analfabetismo:** É defeito de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Status]], na [[sistemas/defeitos/lista-de-desvantagens#inabilidade|Inabilidade]]. No idioma natal, mesmo Status 1 escreve o básico do próprio idioma, ainda que analfabeto funcional para os padrões modernos.
 > * **Destrave:** Os Efeitos de Idioma entram na intriga pelo grau de sucesso de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] e de [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]], como dito em cada iniciativa.
 >
 >

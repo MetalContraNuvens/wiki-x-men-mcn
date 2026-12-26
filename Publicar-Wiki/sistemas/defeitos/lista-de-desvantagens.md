@@ -523,6 +523,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Furtividade | Óbvio: Você tem hábitos chamativos. |
 > > | Status | Pacifista: Você acredita que o conflito armado sempre pode ser evitado. |
 > > | Status | Ininteligível: Você tem dificuldade de usar as palavras. |
+> > | Status | Analfabeto: Você lê e escreve só o essencial, com esforço; texto longo ou formal te escapa. |
 > > | Ladinagem | Culpa: Você possui um limite moral muito rígido. |
 > > | Manipulação | Cruel: Você tende a tratar os animais com hostilidade. |
 > > | Luta | Inepto: Você não se dá bem com armas. |
