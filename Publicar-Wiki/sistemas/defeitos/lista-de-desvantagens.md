@@ -519,6 +519,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Furtividade | Óbvio: Você tem hábitos chamativos. |
 > > | Status | Ininteligível: Você tem dificuldade de usar as palavras. |
 > > | Status | Analfabeto: Você lê e escreve só o essencial, com esforço; texto longo ou formal te escapa. |
+> > | Status | Decadente: Você sofre com perda crônica de prestígio social e recursos materiais. |
 > > | Ladinagem | Culpa: Você possui um limite moral muito rígido. |
 > > | Luta | Inepto: Você não se dá bem com armas. |
 > > | Percepção | Obtuso: Sua visão/audição é turva/baixa. |
