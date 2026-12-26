@@ -51,7 +51,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem de Vontade de Nível II:** Você é dependente de algo ou alguém que não consegue ficar afastado nem por alguns minutos.
 >
-> - **Defeito I:** Arrogante(Desbalanceamento) ou Burocrata(Desbalanceamento) ou Egocêntrico(Desbalanceamento) ou Cruel(Inabilidade) ou [aberto a sugestões]
+> - **Defeito I:** Arrogante(Desbalanceamento) ou Burocrata(Desbalanceamento) ou Egocêntrico(Desbalanceamento) ou [aberto a sugestões]
 > - ★ **Defeito II:** Gatilho quando estiver com seu vínculo. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI para se aproximar de seu vínculo.
 >
 > ### Dificuldade de Fala
@@ -59,7 +59,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > **Desvantagem de Persuasão e Manipulação de Nível II:** Talvez você seja gago, tenha a língua presa ou outra dificuldade de fala.
 >
 > - ★ **Defeito I:** Reduz em 1 o número de rolagens de influência (ataques) na intriga.
-> - **Defeito II:** Confuso, só quando falar (Inabilidade), ou Taquifemia(Desbalanceamento) ou Animalesco(Desbalanceamento) ou [aberto a sugestões]
+> - **Defeito II:** Confuso, só quando falar (Inabilidade), ou Taquifemia(Desbalanceamento) ou [aberto a sugestões]
 >
 > ### Escritor Aflito
 >
@@ -149,7 +149,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem de Status de Nível II:** Você é conhecido por atos hediondos que o tornam um pária em toda Coronado City.
 >
-> - **Defeito I:** Decadente(Inabilidade) ou Inimigo ou [aberto a sugestões]
+> - **Defeito I:** Analfabeto(Inabilidade) ou Inimigo ou [aberto a sugestões]
 > - ★ **Defeito II:** +1R6 em testes de Status para cada pessoa que conhece seus pecados na cena.
 >
 > ### Peso da Responsabilidade
@@ -188,7 +188,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem de Astúcia de Nível III:** Perda repentina de memórias importantes, especialmente ligadas a eventos traumáticos.
 >
-> - **Defeito I:** Avoado(Inabilidade) ou Egocêntrico(Desbalanceamento) ou Pensamento Rígido(Desbalanceamento) ou [aberto a sugestões]
+> - **Defeito I:** Avoado(Inabilidade) ou Egocêntrico(Desbalanceamento) ou [aberto a sugestões]
 > - **Defeito II:** Alguma Guarda Baixa de Astúcia.
 > - ★ **Defeito III:** Sempre que sofrer uma falha crítica em um teste de Memória ou quando sua Memória Passiva for reduzida a menos de 5, você entra em um estado dissociativo. Durante este período, você perde o controle de suas ações. O narrador assume o comando das suas próximas rodadas, cenas ou dias, mantendo suas escolhas ocultas para o jogador, até que você recupere a consciência ou o controle emocional.
 >
@@ -228,7 +228,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem de Astúcia de Nível III:** Sentimento de desconexão do próprio corpo ou mente, como se você fosse um observador externo das suas ações.
 >
-> - **Defeito I:** Avoado(Inabilidade) ou Egocêntrico(Desbalanceamento) ou Pensamento Rígido(Desbalanceamento) ou [aberto a sugestões]
+> - **Defeito I:** Avoado(Inabilidade) ou Egocêntrico(Desbalanceamento) ou [aberto a sugestões]
 > - **Defeito II:** Alguma Guarda Baixa de Astúcia.
 > - ★ **Defeito III:** Sempre que sofrer uma falha crítica em um teste de Lógica ou quando sua Lógica Passiva for reduzida a menos de 5, sua mente entra em um estado de desconexão do próprio corpo. Durante este período, você perde o controle de suas ações, assistindo apenas como um observador impotente. O narrador assume o comando das suas próximas rodadas, cenas ou dias, até que você recupere a consciência ou o controle emocional.
 >
@@ -342,7 +342,6 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Agilidade - Percepção | Desasado (apenas warg): Você está tão habituado a se orientar aos olhos de aves que tropeça com suas pernas. |
 > > | Agilidade - Luta | Rigidez Marcial: Após muitas lutas, suas juntas e cicatrizações, seus movimentos se tornaram rígidos. |
 > > | Agilidade - Vontade | Hábitos Pesados: Sua determinação de fazer tudo sempre do mesmo modo te deixa fisicamente inflexível. |
-> > | Astúcia - Status | Pensamento Rígido: Sua lógica militar ofusca compreender contextos civis. |
 > > | Astúcia - Status | Egocêntrico: Sua posição elevada atrapalha seu raciocínio. |
 > > | Astúcia - Vontade | Afobado: Seus sentimentos atrapalham seu raciocínio. |
 > > | Atletismo - Furtividade | Suavidade: Seus movimentos são sempre suaves e cautelosos. |
@@ -352,15 +351,12 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Conhecimento - Status | Presunçoso: Você coloca sua posição acima da sabedoria. |
 > > | Cura - Luta | Mão de Guerreiro: Suas mãos foram feitas para ferir, não para curar. |
 > > | Cura - Pontaria | Toque Rígido: Anos de prática de tiro deixaram seus dedos rígidos e insensíveis. |
-> > | Status - Conhecimento | Pacifista: Você conhece os males que a guerra traz até mesmo para os vencedores. |
 > > | Furtividade - Agilidade | Afoito: Você não tem a paciência que uma emboscada exige. |
 > > | Furtividade - Vontade | Inconsequente: Você confia tanto em si que ignora os cuidados básicos da furtividade. |
 > > | Status - Conhecimento | Preciosista Intelectual: Você tenta ser tão preciosista em registrar seus pensamentos que se atrapalha. |
 > > | Ladinagem - Luta | Honra de Lutador: Você recebeu um treinamento rigoroso na qual exigia disciplina e honra. |
 > > | Manipulação - Agilidade | Taquifemia: Você fica ansioso e fala rápido demais. |
-> > | Manipulação - Status | Rigidez Militar: Você tem uma ríspida honestidade militar. |
 > > | Manipulação - Status | Obscurantista: Você altera seu vocabulário involuntariamente quando está enganando. |
-> > | Manipulação - Persuasão | Animalesco: Você expressa claramente seus sentimentos, como raiva, aprovação, desgosto e calma. |
 > > | Manipulação - Percepção | Compassivo: Você é tão empático que tem dificuldade de manipular os outros. |
 > > | Manipulação - Status | Pessoa de Palavra: Você sente o peso do seu próprio nome sempre que pensa em mentir. |
 > > | Manipulação - Vontade | Sincericida: Você é confiante para dizer o que pensa, até demais. |
@@ -416,7 +412,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > - **Defeito I:** Obtuso(Inabilidade) ou [aberto a sugestões]
 > - ★ **Defeito II:** Você não soma Percepção na Defesa em Intriga contra uma manobra de intriga.
 >
-> - **Defeito I:** Decadente(Inabilidade) ou [aberto a sugestões]
+> - **Defeito I:** Analfabeto(Inabilidade) ou [aberto a sugestões]
 > - ★ **Defeito II:** Você não soma Status na Defesa em Intriga contra uma manobra de intriga.
 >
 > > [!note]- Ver lista completa de Guarda Baixa — Astúcia, Percepção e Status (Nível II)
@@ -521,17 +517,14 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Cura | Insensível: Você sempre machuca alguém quando está tentando ajudar. |
 > > | Manipulação | Sincero: Você se incomoda quando esconde algo. |
 > > | Furtividade | Óbvio: Você tem hábitos chamativos. |
-> > | Status | Pacifista: Você acredita que o conflito armado sempre pode ser evitado. |
 > > | Status | Ininteligível: Você tem dificuldade de usar as palavras. |
 > > | Status | Analfabeto: Você lê e escreve só o essencial, com esforço; texto longo ou formal te escapa. |
 > > | Ladinagem | Culpa: Você possui um limite moral muito rígido. |
-> > | Manipulação | Cruel: Você tende a tratar os animais com hostilidade. |
 > > | Luta | Inepto: Você não se dá bem com armas. |
 > > | Percepção | Obtuso: Sua visão/audição é turva/baixa. |
 > > | Persuasão | Confuso: Você tem dificuldade de se expressar. |
 > > | Pontaria | Trêmulo: Você não consegue ficar parado enquanto mira um alvo. |
 > > | Sobrevivência | Dependente: Você não se dá bem na natureza |
-> > | Status | Decadente: As pessoas lhe veem abaixo da sua posição de direito. |
 > > | Vigor | Franzino: Você não está em boa condição física. |
 > > | Vontade | Condescendente: Você se dobra facilmente. |
 > >
@@ -576,7 +569,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem III:** Seus pensamentos emitem campos bioelétricos que funcionam como uma ressonância magnética para analisar pessoas.
 >
-> - **Defeito I (Monstruoso):** Cruel (Inabilidade em Manipulação): Sua presença incomoda os animais.
+> - **Defeito I (Monstruoso):** Inabilidade em Manipulação: Sua presença incomoda os animais.
 > - **Defeito II (Monstruoso):** Chamativo (Guarda Baixa II Mesclar): Você se destaca na multidão.
 > - **Defeito III (Sempre ativo):** Desbalanceamento (+1R6 em Encantar para cada graduação em Astúcia). Os animais sentem hostilidade do seu campo eletromagnético.
 >
