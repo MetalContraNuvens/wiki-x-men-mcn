@@ -395,7 +395,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > - ★ **Defeito I:** Você não soma um dos Atributos na Defesa de Combate/Intriga.
 >
-> > [!note]- Ver lista completa de Guarda Baixa
+> > [!note]- Ver lista completa de Guarda Baixa — Atributo (Nível I)
 > >
 > > | Defesa | Desvantagem |
 > > |---|---|
@@ -419,7 +419,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > - **Defeito I:** Decadente(Inabilidade) ou [aberto a sugestões]
 > - ★ **Defeito II:** Você não soma Status na Defesa em Intriga contra uma manobra de intriga.
 >
-> > [!note]- Ver lista completa de Guarda Baixa
+> > [!note]- Ver lista completa de Guarda Baixa — Astúcia, Percepção e Status (Nível II)
 > >
 > > | Astúcia | Desvantagem |
 > > |---|---|
@@ -457,7 +457,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > - ★ **Defeito I:** Reduz o passivo de uma Especialidade relevante pela Metade arredondado para baixo.
 >
-> > [!note]- Ver lista completa de Guarda Baixa
+> > [!note]- Ver lista completa de Guarda Baixa — Especialidade (Nível I ou II)
 > >
 > > | Especialidade I | Desvantagem |
 > > |---|---|
@@ -577,7 +577,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > - **Defeito I (Monstruoso):** Cruel (Inabilidade em LcA): Sua presença incomoda os animais.
 > - **Defeito II (Monstruoso):** Chamativo (Guarda Baixa II Mesclar): Você se destaca na multidão.
-> - **Defeito III (Sempre ativo):** Desbalanceamento(+1R6 em Encantar para cada graduação em Astúcia). Os animais sentem hostilidade do seu campo eletromagnético.
+> - **Defeito III (Sempre ativo):** Desbalanceamento (+1R6 em Encantar para cada graduação em Astúcia). Os animais sentem hostilidade do seu campo eletromagnético.
 >
 > ### INSTINTOS SUPRIMIDOS - SUPER INTELIGÊNCIA
 >

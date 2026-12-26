@@ -13,7 +13,7 @@ A **Desvantagem** é interpretativa: descreve a limitação do personagem. O **D
 
 O nível de cada Defeito mede a gravidade: **Defeito I** é grave; **Defeito II** é moderado, ou grave em uma condição; **Defeito III** é leve, moderado em uma condição, ou moderado com uma compensação.
 
-Um dos encaixes é o **Defeito Caracterizado**: a mecânica própria daquela Desvantagem, vinculada só a ela. Ele pode estar em qualquer encaixe — I, II ou III. Na Lista de Desvantagens, o Caracterizado vem marcado com ★.
+<span id="caracterizado"></span>Um dos encaixes é o **Defeito Caracterizado**: a mecânica própria daquela Desvantagem, vinculada só a ela. Ele pode estar em qualquer encaixe — I, II ou III. Na Lista de Desvantagens, o Caracterizado vem marcado com ★.
 
 Os demais encaixes são variáveis. O catálogo sugere peças para cada um, e a montagem pode usar uma das sugeridas ou outra peça daquele nível, com aprovação do narrador, desde que sustente a mesma interpretação. Dois personagens com a mesma Desvantagem podem ter encaixes variáveis diferentes; o Caracterizado é o mesmo.
 

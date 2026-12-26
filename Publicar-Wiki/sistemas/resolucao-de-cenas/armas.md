@@ -178,38 +178,38 @@ comuns, e o resto é cálculo ou design especial.
 >
 > <div data-tabela-armas>
 >
-> | Arma | Ataque | V/A/T | DnA | Cru | Crí | Pen | Est | Rap | Design |
-> |---|---|---|---|---|---|---|---|---|---|
-> | Punho | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | [[#design-especial\|Natural]] |
-> | Cassetete | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 |  |
-> | Bastão | Contusão | V0/A2/T0 | 4 | +4 | 0 | 0 | 0 | 0 | [[#design-especial\|Def]], [[#design-especial\|Haste]] |
-> | Nunchaku | Contusão | V0/A1/T2 | 4 | +1 | 0 | 0 | 0 | +1 | [[#design-especial\|Maleável]] |
-> | Corrente | Contusão | V2/A3/T2 | 4 | +5 | 0 | 0 | +8 | -2 | [[#design-especial\|Maleável]] |
-> | Chicote | Contusão | V0/A3/T2 | 4 | +3 | 0 | 0 | 0 | 0 | [[#design-especial\|Maleável]] |
-> | Martelo | Contusão | V0/A0/T0 | 2 | +2 | 0 | 0 | +4 | +1 | [[#design-especial\|Denso]] |
-> | Marreta | Contusão | V2/A1/T0 | 4 | +8 | 0 | 0 | +12 | -1 | [[#design-especial\|Denso]] |
-> | Escudo | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | [[#design-especial\|Def]] |
-> | Faca | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | [[#design-especial\|Ocultável]] |
-> | Garra | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | [[#design-especial\|Natural]] |
-> | Chakram | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | Retorno |
-> | Kama | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
-> | Machadinha | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 |  |
-> | Machado | Corte | V2/A1/T0 | 5 | +2 | +4 | +9 | +4 | -1 |  |
-> | Sabre | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | [[#design-especial\|Acuidade]] |
-> | Wakizashi | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial\|Acuidade]] |
-> | Espada | Corte | V1/A1/T1 | 6 | 0 | +7 | +9 | +2 | 0 |  |
-> | Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | [[#design-especial\|Acuidade]] |
-> | Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | [[#design-especial\|Desarmar]], [[#design-especial\|Haste]] |
-> | Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | Mão livre |
-> | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | [[#design-especial\|Def]] |
-> | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | [[#design-especial\|Denso]] |
-> | Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | [[#design-especial\|Ocultável]] |
-> | Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | [[#design-especial\|Desarmar]], Def |
-> | Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 | [[#design-especial\|Haste]] |
-> | Foice curta | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
-> | Shuriken | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | [[#design-especial\|Ocultável]] |
-> | Motosserra | Corte | V3/A1/T0 | 5 | +6 | +4 | +9 | +8 | -2 | Denso |
-> | Leque de guerra | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | Def, Ocultável |
+> | Arma | Ataque | V/A/T | DnA | Cru | Crí | Pen | Est | Rap | Mãos | Design |
+> |---|---|---|---|---|---|---|---|---|---|---|
+> | Punho | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | [[#design-especial\|Natural]] |
+> | Cassetete | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | 1,5 |  |
+> | Bastão | Contusão | V0/A2/T0 | 4 | +4 | 0 | 0 | 0 | 0 | 2 | [[#design-especial\|Def]], [[#design-especial\|Haste]] |
+> | Nunchaku | Contusão | V0/A1/T2 | 4 | +1 | 0 | 0 | 0 | +1 | 1 | [[#design-especial\|Maleável]] |
+> | Corrente | Contusão | V2/A3/T2 | 4 | +5 | 0 | 0 | +8 | -2 | 1,5 | [[#design-especial\|Maleável]] |
+> | Chicote | Contusão | V0/A3/T2 | 4 | +3 | 0 | 0 | 0 | 0 | 1 | [[#design-especial\|Maleável]] |
+> | Martelo | Contusão | V0/A0/T0 | 2 | +2 | 0 | 0 | +4 | +1 | 1 | [[#design-especial\|Denso]] |
+> | Marreta | Contusão | V2/A1/T0 | 4 | +8 | 0 | 0 | +12 | -1 | 2 | [[#design-especial\|Denso]] |
+> | Escudo | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | 1,5 | [[#design-especial\|Def]] |
+> | Faca | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
+> | Garra | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | 1 | [[#design-especial\|Natural]] |
+> | Chakram | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | Retorno |
+> | Kama | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | 1,5 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
+> | Machadinha | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 |  |
+> | Machado | Corte | V2/A1/T0 | 5 | +2 | +4 | +9 | +4 | -1 | 2 |  |
+> | Sabre | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | 1,5 | [[#design-especial\|Acuidade]] |
+> | Wakizashi | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | 1,5 | [[#design-especial\|Acuidade]] |
+> | Espada | Corte | V1/A1/T1 | 6 | 0 | +7 | +9 | +2 | 0 | 1,5 |  |
+> | Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | 1,5 | [[#design-especial\|Acuidade]] |
+> | Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | 2 | [[#design-especial\|Desarmar]], [[#design-especial\|Haste]] |
+> | Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | Mão livre |
+> | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | 1,5 | [[#design-especial\|Def]] |
+> | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | 1,5 | [[#design-especial\|Denso]] |
+> | Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
+> | Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | 1 | [[#design-especial\|Desarmar]], Def |
+> | Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 | 2 | [[#design-especial\|Haste]] |
+> | Foice curta | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | 1,5 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
+> | Shuriken | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
+> | Motosserra | Corte | V3/A1/T0 | 5 | +6 | +4 | +9 | +8 | -2 | 2 | Denso |
+> | Leque de guerra | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | Def, Ocultável |
 >
 > </div>
 >
@@ -218,15 +218,15 @@ comuns, e o resto é cálculo ou design especial.
 > Características únicas de cada arma entram aqui, corrigindo o que a montagem comum deixar fora do esperado. Arma maleável de contusão é tudo ou nada de propósito: no golpe perfeito, toda a velocidade vai no alvo.
 >
 > - **Def:** +1 de defesa de combate.
-> - **Natural:** já está equipada, sem [[sistemas/resolucao-de-cenas/combate#saque--guardar|Saque]].
+> - **Natural:** já está equipada, sem [[sistemas/resolucao-de-cenas/combate#saque-guardar|Saque]].
 > - **Maleável:** +2 T, sem aumentar DnA nem Crí; [[#cruel|Cruel]] pela metade; na manobra [[sistemas/resolucao-de-cenas/combate#estrangular|Estrangular]], remove a penalidade de [[#treinamento|Treinamento]] (T).
 > - **Denso:** Cruel e [[#estilhaçador|Estilhaçador]] como se o Volume fosse +1.
 > - **Acuidade:** o atributo do dano é Agilidade.
 > - **Desarmar:** +1D na manobra [[sistemas/resolucao-de-cenas/combate#desarmar|Desarmar]].
-> - **Ocultável:** ao [[sistemas/resolucao-de-cenas/combate#saque--guardar|sacar]] a arma furtivamente, ganha +1B de Precisão no ataque.
+> - **Ocultável:** ao [[sistemas/resolucao-de-cenas/combate#saque-guardar|sacar]] a arma furtivamente, ganha +1B de Precisão no ataque.
 > - **Derrubar:** +1D na manobra [[sistemas/resolucao-de-cenas/combate#derrubar|Derrubar]].
 > - **Retorno:** no arremesso, a arma volta para a mão de quem arremessou ao fim do ataque.
-> - **Mão livre:** a mão que empunha continua livre para [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]], [[sistemas/resolucao-de-cenas/combate#saque--guardar|sacar]] e usar objetos.
+> - **Mão livre:** a mão que empunha continua livre para [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]], [[sistemas/resolucao-de-cenas/combate#saque-guardar|sacar]] e usar objetos.
 > - **Exótica:** +1 T, sem aumentar DnA nem Crí; a perícia de uso é outra.
 > - **Haste:** cabo comprido; alvo mais perto que o alcance máximo da haste segue a regra de [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Haste]] no Combate.
 > - **Condição:** o ataque impõe a condição indicada em vez de dano; os valores da tabela são a referência do ataque para acertar e resistir.

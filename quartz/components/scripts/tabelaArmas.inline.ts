@@ -83,15 +83,7 @@ const ARMAS: Arma[] = [
   },
   { nome: "Foice curta", v: 0, a: 1, specs: ["Corte"], design: "Derrubar" },
   { nome: "Shuriken", v: 0, a: 0, specs: ["Arremesso"], design: "Ocultável" },
-  { nome: "Bumerangue", v: 0, a: 0, specs: ["Arremesso"], design: "Retorno" },
   { nome: "Motosserra", v: 3, a: 1, specs: ["Corte"], design: "Denso" },
-  {
-    nome: "Bengala-espada",
-    v: 0,
-    a: 1,
-    specs: ["Perfuração"],
-    design: "Ocultável",
-  },
   {
     nome: "Leque de guerra",
     v: 0,
@@ -159,7 +151,7 @@ const designHtml = (d: string) =>
         .map((parte) => {
           const manobra = MANOBRAS[parte];
           if (manobra) return `<a href="../combate#${manobra}">${parte}</a>`;
-          return `<a href="#design-especial-por-último">${parte}</a>`;
+          return `<a href="#design-especial">${parte}</a>`;
         })
         .join(", ");
 const sinal = (n: number) => (n > 0 ? `+${n}` : `${n}`);

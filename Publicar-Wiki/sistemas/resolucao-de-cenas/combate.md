@@ -154,7 +154,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >   - A tentativa bem-sucedida causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >   - Uma **Falha Crítica** causa obrigatoriamente 1 **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]**.
 >
-> ### ⚔️ <span id="saque--guardar"></span>SAQUE / GUARDAR
+> ### ⚔️ <span id="saque-guardar"></span>SAQUE / GUARDAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Equipa ou guarda uma única arma ou item ao alcance das mãos.
