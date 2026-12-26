@@ -108,7 +108,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > **Desvantagem de Persuasão e Manipulação de Nível II:** Você leva a honra a sério - talvez a sério demais.
 >
 > - ★ **Defeito I:** Gatilho quando mentir em uma intriga. Se não puder mais receber frustrações desta maneira, você é consumido pela culpa e sofre uma intriga de Provocar de 4 NEI para se redimir sobre todas as intrigas que você fez.
-> - **Defeito II:** Desbalanceamento II (Pessoa de Palavra ou Rigidez militar ou Taquifemia ou Ombros Largos) ou [aberto a sugestões].
+> - **Defeito II:** Desbalanceamento II (Pessoa de Palavra ou Taquifemia ou Ombros Largos) ou [aberto a sugestões].
 >
 > ### Intolerante
 >
