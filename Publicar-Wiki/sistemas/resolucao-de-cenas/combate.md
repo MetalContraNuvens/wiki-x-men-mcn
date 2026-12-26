@@ -150,7 +150,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > ### ⚔️ <span id="remover-arma-empalada"></span>REMOVER ARMA EMPALADA
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Tratar [[#barra-de-ferimentos-1x-vigor|Ferimento]]** (Dificuldade $9 + \frac{1}{3}$ [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]).
+> - **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Cuidados** (Dificuldade $9 + \frac{1}{3}$ [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]).
 >   - A tentativa bem-sucedida causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >   - Uma **Falha Crítica** causa obrigatoriamente 1 **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]**.
 >
@@ -444,8 +444,8 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Submerso:** -2D em Luta e -1D em Pontaria (impossível arremessar armas).
 > - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta (não afeta Pontaria).
 > - **Distância de Pontaria:** Curta, Média e Longa são categorias do ataque, pelo Alcance da arma — A0 Curta, A1 Média, A2 Longa, em [[sistemas/resolucao-de-cenas/armas#pontaria-disparo-arremesso-e-supressão|Armas]].
-> - **Ricochete:** Atingir o alvo pelo ricochete em superfície é manobra de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Disparo]] e Arremesso, a ser criada depois.
-> - **Supressão:** Fogo de cobertura sobre uma área, com a especialidade [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Supressão]], sem alvo único. A manobra de Supressão será criada depois, com a de Ricochete.
+> - **Ricochete:** Manobra de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Disparo]] e Arremesso: atingir o alvo pelo ricochete em superfície, contornando a cobertura e a linha direta.
+> - **Supressão:** Fogo de cobertura sobre uma área, com a especialidade [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Supressão]]: domina a área e força quem está nela a buscar cobertura, sem alvo único.
 >
 > ### Modificadores de Dano
 >
