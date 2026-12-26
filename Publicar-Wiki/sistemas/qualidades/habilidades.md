@@ -40,7 +40,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Você é capaz de ensinar seus alunos com grande facilidade._
 >
-> _Sistema:_ Ao auxiliar seu aluno em uma ação estendida utilizando esta especialização, faça um teste de Persuasão/Manipulação/Lidar com Animais com a especialização escolhida com a mesma dificuldade do teste do aluno. Cada [[sistemas/resolucao-de-cenas/testes#graus-de-sucesso-gs|grau de sucesso]] dá +2 ao resultado do teste do aluno.
+> _Sistema:_ Ao auxiliar seu aluno em uma ação estendida utilizando esta especialização, faça um teste de Persuasão/Manipulação com a especialização escolhida — Encantar rola Persuasão e Treinar rola Manipulação, na [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]] — com a mesma dificuldade do teste do aluno. Cada [[sistemas/resolucao-de-cenas/testes#graus-de-sucesso-gs|grau de sucesso]] dá +2 ao resultado do teste do aluno.
 >
 
 > [!note]- 🤸 Agilidade
@@ -251,7 +251,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Você está habituado às melhores técnicas de sobrevivência._
 >
-> _Sistema:_ Você pode rolar novamente uma quantidade de resultados 1 em um teste de **Sobrevivência** igual à metade da sua graduação em **Sobrevivência**. Além disso, você pode resistir a testes de Desgaste de Viagem com o seu **Passivo de Coletar** ao invés do seu **Passivo de Resistência**.
+> _Sistema:_ Você pode rolar novamente uma quantidade de resultados 1 em um teste de **Sobrevivência** igual à metade da sua graduação em **Sobrevivência**. Além disso, você pode resistir a testes de Desgaste de Viagem com o seu **Passivo de Orientar** ao invés do seu **Passivo de Resistência**.
 >
 > ### ESPECIALISTA EM TERRENO
 >
@@ -259,7 +259,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sua vasta experiência nos ermos lhe concede vantagens ao atravessar terreno familiar._
 >
-> _Sistema:_ Escolha um tipo de terreno. Você pode transformar os **B**s em **D**s ao testar **Sobrevivência** neste terreno. Além disso, aumente seu **Passivo de Coletar** em um valor igual a sua graduação de **Atletismo**.
+> _Sistema:_ Escolha um tipo de terreno. Você pode transformar os **B**s em **D**s ao testar **Sobrevivência** neste terreno. Além disso, aumente seu **Passivo de Orientar** em um valor igual a sua graduação de **Atletismo**.
 >
 
 > [!note]- 👑 Status
@@ -344,11 +344,11 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > ### VETERANO DE GUERRA
 >
-> _Exige Guerra 4_
+> _Exige Status 4_
 >
 > _Você é moldado pelo campo de batalha, antecipando movimentos e perigos antes mesmo que se revelem._
 >
-> _Sistema:_ Ao rolar um teste de **Guerra**, receba +1R1 igual a sua graduação na especialidade **Guerra**. Além disso aumente seu **Passivo** de **Notar** em um valor igual a sua graduação em **Guerra**.
+> _Sistema:_ Ao rolar [[sistemas/resolucao-de-cenas/combate#intriga-no-combate|Liderar]] — Status com Reputação —, receba +1R1 igual a sua graduação em **Reputação**. Além disso aumente seu **Passivo** de **Notar** em um valor igual a sua graduação em **Status**.
 >
 > ### BRAVURA INDOMÁVEL
 >

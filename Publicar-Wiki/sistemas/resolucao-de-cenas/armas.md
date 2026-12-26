@@ -1,12 +1,12 @@
 ---
 title: "Armas"
-description: "Sistema de armas corpo a corpo e arremesso: E, Q, V, A, valores do ataque e lista de armas."
+description: "Sistema de armas corpo a corpo, arremesso e pontaria: E, Q, V, A, valores do ataque e lista de armas."
 aliases:
   - "Armas"
   - "Sistema de Armas"
 ---
 
-Armas corpo a corpo e de arremesso. O dano de cada ataque entra na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Fórmula de Dano]] do [[sistemas/resolucao-de-cenas/combate|Combate]]; as manobras de ataque moram lá. Use o filtro no topo da página para achar uma arma ou regra.
+Armas corpo a corpo, de arremesso e de pontaria. O dano de cada ataque entra na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Fórmula de Dano]] do [[sistemas/resolucao-de-cenas/combate|Combate]]; as manobras de ataque moram lá. Use o filtro no topo da página para achar uma arma ou regra.
 
 Arma é um objeto. Arma não tem dano, como a maioria dos RPGs pressupõe.
 Quem tem dano é o **ataque**. Toda arma tem só quatro características
@@ -233,7 +233,17 @@ comuns, e o resto é cálculo ou design especial.
 >
 >
 
-> [!note]- <span id="pontaria-categorias-pesquisadas-etapa-2"></span>Pontaria: categorias pesquisadas (Etapa 2)
+> [!note]- <span id="pontaria-disparo-arremesso-e-supressão"></span>Pontaria: Disparo, Arremesso e Supressão
+>
+> As especialidades de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]] são **Disparo** (arma de mira: fogo, arco, besta), **Arremesso** e **Supressão** (fogo de cobertura sobre uma área, sem alvo único). A distância é categoria do ataque, pelo Alcance da arma:
+>
+> | A | Categoria | Pen | T |
+> |---|---|---|---|
+> | 0 | Curta | 12 | 0T |
+> | 1 | Média | — | — |
+> | 2 | Longa | 6 | +1T |
+>
+> Pen e Treinamento da distância entram no ataque como os da especialidade: Pen pela tabela acima, com o fator de Qualidade, e +1T na Longa. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é modificador de dificuldade alta para Disparo e Arremesso.
 >
 > Arco, besta e zarabatana, e as armas de fogo por categoria — pistola leve/ocultável, pistola pesada/revólver, SMG, rifle de assalto, shotgun (slug e cartucho), rifle de precisão, metralhadora leve, lança-granadas, granadas (fragmentação, fumaça, flash e gás), taser de disparo, arma de rede/cola, tranquilizante, lança-chamas, railgun/arma de energia, microwaver/PEM, sônica e ácido/paintball — entram na Etapa 2, com os valores calculados pelo mesmo modelo: categoria e modo definem o ataque, o modelo é a pele, e arma não-letal impõe condição.
 >

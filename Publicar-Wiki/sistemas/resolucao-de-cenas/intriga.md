@@ -353,15 +353,16 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 
 > [!note]- <span id="modalidades-especiais-de-intriga"></span>✉️ Modalidades Especiais de Intriga
 > ### Intriga com Animais
-> Aplicam-se integralmente as regras do sistema padrão, efetuando a substituição dos Atributos e Perícias:
+> Aplicam-se integralmente as regras do sistema padrão, efetuando a substituição das Manobras:
 >
 > ```
-> [ Intimidar / Incitar / Provocar ]  ──>  Treinar
-> [ Charme / Barganha / Seduzir ]     ──>  Encantar
-> [ Persuasão / Manipulação / Status ] ──>  Lidar com Animais
+> [ Charme / Barganha / Seduzir ]      ──>  Encantar (rola Persuasão com Encantar)
+> [ Intimidar / Incitar / Provocar ]   ──>  Treinar (rola Manipulação com Treinar)
 > ```
 >
-> * **Intriga Rápida com Animais:** `Lidar com Animais` vs. `Vontade do Animal`.
+> Encantar e Treinar são especialidades de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#manipulação|Manipulação]], ativas e só para animais: Encantar rola **Persuasão** com Encantar, Treinar rola **Manipulação** com Treinar. O Atributo de Influência de cada Manobra continua o da Manobra substituída.
+>
+> * **Intriga Rápida com Animais:** `Persuasão com Encantar` ou `Manipulação com Treinar` vs. `Vontade do Animal`.
 > * **Atuação Passiva:** Substituída por `Dedicação Passiva`.
 > * **Cálculo da [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]] do Animal:** $\mathbf{DI = Vontade - Ast\acute{u}cia}$.
 >
@@ -374,19 +375,19 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 >
 >
 > ### Intriga por Texto
-> Utilizada em comunicações à distância por texto (mensagens, e-mail). O remetente estabelece o Tipo de Iniciativa (**[[sistemas/resolucao-de-cenas/intriga#ponderar|Ponderar]]**, **[[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]]** ou **[[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]]**) e o Tratamento da mensagem com base na sua **Graduação no Idioma**.
+> Utilizada em comunicações à distância por texto (mensagens, e-mail). A rolagem e a Influência são as mesmas da intriga falada: Persuasão ou Manipulação com a especialidade da Manobra, Influência pelo Atributo de Influência da Manobra. O custo do texto é tempo: o remetente estabelece o Tipo de Iniciativa (**[[sistemas/resolucao-de-cenas/intriga#ponderar|Ponderar]]**, **[[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]]** ou **[[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]]**) e o Tratamento da mensagem com base na sua graduação no idioma usado — no idioma natal, a graduação é o Status atual.
 >
 > #### Tabela de Redação e Envio de Mensagens
 >
-> | Graduação no Idioma | Tratamento Máximo Oferecido | Manobras por Hora de Escrita | Máx. Manobras por Mensagem | Máx. Manobras por E-mail |
+> | Graduação no idioma usado | Tratamento Máximo Oferecido | Manobras por Hora de Escrita | Máx. Manobras por Mensagem | Máx. Manobras por E-mail |
 > | :---: | :---: | :---: | :---: | :---: |
 > | **Graduação 2** | VP 3 (Informal) | 1 Manobra | 1 Manobra | 4 Manobras |
 > | **Graduação 3** | VP 5 (Formal) | 2 Manobras | 3 Manobras | 5 Manobras |
 > | **Graduação 4+** | VP 7 (Solenidade) | 3 Manobras | 5 Manobras | 6 Manobras |
 >
 > * **Penalidade de Tratamento:** Redigir em Tratamento Solene impõe $-2$ Manobras/hora; Tratamento Formal impõe $-1$ Manobra/hora. Se o resultado de Manobras/hora for $0$, a mensagem não pode ser escrita.
-> * **Restrições:** O remetente não pode utilizar Tratamento Animalesco e rola a perícia `Idioma` no lugar de Persuasão/Manipulação.
-> * **Reação do Destinatário:** Ao ler a mensagem, o destinatário pode aceitar a intriga, **[[sistemas/resolucao-de-cenas/intriga#teimar|Teimar]]** para resistir, ou tentar **[[sistemas/resolucao-de-cenas/intriga#sair-da-intriga-iniciar-combate|Sair da Intriga]]** (substituindo Agilidade+Rapidez por `Idioma + Dedicação` contra Dificuldade Desafiadora 9). Se a mensagem possuir o Tratamento adequado, a intriga nunca é reduzida a menos de 1 turno.
+> * **Restrições:** O remetente não pode utilizar Tratamento Animalesco.
+> * **Reação do Destinatário:** Ao ler a mensagem, o destinatário pode aceitar a intriga, **[[sistemas/resolucao-de-cenas/intriga#teimar|Teimar]]** para resistir, ou tentar **[[sistemas/resolucao-de-cenas/intriga#sair-da-intriga-iniciar-combate|Sair da Intriga]]** (substituindo Agilidade+Rapidez por `Vontade + Dedicação` contra Dificuldade Desafiadora 9). Se a mensagem possuir o Tratamento adequado, a intriga nunca é reduzida a menos de 1 turno.
 >
 >
 > ### Intriga com Fontes Escritas
@@ -400,7 +401,7 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 >   * **Heroica (21):** Mínimo de 1 hora de leitura contínua $\implies$ O Autor executa **1 Manobra**.
 > * **Mecânica de Resolução:** Cada GS obtido no teste de Pesquisa autoriza o leitor a fazer **1 pergunta direta** ao conteúdo da fonte. O leitor não pode influenciar o autor, mas pode ter sua [[sistemas/resolucao-de-cenas/intriga#compostura|Compostura]] reduzida pelas ideias da fonte.
 > * **Falha Crítica:** O leitor absorve conclusões distorcidas transmitidas por uma projeção mental fictícia ("vozes da sua cabeça").
-> * **Bônus de Erudição:** Recebe $+1B$ no teste para cada 2 graduações que possuir no Idioma da fonte.
+> * **[[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Bônus de Erudição]]:** Recebe $+1B$ no teste para cada 2 graduações que possuir no idioma da fonte — no idioma natal, a graduação é o Status atual.
 >
 >
 >
@@ -408,9 +409,12 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 
 > [!note]- <span id="regras-complementares-e-idiomas"></span>📚 Regras Complementares e Idiomas
 > ### Efeitos de Idioma
+> Cada idioma é uma especialidade passiva de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Status]], de lista aberta e nomeada pelo jogador: francês, inglês, crioulo, gírias de rua, sinais. A graduação num idioma é consultada nestes efeitos; as rolagens da intriga são de Persuasão ou Manipulação com a especialidade da Manobra.
+> * **Idioma Natal:** Registrado na criação da ficha. Sua graduação é igual ao Status atual do personagem, gratuita e nos dois sentidos: subiu o Status, o natal sobe; caiu o Status, o natal cai. Exigência de 4B num idioma é cumprida pelo natal quando o Status é 4 ou mais.
+> * **Idioma comprado:** A graduação é a investida na especialidade daquele idioma, sob Status.
 > * **Barreira Linguística:** Se o interlocutor não compreender o idioma utilizado pelo atacante, o atacante sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação e fica impedido de participar de intrigas por Texto ou Fontes Escritas.
-> * **Idioma Natal:** A graduação no idioma natal do personagem equivale à sua graduação total na perícia `Idioma - 1`.
-> * **Bônus de Erudição:** Demonstrar domínio de idiomas acadêmicos ou rituais concede $+1B$ durante toda a intriga para cada 2 graduações no idioma utilizado nos Diálogos.
+> * **Bônus de Erudição:** Demonstrar domínio de idiomas acadêmicos ou rituais concede $+1B$ durante toda a intriga para cada 2 graduações no idioma utilizado nos Diálogos. Gírias de Rua é idioma de rua: evita a Barreira Linguística com quem fala gíria.
+> * **Destrave:** Os Efeitos de Idioma entram na intriga pelo grau de sucesso de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] e de [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]], como dito em cada iniciativa.
 >
 >
 > ### Memória em Intriga

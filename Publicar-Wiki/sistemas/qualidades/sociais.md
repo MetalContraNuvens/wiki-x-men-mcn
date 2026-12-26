@@ -1,6 +1,6 @@
 ---
 title: "Qualidades Sociais"
-description: "Catálogo de qualidades sociais — Persuasão, Manipulação, Lidar com Animais, Idioma, Sentir Motivação, Vontade e Status — adaptado para X-Men 97 / Coronado City 1997."
+description: "Catálogo de qualidades sociais — Persuasão, Manipulação, Sentir Motivação, Vontade e Status, com idiomas e animais nas suas casas — adaptado para X-Men 97 / Coronado City 1997."
 aliases: ["Sistemas/Qualidades Social"]
 ---
 
@@ -110,6 +110,14 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 
 > [!note]- 🕸 Manipulação
+> ### AMIGO DAS FERAS
+>
+> _Exige Encantar 1B_
+>
+> _Você tem um dom para interagir com animais._
+>
+> _Sistema:_ Receba +1R1 para cada graduação em Encantar nos testes de Persuasão com Encantar da [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]]. Animais tendem a oferecer um nível de tratamento acima do normal.
+>
 > ### DISSIMULADO
 >
 > _Exige Atuar 1B_
@@ -165,66 +173,6 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Você conduz artimanhas de forma imperceptível, costurando pistas verdadeiras e falsas para manter seus aliados e inimigos na sombra._
 >
 > _Sistema:_ Se alguém usar Lógica para desvendar uma trama que você está envolvido e não superar também sua Atuação Passiva, mesmo quando bem sucedido contra a dificuldade padrão para entender a trama, jamais ligará o esquema a você. Além disso, caso um jogador queime 1PD para passar neste teste, você pode fazer um teste Entrópico de Manipulação com Atuar para Negar os efeitos queima de um Ponto de Destino de outro personagem.
->
-
-> [!note]- 🏇 Lidar com Animais
-> ### AMIGO DAS FERAS
->
-> _Exige Encantar 1B_
->
-> _Você tem um dom para interagir com animais._
->
-> _Sistema:_ Receba +1R1 para cada graduação em Encantar nos testes de Lidar com Animais. Animais tendem a oferecer um nível de tratamento a cima do normal.
->
-
-> [!note]- 🔤 Idioma
-> ### CONFUNDIR
->
-> _Exige Idiomas 4 e Manipulação 4_
->
-> _Sua fala é tão articulada e persuasiva que confunde seus interlocutores. É difícil acompanhá-lo, e seus argumentos parecem sempre antecipar a conversa. Quem o ouve muitas vezes se sente espectador das próprias palavras, como se tivesse dito algo errado ou na hora errada._
->
-> _Sistema:_ Você recebe uma nova iniciativa de intriga "Confundir". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar Etiqueta, Manipular e Tagarelar. Faça um teste de Manipulação com Charme contra o passivo de Lógica do interlocutor. Para cada grau de sucesso, você pode alternar entre os benefícios de Etiqueta e Tagarelar. Além disso, se você teve 3 graus de sucesso ou mais e seu interlocutor teve um diálogo coerente, force seu interlocutor a usar Ponderar como Iniciativa.
->
-> ### ELOQUENTE
->
-> _Exige Idioma 4_
->
-> _Você é rápido com as palavras._
->
-> _Sistema:_ Receba os Efeitos de Idioma em qualquer Iniciativa de Intriga no mesmo grau de sucesso da iniciativa de Etiqueta.
->
-> ### LEITOR VORAZ
->
-> _Exige Idiomas 4, Pesquisa 1B_
->
-> _Você devora livros no seu dia a dia._
->
-> _Sistema:_ Você pode ler vários livros ao mesmo tempo ou muitas vezes o mesmo livro. Você pode dividir seus dados de Conhecimento com Pesquisa (seja no mesmo livro ou não), sempre que fizer isso, transforme todos os dados Bônus em dados de Teste. Além disso você não tem mais limite de horas de leitura por dia para absorver informações.
->
-> ### LITERÁRIO
->
-> _Exige Idiomas 4_
->
-> _Você tem o dom para escolher as palavras em seus textos, explorando seus significados e conseguindo impactar profundamente aqueles que as leem. Você consegue mensurar como elas serão lidas e como isso afeta as pessoas a sua volta._
->
-> _Sistema:_ Receba +1R1 para cada graduação no idioma que estiver utilizando em qualquer teste de Idioma para preparar um texto de qualquer natureza (seja uma carta de intriga, um discurso, um projeto ou outras coisas do gênero). Além disso você pode adicionar +1 Manobra por hora de escrita de uma carta ou livro e +1 no Máximo de Manobras por carta.
->
-> ### POLIGLOTA
->
-> _Exige Idioma 4 e Decifrar 1B_
->
-> _Você tem grande facilidade com idiomas, rapidamente aprendendo e se adaptando a novas línguas._
->
-> _Sistema:_ Você pode ler qualquer idioma no qual possua pelo menos 1 graduação. Quando for exposto a um idioma com o qual não está familiarizado, você pode fazer um teste de Astúcia com Decifrar Formidável (9) para textos na qual você tem tempo para analisar ou Difícil (15) para compreender uma fala espontânea. Em caso de sucesso, você recebe 1 graduação no idioma durante a intriga para cada grau de sucesso no teste.
->
-> ### LEITOR DINÂMICA
->
-> _Exige [[#leitor-voraz|Leitor Voraz]], Decifrar 2B_
->
-> _Você consegue extrair as informações que você quer em um texto sem ler ele completamente._
->
-> _Sistema:_ Você pode reduzir o tempo de leitura de livros para 1h por dia ou 3 horas contínuas durante um único dia para reduzir a Dificuldade do teste de Pesquisa para 15, 9 ou 3.
 >
 
 > [!note]- 💡 Sentir Motivação
@@ -318,7 +266,7 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 >
 > _Você tem modos impecáveis._
 >
-> _Sistema:_ Sempre que você efetuar um teste Etiqueta sem aumento de dificuldade situacional por traje, cheio e sujeira, receba +1B para cada dado Bônus recebido por efeitos de Idioma, os dados Bônus recebidos desta forma podem ultrapassar o limite de dados Bônus de uma rolagem.
+> _Sistema:_ Sempre que você efetuar um teste de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] sem aumento de dificuldade situacional por traje, cheio e sujeira, receba +1B para cada dado Bônus recebido pelos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]]; os dados Bônus recebidos desta forma podem ultrapassar o limite de dados Bônus de uma rolagem.
 >
 > ### COSMOPOLITA
 >
@@ -341,6 +289,54 @@ Qualidades relacionadas a interação social, intriga e influência. Elas repres
 > _Exige Agilidade 4_
 >
 > _Sistema:_ Você pode substituir seu teste de Atletismo com Força por Agilidade com Rapidez ao Coagir alguém utilizando sua agilidade ao manipular objetos cortantes. Além disso, com 3 Graus de sucesso você pode fazer Intriga Rápida com Agilidade.
+>
+> ### CONFUNDIR
+>
+> _Exige 4B num idioma e Manipulação 4_
+>
+> _Sua fala é tão articulada e persuasiva que confunde seus interlocutores. É difícil acompanhá-lo, e seus argumentos parecem sempre antecipar a conversa. Quem o ouve muitas vezes se sente espectador das próprias palavras, como se tivesse dito algo errado ou na hora errada._
+>
+> _Sistema:_ Você recebe uma nova iniciativa de intriga "Confundir". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar Etiqueta, Manipular e Tagarelar. Faça um teste de Manipulação com Charme contra o passivo de Lógica do interlocutor. Para cada grau de sucesso, você pode alternar entre os benefícios de Etiqueta e Tagarelar. Além disso, se você teve 3 graus de sucesso ou mais e seu interlocutor teve um diálogo coerente, force seu interlocutor a usar Ponderar como Iniciativa.
+>
+> ### ELOQUENTE
+>
+> _Exige 4B num idioma_
+>
+> _Você é rápido com as palavras._
+>
+> _Sistema:_ Receba os [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]] em qualquer Iniciativa de Intriga no mesmo grau de sucesso da iniciativa de Etiqueta.
+>
+> ### LEITOR VORAZ
+>
+> _Exige 4B num idioma, Pesquisa 1B_
+>
+> _Você devora livros no seu dia a dia._
+>
+> _Sistema:_ Você pode ler vários livros ao mesmo tempo ou muitas vezes o mesmo livro. Você pode dividir seus dados de Conhecimento com Pesquisa (seja no mesmo livro ou não), sempre que fizer isso, transforme todos os dados Bônus em dados de Teste. Além disso você não tem mais limite de horas de leitura por dia para absorver informações.
+>
+> ### LITERÁRIO
+>
+> _Exige 4B num idioma_
+>
+> _Você tem o dom para escolher as palavras em seus textos, explorando seus significados e conseguindo impactar profundamente aqueles que as leem. Você consegue mensurar como elas serão lidas e como isso afeta as pessoas a sua volta._
+>
+> _Sistema:_ Na [[sistemas/resolucao-de-cenas/intriga#intriga-por-texto|Intriga por Texto]], para cada graduação no idioma usado, você faz +1 turno de intriga escrita no mesmo tempo de jogo, e recebe +1R1 nas rolagens feitas por texto.
+>
+> ### POLIGLOTA
+>
+> _Exige 3 idiomas além do natal, com 1B em cada_
+>
+> _Você tem grande facilidade com idiomas, rapidamente aprendendo e se adaptando a novas línguas._
+>
+> _Sistema:_ Você pode ler qualquer idioma no qual possua pelo menos 1 graduação. Quando for exposto a um idioma com o qual não está familiarizado, você pode fazer um teste de Astúcia com Decifrar Formidável (9) para textos na qual você tem tempo para analisar ou Difícil (15) para compreender uma fala espontânea. Em caso de sucesso, você recebe 1 graduação no idioma durante a intriga para cada grau de sucesso no teste. Todos os idiomas comprados contam como +1 graduação no cálculo dos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]]; o natal conta pelo Status.
+>
+> ### LEITOR DINÂMICA
+>
+> _Exige [[#leitor-voraz|Leitor Voraz]], Decifrar 2B_
+>
+> _Você consegue extrair as informações que você quer em um texto sem ler ele completamente._
+>
+> _Sistema:_ Você pode reduzir o tempo de leitura de livros para 1h por dia ou 3 horas contínuas durante um único dia para reduzir a Dificuldade do teste de Pesquisa para 15, 9 ou 3.
 >
 > ### ARGUMENTADOR
 >

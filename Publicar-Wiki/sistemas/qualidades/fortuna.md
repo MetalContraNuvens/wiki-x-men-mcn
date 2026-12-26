@@ -30,7 +30,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você conhece o idioma do asfalto sujo e as regras invisíveis de quem a cidade decidiu esquecer, onde o respeito é conquistado pela postura.
 >
-> _Sistema:_ Pode realizar a iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] utilizando um teste de **Persuasão com Intimidar** ao lidar com outros marginais ou gangues. Você substitui a polidez social pela "moral" e imposição de rua para ser aceito ou ouvido no ambiente. Pode se comunicar como se tivesse o idioma **Gírias de Rua** já com 1 graduação para cada duas graduações em **Ladinagem**.
+> _Sistema:_ Pode realizar a iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] utilizando um teste de **Persuasão com Intimidar** ao lidar com outros marginais ou gangues. Você substitui a polidez social pela "moral" e imposição de rua para ser aceito ou ouvido no ambiente. Sua graduação no idioma **Gírias de Rua** — especialidade de Status, nos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]] — é igual à sua graduação em **Ladinagem**.
 >
 > _Perda:_ Ficar muito tempo longe das ruas.
 >
@@ -40,7 +40,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você vive na corda bamba entre a civilização e as rodovias, valorizando a família, o escambo e a liberdade sobre rodas.
 >
-> _Sistema_: Pode realizar a iniciativa de [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]] utilizando um teste de **Sobrevivência com Orientar-se** (em vez de Manipulação com [[sistemas/resolucao-de-cenas/intriga#charme|Charme]]) para estender a cena de intriga durante viagens ou longos deslocamentos. Pode usar **Sobrevivência com Conduzir** para fazer manutenção em seu próprio carro para modificá-lo, de modo que, pelo custo de um carro de qualidade Baixa, ele receba os benefícios de um carro Comum — ou, ao custo de um carro Comum, os benefícios de um carro Superior.
+> _Sistema_: Pode realizar a iniciativa de [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]] utilizando um teste de **Sobrevivência com Orientar** (em vez de Manipulação com [[sistemas/resolucao-de-cenas/intriga#charme|Charme]]) para estender a cena de intriga durante viagens ou longos deslocamentos. Pode usar **Sobrevivência com Conduzir** para fazer manutenção em seu próprio carro para modificá-lo, de modo que, pelo custo de um carro de qualidade Baixa, ele receba os benefícios de um carro Comum — ou, ao custo de um carro Comum, os benefícios de um carro Superior.
 >
 > _Perda_: Ficar muito tempo longe das estradas e dos comboios.
 >
@@ -53,7 +53,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você possui uma beleza que abre portas, seja pelo padrão de Hollywood ou pelo exotismo urbano.
 >
-> _Sistema:_ Durante uma intriga, transforme todos os Bs em Ds quando fizer um teste de **[[sistemas/resolucao-de-cenas/intriga#charme|Charme]]** ou **[[sistemas/resolucao-de-cenas/intriga#seduzir|Seduzir]]**. Contudo, para cada graduação em Status, você perde -1 em **Mesclar-se** (Você chama muita atenção).
+> _Sistema:_ Durante uma intriga, transforme todos os Bs em Ds quando fizer um teste de **[[sistemas/resolucao-de-cenas/intriga#charme|Charme]]** ou **[[sistemas/resolucao-de-cenas/intriga#seduzir|Seduzir]]**. Contudo, para cada graduação em Status, você perde -1 em **Mesclar** (Você chama muita atenção).
 >
 > _Perda:_ Se sofrer desfiguração física ou envelhecer significativamente.
 >
@@ -63,7 +63,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você exala perigo. Seja por cicatrizes, olhar frio ou postura aterradora, as pessoas pensam duas vezes antes de cruzar seu caminho.
 >
-> _Sistema:_ Receba bônus de +2 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] se tiver Atletismo 4, e +2 na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]] se tiver Manipulação 4 — tendo os dois, recebe o bônus nas duas. Contudo, subtraia metade do seu Atletismo dos testes de **Mesclar-se** (Você tem "cara de problema").
+> _Sistema:_ Receba bônus de +2 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] se tiver Atletismo 4, e +2 na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]] se tiver Manipulação 4 — tendo os dois, recebe o bônus nas duas. Contudo, subtraia metade do seu Atletismo dos testes de **Mesclar** (Você tem "cara de problema").
 >
 > _Perda:_ Se sofrer [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão grave]] ou se seu total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimento]]/Estresse for maior que 3 (parece fraco/quebrado).
 >
@@ -106,7 +106,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Sistema:_ O parceiro pode evoluir em XP e Qualidades através de Legados conjuntos sem competir com os seus. Companheiros não podem acumular **PD**'s, mas você pode queimar um **PD** para livrar seu companheiro da morte certa, quando aplicável.
 >
-> - **PET:** Cão de guarda ou algo assim (Lidar c/ Animais maior que a Vontade do Animal).
+> - **PET:** Cão de guarda ou algo assim (Persuasão com Encantar maior que a Vontade do Animal).
 > - **GUARDA-COSTAS:** Um Segurança | Exige PV 7+.
 > - **CRIADO/ASSISTENTE:** Um empregado para funções gerais | Exige PV 6+.
 > - **ALIADO:** Uma pessoa ligada a você por confiança e proximidade emocional, com vida, agenda e opinião próprias, que ajuda você onde os objetivos de vocês convergem | Exige Proximidade Emocional **Amigável** ou **Afetuoso** do aliado por você.
@@ -129,7 +129,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Sua ligação com seu animal é quase telepática (ou fruto de mutação).
 >
-> _Sistema:_ Teste entrópico de **Lidar c/ Animais com Encantar** para o animal encontrar você.
+> _Sistema:_ Teste entrópico de **Persuasão com Encantar** para o animal encontrar você.
 >
 > _Perda:_ Morte do animal.
 >
@@ -178,7 +178,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > ### ATLETA
 >
-> _Exige_ **[[#ofício|OFÍCIO]]** _em Briga/Correr/Equilíbrio/Força/Nadar/Escalar… 2B_
+> _Exige_ **[[#ofício|OFÍCIO]]** _em Contusão/Correr/Equilíbrio/Força/Nadar/Escalar… 2B_
 >
 > Você é lutador de MMA, piloto de racha ou estrela de esportes.
 >

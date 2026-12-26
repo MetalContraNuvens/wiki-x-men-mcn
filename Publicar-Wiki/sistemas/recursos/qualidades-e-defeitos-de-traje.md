@@ -43,7 +43,7 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 >
 > - **Comando de voz:** usar o computador passa a ser uma Ação Secundária: [[sistemas/resolucao-de-cenas/combate#fala-curta|Fala-Curta]]. **PV mínimo:** 7.
 > - **Descriptografia:** pelo Plug, dá ao Computador um teste de Astúcia com Decifrar com 2D + 1B para cada 2 PV para acessar o terminal conectado.
-> - <span id="mira-assistida"></span>**Mira Assistida:** sensores e mira integrada ao traje, +1B para Tiro Longo para cada 4 PV.
+> - <span id="mira-assistida"></span>**Mira Assistida:** sensores e mira integrada ao traje, +1B para [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Disparo]] em Longa Distância para cada 4 PV.
 > - **Câmera:** grava imagem, som e os recursos das [[#visões-especiais|Visões Especiais]] do traje.
 > - **Projetor:** exibe os dados do computador e adiciona [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Modificador Situacional]] em testes de [[sistemas/resolucao-de-cenas/intriga#convencer|Convencer]]. **PV mínimo:** 7.
 > - **GPS:** O usuário recebe +1D em testes de Sobrevivência com Orientar para cada 4 PV.

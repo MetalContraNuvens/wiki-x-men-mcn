@@ -44,11 +44,11 @@ A wiki está em construção e evolução. Ausência não é inexistência: algu
 - [Defeitos e Desvantagens](https://wiki-x-men-mcn.pages.dev/sistemas/defeitos/): índice da área de defeitos e desvantagens.
 - [Sistema de Desvantagens](https://wiki-x-men-mcn.pages.dev/sistemas/defeitos/sistema-de-desvantagens): como montar uma desvantagem; defeitos citados são sugestões de montagem.
 - [Lista de Desvantagens](https://wiki-x-men-mcn.pages.dev/sistemas/defeitos/lista-de-desvantagens): catálogo completo por nível.
-- [Atributos e Especialidades](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/atributos-e-especialidades): o que cada atributo e especialidade significa, escala 1 a 7.
+- [Atributos e Especialidades](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/atributos-e-especialidades): os 16 atributos e suas especialidades, escala 1 a 7; idiomas são especialidades passivas de Status, Encantar e Treinar moram em Manipulação, Pontaria tem Disparo, Arremesso e Supressão.
 - [Combate](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/combate): turno e economia de ações, iniciativa, saque, deslocamento, defesa, ataque e fórmula de dano.
-- [Armas](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/armas): armas corpo a corpo e de arremesso — especialidades, qualidade, volume, alcance, design e valores calculados de cada ataque.
+- [Armas](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/armas): armas corpo a corpo, de arremesso e de pontaria — especialidades, qualidade, volume, alcance, design e valores calculados de cada ataque.
 - [Intriga](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/intriga): conflito social — tratamento, proximidade emocional, iniciativas e manobras de influência.
-- [Resolução de Cenas](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/): testes, combate, armas corpo a corpo e arremesso, intriga, cura e dificuldades.
+- [Resolução de Cenas](https://wiki-x-men-mcn.pages.dev/sistemas/resolucao-de-cenas/): testes, combate, armas, intriga, cura e dificuldades.
 
 ## Quem é quem
 

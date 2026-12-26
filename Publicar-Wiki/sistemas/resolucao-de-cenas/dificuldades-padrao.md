@@ -50,7 +50,7 @@ Células com — indicam que não há registro para aquele nível na tabela de o
 
 | Dificuldade | Descrição | Efeitos | Modificadores |
 | :--- | :--- | :--- | :--- |
-| Fácil (3) | Decifrar texto em um idioma no qual você tem 6 ou mais graduações | — | — |
+| Fácil (3) | Decifrar texto em um idioma no qual você tem 6 ou mais graduações — no idioma natal, a graduação é o Status atual, nos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]] | — | — |
 | Desafiador (9) | Decifrar texto em um idioma no qual você tem 4 ou 5 graduações | — | — |
 | Difícil (15) | Decifrar texto em um idioma no qual você tem 2 ou 3 graduações. | — | — |
 | Heroico (21) | Decifrar texto encriptado. | — | — |
@@ -198,7 +198,7 @@ A dificuldade acima é a mesma do teste de recuperação do paciente, conforme a
 | Difícil (15) | — | — | — |
 | Heroico (21) | — | — | — |
 
-## Enganação
+## Manipulação
 
 ### Atuar
 
@@ -221,19 +221,6 @@ A dificuldade acima é a mesma do teste de recuperação do paciente, conforme a
 | Desafiador (9) | Como alguém ou de status ou gênero distinto ou traços físicos diferentes. Com algum detalhe específico | — | — |
 | Difícil (15) | Como alguém ou de status ou gênero distinto ou traços físicos, mas não todos ao mesmo tempo | — | — |
 | Heroico (21) | Como alguém completamente diferente tanto em classe social, traços físicos detalhados e específicos | — | — |
-
-## Liderança
-
-### Estratégia
-
-**Ferramenta:** Mapas
-
-| Dificuldade | Descrição | Efeitos | Modificadores |
-| :--- | :--- | :--- | :--- |
-| Fácil (3) | — | — | — |
-| Desafiador (9) | — | — | — |
-| Difícil (15) | — | — | — |
-| Heroico (21) | — | — | — |
 
 ## Ladinagem
 
@@ -259,7 +246,7 @@ A dificuldade acima é a mesma do teste de recuperação do paciente, conforme a
 | Difícil (15) | Destrancar uma porta reforçada de uma mansão | — | — |
 | Heroico (21) | Destrancar um cofre de aço de alta qualidade, cheio de travas | — | — |
 
-### Escapismo
+### Contorcionismo
 
 **Ferramenta:** Óleo
 
@@ -296,38 +283,33 @@ A dificuldade acima é a mesma do teste de recuperação do paciente, conforme a
 
 ## Sobrevivência
 
-### Caçar
-
-**Ferramenta:** Armadilhas, armas, vara de pesca, rede
-
-| Dificuldade | Descrição | Efeitos | Modificadores |
-| :--- | :--- | :--- | :--- |
-| Fácil (3) | Uma semana | Capturar um animal de porte/gs = -3, -2, -1, 0 | Sobrevivência |
-| Desafiador (9) | Alguns dias | — | -2B |
-| Difícil (15) | Um período do dia | — | -2B |
-| Heroico (21) | Até 2 horas caçando | — | -1B |
-
-### Coletar
+### Culinária
 
 **Ferramenta:** Equipamento de acampamento
 
 | Dificuldade | Descrição | Efeitos | Modificadores |
 | :--- | :--- | :--- | :--- |
-| Fácil (3) | Coletar ou Preparar Alimentos para várias pessoas. Cada gs aumenta a qualidade do alimento. | — | --- |
-| Desafiador (9) | Improvisar um Abrigo remover efeito de Frio ou Calor Extremo para 1 pessoa/gs | — | -1B |
-| Difícil (15) | Monta um acampamento que anula o Teste de Desgaste para 1 pessoa/gs | — | +1B |
-| Heroico (21) | Encontrar ervas curativas ou outro recurso raro naquela região | — | +2B |
+| Fácil (3) | Preparar alimentos para várias pessoas. Cada gs aumenta a qualidade do alimento. | — | --- |
 
-### Orientar-se
+### Mecânica
+
+**Ferramenta:** Equipamento de acampamento, ferramentas
+
+| Dificuldade | Descrição | Efeitos | Modificadores |
+| :--- | :--- | :--- | :--- |
+| Desafiador (9) | Improvisar um abrigo, removendo efeito de Frio ou Calor Extremo para 1 pessoa/gs | — | -1B |
+| Difícil (15) | Montar um acampamento que anula o Teste de Desgaste para 1 pessoa/gs | — | +1B |
+
+### Orientar
 
 **Ferramenta:** Mapa, bússola, binóculos
 
 | Dificuldade | Descrição | Efeitos | Modificadores |
 | :--- | :--- | :--- | :--- |
 | Fácil (3) | Ambiente familiar, terra natal, habitual e rotineiro | Localiza 1 ponto de interesse por grau de sucesso | +1B |
-| Desafiador (9) | Alguma experiência na região. | — | +1B |
+| Desafiador (9) | Alguma experiência na região. Encontrar abrigo: caverna, lugar seco ou fora da vista | — | +1B |
 | Difícil (15) | Já passou ali alguma vez ou possui alguma referência. | — | +1B |
-| Heroico (21) | Lugar estranho, completamente desconhecido | — | -1B |
+| Heroico (21) | Lugar estranho, completamente desconhecido. Encontrar ervas curativas ou outro recurso raro naquela região | — | -1B |
 
 ### Rastrear
 
@@ -335,7 +317,7 @@ A dificuldade acima é a mesma do teste de recuperação do paciente, conforme a
 
 | Dificuldade | Descrição | Efeitos | Modificadores |
 | :--- | :--- | :--- | :--- |
-| Fácil (3) | Encontrar/Perseguir rastros de um grande comboio ou um animal enorme | — | -1B |
+| Fácil (3) | Encontrar/Perseguir rastros de um grande comboio ou um animal enorme. Caçar pelo rastro ou por armadilha: capturar um animal de porte/gs = -3, -2, -1, 0, em uma semana | Captura da caça | Sobrevivência |
 | Desafiador (9) | Encontrar/Perseguir rastros de um esquadrão ou grupo de animais de grande porte | — | +1B |
 | Difícil (15) | Encontrar/Perseguir rastros de uma pessoa sozinha ou uma matilha de cães/lobos | — | -2B |
 | Heroico (21) | Encontrar/Perseguir rastros de uma pessoa específica entre muitas outras | — | -1B |

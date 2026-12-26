@@ -147,7 +147,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > O personagem melhora sua proficiência em idiomas após um treinamento linguístico significativo:
 >
-> `CP: +XP (Cursinho de Idiomas com a Mãe) = +30 XP, Idiomas 4 -> 5`
+> `CP: +XP (Cursinho de Francês com a Mãe) = +30 XP, Francês 3 -> 4`
 >
 > Um personagem conhecido pela violência tem preferido a diplomacia ao confronto:
 >
@@ -185,7 +185,7 @@ Um momento só vira Legado se for memorável para a mesa. O que não é lembrado
 >
 > Um Legado vive enquanto a mesa lembra dele; esquecido, ele se apaga da ficha. A importância de um evento, e o impacto que ele deixou na história, determinam a longevidade do Legado.
 >
-> Na prática, para atribuir um novo Legado à ficha do personagem na forma de **XP**, **PD** ou **Qd**, é necessário que os Legados prévios que sustentam essa nova aquisição sejam relembrados. Por exemplo, se um jogador deseja usar um Legado para adicionar +30 XP e aumentar a habilidade Astúcia de nível 3 para 4, então o grupo deve recordar o Legado que anteriormente elevou a Astúcia para o nível 3. Outro exemplo: se um Legado é designado para conceder a qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]], que tem como requisito a qualidade [[sistemas/qualidades/sociais#carismático|Carismático]], que por sua vez exige Persuasão 3 e Enganação 3, então estes Legados devem ser evocados para validar a nova qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]].
+> Na prática, para atribuir um novo Legado à ficha do personagem na forma de **XP**, **PD** ou **Qd**, é necessário que os Legados prévios que sustentam essa nova aquisição sejam relembrados. Por exemplo, se um jogador deseja usar um Legado para adicionar +30 XP e aumentar a habilidade Astúcia de nível 3 para 4, então o grupo deve recordar o Legado que anteriormente elevou a Astúcia para o nível 3. Outro exemplo: se um Legado é designado para conceder a qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]], que tem como requisito a qualidade [[sistemas/qualidades/sociais#carismático|Carismático]], que por sua vez exige Persuasão 3 e Manipulação 3, então estes Legados devem ser evocados para validar a nova qualidade [[sistemas/qualidades/sociais#fascinante|Fascinante]].
 >
 > Quando um Legado é esquecido pela mesa, as modificações na ficha atribuídas a ele precisam ser sustentadas por um novo Legado ou são perdidas, refletindo a efemeridade das conquistas e falhas.
 

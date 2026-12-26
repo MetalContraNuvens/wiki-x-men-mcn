@@ -87,6 +87,9 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Níveis de Efetividade da Intriga (NEI)** — Níveis aceitos ao ser derrotado para absorver a Influência excedente; o 4º NEI é a Capitulação Absoluta. [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|Intriga]]
 - **Provocar** — Manobra de Intriga (Percepção): farpas e insultos para induzir o alvo a uma reação impulsiva e irracional. [[sistemas/resolucao-de-cenas/intriga#provocar|Intriga]]
 - **Seduzir** — Manobra de Intriga (Manipulação): linguagem corporal e insinuações para despertar comportamento libidinoso. [[sistemas/resolucao-de-cenas/intriga#seduzir|Intriga]]
+- **Efeitos de Idioma** — Barreira Linguística, Bônus de Erudição e idioma natal igual ao Status; cada idioma é especialidade passiva de Status, de lista aberta. [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Intriga]]
+- **Intriga com Animais** — Charme, Barganha e Seduzir viram Encantar, rolando Persuasão; Intimidar, Incitar e Provocar viram Treinar, rolando Manipulação. [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga]]
+- **Intriga por Texto** — Mesma rolagem e Influência da intriga falada; o custo é tempo, pela graduação no idioma usado. [[sistemas/resolucao-de-cenas/intriga#intriga-por-texto|Intriga]]
 - **Tratamento** — O tom percebido no Diálogo, convertido em Valor de Postura: Solenidade (VP 7), Formal (VP 5), Informal (VP 3), Emocional (VP 1), Animalesco (VP 0). [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|Intriga]]
 - **Valor de Postura (VP)** — Proteção passiva derivada do grau de cortesia e formalidade da interação; a Influência só reduz a Compostura no que exceder o VP. [[sistemas/resolucao-de-cenas/intriga#mecânica-do-valor-de-postura|Intriga]]
 
@@ -109,7 +112,11 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Rápido** — Valor do ataque no Ataque Duplo: cada instância ganha +Rápido B. [[sistemas/resolucao-de-cenas/armas|Armas]]
 - **Treinamento (T)** — Custo de precisão do ataque: cada T remove 1B da rolagem, soma +1 DnA e +3 Crítico. [[sistemas/resolucao-de-cenas/armas|Armas]]
 - **Poderoso** — Ataque com duas mãos que abandona B de precisão e soma Força ao DnB por B abandonado. [[sistemas/resolucao-de-cenas/combate|Combate]]
-- **Especialidade de ataque** — Contusão, Perfuração e Corte (Luta) e Arremesso (Pontaria): a base dos valores de cada ataque. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **Especialidade de ataque** — Contusão, Perfuração e Corte (Luta) e Arremesso, Disparo e Supressão (Pontaria): a base dos valores de cada ataque. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **Disparo** — Especialidade de Pontaria: atirar com arma de mira; a distância é categoria do ataque, Curta, Média ou Longa pelo Alcance da arma. [[sistemas/resolucao-de-cenas/armas#pontaria-disparo-arremesso-e-supressão|Armas]]
+- **Supressão** — Especialidade de Pontaria: fogo de cobertura sobre uma área, sem alvo único. [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Atributos e Especialidades]]
+- **Ricochete** — Modificador de dificuldade alta para Disparo e Arremesso, atingindo o alvo pelo ricochete em superfície. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Combate]]
+- **Liderar** — Intenção de combate e Coordenar Campo de Batalha: rolam Status com Reputação. [[sistemas/resolucao-de-cenas/combate#intriga-no-combate|Combate]]
 - **E, Q, V, A** — As quatro características da arma: Especialidades, Qualidade, Volume e Alcance. [[sistemas/resolucao-de-cenas/armas|Armas]]
 
 ## Desvantagens e Defeitos

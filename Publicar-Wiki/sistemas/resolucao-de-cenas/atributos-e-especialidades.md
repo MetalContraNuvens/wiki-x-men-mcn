@@ -4,6 +4,8 @@ description: O que cada atributo e especialidade da ficha significa, na escala d
 aliases: []
 ---
 
+São **16 atributos**: Agilidade, Astúcia, Atletismo, Conhecimento, Cura, Furtividade, Ladinagem, Luta, Manipulação, Percepção, Persuasão, Pontaria, Sobrevivência, Status, Vigor e Vontade.
+
 Atributo é a soma das capacidades das suas especialidades: ele se explica pelo conjunto delas. Por isso esta página explica as especialidades, e cada atributo diz exatamente como entra em Combate e em Intriga no sistema padrão — ativo, passivo ou ambos — com palavra-chave para a seção. Situações especiais e poderes podem usar qualquer atributo de outra forma.
 
 ## A escala: 1 a 7
@@ -55,7 +57,7 @@ A graduação do atributo define quantos dados de teste se rola, e a especialida
 - **Manha** — saber da rua: onde arrumar, com quem falar, como a cidade funciona por baixo.
 - **Pesquisa** — achar a informação em livro, arquivo e fonte.
 
-**Combate — ativo:** [[sistemas/resolucao-de-cenas/combate#intriga-no-combate|Coordenar Campo de Batalha]] na Intenção Liderar. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escritas, nas [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Modalidades Especiais de Intriga]].
+Combate padrão: —. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escritas, nas [[sistemas/resolucao-de-cenas/intriga#modalidades-especiais-de-intriga|Modalidades Especiais de Intriga]].
 
 ## Cura
 
@@ -69,8 +71,10 @@ A graduação do atributo define quantos dados de teste se rola, e a especialida
 
 - **Atuar** — fingir ser outra pessoa ou sentir o que não sente.
 - **Disfarce** — mudar a aparência para não ser reconhecido.
+- **Encantar** — acalmar e ganhar a confiança de um animal; especialidade ativa, só para animais.
+- **Treinar** — ensinar comando e comportamento a um animal; especialidade ativa, só para animais.
 
-**Intriga — ativo e passivo:** ativo como perícia de rolagem das [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras]] na Proximidade Emocional desfavorável, em Apoiar e Tagarelar, e como atributo de Influência de Seduzir; passivo em Atuar, alvo de Sentir Motivação. Combate padrão: —.
+**Intriga — ativo e passivo:** ativo como perícia de rolagem das [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras]] na Proximidade Emocional desfavorável, em Apoiar e Tagarelar, e como atributo de Influência de Seduzir; passivo em Atuar, alvo de Sentir Motivação. Na [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]], Encantar rola **Persuasão** com Encantar e Treinar rola **Manipulação** com Treinar — as duas especialidades moram em Manipulação. Combate padrão: —.
 
 ## Furtividade
 
@@ -78,13 +82,6 @@ A graduação do atributo define quantos dados de teste se rola, e a especialida
 - **Mesclar** — sumir na multidão, parecer parte do cenário.
 
 **Combate — ativo e passivo:** ativo em Esgueirar na [[sistemas/resolucao-de-cenas/combate#iniciativa|Iniciativa]] Surpreender e na [[sistemas/resolucao-de-cenas/combate#foco|Ação Furtiva]]; passivo em Esgueirar contra Procurar. Intriga padrão: —.
-
-## Liderança
-
-- **Estratégia** — planejar a ação do grupo, ler o campo e posicionar cada um.
-- **Coordenar** — comandar o grupo em ação, cada um no seu papel.
-
-Combate e Intriga padrão: — nomeado. Coordenar é citado no [[sistemas/resolucao-de-cenas/combate#intriga-no-combate|Coordenar Campo de Batalha]] como teste de Conhecimento com Guerra/Coordenar.
 
 ## Ladinagem
 
@@ -94,13 +91,6 @@ Combate e Intriga padrão: — nomeado. Coordenar é citado no [[sistemas/resolu
 - **Prestidigitação** — mão leve: furtar, plantar, esconder objeto na mão.
 
 **Combate — ativo:** Prestidigitação em [[sistemas/resolucao-de-cenas/combate#foco|Distrair]] e Contorcionismo em [[sistemas/resolucao-de-cenas/combate#libertar|Libertar]]. Intriga padrão: —.
-
-## Lidar com Animais
-
-- **Cavalgar** — montar e conduzir o animal montado.
-- **Encantar** — acalmar e ganhar a confiança do animal.
-- **Treinar** — ensinar comando e comportamento ao animal.
-**Combate — ativo e passivo:** ativo em Cavalgar no Atropelar, nos [[sistemas/resolucao-de-cenas/combate#ataque|Modificadores de Dano]]; passivo em Cavalgar contra [[sistemas/resolucao-de-cenas/combate#foco|Derrubar]]. **Intriga — ativo:** substitui Persuasão, Manipulação e Status na Intriga com Animais, com Encantar e Treinar, nas [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Modalidades Especiais de Intriga]].
 
 ## Luta
 
@@ -132,29 +122,32 @@ Combate e Intriga padrão: — nomeado. Coordenar é citado no [[sistemas/resolu
 ## Pontaria
 
 - **Arremesso** — lançar arma e objeto no alvo.
-- **Tiro Curto** — atirar de perto.
-- **Tiro Longo** — atirar de longe, com precisão.
+- **Disparo** — atirar com arma de mira: arma de fogo, arco, besta. A distância é categoria do ataque — Curta, Média ou Longa, pelo Alcance da arma —, não especialidade.
+- **Supressão** — fogo de cobertura sobre uma área, sem alvo único.
 
-**Combate — ativo:** ataques de Arremesso, Tiro Curto e Tiro Longo, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; graduação reduz a DC do alvo ao Ajudar; [[sistemas/resolucao-de-cenas/combate#recarregar|Recarregar]]. Intriga padrão: —.
+**Combate — ativo:** ataques de Arremesso, Disparo e Supressão, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; graduação reduz a DC do alvo ao Ajudar; [[sistemas/resolucao-de-cenas/combate#recarregar|Recarregar]]. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é modificador de dificuldade alta para Disparo e Arremesso. Intriga padrão: —.
 
 ## Sobrevivência
 
-- **Caçar** — rastrear e abater caça para comer.
-- **Coletar** — achar água, comida e material na natureza.
-- **Conduzir** — conduzir veículo em estrada e perseguição.
-- **Mecânica** — consertar e manter máquina e veículo.
-- **Orientar** — saber onde está e para onde ir sem mapa.
-- **Rastrear** — seguir pegada e rastro de quem passou.
+Sobrevivência é autonomia: se virar com as próprias coisas, na cidade e na mata.
 
-Combate e Intriga padrão: —.
+- **Cavalgar** — montar e conduzir o animal montado.
+- **Conduzir** — conduzir veículo em estrada e perseguição.
+- **Culinária** — preparar comida com o que há à mão.
+- **Mecânica** — consertar e manter máquina e veículo; construir e montar abrigo com o que há à mão.
+- **Orientar** — saber onde está e para onde ir sem mapa; encontrar abrigo, água e lugar seco ou fora da vista.
+- **Rastrear** — seguir pegada e rastro de quem passou; caçar pelo rastro e por armadilha.
+
+**Combate — ativo e passivo:** ativo em Cavalgar no [[sistemas/resolucao-de-cenas/combate#modificadores-de-dano|Atropelar]]; passivo em Cavalgar contra [[sistemas/resolucao-de-cenas/combate#foco|Derrubar]]. Intriga padrão: —.
 
 ## Status
 
 - **Administração** — lidar com burocracia, papelada e instituição.
-- **Criação** — produzir obra e objeto com a própria mão e nome.
+- **Criação** — berço e modos: as maneiras de quem foi criado naquele meio.
+- **Idiomas** — cada idioma é uma especialidade de Status, de lista aberta e nomeada pelo jogador (francês, inglês, crioulo, gírias de rua, sinais). A graduação num idioma é passiva, consultada nos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]]. O idioma natal é registrado na criação e sua graduação é igual ao Status atual, nos dois sentidos.
 - **Reputação** — o peso do nome do personagem onde ele é conhecido.
 
-**Intriga — ativo e passivo:** passivo na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|DI]]; ativo em Criação em [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]], Reputação em [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] e na Intriga Rápida com Status. Combate padrão: —. Fora de cena, [[sistemas/recursos/padrao-de-vida|Padrão de Vida]].
+**Intriga — ativo e passivo:** passivo na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|DI]]; ativo em Criação em [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]], Reputação em [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] e na Intriga Rápida com Status; idiomas entram pelos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]]. **Combate — ativo:** [[sistemas/resolucao-de-cenas/combate#intriga-no-combate|Liderar]] e Coordenar Campo de Batalha rolam Status com Reputação. Fora de cena, [[sistemas/recursos/padrao-de-vida|Padrão de Vida]].
 
 ## Vigor
 

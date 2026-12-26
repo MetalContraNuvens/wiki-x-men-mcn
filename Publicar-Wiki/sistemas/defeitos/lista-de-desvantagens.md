@@ -56,14 +56,14 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > ### Dificuldade de Fala
 >
-> **Desvantagem de Persuasão e Enganação de Nível II:** Talvez você seja gago, tenha a língua presa ou outra dificuldade de fala.
+> **Desvantagem de Persuasão e Manipulação de Nível II:** Talvez você seja gago, tenha a língua presa ou outra dificuldade de fala.
 >
 > - ★ **Defeito I:** Reduz em 1 o número de rolagens de influência (ataques) na intriga.
 > - **Defeito II:** Confuso, só quando falar (Inabilidade), ou Taquifemia(Desbalanceamento) ou Animalesco(Desbalanceamento) ou [aberto a sugestões]
 >
 > ### Escritor Aflito
 >
-> **Desvantagem de Idiomas de Nível II:** Você teme pelo que vão pensar ao ler seus textos, como se fossem registros do que se passa em sua cabeça e que podem te comprometer de alguma forma.
+> **Desvantagem de Status de Nível II:** Você teme pelo que vão pensar ao ler seus textos, como se fossem registros do que se passa em sua cabeça e que podem te comprometer de alguma forma.
 >
 > - **Defeito I:** Fobia ou Preciosista Intelectual(Desbalanceamento) ou [aberto a sugestões]
 > - ★ **Defeito II:** Gatilho quando escrever cartas. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Provocar de 4 NEI para destruir todas as cartas que você escreveu.
@@ -262,7 +262,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > - **Defeito I:** Confuso(Inabilidade) ou [aberto a sugestões]
 > - **Defeito II:** Dificuldade de Fala
-> - ★ **Defeito III:** Você não pode falar. Em uma intriga com um interlocutor que entenda sua linguagem de sinais, você recebe os efeitos de não possuir um idioma mesmo quando possui.
+> - ★ **Defeito III:** Você não pode falar. Em uma intriga com um interlocutor que entenda sua linguagem de sinais, você sofre a [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Barreira Linguística]] mesmo possuindo o idioma.
 >
 > ### Opacidade Ocular
 >
@@ -342,7 +342,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Agilidade - Percepção | Desasado (apenas warg): Você está tão habituado a se orientar aos olhos de aves que tropeça com suas pernas. |
 > > | Agilidade - Luta | Rigidez Marcial: Após muitas lutas, suas juntas e cicatrizações, seus movimentos se tornaram rígidos. |
 > > | Agilidade - Vontade | Hábitos Pesados: Sua determinação de fazer tudo sempre do mesmo modo te deixa fisicamente inflexível. |
-> > | Astúcia - Guerra | Pensamento Rígido: Sua lógica militar ofusca compreender contextos civis. |
+> > | Astúcia - Status | Pensamento Rígido: Sua lógica militar ofusca compreender contextos civis. |
 > > | Astúcia - Status | Egocêntrico: Sua posição elevada atrapalha seu raciocínio. |
 > > | Astúcia - Vontade | Afobado: Seus sentimentos atrapalham seu raciocínio. |
 > > | Atletismo - Furtividade | Suavidade: Seus movimentos são sempre suaves e cautelosos. |
@@ -352,15 +352,15 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Conhecimento - Status | Presunçoso: Você coloca sua posição acima da sabedoria. |
 > > | Cura - Luta | Mão de Guerreiro: Suas mãos foram feitas para ferir, não para curar. |
 > > | Cura - Pontaria | Toque Rígido: Anos de prática de tiro deixaram seus dedos rígidos e insensíveis. |
-> > | Guerra - Conhecimento | Pacifista: Você conhece os males que a guerra traz até mesmo para os vencedores. |
+> > | Status - Conhecimento | Pacifista: Você conhece os males que a guerra traz até mesmo para os vencedores. |
 > > | Furtividade - Agilidade | Afoito: Você não tem a paciência que uma emboscada exige. |
 > > | Furtividade - Vontade | Inconsequente: Você confia tanto em si que ignora os cuidados básicos da furtividade. |
-> > | Idioma - Conhecimento | Preciosista Intelectual: Você tenta ser tão preciosista em registrar seus pensamentos que se atrapalha. |
+> > | Status - Conhecimento | Preciosista Intelectual: Você tenta ser tão preciosista em registrar seus pensamentos que se atrapalha. |
 > > | Ladinagem - Luta | Honra de Lutador: Você recebeu um treinamento rigoroso na qual exigia disciplina e honra. |
 > > | Manipulação - Agilidade | Taquifemia: Você fica ansioso e fala rápido demais. |
-> > | Manipulação - Guerra | Rigidez Militar: Você tem uma ríspida honestidade militar. |
-> > | Manipulação - Idioma | Obscurantista: Você altera seu vocabulário involuntariamente quando está enganando. |
-> > | Manipulação - Lidar com Animais | Animalesco: Você expressa claramente seus sentimentos, como raiva, aprovação, desgosto e calma. |
+> > | Manipulação - Status | Rigidez Militar: Você tem uma ríspida honestidade militar. |
+> > | Manipulação - Status | Obscurantista: Você altera seu vocabulário involuntariamente quando está enganando. |
+> > | Manipulação - Persuasão | Animalesco: Você expressa claramente seus sentimentos, como raiva, aprovação, desgosto e calma. |
 > > | Manipulação - Percepção | Compassivo: Você é tão empático que tem dificuldade de manipular os outros. |
 > > | Manipulação - Status | Pessoa de Palavra: Você sente o peso do seu próprio nome sempre que pensa em mentir. |
 > > | Manipulação - Vontade | Sincericida: Você é confiante para dizer o que pensa, até demais. |
@@ -377,8 +377,8 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > >
 > > | Especialidade | Desvantagem |
 > > |---|---|
-> > | Briga - Astúcia | Antever a Dor: Você hesita ao atacar desarmado na tentativa de não machucar suas mãos. |
-> > | Caçar - Status | Nojinho: Você não lida bem com o trabalho que antecede a carne a chegar ao seu prato. |
+> > | Contusão - Astúcia | Antever a Dor: Você hesita ao atacar desarmado na tentativa de não machucar suas mãos. |
+> > | Culinária - Status | Nojinho: Você não lida bem com o trabalho que antecede a carne a chegar ao seu prato. |
 > > | Criação - Sobrevivência | Selvagem: Você tem dificuldade de cumprir os padrões sociais. |
 > > | Criação - Vontade | Irreverente: Você faz questão de não atender aos padrões sociais. |
 > > | Dedicação - Astúcia | Mente Desfocada: Sua mente rápida que é difícil para você manter o foco. |
@@ -521,10 +521,10 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Cura | Insensível: Você sempre machuca alguém quando está tentando ajudar. |
 > > | Manipulação | Sincero: Você se incomoda quando esconde algo. |
 > > | Furtividade | Óbvio: Você tem hábitos chamativos. |
-> > | Guerra | Pacifista: Você acredita que o conflito armado sempre pode ser evitado. |
-> > | Idioma | Ininteligível: Você tem dificuldade de usar as palavras. |
+> > | Status | Pacifista: Você acredita que o conflito armado sempre pode ser evitado. |
+> > | Status | Ininteligível: Você tem dificuldade de usar as palavras. |
 > > | Ladinagem | Culpa: Você possui um limite moral muito rígido. |
-> > | Lidar com Animais | Cruel: Você tende a tratar os animais com hostilidade. |
+> > | Manipulação | Cruel: Você tende a tratar os animais com hostilidade. |
 > > | Luta | Inepto: Você não se dá bem com armas. |
 > > | Percepção | Obtuso: Sua visão/audição é turva/baixa. |
 > > | Persuasão | Confuso: Você tem dificuldade de se expressar. |
@@ -537,7 +537,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > > | Atributo (Defeito II) | Desvantagem |
 > > |---|---|
 > > | Atletismo | Criotérmico: Seu metabolismo desacelera no Calor. |
-> > | Idioma | Mãos Suadas: Você sempre borra a tinta quando está com calor. |
+> > | Status | Mãos Suadas: Você sempre borra a tinta quando está com calor. |
 > > | Agilidade | Desembarcado cambaleante: Seu corpo acostumado ao balanço do navio se mostra pesado e desequilibrado em solo firme. |
 > > | Cura | Hemofóbico: Você tem receio de piorar a situação de um paciente que está perdendo muito sangue. |
 > > | Vontade | Carne Fraca: Sua vontade enfraquece enquanto excitado. |
@@ -575,7 +575,7 @@ Cada Desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > **Desvantagem III:** Seus pensamentos emitem campos bioelétricos que funcionam como uma ressonância magnética para analisar pessoas.
 >
-> - **Defeito I (Monstruoso):** Cruel (Inabilidade em LcA): Sua presença incomoda os animais.
+> - **Defeito I (Monstruoso):** Cruel (Inabilidade em Manipulação): Sua presença incomoda os animais.
 > - **Defeito II (Monstruoso):** Chamativo (Guarda Baixa II Mesclar): Você se destaca na multidão.
 > - **Defeito III (Sempre ativo):** Desbalanceamento (+1R6 em Encantar para cada graduação em Astúcia). Os animais sentem hostilidade do seu campo eletromagnético.
 >

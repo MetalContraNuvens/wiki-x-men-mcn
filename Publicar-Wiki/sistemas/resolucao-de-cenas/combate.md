@@ -77,13 +77,13 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > | **Guardar**<br><small>Posiciona-se para proteger uma pessoa, objeto ou passagem.</small> | _Percepção com Notar_ | [Saque ⚔️](#saque)️ ou [Defesa 🛡️](#defesa)️ ou [Deslocamento 🏃](#deslocamento) |
 > | **Fugir**<br><small>Afasta-se da zona de engajamento buscando segurança.</small> | _Atletismo com Correr_ | [Saque ⚔️](#saque)️ ou [Deslocamento 🏃](#deslocamento) |
 > | **Surpreender**<br><small>Move-se oculto e silencioso para pegar o inimigo sem guarda.</small> | _Agilidade com Esgueirar_ | [Saque ⚔️](#saque)️ ou [Ataque 🗡️](#ataque)️ ou [Foco 🎯](#foco) |
-> | **Liderar**<br><small>Emite comandos e coordena a atuação do grupo ou tropa.</small> | _Conhecimento com Guerra/Coordenar_ | [Saque ⚔️](#saque)️ ou [Intriga 🎭](#intriga-no-combate) |
+> | **Liderar**<br><small>Emite comandos e coordena a atuação do grupo ou tropa.</small> | _Status com Reputação_ | [Saque ⚔️](#saque)️ ou [Intriga 🎭](#intriga-no-combate) |
 
 > [!note]- <span id="intriga-no-combate"></span>🎭 Intriga no Combate
 > ### 🎭 COORDENAR CAMPO DE BATALHA
 >
 > - **Custo:** Efeito de Iniciativa (Intenção Liderar).
-> - **Efeito:** Teste de **Conhecimento com Guerra/Coordenar** (Dificuldade padrão Desafiadora 9). Distribui **+1R1 por GS** entre os aliados. Aliados instruídos que executem ordens diretas recebem **+1R1 por GS** em todos os testes ativos daquela ação.
+> - **Efeito:** Teste de **Status com Reputação** (Dificuldade padrão Desafiadora 9). Distribui **+1R1 por GS** entre os aliados. Aliados instruídos que executem ordens diretas recebem **+1R1 por GS** em todos os testes ativos daquela ação.
 >
 > ### 🎭 FALA COMPLEXA
 >
@@ -98,7 +98,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > ### 🎭 CAVALGAR
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Emite ordens diretas à montaria (exige teste de Intriga se a montaria não for treinada para a guerra).
+> - **Efeito:** Emite ordens diretas à montaria e a conduz: teste de **Sobrevivência com [[sistemas/resolucao-de-cenas/atributos-e-especialidades#sobrevivência|Cavalgar]]**; montaria sem treino para a guerra exige teste de [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]].
 >
 > ### 🎭 EXCLAMAÇÃO
 >
@@ -443,12 +443,15 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Inimigo Indefeso:** +1D no Ataque e ignora a Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Submerso:** -2D em Luta e -1D em Pontaria (impossível arremessar armas).
 > - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta (não afeta Pontaria).
+> - **Distância de Pontaria:** Curta, Média e Longa são categorias do ataque, pelo Alcance da arma — A0 Curta, A1 Média, A2 Longa, em [[sistemas/resolucao-de-cenas/armas#pontaria-disparo-arremesso-e-supressão|Armas]].
+> - **Ricochete:** Atingir o alvo pelo ricochete em superfície é modificador de dificuldade alta para [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Disparo]] e Arremesso.
+> - **Supressão:** Fogo de cobertura sobre uma área, com a especialidade [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Supressão]], sem alvo único.
 >
 > ### Modificadores de Dano
 >
 > - **Carga:** Ao atacar com Luta no final de um deslocamento, ganha **+2 de DnB para cada 3m deslocados** em linha reta antes do golpe.
 > - **Montado:** Em investida montada, adiciona o _Nível de Tração_ como DnB para cada ponto de Força da montaria.
-> - **Atropelar:** Guiar montaria sobre inimigos. Teste de **Lidar c/ Animais com Cavalgar** contra a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] dos alvos.
+> - **Atropelar:** Guiar montaria sobre inimigos. Teste de **Sobrevivência com Cavalgar** contra a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] dos alvos.
 >   - DnA = TP (+1/+2/+4).
 >   - DnB = TP (+4/+8/+16) + [[#regras-de-carga-e-volume|Carga]] + Atletismo+Vigor da montaria.
 >   - A montaria perde -2m de [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] e o atacante sofre -1D no teste para cada alvo atropelado após o primeiro.
