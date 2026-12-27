@@ -62,7 +62,7 @@ function expandAncestorsForId(id: string) {
   // de um callout (grupo de era, #572), pousar rente ao span corta a barra
   // do grupo na borda superior da tela. Rolar para o alvo ficar abaixo da
   // margem mantém a barra inteira visível.
-  const MARGEM_TOPO = 96
+  const MARGEM_TOPO = 144
   const rolar = () => {
     const y = target.getBoundingClientRect().top + window.scrollY - MARGEM_TOPO
     window.scrollTo({ top: Math.max(0, y), behavior: "instant" as ScrollBehavior })
