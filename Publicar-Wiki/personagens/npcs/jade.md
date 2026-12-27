@@ -8,8 +8,9 @@ aliases: []
 
 Jade, conhecida como a **Viúva Negra**, é uma mutante Gama ([[sessoes/2a-temporada/s02e15|S02E15]]). Transformada, apresenta membros extras e olhos negros ([[sessoes/2a-temporada/s02e15|S02E15]]); [[personagens/npcs/joane-aux|Joane Aux]] relatou sua manifestação na praça após a execução do filho ([[sessoes/2a-temporada/s02e19|S02E19]]).
 
-> [!note]- Background
-> ![Arquivo secreto](../../imagens/secreto/secreto-nomades.jpg)
+## Background
+
+![Arquivo secreto](../../imagens/secreto/secreto-nomades.jpg)
 
 ## História nas sessões
 
