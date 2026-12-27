@@ -79,7 +79,7 @@ function expandAncestorsForId(id: string) {
   window.addEventListener("wheel", marcarRolagem, { passive: true, once: true })
   window.addEventListener("touchmove", marcarRolagem, { passive: true, once: true })
   window.addEventListener("keydown", marcarRolagem, { once: true })
-  for (const atraso of [150, 450, 1000, 2000]) {
+  for (const atraso of [150, 450, 1000, 2000, 3500]) {
     window.setTimeout(() => {
       if (usuarioRolou) return
       const r = target.getBoundingClientRect()
