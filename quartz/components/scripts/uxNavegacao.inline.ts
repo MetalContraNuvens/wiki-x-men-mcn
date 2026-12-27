@@ -751,14 +751,10 @@ function uxAprimorarFiltroPagina() {
   // conteúdo órfão (antes do primeiro h3, fora de qualquer item) também,
   // senão o filtro conta certo mas a página continua cheia do que não casa.
   const ehPaginaH3 = !ehSessoes && slug !== "glossario";
+  // Todos os callouts, inclusive os sem h3 (ex.: Fórmula de Dano no
+  // Combate), senão caixa sem item nenhum nunca some.
   const grupos = ehPaginaH3
-    ? [
-        ...new Set(
-          itens
-            .map((item) => item.grupo)
-            .filter((g): g is HTMLElement => Boolean(g)),
-        ),
-      ]
+    ? Array.from(artigo.querySelectorAll<HTMLElement>(".callout"))
     : [];
   const elementosDeItens = new Set(itens.flatMap((item) => item.elementos));
   const orfaos: HTMLElement[] = [];
@@ -841,7 +837,8 @@ function uxAprimorarFiltroPagina() {
       grupo.hidden =
         filtrando &&
         !itens.some(
-          (item) => item.grupo === grupo && !item.elementos[0].hidden,
+          (item) =>
+            !item.elementos[0].hidden && grupo.contains(item.elementos[0]),
         );
     }
     for (const orfao of orfaos) {
