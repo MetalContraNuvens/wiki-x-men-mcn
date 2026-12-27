@@ -83,7 +83,7 @@ function expandAncestorsForId(id: string) {
     window.setTimeout(() => {
       if (usuarioRolou) return
       const r = target.getBoundingClientRect()
-      if (r.bottom < 0 || r.top > window.innerHeight || r.top < MARGEM_TOPO - 16) rolar()
+      if (r.bottom < 0 || r.top > window.innerHeight || Math.abs(r.top - MARGEM_TOPO) > 16) rolar()
     }, atraso)
   }
 }
