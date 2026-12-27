@@ -2856,3 +2856,17 @@ table.tabela-armas {
 .callout .letra-sistema:focus-visible::after {
   z-index: 200;
 }
+
+/* Âncora interna (#733): título destino abaixo do cabeçalho fixo. */
+html {
+  scroll-padding-top: 6rem;
+}
+
+h1[id],
+h2[id],
+h3[id],
+h4[id],
+h5[id],
+h6[id] {
+  scroll-margin-top: 6rem;
+}
