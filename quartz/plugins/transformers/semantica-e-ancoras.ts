@@ -17,6 +17,17 @@ import { QuartzTransformerPlugin } from "../types"
  *    (categorias de qualidades, blocos de Combate/Intriga) e os títulos
  *    dentro dele são <h3>/<h4>. Sem isso a hierarquia saltava do <h1>
  *    do título da página direto para <h3>.
+ * 3. Seções da sessão fora da caixa no HTML servido (#724): Resumos,
+ *    Transcrição e Personagens citados são três callouts irmãos; a
+ *    extração de texto para IAs escolhe o maior bloco (a transcrição) e
+ *    descarta os outros dois sem aviso. No HTML, as três seções saem da
+ *    caixa e viram fluxo contínuo com <h2> real e id próprio
+ *    (#resumos, #transcrição, #personagens-citados-nesta-sessão), que a
+ *    extração lê inteiras. Para o humano, o script secoesSessao remonta
+ *    as três caixas azuis recolhidas no navegador, na mesma ordem e com
+ *    o mesmo conteúdo (cada nó de conteúdo leva
+ *    data-secao-sessao-conteudo com a chave da seção). O markdown das
+ *    sessões não muda: episódio novo já nasce coberto.
  * (O contêiner de tabela focável por teclado entra via script
  * detailsToggle.inline.ts: o .table-container nasce na renderização.)
  */
@@ -55,11 +66,74 @@ function walk(
   for (const child of node.children ?? []) walk(child, fn, node)
 }
 
+// #724: piloto numa sessão antes de varrer todas. Remover o gate (trocar
+// pela regra de slug de episódio) só depois de provar a extração completa
+// na página ao vivo do piloto.
+const SLUG_PILOTO_724 = "sessoes/1a-temporada/s01e11"
+
+const SECOES_SESSAO: Record<string, string> = {
+  Resumos: "resumos",
+  "Transcrição": "transcrição",
+  "Personagens citados nesta sessão": "personagens-citados-nesta-sessão",
+}
+
+function textoDoNo(node: HastNode): string {
+  if (node.type === "text") return node.value ?? ""
+  return (node.children ?? []).map(textoDoNo).join("")
+}
+
+function desembrulharSecoesSessao(tree: HastNode, slug: string) {
+  if (slug !== SLUG_PILOTO_724) return
+  const filhos = tree.children ?? []
+  const caixas: { indice: number; chave: string; titulo: HastNode; conteudo: HastNode[] }[] = []
+  filhos.forEach((node, indice) => {
+    if (node.type !== "element" || node.tagName !== "blockquote") return
+    const classesNo = classes(node)
+    if (!classesNo.includes("callout") || !classesNo.includes("is-collapsible")) return
+    const titulo = (node.children ?? []).find(
+      (c) => c.type === "element" && classes(c).includes("callout-title"),
+    )
+    const corpo = (node.children ?? []).find(
+      (c) => c.type === "element" && classes(c).includes("callout-content"),
+    )
+    if (!titulo || !corpo) return
+    const chave = SECOES_SESSAO[textoDoNo(titulo).trim()]
+    if (!chave) return
+    caixas.push({ indice, chave, titulo, conteudo: corpo.children ?? [] })
+  })
+  // Só desembrulha o molde completo e na ordem; página fora do molde
+  // fica como está, sem meia-transformação.
+  const chaves = caixas.map((c) => c.chave)
+  if (chaves.join(",") !== "resumos,transcrição,personagens-citados-nesta-sessão") return
+  const novosFilhos: HastNode[] = []
+  filhos.forEach((node, indice) => {
+    const caixa = caixas.find((c) => c.indice === indice)
+    if (!caixa) {
+      novosFilhos.push(node)
+      return
+    }
+    caixa.titulo.tagName = "h2"
+    const propsTitulo = (caixa.titulo.properties ??= {})
+    propsTitulo.id = caixa.chave
+    propsTitulo["data-secao-sessao"] = caixa.chave
+    novosFilhos.push(caixa.titulo)
+    for (const filho of caixa.conteudo) {
+      if (filho.type === "element") {
+        const props = (filho.properties ??= {})
+        props["data-secao-sessao-conteudo"] = caixa.chave
+      }
+      novosFilhos.push(filho)
+    }
+  })
+  tree.children = novosFilhos
+}
+
 export const SemanticaEAncoras: QuartzTransformerPlugin = () => ({
   name: "SemanticaEAncoras",
   htmlPlugins() {
     return [
       () => (tree: HastNode, file: { data: Record<string, unknown> }) => {
+        desembrulharSecoesSessao(tree, typeof file.data.slug === "string" ? file.data.slug : "")
         const idsUsados = new Set<string>()
         walk(tree, (node, parent) => {
           if (node.type !== "element" || !node.tagName) return

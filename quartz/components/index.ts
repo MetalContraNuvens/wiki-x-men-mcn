@@ -13,6 +13,7 @@ export type { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps 
 
 export { Head, Spacer, DesktopOnly, MobileOnly, NotFound, Flex, ConditionalRender }
 export { default as CopySession } from "./CopySession"
+export { default as SecoesSessao } from "./SecoesSessao"
 export { default as DetailsToggle } from "./DetailsToggle"
 export { default as ExpandAll } from "./ExpandAll"
 export { default as ExpandAnchor } from "./ExpandAnchor"
