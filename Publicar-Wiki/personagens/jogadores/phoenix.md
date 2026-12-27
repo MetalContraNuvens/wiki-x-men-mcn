@@ -8,7 +8,7 @@ aliases:
 
 ![Phoenix Wright Morgan — Renascimento, Volume II](../../imagens/personagens/jogadores/phoenix/hq-phoenix-renascimento-capa.jpg)
 
-## <span id="018-anos-19161934"></span>0–18 anos (1916–1934)
+## 0–18 anos (1916–1934)
 
 ### Origem
 
@@ -54,7 +54,7 @@ Uma dívida que nenhum Morgan tinha coragem de pagar.
 
 E uma sensação de eletricidade que percorreu os dedos de Nash quando ele tocou as páginas — como se o próprio diário estivesse vivo, esperando alguém que finalmente acreditasse.
 
-## <span id="1829-anos-19341945-a-guerra"></span>18–29 anos (1934–1945) — A Guerra
+## 18–29 anos (1934–1945) — A Guerra
 
 A guerra chegou como um telegrama.
 
@@ -182,7 +182,7 @@ Mas ele não estava mais interessado.
 
 Vou descobrir o que mais existe, pensou, olhando para o horizonte onde o vulcão ancestral ainda fumegava, invisível, a milhares de quilômetros dali.
 
-## <span id="2944-anos-19451960-pós-guerra-e-era-atômica"></span>29–44 anos (1945–1960) — Pós-Guerra e Era Atômica
+## 29–44 anos (1945–1960) — Pós-Guerra e Era Atômica
 
 Ele voltou para Nova York no outono de 1945, desembarcou no porto com uma mala e um silêncio que não cabia em palavras.
 
@@ -274,7 +274,7 @@ Nash não estava bêbado.
 
 Estava, pela primeira vez na vida, buscando.
 
-## <span id="4459-anos-19601975-corrida-espacial-e-circuitos-integrados"></span>44–59 anos (1960–1975) — Corrida Espacial e Circuitos Integrados
+## 44–59 anos (1960–1975) — Corrida Espacial e Circuitos Integrados
 
 ### O primeiro chip (1961)
 
@@ -610,7 +610,7 @@ Não porque era forte.
 
 Mas porque já não tinha mais nada a perder.
 
-## <span id="5974-anos-19751990-revolução-digital"></span>59–74 anos (1975–1990) — Revolução Digital
+## 59–74 anos (1975–1990) — Revolução Digital
 
 ### O despertar da rede (1975–1978)
 
@@ -966,7 +966,7 @@ Porque se souberem, não vão apenas me caçar. Vão caçar a ideia de que algu�
 
 E o mundo ainda não está pronto para essa ideia.
 
-## <span id="a-expedição-e-o-encontro-1997"></span>A Expedição e o Encontro (1997)
+## A Expedição e o Encontro (1997)
 
 ### A partida
 
@@ -1234,7 +1234,7 @@ Mas pensou em Deus pela primeira vez em meses.
 
 Se o senhor existe, pensou, me dá mais algumas décadas. Só o suficiente para eu descobrir se esse erro foi um acidente... ou se o senhor estava me avisando para não brincar de ser o que não sou.
 
-## <span id="o-corpo-estranho-1997"></span>O Corpo Estranho (1997)
+## O Corpo Estranho (1997)
 
 ### O primeiro passo
 
@@ -1440,7 +1440,7 @@ Ficou olhando as cinzas se espalharem no ar, levadas pela ventilação do labora
 
 E sentiu, pela primeira vez em dias, que tinha enterrado o homem que foi.
 
-## <span id="o-plano-logístico-a-saída-1997"></span>O Plano Logístico — A Saída (1997)
+## O Plano Logístico — A Saída (1997)
 
 ### O corpo do primo
 
