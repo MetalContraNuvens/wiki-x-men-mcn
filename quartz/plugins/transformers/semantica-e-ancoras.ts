@@ -66,10 +66,10 @@ function walk(
   for (const child of node.children ?? []) walk(child, fn, node)
 }
 
-// #724: piloto numa sessão antes de varrer todas. Remover o gate (trocar
-// pela regra de slug de episódio) só depois de provar a extração completa
-// na página ao vivo do piloto.
-const SLUG_PILOTO_724 = "sessoes/1a-temporada/s01e11"
+// #724: vale para todo episódio (sessoes/<temporada>/<episódio>, fora os
+// índices), presente e futuro. Piloto provado na S01E11 ao vivo antes da
+// varredura: extração completa com as três seções e nota metodológica.
+const SLUG_EPISODIO = /^sessoes\/[^/]+\/[^/]+$/
 
 const SECOES_SESSAO: Record<string, string> = {
   Resumos: "resumos",
@@ -83,7 +83,7 @@ function textoDoNo(node: HastNode): string {
 }
 
 function desembrulharSecoesSessao(tree: HastNode, slug: string) {
-  if (slug !== SLUG_PILOTO_724) return
+  if (!SLUG_EPISODIO.test(slug) || slug.endsWith("/index")) return
   const filhos = tree.children ?? []
   const caixas: { indice: number; chave: string; titulo: HastNode; conteudo: HastNode[] }[] = []
   filhos.forEach((node, indice) => {
