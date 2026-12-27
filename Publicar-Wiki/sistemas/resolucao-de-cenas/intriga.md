@@ -91,6 +91,8 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 > - **3º NEI:** Reduz (5 + [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]]) de Influência.
 > - **4º NEI:** Reduz toda a Influência restante (Capitulação Absoluta).
 >
+> **Duração:** o tempo indicado nos efeitos por NEI de cada Manobra conta após o encerramento da cena de intriga. Durante a própria intriga, quem controla o alvo é a iniciativa [[sistemas/resolucao-de-cenas/intriga#imposição|Imposição]].
+>
 > **Obrigatoriedade Interpretativa:** Ao aceitar um NEI, o jogador fica estritamente vinculado à consequência da Manobra. O descumprimento ou má interpretação das obrigações do NEI autoriza o Narrador a impor pontos de [[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]] adicionais na narrativa.
 >
 >
