@@ -418,6 +418,7 @@ interface UxItemFiltro {
   texto: string;
   categoria: string;
   slugSessao?: string;
+  grupo?: HTMLElement | null;
 }
 
 /* Personagens de cada sessão (#669), lidos do índice de conteúdo:
@@ -623,7 +624,12 @@ function uxColetarItens(artigo: HTMLElement, slug: string): UxItemFiltro[] {
       texto += ` ${seguinte.textContent ?? ""}`;
       seguinte = seguinte.nextElementSibling as HTMLElement | null;
     }
-    itens.push({ elementos, texto, categoria: tituloGrupo || categoria });
+    itens.push({
+      elementos,
+      texto,
+      categoria: tituloGrupo || categoria,
+      grupo: grupo as HTMLElement | null,
+    });
   });
   return itens;
 }
@@ -741,6 +747,42 @@ function uxAprimorarFiltroPagina() {
   // (e a seção de navegação do Glossário some durante a filtragem).
   const cabecalhos = Array.from(artigo.querySelectorAll<HTMLElement>("h2"));
 
+  // Páginas de itens h3 (#717): grupo azul sem item visível some inteiro e
+  // conteúdo órfão (antes do primeiro h3, fora de qualquer item) também,
+  // senão o filtro conta certo mas a página continua cheia do que não casa.
+  const ehPaginaH3 = !ehSessoes && slug !== "glossario";
+  const grupos = ehPaginaH3
+    ? [
+        ...new Set(
+          itens
+            .map((item) => item.grupo)
+            .filter((g): g is HTMLElement => Boolean(g)),
+        ),
+      ]
+    : [];
+  const elementosDeItens = new Set(itens.flatMap((item) => item.elementos));
+  const orfaos: HTMLElement[] = [];
+  if (ehPaginaH3) {
+    const candidatos = [
+      ...Array.from(artigo.children),
+      ...Array.from(
+        artigo.querySelectorAll<HTMLElement>(".callout-content"),
+      ).flatMap((conteudo) => Array.from(conteudo.children)),
+    ] as HTMLElement[];
+    for (const el of candidatos) {
+      if (
+        el.hidden ||
+        elementosDeItens.has(el) ||
+        el.tagName === "H2" ||
+        el.classList.contains("callout") ||
+        el.classList.contains("ux-filtro") ||
+        el.classList.contains("ux-filtro-vazio")
+      )
+        continue;
+      orfaos.push(el);
+    }
+  }
+
   const aplicar = () => {
     const termo = uxNormalizar(campo.value.trim());
     const categoria = seletor.value;
@@ -795,6 +837,16 @@ function uxAprimorarFiltroPagina() {
         .querySelectorAll<HTMLElement>(".callout.is-collapsible.is-collapsed")
         .forEach((grupo) => grupo.classList.remove("is-collapsed"));
     }
+    for (const grupo of grupos) {
+      grupo.hidden =
+        filtrando &&
+        !itens.some(
+          (item) => item.grupo === grupo && !item.elementos[0].hidden,
+        );
+    }
+    for (const orfao of orfaos) {
+      orfao.hidden = filtrando;
+    }
     for (const cabecalho of cabecalhos) {
       const nome = (cabecalho.textContent ?? "").trim();
       cabecalho.hidden = filtrando && !categoriasVisiveis.has(nome);
@@ -815,7 +867,17 @@ function uxAprimorarFiltroPagina() {
       const algumaVisivel = Array.from(linhas).some((linha) => !linha.hidden);
       const contenedor =
         tabela.closest<HTMLElement>(".table-container") ?? tabela;
-      contenedor.hidden = !algumaVisivel;
+      // #717: tabela dentro de item escondido pelo filtro continua
+      // escondida; esta lógica só esconde tabela sem linha visível e só
+      // restaura a que ela mesma escondeu (marcada), nunca desfaz o
+      // hidden posto pelo item.
+      if (!algumaVisivel) {
+        contenedor.hidden = true;
+        contenedor.dataset.uxOcultaPelaTabela = "1";
+      } else if (contenedor.dataset.uxOcultaPelaTabela) {
+        contenedor.hidden = false;
+        delete contenedor.dataset.uxOcultaPelaTabela;
+      }
     });
     contagem.textContent = `${visiveis} de ${itens.length} itens`;
     vazio.hidden = visiveis > 0;
