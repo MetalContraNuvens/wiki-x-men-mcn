@@ -2777,7 +2777,25 @@ body[data-slug^="em-on/viewvale/"] {
   box-sizing: border-box;
 }
 
-/* Tabela dinâmica de Armas (#699) */
+/* Tabela dinâmica de Armas (#699/#718): 11 colunas rolam na horizontal
+   dentro do próprio contêiner, sem cortar coluna nem estourar a caixa
+   azul/página em janela estreita. */
+[data-tabela-armas] {
+  max-width: 100%;
+  overflow-x: auto;
+}
+table.tabela-armas {
+  width: max-content;
+  min-width: 100%;
+  margin: 1rem 0;
+  box-sizing: border-box;
+}
+.callout,
+.callout-content {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
 .tabela-armas-controles {
   flex-wrap: wrap;
 }
