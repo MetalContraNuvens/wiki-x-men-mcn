@@ -1441,6 +1441,17 @@ article td img {
   margin: 0.25rem 0;
 }
 
+/* Título de seção da sessão antes de o script remontar a caixa (#724):
+   mesmo tamanho da barra recolhida, para a página não saltar. Depois de
+   remontada, vale a regra .callout > h2.callout-title abaixo. */
+h2.callout-title[data-secao-sessao] {
+  margin: 0.35rem 0;
+  padding: 0.3rem 0.8rem;
+  border-bottom: none;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
 /* Título do callout é o <h2> da seção (transformer #399): sem as margens
    e o filete de h2 do corpo; o visual continua o do callout. */
 .callout > h2.callout-title {

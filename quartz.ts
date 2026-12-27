@@ -2,6 +2,7 @@ import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/conf
 import {
   ConditionalRender,
   CopySession,
+  SecoesSessao,
   DetailsToggle,
   ExpandAll,
   ExpandAnchor,
@@ -90,6 +91,8 @@ const config = await loadQuartzConfig()
 // O layout do site é montado a partir de quartz.config.yaml (quando o arquivo
 // existe, quartz.layout.ts é ignorado). Inserimos no beforeBody de todas as
 // páginas, de forma centralizada (um só registro, vale para todas):
+// - SecoesSessao: remonta as três caixas azuis da sessão (#724); primeiro
+//   da lista, para as caixas existirem antes dos demais scripts.
 // - "Copiar sessão": o próprio componente só aparece em slugs "sessões/".
 // - ExpandAll: botão Expandir/Recolher tudo ao lado do título (#605, todas
 //   as páginas com grupo colapsável; sem colapsável, sem botão).
@@ -105,6 +108,7 @@ const baseLayout = await loadQuartzLayout()
 
 const withSharedBeforeBody = (components: QuartzComponent[] | undefined): QuartzComponent[] => [
   ...(components ?? []),
+  SecoesSessao(),
   CopySession(),
   ExpandAll(),
   ExpandAnchor(),
