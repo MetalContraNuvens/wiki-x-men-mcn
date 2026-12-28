@@ -233,7 +233,7 @@ comuns, e o resto é cálculo ou design especial.
 >
 >
 
-> [!note]- <span id="pontaria-disparo-arremesso-e-supressão"></span>Pontaria: Disparo, Arremesso e Supressão
+> [!note]- <span id="pontaria-disparo-arremesso-e-supressão"></span>Pontaria: Disparo e Arremesso
 >
 > As especialidades de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]] são **Disparo** (arma de mira: fogo, arco, besta), **Arremesso** e **Supressão** (fogo de cobertura sobre uma área, sem alvo único). A distância é categoria do ataque, pelo Alcance da arma:
 >
