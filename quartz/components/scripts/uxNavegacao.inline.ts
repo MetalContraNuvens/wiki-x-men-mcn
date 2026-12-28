@@ -759,8 +759,13 @@ function uxAprimorarFiltroPagina() {
   const elementosDeItens = new Set(itens.flatMap((item) => item.elementos));
   const orfaos: HTMLElement[] = [];
   if (ehPaginaH3) {
+    // O filho direto do <article> é o contêiner único do markdown;
+    // órfão é filho dele, nunca o contêiner (#742: esconder o
+    // contêiner apagava a página inteira, filtro incluído).
+    const raizConteudo =
+      artigo.querySelector<HTMLElement>(".markdown-preview-view") ?? artigo;
     const candidatos = [
-      ...Array.from(artigo.children),
+      ...Array.from(raizConteudo.children),
       ...Array.from(
         artigo.querySelectorAll<HTMLElement>(".callout-content"),
       ).flatMap((conteudo) => Array.from(conteudo.children)),
@@ -772,7 +777,8 @@ function uxAprimorarFiltroPagina() {
         el.tagName === "H2" ||
         el.classList.contains("callout") ||
         el.classList.contains("ux-filtro") ||
-        el.classList.contains("ux-filtro-vazio")
+        el.classList.contains("ux-filtro-vazio") ||
+        el.contains(barra)
       )
         continue;
       orfaos.push(el);
