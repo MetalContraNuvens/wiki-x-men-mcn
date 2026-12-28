@@ -6,7 +6,7 @@ aliases: []
 
 São **16 atributos**: Agilidade, Astúcia, Atletismo, Conhecimento, Cura, Furtividade, Ladinagem, Luta, Manipulação, Percepção, Persuasão, Pontaria, Sobrevivência, Status, Vigor e Vontade.
 
-Atributo é a soma das capacidades das suas especialidades: ele se explica pelo conjunto delas. Por isso esta página explica as especialidades, e cada atributo diz exatamente como entra em Combate e em Intriga no sistema padrão — ativo, passivo ou ambos — com palavra-chave para a seção. Situações especiais e poderes podem usar qualquer atributo de outra forma.
+Atributo é a soma das capacidades das suas especialidades: ele se explica pelo conjunto delas. Por isso esta página explica as especialidades, e cada atributo diz como entra em Combate e em Intriga no sistema padrão, ativo, passivo ou ambos, com palavra-chave para a seção. Situações especiais e poderes podem usar qualquer atributo de outra forma.
 
 ## A escala: 1 a 7
 
@@ -38,7 +38,7 @@ A graduação do atributo define quantos dados de teste se rola, e a especialida
 - **Lógica** — deduzir, montar o quebra-cabeça com as pistas em mãos.
 - **Memória** — lembrar do que viu, ouviu e estudou.
 
-**Intriga — ativo e passivo:** passivo na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]]; ativo em [[sistemas/resolucao-de-cenas/intriga#ponderar|Ponderar]] com Lógica, como atributo de Influência de Barganha e Convencer nas [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras de Intriga]], e Memória no Diálogo concede bônus à Iniciativa e às Manobras. Combate padrão: —.
+**Intriga — ativo e passivo:** passivo na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]]; ativo em [[sistemas/resolucao-de-cenas/intriga#ponderar|Ponderar]] com Lógica, como atributo de Influência de Barganha e Convencer nas [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras de Intriga]], e Memória no Diálogo concede bônus à Iniciativa e às Manobras.
 
 ## Atletismo
 
@@ -55,9 +55,7 @@ A graduação do atributo define quantos dados de teste se rola, e a especialida
 
 - **Educação** — conhecimento geral de quem estudou um pouco de tudo.
 - **Manha** — saber da rua: onde arrumar, com quem falar, como a cidade funciona por baixo.
-- **Pesquisa** — achar a informação em livro, arquivo e fonte.
-
-Combate padrão: —. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escritas, nas [[sistemas/resolucao-de-cenas/intriga#modalidades-especiais-de-intriga|Modalidades Especiais de Intriga]].
+- **Pesquisa** — achar a informação em livro, arquivo e fonte. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escritas, nas [[sistemas/resolucao-de-cenas/intriga#modalidades-especiais-de-intriga|Modalidades Especiais de Intriga]].
 
 ## Cura
 
@@ -65,7 +63,7 @@ Combate padrão: —. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escr
 - **Farmacologia** — remédio, droga, veneno e doença: o que usar e em que dose.
 - **Cuidados** — cuidar de ferida, fratura e trauma.
 
-**Combate — ativo:** [[sistemas/resolucao-de-cenas/combate#remover-arma-empalada|Remover Arma Empalada]]. Intriga padrão: —. Fora de cena, [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
+**Combate — ativo:** [[sistemas/resolucao-de-cenas/combate#remover-arma-empalada|Remover Arma Empalada]]. Fora de cena, [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
 
 ## Manipulação
 
@@ -74,14 +72,14 @@ Combate padrão: —. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escr
 - **Encantar** — acalmar e ganhar a confiança de um animal; especialidade ativa, só para animais.
 - **Treinar** — ensinar comando e comportamento a um animal; especialidade ativa, só para animais.
 
-**Intriga — ativo e passivo:** ativo como perícia de rolagem das [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras]] na Proximidade Emocional desfavorável, em Apoiar e Tagarelar, e como atributo de Influência de Seduzir; passivo em Atuar, alvo de Sentir Motivação. Na [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]], Encantar rola **Persuasão** com Encantar e Treinar rola **Manipulação** com Treinar — as duas especialidades moram em Manipulação. Combate padrão: —.
+**Intriga — ativo e passivo:** ativo como perícia de rolagem das [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras]] na Proximidade Emocional desfavorável, em Apoiar e Tagarelar, e como atributo de Influência de Seduzir; passivo em Atuar, alvo de Sentir Motivação. Na [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]], Encantar rola **Persuasão** com Encantar e Treinar rola **Manipulação** com Treinar — as duas especialidades moram em Manipulação.
 
 ## Furtividade
 
 - **Esgueirar** — mover-se sem ser visto nem ouvido.
 - **Mesclar** — sumir na multidão, parecer parte do cenário.
 
-**Combate — ativo e passivo:** ativo em Esgueirar na [[sistemas/resolucao-de-cenas/combate#iniciativa|Iniciativa]] Surpreender e na [[sistemas/resolucao-de-cenas/combate#foco|Ação Furtiva]]; passivo em Esgueirar contra Procurar. Intriga padrão: —.
+**Combate — ativo e passivo:** ativo em Esgueirar na [[sistemas/resolucao-de-cenas/combate#iniciativa|Iniciativa]] Surpreender e na [[sistemas/resolucao-de-cenas/combate#foco|Ação Furtiva]]; passivo em Esgueirar contra Procurar.
 
 ## Ladinagem
 
@@ -90,7 +88,7 @@ Combate padrão: —. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escr
 - **Furtar** — tirar objeto do bolso e da bolsa sem ser percebido.
 - **Prestidigitação** — mão leve: furtar, plantar, esconder objeto na mão.
 
-**Combate — ativo:** Prestidigitação em [[sistemas/resolucao-de-cenas/combate#foco|Distrair]] e Contorcionismo em [[sistemas/resolucao-de-cenas/combate#libertar|Libertar]]. Intriga padrão: —.
+**Combate — ativo:** Prestidigitação em [[sistemas/resolucao-de-cenas/combate#foco|Distrair]] e Contorcionismo em [[sistemas/resolucao-de-cenas/combate#libertar|Libertar]].
 
 ## Luta
 
@@ -98,7 +96,7 @@ Combate padrão: —. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escr
 - **Corte** — ataque que corta: faca, sabre, katana.
 - **Perfuração** — ataque que fura: garra, tridente, estilete.
 
-**Combate — ativo e passivo:** ativo nos ataques de Contusão, Corte e Perfuração, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; passivo contra [[sistemas/resolucao-de-cenas/combate#foco|Desarmar]]; graduação reduz a DC do alvo ao Ajudar. Intriga padrão: —.
+**Combate — ativo e passivo:** ativo nos ataques de Contusão, Corte e Perfuração, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; passivo contra [[sistemas/resolucao-de-cenas/combate#foco|Desarmar]]; graduação reduz a DC do alvo ao Ajudar.
 
 ## Percepção
 
@@ -117,7 +115,7 @@ Combate padrão: —. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escr
 - **Provocar** — tirar o outro do sério, forçar reação.
 - **Seduzir** — atrair e prender a atenção do outro.
 
-**Intriga — ativo:** perícia de rolagem das [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras]] na Proximidade Emocional favorável, com suas especialidades; atributo de Influência de Charme; Apoiar e Imposição. Suas especialidades são de uso ativo. Combate padrão: —.
+**Intriga — ativo:** perícia de rolagem das [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras]] na Proximidade Emocional favorável, com suas especialidades; atributo de Influência de Charme; Apoiar e Imposição. Suas especialidades são de uso ativo.
 
 ## Pontaria
 
@@ -125,7 +123,7 @@ Combate padrão: —. **Intriga — ativo:** Pesquisa em Intriga com Fontes Escr
 - **Disparo** — atirar com arma de mira: arma de fogo, arco, besta. A distância é categoria do ataque — Curta, Média ou Longa, pelo Alcance da arma —, não especialidade.
 - **Supressão** — fogo de cobertura sobre uma área: domina a área e força quem está nela a buscar cobertura, sem alvo único.
 
-**Combate — ativo:** ataques de Arremesso, Disparo e Supressão, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; graduação reduz a DC do alvo ao Ajudar; [[sistemas/resolucao-de-cenas/combate#recarregar|Recarregar]]. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é manobra de Disparo e Arremesso: atingir o alvo pelo ricochete em superfície, contornando a cobertura e a linha direta. Intriga padrão: —.
+**Combate — ativo:** ataques de Arremesso, Disparo e Supressão, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; graduação reduz a DC do alvo ao Ajudar; [[sistemas/resolucao-de-cenas/combate#recarregar|Recarregar]]. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é manobra de Disparo e Arremesso: atingir o alvo pelo ricochete em superfície, contornando a cobertura e a linha direta.
 
 ## Sobrevivência
 
@@ -138,7 +136,7 @@ Sobrevivência é autonomia: se virar com as próprias coisas, na cidade e na ma
 - **Orientar** — saber onde está e para onde ir sem mapa; encontrar abrigo, água e lugar seco ou fora da vista.
 - **Rastrear** — seguir pegada e rastro de quem passou; caçar pelo rastro e por armadilha.
 
-**Combate — ativo e passivo:** ativo em Cavalgar no [[sistemas/resolucao-de-cenas/combate#modificadores-de-dano|Atropelar]]; passivo em Cavalgar contra [[sistemas/resolucao-de-cenas/combate#foco|Derrubar]]. Intriga padrão: —.
+**Combate — ativo e passivo:** ativo em Cavalgar no [[sistemas/resolucao-de-cenas/combate#modificadores-de-dano|Atropelar]]; passivo em Cavalgar contra [[sistemas/resolucao-de-cenas/combate#foco|Derrubar]].
 
 ## Status
 
@@ -154,7 +152,7 @@ Sobrevivência é autonomia: se virar com as próprias coisas, na cidade e na ma
 - **Resistência** — aguentar esforço prolongado sem cair.
 - **Vitalidade** — aguentar esforço, doença, veneno e dano; é a base das barras de Saúde, Ferimentos e Lesões.
 
-**Combate — ativo e passivo:** passivo nas [[sistemas/resolucao-de-cenas/combate#barras-de-vida-e-lesões|Barras de Vida e Lesões]] e no limite de [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]]; ativo em Vitalidade em [[sistemas/resolucao-de-cenas/combate#defesa|Recuperar o Fôlego]]. Resistência é de uso passivo. Intriga padrão: —.
+**Combate — ativo e passivo:** passivo nas [[sistemas/resolucao-de-cenas/combate#barras-de-vida-e-lesões|Barras de Vida e Lesões]] e no limite de [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]]; ativo em Vitalidade em [[sistemas/resolucao-de-cenas/combate#defesa|Recuperar o Fôlego]]. Resistência é de uso passivo.
 
 ## Vontade
 
