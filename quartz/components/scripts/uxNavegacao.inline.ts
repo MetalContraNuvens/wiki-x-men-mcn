@@ -738,9 +738,12 @@ function uxAprimorarFiltroPagina() {
       contagem,
     );
   else barra.append(rotuloBusca, rotuloCategoria, limpar, contagem);
-  const ancora = artigo.querySelector<HTMLElement>("h2, table");
-  if (ancora?.parentElement) ancora.parentElement.insertBefore(barra, ancora);
-  else artigo.prepend(barra);
+  // Barra no topo do conteúdo, fora de grupo azul (#742: inserida
+  // antes do primeiro h2, que pode morar dentro do primeiro grupo,
+  // ela sumia junto quando nenhum item do grupo casava).
+  const raizBarra =
+    artigo.querySelector<HTMLElement>(".markdown-preview-view") ?? artigo;
+  raizBarra.prepend(barra);
   barra.after(vazio);
 
   // Cabeçalhos de categoria somem quando nenhum item deles aparece
@@ -842,6 +845,7 @@ function uxAprimorarFiltroPagina() {
     for (const grupo of grupos) {
       grupo.hidden =
         filtrando &&
+        !grupo.contains(barra) &&
         !itens.some(
           (item) =>
             !item.elementos[0].hidden && grupo.contains(item.elementos[0]),
