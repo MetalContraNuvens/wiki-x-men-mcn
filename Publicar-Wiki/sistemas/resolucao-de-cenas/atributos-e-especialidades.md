@@ -121,9 +121,8 @@ A graduação do atributo define quantos dados de teste se rola, e a especialida
 
 - **Arremesso** — lançar arma e objeto no alvo.
 - **Disparo** — atirar com arma de mira: arma de fogo, arco, besta. A distância é categoria do ataque — Curta, Média ou Longa, pelo Alcance da arma —, não especialidade.
-- **Supressão** — fogo de cobertura sobre uma área: domina a área e força quem está nela a buscar cobertura, sem alvo único.
 
-**Combate — ativo:** ataques de Arremesso, Disparo e Supressão, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; graduação reduz a DC do alvo ao Ajudar; [[sistemas/resolucao-de-cenas/combate#recarregar|Recarregar]]. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é manobra de Disparo e Arremesso: atingir o alvo pelo ricochete em superfície, contornando a cobertura e a linha direta.
+**Combate — ativo:** ataques de Arremesso e Disparo, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]; graduação reduz a DC do alvo ao Ajudar; [[sistemas/resolucao-de-cenas/combate#recarregar|Recarregar]]. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é manobra de Disparo e Arremesso: atingir o alvo pelo ricochete em superfície, contornando a cobertura e a linha direta.
 
 ## Sobrevivência
 
