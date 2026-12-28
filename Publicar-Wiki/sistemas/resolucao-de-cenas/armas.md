@@ -235,7 +235,7 @@ comuns, e o resto é cálculo ou design especial.
 
 > [!note]- <span id="pontaria-disparo-arremesso-e-supressão"></span>Pontaria: Disparo e Arremesso
 >
-> As especialidades de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]] são **Disparo** (arma de mira: fogo, arco, besta), **Arremesso** e **Supressão** (fogo de cobertura sobre uma área, sem alvo único). A distância é categoria do ataque, pelo Alcance da arma:
+> As especialidades de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]] são **Disparo** (arma de mira: fogo, arco, besta) e **Arremesso**. A distância é categoria do ataque, pelo Alcance da arma:
 >
 > | A | Categoria | Pen | T |
 > |---|---|---|---|
@@ -243,7 +243,7 @@ comuns, e o resto é cálculo ou design especial.
 > | 1 | Média | — | — |
 > | 2 | Longa | 6 | +1T |
 >
-> Pen e Treinamento da distância entram no ataque como os da especialidade: Pen pela tabela acima, com o fator de Qualidade, e +1T na Longa. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é manobra de Disparo e Arremesso pelo ricochete em superfície, contornando a cobertura e a linha direta; Supressão é fogo de cobertura que domina a área e força cobertura. As especialidades entram no catálogo de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]].
+> Pen e Treinamento da distância entram no ataque como os da especialidade: Pen pela tabela acima, com o fator de Qualidade, e +1T na Longa. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é manobra de Disparo e Arremesso pelo ricochete em superfície, contornando a cobertura e a linha direta; Supressão é manobra de ataque de fogo de cobertura, sem alvo, no [[sistemas/resolucao-de-cenas/combate#ataque|Combate]]. As especialidades entram no catálogo de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]].
 >
 > Arco, besta e zarabatana, e as armas de fogo por categoria — pistola leve/ocultável, pistola pesada/revólver, SMG, rifle de assalto, shotgun (slug e cartucho), rifle de precisão, metralhadora leve, lança-granadas, granadas (fragmentação, fumaça, flash e gás), taser de disparo, arma de rede/cola, tranquilizante, lança-chamas, railgun/arma de energia, microwaver/PEM, sônica e ácido/paintball — entram na Etapa 2, com os valores calculados pelo mesmo modelo: categoria e modo definem o ataque, o modelo é a pele, e arma não-letal impõe condição.
 >
