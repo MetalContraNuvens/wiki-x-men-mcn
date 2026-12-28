@@ -445,7 +445,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta (não afeta Pontaria).
 > - **Distância de Pontaria:** Curta, Média e Longa são categorias do ataque, pelo Alcance da arma — A0 Curta, A1 Média, A2 Longa, em [[sistemas/resolucao-de-cenas/armas#pontaria-disparo-arremesso-e-supressão|Armas]].
 > - **Ricochete:** Manobra de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Disparo]] e Arremesso: atingir o alvo pelo ricochete em superfície, contornando a cobertura e a linha direta.
-> - **Supressão:** Fogo de cobertura sobre uma área, com a especialidade [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Supressão]]: domina a área e força quem está nela a buscar cobertura, sem alvo único.
+> - **Supressão:** Manobra de ataque, ação primária, sem alvo e com dificuldade fixa: fogo de cobertura sobre uma área, com objetivo de distração. O dano é ilustrativo e interpretativo, o narrador decide os efeitos no cenário. Oponente com [[sistemas/resolucao-de-cenas/atributos-e-especialidades#vontade|Coragem]] passiva menor que o ataque busca cobertura ou não pode sair dela.
 >
 > ### Modificadores de Dano
 >
