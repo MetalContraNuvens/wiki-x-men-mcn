@@ -320,7 +320,7 @@ _Sistema:_
 
 ### INDOMÁVEL
 
-_Exige Valente, Coragem 2B_
+_Exige [[sistemas/qualidades/habilidades#valente|Valente]], Coragem 2B_
 
 _Você enfrentou perigos inimagináveis e desafios que dobrariam a vontade de muitos, mas sua determinação e bravura são inabaláveis: sua presença desafia e inspira quem valoriza a liberdade e a resistência contra a adversidade._
 
