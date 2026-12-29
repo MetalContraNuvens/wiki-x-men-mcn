@@ -60,6 +60,8 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > ### ATRAENTE
 >
+> _Sem requisito_
+>
 > _Você possui uma beleza que abre portas, seja pelo padrão de Hollywood ou pelo exotismo urbano._
 >
 > _Sistema:_
