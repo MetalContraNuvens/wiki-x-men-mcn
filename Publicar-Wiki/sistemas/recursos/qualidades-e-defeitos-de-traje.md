@@ -17,19 +17,19 @@ As qualidades possuem um **PV mínimo** totalmente independente entre si e tamb�
 
 O traje se mistura ao ambiente: cores, textura e silhueta pensadas para passar despercebidas.
 
-**Sistema:** você se mistura ao ambiente pelo visual: seu traje conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], sem dar B. Você pode comprar Camuflado separadamente de [[#silencioso|Silencioso]]; como os dois se acumulam na cena é a critério do narrador. **Requisito:** qualquer NT. **PV mínimo:** 2.
+**Sistema:** seu traje se mistura ao ambiente pelo visual e conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], sem dar B. Você pode comprar Camuflado separadamente de [[#silencioso|Silencioso]]; como os dois se acumulam na cena é a critério do narrador. **Requisito:** qualquer NT. **PV mínimo:** 2.
 
 ### Camuflagem Eletromagnética
 
 Blindagem e filtragem das emissões do traje.
 
-**Sistema:** você esconde as emissões do seu traje no ruído eletromagnético do ambiente: para [[#visões-especiais|Scanner de Frequências]], elas se misturam ao ruído ao redor. **Requisito:** qualquer NT. **PV mínimo:** 6.
+**Sistema:** seu traje esconde as próprias emissões no ruído eletromagnético do ambiente: para [[#visões-especiais|Scanner de Frequências]], elas se misturam ao ruído ao redor. **Requisito:** qualquer NT. **PV mínimo:** 6.
 
 ### Camuflagem Térmica
 
 Revestimento que mistura a assinatura de calor do traje ao ambiente.
 
-**Sistema:** você esconde o calor do seu corpo e do traje no calor do ambiente: para [[#visões-especiais|Infravermelha]] e Sensores Biométricos, sua assinatura de calor se mistura ao ambiente. **Requisito:** qualquer NT. **PV mínimo:** 6.
+**Sistema:** seu traje esconde o calor do seu corpo e o dele no calor do ambiente: para [[#visões-especiais|Infravermelha]] e Sensores Biométricos, sua assinatura de calor se mistura ao ambiente. **Requisito:** qualquer NT. **PV mínimo:** 6.
 
 ### Cinto de Utilidades
 
@@ -41,7 +41,7 @@ Bolsos e presilhas no traje para itens pequenos à mão.
 
 Computação embarcada no traje, com Plug para acessar outro terminal a alcance 0 e Criptografia nos dados. 
 
-**Sistema:** você carrega um computador no traje e pode comprá-lo mais de uma vez, cada compra deixando a máquina mais capaz. Com uma Ação Primária de Foco, você põe o computador para pesquisar por você: ele faz um teste de Conhecimento com Educação no seu lugar, rolando 1D para cada 2 PV, +1B por compra adicional. Você também pode plugar o computador em outro terminal encostado em você, a 0m de alcance, e consultar as informações dele, ampliando os dados do teste. Se alguém tentar acessar os dados do seu computador, encontra a Criptografia dele, com dificuldade Difícil (15), +3 para cada 3 PV. Carregar o computador adiciona Volume 3 ao traje, −1 para cada 4 PV, mínimo 0. **PV mínimo:** 6.
+**Sistema:** seu traje carrega um computador e pode comprá-lo mais de uma vez, cada compra deixando a máquina mais capaz. Com uma Ação Primária de Foco, você põe o computador para pesquisar por você: ele faz um teste de Conhecimento com Educação no seu lugar, rolando 1D para cada 2 PV, +1B por compra adicional. Você também pode plugar o computador em outro terminal encostado em você, a 0m de alcance, e consultar as informações dele, ampliando os dados do teste. Se alguém tentar acessar os dados do seu computador, encontra a Criptografia dele, com dificuldade Difícil (15), +3 para cada 3 PV. Carregar o computador adiciona Volume 3 ao traje, −1 para cada 4 PV, mínimo 0. **PV mínimo:** 6.
 
 **Integrações:** cada compra adicional conta como uma qualidade de integração que amplia os poderes do computador.
 
@@ -56,13 +56,13 @@ Computação embarcada no traje, com Plug para acessar outro terminal a alcance 
 
 Superfície lisa, que escapa de qualquer pegada. 
 
-**Sistema:** você escorrega para fora da pegada: sempre que a VA do traje reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#️-agarrar|Agarrar]], você pode usar [[sistemas/resolucao-de-cenas/combate#️-libertar|Libertar-se]] como Reação. **Requisito:** NT 2 ou menos. **PV mínimo:** 3.
+**Sistema:** seu traje escorrega para fora da pegada: sempre que a VA do traje reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#️-agarrar|Agarrar]], você pode usar [[sistemas/resolucao-de-cenas/combate#️-libertar|Libertar-se]] como Reação. **Requisito:** NT 2 ou menos. **PV mínimo:** 3.
 
 ### Intimidador
 
 O traje impõe presença — silhueta, máscara, símbolos.
 
-**Sistema:** você intimida pela presença que o traje impõe: pode rolar [[sistemas/resolucao-de-cenas/intriga#coagir|Coagir]] com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
+**Sistema:** seu traje impõe presença: você pode rolar [[sistemas/resolucao-de-cenas/intriga#coagir|Coagir]] com Status + Reputação. Só isso. **Requisito:** NT 2 ou mais. **PV mínimo:** 5.
 
 ### Lâminas Retráteis
 
@@ -72,14 +72,14 @@ Compartimentos que ocultam lâminas no traje.
 
 ### Máscara
 
-Você esconde quem você é atrás da máscara. Você pode comprar esta qualidade várias vezes, em compras livres: a primeira compra é só a máscara básica, que cobre o rosto e mais nada — gênero, cor de pele e cabelo continuam visíveis. Cada compra depois da primeira adiciona mais um *Nível de Ocultação*, em qualquer ordem, sem pré-requisito entre eles.
+Sua máscara esconde quem você é. Você pode comprar esta qualidade várias vezes, em compras livres: a primeira compra é só a máscara básica, que cobre o rosto e mais nada — gênero, cor de pele e cabelo continuam visíveis. Cada compra depois da primeira adiciona mais um *Nível de Ocultação*, em qualquer ordem, sem pré-requisito entre eles.
 
 **Níveis de Ocultação**
 
-- **Cobertura total:** você esconde cabelo e cor de pele. **PV mínimo:** 3.
-- **Andrógino:** você esconde o gênero. **PV mínimo:** 3.
-- **Modulador de voz:** você altera a sua voz. **PV mínimo:** 5.
-- **Anti-Escaneamento biométrico:** você se protege contra raio-X, escaneamento, biometria e tecnologias de identificação. **PV mínimo:** 6.
+- **Cobertura total:** sua máscara esconde cabelo e cor de pele. **PV mínimo:** 3.
+- **Andrógino:** sua máscara esconde o gênero. **PV mínimo:** 3.
+- **Modulador de voz:** sua máscara altera a sua voz. **PV mínimo:** 5.
+- **Anti-Escaneamento biométrico:** sua máscara protege você contra raio-X, escaneamento, biometria e tecnologias de identificação. **PV mínimo:** 6.
 
 **Sistema:** quem vê você sem disfarce nem máscara reconhece você sem teste nenhum. Com a máscara, quem quiser descobrir quem você é precisa passar num *Teste de Identificação*, um teste de Percepção com Memória. Esse teste só pode ser rolado se a cena expuser alguma característica sua que os *Níveis de Ocultação* comprados não cobrem: se a cena só mostrou o que a máscara esconde, não há nem o que rolar.
 
@@ -103,13 +103,13 @@ Fechos e encaixes pensados para vestir o traje de uma vez.
 
 Reforço na blindagem calibrado para um único tipo de dano, escolhido na compra.
 
-**Sistema:** você reforça a blindagem contra o tipo de dano escolhido: contra esse tipo, seu VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material. Volume e os demais valores ficam como estão. Você pode comprar esta qualidade mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **PV mínimo:** 4 nas duas primeiras compras, +1 PV a cada duas compras seguintes.
+**Sistema:** seu traje tem a blindagem reforçada contra o tipo de dano escolhido: contra esse tipo, seu VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material. Volume e os demais valores ficam como estão. Você pode comprar esta qualidade mais de uma vez, uma para cada tipo. **Requisito:** qualquer NT. **PV mínimo:** 4 nas duas primeiras compras, +1 PV a cada duas compras seguintes.
 
 ### Silencioso
 
 Materiais e articulações que se movem em silêncio.
 
-**Sistema:** você se move sem fazer barulho: seu traje conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som, sem dar B. Você pode comprar Silencioso separadamente de [[#camuflado|Camuflado]]; como os dois se acumulam na cena é a critério do narrador. **Requisito:** NT 0 a 2. **PV mínimo:** 3.
+**Sistema:** seu traje não faz barulho quando você se move e conta como Modificador Situacional para Furtividade / Notar da [[sistemas/resolucao-de-cenas/combate#ação-furtiva|AÇÃO FURTIVA]], pelo som, sem dar B. Você pode comprar Silencioso separadamente de [[#camuflado|Camuflado]]; como os dois se acumulam na cena é a critério do narrador. **Requisito:** NT 0 a 2. **PV mínimo:** 3.
 
 ### Sobreroupa
 
@@ -121,11 +121,11 @@ Traje fino e justo, feito para usar sob a roupa do dia a dia.
 
 Uma camada extra de proteção sob a estrutura do traje.
 
-**Sistema:** você ganha uma camada extra de proteção sobre o corpo: +3 VA num traje Comum, modificado pela qualidade do traje, de +2 até +5. **Requisito:** NT 2 a 4. **PV mínimo:** 4.
+**Sistema:** seu traje tem uma camada extra de proteção sobre o corpo: +3 VA num traje Comum, modificado pela qualidade do traje, de +2 até +5. **Requisito:** NT 2 a 4. **PV mínimo:** 4.
 
 ### Visões Especiais
 
-Você enxerga além do olho humano pelo visor ou pelas lentes do traje. Você pode comprar esta qualidade várias vezes, em compras livres: cada compra adiciona uma visão específica e conta como uma qualidade na economia de traços. **Requisito:** qualquer NT.
+Seu traje enxerga além do olho humano pelo visor ou pelas lentes, e você vê o que ele capta. Você pode comprar esta qualidade várias vezes, em compras livres: cada compra adiciona uma visão específica e conta como uma qualidade na economia de traços. **Requisito:** qualquer NT.
 
 - **Longínqua:** você enxerga detalhes a grande distância, como com um binóculo integrado ao traje. **PV mínimo:** 4.
 - **Noturna:** você enxerga na escuridão como se fosse penumbra. **PV mínimo:** 5.
@@ -143,19 +143,19 @@ A lista é aberta: você pode comprar outra visão específica pelo mesmo padrã
 
 Falhas na cobertura do traje: juntas expostas, placas mal encaixadas.
 
-**Sistema:** as falhas na cobertura deixam você mais exposto: −3 VA, antes do modificador de Qualidade da Armadura. **Requisito:** NT 1 a 5.
+**Sistema:** as falhas na cobertura do seu traje deixam você mais exposto: −3 VA, antes do modificador de Qualidade da Armadura. **Requisito:** NT 1 a 5.
 
 ### Chamativo
 
 Cores, brilho ou forma que chamam atenção em qualquer lugar.
 
-**Sistema:** você chama atenção onde chega: −1B na iniciativa de surpreender quando você pode ser visto, independente dos modificadores situacionais. Acumula com [[#ruidoso|Ruidoso]] a critério do narrador, conforme a situação. **Requisito:** qualquer NT.
+**Sistema:** seu traje chama atenção onde você chega: −1B na iniciativa de surpreender quando você pode ser visto, independente dos modificadores situacionais. Acumula com [[#ruidoso|Ruidoso]] a critério do narrador, conforme a situação. **Requisito:** qualquer NT.
 
 ### Com Pegada
 
 O traje oferece onde segurar: alças, saliências, tecido que agarra.
 
-**Sistema:** quem agarra você encontra onde segurar: atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra [[sistemas/resolucao-de-cenas/combate#️-agarrar|Agarrar]]. Você não pode ter este defeito junto com [[#escorregadio|Escorregadio]]. **Requisito:** qualquer NT.
+**Sistema:** seu traje oferece onde segurar: quem agarra você encontra pegada, e atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra [[sistemas/resolucao-de-cenas/combate#️-agarrar|Agarrar]]. Você não pode ter este defeito junto com [[#escorregadio|Escorregadio]]. **Requisito:** qualquer NT.
 
 ### Frágil
 
@@ -167,17 +167,17 @@ Materiais leves ou mal acabados que cedem sob impacto.
 
 Placas, servos ou materiais que fazem barulho ao se mover.
 
-**Sistema:** você faz barulho ao se mover: −1B na iniciativa de surpreender quando você pode ser ouvido, independente dos modificadores situacionais. Acumula com [[#chamativo|Chamativo]] a critério do narrador, conforme a situação. **Requisito:** NT 3 a 5.
+**Sistema:** seu traje faz barulho quando você se move: −1B na iniciativa de surpreender quando você pode ser ouvido, independente dos modificadores situacionais. Acumula com [[#chamativo|Chamativo]] a critério do narrador, conforme a situação. **Requisito:** NT 3 a 5.
 
 ### Sem Bolsos
 
 O traje guarda itens em compartimentos fechados e de acesso lento.
 
-**Sistema:** você guarda seus itens em compartimentos fechados e de acesso lento: sacar ou guardar um item no traje custa uma ação a mais que o normal. **Requisito:** qualquer NT.
+**Sistema:** seu traje guarda seus itens em compartimentos fechados e de acesso lento: sacar ou guardar um item no traje custa uma ação a mais que o normal. **Requisito:** qualquer NT.
 
 ### Sem Elmo
 
-Você anda sem elmo: o traje não tem capacete, ou ele foi removido de forma permanente.
+Seu traje não tem elmo: não tem capacete, ou ele foi removido de forma permanente.
 
 **Sistema:** sua cabeça fica descoberta, como no efeito permanente de [[sistemas/resolucao-de-cenas/combate#️-remover-parte-do-traje|⚔ REMOVER PARTE DO TRAJE]] sobre a cabeça: −6 de VA permanente e 1 a menos de Volume. **Requisito:** qualquer NT. **Modificador de PV:** −1.
 
@@ -197,13 +197,13 @@ O elmo estreita um dos seus sentidos.
 
 Estrutura larga e saliente ao redor do corpo.
 
-**Sistema:** você carrega uma estrutura larga e saliente ao redor do corpo: +2 de Volume, somados depois do ajuste de Volume da qualidade do traje. **Requisito:** qualquer NT.
+**Sistema:** seu traje é uma estrutura larga e saliente ao redor do corpo: +2 de Volume, somados depois do ajuste de Volume da qualidade do traje. **Requisito:** qualquer NT.
 
 ### Vulnerável a [Tipo de Dano]
 
 Ponto fraco da blindagem calibrado para um único tipo de dano, escolhido na compra.
 
-**Sistema:** sua blindagem tem um ponto fraco contra o tipo de dano escolhido: contra esse tipo, seu VA é calculado como se o traje tivesse −1 NT e −1 Nível de Qualidade de Material. Você pode comprar este defeito mais de uma vez, um para cada tipo comum na campanha, e o mesmo tipo fica fora de [[#resistente-a-tipo-de-dano|Resistente a [Tipo de Dano]]] neste traje. **Requisito:** qualquer NT.
+**Sistema:** a blindagem do seu traje tem um ponto fraco contra o tipo de dano escolhido: contra esse tipo, seu VA é calculado como se o traje tivesse −1 NT e −1 Nível de Qualidade de Material. Você pode comprar este defeito mais de uma vez, um para cada tipo comum na campanha, e o mesmo tipo fica fora de [[#resistente-a-tipo-de-dano|Resistente a [Tipo de Dano]]] neste traje. **Requisito:** qualquer NT.
 
 
 ## Navegação
