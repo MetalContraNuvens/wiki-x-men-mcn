@@ -158,7 +158,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 > _Sistema:_
 >
 > - Se alguém usar **Lógica** para desvendar uma trama em que você está envolvido e não superar também sua **Lógica Passiva**, mesmo quando bem sucedido contra a dificuldade padrão para entender a trama, jamais compreenderá suas ações.
-> - Caso um jogador queime 1PD para passar neste teste, você pode fazer um teste Entrópico de **Astúcia com Lógica** para Negar os efeitos de um Ponto de Destino queimado por outro personagem.
+> - Caso um jogador queime 1PD para passar neste teste, você pode fazer um [[sistemas/resolucao-de-cenas/testes#tipos-de-teste|teste Entrópico]] de **Astúcia com Lógica** para Negar os efeitos de um Ponto de Destino queimado por outro personagem.
 >
 > ### PALÁCIO MENTAL
 >

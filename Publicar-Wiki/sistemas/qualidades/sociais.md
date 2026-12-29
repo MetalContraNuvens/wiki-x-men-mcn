@@ -227,7 +227,7 @@ _Quem investiga suas tramas enxerga pistas verdadeiras e falsas, mas você, seus
 _Sistema:_
 
 - Quando alguém usar Lógica para desvendar uma trama em que você está envolvido, essa pessoa só liga o esquema a você se superar também a sua Atuação Passiva, mesmo que tenha sucesso contra a dificuldade padrão para entender a trama.
-- Se um jogador queimar 1 PD para passar nesse teste, você pode fazer um teste Entrópico de Manipulação com Atuar para negar os efeitos da queima do Ponto de Destino dele.
+- Se um jogador queimar 1 PD para passar nesse teste, você pode fazer um [[sistemas/resolucao-de-cenas/testes#tipos-de-teste|teste Entrópico]] de Manipulação com Atuar para negar os efeitos da queima do Ponto de Destino dele.
 
 ## 💡 Sentir Motivação
 
