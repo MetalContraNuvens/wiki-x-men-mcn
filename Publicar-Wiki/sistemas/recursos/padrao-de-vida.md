@@ -33,7 +33,7 @@ Em Coronado City (1997), a tecnologia de vigilância é artificialmente cara. **
 
 Você parte da sua posição social e da sua capacidade de administrar o que tem, e as suas qualidades de Fortuna levantam você a partir daí:
 
-**PV = a sua graduação em [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Status]] + 1 para cada duas graduações completas em [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Administração]] + as suas [[sistemas/qualidades/fortuna|Qualidades de Fortuna]].**
+**PV = a sua graduação em [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Status]] + 1 para cada duas graduações em [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Administração]] + as suas [[sistemas/qualidades/fortuna|Qualidades de Fortuna]].**
 
 Você soma as qualidades depois dessa base, da de menor teto para a de maior: cada uma levanta você até onde ela alcança, e a seguinte continua a sua subida a partir dali.
 
