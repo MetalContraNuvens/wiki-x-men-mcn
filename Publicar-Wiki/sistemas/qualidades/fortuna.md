@@ -377,7 +377,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 > _Sistema:_
 >
 > - Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**.
-> - Em situações de pressão pública, você pode rolar **Status com Reputação** para ganhar bônus, no lugar de **Astúcia com Memória**.
+> - Em situações de pressão pública, você pode rolar **Status com Reputação** no lugar de **Astúcia com Memória**: você recebe +1B, ou +1D com três graus de sucesso.
 >
 > _Perda:_ Você fracassa publicamente.
 >
@@ -455,7 +455,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Ao invocar a sua Causa, você pode rolar **Vontade com Dedicação** para ganhar bônus, no lugar de **Astúcia com Memória**.
+> - Ao invocar a sua Causa, você pode rolar **Vontade com Dedicação** no lugar de **Astúcia com Memória**: você recebe +1B, ou +1D com três graus de sucesso.
 >
 > _Perda:_ Você deixa de acreditar ou é expurgado.
 >
@@ -467,7 +467,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Ao invocar o seu juramento, você pode rolar **Vontade com Coragem** para ganhar bônus, no lugar de **Astúcia com Memória**.
+> - Ao invocar o seu juramento, você pode rolar **Vontade com Coragem** no lugar de **Astúcia com Memória**: você recebe +1B, ou +1D com três graus de sucesso.
 >
 > _Perda:_ Você falha no seu Juramento.
 
