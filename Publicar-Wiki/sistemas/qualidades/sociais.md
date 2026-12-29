@@ -152,7 +152,7 @@ _Os animais confiam em você e se aproximam sem medo: você tem um dom para inte
 
 _Sistema:_
 
-- Quando você rolar um teste de Persuasão com Encantar na [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]], receba +1R1 para cada graduação em Encantar.
+- Quando você rolar um teste de Encantar na [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]], receba +1R1 para cada graduação em Encantar.
 - Os animais tendem a tratar você um nível acima do normal.
 
 ### DISSIMULADO
@@ -261,7 +261,7 @@ _Seu subconsciente guia você ao lidar com as pessoas: você presta atenção à
 
 _Sistema:_
 
-- Quando você rolar Percepção com Empatia, transforme todos os dados de bônus em dados de teste.
+- Quando você rolar um teste de Empatia, transforme todos os dados de bônus em dados de teste.
 
 ### LEITURA FRIA
 

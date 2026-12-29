@@ -127,7 +127,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Você pode transformar os **B**s em **D**s nos testes de **Astúcia** com **Memória**.
+> - Você pode transformar os **B**s em **D**s nos testes de **Memória**.
 >
 > ### MENTE RACIONAL
 >
@@ -463,7 +463,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Ao rolar [[sistemas/resolucao-de-cenas/combate#intriga-no-combate|Liderar]] — Status com Reputação —, receba +1R1 igual a sua graduação em **Reputação**.
+> - Ao rolar [[sistemas/resolucao-de-cenas/combate#intriga-no-combate|Liderar]], receba +1R1 igual a sua graduação em **Reputação**.
 > - Seu **Passivo** de **Notar** aumenta em um valor igual a sua graduação em **Status**.
 >
 > ### BRAVURA INDOMÁVEL
