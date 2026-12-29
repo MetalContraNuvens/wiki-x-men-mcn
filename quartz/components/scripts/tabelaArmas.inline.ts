@@ -64,6 +64,7 @@ const ARMAS: Arma[] = [
     design: "Desarmar, Haste",
   },
   { nome: "Soco inglês", v: 0, a: 0, specs: ["Contusão"], design: "Mão livre" },
+  { nome: "Manopla", v: 1, a: 0, specs: ["Contusão"], design: "Mão livre" },
   { nome: "Tonfa", v: 0, a: 1, specs: ["Contusão"], design: "Def" },
   { nome: "Pé de cabra", v: 1, a: 1, specs: ["Contusão"], design: "Denso" },
   {
