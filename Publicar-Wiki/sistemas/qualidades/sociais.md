@@ -439,7 +439,7 @@ _Você extrai de um texto a informação que procura sem precisar lê-lo por int
 
 _Sistema:_
 
-- Você pode reduzir o tempo de leitura de livros para 1h por dia, ou 3 horas contínuas durante um único dia, para reduzir a Dificuldade do teste de Pesquisa para 15, 9 ou 3.
+- Você pode reduzir o tempo de leitura de livros para 1h por dia, ou 3 horas contínuas durante um único dia. A Dificuldade do teste de Pesquisa cai para 15, 9 ou 3, conforme a sua graduação no idioma do livro.
 
 ### ARGUMENTADOR
 
