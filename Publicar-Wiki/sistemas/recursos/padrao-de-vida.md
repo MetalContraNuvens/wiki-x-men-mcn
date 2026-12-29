@@ -5,26 +5,18 @@ aliases:
   - "Padrão de Vida"
 ---
 
-Em Coronado City (1997), a tecnologia de vigilância é artificialmente cara. **A X-Corp** manipula o mercado para garantir que câmeras portáteis e comunicação instantânea sejam luxos da elite, dificultando que o cidadão comum registre provas da existência Mutante.
+O seu Padrão de Vida (PV) é a vida que você leva em Coronado City: onde você mora, como você se move pela cidade, que tecnologia você alcança e que saúde e segurança você compra. Encontre o seu nível na tabela abaixo e você sabe em que mundo o seu personagem acorda todo dia; a conta que leva você até esse nível vem depois da tabela.
 
-## O Cálculo do Padrão de Vida (PV)
+Em Coronado City (1997), a tecnologia de vigilância é artificialmente cara. **A X-Corp** manipula o mercado para garantir que câmeras portáteis e comunicação instantânea sejam luxos da elite, dificultando que o cidadão comum registre provas da existência Mutante. É por isso que a tecnologia some nos níveis baixos da tabela: ter um Pager em 1997 é sinal de status.
 
-**Fórmula:**
-
-PV = Graduação em Status + 1 para cada duas graduações em Administração + [[sistemas/qualidades/fortuna|Qualidades de Fortuna]].
-
-As qualidades somam depois do cálculo base dos atributos, em ordem crescente de teto, a de menor teto primeiro. Nenhuma qualidade sobe o PV acima do próprio teto; se o PV já estiver acima do teto dela, ela soma 0.
-
-## Tabela de Padrão de Vida (1 a 15)
-
-Observe a escassez de tecnologia nos níveis baixos. Ter um Pager em 1997 é sinal de status.
+## A vida em cada nível (1 a 15)
 
 | Nível (PV) | Classe Social & Moradia                                | Transporte                                   | Tecnologia & Comunicação (Restrição X-Corp)         | Saúde & Segurança                      | Valor Simbólico     |
 | :--------- | :----------------------------------------------------- | :------------------------------------------- | :-------------------------------------------------- | :------------------------------------- | :------------------ |
-| 1          | **Indigente.** Rua, Esgoto, Vão de Ponte.              | A pé. Carona em trem de carga.               | Nenhuma. Comunicação boca a boca.                   | Nenhuma. Reza para não adoecer.        | \$ 10                |
+| 1          | **Indigente.** Rua, Esgoto, Vão de Ponte.              | A pé. Carona em trem de carga.               | Nenhuma. Comunicação boca a boca.                   | Nenhuma. Você reza para não adoecer.   | \$ 10                |
 | 2          | **A Massa.** Cortiço superlotado, Squat.               | Bilhete de Ônibus/Metrô.                     | Telefone público (Ficha). Rádio AM de pilha.        | Hospital Público (Fila de 12h).        | \$ 400               |
 | 3          | **Operário.** Estúdio na zona industrial.              | Moto velha ou Carro "lata velha".            | Telefone Fixo (Linha compartilhada). Walkman.       | Clínica de Bairro (Precarizada).       | \$ 1.200             |
-| 4          | **Suburbano.** Ap. 1 quarto, Subúrbio distante.       | Sedã popular usado (Ford Taurus).            | **Pager (Bip).** Telefone Fixo Próprio.             | **TTI SILVER** (Ambulância Terrestre). | \$ 2.500             |
+| 4          | **Suburbano.** Ap. 1 quarto, Subúrbio distante.        | Sedã popular usado (Ford Taurus).            | **Pager (Bip).** Telefone Fixo Próprio.             | **TTI SILVER** (Ambulância Terrestre). | \$ 2.500             |
 | 5          | **Classe Média.** Ap. 2 quartos, Bairro Seguro.        | Carro do ano (Sedã Médio). Táxi.             | Pager Executivo. Computador Desktop (Sem internet). | Seguro Saúde Privado convencional.     | \$ 5.000             |
 | 6          | **Classe Média Alta.** Condomínio, Loft no Centro.     | Carro Esportivo (Mustang). Motorista particular. | **Celular "Tijolão".** Filmadora VHS-C (Trambolho). | **TTI GOLD** (Resgate Aéreo - AV).     | \$ 9.000             |
 | 7          | **Elite Local.** Cobertura Simples ou Casa com Jardim. | Carro de Luxo (BMW/Mercedes).                | Celular Compacto (Flip). Internet Discada.          | Segurança Privada na portaria.         | \$ 20.000            |
@@ -35,38 +27,52 @@ Observe a escassez de tecnologia nos níveis baixos. Ter um Pager em 1997 é sin
 | 12         | **Olimpo Maior.** Bunker Corporativo.                  | Veículos Militares Táticos.                  | Satélite Exclusivo.                                 | Grupo Paramilitar.                     | Centenas de Milhões |
 | 13         | **Potência.** Complexo soberano. Cidade-empresa ou território próprio. | Submarino.                                   | Rede de Satélites.                                  | Força Armada.                          | Bilhões             |
 | 14         | **Lenda.** Capital privada. Arquipélago ou enclave extraterritorial. | Porta-aviões, Submarino Nuclear.             | Infraestrutura global própria. Rede orbital e vigilância planetária. | Forças Armadas.                        | Trilhões            |
-| 15         | **Imperador.** Onde quiser. O mundo é a moradia.       | O que quiser.                                | O que ele quiser.                                   | Imortalidade (Teórica).                | Infinito            |
+| 15         | **Imperador.** Onde você quiser. O mundo é a sua moradia. | O que você quiser.                        | O que você quiser.                                  | Imortalidade (Teórica).                | Infinito            |
 
-## A Mecânica de Gastos (Regras de Jogo)
+## Como você chega ao seu PV
 
-Não desconte dinheiro. Apenas compare o PV.
+Você parte da sua posição social e da sua capacidade de administrar o que tem, e as suas qualidades de Fortuna levantam você a partir daí:
 
-### A. Gasto Trivial (PV do Item ≤ PV do Personagem - 2)
+**PV = a sua graduação em [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Status]] + 1 para cada duas graduações em [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Administração]] + as suas [[sistemas/qualidades/fortuna|Qualidades de Fortuna]].**
 
-- **Custo:** Zero.
-- **Descrição:** O personagem paga despreocupadamente. "Fica com o troco".
-- _Exemplo:_ Um **PV 6** (Classe Média Alta) comprando um **Pager (PV 4)** para um informante ou pagando um **TTI Silver (PV 4)** para um amigo ferido.
+Você soma as qualidades depois dessa base, da de menor teto para a de maior: cada uma levanta você até onde ela alcança, e a seguinte continua a sua subida a partir dali.
 
-### B. Gasto Significativo (PV do Item = PV do Personagem - 1 ou PV do Item = PV do Personagem)
+Se você perder uma qualidade de Fortuna que somava no seu PV, você recalcula: o seu PV cai para o nível que as suas fontes restantes sustentam.
 
-- **Limite:** 1 vez por sessão.
-- **Descrição:** O personagem usa suas economias do mês. Se fizer de novo na mesma sessão, cai na regra de _Crash_.
-- _Exemplo:_ Um **PV 4** comprando um **Carro Usado (PV 4)**. Ele consegue, mas passa o resto do mês comendo macarrão instantâneo.
+## Como você gasta
 
-### C. O Crash Financeiro (PV do Item > PV do Personagem)
+Você compara o PV do que quer comprar com o seu PV, e a diferença diz o que esse gasto faz com a sua vida. O dinheiro entra nessa comparação, sem desconto item a item.
 
-Tentativa de comprar algo acima da sua classe social.
+### Gasto Trivial (PV do item até o seu PV - 2)
 
-| Diferença (Gap) | Consequência          | Explicação                                                                                           |
-| :-------------- | :-------------------- | :--------------------------------------------------------------------------------------------------- |
-| +1 Nível        | **PV -1 Temporário**  | Dívida de 1 ano (Empréstimo bancário / Agiota leve). Seu padrão de vida cai para pagar as parcelas.  |
-| +2 Níveis       | **PV -1 Permanente**  | Liquidação de bens. Você vendeu sua casa ou carro atual para comprar esse item superior.             |
-| +3 Níveis       | **Impossível**        | O banco ri da sua cara. O agiota te ameaça de morte só de pedir.                                     |
+Quando você compra algo dois ou mais níveis abaixo do seu, você paga despreocupado: "fica com o troco", e o custo para você é zero.
 
-## Notas sobre os Planos TTI (Trauma Team)
+_Exemplo:_ você tem **PV 6** (Classe Média Alta) e compra um **Pager (PV 4)** para um informante, ou paga um **TTI Silver (PV 4)** para um amigo ferido.
 
-Como a TTI é vital para a sobrevivência em combates, aqui está o detalhe de acesso:
+### Gasto Significativo (PV do item igual ao seu PV - 1 ou igual ao seu PV)
 
-- **Nível 4 (TTI Silver):** A ambulância vem pela estrada. Pode demorar 20 minutos no trânsito. Se tiver tiroteio, eles esperam a polícia chegar antes de entrar.
-- **Nível 6 (TTI Gold):** O AV (Aerodyne) vem pelo céu. Chega em 7 minutos. Eles descem com armas leves para buscar o paciente, mas não compram briga com gangues grandes.
-- **Nível 8 (TTI Platinum):** O "Anjo da Morte". Chega em 3 minutos. A equipe (Ex-Militares) tem autorização para neutralizar qualquer ameaça ativa ao cliente. **Apenas PV 8+ consegue assinar isso.**
+Quando você compra algo no seu nível ou um nível abaixo dele, você usa as suas economias do mês — e consegue fazer isso 1 vez por sessão.
+
+_Exemplo:_ você tem **PV 4** e compra um **Carro Usado (PV 4)**. Você consegue, mas passa o resto do mês comendo macarrão instantâneo.
+
+Se você gastar assim de novo na mesma sessão, esse segundo gasto cai no Crash Financeiro, logo abaixo.
+
+### O Crash Financeiro (PV do item acima do seu PV)
+
+Quando você tenta comprar algo acima da sua classe social, você paga a diferença com a sua própria vida:
+
+| Diferença (Gap) | Consequência          | O que acontece com você                                                                             |
+| :-------------- | :-------------------- | :-------------------------------------------------------------------------------------------------- |
+| +1 Nível        | **PV -1 Temporário**  | Você entra numa dívida de 1 ano (empréstimo bancário / agiota leve) e o seu padrão de vida cai para você pagar as parcelas. |
+| +2 Níveis       | **PV -1 Permanente**  | Você liquida bens: vende a sua casa ou o seu carro atual para comprar esse item superior.           |
+| +3 Níveis       | **Impossível**        | O banco ri da sua cara. O agiota ameaça você de morte só de você pedir.                             |
+
+A queda é o preço da compra: no +1, o seu PV fica 1 abaixo temporariamente, enquanto dura a dívida de 1 ano; no +2, o seu PV fica 1 abaixo permanentemente.
+
+## O seu plano TTI (Trauma Team)
+
+Quando você se fere em combate, é o plano que você assina que decide quão rápido o resgate chega até você — e o seu PV decide qual plano você assina:
+
+- **PV 4 (TTI Silver):** a ambulância vem buscar você pela estrada e pode demorar 20 minutos no trânsito. Se tiver tiroteio, a equipe espera a polícia chegar antes de entrar.
+- **PV 6 (TTI Gold):** o AV (Aerodyne) vem buscar você pelo céu e chega em 7 minutos. A equipe desce com armas leves para buscar você, evitando briga com gangues grandes.
+- **PV 8 (TTI Platinum):** o "Anjo da Morte" chega em 3 minutos, e a equipe (ex-militares) tem autorização para neutralizar qualquer ameaça ativa a você. Você assina esse plano a partir do PV 8.
