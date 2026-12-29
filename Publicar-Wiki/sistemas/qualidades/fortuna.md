@@ -197,6 +197,8 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 > - Você recebe **+1 Nível de PV para cada duas graduações na especialidade do Ofício**.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 6 (Classe Média Alta).
 >
+> _Perda:_ Você é privado de exercer a profissão, sem alvará, oficina ou escritório onde praticar.
+>
 > ### TÉCNICO
 >
 > _Exige Ofício com Conduzir e Sobrevivência 5_
