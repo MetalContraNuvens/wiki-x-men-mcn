@@ -6,11 +6,9 @@ aliases:
   - "Sistema de Armas"
 ---
 
-Armas corpo a corpo, de arremesso e de pontaria. O dano de cada ataque entra na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Fórmula de Dano]] do [[sistemas/resolucao-de-cenas/combate|Combate]]; as manobras de ataque moram lá. Use o filtro no topo da página para achar uma arma ou regra.
+Você empunha, arremessa ou dispara a sua arma para atacar. Esta página mostra o que a sua arma é, o que você faz com ela e como o seu ataque ganha os valores dele. O dano de cada ataque entra na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Fórmula de Dano]] do [[sistemas/resolucao-de-cenas/combate|Combate]]; as manobras de ataque moram lá. Use o filtro no topo da página para achar uma arma ou regra.
 
-Arma é um objeto. Arma não tem dano, como a maioria dos RPGs pressupõe.
-Quem tem dano é o **ataque**. Toda arma tem só quatro características
-comuns, e o resto é cálculo ou design especial.
+A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com ela: o mesmo objeto nas suas mãos rende um ataque, e outro jeito de você golpear com ele rende outro. A sua arma tem só quatro características comuns, e o resto é cálculo do seu ataque ou design especial dela.
 
 > [!note]- <span id="a-arma-quatro-características"></span>A arma: quatro características
 >
@@ -21,19 +19,11 @@ comuns, e o resto é cálculo ou design especial.
 > | V | [[#volume\|Volume]] | 0 a 5 |
 > | A | [[#alcance\|Alcance]] | 0 a 3 |
 >
-> **E, Especialidades**: quantas especialidades de Luta a mesma arma
-> permite usar para atacar. Arremesso não conta em E: arremessar soma
-> +1 T só no ataque de arremesso. Faca tem E 2: corte e perfuração, e
-> ainda pode ser arremessada. Espada tem E 2: corte e perfuração.
-> Nenhuma arma passa de 3. É do design da arma, e o nome é o mesmo do
-> teste que o jogador rola para acertar. No ataque, E entra no
-> treinamento: T = (E − 1) + modificador (especialidade), mínimo 0.
-> Cada nível de T remove 1B da rolagem, soma +1 DnA e +3 [[#crítico|Crítico]].
+> **E, Especialidades**: você ataca com a sua arma de mais de um jeito, e E conta quantas especialidades de Luta ela põe nas suas mãos. Quando você arremessa a sua arma, o arremesso fica fora dessa conta: arremessar soma +1 T só no seu ataque de arremesso. Com uma faca, você corta e perfura — E 2 — e ainda pode arremessá-la. Com uma espada, você corta e perfura — E 2. A sua arma chega no máximo a 3. O E é do design da sua arma, e o nome de cada especialidade é o mesmo do teste que você rola para acertar. No seu ataque, E entra no treinamento: T = (E − 1) + modificador (especialidade), mínimo 0. Cada nível de T remove 1B da sua rolagem, soma +1 DnA e +3 [[#crítico|Crítico]] ao seu ataque.
 >
 > ### Especialidade (base)
 >
-> É esta tabela que diz os valores básicos do ataque, que depois são
-> modificados pelo restante: Q, V, A e treinamento.
+> Você escolhe como golpear, e esta tabela diz os valores básicos do seu ataque naquele tipo de golpe. Depois, Q, V, A e treinamento modificam esses valores.
 >
 > | Base | Contusão | Perfuração | Corte | Arremesso |
 > |---|---|---|---|---|
@@ -44,14 +34,9 @@ comuns, e o resto é cálculo ou design especial.
 > | Est | 6V | 3V | 3V | 0 |
 > | T | 0T | 0T | 0T | +1T |
 >
-> Corte, Perfuração e Contusão são especialidades de Luta. Arremesso é
-> especialidade de Pontaria.
+> Quando você golpeia de perto, você usa Corte, Perfuração ou Contusão, especialidades de Luta. Quando você arremessa a sua arma, você usa Arremesso, especialidade de Pontaria.
 >
-> **Q, [[#qualidade-qa|Qualidade]]**: 0 Improvisada, 1 Comum, 2 Superior, 3
-> Extraordinária. Uma só, da arma inteira, valendo para todos os
-> ataques dela. No ataque, Q modifica DnA, modificador de ataque,
-> [[#qualidade-qa|volume final]], Pen e Est, pela tabela QA abaixo. Pen e Est
-> são multiplicação da base (especialidade).
+> **Q, [[#qualidade-qa|Qualidade]]**: a sua arma é bem ou mal feita, e Q diz quanto: 0 Improvisada, 1 Comum, 2 Superior, 3 Extraordinária. A sua arma tem uma Qualidade só, dela inteira, valendo para todos os ataques que você faz com ela. No seu ataque, Q modifica DnA, modificador de ataque, [[#qualidade-qa|volume final]], Pen e Est, pela tabela QA abaixo. Pen e Est são multiplicação da base (especialidade).
 >
 > ### Qualidade (QA)
 >
@@ -65,53 +50,34 @@ comuns, e o resto é cálculo ou design especial.
 > | Est | −2/3 | −1/3 | 0 | +1/3 | × (Q + 1) / 3 |
 > | [[#qualidade-qa\|Durabilidade]] | 12 | 15 | 18 | 21 | 12 + 3Q |
 >
-> **V, [[#volume|Volume]]**: tamanho e massa do objeto. Nenhuma arma passa de 5. No
-> ataque, V aumenta o [[#cruel|Cruel]]: Cruel = 2V − 2, antes da base (especialidade). V também dá
-> Est = 6V na contusão, 3V na perfuração e no corte e 0 no arremesso e [[#rápido|Rápido]] = 1 − V. O V que alimenta [[#cruel|Cruel]] e Est
-> é o original, sem o modificador de Q: qualidade deixa a arma mais
-> leve de carregar, não no impacto.
+> **V, [[#volume|Volume]]**: a sua arma tem tamanho e massa, e V diz quanto ela ocupa nas suas mãos e no seu corpo. A sua arma chega no máximo a 5. No seu ataque, V aumenta o [[#cruel|Cruel]]: Cruel = 2V − 2, antes da base (especialidade). V também dá Est = 6V na contusão, 3V na perfuração e no corte e 0 no arremesso e [[#rápido|Rápido]] = 1 − V. O V que alimenta [[#cruel|Cruel]] e Est é o original da sua arma, sem o modificador de Q: a Qualidade deixa a sua arma mais leve de você carregar, e o impacto dela continua o do Volume original.
 >
 > ### Volume
 >
-> - **Cruel:** 2V − 2 (V0 −2 até V5 +8).
-> - **Estilhaçador:** 6V em Contusão, 3V em Perfuração e Corte, 0 em Arremesso.
-> - **Rápido:** 1 − V (V0 +1 até V5 −4); Rápido negativo é arma lenta.
+> - **Cruel:** quando você acerta, o tamanho da sua arma entra no trauma: 2V − 2 (V0 −2 até V5 +8).
+> - **Estilhaçador:** quando você golpeia para quebrar a proteção do alvo, o Volume da sua arma rende 6V em Contusão, 3V em Perfuração e Corte, 0 em Arremesso.
+> - **Rápido:** quanto maior a sua arma, mais devagar você a move: 1 − V (V0 +1 até V5 −4); com Rápido negativo, a sua arma é lenta nas suas mãos.
 >
-> **A, [[#alcance|Alcance]]**: metros além do tamanho de quem usa. No ataque, A
-> aumenta o [[#cruel|Cruel]]: Cruel += 2A. Empunhar com duas mãos soma +2 DnA. 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos. No arremesso, A não é distância de voo.
+> **A, [[#alcance|Alcance]]**: a sua arma alcança metros além do seu tamanho, e A diz quanto você golpeia longe do seu corpo. No seu ataque, A aumenta o [[#cruel|Cruel]]: Cruel += 2A. Quando você empunha a sua arma com duas mãos, você soma +2 DnA. Você empunha com 1 mão se V0/A0; com 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, com 1,5 mãos. Se a sua arma é Maleável, você conta A0 no cálculo de mãos. Quando você arremessa a sua arma, A continua sendo o alcance dela nas suas mãos; a distância de voo vem do arremesso.
 >
 > ### Alcance
 >
-> - **Cruel:** +2A.
-> - **DnA:** +2 com duas mãos; 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos.
-> - **Rápido:** −1 se A ≥ 2.
+> - **Cruel:** quando você acerta de longe, o alcance da sua arma entra no trauma: +2A.
+> - **DnA:** quando você empunha com duas mãos, você soma +2. Você empunha com 1 mão se V0/A0; com 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, com 1,5 mãos. Se a sua arma é Maleável, você conta A0 no cálculo de mãos.
+> - **Rápido:** quando a sua arma é comprida, você a move mais devagar: −1 se A ≥ 2.
 >
-> Toda arma pode ter características especiais únicas de design. Isso
-> vem por último: primeiro o que é comum a todas, depois o design
-> corrige o que sair fora do esperado.
+> A sua arma ainda pode ter características especiais únicas de design, o jeito próprio dela de funcionar nas suas mãos. Isso vem por último: primeiro o que é comum a todas, depois o design corrige o que sair fora do esperado.
 >
 
 > [!note]- <span id="o-ataque-características-calculadas"></span>O ataque: características calculadas
 >
-> Cada especialidade de E é um ataque, com valores próprios calculados a
-> partir das quatro características da arma. [[#treinamento|Treinamento]] é propriedade
-> do ataque, não da arma: uma faca exige mais treinamento para
-> arremessar do que para furar com ela.
+> Cada jeito de você atacar com a sua arma, cada especialidade de E, é um ataque seu, com valores próprios calculados a partir das quatro características dela. O [[#treinamento|Treinamento]] é do seu ataque: com uma faca, você precisa de mais treinamento para arremessá-la do que para furar com ela na mão.
 >
-> Na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Fórmula de Dano]] do Combate, DANO = (DnA × GS) + DnB, onde DnB é o atributo do
-> atacante mais o Cruel. O atributo do dano, por padrão, é Atletismo em ataque de Luta e
-> Agilidade em ataque de Pontaria; Luta e Pontaria são só o teste para
-> acertar. Design pode dizer o contrário: [[#design-especial|Acuidade]] troca o atributo do
-> dano para Agilidade. Dano líquido = DANO − VA efetivo.
-> DnA é teto e precisão; Cruel é piso de trauma. [[#crítico|Crítico]] entra em 4+
-> Graus de Sucesso.
+> Quando você acerta, o seu dano entra na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Fórmula de Dano]] do Combate: DANO = (DnA × GS) + DnB, onde DnB é o seu atributo mais o Cruel do seu ataque. Por padrão, você usa Atletismo como atributo do dano em ataque de Luta e Agilidade em ataque de Pontaria; Luta e Pontaria são o teste que você rola para acertar. O design da sua arma pode trocar esse atributo: [[#design-especial|Acuidade]] troca o atributo do seu dano para Agilidade. Dano líquido = DANO − VA efetivo. DnA é teto e precisão do seu ataque; Cruel é piso de trauma dele. O [[#crítico|Crítico]] entra no seu dano em 4+ Graus de Sucesso.
 >
 > ### Treinamento
 >
-> T = (E − 1) + modificador (especialidade), mínimo 0. Arremesso não
-> conta em E; o modificador dele é +1T, só no ataque de arremesso.
-> Contusão, Perfuração e Corte têm modificador 0T. Faca, E 2, tem T 1
-> no corpo a corpo e T 2 arremessando.
+> Quanto mais jeitos a sua arma põe nas suas mãos, mais treinamento o seu ataque pede: T = (E − 1) + modificador (especialidade), mínimo 0. Quando você arremessa, o arremesso fica fora de E e o modificador dele é +1T, só no seu ataque de arremesso. Quando você golpeia em Contusão, Perfuração ou Corte, o modificador é 0T. Com uma faca, E 2, o seu ataque tem T 1 no corpo a corpo e T 2 quando você arremessa.
 >
 > | Modifica | T0 | T1 | T2 | T3 | Fórmula |
 > |---|---|---|---|---|---|
@@ -121,60 +87,50 @@ comuns, e o resto é cálculo ou design especial.
 >
 > ### DnA
 >
-> DnA = base (especialidade) + T + (Q − 1) + 2 se empunhada com duas mãos. 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos.
+> O DnA é o teto e a precisão do seu ataque: DnA = base (especialidade) + T + (Q − 1) + 2 se você empunha a sua arma com duas mãos. Você empunha com 1 mão se V0/A0; com 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, com 1,5 mãos. Se a sua arma é Maleável, você conta A0 no cálculo de mãos.
 >
-> Arma de 1,5 mãos sofre −2 DnA quando empunhada com uma mão só.
-> Na montagem, o DnA é o de duas mãos. A regra vale para todas as armas,
-> sem marcar arma por arma: 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos. Design
-> só entra como exceção quando o resultado ficar esquisito frente à realidade.
+> Quando a sua arma é de 1,5 mãos e você a empunha com uma mão só, o seu ataque sofre −2 DnA. Na montagem, o DnA mostrado é o de você empunhando com duas mãos. Você decide as mãos pelo tamanho e pelo alcance da sua arma, do mesmo jeito para todas: 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Se a sua arma é Maleável, você conta A0 no cálculo de mãos. O design só entra como exceção quando o resultado ficar esquisito frente à realidade.
 >
 > ### Cruel
 >
-> Dano que sempre entra no DnB; o atacante não escolhe omitir.
+> Quando você acerta, o Cruel do seu ataque sempre entra no DnB: é o trauma que o seu golpe entrega, e você não escolhe omitir.
 >
 > Cruel = base (especialidade) + (2V − 2) + 2A.
 >
 > ### Crítico
 >
-> Dano que entra no DnB a partir do quarto Grau de Sucesso.
+> Quando o seu ataque acerta muito bem, o Crítico entra no DnB a partir do quarto Grau de Sucesso.
 >
 > Crí = base (especialidade) + 3T.
 >
 > ### Penetrante
 >
-> No [[sistemas/resolucao-de-cenas/combate#ataque-preciso|Ataque Preciso]], ignora VA em valor igual ao Penetrante.
+> Quando você faz um [[sistemas/resolucao-de-cenas/combate#ataque-preciso|Ataque Preciso]], o Penetrante do seu ataque ignora VA em valor igual ao Penetrante.
 >
 > Pen = base (especialidade) × (Q + 2) / 3.
 >
 > ### Estilhaçador
 >
-> No [[sistemas/resolucao-de-cenas/combate#ataque-poderoso|Ataque Poderoso]], reduz o VA do alvo pelo seu valor.
+> Quando você faz um [[sistemas/resolucao-de-cenas/combate#ataque-poderoso|Ataque Poderoso]], o Estilhaçador do seu ataque reduz o VA do alvo pelo seu valor.
 >
 > Est = base (especialidade) × (Q + 1) / 3.
 >
-> O terço da [[#qualidade-qa|Qualidade]] não arredonda: ele é calculado só sobre a base
-> da especialidade, que é múltipla de 3 (Pen 0/12/9/6, Est 6V/3V/3V/0),
-> então o resultado é exato. Ordem de cálculo: a multiplicação da
-> Qualidade vem antes de qualquer modificador direto de soma ou
-> subtração — primeiro base × fator da Qualidade, depois os
-> modificadores diretos sobre esse resultado.
+> Quando você calcula Pen e Est, o terço da [[#qualidade-qa|Qualidade]] sai exato: ele é calculado só sobre a base da especialidade, que é múltipla de 3 (Pen 0/12/9/6, Est 6V/3V/3V/0). Você calcula nesta ordem: primeiro base × fator da Qualidade, depois os modificadores diretos de soma ou subtração sobre esse resultado.
 >
 > ### Rápido
 >
-> Rápido (Rap) = 1 − V − 1 se A ≥ 2. O Rápido age no [[sistemas/resolucao-de-cenas/combate#ataque-duplo|ataque dividido]] (duplo, ou mais
-> instâncias por qualidade/poder): primeiro dividem-se os dados do
-> ataque, depois cada instância ganha +Rap B.
+> O Rápido diz quão depressa você move a sua arma: Rápido (Rap) = 1 − V − 1 se A ≥ 2. O Rápido age quando você divide o seu ataque, no [[sistemas/resolucao-de-cenas/combate#ataque-duplo|ataque dividido]] (duplo, ou mais instâncias por qualidade/poder): primeiro você divide os dados do seu ataque, depois cada instância ganha +Rap B.
 >
-> **Arma lenta:** Rápido negativo é arma lenta. Cada instância do ataque dividido perde B igual ao valor negativo do Rápido.
+> **Arma lenta:** com Rápido negativo, a sua arma é lenta nas suas mãos. Cada instância do seu ataque dividido perde B igual ao valor negativo do Rápido.
 >
 > [[sistemas/resolucao-de-cenas/combate#ataque-poderoso|Ataque Poderoso]]
 >
 
 > [!note]- <span id="montagem-com-design-especial"></span>Montagem com design especial
 >
-> Uma linha por arma. O seletor de especialidade de cada arma troca o ataque e recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido. O seletor de qualidade abaixo dos filtros vale para todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final. O seletor de empunhadura troca entre 1 e 2 mãos e recalcula o DnA (+2 só com duas mãos; 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos), e o filtro de mãos mostra só as de 1 mão, só as de 1,5 mãos ou só as de 2 mãos. O filtro dedicado busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
+> Você escolhe a sua arma nesta tabela, uma linha por arma. No seletor de especialidade de cada arma, você troca o jeito de atacar com ela e a tabela recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido do seu ataque. No seletor de qualidade abaixo dos filtros, você troca a Qualidade de todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final da arma. No seletor de empunhadura, você troca entre empunhar com 1 e 2 mãos e a tabela recalcula o DnA do seu ataque (+2 só com duas mãos; 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos), e o filtro de mãos mostra só as armas que você empunha com 1 mão, só as de 1,5 mãos ou só as de 2 mãos. No filtro dedicado, você busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
 >
-> Qualidade comum, 2 mãos, para comparar com o modelo antigo.
+> A tabela abre em Qualidade comum, com você empunhando com 2 mãos, para comparar com o modelo antigo.
 >
 > <div data-tabela-armas>
 >
@@ -216,27 +172,27 @@ comuns, e o resto é cálculo ou design especial.
 >
 > <span id="design-especial"></span>
 >
-> Características únicas de cada arma entram aqui, corrigindo o que a montagem comum deixar fora do esperado. Arma maleável de contusão é tudo ou nada de propósito: no golpe perfeito, toda a velocidade vai no alvo.
+> Aqui entra o jeito próprio da sua arma, as características únicas de design dela, corrigindo o que a montagem comum deixar fora do esperado. Cada design abre pelo que a sua arma é no mundo e o que você faz com ela; os valores vêm depois. Com uma arma maleável de contusão, o seu golpe é tudo ou nada de propósito: no golpe perfeito, toda a velocidade vai no alvo.
 >
-> - **Def:** +1 de defesa de combate.
-> - **Natural:** já está equipada, sem [[sistemas/resolucao-de-cenas/combate#saque-guardar|Saque]].
-> - **Maleável:** +2 T, sem aumentar DnA nem Crí; [[#cruel|Cruel]] pela metade; na manobra [[sistemas/resolucao-de-cenas/combate#estrangular|Estrangular]], remove a penalidade de [[#treinamento|Treinamento]] (T).
-> - **Denso:** Cruel e [[#estilhaçador|Estilhaçador]] como se o Volume fosse +1.
-> - **Acuidade:** o atributo do dano é Agilidade.
-> - **Desarmar:** +1D na manobra [[sistemas/resolucao-de-cenas/combate#desarmar|Desarmar]].
-> - **Ocultável:** ao [[sistemas/resolucao-de-cenas/combate#saque-guardar|sacar]] a arma furtivamente, ganha +1B de Precisão no ataque.
-> - **Derrubar:** +1D na manobra [[sistemas/resolucao-de-cenas/combate#derrubar|Derrubar]].
-> - **Retorno:** no arremesso, a arma volta para a mão de quem arremessou ao fim do ataque.
-> - **Mão livre:** a mão que empunha continua livre para [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]], [[sistemas/resolucao-de-cenas/combate#saque-guardar|sacar]] e usar objetos.
-> - **Exótica:** +1 T, sem aumentar DnA nem Crí; a perícia de uso é outra.
-> - **Haste:** cabo comprido; alvo mais perto que o alcance máximo da haste segue a regra de [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Haste]] no Combate.
-> - **Condição:** o ataque impõe a condição indicada em vez de dano; os valores da tabela são a referência do ataque para acertar e resistir.
+> - **Def:** você se protege com a sua arma em combate: +1 de defesa de combate.
+> - **Natural:** a sua arma faz parte do seu corpo e já está equipada em você, sem [[sistemas/resolucao-de-cenas/combate#saque-guardar|Saque]].
+> - **Maleável:** a sua arma dobra e chicoteia nas suas mãos, e você a controla com mais treinamento: +2 T, sem aumentar DnA nem Crí; [[#cruel|Cruel]] pela metade. Quando você usa a manobra [[sistemas/resolucao-de-cenas/combate#estrangular|Estrangular]] com ela, ela remove a penalidade de [[#treinamento|Treinamento]] (T).
+> - **Denso:** a sua arma concentra peso no impacto, e o seu golpe bate como arma maior: Cruel e [[#estilhaçador|Estilhaçador]] como se o Volume dela fosse +1.
+> - **Acuidade:** você fere pela precisão do gesto com a sua arma: o atributo do seu dano é Agilidade.
+> - **Desarmar:** a sua arma foi feita para você arrancar a arma do oponente: +1D na manobra [[sistemas/resolucao-de-cenas/combate#desarmar|Desarmar]].
+> - **Ocultável:** você esconde a sua arma no corpo e a apresenta de surpresa: ao [[sistemas/resolucao-de-cenas/combate#saque-guardar|sacar]] a sua arma furtivamente, você ganha +1B de Precisão no seu ataque.
+> - **Derrubar:** a sua arma engancha o oponente para você o pôr no chão: +1D na manobra [[sistemas/resolucao-de-cenas/combate#derrubar|Derrubar]].
+> - **Retorno:** você arremessa a sua arma e ela volta para você: no arremesso, a sua arma volta para a sua mão ao fim do seu ataque.
+> - **Mão livre:** você empunha a sua arma e continua usando aquela mão: a mão que empunha continua livre para você [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]], [[sistemas/resolucao-de-cenas/combate#saque-guardar|sacar]] e usar objetos.
+> - **Exótica:** a sua arma pede um jeito estranho de você a usar, e você a domina com mais treinamento: +1 T, sem aumentar DnA nem Crí; a perícia de uso é outra.
+> - **Haste:** a sua arma tem cabo comprido e você golpeia de longe com ela; quando o alvo está mais perto que o alcance máximo da haste, você segue a regra de [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Haste]] no Combate.
+> - **Condição:** com a sua arma, você impõe um estado no alvo: o seu ataque impõe a condição indicada em vez de dano; os valores da tabela são a referência do seu ataque para acertar e resistir.
 >
 >
 
 > [!note]- <span id="pontaria-disparo-arremesso-e-supressão"></span>Pontaria: Disparo e Arremesso
 >
-> As especialidades de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]] são **Disparo** (arma de mira: fogo, arco, besta) e **Arremesso**. A distância é categoria do ataque, pelo Alcance da arma:
+> Você atira ou arremessa a sua arma com as especialidades de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]]: **Disparo**, quando você mira com a sua arma — fogo, arco, besta —, e **Arremesso**, quando você lança a sua arma com a mão. A distância é categoria do seu ataque, pelo Alcance da sua arma:
 >
 > | A | Categoria | Pen | T |
 > |---|---|---|---|
@@ -244,7 +200,7 @@ comuns, e o resto é cálculo ou design especial.
 > | 1 | Média | — | — |
 > | 2 | Longa | 6 | +1T |
 >
-> Pen e Treinamento da distância entram no ataque como os da especialidade: Pen pela tabela acima, com o fator de Qualidade, e +1T na Longa. [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]] é manobra de Disparo e Arremesso pelo ricochete em superfície, contornando a cobertura e a linha direta; Supressão é manobra de ataque de fogo de cobertura, sem alvo, no [[sistemas/resolucao-de-cenas/combate#ataque|Combate]]. As especialidades entram no catálogo de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]].
+> Quando você ataca à distância, Pen e Treinamento da distância entram no seu ataque como os da especialidade: Pen pela tabela acima, com o fator de Qualidade da sua arma, e +1T na Longa. Com [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]], você faz o seu Disparo ou Arremesso ricochetear em superfície, contornando a cobertura e a linha direta; com Supressão, você faz ataque de fogo de cobertura, sem alvo, no [[sistemas/resolucao-de-cenas/combate#ataque|Combate]]. As especialidades entram no catálogo de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]].
 >
-> Arco, besta e zarabatana, e as armas de fogo por categoria — pistola leve/ocultável, pistola pesada/revólver, SMG, rifle de assalto, shotgun (slug e cartucho), rifle de precisão, metralhadora leve, lança-granadas, granadas (fragmentação, fumaça, flash e gás), taser de disparo, arma de rede/cola, tranquilizante, lança-chamas, railgun/arma de energia, microwaver/PEM, sônica e ácido/paintball — entram na Etapa 2, com os valores calculados pelo mesmo modelo: categoria e modo definem o ataque, o modelo é a pele, e arma não-letal impõe condição.
+> Você ainda vai encontrar aqui arco, besta e zarabatana, e as armas de fogo por categoria — pistola leve/ocultável, pistola pesada/revólver, SMG, rifle de assalto, shotgun (slug e cartucho), rifle de precisão, metralhadora leve, lança-granadas, granadas (fragmentação, fumaça, flash e gás), taser de disparo, arma de rede/cola, tranquilizante, lança-chamas, railgun/arma de energia, microwaver/PEM, sônica e ácido/paintball. Elas entram na Etapa 2, com os valores calculados pelo mesmo modelo: categoria e modo definem o seu ataque, o modelo é a pele, e com arma não-letal você impõe condição.
 >
