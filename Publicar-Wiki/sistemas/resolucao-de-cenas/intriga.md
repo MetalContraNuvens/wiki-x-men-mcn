@@ -79,7 +79,7 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 > - **Redução de Influência:** Cada ponto de Frustração que você aceita reduz a Influência sofrida em valor igual à sua graduação em **Vontade**.
 > - **Penalidade Ativa:** Cada ponto de Frustração que você carrega impõe **$-1$ em todos os seus [[sistemas/resolucao-de-cenas/testes|testes]]**.
 > - **Limite Extremo:** Se a sua Frustração acumulada exceder a sua graduação em Vontade, você é derrotado imediatamente e recebe um **[[sistemas/defeitos/lista-de-desvantagens|Defeito permanente]]**.
-> - **Recuperação:** Você remove a Frustração ao final de um turno de intriga ou combate em que interpretar devidamente o seu Vício/Virtude, ou ao declarar uma ação prolongada de descanso.
+> - **Recuperação:** Interpretar um traço seu em cena recupera 1 Frustração, uma vez por cena para cada traço. Você tem quatro traços — Objetivo, Motivação, Vício e Virtude — e pode recuperar até 4 Frustrações numa cena em que interpretar os quatro. Qualidade que adiciona um traço além dos quatro aumenta esse total: cada traço novo recupera +1 Frustração por cena. Uma ação prolongada de descanso também remove Frustração.
 >
 >
 > ### Níveis de Efetividade da Intriga (NEI)
