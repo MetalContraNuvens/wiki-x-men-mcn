@@ -62,7 +62,7 @@ Superfície lisa, que escapa de qualquer pegada.
 
 Lâminas integradas às mãos do traje.
 
-**Sistema:** adiciona o ataque Garra de [[sistemas/resolucao-de-cenas/armas|Armas]], na qualidade do traje, com design Natural: já está equipada, sem Saque. Corte: DnA 3, Cruel −4, Crítico +4, Penetrante +9. Perfuração: DnA 3, Cruel −2, Crítico +6, Penetrante +12. Causa dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#️-agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
+**Sistema:** adiciona a [[sistemas/resolucao-de-cenas/armas|Garra]] do sistema de Armas, na qualidade do traje, com design Natural: já está equipada, sem Saque. Causa dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#️-agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 
 ### Intimidador
 
