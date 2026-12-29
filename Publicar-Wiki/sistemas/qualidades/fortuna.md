@@ -152,7 +152,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Quando você invocar o nome do seu Patrono numa intriga, você pode queimar 1 PD para usar o Status dele.
+> - Quando você rolar **Status com Reputação** numa intriga invocando o nome do seu Patrono, você pode queimar 1 PD para rerrolar com o **Status com Reputação** do Patrono e ficar com o melhor resultado.
 > - Você recebe **+1 Nível de PV**.
 > - Teto: o seu **PV** fica menor que o PV do Patrono, até, no máximo, PV 9.
 >
