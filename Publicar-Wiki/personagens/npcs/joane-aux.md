@@ -6,7 +6,7 @@ aliases: []
 
 ![Joane Aux com a câmera](../../imagens/personagens/npcs/joane-aux/joane-camera.jpg)
 
-Joane Aux, conhecida como a Testemunha do Vale, é uma noviça infiltrada no monastério do [[locais/vale-do-arrependimento|Vale do Arrependimento]] e jornalista investigativa. Ela quer derrubar os Inquisidores com uma matéria, expondo os crimes da igreja/abadia ([[sessoes/2a-temporada/s02e19|S02E19]], [[sessoes/2a-temporada/s02e25|S02E25]], [[sessoes/2a-temporada/s02e27|S02E27]]).
+Joane Aux, conhecida como a Testemunha do Vale, é uma noviça infiltrada no monastério do [[locais/vale-do-arrependimento|Vale do Arrependimento]] e jornalista investigativa. Ela quer derrubar os Inquisidores com uma matéria, expondo os crimes da igreja/abadia ([[sessoes/2a-temporada/s02e19|S02E19]], [[sessoes/2a-temporada/s02e25|S02E25]], [[sessoes/2a-temporada/s02e26|S02E26]]).
 
 ![Joane Aux infiltrada no Vale do Arrependimento](../../imagens/joane-infiltrada.jpg)
 
@@ -46,7 +46,7 @@ No Roster Café, Joane relata a execução do filho de [[personagens/npcs/jade|J
 
 ![Joane no convento](../../imagens/sessoes/2a-temporada/s02e25/joane-convento.jpg)
 
-### [[sessoes/2a-temporada/s02e27|S02E27 — Segredos sob a Abadia]]
+### [[sessoes/2a-temporada/s02e26|S02E26 — Prisioneiras de Mundos Distintos]]
 
 [[personagens/jogadores/greeze|Greeze]] e [[personagens/jogadores/dante|Dante]] acompanham Joane numa incursão investigativa à comunidade da abadia, usando a dobra temporal do [[poderes/dong-jing|Dong-Jing]]. O grupo documenta vegetação anômala, animais geneticamente alterados e sacos de suprimentos da [[faccoes/corps/biotechnica|Biotechnica]]; Joane fotografa as celas no subsolo, onde há indícios de pessoas que estiveram presas ali. Resgatam Eva, noviça mutante presa numa cela, que comia e ia à missa com Joane e as outras.
 
@@ -54,7 +54,7 @@ No Roster Café, Joane relata a execução do filho de [[personagens/npcs/jade|J
 
 - **[[personagens/jogadores/greeze|Greeze]]** — amigo de adolescência, correspondente por cartas e parceiro no plano de infiltração; revelou a mutação a ela.
 - **Mag Mendoza** — amiga; Joane pegou a câmera dela emprestada e deixou bilhete ([[sessoes/2a-temporada/s02e25|S02E25]]).
-- **Eva** — noviça da mesma comunidade, resgatada com ajuda de Joane ([[sessoes/2a-temporada/s02e27|S02E27]]).
+- **Eva** — noviça da mesma comunidade, resgatada com ajuda de Joane ([[sessoes/2a-temporada/s02e26|S02E26]]).
 - **Padre Kevin King e os Inquisidores** — antagonistas que ela quer expor com a matéria.
 - **[[personagens/npcs/jade|Jade]]** — Joane foi testemunha e relatou a execução do filho dela ([[sessoes/2a-temporada/s02e19|S02E19]]).
 
@@ -63,4 +63,4 @@ No Roster Café, Joane relata a execução do filho de [[personagens/npcs/jade|J
 - [[sessoes/2a-temporada/s02e13|S02E13]]
 - [[sessoes/2a-temporada/s02e19|S02E19]]
 - [[sessoes/2a-temporada/s02e25|S02E25]]
-- [[sessoes/2a-temporada/s02e27|S02E27]]
+- [[sessoes/2a-temporada/s02e26|S02E26]]

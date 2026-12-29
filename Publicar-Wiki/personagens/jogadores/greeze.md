@@ -94,8 +94,8 @@ Greeze é um mutante. Sua mutação acessa [[poderes/dong-jing|Dong-jing, o Cast
 - [[sessoes/2a-temporada/s02e19|S02E19 - Salto de Fé]]
 - [[sessoes/2a-temporada/s02e25|S02E25 - Tempos Diferentes]]
 - [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de mundos distintos]]
-- [[sessoes/2a-temporada/s02e27|S02E27 - Segredos sob a Abadia]]
-- [[sessoes/2a-temporada/s02e29|S02E29 - Onde o Tempo Hesita]]
+- [[sessoes/2a-temporada/s02e26|S02E26 - Prisioneiras de Mundos Distintos]]
+- [[sessoes/2a-temporada/s02e27|S02E27 - Onde o Tempo Hesita]]
 
 ![Greeze ficha](../../imagens/personagens/jogadores/greeze/greeze-ficha.jpg)
 
