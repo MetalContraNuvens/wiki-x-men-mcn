@@ -244,7 +244,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 4,
     requisito: "NT 1 ou mais",
     efeito:
-      "Integra até duas armas brancas ao traje, retraídas e ocultas; Reação adicional para sacar as lâminas retraídas com Saque Rápido.",
+      "Integra até duas armas brancas de Volume 0 e Alcance até 1, retraídas e ocultas; Reação adicional saca as duas de uma vez com Saque Rápido, exceção ao Alcance 0 da manobra comum.",
     ntMin: 1,
   },
   {
