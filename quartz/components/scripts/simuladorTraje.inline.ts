@@ -182,7 +182,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 2,
     requisito: "qualquer NT",
     efeito:
-      "Não dá B: conta como Modificador Situacional para Furtividade / Notar da AÇÃO FURTIVA, pelo visual. Pode ser comprado separadamente de Silencioso.",
+      "Você se mistura ao ambiente pelo visual: conta como Modificador Situacional para Furtividade / Notar da AÇÃO FURTIVA, sem dar B. Você pode comprar separadamente de Silencioso.",
   },
   {
     id: "silencioso",
@@ -190,7 +190,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 3,
     requisito: "NT 0 a 2",
     efeito:
-      "Não dá B: conta como Modificador Situacional para Furtividade / Notar da AÇÃO FURTIVA, pelo som. Pode ser comprado separadamente de Camuflado.",
+      "Você se move sem fazer barulho: conta como Modificador Situacional para Furtividade / Notar da AÇÃO FURTIVA, pelo som, sem dar B. Você pode comprar separadamente de Camuflado.",
     ntMax: 2,
   },
   {
@@ -199,7 +199,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 5,
     requisito: "NT 2 ou mais",
     efeito:
-      "Permite rolar Coagir com Status + Reputação. Só isso.",
+      "Você intimida pela presença que o traje impõe: pode rolar Coagir com Status + Reputação. Só isso.",
     ntMin: 2,
   },
   {
@@ -209,7 +209,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 3,
     requisito: "qualquer NT",
     efeito:
-      "Nível de Ocultação da Máscara: esconde cabelo e cor de pele.",
+      "Você esconde cabelo e cor de pele atrás da máscara.",
   },
   {
     id: "mascara-androgino",
@@ -218,7 +218,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 3,
     requisito: "qualquer NT",
     efeito:
-      "Nível de Ocultação da Máscara: esconde o gênero.",
+      "Você esconde o gênero atrás da máscara.",
   },
   {
     id: "mascara-modulador-de-voz",
@@ -227,7 +227,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 5,
     requisito: "qualquer NT",
     efeito:
-      "Nível de Ocultação da Máscara: altera a voz.",
+      "Você altera a sua voz atrás da máscara.",
   },
   {
     id: "mascara-anti-escaneamento",
@@ -236,7 +236,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "qualquer NT",
     efeito:
-      "Nível de Ocultação da Máscara: protege contra raio-X, escaneamento, biometria e tecnologias de identificação.",
+      "Você se protege contra raio-X, escaneamento, biometria e tecnologias de identificação.",
   },
   {
     id: "laminas-retrateis",
@@ -244,7 +244,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 4,
     requisito: "NT 1 ou mais",
     efeito:
-      "Integra até duas armas brancas de Volume 0 e Alcance até 1, retraídas e ocultas; Reação adicional saca as duas de uma vez com Saque Rápido, exceção ao Alcance 0 da manobra comum.",
+      "Você pode equipar ao traje até duas lâminas de corte/perfuração, de Volume 0 e Alcance até 1. Elas podem ser retraídas e ocultas, e você recebe uma Reação adicional para sacar/ocultar as duas de uma vez com Saque Rápido.",
     ntMin: 1,
   },
   {
@@ -253,7 +253,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 3,
     requisito: "NT 2 ou menos",
     efeito:
-      "Pode usar Libertar-se como Reação sempre que a VA reduzir todo o dano de um Agarrar.",
+      "Você escorrega para fora da pegada: sempre que a VA reduzir todo o dano de um Agarrar, pode usar Libertar-se como Reação.",
     ntMax: 2,
   },
   {
@@ -263,7 +263,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 4,
     requisito: "qualquer NT",
     efeito:
-      "Visão Especial: enxerga detalhes a grande distância, como um binóculo integrado ao traje.",
+      "Você enxerga detalhes a grande distância, como com um binóculo integrado ao traje.",
   },
   {
     id: "visao-noturna",
@@ -272,7 +272,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 5,
     requisito: "qualquer NT",
     efeito:
-      "Visão Especial: enxerga na escuridão como se fosse penumbra.",
+      "Você enxerga na escuridão como se fosse penumbra.",
   },
   {
     id: "visao-infravermelha",
@@ -281,7 +281,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 5,
     requisito: "qualquer NT",
     efeito:
-      "Visão Especial: enxerga o calor — corpos e objetos quentes mesmo sem luz, e através de fumaça ou neblina — sem cor nem detalhe fino.",
+      "Você enxerga o calor — corpos e objetos quentes mesmo sem luz, e através de fumaça ou neblina — sem cor nem detalhe fino.",
   },
   {
     id: "visao-raio-x",
@@ -290,7 +290,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "qualquer NT",
     efeito:
-      "Visão Especial: enxerga através de materiais opacos comuns. Blindagem e chumbo bloqueiam.",
+      "Você enxerga através de materiais opacos comuns. Blindagem e chumbo bloqueiam a sua visão.",
   },
   {
     id: "visao-scanner-de-frequencias",
@@ -299,7 +299,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "qualquer NT",
     efeito:
-      "Visão Especial: detecta transmissões, escutas e câmeras ativas.",
+      "Você detecta transmissões, escutas e câmeras ativas.",
   },
   {
     id: "visao-sensores-biometricos",
@@ -308,7 +308,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "qualquer NT",
     efeito:
-      "Visão Especial: lê sinais vitais ao alcance da visão.",
+      "Você lê os sinais vitais de quem está ao alcance da sua visão.",
   },
   {
     id: "subcamada-de-protecao",
@@ -316,7 +316,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 4,
     requisito: "NT 2 a 4",
     efeito:
-      "+3 VA (Comum), modificado pela qualidade do traje (de +2 até +5).",
+      "Você ganha uma camada extra de proteção sobre o corpo: +3 VA num traje Comum, modificado pela qualidade do traje, de +2 até +5.",
     ntMin: 2,
     ntMax: 4,
   },
@@ -326,7 +326,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 4,
     requisito: "qualquer NT",
     efeito:
-      "Só contra o tipo escolhido, o VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material; Volume e os demais valores não mudam. Pode ser comprada mais de uma vez, uma para cada tipo.",
+      "Você reforça a blindagem contra o tipo de dano escolhido: contra esse tipo, seu VA é calculado como se o traje tivesse +1 NT e +1 Nível de Qualidade de Material. Volume e os demais valores ficam como estão. Você pode comprar mais de uma vez, uma para cada tipo.",
   },
   {
     id: "cinto-de-utilidades",
@@ -334,7 +334,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 3,
     requisito: "qualquer NT",
     efeito:
-      "Numa única ação de SAQUE RÁPIDO, saca um item de Volume 0 a mais. Compra única.",
+      "Você carrega itens pequenos sempre à mão: numa única ação de SAQUE RÁPIDO, saca um item de Volume 0 a mais. Compra única.",
   },
   {
     id: "computador-portatil",
@@ -342,7 +342,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "traje Extraordinário",
     efeito:
-      "Usar o computador é Ação Primária de Foco para teste de Conhecimento com Educação, 1D para cada 2 PV. Vem com Plug para acessar outro terminal a alcance 0 e Criptografia com passivo de Decifrar igual a 3×PV. Adiciona Volume 3 ao traje, −1 para cada 4 PV (mínimo 0).",
+      "Você põe o computador para pesquisar por você com uma Ação Primária de Foco: teste de Conhecimento com Educação, 1D para cada 2 PV. Você pode plugar em outro terminal a alcance 0, e quem tentar acessar seus dados encontra a Criptografia, com passivo de Decifrar igual a 3×PV. Carregar o computador adiciona Volume 3 ao traje, −1 para cada 4 PV, mínimo 0.",
     exigeExtraordinario: true,
   },
   {
@@ -352,7 +352,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "com Computador Portátil",
     efeito:
-      "Integração: usar o computador passa a ser fala curta, Ação Secundária de Intriga.",
+      "Você comanda o computador falando: usar o computador passa a ser fala curta, Ação Secundária de Intriga.",
     exigeId: "computador-portatil",
   },
   {
@@ -362,7 +362,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "com Computador Portátil",
     efeito:
-      "Integração: pelo Plug, teste de Astúcia com Decifrar com 2D + 1B para cada 2 PV para acessar o terminal conectado.",
+      "Você pluga no terminal dos outros e põe o computador para invadir: teste de Astúcia com Decifrar, 2D + 1B para cada 2 PV, para acessar o terminal conectado.",
     exigeId: "computador-portatil",
   },
   {
@@ -372,7 +372,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 5,
     requisito: "NT 2 ou mais, com Computador Portátil",
     efeito:
-      "Integração: sensores e mira integrada ao traje, +1B para Tiro Longo.",
+      "Você mira com a ajuda dos sensores do traje: +1B para Tiro Longo.",
     ntMin: 2,
     exigeId: "computador-portatil",
   },
@@ -383,7 +383,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "com Computador Portátil",
     efeito:
-      "Integração: grava imagem, som e os recursos das Visões Especiais do traje.",
+      "Você grava o que vê e ouve: imagem, som e os recursos das Visões Especiais do traje.",
     exigeId: "computador-portatil",
   },
   {
@@ -393,7 +393,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 7,
     requisito: "com Computador Portátil",
     efeito:
-      "Integração: exibe os dados do computador e adiciona Modificador Situacional em testes de Convencer.",
+      "Você mostra os dados do computador projetados para quem conversa com você: isso adiciona Modificador Situacional aos seus testes de Convencer.",
     exigeId: "computador-portatil",
   },
   {
@@ -403,7 +403,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 7,
     requisito: "com Computador Portátil",
     efeito:
-      "Integração: +1D em testes de Sobrevivência com Orientar para cada 3 PV.",
+      "Você sabe onde está e para onde ir: +1D em testes de Sobrevivência com Orientar para cada 3 PV.",
     exigeId: "computador-portatil",
   },
   {
@@ -412,7 +412,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "qualquer NT",
     efeito:
-      "A assinatura de calor do traje se mistura ao ambiente para Infravermelha e Sensores Biométricos.",
+      "Você esconde o calor do seu corpo e do traje no calor do ambiente: para Infravermelha e Sensores Biométricos, sua assinatura de calor se mistura ao ambiente.",
   },
   {
     id: "camuflagem-eletromagnetica",
@@ -420,14 +420,14 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 6,
     requisito: "qualquer NT",
     efeito:
-      "As emissões do traje se misturam ao ruído eletromagnético ambiente para Scanner de Frequências.",
+      "Você esconde as emissões do seu traje no ruído eletromagnético do ambiente: para Scanner de Frequências, elas se misturam ao ruído ao redor.",
   },
   {
     id: "rapido-para-vestir",
     nome: "Rápido para Vestir",
     pvWiki: 3,
     requisito: "qualquer NT",
-    efeito: "Vestir o traje completo é uma Ação Primária.",
+    efeito: "Você veste o traje completo com uma Ação Primária.",
   },
   {
     id: "sobreroupa",
@@ -435,7 +435,7 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
     pvWiki: 3,
     requisito: "Volume 0 do traje",
     efeito:
-      "O traje veste por baixo de roupa comum, ficando oculto sob ela.",
+      "Você veste o traje por baixo da roupa comum e ele fica oculto sob ela.",
     exigeVolumeZero: true,
   },
 ];
@@ -447,7 +447,7 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     pvModWiki: 0,
     requisito: "qualquer NT",
     efeito:
-      "−1B na iniciativa de surpreender quando pode ser visto, independente dos modificadores situacionais.",
+      "Você chama atenção onde chega: −1B na iniciativa de surpreender quando você pode ser visto, independente dos modificadores situacionais.",
   },
   {
     id: "ruidoso",
@@ -455,7 +455,7 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     pvModWiki: 0,
     requisito: "NT 3 a 5",
     efeito:
-      "−1B na iniciativa de surpreender quando pode ser ouvido, independente dos modificadores situacionais.",
+      "Você faz barulho ao se mover: −1B na iniciativa de surpreender quando você pode ser ouvido, independente dos modificadores situacionais.",
     ntMin: 3,
     ntMax: 5,
   },
@@ -465,7 +465,7 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     pvModWiki: 0,
     requisito: "qualquer NT",
     efeito:
-      "Atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra Agarrar. Não pode ser adquirido junto com Escorregadio.",
+      "Quem agarra você encontra onde segurar: atacantes podem sacrificar também o dano B para ter mais um grau de Efeito na manobra Agarrar. Você não pode ter este defeito junto com Escorregadio.",
   },
   {
     id: "sem-elmo",
@@ -473,14 +473,14 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     pvModWiki: -1,
     requisito: "qualquer NT",
     efeito:
-      "Efeito permanente de SOLTAR PARTE DE ARMADURA sobre a cabeça: −6 de VA permanente e reduz 1 de Volume.",
+      "Sua cabeça fica descoberta: −6 de VA permanente e 1 a menos de Volume.",
   },
   {
     id: "brechas",
     nome: "Brechas",
     pvModWiki: 0,
     requisito: "NT 1 a 5",
-    efeito: "−3 VA.",
+    efeito: "As falhas na cobertura deixam você mais exposto: −3 VA.",
     ntMin: 1,
     ntMax: 5,
   },
@@ -490,7 +490,7 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     pvModWiki: -1,
     requisito: "qualquer NT",
     efeito:
-      "A Durabilidade do traje é metade da indicada na tabela QA para a qualidade dele, arredondada para baixo.",
+      "Seu traje cede sob impacto: a Durabilidade dele é metade da indicada na tabela QA para a qualidade dele, arredondada para baixo.",
   },
   {
     id: "vulneravel-a-tipo",
@@ -498,7 +498,7 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     pvModWiki: 0,
     requisito: "qualquer NT",
     efeito:
-      "Só contra o tipo escolhido, o VA é calculado como se o traje tivesse −1 NT e −1 Nível de Qualidade de Material. Uma compra para cada tipo comum na campanha; o mesmo tipo fica fora de Resistente a [Tipo de Dano] neste traje.",
+      "Sua blindagem tem um ponto fraco contra o tipo de dano escolhido: contra esse tipo, seu VA é calculado como se o traje tivesse −1 NT e −1 Nível de Qualidade de Material. Uma compra para cada tipo comum na campanha; o mesmo tipo fica fora de Resistente a [Tipo de Dano] neste traje.",
   },
   {
     id: "sem-bolsos",
@@ -506,7 +506,7 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     pvModWiki: 0,
     requisito: "qualquer NT",
     efeito:
-      "Sacar ou guardar item no traje custa uma ação a mais que o normal.",
+      "Você guarda seus itens em compartimentos fechados e de acesso lento: sacar ou guardar um item no traje custa uma ação a mais que o normal.",
   },
   {
     id: "visor-estreito",
@@ -514,7 +514,7 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     pvModWiki: 0,
     requisito: "qualquer NT",
     efeito:
-      "−1B em Percepção para notar fora do campo frontal. Mesmo defeito de Audição Abafada, uma compra por sentido.",
+      "Você enxerga mal fora do campo frontal: −1B em Percepção para notar fora dele. Mesmo defeito de Audição Abafada, uma compra por sentido.",
   },
   {
     id: "audicao-abafada",
@@ -522,21 +522,21 @@ const DEFEITOS_WIKI: DefeitoCatalogo[] = [
     pvModWiki: 0,
     requisito: "qualquer NT",
     efeito:
-      "−1B em testes de ouvir. Mesmo defeito de Visor Estreito, uma compra por sentido.",
+      "Você ouve mal pelo elmo: −1B em testes de ouvir. Mesmo defeito de Visor Estreito, uma compra por sentido.",
   },
   {
     id: "volumoso",
     nome: "Volumoso",
     pvModWiki: 0,
     requisito: "qualquer NT",
-    efeito: "+2 de Volume, somados depois do ajuste da qualidade do traje.",
+    efeito: "Você carrega uma estrutura larga e saliente ao redor do corpo: +2 de Volume, somados depois do ajuste da qualidade do traje.",
   },
   {
     id: "suporte-para-vestir",
     nome: "Suporte para Vestir",
     pvModWiki: 0,
     requisito: "qualquer NT",
-    efeito: "Vestir e tirar o traje exige ajuda de outra pessoa.",
+    efeito: "Você só veste e tira o traje com a ajuda de outra pessoa.",
   },
 ];
 
