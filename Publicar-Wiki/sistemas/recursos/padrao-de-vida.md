@@ -37,6 +37,8 @@ Você parte da sua posição social e da sua capacidade de administrar o que tem
 
 Você soma as qualidades depois dessa base, da de menor teto para a de maior: cada uma levanta você até onde ela alcança, e a seguinte continua a sua subida a partir dali.
 
+Cada atributo ou especialidade sustenta o seu PV uma vez só: fontes diferentes somam entre si, e a mesma fonte repetida em duas qualidades conta uma vez.
+
 Se você perder uma qualidade de Fortuna que somava no seu PV, você recalcula: o seu PV cai para o nível que as suas fontes restantes sustentam.
 
 ## Como você gasta
