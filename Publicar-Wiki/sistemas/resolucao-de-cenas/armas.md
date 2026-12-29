@@ -201,6 +201,7 @@ comuns, e o resto é cálculo ou design especial.
 > | Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | 1,5 | [[#design-especial\|Acuidade]] |
 > | Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | 2 | [[#design-especial\|Desarmar]], [[#design-especial\|Haste]] |
 > | Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | Mão livre |
+> | Manopla | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | 1,5 | Mão livre |
 > | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | 1,5 | [[#design-especial\|Def]] |
 > | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | 1,5 | [[#design-especial\|Denso]] |
 > | Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
