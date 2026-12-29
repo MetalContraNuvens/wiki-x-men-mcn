@@ -253,7 +253,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Você recebe **+1 Nível de PV** para cada duas graduações em especializações de Luta e/ou Pontaria.
+> - Você recebe **+1 Nível de [[sistemas/recursos/padrao-de-vida|PV]]** para cada duas graduações em especializações de Luta e/ou Pontaria.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ Você perde o seu [[#canal|Canal]] (Contato).
@@ -296,7 +296,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > - Ao lidar com agentes da Lei, você pode rolar **Astúcia com Lógica**, no lugar de **Status com Criação**.
 > - Quando você fizer as manobras [[sistemas/resolucao-de-cenas/intriga#convencer|Convencer]] ou [[sistemas/resolucao-de-cenas/intriga#barganha|Barganha]] fundamentadas em documentos físicos com assinatura, transforme todos os seus **B**s em **D**s.
-> - Você recebe +1 Nível de PV para cada duas graduações em especializações de **Astúcia**.
+> - Você recebe +1 Nível de [[sistemas/recursos/padrao-de-vida|PV]] para cada duas graduações em especializações de **Astúcia**.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ A sua licença profissional é cassada.
@@ -309,7 +309,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Você recebe **+1 Nível de PV** para cada duas graduações em qualquer especialidade de Cura.
+> - Você recebe **+1 Nível de [[sistemas/recursos/padrao-de-vida|PV]]** para cada duas graduações em qualquer especialidade de Cura.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ A sua licença é cassada ou você perde a sua filiação à Medical Row.
@@ -322,7 +322,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Você recebe **+1 Nível de PV** para cada duas graduações em especializações de Criação, Charme ou Seduzir.
+> - Você recebe **+1 Nível de [[sistemas/recursos/padrao-de-vida|PV]]** para cada duas graduações em especializações de Criação, Charme ou Seduzir.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ Você é desacreditado como modelo ou perde o seu contrato com a agência.
