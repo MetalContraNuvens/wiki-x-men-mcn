@@ -504,17 +504,6 @@ _Sistema:_
 
 - Durante uma intriga, quando você rolar um teste de Persuasão para usar Intimidar ou Convencer, trate os dados de bônus como dados de teste.
 
-### PENSAMENTO CONTÍNUO
-
-_Exige [[sistemas/qualidades/habilidades#palácio-mental|Palácio Mental]]_
-
-_Tudo o que falamos é escrito e tudo o que fazemos é descrito nas páginas dos livros da vida: essas páginas da história de cada um, e da sua própria, estão sempre à sua vista, guardadas na sua mente ao acordar e ao dormir._
-
-_Sistema:_
-
-- Sempre que você retomar uma intriga interrompida em outro momento, role um teste de Astúcia com Memória.
-- Cada grau de sucesso nesse teste lhe dá, até o final da intriga, +1B em Persuasão ou Manipulação, ou +1D para cada dois graus de sucesso, até o mesmo da última intriga.
-
 ### PRESENÇA ESTONTEANTE
 
 _Exige [[sistemas/qualidades/fortuna#atraente|Atraente]], Provocar 1B_
