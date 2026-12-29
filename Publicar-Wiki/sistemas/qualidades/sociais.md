@@ -272,7 +272,7 @@ _Sistema:_
 
 - Quando você usar a iniciativa de [[#diplomata-cauteloso|Diplomata Cauteloso]], você desvenda um traço de personalidade do interlocutor (motivação, objetivo, vício ou virtude) por grau de sucesso, começando pela característica mais proeminente dele no diálogo.
 - Sempre que o oponente aceitar frustrações numa intriga, você descobre o traço de personalidade que ele usou e passa a conhecê-lo.
-- Quando você conhecer todos os traços de personalidade de um interlocutor, numa intriga favorável a esses traços, subtraia da [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|DI]] dele o valor da Astúcia dele.
+- Quando você conhecer todos os traços de personalidade de um interlocutor, numa intriga favorável a esses traços, subtraia da [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|DI]] dele o valor da Astúcia dele. Se a intriga é favorável a esses traços é interpretativo: o narrador avalia na cena.
 
 ## 🔥 Vontade
 
