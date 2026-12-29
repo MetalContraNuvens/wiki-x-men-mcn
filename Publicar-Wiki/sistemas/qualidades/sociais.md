@@ -380,7 +380,7 @@ _Sua fala articulada e persuasiva confunde seus interlocutores: é difícil acom
 _Sistema:_
 
 - Você recebe uma nova iniciativa de intriga chamada Confundir.
-- Você pode usar Confundir num diálogo que habilite usar [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]], Manipular e [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]]: faça um teste de Manipulação com Charme contra o passivo de Lógica do interlocutor.
+- Você pode usar Confundir num diálogo que habilite usar [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]], [[sistemas/resolucao-de-cenas/intriga#imposição|Impor]] e [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]]: faça um teste de Manipulação com Charme contra o passivo de Lógica do interlocutor.
 - Para cada grau de sucesso nesse teste, você pode alternar entre os benefícios de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] e [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]].
 - Se você tiver 3 graus de sucesso ou mais e seu interlocutor tiver tido um diálogo coerente, force o interlocutor a usar [[sistemas/resolucao-de-cenas/intriga#ponderar|Ponderar]] como iniciativa.
 
@@ -491,8 +491,8 @@ _Seus ensinamentos carregam significados profundos: seus alunos admiram você e 
 _Sistema:_
 
 - Você recebe uma nova iniciativa de intriga chamada Esculpir Mente.
-- Numa intriga em que você exerceu seus ensinamentos sobre um alvo, pela qualidade [[sistemas/qualidades/habilidades#professor-nato-de-especialidade|Professor Nato]] ou por qualquer intriga que represente um aprendizado para ele, com interpretação para o uso de [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]] ou Manipular, faça um teste de Persuasão ou Manipulação com Charme contra o passivo de Dedicação do interlocutor.
-- Para cada grau de sucesso nesse teste, você pode acumular os benefícios de Manipular e [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]].
+- Numa intriga em que você exerceu seus ensinamentos sobre um alvo, pela qualidade [[sistemas/qualidades/habilidades#professor-nato-de-especialidade|Professor Nato]] ou por qualquer intriga que represente um aprendizado para ele, com interpretação para o uso de [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]] ou [[sistemas/resolucao-de-cenas/intriga#imposição|Impor]], faça um teste de Persuasão ou Manipulação com Charme contra o passivo de Dedicação do interlocutor.
+- Para cada grau de sucesso nesse teste, você pode acumular os benefícios de [[sistemas/resolucao-de-cenas/intriga#imposição|Impor]] e [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]].
 
 ### INCISIVO
 
@@ -513,7 +513,7 @@ _Seu magnetismo desperta emoções poderosas em quem está diante de você, e o 
 _Sistema:_
 
 - Você recebe uma nova iniciativa de intriga chamada Estupefazer, uma por intriga.
-- Ao usar Estupefazer, faça a iniciativa de Impor, mas, em vez de alterar manobras ou iniciativa, anule os efeitos da mesma quantidade de manobras ou iniciativas.
+- Ao usar Estupefazer, faça a iniciativa de [[sistemas/resolucao-de-cenas/intriga#imposição|Impor]], mas, em vez de alterar manobras ou iniciativa, anule os efeitos da mesma quantidade de manobras ou iniciativas.
 
 ### TEMIDO
 
