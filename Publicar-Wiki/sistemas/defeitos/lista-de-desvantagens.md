@@ -115,7 +115,7 @@ Cada desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 > **Desvantagem de Vontade de Nível II:** Você não tolera ideias, culturas ou comportamentos que considera inadequados, e pode agir com hostilidade.
 >
 > - **Defeito I:** Condescendente(Inabilidade) ou Egocêntrico(Desbalanceamento) ou Ignorante(Desbalanceamento) ou Inimigo ou Responsabilidade Opressora(Desbalanceamento) ou [aberto a sugestões]
-> - ★ **Defeito II:** Gatilho quando você conviver com alguém que represente seus preconceitos. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer uma intimidação no alvo de seu preconceito.
+> - ★ **Defeito II:** Gatilho quando você conviver com alguém que represente seus preconceitos. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de [[sistemas/resolucao-de-cenas/intriga#imposição|Impor]] para fazer uma intimidação no alvo de seu preconceito.
 >
 > ### Limitação Física
 >
@@ -482,8 +482,8 @@ Cada desvantagem tem um Defeito Caracterizado, marcado com ★: é a mecânica p
 >
 > Impulsivo é **um defeito só**, da categoria **gatilho**. Escolha **um** encaixe, e só ele vale:
 >
-> - ★ **Defeito I — gatilho por turno:** Gatilho por turno de intriga, até você utilizar a manobra que sacia seu impulso: intrigas longas dão mais frustrações, intrigas curtas dão menos. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no próximo turno.
-> - **OU** ★ **Defeito II — gatilho por cena:** Gatilho por cena de intriga inteira, até você utilizar a manobra que sacia seu impulso. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de Manipular para fazer seu impulso no próximo turno.
+> - ★ **Defeito I — gatilho por turno:** Gatilho por turno de intriga, até você utilizar a manobra que sacia seu impulso: intrigas longas dão mais frustrações, intrigas curtas dão menos. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de [[sistemas/resolucao-de-cenas/intriga#imposição|Impor]] para fazer seu impulso no próximo turno.
+> - **OU** ★ **Defeito II — gatilho por cena:** Gatilho por cena de intriga inteira, até você utilizar a manobra que sacia seu impulso. Se não puder mais receber frustrações desta maneira, você sofre uma intriga de [[sistemas/resolucao-de-cenas/intriga#imposição|Impor]] para fazer seu impulso no próximo turno.
 >
 > Escolher um encaixe exclui o outro. Na versão por cena (Defeito II), o Impulsivo vale 1 defeito e conta como nível I para Destino, limite da idade e pré-requisito.
 >
