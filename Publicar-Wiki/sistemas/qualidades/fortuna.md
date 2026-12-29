@@ -110,7 +110,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 > _Sistema:_
 >
 > - Escolha 1 área por compra, na lista abaixo. Você pode comprar esta qualidade várias vezes, expandindo a sua rede de contatos a cada compra.
-> - Para cada vez que você comprar esta qualidade, receba +1B de **Manha**.
+> - Para cada contato que você visitou ou contatou nesta semana, receba +1B de **Manha**, podendo ultrapassar o limite de dados da rolagem.
 > - Quando você consultar ativamente os seus contatos num teste de **Manha**, transforme Bs em Ds.
 >
 > _Áreas (escolha 1 por compra):_
