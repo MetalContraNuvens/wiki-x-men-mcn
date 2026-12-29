@@ -166,7 +166,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Quando o seu animal estiver longe e você precisar dele para sair de uma situação desastrosa, faça um teste entrópico de **Persuasão com Encantar** para ele encontrar você.
+> - Quando o seu animal estiver longe e você precisar dele para sair de uma situação desastrosa, faça um [[sistemas/resolucao-de-cenas/testes#tipos-de-teste|teste entrópico]] de **Persuasão com Encantar** para ele encontrar você.
 >
 > _Perda:_ O seu animal morre.
 >
@@ -239,7 +239,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Você pode fazer um teste entrópico de **Status com Reputação** para ganhar +5 em testes de competição esportiva.
+> - Você pode fazer um [[sistemas/resolucao-de-cenas/testes#tipos-de-teste|teste entrópico]] de **Status com Reputação** para ganhar +5 em testes de competição esportiva.
 > - Você recebe **+1 Nível de PV** para cada duas graduações na Especialidade Requerida.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
