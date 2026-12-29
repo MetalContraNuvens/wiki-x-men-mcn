@@ -13,9 +13,9 @@ Você declara o que seu personagem tenta fazer, rola os dados dele e compara o r
 ## Você declara, rola e compara
 
 1. Você declara a ação do seu personagem.
-2. O narrador escolhe o [[sistemas/resolucao-de-cenas/atributos-e-especialidades|atributo]] que você usa na ação.
+2. O narrador escolhe o [[sistemas/resolucao-de-cenas/atributos-e-especialidades|atributo]] e a [[sistemas/resolucao-de-cenas/atributos-e-especialidades|especialidade]] que você usa na ação: todo teste é atributo + especialidade.
 3. O narrador olha a situação que você enfrenta e determina a Dificuldade dela.
-4. Você rola **dados de teste** em número igual à graduação do seu atributo, mais os seus **dados de bônus**.
+4. Você rola **dados de teste** em número igual à graduação do seu atributo, mais os seus **dados de bônus** da especialidade. Com especialidade 0, você rola os dados do atributo com 0B.
 5. Você rola de novo os valores de Rerolls obtidos em cada dado.
 6. Você descarta uma quantidade de dados igual aos seus dados de bônus, sempre os menores, soma o restante e aplica os modificadores.
 7. Você compara o resultado com a Dificuldade: **igualar ou exceder é sucesso**; ficar abaixo é falha.
