@@ -325,7 +325,7 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > Você é uma estrela do show business.
 >
-> _Sistema:_ Esta qualidade conta como uma compra extra de **[[#famoso|FAMOSO]]**. Além disso, reduz para 2 a diferença entre seu **Status** e o de um interlocutor para uma [[sistemas/resolucao-de-cenas/intriga#mecânica-de-intriga-rápida|**Intriga Rápida**]] com um interlocutor que conhece a sua fama. Receba +1 PV para cada duas graduações em **Reputação** (Máximo PV 10 - Novo Rico).
+> _Sistema:_ Esta qualidade conta como uma compra extra de **[[#famoso|FAMOSO]]**. Além disso, reduz para 2 a diferença entre seu **Status** e o de um interlocutor para uma [[sistemas/resolucao-de-cenas/intriga#mecânica-de-intriga-rápida|**Intriga Rápida**]] com um interlocutor que conhece a sua fama. Receba +1 PV para cada duas graduações em **Reputação** (Máximo PV 10 - Magnata).
 >
 > _Perda:_ Ter menos de três nichos de fama.
 >
