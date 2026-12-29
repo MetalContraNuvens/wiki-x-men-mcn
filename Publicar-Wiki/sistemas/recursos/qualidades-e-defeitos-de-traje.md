@@ -68,7 +68,7 @@ O traje impõe presença — silhueta, máscara, símbolos.
 
 Compartimentos que ocultam lâminas no traje. 
 
-**Sistema:** integra até duas armas brancas ao traje de forma discreta, e elas se retraem ocultas. As lâminas são exatamente as armas da lista de [[sistemas/resolucao-de-cenas/armas|Armas]]. O personagem recebe uma Reação adicional para sacar as lâminas retraídas com [[sistemas/resolucao-de-cenas/combate#️-saque-rápido|Saque Rápido]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
+**Sistema:** integra até duas armas brancas de Volume 0 e Alcance até 1 ao traje, retraídas e ocultas — são as armas da lista de [[sistemas/resolucao-de-cenas/armas|Armas]]. Recebe uma Reação adicional para sacar as duas de uma vez com [[sistemas/resolucao-de-cenas/combate#️-saque-rápido|Saque Rápido]], exceção ao Alcance 0 da manobra comum. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 
 ### Máscara
 
