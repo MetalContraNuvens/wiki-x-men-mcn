@@ -77,17 +77,6 @@ Você cuida de quem se machucou ou adoeceu: você identifica o que a pessoa tem,
 
 **Combate — você rola:** você usa Cura para [[sistemas/resolucao-de-cenas/combate#remover-arma-empalada|Remover Arma Empalada]]. Fora de cena, você cuida da recuperação em [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
 
-## Manipulação
-
-Você esconde o que sente e conduz os outros sem mostrar a mão: você finge, disfarça e lida com animais ganhando a confiança deles.
-
-- **Atuar** — você finge ser outra pessoa ou sentir o que não sente.
-- **Disfarce** — você muda a aparência para não ser reconhecido.
-- **Encantar** — você acalma e ganha a confiança de um animal; especialidade ativa, só para animais.
-- **Treinar** — você ensina comando e comportamento a um animal; especialidade ativa, só para animais.
-
-**Intriga — você rola e aguenta sem rolar:** rolando, sua Manipulação é a perícia de rolagem das [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras]] na Proximidade Emocional desfavorável, você a usa em Apoiar e Tagarelar, e ela é o atributo de Influência de Seduzir. Sem rolar, seu Atuar é o que você sustenta quando você é alvo de Sentir Motivação. Na [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]], você rola **Persuasão** com Encantar e rola **Manipulação** com Treinar — as duas especialidades moram em Manipulação.
-
 ## Furtividade
 
 Você passa despercebido: você se move sem ser visto nem ouvido e some no meio das pessoas.
@@ -117,6 +106,17 @@ Você acerta de perto: você esmaga, corta e perfura com o corpo e com a arma na
 - **Perfuração** — você ataca furando: garra, tridente, estilete.
 
 **Combate — você rola e aguenta sem rolar:** rolando, você ataca com Contusão, Corte e Perfuração, no [[sistemas/resolucao-de-cenas/combate#ataque|Ataque]]. Sem rolar, sua Luta é o quanto você aguenta segurar sua arma contra [[sistemas/resolucao-de-cenas/combate#foco|Desarmar]]. Ao Ajudar, sua graduação em Luta reduz a DC do alvo.
+
+## Manipulação
+
+Você esconde o que sente e conduz os outros sem mostrar a mão: você finge, disfarça e lida com animais ganhando a confiança deles.
+
+- **Atuar** — você finge ser outra pessoa ou sentir o que não sente.
+- **Disfarce** — você muda a aparência para não ser reconhecido.
+- **Encantar** — você acalma e ganha a confiança de um animal; especialidade ativa, só para animais.
+- **Treinar** — você ensina comando e comportamento a um animal; especialidade ativa, só para animais.
+
+**Intriga — você rola e aguenta sem rolar:** rolando, sua Manipulação é a perícia de rolagem das [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Manobras]] na Proximidade Emocional desfavorável, você a usa em Apoiar e Tagarelar, e ela é o atributo de Influência de Seduzir. Sem rolar, seu Atuar é o que você sustenta quando você é alvo de Sentir Motivação. Na [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]], você rola **Persuasão** com Encantar e rola **Manipulação** com Treinar — as duas especialidades moram em Manipulação.
 
 ## Percepção
 
