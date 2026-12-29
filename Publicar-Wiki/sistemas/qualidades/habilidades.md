@@ -337,13 +337,13 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > ### ESPECIALISTA EM TERRENO
 >
-> _Exige [[#sobrevivencialista|SOBREVIVENCIALISTA]], Sobrevivência 1B_
+> _Exige [[#sobrevivencialista|SOBREVIVENCIALISTA]], Orientar 1B_
 >
 > _Num tipo de terreno que você conhece bem, você se move como em casa._
 >
 > _Sistema:_
 >
-> - Ao adquirir esta qualidade, escolha um tipo de terreno.
+> - Ao adquirir esta qualidade, escolha um tipo de terreno. Você pode adquiri-la várias vezes, cada vez escolhendo um tipo de terreno novo.
 > - Você pode transformar os **B**s em **D**s ao testar **Sobrevivência** neste terreno.
 > - Seu **Passivo de Orientar** aumenta em um valor igual a sua graduação de **Atletismo**.
 >
