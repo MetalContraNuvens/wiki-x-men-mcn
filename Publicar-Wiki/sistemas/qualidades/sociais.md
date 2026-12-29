@@ -52,8 +52,8 @@ _Você assusta as pessoas: diante do seu corpo e da sua presença, o interlocuto
 
 _Sistema:_
 
-- Quando você usar uma manobra de Intimidar, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações em Atletismo, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
-- Sempre que você rolar um teste de Intimidar, receba +1R1 para cada duas graduações em Atletismo.
+- Quando você usar uma manobra de Intimidar, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações completas em Atletismo, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
+- Sempre que você rolar um teste de Intimidar, receba +1R1 para cada duas graduações completas em Atletismo.
 
 ### CONVINCENTE
 
@@ -63,8 +63,8 @@ _Quem ouve você confia nas suas palavras: sua convicção passa segurança ao i
 
 _Sistema:_
 
-- Quando você usar uma manobra de Convencer, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações em Vontade, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
-- Sempre que você rolar um teste de Convencer, receba +1R1 para cada duas graduações em Vontade.
+- Quando você usar uma manobra de Convencer, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações completas em Vontade, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
+- Sempre que você rolar um teste de Convencer, receba +1R1 para cada duas graduações completas em Vontade.
 
 ### FASCINANTE
 
@@ -84,8 +84,8 @@ _As pessoas se aproximam de você: você cultiva alianças e amizades rapidament
 
 _Sistema:_
 
-- Quando você usar uma manobra de Charme, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações em Status, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
-- Sempre que você rolar um teste de Charme, receba +1R1 para cada duas graduações em Status.
+- Quando você usar uma manobra de Charme, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações completas em Status, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
+- Sempre que você rolar um teste de Charme, receba +1R1 para cada duas graduações completas em Status.
 
 ### MEXERIQUEIRO
 
@@ -95,8 +95,8 @@ _Suas fofocas circulam e envenenam relações: você é um fofoqueiro e intrigue
 
 _Sistema:_
 
-- Quando você usar uma manobra de Incitar, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações em Conhecimento, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
-- Sempre que você rolar um teste de Incitar, receba +1R1 para cada duas graduações em Conhecimento.
+- Quando você usar uma manobra de Incitar, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações completas em Conhecimento, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
+- Sempre que você rolar um teste de Incitar, receba +1R1 para cada duas graduações completas em Conhecimento.
 
 ### NEGOCIADOR
 
@@ -106,8 +106,8 @@ _Quem negocia com você sai da mesa tendo cedido mais do que pretendia: você ne
 
 _Sistema:_
 
-- Quando você usar uma manobra de Barganha, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações em Percepção, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
-- Sempre que você rolar um teste de Barganha, receba +1R1 para cada duas graduações em Percepção.
+- Quando você usar uma manobra de Barganha, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações completas em Percepção, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
+- Sempre que você rolar um teste de Barganha, receba +1R1 para cada duas graduações completas em Percepção.
 
 ### OFENSIVO
 
@@ -117,8 +117,8 @@ _Seus insultos atingem o interlocutor em cheio: você é uma máquina de proferi
 
 _Sistema:_
 
-- Quando você usar uma manobra de Provocar, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações em Manipulação, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
-- Sempre que você rolar um teste de Provocar, receba +1R1 para cada duas graduações em Manipulação.
+- Quando você usar uma manobra de Provocar, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações completas em Manipulação, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
+- Sempre que você rolar um teste de Provocar, receba +1R1 para cada duas graduações completas em Manipulação.
 
 ### SEDUTOR
 
@@ -128,8 +128,8 @@ _Você sabe excitar as pessoas: quem está diante de você sente a atração que
 
 _Sistema:_
 
-- Quando você usar uma manobra de Seduzir, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações em Persuasão, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
-- Sempre que você rolar um teste de Seduzir, receba +1R1 para cada duas graduações em Persuasão.
+- Quando você usar uma manobra de Seduzir, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações completas em Persuasão, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
+- Sempre que você rolar um teste de Seduzir, receba +1R1 para cada duas graduações completas em Persuasão.
 
 ### INFLUÊNCIA DURADOURA
 

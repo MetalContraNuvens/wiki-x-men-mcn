@@ -47,7 +47,7 @@ Quando a sua qualidade cria uma ação que ainda não existia, você recebe uma 
 >
 > _Sistema:_
 >
-> - Ao rolar um teste de **Agilidade**, receba +1R1 igual a metade da sua graduação em **Agilidade**.
+> - Ao rolar um teste de **Agilidade**, receba +1R1 igual a metade da sua graduação em **Agilidade**, arredondada para baixo.
 > - Seu **Passivo de Equilíbrio** aumenta em um valor igual a sua graduação de **Percepção**.
 
 [[sistemas/qualidades/habilidades#acrobata|ACROBATA]] exige ÁGIL e escreve só o delta sobre ela, sem repetir o efeito herdado:

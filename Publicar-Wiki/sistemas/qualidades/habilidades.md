@@ -67,7 +67,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Ao rolar um teste de **Agilidade**, receba +1R1 igual a metade da sua graduação em **Agilidade**.
+> - Ao rolar um teste de **Agilidade**, receba +1R1 igual a metade da sua graduação em **Agilidade**, arredondada para baixo.
 > - Seu **Passivo de Equilíbrio** aumenta em um valor igual a sua graduação de **Percepção**.
 >
 > ### ACROBATA
@@ -91,7 +91,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Ao rolar um teste de **Atletismo**, receba +1R1 igual a metade da sua graduação em **Atletismo**.
+> - Ao rolar um teste de **Atletismo**, receba +1R1 igual a metade da sua graduação em **Atletismo**, arredondada para baixo.
 > - Seu **Passivo** de **Força** aumenta em um valor igual a sua graduação em **Vigor**.
 >
 
@@ -105,7 +105,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Ao rolar um teste de **Astúcia**, receba +1R1 igual a metade da sua graduação em **Astúcia**.
+> - Ao rolar um teste de **Astúcia**, receba +1R1 igual a metade da sua graduação em **Astúcia**, arredondada para baixo.
 > - Seu **Passivo de Lógica** aumenta em um valor igual a sua graduação em **Conhecimento**.
 >
 > ### PERSPICAZ
@@ -116,7 +116,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Ao rolar um teste de **Astúcia**, receba +1R1 igual a metade da sua graduação em **Astúcia**.
+> - Ao rolar um teste de **Astúcia**, receba +1R1 igual a metade da sua graduação em **Astúcia**, arredondada para baixo.
 > - Seu **Passivo** de **Lógica** aumenta em um valor igual a sua graduação de **Percepção**.
 >
 > ### MEMÓRIA EIDÉTICA
@@ -182,7 +182,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Ao rolar um teste de **Cura**, receba +1R1 igual a metade da sua graduação em **Cura**.
+> - Ao rolar um teste de **Cura**, receba +1R1 igual a metade da sua graduação em **Cura**, arredondada para baixo.
 > - Seu **Passivo** de **Diagnóstico** aumenta em um valor igual a sua graduação em **Conhecimento**. (**Passivo** de **Diagnóstico** é usado quando alguém tenta esconder um ferimento ou doença com um teste de Vigor com Mesclar).
 > - O efeito dos GS desse teste na recuperação do paciente está em [[sistemas/resolucao-de-cenas/cura-e-recuperacao|Cura e Recuperação]].
 >
@@ -208,7 +208,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Ao rolar um teste de **Conhecimento**, receba +1R1 igual a metade da sua graduação em **Conhecimento**.
+> - Ao rolar um teste de **Conhecimento**, receba +1R1 igual a metade da sua graduação em **Conhecimento**, arredondada para baixo.
 > - Você precisa da metade do tempo gasto para definir a dificuldade de uma pesquisa ([[sistemas/resolucao-de-cenas/intriga|intriga]] com livros).
 >
 > ### ESPERTO
@@ -219,7 +219,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Ao rolar um teste de **Conhecimento**, receba +1R1 igual a metade da sua graduação em **Conhecimento**.
+> - Ao rolar um teste de **Conhecimento**, receba +1R1 igual a metade da sua graduação em **Conhecimento**, arredondada para baixo.
 > - Seu passivo de **Manha** aumenta em um valor igual a sua graduação de **Percepção**.
 >
 > ### FOCO EM CONHECIMENTO
@@ -270,7 +270,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Ao rolar um teste de **Ladinagem**, receba +1R1 igual a metade da sua graduação em **Ladinagem**.
+> - Ao rolar um teste de **Ladinagem**, receba +1R1 igual a metade da sua graduação em **Ladinagem**, arredondada para baixo.
 > - Seu passivo de **Lógica** aumenta em um valor igual a sua graduação de **Manipulação**.
 >
 
@@ -332,7 +332,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 >
 > _Sistema:_
 >
-> - Em um teste de **Sobrevivência**, você pode rolar novamente uma quantidade de resultados 1 igual à metade da sua graduação em **Sobrevivência**.
+> - Em um teste de **Sobrevivência**, você pode rolar novamente uma quantidade de resultados 1 igual à metade da sua graduação em **Sobrevivência**, arredondada para baixo.
 > - Para resistir a testes de Desgaste de Viagem, você pode usar o seu **Passivo de Orientar** ao invés do seu **Passivo de Resistência**.
 >
 > ### ESPECIALISTA EM TERRENO
