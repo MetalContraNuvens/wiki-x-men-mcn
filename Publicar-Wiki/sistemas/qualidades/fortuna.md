@@ -166,7 +166,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Quando o seu animal procurar você, faça um teste entrópico de **Persuasão com Encantar** para ele encontrar você.
+> - Quando o seu animal estiver longe e você precisar dele para sair de uma situação desastrosa, faça um teste entrópico de **Persuasão com Encantar** para ele encontrar você.
 >
 > _Perda:_ O seu animal morre.
 >
