@@ -172,7 +172,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 > <span id="design-especial"></span>
 >
-> Aqui entra o jeito próprio da sua arma, as características únicas de design dela, corrigindo o que a montagem comum deixar fora do esperado. Cada design abre pelo que a sua arma é no mundo e o que você faz com ela; os valores vêm depois. Com uma arma maleável de contusão, o seu golpe é tudo ou nada de propósito: no golpe perfeito, toda a velocidade vai no alvo.
+> Aqui entra o jeito próprio da sua arma, as características únicas de design dela, corrigindo o que a montagem comum deixar fora do esperado. Os designs acumulam livremente na mesma arma: você pode ter vários de uma vez, e cada um vale pelo seu efeito. Cada design abre pelo que a sua arma é no mundo e o que você faz com ela; os valores vêm depois. Com uma arma maleável de contusão, o seu golpe é tudo ou nada de propósito: no golpe perfeito, toda a velocidade vai no alvo.
 >
 > - **Def:** você se protege com a sua arma em combate: +1 de defesa de combate.
 > - **Natural:** a sua arma faz parte do seu corpo e já está equipada em você, sem [[sistemas/resolucao-de-cenas/combate#saque-guardar|Saque]].
