@@ -393,7 +393,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > - Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**.
 > - Você recebe uma nova iniciativa de intriga, chamada **Impor Respeito**.
-> - Quando você impor a sua autoridade a interlocutores com **Status** menor que o seu, utilizando Tratamento Solene ou Formal, faça um teste de **Status com Reputação** contra a Dedicação Passiva do interlocutor.
+> - Quando você impor a sua autoridade a interlocutores com **Status** menor que o seu, utilizando Tratamento Solene ou Formal, faça um teste de **Status com Reputação** contra a [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]] do interlocutor.
 > - Como resultado desse teste, você recebe os mesmos benefícios de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] e [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]].
 >
 > _Perda:_ Você é desautorizado.
