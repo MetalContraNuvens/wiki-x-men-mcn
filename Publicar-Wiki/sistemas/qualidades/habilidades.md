@@ -30,7 +30,7 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 > _Sistema:_
 >
 > - Ao adquirir esta qualidade, escolha três **Especialidades** de três **Atributos** diferentes.
-> - Adicione 2 aos resultados do teste escolhido usando estas habilidades.
+> - Em todo teste usando uma dessas três **Especialidades**, adicione +2 ao resultado.
 > - Você pode adquirir esta qualidade várias vezes, de forma que no máximo uma **Especialidade** de cada Atributo receba o benefício desta qualidade.
 >
 > ### ESPECIALISTA EM [ESPECIALIDADE]
