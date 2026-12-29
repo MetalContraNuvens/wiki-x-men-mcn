@@ -239,21 +239,12 @@ const CATALOGO_WIKI: QualidadeCatalogo[] = [
       "Nível de Ocultação da Máscara: protege contra raio-X, escaneamento, biometria e tecnologias de identificação.",
   },
   {
-    id: "garras",
-    nome: "Garras",
-    pvWiki: 4,
-    requisito: "NT 1 ou mais",
-    efeito:
-      "Adiciona a arma garras, 3 de dano A, na qualidade do traje; recebe Cruel igual a 2× NT; permite causar dano B mesmo sacrificando todos os GS ao agarrar.",
-    ntMin: 1,
-  },
-  {
     id: "laminas-retrateis",
     nome: "Lâminas Retráteis",
     pvWiki: 4,
     requisito: "NT 1 ou mais",
     efeito:
-      "Não compra uma arma: integra até duas armas brancas ao traje de forma discreta, e elas se retraem.",
+      "Integra até duas armas brancas ao traje, retraídas e ocultas; Reação adicional para sacar as lâminas retraídas com Saque Rápido.",
     ntMin: 1,
   },
   {
