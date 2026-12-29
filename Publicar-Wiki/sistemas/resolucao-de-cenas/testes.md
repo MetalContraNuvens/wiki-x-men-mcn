@@ -73,7 +73,7 @@ O narrador pode exigir um grau específico para a sua ação dar certo, principa
 
 - **Teste Básico:** você usa o teste básico para quase qualquer ação. Quando o jogo ou a situação indica outro tipo, você usa o tipo indicado.
 - **Teste Básico Estendido:** você enfrenta uma ação elaborada que exige dois ou mais testes bem-sucedidos para ser completada. Cada teste cobre uma quantidade de tempo específica.
-- **Teste de Competição:** você e outro personagem tentam alcançar o mesmo objetivo contra a mesma Dificuldade. Quem ultrapassa a Dificuldade pela maior margem vence.
+- **Teste de Competição:** você e outro personagem tentam alcançar o mesmo objetivo contra a mesma Dificuldade. Quem ultrapassa a Dificuldade pela maior margem vence. Se vocês empatarem, vence quem está no seu turno.
 - **Teste de Conflito:** você age diretamente contra outro personagem, como atacar, esgueirar-se ou seduzir, e o seu atributo enfrenta o atributo dele. A sua Dificuldade é a **Defesa** do oponente, em geral 4 x a graduação dele no atributo usado para resistir. Em [[sistemas/resolucao-de-cenas/combate|combate]], a defesa é uma soma de graduações. Em [[sistemas/resolucao-de-cenas/intriga|intriga]], a defesa é a [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|DI]].
 
 ## Testes Passivos
