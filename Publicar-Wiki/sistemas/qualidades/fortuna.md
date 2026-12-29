@@ -510,7 +510,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - O seu **PV** é o limite do seu grupo.
+> - O seu **PV** é o limite do grupo que você lidera.
 > - Você recebe +1 **PV**.
 > - Nas rolagens na especialidade **Administração**, o limite de dados da sua idade aumenta em +3.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 12 (Olimpo Maior).
