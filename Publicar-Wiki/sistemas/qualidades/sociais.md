@@ -295,8 +295,7 @@ _Sua lealdade à sua fé é inabalável: quem tenta fazer você traí-la encontr
 
 _Sistema:_
 
-- Quando você souber que o resultado de uma intriga faria você trair sua fé, você pode aceitar uma frustração por turno de intriga para resistir à influência, mesmo quando ela não contrariar seus traços de personalidade (motivação, objetivo, vício ou virtude).
-- Sempre que você reforçar sua fé, você pode recuperar uma frustração.
+- A sua fé é um [[sistemas/resolucao-de-cenas/intriga#matriz-de-traços-de-personalidade|traço novo]], além dos quatro traços de personalidade. Quando você souber que o resultado de uma intriga faria você trair sua fé, você pode aceitar uma frustração por turno de intriga para resistir à influência.
 
 ### NERVOS DE AÇO
 
@@ -370,8 +369,7 @@ _As pessoas veem você com respeito, e você defende essa reputação diante de 
 
 _Sistema:_
 
-- Quando você acreditar que o resultado de uma intriga manchará sua reputação, você pode aceitar uma frustração por turno de intriga para resistir à influência, mesmo quando ela não contrariar seus traços de personalidade (motivação, objetivo, vício ou virtude).
-- Sempre que você reforçar sua reputação, você pode recuperar uma frustração.
+- A sua reputação é um [[sistemas/resolucao-de-cenas/intriga#matriz-de-traços-de-personalidade|traço novo]], além dos quatro traços de personalidade. Quando você acreditar que o resultado de uma intriga manchará sua reputação, você pode aceitar uma frustração por turno de intriga para resistir à influência.
 
 ### SHOW DE FACAS
 
@@ -547,8 +545,7 @@ _As pessoas temem você, e você defende sua imagem de forte diante de quem a p�
 
 _Sistema:_
 
-- Quando você acreditar que o resultado de uma intriga é um sinal de fraqueza, você pode aceitar uma frustração por turno de intriga para resistir à influência, mesmo quando ela não contrariar seus traços de personalidade (motivação, objetivo, vício ou virtude).
-- Sempre que você reforçar o temor das pessoas em relação a você, você pode recuperar uma frustração.
+- O temor que você inspira é um [[sistemas/resolucao-de-cenas/intriga#matriz-de-traços-de-personalidade|traço novo]], além dos quatro traços de personalidade. Quando você acreditar que o resultado de uma intriga é um sinal de fraqueza, você pode aceitar uma frustração por turno de intriga para resistir à influência.
 
 ### OZYMANDIAS
 
