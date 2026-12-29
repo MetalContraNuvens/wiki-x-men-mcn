@@ -21,7 +21,7 @@ Você declara o que seu personagem tenta fazer, rola os dados dele e compara o r
 7. Você compara o resultado com a Dificuldade: **igualar ou exceder é sucesso**; ficar abaixo é falha.
 8. O narrador descreve o desenrolar da sua ação.
 
-Você rola quando a ação pede um teste. Quando você não está rolando ativamente, vale o seu resultado passivo, em Testes Passivos abaixo. Na situação Automática, a Dificuldade é 0, o degrau mais baixo da escada.
+Quem decide se você rola é o narrador, caso a caso: não há regra fixa que dispense a rolagem. Às vezes ele considera o seu resultado passivo, em Testes Passivos abaixo. Às vezes ele pede a rolagem mesmo numa situação Automática (0), para avaliar os seus graus de sucesso e o desenrolar da ação.
 
 ## Os dados que você rola
 
