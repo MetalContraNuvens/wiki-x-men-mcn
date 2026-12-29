@@ -428,7 +428,8 @@ _Quem lê seus textos é impactado profundamente: você escolhe as palavras pelo
 _Sistema:_
 
 - Na [[sistemas/resolucao-de-cenas/intriga#intriga-por-texto|Intriga por Texto]], para cada graduação no idioma usado, você faz +1 turno de intriga escrita no mesmo tempo de jogo.
-- Nas rolagens feitas por texto, você recebe +1R1.
+- Nas rolagens feitas por texto, você recebe +1R1 para cada graduação no idioma usado.
+- Você aumenta em +1 o máximo de manobras por mensagem.
 
 ### POLIGLOTA
 
