@@ -496,6 +496,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > - Você recebe +1 **PV**.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 11 (Olimpo Menor).
+> - Assumir o lugar do seu patrono não é automático: quando isso acontece em cena, é um [[sistemas/legado/sistema-de-legados|legado]] de transferência, um ganho só em que você perde **SUCESSOR** e ganha a qualidade de líder.
 >
 > _Perda:_ Você é deserdado.
 >
