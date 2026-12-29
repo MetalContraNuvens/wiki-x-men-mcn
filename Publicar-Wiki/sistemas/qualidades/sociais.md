@@ -195,7 +195,7 @@ _Seu interlocutor não enxerga seus sentimentos nem suas verdadeiras motivaçõe
 _Sistema:_
 
 - Quando você estiver Afável com o interlocutor, você ainda pode influenciá-lo com Manipulação.
-- Quando seu interlocutor sofrer uma Falha em [[sistemas/resolucao-de-cenas/intriga#sentir-motivação|Sentir Motivação]], ele sofre os efeitos de uma Falha Crítica.
+- Quando seu interlocutor sofrer uma Falha na iniciativa de [[sistemas/resolucao-de-cenas/intriga#sentir-motivação|Sentir Motivação]], que só rola uma vez por intriga, ele sofre os efeitos de uma Falha Crítica.
 - Nessa mesma intriga, você recebe +1B nos testes de Manipulação.
 
 ### SOFISTA
