@@ -82,110 +82,146 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > [!note]- <span id="intriga-no-combate"></span>🎭 Intriga no Combate
 > ### 🎭 COORDENAR CAMPO DE BATALHA
 >
+> _Você comanda seus aliados no meio da luta e as suas ordens deixam a ação deles mais certeira._
+>
 > - **Custo:** Efeito de Iniciativa (Intenção Liderar).
-> - **Efeito:** Teste de **Status com Reputação** (Dificuldade padrão Desafiadora 9). Distribui **+1R1 por GS** entre os aliados. Aliados instruídos que executem ordens diretas recebem **+1R1 por GS** em todos os testes ativos daquela ação.
+> - **Efeito:** Quando você coordena, faça um teste de **Status com Reputação** (Dificuldade padrão Desafiadora 9). Você distribui **+1R1 por GS** entre os seus aliados. Cada aliado instruído que execute a sua ordem direta recebe **+1R1 por GS** em todos os testes ativos daquela ação.
 >
 > ### 🎭 FALA COMPLEXA
 >
+> _Você fala com calma no meio do combate: explica, ameaça ou negocia enquanto a luta continua._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]] + [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Desenvolve argumentos detalhados, ameaças elaboradas ou propostas de rendição/negociação durante o combate (ex: "Seus filhos são meus reféns no esconderijo, desistam ou morrerão!").
+> - **Efeito:** Você desenvolve argumentos detalhados, ameaças elaboradas ou propostas de rendição/negociação durante o combate (ex: "Seus filhos são meus reféns no esconderijo, desistam ou morrerão!").
 >
 > ### 🎭 FALA CURTA
 >
+> _Você grita uma ordem curta e aponta onde está o perigo._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Comunicação tática rápida indicando alvos ou posições na cena (ex: "Protejam o Rei!", "Inimigo atrás da árvore!").
+> - **Efeito:** Você faz uma comunicação tática rápida, indicando alvos ou posições na cena (ex: "Protejam o Rei!", "Inimigo atrás da árvore!").
 >
 > ### 🎭 CAVALGAR
 >
+> _Você conduz a sua montaria com as rédeas e a voz, sem sair da sela._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Emite ordens diretas à montaria e a conduz: teste de **Sobrevivência com [[sistemas/resolucao-de-cenas/atributos-e-especialidades#sobrevivência|Cavalgar]]**; montaria sem treino para a guerra exige teste de [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]].
+> - **Efeito:** Você emite ordens diretas à sua montaria e conduz ela: faça um teste de **Sobrevivência com [[sistemas/resolucao-de-cenas/atributos-e-especialidades#sobrevivência|Cavalgar]]**. Se a sua montaria não tem treino para a guerra, você faz um teste de [[sistemas/resolucao-de-cenas/intriga#intriga-com-animais|Intriga com Animais]].
 >
 > ### 🎭 EXCLAMAÇÃO
 >
+> _Você grita uma palavra só, e quem ouve entende o aviso na hora._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Comunicado de uma única palavra ou grito de alerta (ex: "Corra!", "Cuidado!", "Lute!").
+> - **Efeito:** Você comunica uma única palavra ou grita um alerta (ex: "Corra!", "Cuidado!", "Lute!").
 
 > [!note]- <span id="saque"></span>⚔️ Saque
 > ### ⚔️ <span id="regras-de-carga-e-volume"></span>Regras de Carga e Volume
 >
-> A soma do volume final dos itens portados — o [[sistemas/resolucao-de-cenas/armas#volume|Volume]] com o modificador de qualidade de [[sistemas/resolucao-de-cenas/armas|Armas]] — determina a penalidade de mobilidade e ações do personagem.
+> Você soma o volume final dos itens que você porta — o [[sistemas/resolucao-de-cenas/armas#volume|Volume]] com o modificador de qualidade de [[sistemas/resolucao-de-cenas/armas|Armas]] — e essa soma determina a sua penalidade de mobilidade e de ações.
 >
-> - **Carregar / Equipar (Passivo):** Todo item Equipado está sendo Carregado, mas nem todo item Carregado está Equipado.
-> - **Limite de Equipamento:** Não é possível Equipar um item cujo [[sistemas/resolucao-de-cenas/armas#volume|Volume]] seja superior à graduação em **Atletismo + Força** do personagem.
-> - **Penalidades por [[sistemas/resolucao-de-cenas/armas#volume|Volume]]:** Para cada nível de Volume Total mantido, o personagem sofre **-1 em todos os Passivos** e em [[sistemas/resolucao-de-cenas/testes|testes]] ativos de Agilidade, Atletismo e Percepção.
-> - **Colapso por Volume:** Se o [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] (Deslocamento) for reduzido a menos de 0 devido ao Volume, o personagem é obrigado a largar itens imediatamente até que seu [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] se reatribua a 0.
+> - **Carregar / Equipar (Passivo):** Todo item que você tem Equipado você também está Carregando. Você pode estar Carregando um item sem ele estar Equipado.
+> - **Limite de Equipamento:** Você equipa itens de [[sistemas/resolucao-de-cenas/armas#volume|Volume]] até a sua graduação em **Atletismo + Força**.
+> - **Penalidades por [[sistemas/resolucao-de-cenas/armas#volume|Volume]]:** Para cada nível de Volume Total que você mantém, você sofre **-1 em todos os Passivos** e em [[sistemas/resolucao-de-cenas/testes|testes]] ativos de Agilidade, Atletismo e Percepção.
+> - **Colapso por Volume:** Se o Volume reduzir o seu [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] (Deslocamento) a menos de 0, você larga itens imediatamente até o seu [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] voltar a 0.
 >
 > ### ⚔️ <span id="carregar-equipar"></span>CARREGAR / EQUIPAR
 >
+> _Você carrega muita coisa no corpo; o que está na sua mão, pronto para usar, é outra história._
+>
 > - **Custo:** Passivo.
-> - **Efeito:** Apenas itens devidamente **Equipados** podem ser usados como arma para realizar Ataques ou conceder bônus de [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]].
+> - **Efeito:** Você ataca e recebe bônus de [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] com os itens que você tem **Equipados**.
 >
 > ### ⚔️ <span id="recarregar"></span>RECARREGAR
 >
+> _Você repõe a munição da sua arma e deixa ela pronta para o próximo disparo._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação de Saque]].
-> - **Efeito:** Recarrega a arma de Pontaria. A munição se conta; as características do disparo já estão na arma como item só, em [[sistemas/resolucao-de-cenas/armas|Armas]].
+> - **Efeito:** Você recarrega a sua arma de Pontaria. Você conta a munição que gastou; as características do disparo já estão na sua arma como item só, em [[sistemas/resolucao-de-cenas/armas|Armas]].
 >
 > ### ⚔️ <span id="desempacotar"></span>DESEMPACOTAR
 >
+> _Você abre a mochila ou o baú e procura o que guardou lá dentro._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Permite vasculhar e equipar ou guardar um ou mais itens que estejam protegidos/guardados em mochilas, baús ou recipientes no corpo ou no ambiente imediato.
+> - **Efeito:** Você vasculha mochilas, baús ou recipientes no seu corpo ou no ambiente imediato e equipa ou guarda um ou mais itens que estavam protegidos/guardados neles.
 >
 > ### ⚔️ <span id="saque-duplo"></span>SAQUE DUPLO
 >
+> _Você puxa uma arma para cada mão de uma vez só._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Equipa ou guarda até duas armas simultaneamente (uma em cada mão) ao alcance dos braços.
+> - **Efeito:** Você equipa ou guarda até duas armas de uma vez, uma em cada mão, desde que elas estejam ao alcance dos seus braços.
 >
 > ### ⚔️ <span id="pegar-do-chão"></span>PEGAR DO CHÃO
 >
+> _Você se abaixa, apanha o que caiu no chão e volta a ficar de pé._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Abaixa-se e equipa ou guarda até dois itens caídos no solo (um em cada mão) e retorna à postura em pé.
+> - **Efeito:** Você se abaixa, equipa ou guarda até dois itens caídos no solo, um em cada mão, e volta a ficar de pé.
 >
 > ### ⚔️ <span id="soltar-desempalar"></span>SOLTAR / DESEMPALAR
 >
+> _Você puxa a sua arma cravada e ela sai rasgando o que estava atravessado._
+>
 > - **Custo:** Passivo (no momento do Saque).
-> - **Efeito:** Para remover uma arma cravada em um corpo ou objeto durante um Saque, faça um teste de **Atletismo com Força** contra Dificuldade igual à _Durabilidade_ do item/armadura.
->   - Cada tentativa causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] no alvo empalado.
->   - Cada GS adicional causa mais 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
+> - **Efeito:** Quando você quer remover, durante um Saque, uma arma cravada num corpo ou objeto, faça um teste de **Atletismo com Força** contra Dificuldade igual à _Durabilidade_ do item/armadura.
+>   - Cada tentativa sua causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] no alvo empalado.
+>   - Cada GS adicional seu causa mais 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] no alvo empalado.
 >
 > ### ⚔️ <span id="remover-arma-empalada"></span>REMOVER ARMA EMPALADA
 >
+> _Você tira com cuidado a arma cravada em você ou num aliado, sem piorar o ferimento mais do que o necessário._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Um aliado ou o próprio personagem pode desempalar uma arma cravada mediante um teste de **Cura com Cuidados** (Dificuldade $9 + \frac{1}{3}$ [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]).
->   - A tentativa bem-sucedida causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
->   - Uma **Falha Crítica** causa obrigatoriamente 1 **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]**.
+> - **Efeito:** Você desempala uma arma cravada em você ou num aliado com um teste de **Cura com Cuidados** (Dificuldade $9 + \frac{1}{3}$ [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]).
+>   - Quando você consegue, a remoção causa 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] em quem estava empalado.
+>   - Se você tirar uma **Falha Crítica**, a remoção causa obrigatoriamente 1 **[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]** em quem estava empalado.
 >
 > ### ⚔️ <span id="saque-guardar"></span>SAQUE / GUARDAR
 >
+> _Você pega ou guarda uma arma ou item que está ao alcance da sua mão._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Equipa ou guarda uma única arma ou item ao alcance das mãos.
+> - **Efeito:** Você equipa ou guarda uma única arma ou item ao alcance das suas mãos.
 >
 > ### ⚔️ <span id="saque-rápido"></span>SAQUE RÁPIDO
 >
+> _Você faz uma lâmina leve aparecer na sua mão num gesto só._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Equipa ou guarda uma única arma leve de [[sistemas/resolucao-de-cenas/armas#alcance|Alcance]] 0 e Volume 0 (como facas ou canivetes). Arma com design **Natural** já está equipada.
+> - **Efeito:** Você equipa ou guarda uma única arma leve de [[sistemas/resolucao-de-cenas/armas#alcance|Alcance]] 0 e Volume 0, como uma faca ou um canivete. A sua arma com design **Natural** já está equipada em você.
 >
 > ### ⚔️ <span id="remover-parte-do-traje"></span>REMOVER PARTE DO TRAJE
 >
+> _Você arranca uma peça rígida do seu traje e volta a se mexer com mais liberdade._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Desprende componentes de proteção rígida (capacete, placas de torso, joelheiras) para recuperar mobilidade. Reduz **6 de [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] para cada ponto de Volume de armadura removido**. Não pode reduzir o Volume da armadura a zero.
+> - **Efeito:** Você desprende componentes de proteção rígida do seu traje — capacete, placas de torso, joelheiras — e recupera mobilidade. Para cada ponto de Volume de armadura que você remove, o seu traje perde **6 de [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]**. Você para antes de o Volume da armadura do seu traje chegar a zero.
 >
 > ### ⚔️ <span id="pegar-no-ar"></span>PEGAR NO AR
 >
+> _Você apanha no ar o objeto que vem voando na sua direção._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Intercepta, equipa ou guarda um objeto arremessado ou lançado na direção do alcance das mãos.
+> - **Efeito:** Você intercepta um objeto arremessado ou lançado na direção do alcance das suas mãos e equipa ou guarda ele.
 >
 > ### ⚔️ <span id="largar-entregar"></span>LARGAR / ENTREGAR
 >
+> _Você solta o que tem nas mãos ou passa para o aliado colado em você._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Larga no solo ou entrega nas mãos de um aliado até dois itens equipados na distância de 0 metros.
+> - **Efeito:** Você larga no solo ou entrega nas mãos de um aliado até dois itens que você tem equipados, com o aliado a 0 metros de você.
 
 > [!note]- <span id="foco"></span>🎯 Foco
 > ### 🎯 AÇÃO FURTIVA
 >
+> _Você se move sem ser percebido e escolhe o momento de aparecer._
+>
 > - **Custo:** Efeito de Iniciativa (Intenção Surpreender).
-> - **Efeito:** Torna as ações do combatente imperceptíveis para qualquer oponente cujo **Passivo de Notar** seja inferior ao resultado da rolagem de Iniciativa (_Agilidade com Esgueirar_).
->   - Alvos que não notarem o atacante não podem designá-lo como alvo e perdem o atributo **Percepção** em sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o ataque furtivo.
->   - Ao realizar uma ação ostensiva (como atacar), a posição é revelada para todos na cena imediatamente após a conclusão da ação.
+> - **Efeito:** Você age sem ser percebido por qualquer oponente cujo **Passivo de Notar** seja inferior ao resultado da sua rolagem de Iniciativa (_Agilidade com Esgueirar_).
+>   - Quem não percebe você fica sem você como alvo e perde o atributo **Percepção** na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o seu ataque furtivo.
+>   - Quando você realiza uma ação ostensiva, como atacar, todo mundo na cena descobre a sua posição imediatamente após a conclusão da ação.
 > - **Modificadores Situacionais para Furtividade / Notar:**
 >   - _Luz:_ Luz/Sombra forte (-1B Furtividade / +1B Notar); Baixa Luz (+1B Furtividade / -1B Notar); Escuridão Total (+2B Furtividade / -2B Notar).
 >   - _Som:_ Local Barulhento (+1B Furtividade / -1B Notar); Local Silencioso e Reverberante (-1B Furtividade / +1B Notar).
@@ -194,126 +230,160 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > ### 🎯 PASSAR O TURNO
 >
+> _Você espera a hora certa de agir, em vez de agir na sua vez._
+>
 > - **Custo:** Passivo.
-> - **Efeito:** Se ainda não utilizou suas Ações Primária e Secundária, o personagem pode adiar sua atuação para um momento posterior da rodada.
->   - Ao final do turno de qualquer combatente, o personagem pode declarar que assumirá seu turno.
->   - Se a rodada encerrar sem que tenha agido, recebe **+2B na Iniciativa de Combate** ou em outro teste no início da próxima rodada.
+> - **Efeito:** Se você ainda não utilizou as suas Ações Primária e Secundária, você adia a sua atuação para um momento posterior da rodada.
+>   - Ao final do turno de qualquer combatente, você declara que vai assumir o seu turno.
+>   - Se a rodada encerrar sem você ter agido, você recebe **+2B na Iniciativa de Combate** ou em outro teste no início da próxima rodada.
 >
 > ### 🎯 FADIGA
 >
+> _Você força o corpo além do limite e paga por isso depois._
+>
 > - **Custo:** Passivo (Máximo 1 vez por rodada).
-> - **Efeito:** Aceita 1 ponto de **Fadiga** (impondo penalidade cumulativa de -1 em todos os testes ativos/passivos). O limite máximo de Fadiga acumulável é igual à graduação no atributo **Vigor**. Usos imediatos de Fadiga em combate:
->   - Ignorar metade do Volume Total (arredondado para baixo) por 1 rodada.
->   - Ignorar a Penalidade de Armadura (PA) por 1 rodada.
->   - Ignorar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] ativa por 1 rodada.
->   - Ignorar todos os [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] ativos por 1 rodada.
->   - Ganhar 1 [[#economia-de-ações-por-rodada|Ação Secundária]] ou 1 Reação EXTRA no turno.
+> - **Efeito:** Você aceita 1 ponto de **Fadiga** e sofre penalidade cumulativa de -1 em todos os testes ativos/passivos. Você acumula Fadiga até a sua graduação no atributo **Vigor**. Estes são os usos imediatos da Fadiga em combate:
+>   - Você ignora metade do seu Volume Total (arredondado para baixo) por 1 rodada.
+>   - Você ignora a sua Penalidade de Armadura (PA) por 1 rodada.
+>   - Você ignora 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] ativa sua por 1 rodada.
+>   - Você ignora todos os seus [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] ativos por 1 rodada.
+>   - Você ganha 1 [[#economia-de-ações-por-rodada|Ação Secundária]] ou 1 Reação EXTRA no seu turno.
 >
 > ### 🎯 PROCURAR
 >
+> _Você varre o lugar com os olhos à procura do que está escondido._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Realiza um teste de **Percepção com Notar** contra o Passivo de Esgueirar de alvos ocultos ou contra Dificuldade estática do ambiente para detectar armadilhas ou passagens secretas.
+> - **Efeito:** Você faz um teste de **Percepção com Notar** contra o Passivo de Esgueirar de alvos ocultos ou contra a Dificuldade estática do ambiente para detectar armadilhas ou passagens secretas.
 >
 > ### 🎯 CONCENTRAR
 >
+> _Você para, respira e foca o próximo ataque._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Recebe **+1B no próximo teste de Ataque**.
->   - Em posições elevadas (como sacadas, passarelas ou telhados), expande o alcance de armas de Pontaria: Curta Distância passa a Média; Média passa a Longa; Longa recebe +1B adicional.
+> - **Efeito:** Você recebe **+1B no seu próximo teste de Ataque**.
+>   - Quando você está numa posição elevada, como uma sacada, passarela ou telhado, a sua arma de Pontaria alcança mais longe: Curta Distância passa a Média; Média passa a Longa; Longa recebe +1B adicional.
 >
 > ### 🎯 MIRAR
 >
+> _Você firma a mira no alvo e aceita ficar mais exposto enquanto isso._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Aplica os efeitos de _Concentrar_ e, em contrapartida, abre mão da Percepção na sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] até o início do seu próximo turno.
+> - **Efeito:** Você aplica os efeitos de _Concentrar_ e, em contrapartida, abre mão da Percepção na sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] até o início do seu próximo turno.
 >
 > ### 🎯 PREPARAR
 >
+> _Você espera o momento exato e reage quando ele chega._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]] ou [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Declara o gatilho para uma Reação específica.
->   - Se preparado como _Ação Secundária_: recebe **+1B** no teste da Reação quando o gatilho for acionado.
->   - Se preparado como _Ação Primária_: recebe **+1D** no teste da Reação.
+> - **Efeito:** Você declara o gatilho para uma Reação específica sua.
+>   - Se você preparou como _Ação Secundária_, você recebe **+1B** no teste da Reação quando o gatilho for acionado.
+>   - Se você preparou como _Ação Primária_, você recebe **+1D** no teste da Reação quando o gatilho for acionado.
 >
 > ### 🎯 DESARMAR
 >
+> _Você bate na arma do oponente para tirar ela da mão dele._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Prepara o próximo ataque para desarmar. Se o ataque superar a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] e o Passivo de Luta do alvo (o que for maior), o atacante sacrifica Graus de Sucesso (GS) do Dano para remover a arma do inimigo. Arma com design **Desarmar** concede **+1D** neste teste.
->   - **-1 GS:** Perde a empunhadura (a arma deixa de estar Equipada, mas continua Carregada pelo alvo).
->   - **-2 GS:** A arma é arremessada a 1 metro de distância para cada 6 entre os Dados Válidos (mínimo 1m) em direção aleatória.
->   - **-3 GS:** O atacante escolhe a direção na qual a arma cai.
->   - **-4 GS:** Se possuir uma mão livre, o atacante equipa a arma desarmada imediatamente.
+> - **Efeito:** Você prepara o seu próximo ataque para desarmar. Se o seu ataque superar a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] e o Passivo de Luta do alvo, o que for maior, você sacrifica Graus de Sucesso (GS) do Dano para remover a arma do inimigo. A sua arma com design **Desarmar** concede **+1D** neste teste.
+>   - **-1 GS:** O alvo perde a empunhadura: a arma dele deixa de estar Equipada e continua Carregada por ele.
+>   - **-2 GS:** Você arremessa a arma do alvo a 1 metro de distância para cada 6 entre os Dados Válidos (mínimo 1m), em direção aleatória.
+>   - **-3 GS:** Você escolhe a direção na qual a arma do alvo cai.
+>   - **-4 GS:** Se você tem uma mão livre, você equipa a arma desarmada imediatamente.
 >
 > ### 🎯 DERRUBAR
 >
+> _Você tira o equilíbrio do oponente e joga ele no chão._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Prepara o próximo ataque para derrubar o alvo. Se superar a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] e o Passivo de Equilíbrio/Cavalgar do alvo (o que for maior), sacrifica GS do dano para derrubá-lo. Com design _Agarrar_, é possível cair junto com o alvo para ganhar **+1D** no teste.
->   - **-1 GS:** O alvo cai no mesmo lugar, mas amortece a queda (soma Agilidade na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] do impacto).
->   - **-2 GS:** O alvo cai sem jeito (não soma Agilidade na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]]).
->   - **-3 GS:** O alvo é arremessado a 2 metros de distância para cada 6 nos Dados Válidos (-1m para cada 2 graduações em Atletismo+Vigor do alvo).
+> - **Efeito:** Você prepara o seu próximo ataque para derrubar o alvo. Se o seu ataque superar a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] e o Passivo de Equilíbrio/Cavalgar do alvo, o que for maior, você sacrifica GS do dano para derrubar ele. Com o design _Agarrar_ na sua arma, você pode cair junto com o alvo para ganhar **+1D** no teste.
+>   - **-1 GS:** O alvo cai no mesmo lugar e amortece a queda: ele soma Agilidade na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] do impacto.
+>   - **-2 GS:** O alvo cai sem jeito: a [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] do impacto dele fica sem a Agilidade somada.
+>   - **-3 GS:** Você arremessa o alvo a 2 metros de distância para cada 6 nos Dados Válidos (-1m para cada 2 graduações em Atletismo+Vigor do alvo).
 >   - **-4 GS:** O alvo cai de mau jeito e sofre 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] imediata.
 >
 > ### 🎯 DISTRAIR
 >
+> _Você joga poeira ou um pano no rosto do oponente e quebra o ritmo dele._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Arremessa poeira, líquido ou panos no rosto do inimigo. Teste de **Ladinagem com Prestidigitação** contra o _Passivo de Notar_ do alvo.
->   - **1 GS:** O alvo perde sua primeira [[#economia-de-ações-por-rodada|Reação]] do turno (pode aceitar [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] para ter outra).
->   - **2 GS:** O alvo fica impossibilitado de realizar Reações contra o atacante neste turno.
->   - **3 GS:** O alvo perde a Percepção em sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] até o final do seu próximo turno.
+> - **Efeito:** Você arremessa poeira, líquido ou panos no rosto do inimigo. Faça um teste de **Ladinagem com Prestidigitação** contra o _Passivo de Notar_ do alvo.
+>   - **1 GS:** O alvo perde a primeira [[#economia-de-ações-por-rodada|Reação]] dele no turno; ele aceita [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] se quiser ter outra.
+>   - **2 GS:** O alvo fica sem realizar Reações contra você neste turno.
+>   - **3 GS:** O alvo perde a Percepção na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] dele até o final do próximo turno dele.
 >   - **4 GS:** O alvo perde TODAS as Reações durante a rodada inteira.
 >
 > ### 🎯 FINTAR
 >
+> _Você finge que vai fazer uma coisa e faz outra._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Caso uma ação do combatente esteja para ser cancelada por uma Reação adversária (como um [[#contra-ataque|Contra-ataque]]), o combatente pode usar _Fintar_ para abortar sua própria ação como blefe, aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] e realizar outra [[#economia-de-ações-por-rodada|Ação Primária]] ou [[#economia-de-ações-por-rodada|Secundária]] no mesmo turno.
+> - **Efeito:** Quando uma Reação adversária, como um [[#contra-ataque|Contra-ataque]], está para cancelar uma ação sua, você usa _Fintar_: aborta a sua própria ação como blefe, aceita 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] e realiza outra [[#economia-de-ações-por-rodada|Ação Primária]] ou [[#economia-de-ações-por-rodada|Secundária]] no mesmo turno.
 >
 > ### 🎯 ADAPTAÇÃO
 >
+> _Você muda a sua postura de combate quando a cena muda._
+>
 > - **Custo:** Passivo.
-> - **Efeito:** Permite alterar a Intenção de Combate ao final do turno. Rola-se a nova Iniciativa; se a ordem mudar, a nova posição vale a partir da próxima rodada. Os demais benefícios da nova Intenção entram em vigor imediatamente.
+> - **Efeito:** Você altera a sua Intenção de Combate ao final do seu turno. Você rola a nova Iniciativa; se a ordem mudar, a sua nova posição vale a partir da próxima rodada. Os demais benefícios da sua nova Intenção entram em vigor imediatamente.
 >
 > ### 🎯 ADAPTAÇÃO RÁPIDA
 >
+> _Você muda a sua postura na hora, em resposta ao que outro combatente fez._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Executa a manobra _Adaptação_ imediatamente em resposta às ações de outros combatentes fora do seu turno.
+> - **Efeito:** Você executa a manobra _Adaptação_ imediatamente, em resposta às ações de outros combatentes fora do seu turno.
 
 > [!note]- <span id="deslocamento"></span>🏃 Deslocamento
 > ### Movimento Passivo (MOV)
 >
-> O deslocamento base por ação é calculado pela fórmula:
+> Você calcula o seu deslocamento base por ação pela fórmula:
 > $$\mathbf{MOV = 3m + \left\lfloor \frac{\text{Atletismo} + \text{Correr}}{2} \right\rfloor}$$
 >
-> - **Reduções:** Cada 4 pontos no total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]+[[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]]+[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cada 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] reduz o [[#movimento-passivo-mov|MOV]] em -1m.
-> - **Morfologia:** Bípedes perdem -1m de [[#movimento-passivo-mov|MOV]] para cada 2 de Volume Carregado. Quadrúpedes perdem -1m de MOV para cada 4 de Volume Carregado.
-> - **Arrastar:** Para mover um inimigo preso por _Agarrar_, faça um teste de **Atletismo com Força** contra o _Passivo de Força_ do oponente. Move ambos em 1m por GS (limitado ao [[#movimento-passivo-mov|MOV]] máximo). Se arrastado 1m além do seu MOV, o oponente cai.
+> - **Reduções:** Cada 4 pontos no seu total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]]+[[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]]+[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]], ou cada 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] sua, reduz o seu [[#movimento-passivo-mov|MOV]] em -1m.
+> - **Morfologia:** Se você é bípede, você perde -1m de [[#movimento-passivo-mov|MOV]] para cada 2 de Volume Carregado. Se você é quadrúpede, você perde -1m de MOV para cada 4 de Volume Carregado.
+> - **Arrastar:** Para mover um inimigo preso pelo seu _Agarrar_, faça um teste de **Atletismo com Força** contra o _Passivo de Força_ do oponente. Você move vocês dois em 1m por GS, até o seu [[#movimento-passivo-mov|MOV]] máximo. Se você arrastar o oponente 1m além do seu MOV, ele cai.
 >
 > ### 🏃 CORRIDA
 >
+> _Você corre com tudo o que tem para atravessar o campo de batalha._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Projeta o maior deslocamento no turno, equivalente a **$3 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]]** (multiplicação aplicada antes de penalidades de Volume ou Terreno).
->   - Qualquer ataque feito contra ou pelo personagem após se mover pelo menos $1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] sofre **-1D na rolagem de Ataque**.
->   - Soma $+1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] adicional ao deslocar-se para: _Fugir_ (afastar-se); _Matar/Conter_ (alcançar alvo); _Guardar_ (alcançar protegido).
+> - **Efeito:** Você faz o maior deslocamento do seu turno: **$3 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]]**, com a multiplicação aplicada antes das penalidades de Volume ou Terreno.
+>   - Depois que você se move pelo menos $1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]], qualquer ataque feito contra você ou por você sofre **-1D na rolagem de Ataque**.
+>   - Você soma $+1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] adicional ao se deslocar para: _Fugir_ (afastar-se); _Matar/Conter_ (alcançar o alvo); _Guardar_ (alcançar o protegido).
 >
 > ### 🏃 MOVIMENTO
 >
+> _Você se desloca pelo campo sem correr._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Deslocamento simples de até $1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] em terreno desobstruído. Terrenos complexos que exijam testes (Escalar, Salto, Equilíbrio) concedem apenas 1m de movimento por GS obtido no teste.
+> - **Efeito:** Você se desloca até $1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] em terreno desobstruído. Em terreno complexo que exige teste — Escalar, Salto, Equilíbrio — você avança 1m de movimento por GS obtido no teste.
 >
 > ### 🏃 ESQUIVAR / CAIR
 >
+> _Você sai da frente do golpe ou se joga no chão para ele passar._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Caso não tenha realizado manobra de deslocamento na rodada, pode mover-se até $\frac{1}{2} \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] ou jogar-se no chão para evitar um ataque.
->   - Teste de **Agilidade com Rapidez** com modificadores de [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]]. O resultado substitui a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o ataque.
->   - Se a esquiva não provocar uma [[#falha-crítica-do-atacante-na-dc|Falha Crítica]] no atacante, o personagem deve aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cair no chão sofrendo 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]]/[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
+> - **Efeito:** Se você ainda não realizou manobra de deslocamento na rodada, você se move até $\frac{1}{2} \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] ou se joga no chão para evitar um ataque.
+>   - Você faz um teste de **Agilidade com Rapidez** com os modificadores de [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]]. O seu resultado substitui a sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] contra o ataque.
+>   - Se a sua esquiva não provocar uma [[#falha-crítica-do-atacante-na-dc|Falha Crítica]] no atacante, você aceita 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] ou cai no chão sofrendo 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]]/[[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]].
 >
 > ### 🏃 PROTEGER
 >
+> _Você se coloca entre o golpe e o seu aliado._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Move-se até $\frac{1}{2} \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] (ou $1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] se estiver na Intenção _Guardar_) para interceptar um ataque direcionado a um aliado, abrindo mão da Agilidade na sua própria [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]].
->   - Se o atacante não tiver alcance para ajustar o golpe, é obrigado a atacar o protetor.
->   - Se o atacante mantiver o alvo original, o protetor atua como _Obstáculo Médio/Maior_. Se o ataque falhar no alvo original mas superar a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do protetor, este sofre o dano.
+> - **Efeito:** Você se move até $\frac{1}{2} \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] — ou $1 \times$ [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] se você estiver na Intenção _Guardar_ — para interceptar um ataque direcionado a um aliado seu, abrindo mão da Agilidade na sua própria [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]].
+>   - Se o atacante não tiver alcance para ajustar o golpe, ele ataca você, o protetor.
+>   - Se o atacante mantiver o alvo original, você atua como _Obstáculo Médio/Maior_ para o aliado. Se o ataque falhar no alvo original mas superar a sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]], você sofre o dano.
 >
 > ### 🏃 LEVANTAR / MONTAR / DESMONTAR
 >
+> _Você se levanta do chão ou sobe e desce da sua montaria._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Levanta-se do solo permanecendo no mesmo metro ou monta/desmonta em uma montaria. Se o [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] for 3 ou menor, exige 1 Reação adicional além da Ação Secundária.
+> - **Efeito:** Você se levanta do solo permanecendo no mesmo metro, ou monta/desmonta da sua montaria. Se o seu [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] for 3 ou menor, você gasta 1 Reação adicional além da Ação Secundária.
 >
 > ### 🦅 Regras de Movimento Aéreo (VOO) e Queda Livre
 >
@@ -344,20 +414,26 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > ### 🏃 VOAR (Ação Secundária)
 >
-> Desloca a velocidade VOO em metros em qualquer direção (+10m na descida / -10m na subida). Pode ser feita duas vezes no mesmo turno.
+> _Você voa para onde quiser, subindo ou descendo._
+>
+> Você se desloca a sua velocidade VOO em metros em qualquer direção (+10m na descida / -10m na subida). Você pode voar duas vezes no mesmo turno.
 >
 > ### 🏃 PLANAR (Reação)
 >
-> Redireciona o deslocamento aéreo em até metade da velocidade VOO.
+> _Você muda a direção do seu voo no meio do caminho._
+>
+> Você redireciona o seu deslocamento aéreo em até metade da sua velocidade VOO.
 >
 > ### 🏃 NADAR (Ação Secundária)
 >
-> Na água, o corpo afunda 1m por turno (+1m por ponto de Volume). O deslocamento aquático é de 1m para cada 2 níveis em Atletismo + 2m para cada nível na especialidade Nadar.
+> _Você nada enquanto o peso do que você carrega tenta te afundar._
+>
+> Na água, o seu corpo afunda 1m por turno (+1m por ponto de Volume que você carrega). Você se desloca na água 1m para cada 2 níveis em Atletismo + 2m para cada nível na especialidade Nadar.
 
 > [!note]- <span id="defesa"></span>🛡️ Defesa
 > ### Defesa de Combate (DC) Passiva
 >
-> A Dificuldade base para ser atingido por qualquer ataque é calculada por:
+> Você calcula a Dificuldade base para ser atingido por qualquer ataque por:
 > $$\mathbf{DC = Agilidade + Atletismo + Percepção + Modificadores}$$
 >
 > ### Tabela de Modificadores Situacionais de DC
@@ -368,33 +444,41 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Penalidade por F F F:** -1 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para cada 2 pontos acumulados em [[#barra-de-ferimentos-1x-vigor|Ferimento]]+[[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]]+[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]].
 > - **Penalidade por [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]]:** -3 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para cada [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] ativa.
 > - **Penalidade por Volume:** -1 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para cada 2 de Volume Carregado na luta.
-> - **[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] Defensiva:** O combatente pode aceitar 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] para ignorar [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]], [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]], PA ou Volume na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] durante 1 rodada.
+> - **[[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] Defensiva:** Você aceita 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] para ignorar os seus [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]], [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]], PA ou Volume na sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] durante 1 rodada.
 >
 > ### Falha Crítica do Atacante na DC
 >
-> Quando um atacante tira uma **Falha Crítica** ao tentar superar a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] em ataques de Luta, o defensor ganha **+1D em qualquer Ataque contra aquele oponente em seu próximo turno**. Falhas Críticas em Pontaria podem atingir alvos involuntários na cena com dano de 1 GS.
+> Quando um atacante tira uma **Falha Crítica** ao tentar superar a sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] em ataques de Luta, você ganha **+1D em qualquer Ataque contra aquele oponente no seu próximo turno**. Uma Falha Crítica em Pontaria pode atingir alvos involuntários na cena com dano de 1 GS.
 >
 > ### 🛡️ <span id="levantar-a-guarda"></span>LEVANTAR A GUARDA
 >
+> _Você firma a guarda e prepara o corpo para absorver o golpe._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Abre mão da Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para preparar a absorção. Executa a manobra _Deflexão_ e ganha **+1 de [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] até o final da rodada para cada graduação em Atletismo + especialidade do ataque equipado**. Perde o bônus se trocar de arma.
+> - **Efeito:** Você abre mão da Agilidade na sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] para preparar a absorção. Você executa a manobra _Deflexão_ e ganha **+1 de [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] até o final da rodada para cada graduação em Atletismo + especialidade do ataque equipado**. Se você trocar de arma, você perde o bônus.
 >
 > ### 🛡️ <span id="deflexão"></span>DEFLEXÃO
 >
+> _Você volta a pôr as suas armas em posição de aparar golpes._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Recupera o design **[[sistemas/resolucao-de-cenas/armas#design-especial|Def]]** das armas equipadas — +1 de defesa de combate (mesmo que já tenha atacado com elas no turno). Escudos passam a atuar como _Obstáculos_ contra ataques de Pontaria.
+> - **Efeito:** Você recupera o design **[[sistemas/resolucao-de-cenas/armas#design-especial|Def]]** das suas armas equipadas: +1 de defesa de combate, mesmo que você já tenha atacado com elas no turno. O seu escudo passa a atuar como _Obstáculo_ contra ataques de Pontaria.
 >
 > ### 🛡️ <span id="bloqueio"></span>BLOQUEIO
 >
+> _Você apara o golpe na hora, forçando o corpo para isso._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Executa a manobra _Deflexão_ imediatamente e aceita 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] (se impossibilitado de aceitar [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]], sofre 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] voluntária).
+> - **Efeito:** Você executa a manobra _Deflexão_ imediatamente e aceita 1 [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]]. Se você estiver impossibilitado de aceitar [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]], você sofre 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] voluntária.
 >
 > ### 🛡️ <span id="recuperar-o-fôlego"></span>RECUPERAR O FÔLEGO
 >
+> _Você para um instante e recupera o fôlego no meio da luta._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]] + [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Pausa para recuperar [[#barra-de-saúde-3x-vigor|Saúde]]. Teste de **Vigor com Vitalidade** (Dificuldade Automática 0).
->   - Cada GS recupera **3 pontos de [[#barra-de-saúde-3x-vigor|Saúde]]**.
->   - A manobra é cancelada se o personagem receber qualquer [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] na mesma rodada.
+> - **Efeito:** Você pausa para recuperar a sua [[#barra-de-saúde-3x-vigor|Saúde]]. Faça um teste de **Vigor com Vitalidade** (Dificuldade Automática 0).
+>   - Cada GS seu recupera **3 pontos da sua [[#barra-de-saúde-3x-vigor|Saúde]]**.
+>   - Se você receber qualquer [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] na mesma rodada, a sua recuperação é cancelada.
 >   - _Modificadores:_ Volume (-1B a cada 2 de Volume); Deitado (+2B); Sentado/Montado (+1B); Sequencial (+1D por turno seguido dedicando-se a esta manobra); Local Quente/Elevado (-1B).
 
 > [!note]- <span id="ataque"></span>🗡️ Ataque
@@ -436,107 +520,133 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > ### Modificadores de Ataque
 >
-> - **Ajudar:** Múltiplos atacantes contra o mesmo alvo. Cada ajudante reduz a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo em valor igual à sua graduação em Luta/Pontaria (até o mínimo de 0).
-> - **Derrubado:** -1B na rolagem de Ataque enquanto estiver jogado no chão.
+> - **Ajudar:** Você e outros atacantes atacam o mesmo alvo juntos. Cada ajudante reduz a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo em valor igual à graduação dele em Luta/Pontaria (até o mínimo de 0).
+> - **Derrubado:** Você sofre -1B na rolagem de Ataque enquanto estiver jogado no chão.
 > - **[[sistemas/resolucao-de-cenas/armas#design-especial|Haste]]:** Alvo mais perto que o alcance máximo da haste exige [[#ataque-desajeitado|Ataque Desajeitado]] ou ataque com o bastão da haste.
-> - **Furtivo:** +1D no Ataque e ignora a Percepção na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
-> - **Inimigo Indefeso:** +1D no Ataque e ignora a Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
+> - **Furtivo:** Você ganha +1D no Ataque e o seu ataque ignora a Percepção na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
+> - **Inimigo Indefeso:** Você ganha +1D no Ataque contra o inimigo indefeso e o seu ataque ignora a Agilidade na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do alvo.
 > - **Submerso:** -2D em Luta e -1D em Pontaria (impossível arremessar armas).
 > - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta (não afeta Pontaria).
 > - **Distância de Pontaria:** Curta, Média e Longa são categorias do ataque, pelo Alcance da arma — A0 Curta, A1 Média, A2 Longa, em [[sistemas/resolucao-de-cenas/armas#pontaria-disparo-arremesso-e-supressão|Armas]].
-> - **Ricochete:** Manobra de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Disparo]] e Arremesso: atingir o alvo pelo ricochete em superfície, contornando a cobertura e a linha direta.
-> - **Supressão:** Manobra de ataque, ação primária, sem alvo e com dificuldade fixa: fogo de cobertura sobre uma área, com objetivo de distração. O dano é ilustrativo e interpretativo, o narrador decide os efeitos no cenário. Oponente com [[sistemas/resolucao-de-cenas/atributos-e-especialidades#vontade|Coragem]] passiva menor que o ataque busca cobertura ou não pode sair dela.
+> - **Ricochete:** Você usa a manobra de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Disparo]] e Arremesso para atingir o alvo pelo ricochete numa superfície: o seu tiro chega ao alvo mesmo com cobertura e sem linha direta até ele.
+> - **Supressão:** Você faz fogo de cobertura sobre uma área para distrair quem está nela, sem escolher um alvo. Você gasta a sua Ação Primária de ataque e rola contra uma dificuldade fixa. O seu dano é ilustrativo e interpretativo: o narrador decide os efeitos no cenário. O oponente com [[sistemas/resolucao-de-cenas/atributos-e-especialidades#vontade|Coragem]] passiva menor que o seu ataque busca cobertura ou fica atrás da cobertura onde já está.
 >
 > ### Modificadores de Dano
 >
-> - **Carga:** Ao atacar com Luta no final de um deslocamento, ganha **+2 de DnB para cada 3m deslocados** em linha reta antes do golpe.
-> - **Montado:** Em investida montada, adiciona o _Nível de Tração_ como DnB para cada ponto de Força da montaria.
-> - **Atropelar:** Guiar montaria sobre inimigos. Teste de **Sobrevivência com Cavalgar** contra a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] dos alvos.
+> - **Carga:** Quando você ataca com Luta no final de um deslocamento, você ganha **+2 de DnB para cada 3m que você se deslocou** em linha reta antes do golpe.
+> - **Montado:** Na sua investida montada, você adiciona o _Nível de Tração_ como DnB para cada ponto de Força da sua montaria.
+> - **Atropelar:** Você guia a sua montaria sobre os inimigos. Faça um teste de **Sobrevivência com Cavalgar** contra a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] dos alvos.
 >   - DnA = TP (+1/+2/+4).
 >   - DnB = TP (+4/+8/+16) + [[#regras-de-carga-e-volume|Carga]] + Atletismo+Vigor da montaria.
->   - A montaria perde -2m de [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] e o atacante sofre -1D no teste para cada alvo atropelado após o primeiro.
+>   - A sua montaria perde -2m de [[sistemas/resolucao-de-cenas/combate#movimento-passivo-mov|MOV]] e você sofre -1D no teste para cada alvo atropelado após o primeiro.
 >
 > ### 🗡️ <span id="ataque-amplo"></span>ATAQUE AMPLO
 >
+> _Você gira a arma num arco largo e atinge todo mundo ao seu redor._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Executa um [[#ataque-desajeitado|Ataque Desajeitado]] com a especialidade do ataque (Corte ou Contusão) varrendo um arco de 180º contra múltiplos alvos adjacentes.
->   - Compara o resultado do ataque com a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do primeiro alvo; se atingir ou passar, resolve o dano e segue para o próximo alvo da linha.
->   - A varredura atinge todos no arco (incluindo aliados).
+> - **Efeito:** Você executa um [[#ataque-desajeitado|Ataque Desajeitado]] com a especialidade do seu ataque, Corte ou Contusão, varrendo um arco de 180º contra múltiplos alvos adjacentes a você.
+>   - Você compara o resultado do seu ataque com a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do primeiro alvo; se você atingir ou passar, você resolve o dano e segue para o próximo alvo da linha.
+>   - A sua varredura atinge todos no arco, incluindo os seus aliados.
 >
 > ### 🗡️ <span id="ataque-poderoso"></span>ATAQUE PODEROSO
 >
+> _Você segura a arma com as duas mãos e bate com toda a força._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Golpe com duas mãos. Abandona B de precisão na rolagem, sem limite, e soma a graduação em **Força ao DnB por B abandonado**.
->   - Aplica o **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque, reduzindo o [[#fórmula-de-dano|VA]] do alvo.
->   - Variantes por poder ou qualidade trocam a especialidade somada: o golpe acrobático abandona B e soma Acrobacia.
+> - **Efeito:** Você golpeia com as duas mãos. Você abandona B de precisão na rolagem, sem limite, e soma a sua graduação em **Força ao DnB por B abandonado**.
+>   - Você aplica o **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do seu ataque e reduz o [[#fórmula-de-dano|VA]] do alvo.
+>   - Se um poder ou qualidade seu der uma variante, você troca a especialidade somada: no golpe acrobático, você abandona B e soma Acrobacia.
 >
 > ### 🗡️ <span id="quebrar-objeto"></span>QUEBRAR OBJETO
 >
+> _Você mira no objeto, não na pessoa: rasga a roupa, arranca um pedaço da armadura._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Manobra que mira o objeto como alvo. Vale para objeto solto, arma e traje vestido — rasgar a roupa, arrancar um pedaço da armadura com as mãos.
->   - A [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] do objeto atua como [[#defesa-de-combate-dc-passiva|DC]], [[#barra-de-saúde-3x-vigor|Saúde]] e VA dele. O **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do ataque soma contra a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]].
->   - O objeto é destruído ao ter a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] reduzida a Zero.
+> - **Efeito:** Você mira no objeto como alvo: objeto solto, arma e traje vestido — você rasga a roupa, arranca um pedaço da armadura com as mãos.
+>   - Você rola contra a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] do objeto, que atua como [[#defesa-de-combate-dc-passiva|DC]], [[#barra-de-saúde-3x-vigor|Saúde]] e VA dele. O **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do seu ataque soma contra a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]].
+>   - Você destrói o objeto ao reduzir a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] dele a Zero.
 >
 > ### 🗡️ <span id="ataque-preciso"></span>ATAQUE PRECISO
 >
+> _Você escolhe um ponto fraco do alvo e acerta exatamente ali._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Designa uma área anatômica específica ou fenda na armadura. Sacrifica Graus de Sucesso (GS) do Dano para restringir a absorção do alvo:
->   - **-1 GS:** Aplica o **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do ataque contra o VA do alvo.
->   - **-2 GS:** O alvo fica impossibilitado de reduzir o dano utilizando a barra de [[#barra-de-saúde-3x-vigor|Saúde]].
->   - **-3 GS:** O alvo só pode reduzir o dano utilizando a barra de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]].
+> - **Efeito:** Você designa uma área anatômica específica ou uma fenda na armadura do alvo. Você sacrifica Graus de Sucesso (GS) do Dano para restringir a absorção do alvo:
+>   - **-1 GS:** Você aplica o **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do seu ataque contra o VA do alvo.
+>   - **-2 GS:** O alvo reduz o dano só com as barras seguintes à de [[#barra-de-saúde-3x-vigor|Saúde]].
+>   - **-3 GS:** O alvo só reduz o dano utilizando a barra de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]].
 >
 > ### 🗡️ <span id="ataque-duplo"></span>ATAQUE DUPLO
 >
+> _Você ataca com uma arma e, em seguida, com a outra._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Dois ataques, o segundo imediato com OUTRA arma equipada. Dados, bônus e penalidades são divididos entre os dois ataques, com diferença máxima de 1D, 1B e -1 F F F entre eles.
->   - O modificador de [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] é a exceção: entra inteiro em cada ataque, positivo ou negativo, fora da divisão.
+> - **Efeito:** Você faz dois ataques, o segundo imediato com OUTRA arma que você tem equipada. Você divide dados, bônus e penalidades entre os dois ataques, com diferença máxima de 1D, 1B e -1 F F F entre eles.
+>   - O modificador de [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] das suas armas entra inteiro em cada ataque seu, positivo ou negativo, fora da divisão.
 >
 > ### 🗡️ <span id="agarrar"></span>AGARRAR
 >
+> _Você segura o oponente e não deixa ele se afastar._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Ataca e sacrifica pelo menos 1 GS para prender um membro ou o corpo do oponente. Na Intenção _Conter_, ganha +1D por GS na Iniciativa.
->   - **-1 GS:** Segura 1 membro do alvo. Ambos ficam incapazes de usar aquele membro ou itens defensivos e não podem se afastar.
->   - **-2 GS:** Envolve 2 membros. Impedidos de realizar Ações de Deslocamento ou usar armas de alcance > 0.
->   - **-3 GS:** Prende o corpo do oponente ao seu. Ambos são considerados _Indefesos_.
->   - **-4 GS:** Imobilização total. O alvo não pode realizar ações (exceto _Libertar_). O atacante mantém a imobilização nos turnos seguintes sem precisar rolar novos ataques.
+> - **Efeito:** Você ataca e sacrifica pelo menos 1 GS para prender um membro ou o corpo do oponente. Na Intenção _Conter_, você ganha +1D por GS na Iniciativa.
+>   - **-1 GS:** Você segura 1 membro do alvo. Vocês dois ficam incapazes de usar aquele membro ou itens defensivos e vocês não se afastam um do outro.
+>   - **-2 GS:** Você envolve 2 membros do alvo. Vocês dois ficam impedidos de realizar Ações de Deslocamento ou usar armas de alcance > 0.
+>   - **-3 GS:** Você prende o corpo do oponente ao seu. Vocês dois são considerados _Indefesos_.
+>   - **-4 GS:** Você imobiliza o alvo por completo: ele realiza só a ação _Libertar_. Você mantém a imobilização nos turnos seguintes sem rolar novos ataques.
 >
 > ### 🗡️ <span id="libertar"></span>LIBERTAR
 >
+> _Você se solta da pegada de quem está te segurando._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Teste de **Atletismo com Força** ou **Ladinagem com Contorcionismo** contra o _Passivo de Força_ do opressor. Cada GS anula 1 GS da imobilização. Libertar-se de garras causa dano equivalente aos GS anulados.
+> - **Efeito:** Você faz um teste de **Atletismo com Força** ou **Ladinagem com Contorcionismo** contra o _Passivo de Força_ de quem te prende. Cada GS seu anula 1 GS da imobilização. Se você se libertar de garras, você sofre dano equivalente aos GS anulados.
 >
 > ### 🗡️ <span id="estrangular"></span>ESTRANGULAR
 >
+> _Você aperta a garganta de um alvo indefeso e não solta._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Realiza ataque com design [[#agarrar|Agarrar]] contra alvo _Indefeso_. O alvo não pode aceitar [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] para reduzir o dano nem usar _Recuperar o Fôlego_. [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] de estrangulamento são limpas ao recuperar o fôlego após libertar-se.
+> - **Efeito:** Você ataca com o design [[#agarrar|Agarrar]] da sua arma contra um alvo _Indefeso_. O alvo reduz o dano só com as barras seguintes à de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos]] e fica sem usar _Recuperar o Fôlego_ enquanto você estrangula ele. As [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]] de estrangulamento dele são limpas quando ele recuperar o fôlego após se libertar.
 >
 > ### 🗡️ <span id="ataque-rápido"></span>ATAQUE RÁPIDO
 >
+> _Você aproveita ter agido antes do alvo e ataca com mais precisão._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
-> - **Efeito:** Ataque veloz que ganha **+1B para cada GS de vitória na Iniciativa de Combate** em relação à Iniciativa do alvo.
+> - **Efeito:** Você ataca veloz e ganha **+1B para cada GS de vitória sua na Iniciativa de Combate** em relação à Iniciativa do alvo.
 >
 > ### 🗡️ <span id="ataque-desajeitado"></span>ATAQUE DESAJEITADO
 >
+> _Você ataca de um jeito improvisado, sem a postura certa para a arma._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Realiza um ataque aplicando o dobro de [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] do ataque (ou -1B se o [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] for 0).
+> - **Efeito:** Você ataca aplicando o dobro de [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] do seu ataque, ou -1B se o [[sistemas/resolucao-de-cenas/armas#treinamento|Treinamento]] for 0.
 >
 > ### 🗡️ <span id="ataque-curto"></span>ATAQUE CURTO
 >
+> _Você encurta o golpe para acertar de mais perto do que o alcance cheio da arma._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Ataque de Luta com alcance do ataque -1m; ou ataque de Pontaria reduzindo as categorias de distância (Longa passa a Média; Média passa a Curta; Curta sofre -1B).
+> - **Efeito:** Você faz um ataque de Luta com o alcance do seu ataque -1m; ou um ataque de Pontaria reduzindo as categorias de distância: Longa passa a Média; Média passa a Curta; Curta sofre -1B.
 >
 > ### 🗡️ <span id="ataque-leve"></span>ATAQUE LEVE
 >
+> _Você controla a força do golpe para ferir menos._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
-> - **Efeito:** Ataque controlado com **-1 DnA**, sem dano [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]: o [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]] não entra, mesmo com 4 ou mais Graus de Sucesso.
+> - **Efeito:** Você ataca controlado, com **-1 DnA**, e o seu ataque fica sem o dano [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]: o [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]] fica fora do dano, mesmo com 4 ou mais Graus de Sucesso seus.
 >
 > ### 🗡️ <span id="contra-ataque"></span>CONTRA-ATAQUE
 >
+> _Você responde ao golpe do oponente com um golpe seu e pode cortar a ação dele no meio._
+>
 > - **Custo:** [[#economia-de-ações-por-rodada|Reação]].
-> - **Efeito:** Ataque com **-2D** que subtrai a Agilidade da [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] do combatente até seu próximo turno.
->   - Se causar 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]], pode interromper uma ação adversária que NÃO seja [[#economia-de-ações-por-rodada|Ação Primária]].
->   - Se causar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]], pode interromper QUALQUER ação adversária (inclusive [[#economia-de-ações-por-rodada|Ação Primária]]).
->   - Se o alvo estava em movimento, aplica o DnB de _Carga_.
+> - **Efeito:** Você ataca com **-2D** e subtrai a Agilidade da sua [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] até o seu próximo turno.
+>   - Se você causar 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]], você interrompe uma ação adversária que não seja [[#economia-de-ações-por-rodada|Ação Primária]].
+>   - Se você causar 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]], você interrompe QUALQUER ação adversária, inclusive [[#economia-de-ações-por-rodada|Ação Primária]].
+>   - Se o seu alvo estava em movimento, você aplica o DnB de _Carga_.
 
 > [!note]- <span id="barras-de-vida-e-lesões"></span>❤️‍🩹 Barras de Vida e Lesões
 > ### Estrutura das Barras de Vitalidade
