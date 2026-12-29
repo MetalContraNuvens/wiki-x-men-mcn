@@ -12,7 +12,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 
 > [!note]- 🏠 Vivência
 >
-> Qualidades de fortuna que representam a sua imersão total em um estrato social de **Coronado City**. Estas qualidades são orgânicas: se você mudar seu estilo de vida ou passar anos (tempo de jogo) afastado da rotina do seu meio, você perde a qualidade, pelo distanciamento dos códigos e contatos daquela realidade.
+> Qualidades de fortuna que representam a sua imersão total em um estrato social de **Coronado City**. Estas qualidades são orgânicas: se você mudar seu estilo de vida ou ficar muito tempo longe da rotina do seu meio, você perde a qualidade, pelo distanciamento dos códigos e contatos daquela realidade. Quanto tempo é «muito tempo» não tem medida fixa: é interpretativo, o narrador avalia na cena.
 >
 > ### CORP
 >
