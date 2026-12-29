@@ -512,7 +512,7 @@ _Seu magnetismo desperta emoções poderosas em quem está diante de você, e o 
 
 _Sistema:_
 
-- Você recebe uma nova iniciativa de intriga chamada Estupefazer.
+- Você recebe uma nova iniciativa de intriga chamada Estupefazer, uma por intriga.
 - Ao usar Estupefazer, faça a iniciativa de Impor, mas, em vez de alterar manobras ou iniciativa, anule os efeitos da mesma quantidade de manobras ou iniciativas.
 
 ### TEMIDO
