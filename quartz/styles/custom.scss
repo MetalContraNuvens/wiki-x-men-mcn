@@ -2870,3 +2870,199 @@ h5[id],
 h6[id] {
   scroll-margin-top: 9rem;
 }
+
+/* Aftersound em on (1997): fã-clube GeoCities dos The Echoes (#639). */
+body[data-slug^="em-on/the-echoes/"] {
+  background: #0b0e24;
+  article {
+    color: #f0f4ff;
+    font-family: Verdana, Geneva, Arial, sans-serif;
+  }
+}
+.em-on-fan {
+  border: 3px dashed #ff4fa3;
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.35) 1px, transparent 1.5px) 0 0 / 26px 26px,
+    #121636;
+  color: #f0f4ff;
+  margin: 18px 0 40px;
+  box-shadow: 6px 6px 0 rgba(0, 229, 255, 0.35);
+}
+.em-on-fan-topo {
+  text-align: center;
+  padding: 18px 12px 14px;
+  border-bottom: 2px dashed #ff4fa3;
+}
+.em-on-fan-selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #00e5ff;
+}
+.em-on-fan-construcao {
+  color: #0b0e24;
+  background: #ffe600;
+  padding: 1px 8px;
+  font-weight: bold;
+}
+.em-on-fan-marca {
+  font-family: Impact, "Arial Black", sans-serif;
+  font-size: 52px;
+  letter-spacing: 4px;
+  color: #ffe600;
+  text-shadow: 3px 3px 0 #ff4fa3;
+  overflow-wrap: anywhere;
+}
+.em-on-fan-sub {
+  color: #00e5ff;
+  font-size: 14px;
+}
+.em-on-fan-contador {
+  display: inline-block;
+  margin-top: 12px;
+  background: #000000;
+  color: #39ff14;
+  border: 3px inset #8a8a8a;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13px;
+  padding: 5px 12px;
+}
+.em-on-fan-corpo {
+  display: flex;
+}
+.em-on-fan-menu {
+  flex: 0 0 150px;
+  padding: 18px 12px;
+  border-right: 2px dashed #ff4fa3;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.em-on-fan-menu span {
+  color: #b8c2e0;
+  font-size: 12.5px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: default;
+}
+.em-on-fan-menu .em-on-fan-ativo {
+  color: #0b0e24;
+  background: #ffe600;
+  padding: 3px 8px;
+}
+.em-on-fan-menu .em-on-fan-menu-extra {
+  font-weight: normal;
+  line-height: 1.7;
+  font-size: 11.5px;
+}
+.em-on-fan-texto {
+  padding: 6px 24px 24px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.em-on-fan-texto h1 {
+  font-family: Impact, "Arial Black", sans-serif;
+  color: #ffe600;
+  font-size: 32px;
+  letter-spacing: 2px;
+  border-bottom: 2px solid #00e5ff;
+  padding-bottom: 8px;
+}
+.em-on-fan-texto h2 {
+  font-family: Impact, "Arial Black", sans-serif;
+  color: #00e5ff;
+  font-size: 21px;
+  letter-spacing: 1px;
+  margin-top: 28px;
+}
+.em-on-fan-texto p,
+.em-on-fan-texto li {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #f0f4ff;
+}
+.em-on-fan-texto strong {
+  color: #ffb3d9;
+}
+.em-on-fan-carimbo {
+  display: inline-block;
+  font-family: Impact, "Arial Black", sans-serif;
+  color: #ff4fa3;
+  border: 3px solid #ff4fa3;
+  padding: 4px 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transform: rotate(-2deg);
+  margin: 14px 0 4px;
+  max-width: 92%;
+}
+.em-on-fan-meta {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 12.5px;
+  color: #b8c2e0;
+  border: 1px dashed #00e5ff;
+  padding: 7px 10px;
+  margin: 12px 0;
+}
+.em-on-fan-enquete,
+.em-on-fan-guest {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13.5px;
+  line-height: 1.55;
+  border: 2px inset #8a8a8a;
+  background: #0b0e24;
+  padding: 12px;
+}
+.em-on-fan-webring {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  border: 2px outset #8a8a8a;
+  background: #0b0e24;
+  padding: 10px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13px;
+  color: #00e5ff;
+}
+.em-on-fan-rodape {
+  margin-top: 28px;
+  padding-top: 10px;
+  border-top: 1px dashed #ff4fa3;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11.5px;
+  letter-spacing: 1px;
+  color: #b8c2e0;
+  text-transform: uppercase;
+}
+@media (max-width: 640px) {
+  .em-on-fan-corpo {
+    flex-direction: column;
+  }
+  .em-on-fan-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 2px dashed #ff4fa3;
+  }
+  .em-on-fan-marca {
+    font-size: 36px;
+  }
+  .em-on-fan-texto {
+    padding: 6px 16px 20px;
+  }
+  .em-on-fan-texto h1 {
+    font-size: 25px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .em-on-fan-carimbo {
+    transform: none;
+  }
+}
