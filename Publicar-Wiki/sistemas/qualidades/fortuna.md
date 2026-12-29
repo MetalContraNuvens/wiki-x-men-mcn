@@ -525,7 +525,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - A sua [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Influência]] é global: os seus desejos viram leis.
+> - A sua [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Influência]] é global na ficção: os seus desejos viram leis, e esse alcance é interpretativo na cena.
 > - Você recebe **+1 Nível de Padrão de Vida**.
 > - Nas rolagens na especialidade **Criação**, o limite de dados da sua idade aumenta em +3.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 15 (Imperador).
