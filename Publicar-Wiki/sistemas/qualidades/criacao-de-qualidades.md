@@ -35,6 +35,7 @@ Você escreve a qualidade para quem vai decidir se o personagem a adquire e, dep
 9. **Você escreve só o delta nas cadeias.** Quando uma qualidade exige outra, você diz só o que a nova acrescenta sobre a anterior, sem repetir o efeito herdado. Quem lê a cadeia enxerga a progressão do seu personagem.
 10. **Você linka a palavra-chave e mantém o título como destino.** Um termo de sistema citado fora da própria explicação leva link para onde ele está descrito. O título da qualidade é o destino do link, nunca um link para ela mesma.
 11. **Você escreve o bônus pela especialidade.** Um bônus em uma especialidade vale em qualquer teste com aquela especialidade, inclusive quando ela é rolada cruzada com outro atributo: você nomeia a especialidade e deixa o atributo fora da frase. Nas qualidades sociais, quando a transformação de **B** em **D** vale só em **Manipulação** ou só em **Persuasão** ao rolar com duas especialidades de intriga, você declara esse atributo, porque é ele que delimita o efeito.
+12. **Bônus de fontes diferentes acumulam.** Quando duas qualidades dão bônus ao mesmo teste, cada fonte soma o seu: nas qualidades sociais, a cadeia de Assustador e Convincente acumula com Carismático e Fascinante, e nenhuma qualidade repete essa regra.
 
 Quando a sua qualidade cria uma ação que ainda não existia, você recebe uma nova manobra e você a nomeia: é o nome dela que você declara na mesa. Quando a sua qualidade depende de cargo, vínculo, fama ou objeto, você escreve de onde ela vem, o que a sustenta no mundo e quando você a perde.
 
