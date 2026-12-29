@@ -66,7 +66,7 @@ Quando a sua qualidade cria uma ação que ainda não existia, você recebe uma 
 2. Você declara o requisito no título, seguindo os patamares e o escalonamento das seções III.4 e III.5.
 3. Você escreve a frase de identidade, em segunda pessoa e sem número.
 4. Você escreve cada efeito pelo gatilho, um efeito por item, com as fronteiras fechadas: quando, em quem, quantas vezes, por quanto tempo, se acumula e como arredonda.
-5. Você declara a escolha, o custo, o limite e a perda, cada um em frase própria: o que você paga para adquirir a qualidade e a fronteira onde o efeito para.
+5. Você declara a escolha, o limite e a perda, cada um em frase própria, e a fronteira onde o efeito para. Você adquire a qualidade nova por [[sistemas/legado/sistema-de-legados|Legado]]: é o legado que coloca a qualidade na sua ficha, e é na página de Legados que você lê como ele se ganha.
 6. Se a sua qualidade exige outra qualidade, você escreve só o delta sobre ela.
 7. Antes de publicar, você faz o teste de compreensão: sem consultar outra página, você responde quem faz o quê, quando, com que custo, em quem, por quanto tempo, até que limite e o que acontece se a condição cair. Se uma resposta exige abrir outra regra, você coloca o link da palavra-chave na frase ou reescreve a frase.
 
