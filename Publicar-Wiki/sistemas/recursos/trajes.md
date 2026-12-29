@@ -7,9 +7,17 @@ aliases:
 
 ![Trajes do Eco](../../imagens/sistemas/recursos/trajes/trajes-eco.jpg)
 
-O traje vai além da proteção do personagem: mais do que [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]], ele define Volume, custo de acesso e o alcance da tecnologia. A base é uma escala direta de 6 Níveis de Traje (NT); variações só ocorrem via defeitos e qualidade de Fortuna próprios para Trajes.
+Você veste o seu traje para entrar em cena protegido e equipado: ele é a sua roupa de ação, com a tecnologia que o seu patamar de vida sustenta. Vestindo o traje, você recebe a proteção dele contra dano, carrega o volume dele no corpo e mostra ao mundo o nível de tecnologia que você alcança. As variações do seu traje vêm dos defeitos dele e das qualidades de Fortuna próprias para trajes.
 
 ## Níveis de Traje (NT)
+
+O seu traje ocupa um de 6 patamares, do leve ao pesado: quanto mais alto o patamar, mais proteção ele dá a você e mais espaço ele ocupa no seu corpo. Cada patamar é um **Nível de Traje (NT)**, numerado de 0 a 5, e o NT do seu traje serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou uma faixa de NT (ex.: traje silencioso só em NT 0 a 2).
+
+Vestindo o seu traje, você usa os valores do NT dele:
+
+- **VA:** a proteção do seu traje entra na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|equação matriz de dano]] do sistema de combate.
+- **Volume:** o espaço que o seu traje ocupa tem efeito mecânico nas [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume|Regras de Carga e Volume]].
+- **PV:** o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para você criar e manter o seu traje. Você sustenta o patamar enquanto mantém esse PV; se o seu PV cair abaixo do requisito, o seu traje decai daquele nível de qualidade.
 
 | NT | Nível de Traje | VA  | Volume | PV  |
 | :-: | :------------- | :-: | :----: | :-: |
@@ -20,15 +28,9 @@ O traje vai além da proteção do personagem: mais do que [[sistemas/resolucao-
 | 4  | Blindado       | 24  |   4    |  6  |
 | 5  | Pesado         | 30  |   5    |  7  |
 
-- **NT:** numera os níveis de 0 a 5 e serve de referência para os requisitos das [[sistemas/recursos/qualidades-e-defeitos-de-traje|qualidades e defeitos de traje]]: um traço pode exigir NT mínimo, máximo ou faixa (ex.: traje silencioso só em NT 0 a 2).
-- **Nível de Traje:** nome de cada patamar na escala de NT 0 a 5.
-- **VA:** entra na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|equação matriz de dano]] do sistema de combate.
-- **Volume:** efeito mecânico em [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume|Regras de Carga e Volume]].
-- **PV:** [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para criar e manter o traje; manter o traje é sustentar o patamar, e quem cai abaixo do PV requisito não sustenta mais o traje naquele nível de qualidade: ele decai.
-
 ## Qualidade
 
-Todo traje tem uma qualidade: **improvisado**, **comum**, **superior** ou **extraordinário**. A qualidade afeta o VA — improvisado perde um terço do VA, superior ganha um terço, extraordinário ganha dois terços — e afeta o PV requisito do traje:
+O seu traje também tem uma qualidade de construção: **improvisado**, **comum**, **superior** ou **extraordinário**. Um traje improvisado é montado com o que você tem à mão; um traje extraordinário é obra de ponta. A qualidade muda a proteção que você recebe vestindo o traje, o espaço que ele ocupa no seu corpo e o PV que você precisa sustentar para mantê-lo: improvisado perde um terço do VA, superior ganha um terço, extraordinário ganha dois terços.
 
 | Qualidade      |   VA (QA)    | Volume | PV requisito |
 | :------------- | :----------: | :----: | :----------: |
@@ -37,11 +39,11 @@ Todo traje tem uma qualidade: **improvisado**, **comum**, **superior** ou **extr
 | Superior       |   +⅓ do VA   |   -1   |      +1      |
 | Extraordinário |   +⅔ do VA   |   -2   |      +2      |
 
-A **Durabilidade** do traje segue a qualidade dele: Improvisado 6, Comum 12, Superior 15 e Extraordinário 21. Só com o defeito [[sistemas/recursos/qualidades-e-defeitos-de-traje#frágil|Frágil]] ela é metade desse valor, arredondada para baixo.
+A **Durabilidade** do seu traje segue a qualidade dele: Improvisado 6, Comum 12, Superior 15 e Extraordinário 21. Com o defeito [[sistemas/recursos/qualidades-e-defeitos-de-traje#frágil|Frágil]], a Durabilidade do seu traje é metade desse valor, arredondada para baixo.
 
 ### NT por qualidade
 
-Selecione a qualidade do traje: a tabela abaixo, igual à tabela de NT, mostra todos os NT já com VA, Volume e PV requisito modificados pela qualidade selecionada.
+Selecione a qualidade do seu traje: a tabela abaixo, igual à tabela de NT, mostra todos os NT já com VA, Volume e PV requisito modificados pela qualidade selecionada.
 
 | NT | Nível de Traje | VA  | Volume | PV  |
 | :-: | :------------- | :-: | :----: | :-: |
@@ -52,34 +54,38 @@ Selecione a qualidade do traje: a tabela abaixo, igual à tabela de NT, mostra t
 | 4  | Blindado       | 24  |   4    |  6  |
 | 5  | Pesado         | 30  |   5    |  7  |
 
-**Não existe Volume negativo**: reduzir o Volume do traje abaixo de ZERO, seja por qualidade ou outro efeito, não é possível.
+O Volume do seu traje tem piso em **0**: reduções por qualidade ou outro efeito param nesse piso.
 
 ## Traje completo e elmo
 
-Todos os níveis já consideram traje completo, com máscara/elmo/capacete. Pode ser removido em cena pela manobra [[sistemas/resolucao-de-cenas/combate#remover-parte-do-traje|⚔ REMOVER PARTE DO TRAJE]] do sistema de combate.
+**Estado:** vestido, o seu traje é completo em todos os NT, com máscara, elmo ou capacete cobrindo a sua cabeça.
+
+**Ação:** em cena, você pode remover uma parte do seu traje pela manobra [[sistemas/resolucao-de-cenas/combate#remover-parte-do-traje|⚔ REMOVER PARTE DO TRAJE]] do sistema de combate.
 
 ## Traços: qualidades e defeitos do traje
 
-Trajes podem ter qualidades e defeitos próprios. O peso dos traços é **1:1**: uma qualidade se paga com um defeito. A economia depende da qualidade do traje:
+Você pode dar traços próprios ao seu traje: qualidades que o tornam melhor e defeitos que o limitam. O peso dos traços é **1:1**: você paga uma qualidade com um defeito. A qualidade do seu traje define a economia dos traços dele:
 
-- **Improvisado:** sem qualidade e com mais defeitos que qualidades — ao menos um defeito.
-- **Comum:** sem traços.
-- **Superior:** saldo zero — cada qualidade é comprada com um defeito.
-- **Extraordinário:** pode ter defeitos, mas é possível adquirir qualidades além da quantidade de defeitos, através de Legados para adquirir Qualidades de Fortuna para o Traje.
+- **Improvisado:** o seu traje carrega só defeitos, e ao menos um defeito.
+- **Comum:** o seu traje fica só com o que o NT e a qualidade dele dão.
+- **Superior:** saldo zero — você compra cada qualidade do seu traje com um defeito.
+- **Extraordinário:** o seu traje pode ter defeitos, e você pode adquirir qualidades além da quantidade de defeitos através de Legados para adquirir Qualidades de Fortuna para o Traje.
 
-Qualidade de traje não aumenta o PV requisito do traje: o **PV mínimo** de uma qualidade é o patamar de [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] do personagem, desconectado do PV mínimo do NT — são patamares independentes e vale o maior dos dois. Um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra de PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade de PV mínimo 6, não o traje nem as outras qualidades.
+Cada qualidade do seu traje tem o próprio **PV mínimo**, independente do PV mínimo do NT: os dois são patamares separados de [[sistemas/recursos/padrao-de-vida|Padrão de Vida]], e você precisa sustentar o maior deles. Exemplo: um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra de PV mínimo 6 exige PV 6; se o seu PV cair para 5, você perde só a qualidade de PV mínimo 6 e mantém o traje e as outras qualidades.
 
 A lista de traços está em [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]].
 
 ## Vários trajes
 
-O custo de um traje é o maior PV mínimo entre o NT (já com os ajustes da qualidade e dos defeitos do traje) e as qualidades dele. **O PV mínimo exigido nunca fica abaixo de 1**: defeitos reduzem o custo, mas não tornam um traje gratuito. Para acumular vários trajes, **para cada 2 trajes com o mesmo custo, aumenta-se 1 de PV** para sustentar os dois. Exemplo: quem tiver 2 trajes de PV 7 (considerando NT e qualidades) precisa ter PV 8 para sustentar os 2. Traje de custo menor que o maior não aumenta o PV, e os pares se acumulam: 4 trajes do mesmo custo aumentam 2 de PV.
+Você pode manter mais de um traje, cada um pronto para uma situação. O custo de cada traje seu é o maior PV mínimo entre o NT dele, já com os ajustes da qualidade e dos defeitos, e as qualidades dele. O PV mínimo exigido de um traje seu é pelo menos **1**: os defeitos reduzem o custo até esse piso.
 
-Para montar trajes e descobrir o PV necessário, use o [[sistemas/recursos/simulador-de-traje|Simulador de Traje]].
+Para acumular vários trajes, **para cada 2 trajes com o mesmo custo, você precisa de 1 de PV a mais** para sustentar os dois. Exemplo: com 2 trajes de PV 7, considerando NT e qualidades, você precisa ter PV 8 para sustentar os 2. Um traje seu de custo menor que o maior não aumenta o PV que você precisa sustentar, e os pares se acumulam: 4 trajes do mesmo custo aumentam 2 de PV.
+
+Para montar os seus trajes e descobrir o PV necessário, use o [[sistemas/recursos/simulador-de-traje|Simulador de Traje]].
 
 ## Poderes de traje
 
-Trajes podem ter "poderes" — voar, imunidades, superforça. Isso custa muito além de PV: é necessário adquirir estes poderes para o traje através de legados (assim como é feito para adquirir poderes mutantes).
+O seu traje pode fazer o que um poder faz: voar, dar imunidades, dar superforça a você. Poder de traje custa muito além de PV: você adquire esses poderes para o seu traje através de legados, do mesmo jeito que adquire poderes mutantes.
 
 ## Navegação
 
