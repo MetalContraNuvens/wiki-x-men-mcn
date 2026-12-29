@@ -131,17 +131,6 @@ _Sistema:_
 - Quando você usar uma manobra de Seduzir, ignore 1 [[sistemas/resolucao-de-cenas/intriga#tratamento-e-valor-de-postura-vp|VP]] do interlocutor para cada duas graduações em Persuasão, inclusive na redução por [[sistemas/resolucao-de-cenas/intriga#níveis-de-efetividade-da-intriga-nei|NEI]].
 - Sempre que você rolar um teste de Seduzir, receba +1R1 para cada duas graduações em Persuasão.
 
-### INFLUÊNCIA DURADOURA
-
-_Exige [[#fascinante|Fascinante]]_
-
-_Quem foi influenciado por você continua sentindo o peso das suas palavras, mesmo quando outra pessoa tenta desfazer o que você fez._
-
-_Sistema:_
-
-- Quando o alvo de uma intriga sua sofrer uma intriga contrária, feita para desfazer a sua, cada rolagem da intriga contrária sofre −1 grau de sucesso.
-- Suas intrigas temporárias, como charme, provocar e sedução, duram o dobro do tempo no alvo.
-
 ## 🕸 Manipulação
 
 ### AMIGO DAS FERAS
