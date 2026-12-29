@@ -299,7 +299,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Efeito:** Você prepara o seu próximo ataque para derrubar o alvo. Se o seu ataque superar a [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|DC]] e o Passivo de Equilíbrio/Cavalgar do alvo, o que for maior, você sacrifica GS do dano para derrubar ele. Com o design _Agarrar_ na sua arma, você pode cair junto com o alvo para ganhar **+1D** no teste.
 >   - **-1 GS:** O alvo cai no mesmo lugar e amortece a queda: ele soma Agilidade na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] do impacto.
 >   - **-2 GS:** O alvo cai sem jeito: a [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|VA]] do impacto dele fica sem a Agilidade somada.
->   - **-3 GS:** Você arremessa o alvo a 2 metros de distância para cada 6 nos Dados Válidos (-1m para cada 2 graduações em Atletismo+Vigor do alvo).
+>   - **-3 GS:** Você arremessa o alvo a 2 metros de distância para cada 6 nos Dados Válidos (-1m para cada 2 graduações completas em Atletismo+Vigor do alvo).
 >   - **-4 GS:** O alvo cai de mau jeito e sofre 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] imediata.
 >
 > ### 🎯 DISTRAIR
