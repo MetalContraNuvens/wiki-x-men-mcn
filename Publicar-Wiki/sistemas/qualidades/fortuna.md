@@ -25,7 +25,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 > - Você faz parte de uma das grandes corporações.
 > - Quando você rolar **Manha** sobre as grandes corporações, some a sua graduação em **Criação** à rolagem.
 > - Quando você fizer [[sistemas/resolucao-de-cenas/intriga#coação|Coação]] em alguém com **PV** menor que o seu, você pode rolar **Status com Criação**, e o seu **PV** é o DnA do ataque. Esse teste entra no lugar de Atletismo com Força.
-> - Você recebe +1 **PV** para cada duas graduações completas em **Criação**.
+> - Você recebe +1 **PV** para cada duas graduações em **Criação**.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 9 (Novo Rico).
 >
 > _Perda:_ Você fica muito tempo longe do ambiente corporativo.
@@ -192,7 +192,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 > _Sistema:_
 >
 > - Você possui um empreendimento e alguns clientes, que garantem a renda para sustentar o seu padrão de vida.
-> - Você recebe **+1 Nível de PV para cada duas graduações completas na especialidade do Ofício**.
+> - Você recebe **+1 Nível de PV para cada duas graduações na especialidade do Ofício**.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 6 (Classe Média Alta).
 >
 > ### TÉCNICO
@@ -204,7 +204,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 > _Sistema:_
 >
 > - Com acesso a uma oficina, você produz itens de qualidade Superior pelo custo de itens Comuns.
-> - Você recebe **+1 Nível de PV** para cada duas graduações completas em Arrombar.
+> - Você recebe **+1 Nível de PV** para cada duas graduações em Arrombar.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ Você perde a sua oficina ou as suas ferramentas.
@@ -219,7 +219,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > - Defina um teste de Atributo com Especialidade para a sua arte.
 > - Quando você apresentar a sua arte numa intriga, você pode fazer a iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] rolando esse teste.
-> - Você recebe **+1 Nível de PV para cada duas graduações completas em Reputação**.
+> - Você recebe **+1 Nível de PV para cada duas graduações em Reputação**.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ Você é desacreditado como artista, considerado um plagiador.
@@ -233,7 +233,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 > _Sistema:_
 >
 > - Você pode fazer um teste entrópico de **Status com Reputação** para ganhar +5 em testes de competição esportiva.
-> - Você recebe **+1 Nível de PV** para cada duas graduações completas na Especialidade Requerida.
+> - Você recebe **+1 Nível de PV** para cada duas graduações na Especialidade Requerida.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ Você sofre [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão Vorpal]] ou é banido da liga.
@@ -246,7 +246,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Você recebe **+1 Nível de PV** para cada duas graduações completas em especializações de Luta e/ou Pontaria.
+> - Você recebe **+1 Nível de PV** para cada duas graduações em especializações de Luta e/ou Pontaria.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ Você perde o seu [[#canal|Canal]] (Contato).
@@ -289,7 +289,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > - Ao lidar com agentes da Lei, você pode rolar **Astúcia com Lógica**, no lugar de **Status com Criação**.
 > - Quando você fizer as manobras [[sistemas/resolucao-de-cenas/intriga#convencer|Convencer]] ou [[sistemas/resolucao-de-cenas/intriga#barganha|Barganha]] fundamentadas em documentos físicos com assinatura, transforme todos os seus **B**s em **D**s.
-> - Você recebe +1 Nível de PV para cada duas graduações completas em especializações de **Astúcia**.
+> - Você recebe +1 Nível de PV para cada duas graduações em especializações de **Astúcia**.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ A sua licença profissional é cassada.
@@ -302,7 +302,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Você recebe **+1 Nível de PV** para cada duas graduações completas em qualquer especialidade de Cura.
+> - Você recebe **+1 Nível de PV** para cada duas graduações em qualquer especialidade de Cura.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ A sua licença é cassada ou você perde a sua filiação à Medical Row.
@@ -315,7 +315,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - Você recebe **+1 Nível de PV** para cada duas graduações completas em especializações de Criação, Charme ou Seduzir.
+> - Você recebe **+1 Nível de PV** para cada duas graduações em especializações de Criação, Charme ou Seduzir.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ Você é desacreditado como modelo ou perde o seu contrato com a agência.
@@ -357,7 +357,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > - Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**.
 > - Você recebe +1R1 em **Reputação** para cada graduação em **Reputação**.
-> - Você recebe +1 PV para cada duas graduações completas em Reputação.
+> - Você recebe +1 PV para cada duas graduações em Reputação.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ Você é cancelado.
@@ -401,7 +401,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 > - Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**.
 > - Nas rolagens na especialidade **Reputação**, o limite de dados da sua idade aumenta em +3.
 > - Em diálogos, você pode fazer iniciativas de [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] mesmo sem citar a sua posição social, os seus feitos ou os seus títulos.
-> - Você recebe +1 PV para cada duas graduações completas em Reputação.
+> - Você recebe +1 PV para cada duas graduações em Reputação.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 8 (Executivo).
 >
 > _Perda:_ A sua reputação reduz a estima do seu grupo.
@@ -419,7 +419,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 > - Você pode usar **Divar** num Diálogo que habilite usar [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] e [[sistemas/resolucao-de-cenas/intriga#imposição|Imposição]].
 > - Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor.
 > - Para cada grau de sucesso, você pode acumular os benefícios de [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] e [[sistemas/resolucao-de-cenas/intriga#teimar|Teimar]].
-> - Você recebe +1 PV para cada duas graduações completas em Reputação.
+> - Você recebe +1 PV para cada duas graduações em Reputação.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 8 (Executivo).
 >
 > _Perda:_ Você é cancelado.
@@ -434,7 +434,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > - Esta qualidade conta como uma compra extra de **[[#famoso|FAMOSO]]**.
 > - Contra um interlocutor que conhece a sua fama, a diferença entre o seu **Status** e o dele para uma [[sistemas/resolucao-de-cenas/intriga#mecânica-de-intriga-rápida|Intriga Rápida]] cai para 2.
-> - Você recebe +1 PV para cada duas graduações completas em **Reputação**.
+> - Você recebe +1 PV para cada duas graduações em **Reputação**.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 10 (Magnata).
 >
 > _Perda:_ Você fica com menos de três nichos de fama.

@@ -429,7 +429,7 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 >   * **Heroica (21):** Mínimo de 1 hora de leitura contínua $\implies$ O Autor executa **1 Manobra**.
 > * **Mecânica de Resolução:** Cada GS que você obtém no teste de Pesquisa autoriza você a fazer **1 pergunta direta** ao conteúdo da fonte. As ideias da fonte podem reduzir a sua [[sistemas/resolucao-de-cenas/intriga#compostura|Compostura]]; influenciar o autor fica fora do seu alcance nesta leitura.
 > * **Falha Crítica:** Você absorve conclusões distorcidas de uma projeção mental fictícia ("vozes da sua cabeça").
-> * **[[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Bônus de Erudição]]:** Você recebe $+1B$ no teste para cada 2 graduações completas que possuir no idioma da fonte — com graduação 1, você compreende sem bônus; com graduação 0, vale a Barreira Linguística; no seu idioma natal, a graduação é o seu Status atual.
+> * **[[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Bônus de Erudição]]:** Você recebe $+1B$ no teste para cada 2 graduações que possuir no idioma da fonte — com graduação 1, você compreende sem bônus; com graduação 0, vale a Barreira Linguística; no seu idioma natal, a graduação é o seu Status atual.
 >
 >
 >
@@ -440,7 +440,7 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 > Cada idioma que você fala é uma especialidade passiva de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Status]], de lista aberta e nomeada por você: francês, inglês, crioulo, gírias de rua, sinais. A sua graduação no idioma alimenta estes efeitos; as suas rolagens de intriga continuam Persuasão ou Manipulação com a especialidade da Manobra.
 > * **Idioma Natal:** Você registra o seu idioma natal na criação da ficha, e a graduação dele é igual ao seu Status atual, gratuita e nos dois sentidos: subiu o seu Status, o natal sobe; caiu o seu Status, o natal cai. Com Status 4 ou mais, o seu idioma natal cumpre exigência de 4B num idioma.
 > * **Idioma comprado:** A sua graduação é o que você investiu na especialidade daquele idioma, sob Status.
-> * **Graduação:** Com 0, você fica sem compreender o idioma e vale a Barreira Linguística; com 1, você compreende, sem bônus de Erudição; cada 2 graduações completas concedem $+1B$ de Erudição a você — graduações 2–3, $+1B$; 4–5, $+2B$; 6–7, $+3B$.
+> * **Graduação:** Com 0, você fica sem compreender o idioma e vale a Barreira Linguística; com 1, você compreende, sem bônus de Erudição; cada 2 graduações concedem $+1B$ de Erudição a você — graduações 2–3, $+1B$; 4–5, $+2B$; 6–7, $+3B$.
 > * **Barreira Linguística:** Com graduação 0 no idioma que você, atacante, utiliza, você sofre **$-3D$ em todos os testes** de Persuasão ou Manipulação, e intrigas por Texto ou Fontes Escritas ficam fora do seu alcance.
 > * **Bônus de Erudição:** Ao demonstrar domínio de idiomas acadêmicos ou rituais, você recebe o bônus da sua graduação durante toda a intriga. Gírias de Rua é idioma de rua: com graduação 1 ou mais, você compreende quem fala gíria e afasta a Barreira Linguística.
 > * **Analfabetismo:** É defeito de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#status|Status]], na [[sistemas/defeitos/lista-de-desvantagens#inabilidade|Inabilidade]]. No seu idioma natal, mesmo com Status 1 você escreve o básico do próprio idioma, ainda que analfabeto funcional para os padrões modernos.
