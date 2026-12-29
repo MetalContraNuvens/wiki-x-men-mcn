@@ -429,7 +429,7 @@ _Sistema:_
 - Você pode ler qualquer idioma em que possua pelo menos 1 graduação.
 - Quando você for exposto a um idioma com o qual não está familiarizado, você pode fazer um teste de Astúcia com Decifrar: Formidável (9) para um texto que você tem tempo de analisar, ou Difícil (15) para compreender uma fala espontânea.
 - Se você tiver sucesso nesse teste, você recebe 1 graduação no idioma durante a intriga para cada grau de sucesso.
-- Todos os idiomas comprados contam como +1 graduação no cálculo dos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]]; o idioma natal conta pelo Status.
+- Todos os idiomas comprados contam como +1 graduação no cálculo dos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]], inclusive os idiomas que você comprou antes de adquirir esta qualidade; o idioma natal conta pelo Status.
 
 ### LEITOR DINÂMICA
 
