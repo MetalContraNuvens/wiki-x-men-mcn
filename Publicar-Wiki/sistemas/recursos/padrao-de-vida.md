@@ -13,6 +13,8 @@ Em Coronado City (1997), a tecnologia de vigilância é artificialmente cara. **
 
 PV = Graduação em Status + 1 para cada duas graduações em Administração + [[sistemas/qualidades/fortuna|Qualidades de Fortuna]].
 
+As qualidades somam depois do cálculo base dos atributos, em ordem crescente de teto, a de menor teto primeiro. Nenhuma qualidade sobe o PV acima do próprio teto; se o PV já estiver acima do teto dela, ela soma 0.
+
 ## Tabela de Padrão de Vida (1 a 15)
 
 Observe a escassez de tecnologia nos níveis baixos. Ter um Pager em 1997 é sinal de status.
