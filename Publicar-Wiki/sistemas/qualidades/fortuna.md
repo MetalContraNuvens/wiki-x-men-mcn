@@ -6,78 +6,96 @@ aliases: ["Qualidades", "Sistemas/Qualidades Fortuna"]
 
 ---
 
-Qualidades relacionadas a recursos, reputação e influência. Elas podem ser perdidas se você falir, for demitido ou tiver sua reputação destruída.
+Qualidades relacionadas aos seus recursos, à sua reputação e à sua influência. Você pode perder estas qualidades se falir, for demitido ou tiver sua reputação destruída. Várias delas sobem o seu [[sistemas/recursos/padrao-de-vida|PV]] até um teto próprio, dito no fim de cada uma.
 
 ---
 
 > [!note]- 🏠 Vivência
 >
-> Qualidades de fortuna que representam a imersão total em um estrato social de **Coronado City**. Estas qualidades são orgânicas: caso o personagem mude seu estilo de vida ou passe anos (tempo de jogo) afastado da rotina do seu meio, a qualidade é perdida, representando o distanciamento dos códigos e contatos daquela realidade.
+> Qualidades de fortuna que representam a sua imersão total em um estrato social de **Coronado City**. Estas qualidades são orgânicas: se você mudar seu estilo de vida ou passar anos (tempo de jogo) afastado da rotina do seu meio, você perde a qualidade, pelo distanciamento dos códigos e contatos daquela realidade.
 >
 > ### CORP
 >
 > _Exige Criação 2B_
 >
-> Você utiliza o peso do seu sobrenome, cargo e conhecimento do protocolo para oprimir o interlocutor socialmente.
+> _Você usa o peso do seu sobrenome, do seu cargo e do protocolo corporativo para oprimir quem conversa com você._
 >
-> _Sistema:_ Você faz parte de uma das grandes corporações. Pode somar sua graduação em **Criação** em todas as suas rolagens de **Manha** sobre as grandes corporações. Pode fazer um teste de **Status com Criação** em vez de Atletismo com Força quando fizer uma [[sistemas/resolucao-de-cenas/intriga#coação|Coação]] em alguém com **PV** menor que o seu. Considerando o **PV** como DnA do ataque. Recebe +1 **PV** para cada duas graduações em **Criação** (Máximo PV 9 - Novo Rico).
+> _Sistema:_
 >
-> _Perda:_ Ficar muito tempo longe do ambiente corporativo.
+> - Você faz parte de uma das grandes corporações.
+> - Quando você rolar **Manha** sobre as grandes corporações, some a sua graduação em **Criação** à rolagem.
+> - Quando você fizer [[sistemas/resolucao-de-cenas/intriga#coação|Coação]] em alguém com **PV** menor que o seu, você pode rolar **Status com Criação**, e o seu **PV** é o DnA do ataque. Esse teste entra no lugar de Atletismo com Força.
+> - Você recebe +1 **PV** para cada duas graduações em **Criação**.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 9 (Novo Rico).
+>
+> _Perda:_ Você fica muito tempo longe do ambiente corporativo.
 >
 > ### MARGINAL
 >
 > _Exige Intimidar 2B_
 >
-> Você conhece o idioma do asfalto sujo e as regras invisíveis de quem a cidade decidiu esquecer, onde o respeito é conquistado pela postura.
+> _Você conhece o idioma do asfalto sujo e as regras invisíveis de quem a cidade decidiu esquecer, onde o respeito é conquistado pela postura._
 >
-> _Sistema:_ Pode realizar a iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] utilizando um teste de **Persuasão com Intimidar** ao lidar com outros marginais ou gangues. Você substitui a polidez social pela "moral" e imposição de rua para ser aceito ou ouvido no ambiente. Sua graduação no idioma **Gírias de Rua** — especialidade de Status, nos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]] — é igual à sua graduação em **Ladinagem**.
+> _Sistema:_
 >
-> _Perda:_ Ficar muito tempo longe das ruas.
+> - Quando você lidar com outros marginais ou gangues, você pode fazer a iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] rolando **Persuasão com Intimidar**: você se impõe pela "moral" e pela postura de rua para ser aceito ou ouvido no ambiente, no lugar da polidez social.
+> - A sua graduação no idioma **Gírias de Rua** — especialidade de Status, nos [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]] — é igual à sua graduação em **Ladinagem**.
+>
+> _Perda:_ Você fica muito tempo longe das ruas.
 >
 > ### NÔMADE
 >
 > _Exige Conduzir 2B_
 >
-> Você vive na corda bamba entre a civilização e as rodovias, valorizando a família, o escambo e a liberdade sobre rodas.
+> _Você vive na corda bamba entre a civilização e as rodovias, valorizando a família, o escambo e a liberdade sobre rodas._
 >
-> _Sistema_: Pode realizar a iniciativa de [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]] utilizando um teste de **Sobrevivência com Orientar** (em vez de Manipulação com [[sistemas/resolucao-de-cenas/intriga#charme|Charme]]) para estender a cena de intriga durante viagens ou longos deslocamentos. Pode usar **Sobrevivência com Conduzir** para fazer manutenção em seu próprio carro para modificá-lo, de modo que, pelo custo de um carro de qualidade Baixa, ele receba os benefícios de um carro Comum — ou, ao custo de um carro Comum, os benefícios de um carro Superior.
+> _Sistema:_
 >
-> _Perda_: Ficar muito tempo longe das estradas e dos comboios.
+> - Durante viagens ou longos deslocamentos, quando você fizer a iniciativa de [[sistemas/resolucao-de-cenas/intriga#tagarelar|Tagarelar]] para estender a cena de intriga, você pode rolar **Sobrevivência com Orientar**, no lugar de Manipulação com [[sistemas/resolucao-de-cenas/intriga#charme|Charme]].
+> - Quando você fizer manutenção no seu próprio carro rolando **Sobrevivência com Conduzir**, você pode modificá-lo: pagando o custo de um carro de qualidade Baixa, o seu carro recebe os benefícios de um carro Comum; pagando o custo de um carro Comum, o seu carro recebe os benefícios de um carro Superior.
 >
->
+> _Perda:_ Você fica muito tempo longe das estradas e dos comboios.
 
 > [!note]- 😎 Aparência & Presença
 >
 > ### ATRAENTE
 >
+> _Você possui uma beleza que abre portas, seja pelo padrão de Hollywood ou pelo exotismo urbano._
 >
-> Você possui uma beleza que abre portas, seja pelo padrão de Hollywood ou pelo exotismo urbano.
+> _Sistema:_
 >
-> _Sistema:_ Durante uma intriga, transforme todos os Bs em Ds quando fizer um teste de **[[sistemas/resolucao-de-cenas/intriga#charme|Charme]]** ou **[[sistemas/resolucao-de-cenas/intriga#seduzir|Seduzir]]**. Contudo, para cada graduação em Status, você perde -1 em **Mesclar** (Você chama muita atenção).
+> - Durante uma intriga, quando você rolar **[[sistemas/resolucao-de-cenas/intriga#charme|Charme]]** ou **[[sistemas/resolucao-de-cenas/intriga#seduzir|Seduzir]]**, transforme todos os Bs em Ds.
+> - Você chama muita atenção: para cada graduação em Status, você sofre −1 em **Mesclar**.
 >
-> _Perda:_ Se sofrer desfiguração física ou envelhecer significativamente.
+> _Perda:_ Você sofre desfiguração física ou envelhece significativamente.
 >
 > ### SINISTRO
 >
 > _Exige Atletismo/Manipulação 4 e Intimidar 1B_
 >
-> Você exala perigo. Seja por cicatrizes, olhar frio ou postura aterradora, as pessoas pensam duas vezes antes de cruzar seu caminho.
+> _Você exala perigo. Seja por cicatrizes, olhar frio ou postura aterradora, as pessoas pensam duas vezes antes de cruzar seu caminho._
 >
-> _Sistema:_ Receba bônus de +2 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] se tiver Atletismo 4, e +2 na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]] se tiver Manipulação 4 — tendo os dois, recebe o bônus nas duas. Contudo, subtraia metade do seu Atletismo dos testes de **Mesclar** (Você tem "cara de problema").
+> _Sistema:_
 >
-> _Perda:_ Se sofrer [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão grave]] ou se seu total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimento]]/Estresse for maior que 3 (parece fraco/quebrado).
+> - Se você tiver Atletismo 4, receba +2 na [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]].
+> - Se você tiver Manipulação 4, receba +2 na [[sistemas/resolucao-de-cenas/intriga#defesa-de-intriga-di|Defesa de Intriga (DI)]].
+> - Tendo Atletismo 4 e Manipulação 4, você recebe o bônus nas duas defesas.
+> - Você tem "cara de problema": subtraia metade do seu Atletismo dos testes de **Mesclar**.
+>
+> _Perda:_ Você sofre [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão grave]] ou o seu total de [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimento]]/Estresse fica maior que 3 (você parece fraco/quebrado).
 >
 > ### CASCA GROSSA
 >
-> _Exige_ **[[#sinistro|SINISTRO]]***, Atletismo 5 e Resistência 2B*
+> _Exige [[#sinistro|SINISTRO]], Atletismo 5 e Resistência 2B_
 >
-> Você é um veterano das ruas ou de guerras corporativas. Quando olham para você, veem alguém que sobreviveu ao inferno e voltou.
+> _Você é um veterano das ruas ou de guerras corporativas. Quando olham para você, veem alguém que sobreviveu ao inferno e voltou._
 >
-> _Sistema:_ Você não perde a qualidade [[#sinistro|SINISTRO]] por [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|ferimentos leves]]. Além disso, receba +1R1 em Intimidação para cada graduação na perícia.
+> _Sistema:_
 >
-> _Perda:_ Ao ficar incapacitado permanentemente.
+> - [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos leves]] não fazem você perder a qualidade [[#sinistro|SINISTRO]].
+> - Você recebe +1R1 em Intimidação para cada graduação na perícia.
 >
->
+> _Perda:_ Você fica incapacitado permanentemente.
 
 > [!note]- 🤝 Vínculos & Rede
 >
@@ -85,65 +103,83 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Exige Manha 1B_
 >
-> Você tem informantes em áreas específicas. Pode ser adquirido várias vezes para expandir sua rede de contatos.
+> _Você tem informantes em áreas específicas da cidade._
 >
-> _Sistema:_ Receba +1B de **Manha** para cada vez que comprar esta qualidade. Transforme Bs em Ds ao fazer testes de **Manha** consultando ativamente seus contatos.
+> _Sistema:_
 >
-> _Áreas (Escolha 1 por compra):_
+> - Escolha 1 área por compra, na lista abaixo. Você pode comprar esta qualidade várias vezes, expandindo a sua rede de contatos a cada compra.
+> - Para cada vez que você comprar esta qualidade, receba +1B de **Manha**.
+> - Quando você consultar ativamente os seus contatos num teste de **Manha**, transforme Bs em Ds.
+>
+> _Áreas (escolha 1 por compra):_
 >
 > - **AS RUAS:** Mendigos, prostitutas, punks, gangues de baixo nível.
 > - **CORPORATIVO:** Secretárias, estagiários, executivos juniores.
-> - **IMPRENSA**: Repórteres, blogueiros, apresentadores de TV.
+> - **IMPRENSA:** Repórteres, blogueiros, apresentadores de TV.
 > - **SUBMUNDO:** Canais, traficantes, mercenários, assassinos.
 > - **MERCADO:** Camelôs, contrabandistas de tech, donos de loja de penhores.
 > - **TÁTICO:** Policiais, detetives particulares, ex-militares.
 >
-> _Perda:_ Sua ligação com os contatos se desfazer.
+> _Perda:_ A sua ligação com os contatos se desfaz.
 >
 > ### PARCEIRO
 >
 > _Exige a exigência do tipo escolhido (PET, GUARDA-COSTAS, CRIADO/ASSISTENTE ou ALIADO, abaixo)_
 >
-> _Sistema:_ O parceiro pode evoluir em XP e Qualidades através de Legados conjuntos sem competir com os seus. Companheiros não podem acumular **PD**'s, mas você pode queimar um **PD** para livrar seu companheiro da morte certa, quando aplicável.
+> _Você tem um parceiro ao seu lado: um animal, um guarda-costas, um criado/assistente ou um aliado._
 >
-> - **PET:** Cão de guarda ou algo assim (Persuasão com Encantar maior que a Vontade do Animal).
-> - **GUARDA-COSTAS:** Um Segurança | Exige PV 7+.
-> - **CRIADO/ASSISTENTE:** Um empregado para funções gerais | Exige PV 6+.
-> - **ALIADO:** Uma pessoa ligada a você por confiança e proximidade emocional, com vida, agenda e opinião próprias, que ajuda você onde os objetivos de vocês convergem | Exige Proximidade Emocional **Amigável** ou **Afetuoso** do aliado por você.
+> _Sistema:_
 >
-> _Perda:_ Morte ou rompimento da relação.
+> - Escolha o tipo do seu parceiro, na lista abaixo. Cada tipo tem a sua própria exigência.
+> - O seu parceiro pode evoluir em XP e Qualidades através de Legados conjuntos, sem competir com os seus.
+> - O seu parceiro não acumula **PD**s.
+> - Quando o seu parceiro estiver diante da morte certa, você pode queimar um **PD** para livrá-lo dela, quando aplicável.
+>
+> - **PET:** Cão de guarda ou algo assim. Exige Persuasão com Encantar maior que a Vontade do animal.
+> - **GUARDA-COSTAS:** Um Segurança. Exige PV 7+.
+> - **CRIADO/ASSISTENTE:** Um empregado para funções gerais. Exige PV 6+.
+> - **ALIADO:** Uma pessoa ligada a você por confiança e proximidade emocional, com vida, agenda e opinião próprias, que ajuda você onde os objetivos de vocês convergem. Exige Proximidade Emocional **Amigável** ou **Afetuoso** do aliado por você.
+>
+> _Perda:_ O seu parceiro morre ou a relação se rompe.
 >
 > ### PATRONO
 >
-> _Exige_ **PV** menor que o do **Patrono**
+> _Exige **PV** menor que o do **Patrono**_
 >
-> Você é reconhecidamente apadrinhado por alguém poderoso.
+> _Você é reconhecidamente apadrinhado por alguém poderoso._
 >
-> _Sistema:_ Pode queimar 1 PD para usar o Status do seu Patrono em uma intriga onde invoca o nome dele. Receba **+1 Nível de PV** (menor que o PV do Patrono, Máximo PV 9).
+> _Sistema:_
 >
-> _Perda:_ Se o Patrono morrer ou te demitir/renegar.
+> - Quando você invocar o nome do seu Patrono numa intriga, você pode queimar 1 PD para usar o Status dele.
+> - Você recebe **+1 Nível de PV**.
+> - Teto: o seu **PV** fica menor que o PV do Patrono, até, no máximo, PV 9.
+>
+> _Perda:_ O Patrono morre, demite você ou renega você.
 >
 > ### AMIGO FIEL
 >
-> _Exige_ **[[#parceiro|PARCEIRO]] PET** _e Encantar 2B_
+> _Exige **[[#parceiro|PARCEIRO]] PET** e Encantar 2B_
 >
-> Sua ligação com seu animal é quase telepática (ou fruto de mutação).
+> _A sua ligação com o seu animal é quase telepática (ou fruto de mutação)._
 >
-> _Sistema:_ Teste entrópico de **Persuasão com Encantar** para o animal encontrar você.
+> _Sistema:_
 >
-> _Perda:_ Morte do animal.
+> - Quando o seu animal procurar você, faça um teste entrópico de **Persuasão com Encantar** para ele encontrar você.
+>
+> _Perda:_ O seu animal morre.
 >
 > ### SEGURANÇAS
 >
-> _Exige_ 2x **[[#parceiro|PARCEIRO]] GUARDA-COSTAS** e PV 8+
+> _Exige 2x **[[#parceiro|PARCEIRO]] GUARDA-COSTAS** e PV 8+_
 >
-> Você tem uma equipe tática, gangue ou seguranças corporativos à disposição. Eles são leais, mas são funcionários/membros com turnos de trabalho e vidas próprias.
+> _Você tem uma equipe tática, gangue ou seguranças corporativos à disposição. Eles são leais, mas são funcionários/membros com turnos de trabalho e vidas próprias._
 >
-> _Sistema:_ No dia-a-dia você é acompanhado com apenas dois guarda-costas que se revezam ao longo dos dias, mas uma vez por dia você pode convocar todo o esquadrão(Coletivo +1) para uma missão.
+> _Sistema:_
 >
-> _Perda:_ Não puder pagar os salários (PV7 ou menor).
+> - No dia a dia, dois guarda-costas acompanham você, revezando-se ao longo dos dias.
+> - Uma vez por dia, você pode convocar todo o esquadrão (Coletivo +1) para uma missão.
 >
->
+> _Perda:_ Você não consegue pagar os salários (PV 7 ou menor).
 
 > [!note]- 💎 Meios de Vida & Renda
 >
@@ -151,184 +187,257 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Exige Especialidade qualquer 2B_
 >
-> Você possui uma renda baseada nos seus serviços a partir de uma de suas habilidades.
+> _Você possui uma renda baseada nos seus serviços, a partir de uma das suas habilidades._
 >
-> _Sistema:_ Você possui um empreendimento e alguns clientes que lhe garantem renda para sustentar seu padrão de vida. Receba **+1 Nível de PV para cada duas graduações na especialidade do Ofício** (Máximo PV 6 - Classe Média Alta).
+> _Sistema:_
+>
+> - Você possui um empreendimento e alguns clientes, que garantem a renda para sustentar o seu padrão de vida.
+> - Você recebe **+1 Nível de PV para cada duas graduações na especialidade do Ofício**.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 6 (Classe Média Alta).
 >
 > ### TÉCNICO
 >
 > _Exige Ofício com Conduzir e Sobrevivência 5_
 >
-> Você cria, conserta e modifica. De carros a bombas, armas e todo tipo de equipamento mecatrônico.
+> _Você cria, conserta e modifica. De carros a bombas, armas e todo tipo de equipamento mecatrônico._
 >
-> _Sistema:_ Com acesso a uma oficina, produz itens de qualidade Superior pelo custo Comum. Receba **+1 Nível de PV** para cada duas graduações em Arrombar (Máximo PV 7 - Elite Local).
+> _Sistema:_
 >
-> _Perda:_ Se perder sua oficina ou ferramentas.
+> - Com acesso a uma oficina, você produz itens de qualidade Superior pelo custo de itens Comuns.
+> - Você recebe **+1 Nível de PV** para cada duas graduações em Arrombar.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
+> _Perda:_ Você perde a sua oficina ou as suas ferramentas.
 >
 > ### ARTISTA
 >
-> _Exige_ **[[#ofício|OFÍCIO]]** _artístico e Reputação 2B_
+> _Exige **[[#ofício|OFÍCIO]]** artístico e Reputação 2B_
 >
-> Você é músico, pintor ou ator. Sua arte abre portas.
+> _Você é músico, pintor ou ator. A sua arte abre portas._
 >
-> _Sistema:_ Defina um teste de Atributo com Especialidade para sua arte. Você pode substituir sua iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|**Etiqueta**]] pelo teste desta qualidade ao apresentar sua arte em uma intriga. Receba **+1 Nível de PV para cada duas graduações em Reputação** (Máximo PV 7 - Elite Local).
+> _Sistema:_
 >
-> _Perda:_ Se for desacreditado como artista, considerado um plagiador.
+> - Defina um teste de Atributo com Especialidade para a sua arte.
+> - Quando você apresentar a sua arte numa intriga, você pode fazer a iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] rolando esse teste.
+> - Você recebe **+1 Nível de PV para cada duas graduações em Reputação**.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
+>
+> _Perda:_ Você é desacreditado como artista, considerado um plagiador.
 >
 > ### ATLETA
 >
-> _Exige_ **[[#ofício|OFÍCIO]]** _em Contusão/Correr/Equilíbrio/Força/Nadar/Escalar… 2B_
+> _Exige **[[#ofício|OFÍCIO]]** em Contusão/Correr/Equilíbrio/Força/Nadar/Escalar… 2B_
 >
-> Você é lutador de MMA, piloto de racha ou estrela de esportes.
+> _Você é lutador de MMA, piloto de racha ou estrela de esportes._
 >
-> _Sistema:_ Pode fazer um teste entrópico de **Status com Reputação** para ganhar +5 em testes de competição esportiva. Receba **+1 Nível de PV** para cada duas graduações na Especialidade Requerida (Máximo PV 7 - Elite Local).
+> _Sistema:_
 >
-> _Perda:_ [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão Vorpal]] ou banimento da liga.
+> - Você pode fazer um teste entrópico de **Status com Reputação** para ganhar +5 em testes de competição esportiva.
+> - Você recebe **+1 Nível de PV** para cada duas graduações na Especialidade Requerida.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
+>
+> _Perda:_ Você sofre [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão Vorpal]] ou é banido da liga.
 >
 > ### CAÇADOR DE RECOMPENSAS
 >
-> _Exige [[#contatos|CONTATOS]] -_ SUBMUNDO ([[#canal|Canal]]) e **[[#ofício|OFÍCIO]]** _com a especialidade de Luta ou Pontaria_
+> _Exige [[#contatos|CONTATOS]] — SUBMUNDO ([[#canal|Canal]]) e **[[#ofício|OFÍCIO]]** com a especialidade de Luta ou Pontaria_
 >
-> Você tem acesso ao banco de dados da polícia e sabe quem é procurado, por quanto e por quem.
+> _Você tem acesso ao banco de dados da polícia e sabe quem é procurado, por quanto e por quem._
 >
-> _Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em especializações de Luta e/ou Pontaria (Máximo PV 7 - Elite Local).
+> _Sistema:_
 >
-> _Perda:_ Se perder seu [[#canal|Canal]] (Contato).
+> - Você recebe **+1 Nível de PV** para cada duas graduações em especializações de Luta e/ou Pontaria.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
+>
+> _Perda:_ Você perde o seu [[#canal|Canal]] (Contato).
 >
 > ### CANAL
 >
-> _Exige (2x) **[[#contatos|CONTATOS]] -**_ **SUBMUNDO**
+> _Exige (2x) **[[#contatos|CONTATOS]] — SUBMUNDO**_
 >
-> Você sabe tudo o que acontece na cidade.
+> _Você sabe tudo o que acontece na cidade._
 >
-> _Sistema:_ Esta qualidade conta como uma compra extra de **[[#contatos|CONTATOS]]**. Pode usar **Conhecimento com Manha** no lugar de **Status com Reputação** em intrigas. Receba **+1 Nível de PV** (Máximo PV 8 - Executivo).
+> _Sistema:_
 >
-> _Perda:_ Se a sua rede de informantes for desmantelada ou se a sua reputação for arruinada.
+> - Esta qualidade conta como uma compra extra de **[[#contatos|CONTATOS]]**.
+> - Numa intriga, você pode rolar **Conhecimento com Manha**, no lugar de **Status com Reputação**.
+> - Você recebe **+1 Nível de PV**.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 8 (Executivo).
+>
+> _Perda:_ A sua rede de informantes é desmantelada ou a sua reputação é arruinada.
 >
 > ### INVESTIDOR
 >
-> _Exige_ **[[#corp|CORP]]**, _Administração 2B_
+> _Exige **[[#corp|CORP]]**, Administração 2B_
 >
-> Você vive de renda, ações da bolsa ou lavagem de dinheiro eficiente.
+> _Você vive de renda, ações da bolsa ou lavagem de dinheiro eficiente._
 >
-> _Sistema:_ Receba **+1 Nível de PV** (Máximo PV 10 - Magnata).
+> _Sistema:_
 >
-> _Perda:_ Crash da bolsa ou confisco de bens.
+> - Você recebe **+1 Nível de PV**.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 10 (Magnata).
+>
+> _Perda:_ A bolsa quebra (crash) ou os seus bens são confiscados.
 >
 > ### JURISTA
 >
-> _Exige_ **[[#ofício|OFÍCIO]]** _em [[sistemas/resolucao-de-cenas/intriga#convencer|Convencer]] e Astúcia 5_
+> _Exige **[[#ofício|OFÍCIO]]** em [[sistemas/resolucao-de-cenas/intriga#convencer|Convencer]] e Astúcia 5_
 >
-> Você é um mestre dos labirintos burocráticos e contratos predatórios de Coronado City.
+> _Você é um mestre dos labirintos burocráticos e contratos predatórios de Coronado City._
 >
-> _Sistema_: Pode utilizar **Astúcia com Lógica** no lugar de **Status com Criação** ao lidar com agentes da Lei. Além disso, ao realizar as manobras [[sistemas/resolucao-de-cenas/intriga#convencer|**Convencer**]] ou [[sistemas/resolucao-de-cenas/intriga#barganha|**Barganha**]] fundamentadas em documentos físicos com assinatura, transforme todos os seus **B**s em **D**s. Receba +1 Nível de PV para cada duas graduações em especializações de **Astúcia** (Máximo PV 7 - Elite Local)
+> _Sistema:_
 >
-> _Perda_: Se tiver sua licença profissional cassada.
+> - Ao lidar com agentes da Lei, você pode rolar **Astúcia com Lógica**, no lugar de **Status com Criação**.
+> - Quando você fizer as manobras [[sistemas/resolucao-de-cenas/intriga#convencer|Convencer]] ou [[sistemas/resolucao-de-cenas/intriga#barganha|Barganha]] fundamentadas em documentos físicos com assinatura, transforme todos os seus **B**s em **D**s.
+> - Você recebe +1 Nível de PV para cada duas graduações em especializações de **Astúcia**.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
+>
+> _Perda:_ A sua licença profissional é cassada.
 >
 > ### MÉDICO
 >
-> _Exige_ **CURANDEIRO** _e_ **[[#ofício|OFÍCIO]]** _com alguma especialidade de **CURA**_
+> _Exige **CURANDEIRO** e **[[#ofício|OFÍCIO]]** com alguma especialidade de **CURA**_
 >
-> Você é filiado a alguma corporação da Medical Row, como a TTI ou a Biotechnica, para exercer legalmente a medicina.
+> _Você é filiado a alguma corporação da Medical Row, como a TTI ou a Biotechnica, para exercer legalmente a medicina._
 >
-> _Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em qualquer especialidade de Cura (Máximo PV 7 - Elite Local).
+> _Sistema:_
 >
-> _Perda:_ Se tiver sua licença cassada ou perder sua filiação à Medical Row.
+> - Você recebe **+1 Nível de PV** para cada duas graduações em qualquer especialidade de Cura.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
+>
+> _Perda:_ A sua licença é cassada ou você perde a sua filiação à Medical Row.
 >
 > ### MODELO
 >
-> _Exige_ **[[#atraente|ATRAENTE]]** e **[[#ofício|OFÍCIO]]** _em Criação, [[sistemas/resolucao-de-cenas/intriga#charme|Charme]] ou Seduzir_
+> _Exige **[[#atraente|ATRAENTE]]** e **[[#ofício|OFÍCIO]]** em Criação, [[sistemas/resolucao-de-cenas/intriga#charme|Charme]] ou Seduzir_
 >
-> Você trabalha como modelo em Coronado City, com contratos de moda, publicidade e mídia.
+> _Você trabalha como modelo em Coronado City, com contratos de moda, publicidade e mídia._
 >
-> _Sistema:_ Receba **+1 Nível de PV** para cada duas graduações em especializações de Criação, Charme ou Seduzir (Máximo PV 7 - Elite Local).
+> _Sistema:_
 >
-> _Perda:_ Se for desacreditado como modelo ou perder seu contrato com a agência.
+> - Você recebe **+1 Nível de PV** para cada duas graduações em especializações de Criação, Charme ou Seduzir.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
+> _Perda:_ Você é desacreditado como modelo ou perde o seu contrato com a agência.
 
 > [!note]- 🏅 Famoso
+>
 > ### FAMOSO
 >
 > _Exige Reputação 1B_
 >
-> Seu nome e rosto são reconhecidos em nichos específicos. Ser famoso não garante uma boa reputação, mas impede que você passe despercebido. Esta qualidade pode ser adquirida várias vezes; cada compra representa a expansão de sua influência para um novo nicho.
+> _O seu nome e o seu rosto são reconhecidos em nichos específicos. Você é notado onde a sua fama alcança, tenha boa reputação ou não._
 >
-> _Sistema:_ Receba +1B de **Reputação** para cada vez que comprar esta qualidade. Transforme todos os **B**s em **D**s em qualquer teste de **Reputação** realizado contra um interlocutor que conheça a sua fama. Mas você é reconhecido facilmente, para cada graduação em Reputação você sofre um redutor de -1B em **Mesclar** onde for reconhecido.
+> _Sistema:_
 >
-> _Nichos de (Escolha 1 por compra):_
+> - Escolha 1 nicho por compra, na lista abaixo. Você pode comprar esta qualidade várias vezes, expandindo a sua influência para um novo nicho a cada compra.
+> - Para cada vez que você comprar esta qualidade, receba +1B de **Reputação**.
+> - Quando você rolar um teste de **Reputação** contra um interlocutor que conhece a sua fama, transforme todos os **B**s em **D**s.
+> - Onde você for reconhecido, para cada graduação em Reputação, você sofre um redutor de −1B em **Mesclar**.
+>
+> _Nichos (escolha 1 por compra):_
 >
 > - **CORPORATIVOS:** Você é um rosto conhecido nos corredores e conselhos de gigantes corporativos.
 > - **MARGINAIS:** Reconhecimento no submundo, mafiosos, mercenários e gangues de rua.
 > - **TERRAS BALDIAS:** Fama consolidada entre clãs nômades e famílias itinerantes que operam nas rodovias.
 > - **PROFISSIONAIS:** Prestígio ou infâmia em uma categoria específica.
-> - **ARTISTAS:** Culto à personalidade na cena musical, cênica ou plástica .
+> - **ARTISTAS:** Culto à personalidade na cena musical, cênica ou plástica.
 > - **RELIGIOSOS:** [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Influência]] entre fiéis de seitas, capelas da purificação ou movimentos de fé.
-> - **LOCAL:** Sua fama percorre becos, ruas e bairros específicos.
+> - **LOCAL:** A sua fama percorre becos, ruas e bairros específicos.
 >
-> Perda: Se você for esquecido.
+> _Perda:_ Você é esquecido.
 >
 > ### INFLUENCIADOR
 >
-> _Exige_ **[[#famoso|FAMOSO]]** e **[[#ofício|OFÍCIO]]***.*
+> _Exige **[[#famoso|FAMOSO]]** e **[[#ofício|OFÍCIO]]**_
 >
-> Você possui um público interessado no que você tem a dizer e que segue suas recomendações.
+> _Você possui um público interessado no que você tem a dizer e que segue as suas recomendações._
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**. Você recebe +1R1 em **Reputação** para cada graduação em **Reputação**. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 7 - Elite Local).
+> _Sistema:_
 >
-> _Perda:_ Ser cancelado.
+> - Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**.
+> - Você recebe +1R1 em **Reputação** para cada graduação em **Reputação**.
+> - Você recebe +1 PV para cada duas graduações em Reputação.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
+>
+> _Perda:_ Você é cancelado.
 >
 > ### PRODÍGIO
 >
-> _Exige_ **[[#famoso|FAMOSO]]** _e Reputação 2B_
+> _Exige **[[#famoso|FAMOSO]]** e Reputação 2B_
 >
-> Existe uma expectativa enorme sobre você (ex: "A Próxima Evolução" ou "O Herdeiro da Empresa").
+> _Existe uma expectativa enorme sobre você (ex.: "A Próxima Evolução" ou "O Herdeiro da Empresa")._
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]].** Em situações de pressão pública, substitua **Astúcia com Memória** por **Status com Reputação** para ganhar bônus.
+> _Sistema:_
 >
-> _Perda:_ Fracassar publicamente.
+> - Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**.
+> - Em situações de pressão pública, você pode rolar **Status com Reputação** para ganhar bônus, no lugar de **Astúcia com Memória**.
+>
+> _Perda:_ Você fracassa publicamente.
 >
 > ### AUTORIDADE
 >
-> _Exige_ **[[#prodígio|PRODÍGIO]]**
+> _Exige **[[#prodígio|PRODÍGIO]]**_
 >
-> Você tem um distintivo, uma patente ou uma aura de comando inegável.
+> _Você tem um distintivo, uma patente ou uma aura de comando inegável._
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]].** Nova iniciativa **Impor Respeito**. Quando impor sua autoridade com interlocutores com **Status** menor que o seu, utilizando Tratamento Solene ou Formal, faça um teste de **Status com Reputação** contra a Dedicação Passiva do interlocutor. Você recebe os mesmos benefícios de [[sistemas/resolucao-de-cenas/intriga#etiqueta|**Etiqueta**]] e [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|**Escudo de Reputação**]] como resultado do teste.
+> _Sistema:_
 >
-> Perda: Ser desautorizado.
+> - Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**.
+> - Você recebe uma nova iniciativa de intriga, chamada **Impor Respeito**.
+> - Quando você impor a sua autoridade a interlocutores com **Status** menor que o seu, utilizando Tratamento Solene ou Formal, faça um teste de **Status com Reputação** contra a Dedicação Passiva do interlocutor.
+> - Como resultado desse teste, você recebe os mesmos benefícios de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] e [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]].
+>
+> _Perda:_ Você é desautorizado.
 >
 > ### CELEBRIDADE
 >
-> _Exige_ **[[#prodígio|PRODÍGIO]]** e um dos (**[[#corp|CORP]]**, **[[#marginal|MARGINAL]]**, **[[#nômade|NÔMADE]]**)
+> _Exige **[[#prodígio|PRODÍGIO]]** e um dos (**[[#corp|CORP]]**, **[[#marginal|MARGINAL]]**, **[[#nômade|NÔMADE]]**)_
 >
-> Sua presença aumenta o valor da sua Corporação/Facção/Família.
+> _A sua presença aumenta o valor da sua Corporação/Facção/Família._
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]].** Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Reputação**. Além disso, você pode ter iniciativas de [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|**Escudo de Reputação**]] em diálogos mesmo sem citar sua posição social, feitos ou títulos. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo).
+> _Sistema:_
 >
-> _Perda_: Você perde esta qualidade quando sua reputação reduz a estima do seu grupo.
+> - Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**.
+> - Nas rolagens na especialidade **Reputação**, o limite de dados da sua idade aumenta em +3.
+> - Em diálogos, você pode fazer iniciativas de [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] mesmo sem citar a sua posição social, os seus feitos ou os seus títulos.
+> - Você recebe +1 PV para cada duas graduações em Reputação.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 8 (Executivo).
 >
+> _Perda:_ A sua reputação reduz a estima do seu grupo.
 >
 > ### DIVA
 >
-> _Exige_ **[[#atraente|ATRAENTE]]** e **[[#influenciador|INFLUENCIADOR]]**
+> _Exige **[[#atraente|ATRAENTE]]** e **[[#influenciador|INFLUENCIADOR]]**_
 >
-> Você acumulou admiradores que se inspiram em você. As pessoas ficam obcecadas.
+> _Você acumulou admiradores que se inspiram em você. As pessoas ficam obcecadas._
 >
-> _Sistema:_ Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**. Você recebe uma nova iniciativa de intriga "**Divar**". Você pode usar esta iniciativa se tiver um Diálogo que habilite usar [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|**Escudo de Reputação**]] e [[sistemas/resolucao-de-cenas/intriga#imposição|**Imposição**]]. Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor. Para cada grau de sucesso, você pode acumular os benefícios de [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] e [[sistemas/resolucao-de-cenas/intriga#teimar|Teimar]]. Receba +1 PV para cada duas graduações em Reputação (Máximo PV 8 - Executivo)
+> _Sistema:_
 >
-> _Perda:_ Ser cancelado.
+> - Esta qualidade conta como uma nova compra de **[[#famoso|FAMOSO]]**.
+> - Você recebe uma nova iniciativa de intriga, chamada "**Divar**".
+> - Você pode usar **Divar** num Diálogo que habilite usar [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] e [[sistemas/resolucao-de-cenas/intriga#imposição|Imposição]].
+> - Faça um teste de **Status com Reputação** contra o **Passivo de Coragem** do interlocutor.
+> - Para cada grau de sucesso, você pode acumular os benefícios de [[sistemas/resolucao-de-cenas/intriga#escudo-de-reputação|Escudo de Reputação]] e [[sistemas/resolucao-de-cenas/intriga#teimar|Teimar]].
+> - Você recebe +1 PV para cada duas graduações em Reputação.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 8 (Executivo).
+>
+> _Perda:_ Você é cancelado.
 >
 > ### ÍDOLO POP
 >
-> _Exige_ **[[#diva|DIVA]]** e **[[#artista|ARTISTA]]**
+> _Exige **[[#diva|DIVA]]** e **[[#artista|ARTISTA]]**_
 >
-> Você é uma estrela do show business.
+> _Você é uma estrela do show business._
 >
-> _Sistema:_ Esta qualidade conta como uma compra extra de **[[#famoso|FAMOSO]]**. Além disso, reduz para 2 a diferença entre seu **Status** e o de um interlocutor para uma [[sistemas/resolucao-de-cenas/intriga#mecânica-de-intriga-rápida|**Intriga Rápida**]] com um interlocutor que conhece a sua fama. Receba +1 PV para cada duas graduações em **Reputação** (Máximo PV 10 - Magnata).
+> _Sistema:_
 >
-> _Perda:_ Ter menos de três nichos de fama.
+> - Esta qualidade conta como uma compra extra de **[[#famoso|FAMOSO]]**.
+> - Contra um interlocutor que conhece a sua fama, a diferença entre o seu **Status** e o dele para uma [[sistemas/resolucao-de-cenas/intriga#mecânica-de-intriga-rápida|Intriga Rápida]] cai para 2.
+> - Você recebe +1 PV para cada duas graduações em **Reputação**.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 10 (Magnata).
 >
+> _Perda:_ Você fica com menos de três nichos de fama.
 
 > [!note]- ⛪ Ideologia (Fé/Causa)
 >
@@ -336,63 +445,80 @@ Qualidades relacionadas a recursos, reputação e influência. Elas podem ser pe
 >
 > _Exige Dedicação 2B_
 >
-> Você acredita cegamente na Causa (seja Deus, a Evolução Mutante ou a Pureza Humana).
+> _Você acredita cegamente na Causa (seja Deus, a Evolução Mutante ou a Pureza Humana)._
 >
-> _Sistema:_ Ao invocar sua Causa, substitua **Astúcia com Memória** por **Vontade com Dedicação** para ganhar bônus.
+> _Sistema:_
 >
-> Perda: Ao deixar de acreditar ou ser expurgado.
+> - Ao invocar a sua Causa, você pode rolar **Vontade com Dedicação** para ganhar bônus, no lugar de **Astúcia com Memória**.
+>
+> _Perda:_ Você deixa de acreditar ou é expurgado.
 >
 > ### JURAMENTADO
 >
 > _Exige Coragem 2B_
 >
-> Você fez um voto solene (Voto de Silêncio, Código Bushido, Juramento à Bandeira).
+> _Você fez um voto solene (Voto de Silêncio, Código Bushido, Juramento à Bandeira)._
 >
-> _Sistema:_ Ao invocar seu juramento, substitua **Astúcia com Memória** por **Vontade com Coragem** para ganhar bônus.
+> _Sistema:_
 >
-> Perda: Falhar em seu Juramento.
+> - Ao invocar o seu juramento, você pode rolar **Vontade com Coragem** para ganhar bônus, no lugar de **Astúcia com Memória**.
 >
->
+> _Perda:_ Você falha no seu Juramento.
 
 > [!note]- 👑 Facções & Corporações (Casas)
 >
 > ### SEGURANÇA PESSOAL
 >
-> _Exige_ **[[#juramentado|JURAMENTADO]]** e **[[#patrono|PATRONO]]**
+> _Exige **[[#juramentado|JURAMENTADO]]** e **[[#patrono|PATRONO]]**_
 >
-> Você protege um VIP.
+> _Você protege um VIP._
 >
-> _Sistema:_ Seu **PV** não é calculado pelos seus atributos. Seu PV é igual à metade do PV do seu Patrono (arredondado para cima). Você vive no luxo dele, mas não possui nada.
+> _Sistema:_
 >
-> Perda: Perder seu Patrono ou seu Juramento.
+> - Você vive no luxo do seu Patrono, mas não possui nada.
+> - O seu **PV** é igual à metade do PV do seu Patrono, arredondado para cima. O seu **PV** não é calculado pelos seus atributos.
+>
+> _Perda:_ Você perde o seu Patrono ou o seu Juramento.
 >
 > ### SUCESSOR
 >
-> _Exige_ **[[#patrono|PATRONO]]**
+> _Exige **[[#patrono|PATRONO]]**_
 >
-> Seu patrono quer que você o substitua quando for a hora.
+> _O seu patrono quer que você o substitua quando for a hora._
 >
-> _Sistema:_ Receba +1 **PV** (Máximo PV 11 - Olimpo Menor).
+> _Sistema:_
 >
-> Perda: Ser Deserdado.
+> - Você recebe +1 **PV**.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 11 (Olimpo Menor).
+>
+> _Perda:_ Você é deserdado.
 >
 > ### EXECUTIVO CHEFE / LÍDER DE GANGUE / LÍDER DE FAMÍLIA
 >
-> _Exige_ **[[#autoridade|AUTORIDADE]]** e **[[#corp|CORP]] / [[#marginal|MARGINAL]] / [[#nômade|NÔMADE]]**
+> _Exige **[[#autoridade|AUTORIDADE]]** e **[[#corp|CORP]] / [[#marginal|MARGINAL]] / [[#nômade|NÔMADE]]**_
 >
-> Você manda no pedaço. Todos os membros do seu grupo escolheram/aceitaram te seguir.
+> _Você manda no pedaço. Todos os membros do seu grupo escolheram/aceitaram seguir você._
 >
-> _Sistema:_ Seu **PV** é o limite de seu grupo. Receba +1 **PV** (Máximo PV 12 - Olimpo Maior). Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Administração**.
+> _Sistema:_
 >
-> _Perda:_ Se você for deposto ou sua organização for destruída/dissipada.
+> - O seu **PV** é o limite do seu grupo.
+> - Você recebe +1 **PV**.
+> - Nas rolagens na especialidade **Administração**, o limite de dados da sua idade aumenta em +3.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 12 (Olimpo Maior).
+>
+> _Perda:_ Você é deposto ou a sua organização é destruída/dissipada.
 >
 > ### CEO GLOBAL / REI DO CRIME
 >
-> _Exige_ **EXECUTIVO CHEFE / LÍDER DE GANGUE**, Status 8
+> _Exige **EXECUTIVO CHEFE / LÍDER DE GANGUE**, Status 8_
 >
-> Você é o topo da cadeia alimentar (Saburo, Presidente dos EUA).
+> _Você é o topo da cadeia alimentar (Saburo, Presidente dos EUA)._
 >
-> _Sistema:_ [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Influência]] global. Seus desejos viram leis. Receba **+1 Nível de Padrão de Vida** (Máximo PV 15 - Imperador). Aumente em +3 o limite de dados da sua idade para rolagens na especialidade **Criação**.
+> _Sistema:_
 >
-> _Perda:_ Se submeter a uma entidade superior.
-
+> - A sua [[sistemas/resolucao-de-cenas/intriga#manobras-de-intriga|Influência]] é global: os seus desejos viram leis.
+> - Você recebe **+1 Nível de Padrão de Vida**.
+> - Nas rolagens na especialidade **Criação**, o limite de dados da sua idade aumenta em +3.
+> - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 15 (Imperador).
+>
+> _Perda:_ Você se submete a uma entidade superior.
