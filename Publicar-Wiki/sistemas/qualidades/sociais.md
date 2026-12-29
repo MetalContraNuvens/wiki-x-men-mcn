@@ -392,7 +392,7 @@ _Você é rápido com as palavras, e quem ouve você sente a força do idioma em
 
 _Sistema:_
 
-- Em qualquer iniciativa de intriga, você recebe os [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]] no mesmo grau de sucesso da iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]].
+- Em qualquer iniciativa de intriga, você recebe os [[sistemas/resolucao-de-cenas/intriga#efeitos-de-idioma|Efeitos de Idioma]] no mesmo grau de sucesso da iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] (2 GS), mesmo sem ter rolado Etiqueta antes.
 
 ### LEITOR VORAZ
 
