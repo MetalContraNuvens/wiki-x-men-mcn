@@ -93,6 +93,8 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 >
 > **Duração:** o tempo indicado nos efeitos por NEI de cada Manobra conta após o encerramento da cena de intriga. Durante a própria intriga, quem controla o alvo é a iniciativa [[sistemas/resolucao-de-cenas/intriga#imposição|Imposição]].
 >
+> **Acúmulo:** quando a mesma Manobra acerta você de novo, o NEI novo soma ao que você já carrega daquela Manobra: cada aplicação aprofunda a consequência, e vale o total.
+>
 > **Obrigatoriedade Interpretativa:** Ao aceitar um NEI, você fica vinculado à consequência da Manobra e interpreta essa obrigação em cena. Descumprir ou interpretar mal a obrigação autoriza o Narrador a impor pontos de [[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]] adicionais na narrativa.
 >
 >
