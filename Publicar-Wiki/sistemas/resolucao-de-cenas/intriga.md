@@ -95,6 +95,8 @@ Intriga se resolve nesta ordem: [[#estrutura-geral-e-fluxo-da-cena|Estrutura e F
 >
 > **Acúmulo:** quando a mesma Manobra acerta você de novo, o NEI novo soma ao que você já carrega daquela Manobra: cada aplicação aprofunda a consequência, e vale o total.
 >
+> **Sair da cena:** você carrega o NEI com você: sair da cena não encerra o efeito, que continua até o fim da duração dele.
+>
 > **Obrigatoriedade Interpretativa:** Ao aceitar um NEI, você fica vinculado à consequência da Manobra e interpreta essa obrigação em cena. Descumprir ou interpretar mal a obrigação autoriza o Narrador a impor pontos de [[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]] adicionais na narrativa.
 >
 >
