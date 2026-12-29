@@ -18,6 +18,10 @@ Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, nascida no isolament
 
 **Comeback (maio de 1997).** Em 18 de maio de 1997, os Echoes voltaram aos palcos na Fundição Guilhotina, na zona industrial. O show de retorno não era só entretenimento: ao vocalizar abertamente o termo "Mutante", Alec rasgou a normalidade e uniu a causa pessoal ao pulso da cidade. Desde então a banda opera como manifesto de resistência — e como família escolhida, mesmo sob as pressões da agenda da prefeitura e dos ataques que vieram depois ([[sessoes/2a-temporada/s02e20|S02E20]], [[sessoes/2a-temporada/s02e24|S02E24]], [[sessoes/2a-temporada/s02e26|S02E26]]).
 
+**Praça, Japão e bastidores (1997).** A turnê do Japão negociada pela empresária não se realizou, em meio à crise entre Coronado City e os Novos Estados Unidos ([[sessoes/2a-temporada/s02e07|S02E07]], [[sessoes/2a-temporada/s02e12|S02E12]]). No lugar dela, a banda foi confirmada para o show da Praça Tungstênio, tratado pela empresária como o mais importante da carreira, com cobertura ampla e camarote oficial ([[sessoes/2a-temporada/s02e20|S02E20]]); Alec aceitou tocar insistindo que a apresentação fosse apolítica e sem marcas corporativas ([[sessoes/2a-temporada/s02e13|S02E13]]). O período também expôs tensões internas reveladas em cena e deixou Stephanie hospitalizada em estado crítico ([[sessoes/2a-temporada/s02e24|S02E24]], [[sessoes/2a-temporada/s02e26|S02E26]]).
+
+O fã-clube não oficial da banda, mantido por fãs em 1997, chama-se <a href="../../em-on/the-echoes/fanclub" target="_blank" rel="noopener noreferrer">Aftersound</a>.
+
 ## Álbuns
 
 - **Subfrequência (Subfrequency)** — Introspectivo, camadas densas de sintetizadores que mimetizam o ruído branco das ruas. Letras sobre ouvir o que ninguém diz e estar numa frequência diferente do resto do mundo.
