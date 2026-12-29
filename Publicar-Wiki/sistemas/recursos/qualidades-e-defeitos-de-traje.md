@@ -7,7 +7,7 @@ aliases:
 
 As qualidades possuem um **PV mínimo** totalmente independente entre si e também quanto ao PV mínimo do NT no [[sistemas/recursos/trajes|Sistema de Trajes]]: o personagem precisa sustentar o maior deles para ter acesso a todos. Exemplo: um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra qualidade com PV mínimo 6 exige PV 6; se o PV do personagem cair para 5, ele perde só a qualidade de PV mínimo 6, não o traje nem as outras qualidades.
 
-**Qualidades de traje (16):** [[#camuflado|Camuflado]] · [[#camuflagem-eletromagnética|Camuflagem Eletromagnética]] · [[#camuflagem-térmica|Camuflagem Térmica]] · [[#cinto-de-utilidades|Cinto de Utilidades]] · [[#computador-portátil|Computador Portátil]] · [[#escorregadio|Escorregadio]] · [[#garras|Garras]] · [[#intimidador|Intimidador]] · [[#lâminas-retráteis|Lâminas Retráteis]] · [[#máscara|Máscara]] · [[#rápido-para-vestir|Rápido para Vestir]] · [[#resistente-a-tipo-de-dano|Resistente a [Tipo de Dano]]] · [[#silencioso|Silencioso]] · [[#sobreroupa|Sobreroupa]] · [[#subcamada-de-proteção|Subcamada de Proteção]] · [[#visões-especiais|Visões Especiais]]
+**Qualidades de traje (15):** [[#camuflado|Camuflado]] · [[#camuflagem-eletromagnética|Camuflagem Eletromagnética]] · [[#camuflagem-térmica|Camuflagem Térmica]] · [[#cinto-de-utilidades|Cinto de Utilidades]] · [[#computador-portátil|Computador Portátil]] · [[#escorregadio|Escorregadio]] · [[#intimidador|Intimidador]] · [[#lâminas-retráteis|Lâminas Retráteis]] · [[#máscara|Máscara]] · [[#rápido-para-vestir|Rápido para Vestir]] · [[#resistente-a-tipo-de-dano|Resistente a [Tipo de Dano]]] · [[#silencioso|Silencioso]] · [[#sobreroupa|Sobreroupa]] · [[#subcamada-de-proteção|Subcamada de Proteção]] · [[#visões-especiais|Visões Especiais]]
 
 **Defeitos de traje (11):** [[#brechas|Brechas]] · [[#chamativo|Chamativo]] · [[#com-pegada|Com Pegada]] · [[#frágil|Frágil]] · [[#ruidoso|Ruidoso]] · [[#sem-bolsos|Sem Bolsos]] · [[#sem-elmo|Sem Elmo]] · [[#suporte-para-vestir|Suporte para Vestir]] · [[#visor-estreito--audição-abafada|Visor Estreito / Audição Abafada]] · [[#volumoso|Volumoso]] · [[#vulnerável-a-tipo-de-dano|Vulnerável a [Tipo de Dano]]]
 
@@ -58,12 +58,6 @@ Superfície lisa, que escapa de qualquer pegada.
 
 **Sistema:** pode usar [[sistemas/resolucao-de-cenas/combate#️-libertar|Libertar-se]] como Reação sempre que a VA reduzir todo o dano de um [[sistemas/resolucao-de-cenas/combate#️-agarrar|Agarrar]]. **Requisito:** NT 2 ou menos. **PV mínimo:** 3.
 
-### Garras
-
-Lâminas integradas às mãos do traje.
-
-**Sistema:** adiciona a [[sistemas/resolucao-de-cenas/armas|Garra]] do sistema de Armas, na qualidade do traje, com design Natural: já está equipada, sem Saque. Causa dano B mesmo quando sacrifica todos os GS ao [[sistemas/resolucao-de-cenas/combate#️-agarrar|agarrar]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
-
 ### Intimidador
 
 O traje impõe presença — silhueta, máscara, símbolos.
@@ -74,7 +68,7 @@ O traje impõe presença — silhueta, máscara, símbolos.
 
 Compartimentos que ocultam lâminas no traje. 
 
-**Sistema:** integra até duas armas brancas ao traje de forma discreta, e elas se retraem. Comprada junto com [[#garras|Garras]], as garras são retráteis; junto com uma arma adaptada ao traje (adagas, espadas), oculta essas armas. As lâminas são exatamente as armas da lista de [[sistemas/resolucao-de-cenas/armas|Armas]]; a qualidade só dá a capacidade de ocultá-las no traje. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
+**Sistema:** integra até duas armas brancas ao traje de forma discreta, e elas se retraem ocultas. As lâminas são exatamente as armas da lista de [[sistemas/resolucao-de-cenas/armas|Armas]]. O personagem recebe uma Reação adicional para sacar as lâminas retraídas com [[sistemas/resolucao-de-cenas/combate#️-saque-rápido|Saque Rápido]]. **Requisito:** NT 1 ou mais. **PV mínimo:** 4.
 
 ### Máscara
 
