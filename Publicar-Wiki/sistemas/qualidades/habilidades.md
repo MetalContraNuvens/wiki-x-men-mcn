@@ -455,17 +455,6 @@ Catálogo de Qualidades Habilidade adaptado do blog de Mátria para X-Men 97 / C
 > - Ao rolar um teste de **Coragem**, receba +1R1 igual a sua graduação na especialidade **Coragem**.
 > - Seu **Passivo de Coragem** aumenta em um valor igual a sua graduação de **Atletismo**.
 >
-> ### VETERANO DE GUERRA
->
-> _Exige Status 4_
->
-> _Você já viu combate de verdade e sabe comandar sob pressão._
->
-> _Sistema:_
->
-> - Ao rolar [[sistemas/resolucao-de-cenas/combate#intriga-no-combate|Liderar]], receba +1R1 igual a sua graduação em **Reputação**.
-> - Seu **Passivo** de **Notar** aumenta em um valor igual a sua graduação em **Status**.
->
 > ### BRAVURA INDOMÁVEL
 >
 > _Exige [[#coragem-irracional|CORAGEM IRRACIONAL]] ou [[#valente|VALENTE]]_
