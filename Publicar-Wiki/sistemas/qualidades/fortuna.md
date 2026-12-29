@@ -88,16 +88,16 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > ### CASCA GROSSA
 >
-> _Exige [[#sinistro|SINISTRO]], Atletismo 5 e Resistência 2B_
+> _Exige [[#sinistro|SINISTRO]], Atletismo/Manipulação 5 e Resistência 2B_
 >
 > _Você é um veterano das ruas ou de guerras corporativas. Quando olham para você, veem alguém que sobreviveu ao inferno e voltou._
 >
 > _Sistema:_
 >
-> - [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimentos leves]] não fazem você perder a qualidade [[#sinistro|SINISTRO]].
-> - Você recebe +1R1 em Intimidação para cada graduação na perícia.
+> - Você mantém a qualidade [[#sinistro|SINISTRO]] enquanto a soma do seu [[sistemas/resolucao-de-cenas/combate#barra-de-ferimentos-1x-vigor|Ferimento]], da sua [[sistemas/resolucao-de-cenas/intriga#frustração|Frustração]] e da sua [[sistemas/resolucao-de-cenas/combate#fadiga|Fadiga]] for menor que 4 mais a sua graduação em Resistência.
+> - Você recebe +1R1 em Intimidar para cada graduação em Intimidar.
 >
-> _Perda:_ Você fica incapacitado permanentemente.
+> _Perda:_ Você fica incapacitado como lutador.
 
 > [!note]- 🤝 Vínculos & Rede
 >
