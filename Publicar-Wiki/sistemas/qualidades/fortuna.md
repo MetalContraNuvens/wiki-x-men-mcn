@@ -339,6 +339,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > - Escolha 1 nicho por compra, na lista abaixo. Você pode comprar esta qualidade várias vezes, expandindo a sua influência para um novo nicho a cada compra.
 > - Para cada vez que você comprar esta qualidade, receba +1B de **Reputação**.
+> - Uma qualidade que conta como nova compra de **FAMOSO** entrega o mesmo que uma compra: você recebe +1B de **Reputação** e escolhe um nicho novo.
 > - Quando você rolar um teste de **Reputação** contra um interlocutor que conhece a sua fama, transforme todos os **B**s em **D**s.
 > - Onde você for reconhecido, para cada graduação em Reputação, você sofre um redutor de −1B em **Mesclar**.
 >
