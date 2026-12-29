@@ -19,7 +19,7 @@ unlisted: true
 <span aria-disabled="true">ENQUETES</span>
 <span aria-disabled="true">GUESTBOOK</span>
 <span aria-disabled="true">LINKS / WEBRING</span>
-<span class="em-on-fan-menu-extra">última atualização:<br/>noite do show da praça<br/><br/>webmaster:<br/>eco_de_heywood</span>
+<span class="em-on-fan-menu-extra">última atualização:<br/>véspera do show da praça<br/><br/>webmaster:<br/>eco_de_heywood</span>
 </div>
 <div class="em-on-fan-texto">
 
@@ -35,7 +35,7 @@ unlisted: true
 
 ## E a turnê do Japão?
 
-**Boato, com versões brigando.** Uma versão diz que Tóquio caiu por causa da crise da cidade com os Novos Estados Unidos. Outra culpa a prefeitura, que teria trocado o Japão por evento de praça. Outra culpa a empresária. Outra, a mais repetida no guestbook, diz que Alec «se vendeu». Nenhuma versão tem documento, comunicado ou testemunha com nome. O que o fã sabe é só isto: o show de Tóquio não aconteceu e o da praça, sim.
+**Boato, com versões brigando.** Uma versão diz que Tóquio caiu por causa da crise da cidade com os Novos Estados Unidos. Outra culpa a prefeitura, que teria trocado o Japão por evento de praça. Outra culpa a empresária. Outra, a mais repetida no guestbook, diz que Alec «se vendeu». Nenhuma versão tem documento, comunicado ou testemunha com nome. O que o fã sabe é só isto: Tóquio caiu e o show da praça ainda vai acontecer.
 
 ## Bart e Mag
 
@@ -47,11 +47,11 @@ unlisted: true
 
 ## O show da Praça Tungstênio
 
-**Boato com camarote.** Contam que o prefeito estava no camarote VIP, que tinha figurão de corporação do lado, que a cobertura de TV era gigante e que a ordem nos bastidores era uma só: ninguém dá vexame. Se foi o show mais importante da carreira, como dizem, então a banda tocou com a cidade inteira olhando — e o fã-clube registrou cada segundo que conseguiu enxergar da grade.
+**Boato com camarote.** Contam que o prefeito vai estar no camarote VIP, que vai ter figurão de corporação do lado, que a cobertura de TV vai ser gigante e que a ordem nos bastidores é uma só: ninguém dá vexame. Se é o show mais importante da carreira, como dizem, então a banda vai tocar com a cidade inteira olhando — e o fã-clube vai registrar cada segundo que conseguir enxergar da grade.
 
 ## Otto e o Santorua
 
-**Boato bom.** Dizem que o Otto quis que o Santorua abrisse o show para limpar as energias do chão de Pacífica, e que nem todo mundo na banda achou graça. Quem conhece o Otto sabe: para ele, ritmo também é reza. Se o Santorua abrir o próximo, o Aftersound vai estar na primeira fila com vela e tudo.
+**Boato bom.** Dizem que o Otto quer que o Santorua abra o show para limpar as energias do chão de Pacífica, e que nem todo mundo na banda achou graça. Quem conhece o Otto sabe: para ele, ritmo também é reza. Se o Santorua abrir o show da praça, o Aftersound vai estar na primeira fila com vela e tudo.
 
 ## Enquetes da semana
 
@@ -73,7 +73,7 @@ Bootleg, gravação rara e troca entre fãs só entram aqui como lista de desejo
 ## Guestbook / Mural de recados
 
 <div class="em-on-fan-guest">
-<div><b>neon_menina</b> — eu estava na grade da praça. O prefeito piscou no refrão, eu vi.</div>
+<div><b>neon_menina</b> — vou estar na grade da praça. Se o prefeito piscar no refrão, eu conto aqui.</div>
 <div><b>baixo_do_bart</b> — deixem o Bart em paz. Tabloide não é fã-clube.</div>
 <div><b>tecla_fria</b> — fax enviado pela Teph. Volta logo, rainha dos teclados.</div>
 <div><b>eco_de_heywood</b> — moderador cansado avisa: boato sem fonte entra marcado como boato ou não entra.</div>
