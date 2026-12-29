@@ -178,8 +178,9 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
-> - No dia a dia, dois guarda-costas acompanham você, revezando-se ao longo dos dias.
-> - Uma vez por dia, você pode convocar todo o esquadrão (Coletivo +1) para uma missão.
+> - Uma vez por semana, você faz um teste de **Status com Administração**, com a dificuldade conforme a distância em relação à sua equipe.
+> - Naquela semana, acompanham você 1 segurança + 1 para cada Grau de Sucesso no teste.
+> - Em Falha Crítica, nenhum segurança acompanha você naquela semana.
 >
 > _Perda:_ Você não consegue pagar os salários (PV 7 ou menor).
 
