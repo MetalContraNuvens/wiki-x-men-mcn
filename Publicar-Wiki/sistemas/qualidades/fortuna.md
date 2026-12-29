@@ -201,14 +201,14 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > ### TÉCNICO
 >
-> _Exige Ofício com Arrombar e Sobrevivência 5_
+> _Exige Ofício com Mecânica e Sobrevivência 5_
 >
 > _Você cria, conserta e modifica. De carros a bombas, armas e todo tipo de equipamento mecatrônico._
 >
 > _Sistema:_
 >
 > - Com acesso a uma oficina, você produz itens de qualidade Superior pelo custo de itens Comuns.
-> - Você recebe **+1 Nível de PV** para cada duas graduações em Arrombar.
+> - Você recebe **+1 Nível de PV** para cada duas graduações em Mecânica.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 7 (Elite Local).
 >
 > _Perda:_ Você perde a sua oficina ou as suas ferramentas.
