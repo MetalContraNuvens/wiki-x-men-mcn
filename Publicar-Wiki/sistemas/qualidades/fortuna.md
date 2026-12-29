@@ -201,7 +201,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > ### TÉCNICO
 >
-> _Exige Ofício com Conduzir e Sobrevivência 5_
+> _Exige Ofício com Arrombar e Sobrevivência 5_
 >
 > _Você cria, conserta e modifica. De carros a bombas, armas e todo tipo de equipamento mecatrônico._
 >
