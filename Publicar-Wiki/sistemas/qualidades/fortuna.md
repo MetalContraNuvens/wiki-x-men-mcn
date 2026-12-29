@@ -193,6 +193,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
+> - Compra única: você adquire esta qualidade uma vez só, para um ofício.
 > - Você possui um empreendimento e alguns clientes, que garantem a renda para sustentar o seu padrão de vida.
 > - Você recebe **+1 Nível de PV para cada duas graduações na especialidade do Ofício**.
 > - Teto: esta qualidade sobe o seu **PV** até, no máximo, PV 6 (Classe Média Alta).
@@ -221,6 +222,7 @@ Qualidades relacionadas aos seus recursos, à sua reputação e à sua influênc
 >
 > _Sistema:_
 >
+> - Compra única: você adquire esta qualidade uma vez só, para uma arte.
 > - Defina um teste de Atributo com Especialidade para a sua arte.
 > - Quando você apresentar a sua arte numa intriga, você pode fazer a iniciativa de [[sistemas/resolucao-de-cenas/intriga#etiqueta|Etiqueta]] rolando esse teste.
 > - Você recebe **+1 Nível de PV para cada duas graduações em Reputação**.
