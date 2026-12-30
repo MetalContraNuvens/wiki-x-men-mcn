@@ -24,7 +24,7 @@ O nível de trajeto que você sustenta depende do seu [[sistemas/recursos/padrao
 - **PV 8 (Frota blindada):** o carro blindado chega em 10 minutos no Centro, com motorista ex-militar e um segurança armado ao lado. O carro aguenta tiro leve e atravessa bloqueio improvisado, e a equipe responde fogo de gangue para tirar você dali. Ela não enfrenta equipe corporativa pesada nem AV: desvia e some com você.
 - **PV 10 (Rota dedicada):** o trajeto é montado para você: rota varrida antes, comboio com carros de troca e equipe de ex-militares autorizada a neutralizar qualquer ameaça ativa durante o trajeto, com plano de fuga pronto. Você atravessa até distrito em guerra. Desembarcou, acabou: a equipe não guarda o prédio nem escolta você a pé.
 
-Como o gasto se compara ao seu PV está em [[sistemas/recursos/padrao-de-vida#seu-trajeto-com-a-delamain|Seu trajeto com a Delamain]].
+Contratar acima do seu nível segue a mesma conta de qualquer gasto: compare o PV do nível com o seu PV em [[sistemas/recursos/padrao-de-vida#como-você-gasta|Como você gasta]].
 
 ## Navegação
 
