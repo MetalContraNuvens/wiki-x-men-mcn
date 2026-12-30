@@ -19,6 +19,8 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Configuração Padrão:** 1 [[#economia-de-ações-por-rodada|Ação Primária]] + 1 [[#economia-de-ações-por-rodada|Ação Secundária]] + 1 [[#economia-de-ações-por-rodada|Reação]].
 > - **Configuração Alternativa:** 2 Ações Secundárias + 1 [[#economia-de-ações-por-rodada|Reação]].
 >
+> Sustentar função básica com passivo de 0 a 4 também gasta [[#economia-de-ações-por-rodada|Ação Secundária]] ou [[#economia-de-ações-por-rodada|Reação]]; os limiares e as oito funções estão em [[sistemas/resolucao-de-cenas/passivo-de-funcao-basica|Passivo de Função Básica]].
+>
 > ### Definições de Escala Temporal
 >
 > - **Turno:** A janela de atuação ativa do personagem. Ocorre quando chega a sua vez na ordem de iniciativa.
