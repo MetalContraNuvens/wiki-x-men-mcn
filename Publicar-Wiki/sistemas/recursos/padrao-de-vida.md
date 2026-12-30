@@ -81,7 +81,7 @@ A [[faccoes/corps/tti|Trauma Team International (TTI)]] é uma [[faccoes/corps/i
 
 ## Sua hospedagem no Konpeki Plaza
 
-O [[locais/konpeki-plaza|Konpeki Plaza]] é a outra [[faccoes/corps/index#holdtrust|HoldTrust]] conhecida: o mega-hotel território neutro e diplomático entre as megacorporações. Assim como o plano da [[faccoes/corps/tti|TTI]], o nível de hospedagem que você sustenta depende do seu PV:
+O [[locais/konpeki-plaza|Konpeki Plaza]] é uma [[faccoes/corps/index#holdtrust|HoldTrust]]: o mega-hotel território neutro e diplomático entre as megacorporações. Hospedar-se lá é comprar essa neutralidade — um endereço onde nenhuma megacorporação manda e onde você recebe e negocia sob a regra da casa. O seu PV decide em que nível dessa casa você mora:
 
 - **PV 6 (Quarto):** você se hospeda num quarto do hotel, com o serviço e a neutralidade da casa. Estar hospedado no Konpeki é um certificado de corpe.
 - **PV 8 (Suíte):** você sustenta uma suíte executiva e recebe dentro do território neutro, negociando sem estar no território de nenhuma megacorporação.
@@ -91,9 +91,9 @@ Hospedar-se acima do seu nível segue a mesma conta de qualquer gasto: compare o
 
 ## Seu trajeto com a Delamain
 
-A [[faccoes/corps/delamain|Delamain Transit]] é a empresa de táxi de alto padrão da cidade: você contrata o trajeto e a segurança vem junto, com motorista de elite. A proteção vale durante o trajeto, do embarque ao desembarque — segurança perene, fora do carro, é mercado da [[faccoes/corps/arasaka|Arasaka]] e da [[faccoes/corps/militech|Militech]]. Assim como o plano da [[faccoes/corps/tti|TTI]], o nível de trajeto que você sustenta depende do seu PV:
+A [[faccoes/corps/delamain|Delamain Transit]] é a empresa de táxi de alto padrão da cidade. Você contrata o trajeto e, nos níveis protegidos, a segurança vem junto, com motorista de elite: a proteção vale do embarque ao desembarque, e termina quando você desce — segurança perene, fora do carro, é mercado da [[faccoes/corps/arasaka|Arasaka]] e da [[faccoes/corps/militech|Militech]]. O seu PV decide como você atravessa a cidade:
 
-- **PV 4 (Táxi comum):** um táxi comum da Delamain busca você e leva você ao destino, sem a proteção dos níveis acima.
+- **PV 4 (Táxi comum):** um táxi comum da Delamain busca você e leva você ao destino, com o padrão da casa e sem escolta nem blindagem.
 - **PV 6 (Trajeto protegido):** um motorista da Delamain busca você e leva você ao destino, com a segurança do serviço durante todo o caminho.
 - **PV 8 (Frota blindada):** você atravessa a cidade em carro blindado da frota, o padrão de quem transporta executivo e ativo entre distritos.
 - **PV 10 (Rota dedicada):** o trajeto é montado para você, com a frota e os motoristas dedicados à sua travessia.
