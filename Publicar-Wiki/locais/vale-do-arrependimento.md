@@ -7,7 +7,7 @@ aliases:
 
 O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais/index|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da [[faccoes/corps/biotechnica|Biotechnica]].
 
-![Estrada de terra do Vale entre cortiços, hortas e a van da igreja, com a cidade ao fundo](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
+![Avenida de asfalto esburacado do Vale entre cortiços densos de dois a três andares, carros antigos, van da igreja e multidão na rua](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
 
 ## Do Projeto Eden ao Vale
 
@@ -20,9 +20,9 @@ O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: perife
 
 ## Geografia e moradia
 
-Diferente das favelas verticais e megatorres de outras periferias, o Vale é um labirinto contínuo de cortiços e sobrados de alvenaria e madeira com no máximo dois andares, sobre os antigos lotes horizontais do Projeto Eden. Famílias numerosas, alta taxa de natalidade, poeira do deserto, criações comunitárias e fumaça de fogões rudimentares. Entre os blocos, hortas comunitárias e pequenos currais de aves, ovinos e cães de guarda, cultivados de forma braçal até as bordas das Terras Baldias.
+Diferente das favelas verticais e megatorres de outras periferias, o Vale é um labirinto contínuo e denso de cortiços e sobrados de alvenaria e madeira de dois a três andares, colados uns nos outros sobre os antigos lotes horizontais do Projeto Eden: uma grande favela horizontal, com dezenas de milhares de moradores, asfalto esburacado e carros antigos nas ruas cheias. Famílias numerosas, alta taxa de natalidade, poeira do deserto, criações comunitárias e fumaça de fogões rudimentares. Nas bordas, nos quintais apertados e nas lajes, hortas comunitárias e pequenos currais de aves, ovinos e cães de guarda, cultivados de forma braçal até as bordas das Terras Baldias.
 
-![Moradia e hortas do Vale, moradores buscando água na bomba manual](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
+![Rua interna do Vale entre cortiços densos de dois a três andares, moradores na bomba manual, carros antigos e crianças na rua](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
 
 ## A Ordem da Terra Redimida e os Inquisidores
 
@@ -32,11 +32,11 @@ Quem vigia e reprime em nome dessa ordem são os [[faccoes/marginais/inquisidore
 
 ## Pontos de interesse
 
-![Monastério murado do Vale ao entardecer, van da igreja junto ao portão](../imagens/locais/vale-do-arrependimento/abadia-central.jpg)
+![Monastério murado do Vale ao entardecer, cercado pela favela densa de cortiços, van da igreja e multidão junto ao portão](../imagens/locais/vale-do-arrependimento/abadia-central.jpg)
 
 ![Igrejinha do Vale](../imagens/locais/vale-do-arrependimento/igrejinha.jpg)
 
-- **Monastério de San Kevin** — Maior estrutura isolada do bairro, erguida sobre as fundações do que seria o centro administrativo original de Richard Night, cercada por muros altos de alvenaria. Quartel-general dos Inquisidores, residência do Padre Kevin King e depósito central de grãos e sementes.
+- **Monastério de San Kevin** — Maior estrutura do bairro, cercada pela favela densa de cortiços, erguida sobre as fundações do que seria o centro administrativo original de Richard Night, cercada por muros altos de alvenaria. Quartel-general dos Inquisidores, residência do Padre Kevin King e depósito central de grãos e sementes.
 - **Templos da Terra Redimida** — Grandes galpões de teto alto com vigas de aço reciclado: centros de distribuição de rações, tribunais de costumes presididos pelos diáconos e locais de culto obrigatório.
 - **Escolas Paroquiais da Ordem** — Únicos centros de alfabetização e instrução permitidos no bairro, em concreto bruto, com educação estritamente religiosa e foco no trabalho manual. Instrução técnica ou digital é proibida e punida como heresia.
 - **Mosteiro do Vale do Arrependimento** — Alvo do plano de infiltração fotográfica de [[personagens/jogadores/greeze|Greeze]] e [[personagens/npcs/joane-aux|Joane Aux]], para fotografar documentos e evidências sem mover nada do lugar. Pode ser o mesmo lugar que o Monastério de San Kevin; nenhuma fonte confirma.
