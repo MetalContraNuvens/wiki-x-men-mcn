@@ -107,7 +107,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **DnB** — Eixo B do dano do ataque: atributo, Cruel, Crítico e bônus da manobra, somados direto. [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|Combate]]
 - **Cruel** — Valor do ataque somado ao DnB: piso de trauma do golpe. [[sistemas/resolucao-de-cenas/armas|Armas]]
 - **Crítico** — Valor do ataque somado ao DnB em acerto crítico (4+ GS). [[sistemas/resolucao-de-cenas/armas|Armas]]
-- **Penetrante** — Valor do ataque que reduz o VA efetivo do alvo. [[sistemas/resolucao-de-cenas/armas|Armas]]
+- **Precisão** — Valor do ataque que reduz o VA efetivo do alvo. [[sistemas/resolucao-de-cenas/armas|Armas]]
 - **Estilhaçador** — Valor do ataque que reduz o VA do alvo e soma contra a Durabilidade de objetos. [[sistemas/resolucao-de-cenas/armas|Armas]]
 - **Rápido** — Valor do ataque no Ataque Duplo: cada instância ganha +Rápido B. [[sistemas/resolucao-de-cenas/armas|Armas]]
 - **Treinamento (T)** — Custo de precisão do ataque: cada T remove 1B da rolagem, soma +1 DnA e +3 Crítico. [[sistemas/resolucao-de-cenas/armas|Armas]]
