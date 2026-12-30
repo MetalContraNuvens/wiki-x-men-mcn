@@ -190,17 +190,157 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 >
 
-> [!note]- <span id="pontaria-disparo-arremesso-e-supressão"></span>Pontaria: Disparo e Arremesso
+> [!note]- <span id="pontaria-disparo"></span>Pontaria: Disparo
 >
-> Você atira ou arremessa a sua arma com as especialidades de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]]: **Disparo**, quando você mira com a sua arma — fogo, arco, besta —, e **Arremesso**, quando você lança a sua arma com a mão. A distância é categoria do seu ataque, pelo Alcance da sua arma:
+> Você atira com a sua arma usando Disparo, especialidade de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]]; quando você lança a sua arma com a mão, você usa Arremesso, pelos valores da especialidade acima. Com [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]], o seu tiro contorna cobertura e linha direta; com Supressão, você faz fogo de cobertura, sem alvo, no [[sistemas/resolucao-de-cenas/combate#ataque|Combate]].
 >
-> | A | Categoria | Pre | T |
-> |---|---|---|---|
-> | 0 | Curta | 12 | 0T |
-> | 1 | Média | — | — |
-> | 2 | Longa | 6 | +1T |
+> Arma é objeto; quem tem dano é o ataque. A arma de tiro guarda
+> Q, V, A e D. Bala se conta e é padrão: tipo de bala não se diferencia para
+> dano. As características do disparo moram na arma, pelo design
+> dela.
 >
-> Quando você ataca à distância, Pre e Treinamento da distância entram no seu ataque como os da especialidade: Pre pela tabela acima, com o fator de Qualidade da sua arma, e +1T na Longa. Com [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]], você faz o seu Disparo ou Arremesso ricochetear em superfície, contornando a cobertura e a linha direta; com Supressão, você faz ataque de fogo de cobertura, sem alvo, no [[sistemas/resolucao-de-cenas/combate#ataque|Combate]]. As especialidades entram no catálogo de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]].
+> ### A arma de tiro
 >
-> Você ainda vai encontrar aqui arco, besta e zarabatana, e as armas de fogo por categoria — pistola leve/ocultável, pistola pesada/revólver, SMG, rifle de assalto, shotgun (slug e cartucho), rifle de precisão, metralhadora leve, lança-granadas, granadas (fragmentação, fumaça, flash e gás), taser de disparo, arma de rede/cola, tranquilizante, lança-chamas, railgun/arma de energia, microwaver/PEM, sônica e ácido/paintball. Elas entram na Etapa 2, com os valores calculados pelo mesmo modelo: categoria e modo definem o seu ataque, o modelo é a pele, e com arma não-letal você impõe condição.
+> | Letra | Característica | Varia |
+> |---|---|---:|
+> | Q | Qualidade | 0 a 3 |
+> | V | Volume | 0 a 5 |
+> | A | Alcance | 0 a 2 |
+> | D | Design | características especiais únicas |
 >
+> #### Q — Qualidade
+>
+> 0 Improvisada, 1 Comum, 2 Superior, 3 Extraordinária.
+>
+> | Modifica | Q0 | Q1 | Q2 | Q3 | Fórmula |
+> |---|---:|---:|---:|---:|---|
+> | DnA | −1 | 0 | +1 | +2 | Q − 1 |
+> | Mod. Ataque | −1 | 0 | +1 | +2 | Q − 1 |
+> | Pre | −1/3 | 0 | +1/3 | +2/3 | × (Q + 2) / 3 |
+> | Durabilidade | 12 | 15 | 18 | 21 | 12 + 3Q |
+> | Alcance Máximo | metade | valor do A | dobro | quádruplo | × 2^(Q−1) |
+>
+> #### V — Volume
+>
+> Porte e calibre da arma: V0 pistola e revólver, V1 submetralhadora,
+> V2 espingarda e fuzil de assalto, V3 fuzil de
+> precisão, V4 fuzil .50 e metralhadora, V5 minigun.
+>
+> | Modifica | V0 | V1 | V2 | V3 | V4 | V5 | Fórmula |
+> |---|---:|---:|---:|---:|---:|---:|---|
+> | Cru | −4 | 0 | +4 | +8 | +12 | +16 | 4V − 4 |
+> | Crí | 4 | 8 | 12 | 16 | 20 | 24 | 4V + 4 |
+>
+> Arma com V2 ou mais é de duas mãos: atirar com uma mão só custa
+> −2B na rolagem.
+>
+> #### A — Alcance
+>
+> Categoria de distância da arma, nas categorias do combate:
+> A0 Curta, A1 Média, A2 Longa. O Alcance Máximo da arma vem do A.
+> O que o Alcance faz no ataque está na relação de Alcance, abaixo.
+>
+> | A | Categoria | Alcance Máximo |
+> |---|---|---:|
+> | 0 | Curta | 50 m |
+> | 1 | Média | 150 m |
+> | 2 | Longa | 300 m |
+>
+> A Qualidade amplia o Alcance Máximo, pela tabela de Qualidade.
+>
+> #### D — Design
+>
+> - **Semiautomática**: permite [[sistemas/resolucao-de-cenas/combate#ataque-preciso|Ataque Preciso]] em cada instância do
+>   [[sistemas/resolucao-de-cenas/combate#ataque-duplo|Ataque Duplo]].
+> - **Automática**: rajada, e permite [[sistemas/resolucao-de-cenas/combate#ataque-amplo|Ataque Amplo]] em cada instância
+>   do [[sistemas/resolucao-de-cenas/combate#ataque-duplo|Ataque Duplo]].
+> - **Escopeta**: dano Vorpal, pela relação de Alcance.
+> - **Transpassar**: o tiro atravessa o alvo ou a cobertura e pode
+>   atingir um segundo alvo atrás, na mesma linha, pela relação de
+>   Alcance.
+> - **Mira**: dá Visão Aguçada e permite Procurar e Concentrar com
+>   uma ação primária, pela relação de Alcance.
+> - **Laser**: +1B na rolagem, pela relação de Alcance.
+> - **Silenciada**: o tiro preserva a posição do atirador pelo som.
+> - **Anti-blindagem**: Pre dobra contra veículo e estrutura.
+> - **Flechas**: design do arco. DnB soma Força no lugar de
+>   Agilidade. O arco não fica carregado: recarregar sempre
+>   imediatamente antes de atacar. O Crítico entra uma vez só, a
+>   partir de 4 GS.
+> - **Virote**: design da besta. Recarregar gasta ação primária. O
+>   Crítico entra uma vez só, a partir de 4 GS.
+>
+> ### O ataque de disparo
+>
+> Base do disparo: **DnA 7, Pre 0, Cru 0**.
+>
+> - **T = 1 de base** para toda arma de disparo. Semiautomática e
+>   Automática reduzem −1T; Flechas somam +1T. Cada T: −1B, +1 DnA,
+>   +3 Crí.
+> - **DnA = 7 + T + (Q − 1).**
+> - **Cruel = (4V − 4)**, mais design.
+> - **Crí = (4V + 4) + 3T.**
+> - **DnB = Agilidade + Cruel**, salvo design.
+> - Dano bruto = (DnA × Graus de Sucesso) + DnB.
+>
+> Arma de fogo pode ser Semiautomática ou Automática, pelo design. O
+> Crítico do disparo entra uma vez a partir de 2 GS e de novo a
+> partir de 4 GS. Cartucho é quantos tiros a arma dá antes de
+> recarregar: quando o cartucho acaba, recarregar é característica
+> de todas as armas, pela manobra [[sistemas/resolucao-de-cenas/combate#recarregar|Recarregar]] do [[sistemas/resolucao-de-cenas/combate|Combate]]. Arco e
+> besta têm cartucho 1. Arma Automática gasta 3 balas em qualquer
+> ataque padrão e 10 balas em [[sistemas/resolucao-de-cenas/combate#ataque-amplo|Ataque Amplo]]; na rajada, o ataque se
+> divide em instâncias gastando 3 balas por instância.
+>
+> #### Relação de Alcance
+>
+> O Alcance é a característica principal do disparo: os valores do
+> ataque que dependem da distância saem da relação entre a categoria
+> da arma e a distância efetiva do alvo. Pre vale para todo tiro;
+> Tra, Vor, Las e Mir valem para a arma que tem o design.
+> Penetrante é o bônus de Precisão quando o A da arma é maior que o
+> A do alvo. Alvo além do alcance da arma sofre os efeitos descritos
+> no [[sistemas/resolucao-de-cenas/combate|Combate]]; as linhas 0×1, 0×2 e 1×2 mostram o que a
+> arma entrega nessa relação.
+>
+> | A arma × A alvo | Pre | Pen | Tra | Vor | Las | Mir |
+> |---|---:|---|---|---|---|---|
+> | 0×0 | 6 | — | — | — | +1B | — |
+> | 0×1 | 0 | — | — | — | +1B | — |
+> | 0×2 | 0 | — | — | — | — | — |
+> | 1×0 | 9 | +3 | atravessa | sim | +1B | — |
+> | 1×1 | 6 | — | — | — | +1B | sim |
+> | 1×2 | 0 | — | — | — | +1B | sim |
+> | 2×0 | 12 | +6 | atravessa | sim | +1B | — |
+> | 2×1 | 9 | +3 | atravessa | sim | +1B | sim |
+> | 2×2 | 6 | — | — | — | +1B | sim |
+>
+> - **Pre** = tabela × (Q + 2) / 3.
+> - **Pen**: bônus de Precisão já somado no Pre da linha.
+> - **Tra**: o tiro atravessa, como no design Transpassar.
+> - **Vor**: dano Vorpal.
+> - **Las**: +1B na rolagem.
+> - **Mir**: Procurar e Concentrar com uma ação primária.
+>
+> ### Montagem do disparo (qualidade comum, Q1)
+>
+> Parêntese ao lado da arma: (V/A).
+>
+> | Arm | Tre | DnA | Cru | Crí | Car | Des |
+> |---|---:|---:|---:|---:|---:|---|
+> | Pistola (0/0) | 0 | 7 | −4 | 4 | 15 | Semiautomática |
+> | Revólver (0/0) | 1 | 8 | −4 | 7 | 6 | — |
+> | Submetralhadora (1/0) | 0 | 7 | 0 | 8 | 30 | Automática |
+> | Espingarda (2/1) | 1 | 8 | +4 | 15 | 6 | Escopeta |
+> | Fuzil de assalto (2/1) | 0 | 7 | +4 | 12 | 30 | Automática |
+> | Rifle de ferrolho (2/1) | 1 | 8 | +4 | 15 | 5 | Transpassar |
+> | Fuzil de precisão (3/2) | 1 | 8 | +8 | 19 | 5 | Mira |
+> | Fuzil .50 (4/2) | 1 | 8 | +12 | 23 | 10 | Mira, Anti-blindagem, Transpassar |
+> | Metralhadora (4/2) | 0 | 7 | +12 | 20 | 100 | Automática |
+> | Minigun (5/2) | 0 | 7 | +16 | 24 | 100 | Automática |
+> | Arco (1/1) | 2 | 9 | 0 | 14 | 1 | Flechas |
+> | Besta (2/1) | 1 | 8 | +4 | 15 | 1 | Virote |
+>
+> ### Em teste
+>
+> Custo do design e arma longa em espaço fechado são valores em teste.
