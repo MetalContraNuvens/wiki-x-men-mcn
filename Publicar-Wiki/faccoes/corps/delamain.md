@@ -17,7 +17,7 @@ O que a Delamain vende é chegar: você entra no carro, o trajeto é protegido, 
 
 ## Serviço por Padrão de Vida
 
-O nível de trajeto que você sustenta depende do seu [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]]: trajeto protegido a partir do PV 6, frota blindada a partir do PV 8 e rota dedicada a partir do PV 10. O que cada nível entrega está em [[sistemas/recursos/padrao-de-vida#seu-trajeto-com-a-delamain|Seu trajeto com a Delamain]].
+O nível de trajeto que você sustenta depende do seu [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]]: táxi comum, sem proteção, a partir do PV 4; trajeto protegido a partir do PV 6, frota blindada a partir do PV 8 e rota dedicada a partir do PV 10. O que cada nível entrega está em [[sistemas/recursos/padrao-de-vida#seu-trajeto-com-a-delamain|Seu trajeto com a Delamain]].
 
 ## Navegação
 
