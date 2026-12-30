@@ -73,8 +73,18 @@ A queda é o preço da compra: no +1, o seu PV fica 1 abaixo temporariamente, en
 
 ## O seu plano TTI (Trauma Team)
 
-Quando você se fere em combate, é o plano que você assina que decide quão rápido o resgate chega até você — e o seu PV decide qual plano você assina:
+A [[faccoes/corps/tti|Trauma Team International (TTI)]] é uma [[faccoes/corps/index#holdtrust|HoldTrust]] de saúde armada. Quando você se fere em combate, é o plano que você assina que decide quão rápido o resgate chega até você — e o seu PV decide qual plano você assina:
 
 - **PV 4 (TTI Silver):** a ambulância vem buscar você pela estrada e pode demorar 20 minutos no trânsito. Se tiver tiroteio, a equipe espera a polícia chegar antes de entrar.
 - **PV 6 (TTI Gold):** o AV (Aerodyne) vem buscar você pelo céu e chega em 7 minutos. A equipe desce com armas leves para buscar você, evitando briga com gangues grandes.
 - **PV 8 (TTI Platinum):** o "Anjo da Morte" chega em 3 minutos, e a equipe (ex-militares) tem autorização para neutralizar qualquer ameaça ativa a você. Você assina esse plano a partir do PV 8.
+
+## Sua hospedagem no Konpeki Plaza
+
+O [[locais/konpeki-plaza|Konpeki Plaza]] é a outra [[faccoes/corps/index#holdtrust|HoldTrust]] conhecida: o mega-hotel território neutro e diplomático entre as megacorporações. Assim como o plano da [[faccoes/corps/tti|TTI]], o nível de hospedagem que você sustenta depende do seu PV:
+
+- **PV 6 (Quarto):** você se hospeda num quarto do hotel, com o serviço e a neutralidade da casa. Estar hospedado no Konpeki é um certificado de corpe.
+- **PV 8 (Suíte):** você sustenta uma suíte executiva e recebe dentro do território neutro, negociando sem estar no território de nenhuma megacorporação.
+- **PV 10 (Cobertura):** você sustenta a cobertura, o topo do hotel, e negocia a partir dela como magnata.
+
+Hospedar-se acima do seu nível segue a mesma conta de qualquer gasto: compare o PV do nível com o seu PV em [[sistemas/recursos/padrao-de-vida#como-você-gasta|Como você gasta]].
