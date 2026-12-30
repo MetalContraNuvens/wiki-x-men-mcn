@@ -20,6 +20,10 @@ Concentra praticamente todas as grandes empresas orientais. As marcas orientais 
 
 As farmacêuticas do século XX tornaram-se uma só corporação: a Biotechnica. Uma marca farmacêutica antiga citada na cidade é, neste cenário, uma subempresa desse grupo.
 
+### [[faccoes/corps/delamain|Delamain Transit]]
+
+Empresa de táxi de alto padrão, segurança e transporte no mesmo serviço: motoristas de elite e frotas blindadas, com segurança durante o trajeto. É uma corporação ascendente, não uma HoldTrust.
+
 ### [[faccoes/corps/entidades-ascendentes|Entidades Ascendentes]]
 
 Nem toda corporação pesa o mesmo. Esta página explica a escala corporativa de Coronado City em três degraus: as Megacorps no topo; as Corporações Ascendentes, de segundo escalão, preenchendo os nichos infraestruturais ou estéticos que as Megacorps deixam de lado — como a Delamain Transit, a Velvet Overclock, a Ouroboros Reclamation, a Gallo Independent e a Humanity First. Ascendente é a corporação que potencialmente pode crescer até virar megacorp ou ser absorvida por uma antes disso, como a Delamain. Abaixo delas ficam as empresas comuns.

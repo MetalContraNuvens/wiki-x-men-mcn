@@ -61,6 +61,7 @@ A wiki está em construção e evolução. Ausência não é inexistência: algu
 - [Corps](https://wiki-x-men-mcn.pages.dev/faccoes/corps/): megacorporações e entidades corporativas conhecidas, incluindo as HoldTrust neutras.
 - [Trauma Team International (TTI)](https://wiki-x-men-mcn.pages.dev/faccoes/corps/tti): saúde armada sob contrato, entidade HoldTrust neutra, planos por Padrão de Vida.
 - [Konpeki Plaza](https://wiki-x-men-mcn.pages.dev/locais/konpeki-plaza): mega-hotel HoldTrust, território neutro entre as megacorporações, níveis de hospedagem por Padrão de Vida.
+- [Delamain Transit](https://wiki-x-men-mcn.pages.dev/faccoes/corps/delamain): táxi de alto padrão com segurança durante o trajeto, corporação ascendente (não HoldTrust), serviço por Padrão de Vida.
 - [Facções Marginais](https://wiki-x-men-mcn.pages.dev/faccoes/marginais/): grupos à margem das corps.
 - [Nômades](https://wiki-x-men-mcn.pages.dev/faccoes/nomades/): grupos nômades conhecidos.
 - [Padrão de Vida](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/padrao-de-vida): recurso de padrão de vida do personagem.
