@@ -25,6 +25,10 @@ Grupo formado por Roxy, Luna, Bia e Nina. [[faccoes/marginais/cores-da-noite|Pá
 
 Megacorporação entre as que tentam ampliar seu controle dentro de Coronado City. [[faccoes/corps/biotechnica|Página da Biotechnica]]
 
+### Delamain Transit
+
+Empresa de táxi de alto padrão, segurança durante o trajeto com motoristas de elite e frotas blindadas; corporação ascendente, não HoldTrust. [[faccoes/corps/delamain|Página da Delamain]]
+
 ### Entidades Ascendentes
 
 A escala entre Megacorps, Ascendentes e empresas comuns, e quais corporações citadas ocupam cada posição. [[faccoes/corps/entidades-ascendentes|Página das Entidades Ascendentes]]

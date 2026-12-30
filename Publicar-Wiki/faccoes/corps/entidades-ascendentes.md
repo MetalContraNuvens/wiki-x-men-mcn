@@ -10,7 +10,7 @@ Nem toda corporação de [[cenario|Coronado City]] pesa o mesmo. A escala corpor
 
 Corporações de segundo escalão que preenchem os nichos que as Megacorps consideram infraestruturais ou puramente estéticos, mas que são vitais para a manutenção da cidade. Ascendente é a corporação que potencialmente pode crescer até virar megacorp ou ser absorvida por uma antes disso, como a Delamain.
 
-- **Delamain Transit** — transporte neutro de ativos entre distritos, com motoristas de elite e frotas blindadas de tecnologia analógica de ponta.
+- **[[faccoes/corps/delamain|Delamain Transit]]** — empresa de táxi de alto padrão: segurança e transporte entre distritos, com motoristas de elite e frotas blindadas. A segurança é só durante o trajeto; segurança perene é mercado da [[faccoes/corps/arasaka|Arasaka]] e da [[faccoes/corps/militech|Militech]].
 - **Velvet Overclock** — alta costura bio-reativa em Downtown, liderada por Miranda Vane-Castello. Tecidos com polímeros reativos que mudam de cor ou opacidade conforme o corpo de quem veste. Lema: “O estilo não é uma escolha, é uma armadura”.
 - **Ouroboros Reclamation** — reciclagem pesada e recuperação de metais raros nas bordas da Fronteira Leste. Lucra com o descarte da civilização e antagoniza os clãs nômades, como os [[faccoes/nomades/aldecaldos|Aldecaldos]].
 - **Gallo Independent (GI)** — gravadora e produtora de mídia de vanguarda sob o comando de [[personagens/npcs/vic|Victória Gallo]], especializada em performances cruas e “Gravações Orgânicas”. É a casa de [[faccoes/marginais/the-echoes|The Echoes]].
