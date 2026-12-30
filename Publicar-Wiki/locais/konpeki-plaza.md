@@ -10,13 +10,13 @@ O Konpeki Plaza é o mega-hotel no coração geográfico e financeiro do Centro 
 
 ## A Suíça das corporações
 
-Como explicado em sessão, o Konpeki Plaza funciona como a Suíça das corporações: [[faccoes/corps/arasaka|Arasaka]], [[faccoes/corps/militech|Militech]], [[faccoes/corps/biotechnica|Biotechnica]] e [[faccoes/corps/petrochem|Petrochem]] têm participações iguais, nenhuma manda mais que as outras, e o valor de mercado do hotel é justamente essa neutralidade. É o lugar onde empresários e megacorporações negociam diplomaticamente sem estar no território de nenhuma delas ([[sessoes/2a-temporada/s02e07|S02E07]]). É o mesmo modelo da [[faccoes/corps/tti|Trauma Team International (TTI)]].
+Como explicado em sessão, o Konpeki Plaza funciona como a Suíça das corporações: [[faccoes/corps/arasaka|Arasaka]], [[faccoes/corps/militech|Militech]], [[faccoes/corps/biotechnica|Biotechnica]] e [[faccoes/corps/petrochem|Petrochem]] têm participações iguais, nenhuma manda mais que as outras, e o valor de mercado do hotel é justamente essa neutralidade. É o lugar onde empresários e megacorporações negociam diplomaticamente sem estar no território de nenhuma delas ([[sessoes/2a-temporada/s02e07|S02E07]]).
 
 O hotel tem administração própria, e quem está dentro está sob a regra do Konpeki Plaza, mesmo vindo de mundos corporativos diferentes ([[sessoes/2a-temporada/s02e07|S02E07]]). É um hotel cinco estrelas que só a elite corporativa frequenta: estar hospedado nele é um certificado de corpe ([[sessoes/1a-temporada/s01e07|S01E07]]).
 
 ## Níveis de hospedagem por Padrão de Vida
 
-Assim como a [[faccoes/corps/tti|TTI]] tem planos por [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]], o Konpeki Plaza tem níveis de hospedagem por PV:
+O seu [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]] decide em que nível do Konpeki Plaza você se hospeda:
 
 - **PV 6 (Quarto):** um quarto do hotel, com o serviço e a neutralidade da casa.
 - **PV 8 (Suíte):** uma suíte executiva, para receber e negociar dentro do território neutro.
