@@ -369,7 +369,7 @@ _Suas lâminas dançam nas suas mãos e quem assiste fica preso ao espetáculo, 
 _Sistema:_
 
 - Quando você coagir alguém manipulando objetos cortantes com agilidade, você pode substituir seu teste de Atletismo com Força por Agilidade com Rapidez.
-- Com 3 graus de sucesso nesse teste, você pode fazer [[sistemas/resolucao-de-cenas/intriga#mecânica-de-intriga-rápida|Intriga Rápida]] com Agilidade.
+- Com 3 ou mais graus de sucesso nesse teste, você pode fazer [[sistemas/resolucao-de-cenas/intriga#mecânica-de-intriga-rápida|Intriga Rápida]] com Agilidade.
 
 ### CONFUNDIR
 
