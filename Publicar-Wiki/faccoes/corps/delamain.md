@@ -17,7 +17,14 @@ O que a Delamain vende é chegar: você entra no carro, o trajeto é protegido, 
 
 ## Serviço por Padrão de Vida
 
-O nível de trajeto que você sustenta depende do seu [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]]: táxi comum, sem proteção, a partir do PV 4; trajeto protegido a partir do PV 6, frota blindada a partir do PV 8 e rota dedicada a partir do PV 10. O que cada nível entrega está em [[sistemas/recursos/padrao-de-vida#seu-trajeto-com-a-delamain|Seu trajeto com a Delamain]].
+O nível de trajeto que você sustenta depende do seu [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]]:
+
+- **PV 4 (Táxi comum):** você chama pelo telefone e o táxi pode demorar de 15 a 30 minutos no trânsito. O motorista, com o padrão da casa, leva você pela rota comum, sem escolta nem blindagem. Se tiver tiroteio ou perseguição, ele foge ou para e manda você descer: não enfrenta ninguém por você.
+- **PV 6 (Trajeto protegido):** você reserva a hora e o carro chega no horário combinado, com 5 minutos de tolerância. O motorista de elite, armado, planeja a rota evitando zona quente. Se forem perseguidos, ele acelera, fura bloqueio leve e atira para cobrir a fuga; ele não para para brigar nem volta para buscar você se você descer do carro.
+- **PV 8 (Frota blindada):** o carro blindado chega em 10 minutos no Centro, com motorista ex-militar e um segurança armado ao lado. O carro aguenta tiro leve e atravessa bloqueio improvisado, e a equipe responde fogo de gangue para tirar você dali. Ela não enfrenta equipe corporativa pesada nem AV: desvia e some com você.
+- **PV 10 (Rota dedicada):** o trajeto é montado para você: rota varrida antes, comboio com carros de troca e equipe de ex-militares autorizada a neutralizar qualquer ameaça ativa durante o trajeto, com plano de fuga pronto. Você atravessa até distrito em guerra. Desembarcou, acabou: a equipe não guarda o prédio nem escolta você a pé.
+
+Como o gasto se compara ao seu PV está em [[sistemas/recursos/padrao-de-vida#seu-trajeto-com-a-delamain|Seu trajeto com a Delamain]].
 
 ## Navegação
 
