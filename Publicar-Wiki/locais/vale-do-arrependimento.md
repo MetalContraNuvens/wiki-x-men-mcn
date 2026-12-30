@@ -28,7 +28,7 @@ Diferente das favelas verticais e megatorres de outras periferias, o Vale é um 
 
 A cultura do Vale é um purismo agrário: tecnologia individual é pecado de vaidade, e cibernética é abominação que destrói a carne. O código de costumes permite luz elétrica de baixa voltagem, água por gravidade, maquinário mecânico de arado, picapes de trabalho e vans coletivas da igreja. Proíbe automóvel de passeio pessoal, televisão, rádio comercial dentro de casa e qualquer implante cibernético cosmético: um veículo comunitário da paróquia é ferramenta lícita de subsistência; um carro pessoal é desvio moral.
 
-Os **Inquisidores** são o braço de vigilância e repressão dessa ordem — facção religiosa purista que trata mutantes como demônios. Seu quartel-general é o Monastério de San Kevin, também residência do Padre Kevin King. O xerife Billy Wilson, chamado no Vale de "a mão esquerda de Deus", comandava os destacamentos de caçadores.
+Quem vigia e reprime em nome dessa ordem são os [[faccoes/marginais/inquisidores|Inquisidores]], com quartel-general no Monastério de San Kevin. Identidade, valores, membros e história do grupo moram na [[faccoes/marginais/inquisidores|página dos Inquisidores]]; aqui fica o lugar e quem manda nele hoje.
 
 ## Pontos de interesse
 
