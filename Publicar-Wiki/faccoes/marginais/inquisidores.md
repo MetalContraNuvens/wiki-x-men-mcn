@@ -4,7 +4,7 @@ description: Braço de vigilância e repressão da Ordem da Terra Redimida no Va
 aliases: []
 ---
 
-![Monastério murado ao entardecer, torre sineira, estrada de terra e van coletiva da igreja](../../imagens/faccoes/marginais/inquisidores/capa.jpg)
+![Grupo de inquisidores de chapéu, terço e rifle em volta de uma picape enferrujada entre paredões vermelhos](../../imagens/faccoes/marginais/inquisidores/capa.jpg)
 
 Os **Inquisidores** são o braço de vigilância e repressão da Ordem da Terra Redimida, a ordem que governa o [[locais/vale-do-arrependimento|Vale do Arrependimento]]. Onde a ordem prega, eles vigiam; onde a pregação não basta, eles caçam. Para os Inquisidores, mutante é demônio, e demônio não se tolera: se expulsa, se executa, se queima a lembrança dele da comunidade.
 
@@ -25,13 +25,13 @@ Os Inquisidores nascem com a própria ordem. No inverno de 1994, com o Projeto E
 
 A cultura que os Inquisidores defendem é um purismo agrário: tecnologia individual é pecado de vaidade, e cibernética é abominação que destrói a carne. O dogma pregado pelo Padre Kevin King trata a mutação como maldição demoníaca. Como esse código se traduz na vida cotidiana do Vale, o que é permitido e o que é desvio moral, está na [[locais/vale-do-arrependimento|página do Vale]], dona da vida do lugar.
 
-![Interior austero de templo rural, bancos de madeira, sacos de grãos e luz de janela](../../imagens/faccoes/marginais/inquisidores/templo.jpg)
+![Inquisidores em vigília de oração numa capela austera, chapéus nas mãos, terços e rifles encostados no banco](../../imagens/faccoes/marginais/inquisidores/templo.jpg)
 
 ## Território e sede
 
 O quartel-general dos Inquisidores é o Monastério de San Kevin, no [[locais/vale-do-arrependimento|Vale do Arrependimento]], também residência do Padre Kevin King e depósito central de grãos e sementes do bairro. O alcance deles não para na fronteira do Vale: destacamentos de caçadores operam nas Terras Baldias, na fronteira com as fazendas industriais da [[faccoes/corps/biotechnica|Biotechnica]].
 
-![Destacamento de caçadores em picapes numa estrada de terra vermelha entre paredões, cercas e silos ao fundo](../../imagens/faccoes/marginais/inquisidores/cacadores-terras-baldias.jpg)
+![Destacamento de inquisidores em patrulha a pé numa estrada de terra vermelha, picape e paredões ao fundo](../../imagens/faccoes/marginais/inquisidores/cacadores-terras-baldias.jpg)
 
 ## Membros conhecidos
 
