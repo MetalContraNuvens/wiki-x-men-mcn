@@ -120,7 +120,7 @@ function calcular(arma: Arma, spec: string, q: number, maosSel: number) {
   const maos = categoria === 1.5 ? maosSel : categoria;
   const b = BASE[spec];
   const e = arma.specs.filter((x) => x !== "Arremesso").length;
-  let t = Math.max(0, e - 1 + b.t);
+  let t = Math.max(0, e - 1 + b.t - (arma.v + arma.a === 0 ? 1 : 0));
   const tExibido =
     t +
     (arma.design.includes("Maleável") ? 2 : 0) +
