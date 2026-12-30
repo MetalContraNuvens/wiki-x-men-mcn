@@ -53,6 +53,10 @@ Ligados a [[personagens/npcs/tritao|Viktor Hale]]. Facção armada e de resistê
 
 Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, de [[locais/heywood|Heywood]]. [[faccoes/marginais/the-echoes|Página de The Echoes]]
 
+### Trauma Team International (TTI)
+
+Saúde armada e resgate médico sob contrato, entidade HoldTrust neutra entre as megacorporações. [[faccoes/corps/tti|Página da TTI]]
+
 ### X-Corp
 
 Corporação ligada a Elias Ward, o [[personagens/npcs/senhor-x|Senhor X]], sediada na [[faccoes/corps/x-corp|Torre X]]: mídia, tecnologia óptica e proteção de mutantes. [[faccoes/corps/x-corp|Página da X-Corp]]

@@ -20,7 +20,8 @@ Corporações de segundo escalão que preenchem os nichos que as Megacorps consi
 
 As HoldTrust não são ascendentes. São entidades neutras, separadas da disputa pela escala corporativa, e não viram megacorp.
 
-- **Trauma Team International (TTI)** — saúde armada. Resgate médico sob contrato, com equipes táticas pesadamente armadas; a lealdade é ao limite de crédito do cliente, e no nível Platino a resposta é virtualmente instantânea.
+- **[[faccoes/corps/tti|Trauma Team International (TTI)]]** — saúde armada. Resgate médico sob contrato, com equipes táticas pesadamente armadas; a lealdade é ao limite de crédito do cliente, e no nível Platino a resposta é virtualmente instantânea.
+- **[[locais/konpeki-plaza|Konpeki Plaza]]** — mega-hotel no Centro Corporativo, território neutro e diplomático entre as megacorporações, governado pelo modelo HoldTrust.
 
 A ideia da TTI é ser uma entidade neutra: uma TTI nunca será uma megacorp.
 

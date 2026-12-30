@@ -18,7 +18,8 @@ import { QuartzTransformerPlugin } from "../types"
  *    dentro dele são <h3>/<h4>. Sem isso a hierarquia saltava do <h1>
  *    do título da página direto para <h3>.
  * 3. Seções da sessão fora da caixa no HTML servido (#724): Resumos,
- *    Transcrição e Personagens citados são três callouts irmãos; a
+ *    Transcrição, Personagens citados e Corporações citadas são
+ *    callouts irmãos; a
  *    extração de texto para IAs escolhe o maior bloco (a transcrição) e
  *    descarta os outros dois sem aviso. No HTML, as três seções saem da
  *    caixa e viram fluxo contínuo com <h2> real e id próprio
@@ -75,6 +76,7 @@ const SECOES_SESSAO: Record<string, string> = {
   Resumos: "resumos",
   "Transcrição": "transcrição",
   "Personagens citados nesta sessão": "personagens-citados-nesta-sessão",
+  "Corporações citadas nesta sessão": "corporações-citadas-nesta-sessão",
 }
 
 function textoDoNo(node: HastNode): string {
@@ -104,7 +106,8 @@ function desembrulharSecoesSessao(tree: HastNode, slug: string) {
   // Só desembrulha o molde completo e na ordem; página fora do molde
   // fica como está, sem meia-transformação.
   const chaves = caixas.map((c) => c.chave)
-  if (chaves.join(",") !== "resumos,transcrição,personagens-citados-nesta-sessão") return
+  if (chaves.join(",") !==
+      "resumos,transcrição,personagens-citados-nesta-sessão,corporações-citadas-nesta-sessão") return
   const novosFilhos: HastNode[] = []
   filhos.forEach((node, indice) => {
     const caixa = caixas.find((c) => c.indice === indice)

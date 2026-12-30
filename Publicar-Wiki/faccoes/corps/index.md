@@ -26,7 +26,7 @@ Nem toda corporação pesa o mesmo. Esta página explica a escala corporativa de
 
 ### HoldTrust
 
-Nem toda entidade corporativa está subindo essa escala. As **HoldTrust** ficam separadas das ascendentes: são entidades neutras, e não viram megacorp. É o caso da Trauma Team International (TTI), de saúde armada e resgate médico sob contrato: a ideia dela é ser uma entidade neutra, não uma etapa a caminho do topo. Uma TTI nunca será uma megacorp.
+Nem toda entidade corporativa está subindo essa escala. As **HoldTrust** ficam separadas das ascendentes: são entidades neutras, e não viram megacorp. É o caso da [[faccoes/corps/tti|Trauma Team International (TTI)]], de saúde armada e resgate médico sob contrato: a ideia dela é ser uma entidade neutra, não uma etapa a caminho do topo. Uma TTI nunca será uma megacorp. É também o caso do [[locais/konpeki-plaza|Konpeki Plaza]], o mega-hotel território neutro e diplomático entre as megacorporações.
 
 ### [[faccoes/corps/militech|Militech]]
 
