@@ -575,7 +575,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Você designa uma área anatômica específica ou uma fenda na armadura do alvo. Você sacrifica Graus de Sucesso (GS) do Dano para restringir a absorção do alvo:
->   - **-1 GS:** Você aplica o **[[sistemas/resolucao-de-cenas/armas#precisão|Precisão]]** do seu ataque contra o VA do alvo.
+>   - **-1 GS:** Você aplica a **[[sistemas/resolucao-de-cenas/armas#precisão|Precisão]]** do seu ataque contra o VA do alvo.
 >   - **-2 GS:** O alvo reduz o dano só com as barras seguintes à de [[#barra-de-saúde-3x-vigor|Saúde]].
 >   - **-3 GS:** O alvo só reduz o dano utilizando a barra de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]].
 >
