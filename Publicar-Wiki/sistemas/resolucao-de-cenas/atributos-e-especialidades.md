@@ -8,6 +8,8 @@ Você tem **16 atributos**: Agilidade, Astúcia, Atletismo, Conhecimento, Cura, 
 
 Cada atributo é a soma do que você faz com as especialidades dele: você entende o atributo pelo conjunto dos gestos que ele reúne. Por isso esta página explica as especialidades, e cada atributo diz como você o usa em Combate e em Intriga no sistema padrão — rolando, sem rolar, ou dos dois jeitos — com palavra-chave para a seção. Situações especiais e poderes podem usar qualquer atributo de outra forma.
 
+O passivo das funções básicas tem limiares próprios: com passivo de 0 a 4, sustentar a função gasta [[sistemas/resolucao-de-cenas/combate#economia-de-ações-por-rodada|Ação Secundária]] ou [[sistemas/resolucao-de-cenas/combate#economia-de-ações-por-rodada|Reação]], e abaixo de zero ela se torna impossível — ver [[sistemas/resolucao-de-cenas/passivo-de-funcao-basica|Passivo de Função Básica]].
+
 ## A escala: 1 a 7
 
 Sua graduação diz quanto você tem daquela capacidade:
