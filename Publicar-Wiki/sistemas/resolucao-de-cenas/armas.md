@@ -19,7 +19,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | V | [[#volume\|Volume]] | 0 a 5 |
 > | A | [[#alcance\|Alcance]] | 0 a 3 |
 >
-> **E, Especialidades**: você ataca com a sua arma de mais de um jeito, e E conta quantas especialidades de Luta ela põe nas suas mãos. Quando você arremessa a sua arma, o arremesso fica fora dessa conta: arremessar soma +1 T só no seu ataque de arremesso. Com uma faca, você corta e perfura — E 2 — e ainda pode arremessá-la. Com uma espada, você corta e perfura — E 2. A sua arma chega no máximo a 3. O E é do design da sua arma, e o nome de cada especialidade é o mesmo do teste que você rola para acertar. No seu ataque, E entra no treinamento: T = (E − 1) + modificador (especialidade), mínimo 0. Cada nível de T remove 1B da sua rolagem, soma +1 DnA e +3 [[#crítico|Crítico]] ao seu ataque.
+> **E, Especialidades**: você ataca com a sua arma de mais de um jeito, e E conta quantas especialidades de Luta ela põe nas suas mãos. Quando você arremessa a sua arma, o arremesso fica fora dessa conta: arremessar soma +1 T só no seu ataque de arremesso. Com uma faca, você corta e perfura — E 2 — e ainda pode arremessá-la. Com uma espada, você corta e perfura — E 2. A sua arma chega no máximo a 3. O E é do design da sua arma, e o nome de cada especialidade é o mesmo do teste que você rola para acertar. No seu ataque, E entra no treinamento: T = (E − 1) + modificador (especialidade) − 1 se V + A = 0, mínimo 0. Cada nível de T remove 1B da sua rolagem, soma +1 DnA e +3 [[#crítico|Crítico]] ao seu ataque.
 >
 > ### Especialidade (base)
 >
@@ -77,7 +77,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 > ### Treinamento
 >
-> Quanto mais jeitos a sua arma põe nas suas mãos, mais treinamento o seu ataque pede: T = (E − 1) + modificador (especialidade), mínimo 0. Quando você arremessa, o arremesso fica fora de E e o modificador dele é +1T, só no seu ataque de arremesso. Quando você golpeia em Contusão, Perfuração ou Corte, o modificador é 0T. Com uma faca, E 2, o seu ataque tem T 1 no corpo a corpo e T 2 quando você arremessa.
+> Quanto mais jeitos a sua arma põe nas suas mãos, mais treinamento o seu ataque pede: T = (E − 1) + modificador (especialidade) − 1 se V + A = 0, mínimo 0. Quando você arremessa, o arremesso fica fora de E e o modificador dele é +1T, só no seu ataque de arremesso. Quando você golpeia em Contusão, Perfuração ou Corte, o modificador é 0T. Arma pequena e curta, V0 e A0, reduz o Treinamento em 1: com uma faca, E 2, V0/A0, o seu ataque tem T 0 no corpo a corpo e T 1 quando você arremessa.
 >
 > | Modifica | T0 | T1 | T2 | T3 | Fórmula |
 > |---|---|---|---|---|---|
@@ -145,8 +145,8 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Martelo | Contusão | V0/A0/T0 | 2 | +2 | 0 | 0 | +4 | +1 | 1 | [[#design-especial\|Denso]] |
 > | Marreta | Contusão | V2/A1/T0 | 4 | +8 | 0 | 0 | +12 | -1 | 2 | [[#design-especial\|Denso]] |
 > | Escudo | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | 1,5 | [[#design-especial\|Def]] |
-> | Faca | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
-> | Garra | Corte | V0/A0/T1 | 4 | -4 | +7 | +9 | 0 | +1 | 1 | [[#design-especial\|Natural]] |
+> | Faca | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
+> | Garra | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | [[#design-especial\|Natural]] |
 > | Chakram | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | Retorno |
 > | Kama | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | 1,5 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
 > | Machadinha | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 |  |
@@ -160,7 +160,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Manopla | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | 1,5 | Mão livre |
 > | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | 1,5 | [[#design-especial\|Def]] |
 > | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | 1,5 | [[#design-especial\|Denso]] |
-> | Estilete | Perfuração | V0/A0/T1 | 4 | -2 | +9 | +12 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
+> | Estilete | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
 > | Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | 1 | [[#design-especial\|Desarmar]], Def |
 > | Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 | 2 | [[#design-especial\|Haste]] |
 > | Foice curta | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | 1,5 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
