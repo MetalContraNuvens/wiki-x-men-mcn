@@ -16,7 +16,13 @@ Como explicado em sessão, o modelo é o consórcio: [[faccoes/corps/arasaka|Ara
 
 ## Planos por Padrão de Vida
 
-O plano que você assina depende do seu [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]]: Silver a partir do PV 4, Gold a partir do PV 6 e Platinum a partir do PV 8. O que cada plano entrega está em [[sistemas/recursos/padrao-de-vida#o-seu-plano-tti-trauma-team|O seu plano TTI]].
+Quando você se fere em combate, é o plano que você assina que decide quão rápido o resgate chega até você — e o seu [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]] decide qual plano você assina:
+
+- **PV 4 (TTI Silver):** a ambulância vem buscar você pela estrada e pode demorar 20 minutos no trânsito. Se tiver tiroteio, a equipe espera a polícia chegar antes de entrar.
+- **PV 6 (TTI Gold):** o AV (Aerodyne) vem buscar você pelo céu e chega em 7 minutos. A equipe desce com armas leves para buscar você, evitando briga com gangues grandes.
+- **PV 8 (TTI Platinum):** o "Anjo da Morte" chega em 3 minutos, e a equipe (ex-militares) tem autorização para neutralizar qualquer ameaça ativa a você. Você assina esse plano a partir do PV 8.
+
+Contratar acima do seu nível segue a mesma conta de qualquer gasto: compare o PV do plano com o seu PV em [[sistemas/recursos/padrao-de-vida#como-você-gasta|Como você gasta]].
 
 ## Navegação
 
