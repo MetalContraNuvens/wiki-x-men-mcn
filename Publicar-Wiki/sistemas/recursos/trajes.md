@@ -32,7 +32,7 @@ Vestindo o seu traje, você usa os valores do NT dele:
 
 O seu traje também tem uma qualidade de construção: **improvisado**, **comum**, **superior** ou **extraordinário**. Um traje improvisado é montado com o que você tem à mão; um traje extraordinário é obra de ponta. A qualidade muda a proteção que você recebe vestindo o traje, o espaço que ele ocupa no seu corpo e o PV que você precisa sustentar para mantê-lo: improvisado perde um terço do VA, superior ganha um terço, extraordinário ganha dois terços.
 
-| Qualidade      |   VA (QA)    | Volume | PV requisito |
+| Qualidade      |   VA (Q)    | Volume | PV requisito |
 | :------------- | :----------: | :----: | :----------: |
 | Improvisado    |   −⅓ do VA   |   +1   |      −1      |
 | Comum          | VA da tabela |   0    |      0       |

@@ -15,7 +15,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Letra | Característica | Varia |
 > |---|---|---|
 > | E | Especialidades | 1 a 3 |
-> | Q | [[#qualidade-qa\|Qualidade]] | 0 a 3 |
+> | Q | [[#qualidade-q\|Qualidade]] | 0 a 3 |
 > | V | [[#volume\|Volume]] | 0 a 5 |
 > | A | [[#alcance\|Alcance]] | 0 a 3 |
 >
@@ -30,15 +30,15 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | DnA | 2 | 3 | 3 | 3 |
 > | Cru | +2 | 0 | −2 | +2 |
 > | Crí | 0 | 6 | 4 | 6 |
-> | Pen | 0 | 12 | 9 | 6 |
+> | Pre | 0 | 12 | 9 | 6 |
 > | Est | 6V | 3V | 3V | 0 |
 > | T | 0T | 0T | 0T | +1T |
 >
 > Quando você golpeia de perto, você usa Corte, Perfuração ou Contusão, especialidades de Luta. Quando você arremessa a sua arma, você usa Arremesso, especialidade de Pontaria.
 >
-> **Q, [[#qualidade-qa|Qualidade]]**: a sua arma é bem ou mal feita, e Q diz quanto: 0 Improvisada, 1 Comum, 2 Superior, 3 Extraordinária. A sua arma tem uma Qualidade só, dela inteira, valendo para todos os ataques que você faz com ela. No seu ataque, Q modifica DnA, modificador de ataque, [[#qualidade-qa|volume final]], Pen e Est, pela tabela QA abaixo. Pen e Est são multiplicação da base (especialidade).
+> **Q, [[#qualidade-q|Qualidade]]**: a sua arma é bem ou mal feita, e Q diz quanto: 0 Improvisada, 1 Comum, 2 Superior, 3 Extraordinária. A sua arma tem uma Qualidade só, dela inteira, valendo para todos os ataques que você faz com ela. No seu ataque, Q modifica DnA, modificador de ataque, [[#qualidade-q|volume final]], Pre e Est, pela tabela Q abaixo. Pre e Est são multiplicação da base (especialidade).
 >
-> ### Qualidade (QA)
+> ### Qualidade (Q)
 >
 > | Modifica | Improvisada | Comum | Superior | Extraordinária | Fórmula |
 > |---|---|---|---|---|---|
@@ -46,9 +46,9 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | DnA | −1 | 0 | +1 | +2 | Q − 1 |
 > | Mod. Ataque | −1 | 0 | +1 | +2 | Q − 1 |
 > | [[#volume\|Volume]] final | +1 | 0 | −1 | −2 | 1 − Q |
-> | Pen | −1/3 | 0 | +1/3 | +2/3 | × (Q + 2) / 3 |
+> | Pre | −1/3 | 0 | +1/3 | +2/3 | × (Q + 2) / 3 |
 > | Est | −2/3 | −1/3 | 0 | +1/3 | × (Q + 1) / 3 |
-> | [[#qualidade-qa\|Durabilidade]] | 12 | 15 | 18 | 21 | 12 + 3Q |
+> | [[#qualidade-q\|Durabilidade]] | 12 | 15 | 18 | 21 | 12 + 3Q |
 >
 > **V, [[#volume|Volume]]**: a sua arma tem tamanho e massa, e V diz quanto ela ocupa nas suas mãos e no seu corpo. A sua arma chega no máximo a 5. No seu ataque, V aumenta o [[#cruel|Cruel]]: Cruel = 2V − 2, antes da base (especialidade). V também dá Est = 6V na contusão, 3V na perfuração e no corte e 0 no arremesso e [[#rápido|Rápido]] = 1 − V. O V que alimenta [[#cruel|Cruel]] e Est é o original da sua arma, sem o modificador de Q: a Qualidade deixa a sua arma mais leve de você carregar, e o impacto dela continua o do Volume original.
 >
@@ -103,11 +103,11 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 > Crí = base (especialidade) + 3T.
 >
-> ### Penetrante
+> ### Precisão
 >
-> Quando você faz um [[sistemas/resolucao-de-cenas/combate#ataque-preciso|Ataque Preciso]], o Penetrante do seu ataque ignora VA em valor igual ao Penetrante.
+> Quando você faz um [[sistemas/resolucao-de-cenas/combate#ataque-preciso|Ataque Preciso]], a Precisão do seu ataque ignora VA em valor igual à Precisão.
 >
-> Pen = base (especialidade) × (Q + 2) / 3.
+> Pre = base (especialidade) × (Q + 2) / 3.
 >
 > ### Estilhaçador
 >
@@ -115,7 +115,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 > Est = base (especialidade) × (Q + 1) / 3.
 >
-> Quando você calcula Pen e Est, o terço da [[#qualidade-qa|Qualidade]] sai exato: ele é calculado só sobre a base da especialidade, que é múltipla de 3 (Pen 0/12/9/6, Est 6V/3V/3V/0). Você calcula nesta ordem: primeiro base × fator da Qualidade, depois os modificadores diretos de soma ou subtração sobre esse resultado.
+> Quando você calcula Pre e Est, o terço da [[#qualidade-q|Qualidade]] sai exato: ele é calculado só sobre a base da especialidade, que é múltipla de 3 (Pre 0/12/9/6, Est 6V/3V/3V/0). Você calcula nesta ordem: primeiro base × fator da Qualidade, depois os modificadores diretos de soma ou subtração sobre esse resultado.
 >
 > ### Rápido
 >
@@ -128,13 +128,13 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 
 > [!note]- <span id="montagem-com-design-especial"></span>Montagem com design especial
 >
-> Você escolhe a sua arma nesta tabela, uma linha por arma. No seletor de especialidade de cada arma, você troca o jeito de atacar com ela e a tabela recalcula DnA, Cruel, [[#crítico|Crítico]], [[#penetrante|Penetrante]], [[#estilhaçador|Estilhaçador]] e Rápido do seu ataque. No seletor de qualidade abaixo dos filtros, você troca a Qualidade de todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final da arma. No seletor de empunhadura, você troca entre empunhar com 1 e 2 mãos e a tabela recalcula o DnA do seu ataque (+2 só com duas mãos; 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos), e o filtro de mãos mostra só as armas que você empunha com 1 mão, só as de 1,5 mãos ou só as de 2 mãos. No filtro dedicado, você busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
+> Você escolhe a sua arma nesta tabela, uma linha por arma. No seletor de especialidade de cada arma, você troca o jeito de atacar com ela e a tabela recalcula DnA, Cruel, [[#crítico|Crítico]], [[#precisão|Precisão]], [[#estilhaçador|Estilhaçador]] e Rápido do seu ataque. No seletor de qualidade abaixo dos filtros, você troca a Qualidade de todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final da arma. No seletor de empunhadura, você troca entre empunhar com 1 e 2 mãos e a tabela recalcula o DnA do seu ataque (+2 só com duas mãos; 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos), e o filtro de mãos mostra só as armas que você empunha com 1 mão, só as de 1,5 mãos ou só as de 2 mãos. No filtro dedicado, você busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
 >
 > A tabela abre em Qualidade comum, com você empunhando com 2 mãos, para comparar com o modelo antigo.
 >
 > <div data-tabela-armas>
 >
-> | Arma | Ataque | V/A/T | DnA | Cru | Crí | Pen | Est | Rap | Mãos | Design |
+> | Arma | Ataque | V/A/T | DnA | Cru | Crí | Pre | Est | Rap | Mãos | Design |
 > |---|---|---|---|---|---|---|---|---|---|---|
 > | Punho | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | [[#design-especial\|Natural]] |
 > | Cassetete | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | 1,5 |  |
@@ -194,13 +194,13 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 > Você atira ou arremessa a sua arma com as especialidades de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]]: **Disparo**, quando você mira com a sua arma — fogo, arco, besta —, e **Arremesso**, quando você lança a sua arma com a mão. A distância é categoria do seu ataque, pelo Alcance da sua arma:
 >
-> | A | Categoria | Pen | T |
+> | A | Categoria | Pre | T |
 > |---|---|---|---|
 > | 0 | Curta | 12 | 0T |
 > | 1 | Média | — | — |
 > | 2 | Longa | 6 | +1T |
 >
-> Quando você ataca à distância, Pen e Treinamento da distância entram no seu ataque como os da especialidade: Pen pela tabela acima, com o fator de Qualidade da sua arma, e +1T na Longa. Com [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]], você faz o seu Disparo ou Arremesso ricochetear em superfície, contornando a cobertura e a linha direta; com Supressão, você faz ataque de fogo de cobertura, sem alvo, no [[sistemas/resolucao-de-cenas/combate#ataque|Combate]]. As especialidades entram no catálogo de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]].
+> Quando você ataca à distância, Pre e Treinamento da distância entram no seu ataque como os da especialidade: Pre pela tabela acima, com o fator de Qualidade da sua arma, e +1T na Longa. Com [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]], você faz o seu Disparo ou Arremesso ricochetear em superfície, contornando a cobertura e a linha direta; com Supressão, você faz ataque de fogo de cobertura, sem alvo, no [[sistemas/resolucao-de-cenas/combate#ataque|Combate]]. As especialidades entram no catálogo de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]].
 >
 > Você ainda vai encontrar aqui arco, besta e zarabatana, e as armas de fogo por categoria — pistola leve/ocultável, pistola pesada/revólver, SMG, rifle de assalto, shotgun (slug e cartucho), rifle de precisão, metralhadora leve, lança-granadas, granadas (fragmentação, fumaça, flash e gás), taser de disparo, arma de rede/cola, tranquilizante, lança-chamas, railgun/arma de energia, microwaver/PEM, sônica e ácido/paintball. Elas entram na Etapa 2, com os valores calculados pelo mesmo modelo: categoria e modo definem o seu ataque, o modelo é a pele, e com arma não-letal você impõe condição.
 >

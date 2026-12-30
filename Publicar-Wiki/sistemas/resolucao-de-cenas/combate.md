@@ -39,7 +39,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > ### Regra de Exclusividade do Tipo de Ação
 >
-> **É terminantemente proibido realizar o mesmo tipo de ação como [[#economia-de-ações-por-rodada|Ação Primária]], Secundária e [[#economia-de-ações-por-rodada|Reação]] dentro da mesma rodada**, salvo permissão explícita de uma [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Qualidade]].
+> **É terminantemente proibido realizar o mesmo tipo de ação como [[#economia-de-ações-por-rodada|Ação Primária]], Secundária e [[#economia-de-ações-por-rodada|Reação]] dentro da mesma rodada**, salvo permissão explícita de uma [[sistemas/resolucao-de-cenas/armas#qualidade-q|Qualidade]].
 >
 > - _Exemplo 1:_ Se o combatente realizou um **[[#contra-ataque|Contra-ataque]] 🗡️** (Reação do Tipo Ataque), não pode executar outra manobra do Tipo Ataque (como _Ataque Poderoso_ ou _Ataque Leve_) como [[#economia-de-ações-por-rodada|Ação Primária]] ou Secundária na mesma rodada.
 > - _Exemplo 2:_ Se o combatente executou uma **[[#corrida|Corrida]] 🏃** (Ação Primária do Tipo Deslocamento), não pode estender seu movimento realizando outra manobra do Tipo Deslocamento (como _Movimento_) como [[#economia-de-ações-por-rodada|Ação Secundária]] ou Reação.
@@ -485,7 +485,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 
 > [!note]- <span id="ataque"></span>🗡️ Ataque
 >
-> Arma é objeto; quem tem dano é o **ataque**. A mesma arma tem danos diferentes em ataques diferentes, e os valores de cada ataque — [[sistemas/resolucao-de-cenas/armas#dna|DnA]], [[sistemas/resolucao-de-cenas/armas#cruel|Cruel]], [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]], [[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]], [[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]] e [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] — vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
+> Arma é objeto; quem tem dano é o **ataque**. A mesma arma tem danos diferentes em ataques diferentes, e os valores de cada ataque — [[sistemas/resolucao-de-cenas/armas#dna|DnA]], [[sistemas/resolucao-de-cenas/armas#cruel|Cruel]], [[sistemas/resolucao-de-cenas/armas#crítico|Crítico]], [[sistemas/resolucao-de-cenas/armas#precisão|Precisão]], [[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]] e [[sistemas/resolucao-de-cenas/armas#rápido|Rápido]] — vêm do sistema de [[sistemas/resolucao-de-cenas/armas|Armas]].
 >
 > > [!note] <span id="fórmula-de-dano"></span>Fórmula de Dano
 > > $$\mathbf{DANO = (DnA \times GS) + DnB}$$
@@ -496,12 +496,12 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > > - **DnB** — soma direto: atributo do atacante, **[[sistemas/resolucao-de-cenas/armas#cruel|Cruel]]** do ataque, **[[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]** do ataque em acerto crítico (4+ GS), bônus da manobra e modificadores situacionais de dano.
 > > - **GS (Graus de Sucesso):** sucessos da rolagem de Ataque acima da [[sistemas/resolucao-de-cenas/combate#defesa-de-combate-dc-passiva|Defesa de Combate (DC)]] do alvo.
 > > - **Atributo do DnB:** Atletismo em ataque de Luta, Agilidade em ataque de Pontaria. O design [[sistemas/resolucao-de-cenas/armas#design-especial|Acuidade]] troca o atributo do dano para Agilidade.
-> > - **[[#fórmula-de-dano|VA]] efetivo:** o Valor de Armadura (VA) do alvo reduzido pelo **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do ataque.
+> > - **[[#fórmula-de-dano|VA]] efetivo:** o Valor de Armadura (VA) do alvo reduzido pela **[[sistemas/resolucao-de-cenas/armas#precisão|Precisão]]** do ataque.
 > > - **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]:** o ataque reduz o [[#fórmula-de-dano|VA]] do alvo pelo seu [[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]], conforme a manobra usada.
 >>
 > - **[[sistemas/resolucao-de-cenas/armas#cruel|Cruel]]** — dano que sempre entra no DnB; o atacante não escolhe omitir.
 > - **[[sistemas/resolucao-de-cenas/armas#crítico|Crítico]]** — dano que entra no DnB a partir do quarto Grau de Sucesso.
-> - **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** — no [[#ataque-preciso|Ataque Preciso]], ignora VA em valor igual ao Penetrante.
+> - **[[sistemas/resolucao-de-cenas/armas#precisão|Precisão]]** — no [[#ataque-preciso|Ataque Preciso]], ignora VA em valor igual à Precisão.
 > - **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** — no [[#ataque-poderoso|Ataque Poderoso]], reduz o VA do alvo pelo seu valor.
 >
 > #### Dano: Tamanho e Porte (TP)
@@ -566,8 +566,8 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Secundária]].
 > - **Efeito:** Você mira no objeto como alvo: objeto solto, arma e traje vestido — você rasga a roupa, arranca um pedaço da armadura com as mãos.
->   - Você rola contra a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] do objeto, que atua como [[#defesa-de-combate-dc-passiva|DC]], [[#barra-de-saúde-3x-vigor|Saúde]] e VA dele. O **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do seu ataque soma contra a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]].
->   - Você destrói o objeto ao reduzir a [[sistemas/resolucao-de-cenas/armas#qualidade-qa|Durabilidade]] dele a Zero.
+>   - Você rola contra a [[sistemas/resolucao-de-cenas/armas#qualidade-q|Durabilidade]] do objeto, que atua como [[#defesa-de-combate-dc-passiva|DC]], [[#barra-de-saúde-3x-vigor|Saúde]] e VA dele. O **[[sistemas/resolucao-de-cenas/armas#estilhaçador|Estilhaçador]]** do seu ataque soma contra a [[sistemas/resolucao-de-cenas/armas#qualidade-q|Durabilidade]].
+>   - Você destrói o objeto ao reduzir a [[sistemas/resolucao-de-cenas/armas#qualidade-q|Durabilidade]] dele a Zero.
 >
 > ### 🗡️ <span id="ataque-preciso"></span>ATAQUE PRECISO
 >
@@ -575,7 +575,7 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >
 > - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]].
 > - **Efeito:** Você designa uma área anatômica específica ou uma fenda na armadura do alvo. Você sacrifica Graus de Sucesso (GS) do Dano para restringir a absorção do alvo:
->   - **-1 GS:** Você aplica o **[[sistemas/resolucao-de-cenas/armas#penetrante|Penetrante]]** do seu ataque contra o VA do alvo.
+>   - **-1 GS:** Você aplica o **[[sistemas/resolucao-de-cenas/armas#precisão|Precisão]]** do seu ataque contra o VA do alvo.
 >   - **-2 GS:** O alvo reduz o dano só com as barras seguintes à de [[#barra-de-saúde-3x-vigor|Saúde]].
 >   - **-3 GS:** O alvo só reduz o dano utilizando a barra de [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesões]].
 >
