@@ -31,7 +31,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Arasaka** — Megacorporação entre as que tentam ampliar seu controle dentro de Coronado City. [[faccoes/corps/arasaka|Arasaka]]
 - **Ativos Biológicos** — Como as megacorporações tradicionais tratam os mutantes. [[faccoes/index|Facções]]
 - **Humanity First** — Corporação biotecnológica emergente, ligada a [[personagens/jogadores/phoenix|Phoenix Wright Morgan]], voltada à vanguarda e à regeneração. [[faccoes/index|Facções]]
-- **Inquisidores** — Facção religiosa purista do [[locais/vale-do-arrependimento|Vale do Arrependimento]]. [[locais/vale-do-arrependimento|Página do Vale]]
+- **Inquisidores** — Facção religiosa purista do [[locais/vale-do-arrependimento|Vale do Arrependimento]], braço de vigilância e repressão da Ordem da Terra Redimida. [[faccoes/marginais/inquisidores|Inquisidores]]
 - **Irmãos de sangue** — Expressão do Sindicato da Orla / Salvadores. [[faccoes/index|Facções]]
 - **Morlocks** — Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis, ligados a [[personagens/npcs/nobody|Nyx Calder]] (Nobody); operam em mercados cinzas e agoristas. [[faccoes/nomades/morlocks|Morlocks]]
 - **Nobody** — Nyx Calder, ligada aos Morlocks. [[personagens/npcs/nobody|Nobody]]
