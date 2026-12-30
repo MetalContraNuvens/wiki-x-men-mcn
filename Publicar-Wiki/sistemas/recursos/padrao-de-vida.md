@@ -93,6 +93,7 @@ Hospedar-se acima do seu nível segue a mesma conta de qualquer gasto: compare o
 
 A [[faccoes/corps/delamain|Delamain Transit]] é a empresa de táxi de alto padrão da cidade: você contrata o trajeto e a segurança vem junto, com motorista de elite. A proteção vale durante o trajeto, do embarque ao desembarque — segurança perene, fora do carro, é mercado da [[faccoes/corps/arasaka|Arasaka]] e da [[faccoes/corps/militech|Militech]]. Assim como o plano da [[faccoes/corps/tti|TTI]], o nível de trajeto que você sustenta depende do seu PV:
 
+- **PV 4 (Táxi comum):** um táxi comum da Delamain busca você e leva você ao destino, sem a proteção dos níveis acima.
 - **PV 6 (Trajeto protegido):** um motorista da Delamain busca você e leva você ao destino, com a segurança do serviço durante todo o caminho.
 - **PV 8 (Frota blindada):** você atravessa a cidade em carro blindado da frota, o padrão de quem transporta executivo e ativo entre distritos.
 - **PV 10 (Rota dedicada):** o trajeto é montado para você, com a frota e os motoristas dedicados à sua travessia.
