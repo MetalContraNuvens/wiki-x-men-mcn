@@ -67,7 +67,7 @@ Corporação ligada a Elias Ward, o [[personagens/npcs/senhor-x|Senhor X]], sedi
 
 ## Ameaças e opositores
 
-- **Inquisidores:** facção religiosa purista do [[locais/vale-do-arrependimento|Vale do Arrependimento]]. [[locais/vale-do-arrependimento|Página do Vale e dos Inquisidores]]
+- **Inquisidores:** facção religiosa purista do [[locais/vale-do-arrependimento|Vale do Arrependimento]], braço de vigilância e repressão da Ordem da Terra Redimida. [[faccoes/marginais/inquisidores|Página dos Inquisidores]]
 - **Scavengers:** traficantes de orgânicos e glândulas mutantes.
 - **Megacorporações tradicionais:** tratam mutantes como “Ativos Biológicos” ou “Propriedade Intelectual”.
 
