@@ -71,31 +71,12 @@ Quando você tenta comprar algo acima da sua classe social, você paga a diferen
 
 A queda é o preço da compra: no +1, o seu PV fica 1 abaixo temporariamente, enquanto dura a dívida de 1 ano; no +2, o seu PV fica 1 abaixo permanentemente.
 
-## O seu plano TTI (Trauma Team)
+## Serviços que o seu PV compra
 
-A [[faccoes/corps/tti|Trauma Team International (TTI)]] é uma [[faccoes/corps/index#holdtrust|HoldTrust]] de saúde armada. Quando você se fere em combate, é o plano que você assina que decide quão rápido o resgate chega até você — e o seu PV decide qual plano você assina:
+A [[faccoes/corps/tti|Trauma Team International (TTI)]], [[faccoes/corps/index#holdtrust|HoldTrust]] de saúde armada, resgata você quando você se fere em combate: no PV 4, o plano Silver manda uma ambulância pela estrada; no PV 6, o Gold vem de AV pelo céu com equipe armada; e no PV 8, o Platinum chega com equipe de elite autorizada a neutralizar qualquer ameaça ativa a você. O tempo de chegada e o que a equipe de cada plano está disposta a fazer estão nos [[faccoes/corps/tti#planos-por-padrão-de-vida|planos por Padrão de Vida da TTI]].
 
-- **PV 4 (TTI Silver):** a ambulância vem buscar você pela estrada e pode demorar 20 minutos no trânsito. Se tiver tiroteio, a equipe espera a polícia chegar antes de entrar.
-- **PV 6 (TTI Gold):** o AV (Aerodyne) vem buscar você pelo céu e chega em 7 minutos. A equipe desce com armas leves para buscar você, evitando briga com gangues grandes.
-- **PV 8 (TTI Platinum):** o "Anjo da Morte" chega em 3 minutos, e a equipe (ex-militares) tem autorização para neutralizar qualquer ameaça ativa a você. Você assina esse plano a partir do PV 8.
+O [[locais/konpeki-plaza|Konpeki Plaza]], [[faccoes/corps/index#holdtrust|HoldTrust]] e território neutro entre as megacorporações, hospeda você sob a regra da casa: quarto no PV 6, suíte executiva no PV 8 e cobertura com equipe exclusiva no PV 10, com a segurança da casa protegendo você dentro do hotel. O que cada nível entrega, do check-in à evacuação, está nos [[locais/konpeki-plaza#níveis-de-hospedagem-por-padrão-de-vida|níveis de hospedagem do Konpeki Plaza]].
 
-## Sua hospedagem no Konpeki Plaza
+A [[faccoes/corps/delamain|Delamain Transit]], empresa de táxi de alto padrão, leva você pela cidade com a segurança valendo só durante o trajeto: táxi comum sem proteção no PV 4, trajeto protegido com motorista de elite no PV 6, frota blindada no PV 8 e rota dedicada com comboio no PV 10. O tempo de chegada e o que a equipe de cada nível está disposta a fazer estão no [[faccoes/corps/delamain#serviço-por-padrão-de-vida|serviço por Padrão de Vida da Delamain]].
 
-O [[locais/konpeki-plaza|Konpeki Plaza]] é uma [[faccoes/corps/index#holdtrust|HoldTrust]]: o mega-hotel território neutro e diplomático entre as megacorporações. Hospedar-se lá é comprar essa neutralidade — um endereço onde nenhuma megacorporação manda e onde você recebe e negocia sob a regra da casa. O seu PV decide em que nível dessa casa você mora:
-
-- **PV 6 (Quarto):** você reserva no mesmo dia, havendo quarto, e o check-in leva uns 20 minutos: arma fica na chapelaria e visita sua só sobe anunciada e registrada no lobby. Você dorme num quarto dos andares de hóspedes, e a segurança da casa patrulha os corredores: se sair briga, ela separa e expulsa quem quebrou a regra da casa. Ela não é seu guarda-costas — saiu do hotel, a neutralidade acabou. Estar hospedado no Konpeki é um certificado de corpe.
-- **PV 8 (Suíte):** você sustenta uma suíte executiva num andar alto, com elevador privativo e check-in feito na própria suíte em 5 minutos. Você recebe e negocia na sala da suíte, dentro do território neutro, e a segurança do andar revista as suas visitas e barra quem não foi anunciado. Se a ameaça aparecer dentro do hotel, a equipe tranca o andar e tira você por uma rota de serviço; ela não persegue agressor fora do hotel nem enfrenta equipe corporativa por você.
-- **PV 10 (Cobertura):** você sustenta a cobertura, o topo do hotel, com elevador dedicado e equipe exclusiva da casa de plantão 24 horas na sua porta. Visita só entra se estiver na sua lista, e o concierge resolve o que você pedir em minutos. A casa pode fechar o andar inteiro, evacuar você por rota privativa e segurar a porta invocando a neutralidade, chamando os representantes das quatro donas. O que ela não faz é guerra: se uma megacorporação decidir invadir com força, a casa negocia tempo para você sair — não morre por você.
-
-Hospedar-se acima do seu nível segue a mesma conta de qualquer gasto: compare o PV do nível com o seu PV em [[sistemas/recursos/padrao-de-vida#como-você-gasta|Como você gasta]].
-
-## Seu trajeto com a Delamain
-
-A [[faccoes/corps/delamain|Delamain Transit]] é a empresa de táxi de alto padrão da cidade. Você contrata o trajeto e, nos níveis protegidos, a segurança vem junto, com motorista de elite: a proteção vale do embarque ao desembarque, e termina quando você desce — segurança perene, fora do carro, é mercado da [[faccoes/corps/arasaka|Arasaka]] e da [[faccoes/corps/militech|Militech]]. O seu PV decide como você atravessa a cidade:
-
-- **PV 4 (Táxi comum):** você chama pelo telefone e o táxi pode demorar de 15 a 30 minutos no trânsito. O motorista, com o padrão da casa, leva você pela rota comum, sem escolta nem blindagem. Se tiver tiroteio ou perseguição, ele foge ou para e manda você descer: não enfrenta ninguém por você.
-- **PV 6 (Trajeto protegido):** você reserva a hora e o carro chega no horário combinado, com 5 minutos de tolerância. O motorista de elite, armado, planeja a rota evitando zona quente. Se forem perseguidos, ele acelera, fura bloqueio leve e atira para cobrir a fuga; ele não para para brigar nem volta para buscar você se você descer do carro.
-- **PV 8 (Frota blindada):** o carro blindado chega em 10 minutos no Centro, com motorista ex-militar e um segurança armado ao lado. O carro aguenta tiro leve e atravessa bloqueio improvisado, e a equipe responde fogo de gangue para tirar você dali. Ela não enfrenta equipe corporativa pesada nem AV: desvia e some com você.
-- **PV 10 (Rota dedicada):** o trajeto é montado para você: rota varrida antes, comboio com carros de troca e equipe de ex-militares autorizada a neutralizar qualquer ameaça ativa durante o trajeto, com plano de fuga pronto. Você atravessa até distrito em guerra. Desembarcou, acabou: a equipe não guarda o prédio nem escolta você a pé.
-
-Contratar acima do seu nível segue a mesma conta de qualquer gasto: compare o PV do nível com o seu PV em [[sistemas/recursos/padrao-de-vida#como-você-gasta|Como você gasta]].
+Contratar ou se hospedar acima do seu nível segue a mesma conta de qualquer gasto: compare o PV do nível com o seu PV em [[sistemas/recursos/padrao-de-vida#como-você-gasta|Como você gasta]].
