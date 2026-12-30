@@ -68,3 +68,4 @@ A wiki está em construção e evolução. Ausência não é inexistência: algu
 - [Nômades](https://wiki-x-men-mcn.pages.dev/faccoes/nomades/): grupos nômades conhecidos.
 - [Padrão de Vida](https://wiki-x-men-mcn.pages.dev/sistemas/recursos/padrao-de-vida): recurso de padrão de vida do personagem.
 - [Aftersound](https://wiki-x-men-mcn.pages.dev/em-on/the-echoes/fanclub): fã-clube não oficial em on dos The Echoes, página de fãs de 1997 com boatos marcados como boato.
+- [Inquisidores](https://wiki-x-men-mcn.pages.dev/faccoes/marginais/inquisidores): braço de vigilância e repressão da Ordem da Terra Redimida no Vale do Arrependimento, facção religiosa purista que trata mutantes como demônios.
