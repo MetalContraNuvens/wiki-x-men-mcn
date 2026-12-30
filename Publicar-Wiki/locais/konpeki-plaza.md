@@ -22,7 +22,7 @@ O seu [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]] decide em que n�
 - **PV 8 (Suíte):** você sustenta uma suíte executiva num andar alto, com elevador privativo e check-in feito na própria suíte em 5 minutos. Você recebe e negocia na sala da suíte, dentro do território neutro, e a segurança do andar revista as suas visitas e barra quem não foi anunciado. Se a ameaça aparecer dentro do hotel, a equipe tranca o andar e tira você por uma rota de serviço; ela não persegue agressor fora do hotel nem enfrenta equipe corporativa por você.
 - **PV 10 (Cobertura):** você sustenta a cobertura, o topo do hotel, com elevador dedicado e equipe exclusiva da casa de plantão 24 horas na sua porta. Visita só entra se estiver na sua lista, e o concierge resolve o que você pedir em minutos. A casa pode fechar o andar inteiro, evacuar você por rota privativa e segurar a porta invocando a neutralidade, chamando os representantes das quatro donas. O que ela não faz é guerra: se uma megacorporação decidir invadir com força, a casa negocia tempo para você sair — não morre por você.
 
-O que cada nível entrega e como o gasto se compara ao seu PV está em [[sistemas/recursos/padrao-de-vida#sua-hospedagem-no-konpeki-plaza|Sua hospedagem no Konpeki Plaza]].
+Hospedar-se acima do seu nível segue a mesma conta de qualquer gasto: compare o PV do nível com o seu PV em [[sistemas/recursos/padrao-de-vida#como-você-gasta|Como você gasta]].
 
 ## O Konpeki nas sessões
 
