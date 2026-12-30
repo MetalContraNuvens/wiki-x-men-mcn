@@ -41,7 +41,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e07|S02E07 - Entre Vitrines, Portais e Pesadelos]] — 15/07/2026
 
-- Alec vai à after-party no Compeq Plaza, onde sua empresária negocia uma turnê no Japão com um executivo da [[faccoes/corps/arasaka|Arasaka]].
+- Alec vai à after-party no [[locais/konpeki-plaza|Konpeki Plaza]], onde sua empresária negocia uma turnê no Japão com um executivo da [[faccoes/corps/arasaka|Arasaka]].
 - Marianne e Sofia invadem um cativeiro dos Garras de Tigre e resgatam Bia e outras prisioneiras; no mundo dos sonhos, Nala descobre que Valerie Dupond é Simone, espiã da X-Corp de múltiplas faces.
 
 ### [[sessoes/2a-temporada/s02e08|S02E08 - A Nova Realidade dos Wayland]] — 24/07/2026
