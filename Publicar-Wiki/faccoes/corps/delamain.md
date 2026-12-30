@@ -9,7 +9,7 @@ A Delamain Transit é a empresa de táxi de alto padrão de [[cenario|Coronado C
 
 ## Ascendente, não HoldTrust
 
-A Delamain é uma [[faccoes/corps/entidades-ascendentes|Entidade Ascendente]]: corporação de segundo escalão que potencialmente pode crescer até virar megacorp ou ser absorvida por uma antes disso. Ela não é uma [[faccoes/corps/index#holdtrust|HoldTrust]] como a [[faccoes/corps/tti|Trauma Team International (TTI)]] e o [[locais/konpeki-plaza|Konpeki Plaza]] — não é uma entidade neutra fora da disputa, é uma empresa subindo a escala corporativa pelo nicho do transporte.
+A Delamain é uma [[faccoes/corps/entidades-ascendentes|Entidade Ascendente]]: corporação de segundo escalão que potencialmente pode crescer até virar megacorp ou ser absorvida por uma antes disso. Ela não é uma [[faccoes/corps/index#holdtrust|HoldTrust]]: não é uma entidade neutra fora da disputa, é uma empresa subindo a escala corporativa pelo nicho do transporte.
 
 ## Segurança só durante o trajeto
 
