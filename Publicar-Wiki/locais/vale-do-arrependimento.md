@@ -7,7 +7,7 @@ aliases:
 
 O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais/index|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da [[faccoes/corps/biotechnica|Biotechnica]].
 
-![Estrada do Vale ao centro, ao longe](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
+![Estrada de terra do Vale entre cortiços, hortas e a van da igreja, com a cidade ao fundo](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
 
 ## Do Projeto Eden ao Vale
 
@@ -22,7 +22,7 @@ O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: perife
 
 Diferente das favelas verticais e megatorres de outras periferias, o Vale é um labirinto contínuo de cortiços e sobrados de alvenaria e madeira com no máximo dois andares, sobre os antigos lotes horizontais do Projeto Eden. Famílias numerosas, alta taxa de natalidade, poeira do deserto, criações comunitárias e fumaça de fogões rudimentares. Entre os blocos, hortas comunitárias e pequenos currais de aves, ovinos e cães de guarda, cultivados de forma braçal até as bordas das Terras Baldias.
 
-![Estrada do Vale ao centro](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
+![Moradia e hortas do Vale, moradores buscando água na bomba manual](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
 
 ## A Ordem da Terra Redimida e os Inquisidores
 
@@ -32,7 +32,7 @@ Quem vigia e reprime em nome dessa ordem são os [[faccoes/marginais/inquisidore
 
 ## Pontos de interesse
 
-![Abadia central do Vale](../imagens/locais/vale-do-arrependimento/abadia-central.jpg)
+![Monastério murado do Vale ao entardecer, van da igreja junto ao portão](../imagens/locais/vale-do-arrependimento/abadia-central.jpg)
 
 ![Igrejinha do Vale](../imagens/locais/vale-do-arrependimento/igrejinha.jpg)
 
