@@ -22,7 +22,11 @@ As farmacêuticas do século XX tornaram-se uma só corporação: a Biotechnica.
 
 ### [[faccoes/corps/entidades-ascendentes|Entidades Ascendentes]]
 
-Nem toda corporação pesa o mesmo. Esta página explica a escala corporativa de Coronado City em três degraus: as Megacorps no topo; as Corporações Ascendentes, de segundo escalão, preenchendo os nichos infraestruturais ou estéticos que as Megacorps deixam de lado — como a Trauma Team International, a Delamain Transit, a Velvet Overclock, a Ouroboros Reclamation, a Gallo Independent e a Humanity First — e disputando virar megacorp; e, abaixo delas, as empresas comuns.
+Nem toda corporação pesa o mesmo. Esta página explica a escala corporativa de Coronado City em três degraus: as Megacorps no topo; as Corporações Ascendentes, de segundo escalão, preenchendo os nichos infraestruturais ou estéticos que as Megacorps deixam de lado — como a Delamain Transit, a Velvet Overclock, a Ouroboros Reclamation, a Gallo Independent e a Humanity First. Ascendente é a corporação que potencialmente pode crescer até virar megacorp ou ser absorvida por uma antes disso, como a Delamain. Abaixo delas ficam as empresas comuns.
+
+### HoldTrust
+
+Nem toda entidade corporativa está subindo essa escala. As **HoldTrust** ficam separadas das ascendentes: são entidades neutras, e não viram megacorp. É o caso da Trauma Team International (TTI), de saúde armada e resgate médico sob contrato: a ideia dela é ser uma entidade neutra, não uma etapa a caminho do topo. Uma TTI nunca será uma megacorp.
 
 ### [[faccoes/corps/militech|Militech]]
 
