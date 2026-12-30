@@ -263,6 +263,8 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > - **Laser**: +1B na rolagem, pela relação de Alcance.
 > - **Silenciada**: o tiro preserva a posição do atirador pelo som.
 > - **Anti-blindagem**: Pre dobra contra veículo e estrutura.
+>
+> - **Recuo**: o recuo da arma pede corpo para segurar; o atributo do dano é Atletismo no lugar de Agilidade.
 > - **Flechas**: design do arco. DnB soma Força no lugar de
 >   Agilidade. O arco não fica carregado: recarregar sempre
 >   imediatamente antes de atacar. O Crítico entra uma vez só, a
@@ -331,13 +333,13 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Pistola (0/0) | 0 | 7 | −4 | 4 | 15 | Semiautomática |
 > | Revólver (0/0) | 1 | 8 | −4 | 7 | 6 | — |
 > | Submetralhadora (1/0) | 0 | 7 | 0 | 8 | 30 | Automática |
-> | Espingarda (2/1) | 1 | 8 | +4 | 15 | 6 | Escopeta |
+> | Espingarda (2/1) | 1 | 8 | +4 | 15 | 6 | Escopeta, Recuo |
 > | Fuzil de assalto (2/1) | 0 | 7 | +4 | 12 | 30 | Automática |
 > | Rifle de ferrolho (2/1) | 1 | 8 | +4 | 15 | 5 | Transpassar |
 > | Fuzil de precisão (3/2) | 1 | 8 | +8 | 19 | 5 | Mira |
-> | Fuzil .50 (4/2) | 1 | 8 | +12 | 23 | 10 | Mira, Anti-blindagem, Transpassar |
-> | Metralhadora (4/2) | 0 | 7 | +12 | 20 | 100 | Automática |
-> | Minigun (5/2) | 0 | 7 | +16 | 24 | 100 | Automática |
+> | Fuzil .50 (4/2) | 1 | 8 | +12 | 23 | 10 | Mira, Anti-blindagem, Transpassar, Recuo |
+> | Metralhadora (4/2) | 0 | 7 | +12 | 20 | 100 | Automática, Recuo |
+> | Minigun (5/2) | 0 | 7 | +16 | 24 | 100 | Automática, Recuo |
 > | Arco (1/1) | 2 | 9 | 0 | 14 | 1 | Flechas |
 > | Besta (2/1) | 1 | 8 | +4 | 15 | 1 | Virote |
 >
