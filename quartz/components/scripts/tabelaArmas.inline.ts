@@ -21,7 +21,7 @@ const ARMAS: Arma[] = [
     v: 0,
     a: 0,
     specs: ["Corte", "Perfuração", "Arremesso"],
-    design: "Ocultável",
+    design: "",
   },
   {
     nome: "Garra",
@@ -72,7 +72,7 @@ const ARMAS: Arma[] = [
     v: 0,
     a: 0,
     specs: ["Perfuração", "Corte"],
-    design: "Ocultável",
+    design: "",
   },
   { nome: "Sai", v: 0, a: 0, specs: ["Perfuração"], design: "Desarmar, Def" },
   {
@@ -83,14 +83,14 @@ const ARMAS: Arma[] = [
     design: "Haste",
   },
   { nome: "Foice curta", v: 0, a: 1, specs: ["Corte"], design: "Derrubar" },
-  { nome: "Shuriken", v: 0, a: 0, specs: ["Arremesso"], design: "Ocultável" },
+  { nome: "Shuriken", v: 0, a: 0, specs: ["Arremesso"], design: "" },
   { nome: "Motosserra", v: 3, a: 1, specs: ["Corte"], design: "Denso" },
   {
     nome: "Leque de guerra",
     v: 0,
     a: 0,
     specs: ["Contusão"],
-    design: "Def, Ocultável",
+    design: "Def",
   },
 ];
 const BASE: Record<
