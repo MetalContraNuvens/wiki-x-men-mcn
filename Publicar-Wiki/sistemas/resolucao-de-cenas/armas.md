@@ -145,7 +145,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Martelo | Contusão | V0/A0/T0 | 2 | +2 | 0 | 0 | +4 | +1 | 1 | [[#design-especial\|Denso]] |
 > | Marreta | Contusão | V2/A1/T0 | 4 | +8 | 0 | 0 | +12 | -1 | 2 | [[#design-especial\|Denso]] |
 > | Escudo | Contusão | V1/A0/T0 | 4 | +2 | 0 | 0 | +4 | 0 | 1,5 | [[#design-especial\|Def]] |
-> | Faca | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
+> | Faca | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 |  |
 > | Garra | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | [[#design-especial\|Natural]] |
 > | Chakram | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | Retorno |
 > | Kama | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | 1,5 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
@@ -160,13 +160,13 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Manopla | Contusão | V1/A0/T0 | 4 | +2 | 0 | 0 | +4 | 0 | 1,5 | Mão livre |
 > | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | 1,5 | [[#design-especial\|Def]] |
 > | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | 1,5 | [[#design-especial\|Denso]] |
-> | Estilete | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
+> | Estilete | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | 1 |  |
 > | Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | 1 | [[#design-especial\|Desarmar]], Def |
 > | Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 | 2 | [[#design-especial\|Haste]] |
 > | Foice curta | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | 1,5 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
-> | Shuriken | Arremesso | V0/A0/T1 | 4 | 0 | +9 | +6 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
+> | Shuriken | Arremesso | V0/A0/T1 | 4 | 0 | +9 | +6 | 0 | +1 | 1 |  |
 > | Motosserra | Corte | V3/A1/T0 | 5 | +6 | +4 | +9 | +8 | -2 | 2 | Denso |
-> | Leque de guerra | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | Def, Ocultável |
+> | Leque de guerra | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | Def |
 >
 > </div>
 >
@@ -180,7 +180,6 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > - **Denso:** a sua arma concentra peso no impacto, e o seu golpe bate como arma maior: Cruel e [[#estilhaçador|Estilhaçador]] como se o Volume dela fosse +1.
 > - **Acuidade:** você fere pela precisão do gesto com a sua arma: o atributo do seu dano é Agilidade.
 > - **Desarmar:** a sua arma foi feita para você arrancar a arma do oponente: +1D na manobra [[sistemas/resolucao-de-cenas/combate#desarmar|Desarmar]].
-> - **Ocultável:** você esconde a sua arma no corpo e a apresenta de surpresa: ao [[sistemas/resolucao-de-cenas/combate#saque-guardar|sacar]] a sua arma furtivamente, você ganha +1B de Precisão no seu ataque.
 > - **Derrubar:** a sua arma engancha o oponente para você o pôr no chão: +1D na manobra [[sistemas/resolucao-de-cenas/combate#derrubar|Derrubar]].
 > - **Retorno:** você arremessa a sua arma e ela volta para você: no arremesso, a sua arma volta para a sua mão ao fim do seu ataque.
 > - **Mão livre:** você empunha a sua arma e continua usando aquela mão: a mão que empunha continua livre para você [[sistemas/resolucao-de-cenas/combate#agarrar|agarrar]], [[sistemas/resolucao-de-cenas/combate#saque-guardar|sacar]] e usar objetos.
