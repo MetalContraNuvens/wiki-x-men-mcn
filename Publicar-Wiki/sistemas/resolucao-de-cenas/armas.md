@@ -130,7 +130,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 > Você escolhe a sua arma nesta tabela, uma linha por arma. No seletor de especialidade de cada arma, você troca o jeito de atacar com ela e a tabela recalcula DnA, Cruel, [[#crítico|Crítico]], [[#precisão|Precisão]], [[#estilhaçador|Estilhaçador]] e Rápido do seu ataque. No seletor de qualidade abaixo dos filtros, você troca a Qualidade de todas as armas de uma vez: o padrão é Comum, e trocar para Extraordinária recalcula a tabela inteira, inclusive o V exibido, que é o volume final da arma. No seletor de empunhadura, você troca entre empunhar com 1 e 2 mãos e a tabela recalcula o DnA do seu ataque (+2 só com duas mãos; 1 mão se V0/A0; 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, 1,5 mãos. Maleável conta A0 no cálculo de mãos), e o filtro de mãos mostra só as armas que você empunha com 1 mão, só as de 1,5 mãos ou só as de 2 mãos. No filtro dedicado, você busca por nome, mostra só as armas de uma especialidade e ordena por qualquer coluna.
 >
-> A tabela abre em Qualidade comum, com você empunhando com 2 mãos, para comparar com o modelo antigo.
+> A tabela abre em Qualidade comum, com você empunhando com 2 mãos, para comparar com o modelo antigo. O Punho é a arma que todo personagem tem: quando você está desarmado ou solta outra arma, o seu Punho fica equipado automaticamente, pronto para o seu ataque de Contusão.
 >
 > <div data-tabela-armas>
 >
