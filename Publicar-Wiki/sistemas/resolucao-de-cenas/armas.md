@@ -50,6 +50,8 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Est | −2/3 | −1/3 | 0 | +1/3 | × (Q + 1) / 3 |
 > | [[#qualidade-q\|Durabilidade]] | 12 | 15 | 18 | 21 | 12 + 3Q |
 >
+> O Modificador de Ataque (Q − 1) soma no resultado da sua rolagem para acertar: arma Superior acerta mais fácil, arma Improvisada acerta mais difícil.
+>
 > **V, [[#volume|Volume]]**: a sua arma tem tamanho e massa, e V diz quanto ela ocupa nas suas mãos e no seu corpo. O Volume da sua arma não tem teto: a tabela de montagem desta página é só uma referência com as armas conhecidas, e a fórmula vale para qualquer V que o objeto tenha. Quando o excesso de cálculo ficar incoerente com o objeto no mundo, o design especial da arma corrige o resultado, com decisão do Roque antes de aplicar design novo por coerência. No seu ataque, V aumenta o [[#cruel|Cruel]]: Cruel = 2V − 2, antes da base (especialidade). V também dá Est = 6V na contusão, 3V na perfuração e no corte e 0 no arremesso e [[#rápido|Rápido]] = 1 − V. O V que alimenta [[#cruel|Cruel]] e Est é o original da sua arma, sem o modificador de Q: a Qualidade deixa a sua arma mais leve de você carregar, e o impacto dela continua o do Volume original.
 >
 > ### Volume
@@ -293,7 +295,8 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > A sua arma de tiro ocupa no seu corpo o Volume dela: a Qualidade
 > modifica DnA, modificador de ataque, Precisão, Durabilidade e
 > Alcance Máximo, pela tabela Q acima, e o Volume que ela ocupa
-> continua o V da arma.
+> continua o V da arma. O Modificador de Ataque (Q − 1) soma no
+> resultado da sua rolagem para acertar.
 >
 > Arma de fogo pode ser Semiautomática ou Automática, pelo design. O
 > Crítico do disparo entra uma vez a partir de 2 GS e de novo a
