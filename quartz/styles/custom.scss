@@ -3066,3 +3066,16 @@ body[data-slug^="em-on/the-echoes/"] {
     transform: none;
   }
 }
+
+/* Explorador móvel (#738): a gaveta do plugin começa a lista a 4rem do
+   topo, mas o hambúrguer fica centrado na barra superior móvel, que é
+   mais alta que isso quando o título quebra de linha — e o ícone caía
+   sobre o primeiro item («Cenário»). Recuo maior no topo e nas laterais
+   da gaveta, só em largura móvel; o seletor é mais específico que o do
+   plugin (.explorer .explorer-content) porque o CSS do plugin carrega
+   depois do custom.scss. Desktop não muda. */
+@media all and (max-width: 800px) {
+  .page .explorer > .explorer-content {
+    padding: 7rem 1rem 2rem;
+  }
+}
