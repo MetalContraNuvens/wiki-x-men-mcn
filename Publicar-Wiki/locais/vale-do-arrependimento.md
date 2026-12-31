@@ -24,13 +24,15 @@ O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: perife
 
 Diferente das favelas verticais e megatorres de outras periferias, o Vale é um labirinto contínuo e denso de cortiços e sobrados de alvenaria e madeira de dois a três andares, colados uns nos outros sobre os antigos lotes horizontais do Projeto Eden: uma grande favela horizontal, com dezenas de milhares de moradores, asfalto esburacado e carros antigos nas ruas cheias. Famílias numerosas, alta taxa de natalidade, poeira do deserto, criações comunitárias e fumaça de fogões rudimentares. Nas bordas, nos quintais apertados e nas lajes, hortas comunitárias e pequenos currais de aves, ovinos e cães de guarda, cultivados de forma braçal até as bordas das Terras Baldias.
 
+A fronteira do Vale é uma zona de impacto: de um lado, o deserto das Terras Baldias, de onde vêm as tempestades de areia que cobrem telhados, hortas e ruas e obrigam o bairro inteiro a se fechar por horas; do outro, as cercas eletrificadas e as estufas das fazendas industriais da Biotechnica. Entre os dois, o cheiro do Vale mistura fumaça de fogão a lenha, curral, terra molhada de horta e poeira quente — e, depois da tempestade, o bairro inteiro sai para varrer a areia das soleiras antes de qualquer outra tarefa.
+
 ![Rua interna estreita do Vale entre cortiços de dois a três andares colados, moradores na bomba manual, crianças, bicicletas e picape antiga](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
 
 ![Laje do Vale com horta comunitária e pequeno curral de galinhas e ovelhas, sobre o mar de cortiços entre as Terras Baldias e as estufas da Biotechnica](../imagens/locais/vale-do-arrependimento/lajes-hortas-e-currais.jpg)
 
 ## A Ordem da Terra Redimida e os Inquisidores
 
-A cultura do Vale é um purismo agrário: tecnologia individual é pecado de vaidade, e cibernética é abominação que destrói a carne. O código de costumes permite luz elétrica de baixa voltagem, água por gravidade, maquinário mecânico de arado, picapes de trabalho e vans coletivas da igreja. Proíbe automóvel de passeio pessoal, televisão, rádio comercial dentro de casa e qualquer implante cibernético cosmético: um veículo comunitário da paróquia é ferramenta lícita de subsistência; um carro pessoal é desvio moral.
+A cultura do Vale é um purismo agrário, com influências visíveis da simplicidade amish no vestir e no trabalho braçal e de um recolhimento de inspiração budista na vida comunitária: tecnologia individual é pecado de vaidade, e cibernética é abominação que destrói a carne. O código de costumes permite luz elétrica de baixa voltagem, água por gravidade, maquinário mecânico de arado, picapes de trabalho e vans coletivas da igreja. Proíbe automóvel de passeio pessoal, televisão, rádio comercial dentro de casa e qualquer implante cibernético cosmético: um veículo comunitário da paróquia é ferramenta lícita de subsistência; um carro pessoal é desvio moral.
 
 Quem vigia e reprime em nome dessa ordem são os [[faccoes/marginais/inquisidores|Inquisidores]], com quartel-general no Monastério de San Kevin. Identidade, valores, membros e história do grupo moram na [[faccoes/marginais/inquisidores|página dos Inquisidores]]; aqui fica o lugar e quem manda nele hoje.
 
@@ -49,7 +51,11 @@ Quem vigia e reprime em nome dessa ordem são os [[faccoes/marginais/inquisidore
 
 ## Nas sessões
 
-[[personagens/npcs/joane-aux|Joane Aux]], noviça infiltrada no monastério, é a testemunha do Vale: quer derrubar os inquisidores com uma matéria e firmou pacto com [[personagens/jogadores/greeze|Greeze]] para violar os arquivos sigilosos da igreja ([[sessoes/2a-temporada/s02e13|S02E13]], [[sessoes/2a-temporada/s02e19|S02E19]], [[sessoes/2a-temporada/s02e25|S02E25]]). Foi [[personagens/npcs/joane-aux|Joane]] quem relatou a execução sumária de um jovem nômade pelo xerife Billy Wilson. Os inquisidores mataram o filho de [[personagens/npcs/jade|Jade]]; com apoio de [[personagens/jogadores/mael|Mael]] e [[personagens/npcs/tritao|Viktor Hale]], ela emboscou o destacamento de caçadores nas Terras Baldias e matou Billy Wilson ([[sessoes/2a-temporada/s02e19|S02E19]]).
+[[personagens/npcs/joane-aux|Joane Aux]], noviça infiltrada no monastério, é a testemunha do Vale: quer derrubar os inquisidores com uma matéria e firmou pacto com [[personagens/jogadores/greeze|Greeze]] para violar os arquivos sigilosos da igreja ([[sessoes/2a-temporada/s02e13|S02E13]], [[sessoes/2a-temporada/s02e19|S02E19]], [[sessoes/2a-temporada/s02e25|S02E25]]). Foi [[personagens/npcs/joane-aux|Joane]] quem relatou a execução sumária de um jovem nômade pelo xerife Billy Wilson. Os inquisidores mataram o filho de [[personagens/npcs/jade|Jade]]; com apoio de [[personagens/jogadores/mael|Mael]] e [[personagens/npcs/tritao|Viktor Hale]], ela emboscou o destacamento de caçadores nas Terras Baldias e matou Billy Wilson ([[sessoes/2a-temporada/s02e19|S02E19]]). Debaixo da comunidade da abadia foram encontradas celas, com indícios de gente que esteve presa ali, e na mesma comunidade foram documentados vegetação anômala, animais geneticamente alterados e sacos de suprimentos da [[faccoes/corps/biotechnica|Biotechnica]] — evidência encontrada em cena, sem tese fechada sobre o que ela significa ([[sessoes/2a-temporada/s02e26|S02E26]]).
+
+As denúncias que circulam sobre o Vale são publicadas no blog em-on do ViewVale, assinadas só com pseudônimos:
+
+<a href="/em-on/viewvale/denuncias-do-vale" target="_blank" rel="noopener noreferrer">▸ ViewVale — Denúncias do Vale</a>
 
 ## Navegação
 
