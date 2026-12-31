@@ -93,6 +93,25 @@ function setupSolicitarAjuste() {
   };
   descricao.addEventListener("input", atualizarContador);
 
+  // Celular (#737): enquanto a página rola em largura móvel, o botão
+  // flutuante esmaece para não cobrir o texto (classe no CSS); ~0,9s
+  // depois que a rolagem para, ele volta opaco e alcançável. Fora do
+  // móvel nada muda. Listener uma vez só, junto do restante do setup
+  // guardado por dataset.bound (a raiz persiste na SPA).
+  let rolagemTimer: number | undefined;
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!window.matchMedia("(max-width: 800px)").matches) return;
+      raiz.classList.add("solicitar-ajuste-rolando");
+      window.clearTimeout(rolagemTimer);
+      rolagemTimer = window.setTimeout(() => {
+        raiz.classList.remove("solicitar-ajuste-rolando");
+      }, 900);
+    },
+    { passive: true },
+  );
+
   const garantirTurnstile = () => {
     if (!TURNSTILE_SITE_KEY || !turnstileBox || widgetId) return;
     const renderizar = () => {
