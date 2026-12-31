@@ -285,7 +285,16 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > - **Cruel = (4V − 4)**, mais design.
 > - **Crí = (4V + 4) + 3T.**
 > - **DnB = Agilidade + Cruel**, salvo design.
+> - **Rápido (Rap) = 1 − V − 1 se A ≥ 2**, pela fórmula da luta:
+>   você divide o seu tiro no
+>   [[sistemas/resolucao-de-cenas/combate#ataque-duplo|Ataque Duplo]]
+>   e cada instância ganha +Rap B.
 > - Dano bruto = (DnA × Graus de Sucesso) + DnB.
+>
+> A sua arma de tiro ocupa no seu corpo o Volume dela: a Qualidade
+> modifica DnA, modificador de ataque, Precisão, Durabilidade e
+> Alcance Máximo, pela tabela Q acima, e o Volume que ela ocupa
+> continua o V da arma.
 >
 > Arma de fogo pode ser Semiautomática ou Automática, pelo design. O
 > Crítico do disparo entra uma vez a partir de 2 GS e de novo a
