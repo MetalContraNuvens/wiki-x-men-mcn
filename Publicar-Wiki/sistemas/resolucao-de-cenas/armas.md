@@ -16,7 +16,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > |---|---|---|
 > | E | Especialidades | 1 a 3 |
 > | Q | [[#qualidade-q\|Qualidade]] | 0 a 3 |
-> | V | [[#volume\|Volume]] | 0 a 5 |
+> | V | [[#volume\|Volume]] | 0 ou mais |
 > | A | [[#alcance\|Alcance]] | 0 a 3 |
 >
 > **E, Especialidades**: você ataca com a sua arma de mais de um jeito, e E conta quantas especialidades de Luta ela põe nas suas mãos. Quando você arremessa a sua arma, o arremesso fica fora dessa conta: arremessar soma +1 T só no seu ataque de arremesso. Com uma faca, você corta e perfura — E 2 — e ainda pode arremessá-la. Com uma espada, você corta e perfura — E 2. A sua arma chega no máximo a 3. O E é do design da sua arma, e o nome de cada especialidade é o mesmo do teste que você rola para acertar. No seu ataque, E entra no treinamento: T = (E − 1) + modificador (especialidade) − 1 se V + A = 0, mínimo 0. Cada nível de T remove 1B da sua rolagem, soma +1 DnA e +3 [[#crítico|Crítico]] ao seu ataque.
@@ -50,13 +50,13 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Est | −2/3 | −1/3 | 0 | +1/3 | × (Q + 1) / 3 |
 > | [[#qualidade-q\|Durabilidade]] | 12 | 15 | 18 | 21 | 12 + 3Q |
 >
-> **V, [[#volume|Volume]]**: a sua arma tem tamanho e massa, e V diz quanto ela ocupa nas suas mãos e no seu corpo. A sua arma chega no máximo a 5. No seu ataque, V aumenta o [[#cruel|Cruel]]: Cruel = 2V − 2, antes da base (especialidade). V também dá Est = 6V na contusão, 3V na perfuração e no corte e 0 no arremesso e [[#rápido|Rápido]] = 1 − V. O V que alimenta [[#cruel|Cruel]] e Est é o original da sua arma, sem o modificador de Q: a Qualidade deixa a sua arma mais leve de você carregar, e o impacto dela continua o do Volume original.
+> **V, [[#volume|Volume]]**: a sua arma tem tamanho e massa, e V diz quanto ela ocupa nas suas mãos e no seu corpo. O Volume da sua arma não tem teto: a tabela de montagem desta página é só uma referência com as armas conhecidas, e a fórmula vale para qualquer V que o objeto tenha. Quando o excesso de cálculo ficar incoerente com o objeto no mundo, o design especial da arma corrige o resultado, com decisão do Roque antes de aplicar design novo por coerência. No seu ataque, V aumenta o [[#cruel|Cruel]]: Cruel = 2V − 2, antes da base (especialidade). V também dá Est = 6V na contusão, 3V na perfuração e no corte e 0 no arremesso e [[#rápido|Rápido]] = 1 − V. O V que alimenta [[#cruel|Cruel]] e Est é o original da sua arma, sem o modificador de Q: a Qualidade deixa a sua arma mais leve de você carregar, e o impacto dela continua o do Volume original.
 >
 > ### Volume
 >
-> - **Cruel:** quando você acerta, o tamanho da sua arma entra no trauma: 2V − 2 (V0 −2 até V5 +8).
+> - **Cruel:** quando você acerta, o tamanho da sua arma entra no trauma: 2V − 2 (em V0, −2; cada ponto de V soma +2).
 > - **Estilhaçador:** quando você golpeia para quebrar a proteção do alvo, o Volume da sua arma rende 6V em Contusão, 3V em Perfuração e Corte, 0 em Arremesso.
-> - **Rápido:** quanto maior a sua arma, mais devagar você a move: 1 − V (V0 +1 até V5 −4); com Rápido negativo, a sua arma é lenta nas suas mãos.
+> - **Rápido:** quanto maior a sua arma, mais devagar você a move: 1 − V (em V0, +1; cada ponto de V reduz 1); com Rápido negativo, a sua arma é lenta nas suas mãos.
 >
 > **A, [[#alcance|Alcance]]**: a sua arma alcança metros além do seu tamanho, e A diz quanto você golpeia longe do seu corpo. No seu ataque, A aumenta o [[#cruel|Cruel]]: Cruel += 2A. Quando você empunha a sua arma com duas mãos, você soma +2 DnA. Você empunha com 1 mão se V0/A0; com 2 mãos se A ≥ 2 ou V + A ≥ 3; senão, com 1,5 mãos. Se a sua arma é Maleável, você conta A0 no cálculo de mãos. Quando você arremessa a sua arma, A continua sendo o alcance dela nas suas mãos; a distância de voo vem do arremesso.
 >
@@ -204,7 +204,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Letra | Característica | Varia |
 > |---|---|---:|
 > | Q | Qualidade | 0 a 3 |
-> | V | Volume | 0 a 5 |
+> | V | Volume | 0 ou mais |
 > | A | Alcance | 0 a 2 |
 > | D | Design | características especiais únicas |
 >
@@ -224,7 +224,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 > Porte e calibre da arma: V0 pistola e revólver, V1 submetralhadora,
 > V2 espingarda e fuzil de assalto, V3 fuzil de
-> precisão, V4 fuzil .50 e metralhadora, V5 minigun.
+> precisão, V4 fuzil .50 e metralhadora, V5 minigun. Esses exemplos e a tabela abaixo são referência: arma maior entra pelo V dela, e a fórmula calcula Cru e Crí para qualquer V.
 >
 > | Modifica | V0 | V1 | V2 | V3 | V4 | V5 | Fórmula |
 > |---|---:|---:|---:|---:|---:|---:|---|
