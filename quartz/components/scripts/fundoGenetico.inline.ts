@@ -15,18 +15,19 @@
  * cyberpunk do tema), preparada para uma cor por página depois.
  *
  * Ajuste do Roque em 2026-12-31 (#889): o dobro de fitas nas duas camadas
- * e, raramente, um scanner detecta o gene X — um pedacinho de uma fita
- * fica vermelho (vermelho de alerta do tema, --cp-red), cercado por
- * cantos de escaner com linha de varredura e um aviso pequeno ao lado,
- * "Gene X Detectado". O ciclo do scanner é de 45s de animação ativa:
- * um evento garantido por ciclo e 45% de chance de um segundo, sempre
- * espaçados por pelo menos 20s, então nunca há mais de 2 por ciclo (e,
- * na prática, nunca dois ao mesmo tempo). Cada evento dura 3s.
+ * e um scanner detecta o gene X de tempos em tempos — um pedacinho de
+ * uma fita fica vermelho (vermelho de alerta do tema, --cp-red), cercado
+ * por cantos de escaner com linha de varredura e um aviso pequeno ao
+ * lado, "Gene X Detectado". O ciclo do scanner é de 45s de animação
+ * ativa, com 5 detecções garantidas por ciclo (pedido dele no mesmo dia:
+ * 2 por ciclo era pouco), espaçadas de 7s a 11s uma da outra, inclusive
+ * na virada de ciclo, e nunca duas ao mesmo tempo. Cada evento dura 3s.
  */
 const MARGEM_MINIMA = 64
 const MAX_FITAS_POR_LADO = 8 // o dobro das 4 do piloto (#889)
 const PASSO = 7 // distância vertical entre pontos da hélice, em px
 const CICLO_SCANNER_S = 45 // ciclo de agendamento do scanner, em segundos
+const EVENTOS_SCANNER_POR_CICLO = 5 // detecções garantidas por ciclo (#889)
 const DURACAO_SCANNER_S = 3
 const SEGMENTO_SCANNER_PX = 42 // comprimento do pedacinho vermelho
 const VERMELHO_ALERTA: [number, number, number] = [255, 0, 60] // --cp-red
@@ -158,13 +159,16 @@ function envelopeScanner(destaque: DestaqueScanner): number {
 }
 
 function agendarCicloScanner(inicioCiclo: number) {
-  // Um evento garantido por ciclo, 45% de chance de um segundo pelo
-  // menos 20s depois do primeiro: no máximo 2 por ciclo de 45s, nunca
-  // simultâneos (o evento dura 3s).
-  const primeiro = inicioCiclo + 6 + Math.random() * 10
-  eventosAgendados.push(primeiro)
-  if (Math.random() < 0.45) {
-    eventosAgendados.push(primeiro + 20 + Math.random() * 8)
+  // 5 detecções garantidas por ciclo de 45s, uma em cada faixa de 9s do
+  // ciclo, com sorteio de ±1s dentro da faixa: a primeira cai entre 3,5s
+  // e 5,5s do ciclo (cedo, para aparecer logo ao abrir a página), a
+  // última entre 39,5s e 41,5s, e o intervalo entre duas seguidas fica
+  // sempre entre 7s e 11s — inclusive da última de um ciclo para a
+  // primeira do seguinte (45 + 3,5..5,5 menos 39,5..41,5), então não há
+  // rajada na virada nem detecções simultâneas (o evento dura 3s).
+  for (let indice = 0; indice < EVENTOS_SCANNER_POR_CICLO; indice++) {
+    const faixa = CICLO_SCANNER_S / EVENTOS_SCANNER_POR_CICLO // 9s por faixa
+    eventosAgendados.push(inicioCiclo + faixa / 2 + indice * faixa + (Math.random() * 2 - 1))
   }
   eventosAgendados.sort((a, b) => a - b)
   proximoCicloEm = inicioCiclo + CICLO_SCANNER_S
@@ -173,24 +177,34 @@ function agendarCicloScanner(inicioCiclo: number) {
 function tentarIniciarScanner(): boolean {
   const altura = window.innerHeight
   // Nas margens quando elas existem (não cobre o texto); no celular,
-  // onde só há a camada de trás, o evento aparece nela mesmo.
+  // onde só há a camada de trás, o evento aparece nela mesmo. Se nenhuma
+  // fita das margens estiver em posição boa no instante agendado, a
+  // segunda passagem aceita qualquer fita e uma faixa vertical mais
+  // larga, para a detecção começar na hora marcada em vez de atrasar e
+  // bagunçar a contagem de 5 por ciclo.
   const dasMargens = fitas.filter((fita) => fita.brilho)
-  const candidatas = [...(dasMargens.length ? dasMargens : fitas)]
-  for (let i = candidatas.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[candidatas[i], candidatas[j]] = [candidatas[j], candidatas[i]]
-  }
-  for (const fita of candidatas) {
-    if (destaques.some((destaque) => destaque.fita === fita)) continue
-    const maxDeslocamento = Math.min(150, fita.comprimento - SEGMENTO_SCANNER_PX - 30)
-    if (maxDeslocamento < 35) continue
-    for (let tentativa = 0; tentativa < 6; tentativa++) {
-      const deslocamento = 35 + Math.random() * (maxDeslocamento - 35)
-      const centroY = fita.cabeca - (deslocamento + SEGMENTO_SCANNER_PX / 2)
-      const centroFinalY = centroY + fita.velocidade * DURACAO_SCANNER_S
-      if (centroY > 90 && centroY < altura - 110 && centroFinalY < altura - 50) {
-        destaques.push({ fita, deslocamento, inicio: tempoAtivo })
-        return true
+  const passagens: Array<{ candidatas: Fita[]; topo: number; base: number }> = [
+    { candidatas: dasMargens.length ? dasMargens : fitas, topo: 90, base: altura - 110 },
+    { candidatas: fitas, topo: 50, base: altura - 70 },
+  ]
+  for (const passagem of passagens) {
+    const candidatas = [...passagem.candidatas]
+    for (let i = candidatas.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[candidatas[i], candidatas[j]] = [candidatas[j], candidatas[i]]
+    }
+    for (const fita of candidatas) {
+      if (destaques.some((destaque) => destaque.fita === fita)) continue
+      const maxDeslocamento = Math.min(150, fita.comprimento - SEGMENTO_SCANNER_PX - 30)
+      if (maxDeslocamento < 35) continue
+      for (let tentativa = 0; tentativa < 6; tentativa++) {
+        const deslocamento = 35 + Math.random() * (maxDeslocamento - 35)
+        const centroY = fita.cabeca - (deslocamento + SEGMENTO_SCANNER_PX / 2)
+        const centroFinalY = centroY + fita.velocidade * DURACAO_SCANNER_S
+        if (centroY > passagem.topo && centroY < passagem.base && centroFinalY < altura - 50) {
+          destaques.push({ fita, deslocamento, inicio: tempoAtivo })
+          return true
+        }
       }
     }
   }
@@ -203,8 +217,15 @@ function atualizarScanner() {
   destaques = destaques.filter((destaque) => tempoAtivo - destaque.inicio < DURACAO_SCANNER_S)
   while (eventosAgendados.length && eventosAgendados[0] <= tempoAtivo) {
     eventosAgendados.shift()
-    // Teto duro: nunca mais de 2 destaques ao mesmo tempo.
-    if (destaques.length >= 2) continue
+    // Nunca dois destaques ao mesmo tempo: com o espaçamento de 7s a 11s
+    // e duração de 3s isso não acontece no caminho normal; se uma
+    // detecção atrasada encostar na seguinte, ela espera a atual acabar
+    // em vez de ser descartada, para o ciclo manter as 5.
+    if (destaques.length >= 1) {
+      eventosAgendados.push(destaques[0].inicio + DURACAO_SCANNER_S + 0.1)
+      eventosAgendados.sort((a, b) => a - b)
+      break
+    }
     // Sem fita elegível no instante (todas fora da tela), tenta de novo
     // em 1,5s — continua contando para o mesmo ciclo.
     if (!tentarIniciarScanner()) {
