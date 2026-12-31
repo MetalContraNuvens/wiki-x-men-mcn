@@ -13,10 +13,24 @@
  * de acessibilidade, então busca e extração de texto não veem o efeito.
  * A cor vem da variável CSS --fundo-genetico-cor (padrão: amarelo
  * cyberpunk do tema), preparada para uma cor por página depois.
+ *
+ * Ajuste do Roque em 2026-12-31 (#889): o dobro de fitas nas duas camadas
+ * e, raramente, um scanner detecta o gene X — um pedacinho de uma fita
+ * fica vermelho (vermelho de alerta do tema, --cp-red), cercado por
+ * cantos de escaner com linha de varredura e um aviso pequeno ao lado,
+ * "Gene X Detectado". O ciclo do scanner é de 45s de animação ativa:
+ * um evento garantido por ciclo e 45% de chance de um segundo, sempre
+ * espaçados por pelo menos 20s, então nunca há mais de 2 por ciclo (e,
+ * na prática, nunca dois ao mesmo tempo). Cada evento dura 3s.
  */
 const MARGEM_MINIMA = 64
-const MAX_FITAS_POR_LADO = 4
+const MAX_FITAS_POR_LADO = 8 // o dobro das 4 do piloto (#889)
 const PASSO = 7 // distância vertical entre pontos da hélice, em px
+const CICLO_SCANNER_S = 45 // ciclo de agendamento do scanner, em segundos
+const DURACAO_SCANNER_S = 3
+const SEGMENTO_SCANNER_PX = 42 // comprimento do pedacinho vermelho
+const VERMELHO_ALERTA: [number, number, number] = [255, 0, 60] // --cp-red
+const CIANO_SCANNER: [number, number, number] = [0, 240, 255] // --cp-cyan
 
 type Fita = {
   x: number
@@ -30,6 +44,12 @@ type Fita = {
   brilho: boolean // cabeça com glow (camada das margens)
 }
 
+type DestaqueScanner = {
+  fita: Fita
+  deslocamento: number // distância atrás da cabeça onde o segmento começa
+  inicio: number // em segundos de animação ativa
+}
+
 const reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)")
 
 let canvas: HTMLCanvasElement | null = null
@@ -38,6 +58,12 @@ let fitas: Fita[] = []
 let raf = 0
 let ultimoQuadro = 0
 let corRgb: [number, number, number] = [252, 238, 9]
+// Relógio do scanner: só avança com a animação rodando (aba oculta ou
+// movimento reduzido congelam o ciclo junto com as fitas).
+let tempoAtivo = 0
+let destaques: DestaqueScanner[] = []
+let eventosAgendados: number[] = []
+let proximoCicloEm = -1
 
 function lerCor() {
   const valor = getComputedStyle(document.documentElement)
@@ -74,13 +100,17 @@ function novaFita(parcial: Partial<Fita>): Fita {
 
 function montarFitas() {
   fitas = []
+  // As fitas são remontadas (resize, navegação, tema): um destaque em
+  // andamento apontaria para uma fita que não existe mais.
+  destaques = []
   const larguraTela = window.innerWidth
   const { esquerda, direita } = margens()
 
-  // Camada distante, atrás do texto: poucas fitas largas, lentas e bem
+  // Camada distante, atrás do texto: fitas largas, lentas e bem
   // transparentes, espalhadas pela tela inteira. No celular é a única
-  // camada e continua sutil (alfa máximo baixo, sem glow).
-  const totalFundo = larguraTela < 700 ? 3 : 5
+  // camada e continua sutil (alfa máximo baixo, sem glow). Contagem
+  // dobrada em 2026-12-31: 6 no celular, 10 no PC (antes 3 e 5).
+  const totalFundo = larguraTela < 700 ? 6 : 10
   for (let i = 0; i < totalFundo; i++) {
     fitas.push(
       novaFita({
@@ -94,13 +124,15 @@ function montarFitas() {
   }
 
   // Camada das margens: fitas estreitas e vivas, só onde há margem.
+  // Densidade dobrada em 2026-12-31: uma fita a cada 22px de margem
+  // (antes 44px), com teto de 8 por lado (antes 4).
   const lados: Array<{ inicio: number; largura: number }> = [
     { inicio: 0, largura: esquerda },
     { inicio: larguraTela - direita, largura: direita },
   ]
   for (const lado of lados) {
     if (lado.largura < MARGEM_MINIMA) continue
-    const total = Math.min(MAX_FITAS_POR_LADO, Math.floor(lado.largura / 44))
+    const total = Math.min(MAX_FITAS_POR_LADO, Math.floor(lado.largura / 22))
     for (let i = 0; i < total; i++) {
       fitas.push(
         novaFita({
@@ -118,6 +150,71 @@ function ativo(): boolean {
   return document.documentElement.getAttribute("saved-theme") === "dark"
 }
 
+// Opacidade do destaque: entra em 0,3s, sai nos últimos 0,6s.
+function envelopeScanner(destaque: DestaqueScanner): number {
+  const decorrido = tempoAtivo - destaque.inicio
+  const restante = DURACAO_SCANNER_S - decorrido
+  return Math.max(0, Math.min(1, decorrido / 0.3, restante / 0.6))
+}
+
+function agendarCicloScanner(inicioCiclo: number) {
+  // Um evento garantido por ciclo, 45% de chance de um segundo pelo
+  // menos 20s depois do primeiro: no máximo 2 por ciclo de 45s, nunca
+  // simultâneos (o evento dura 3s).
+  const primeiro = inicioCiclo + 6 + Math.random() * 10
+  eventosAgendados.push(primeiro)
+  if (Math.random() < 0.45) {
+    eventosAgendados.push(primeiro + 20 + Math.random() * 8)
+  }
+  eventosAgendados.sort((a, b) => a - b)
+  proximoCicloEm = inicioCiclo + CICLO_SCANNER_S
+}
+
+function tentarIniciarScanner(): boolean {
+  const altura = window.innerHeight
+  // Nas margens quando elas existem (não cobre o texto); no celular,
+  // onde só há a camada de trás, o evento aparece nela mesmo.
+  const dasMargens = fitas.filter((fita) => fita.brilho)
+  const candidatas = [...(dasMargens.length ? dasMargens : fitas)]
+  for (let i = candidatas.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[candidatas[i], candidatas[j]] = [candidatas[j], candidatas[i]]
+  }
+  for (const fita of candidatas) {
+    if (destaques.some((destaque) => destaque.fita === fita)) continue
+    const maxDeslocamento = Math.min(150, fita.comprimento - SEGMENTO_SCANNER_PX - 30)
+    if (maxDeslocamento < 35) continue
+    for (let tentativa = 0; tentativa < 6; tentativa++) {
+      const deslocamento = 35 + Math.random() * (maxDeslocamento - 35)
+      const centroY = fita.cabeca - (deslocamento + SEGMENTO_SCANNER_PX / 2)
+      const centroFinalY = centroY + fita.velocidade * DURACAO_SCANNER_S
+      if (centroY > 90 && centroY < altura - 110 && centroFinalY < altura - 50) {
+        destaques.push({ fita, deslocamento, inicio: tempoAtivo })
+        return true
+      }
+    }
+  }
+  return false
+}
+
+function atualizarScanner() {
+  if (proximoCicloEm < 0) agendarCicloScanner(tempoAtivo)
+  if (tempoAtivo >= proximoCicloEm) agendarCicloScanner(proximoCicloEm)
+  destaques = destaques.filter((destaque) => tempoAtivo - destaque.inicio < DURACAO_SCANNER_S)
+  while (eventosAgendados.length && eventosAgendados[0] <= tempoAtivo) {
+    eventosAgendados.shift()
+    // Teto duro: nunca mais de 2 destaques ao mesmo tempo.
+    if (destaques.length >= 2) continue
+    // Sem fita elegível no instante (todas fora da tela), tenta de novo
+    // em 1,5s — continua contando para o mesmo ciclo.
+    if (!tentarIniciarScanner()) {
+      eventosAgendados.push(tempoAtivo + 1.5)
+      eventosAgendados.sort((a, b) => a - b)
+      break
+    }
+  }
+}
+
 function desenharFita(fita: Fita, agora: number, dt: number) {
   if (!ctx) return
   const altura = window.innerHeight
@@ -126,19 +223,35 @@ function desenharFita(fita: Fita, agora: number, dt: number) {
     fita.cabeca = -Math.random() * altura * 0.35
   }
   const [r, g, b] = corRgb
+  const [vr, vg, vb] = VERMELHO_ALERTA
   const tempo = agora / 1000
   const pontos = Math.floor(fita.comprimento / PASSO)
+  const destaque = destaques.find((item) => item.fita === fita)
+  const envelope = destaque ? envelopeScanner(destaque) : 0
   for (let i = 0; i <= pontos; i++) {
     const y = fita.cabeca - i * PASSO
     if (y < -PASSO || y > altura + PASSO) continue
     const fracao = i / pontos // 0 na cabeça, 1 no fim do rastro
     const alfa = fita.alfa * (1 - fracao) * (1 - fracao)
-    if (alfa < 0.004) continue
+    // Pedacinho detectado pelo scanner: fica vermelho e bem mais visível
+    // que o resto da fita — inclusive na camada transparente do celular.
+    const distancia = i * PASSO
+    const noSegmento =
+      destaque !== undefined &&
+      envelope > 0 &&
+      distancia >= destaque.deslocamento &&
+      distancia <= destaque.deslocamento + SEGMENTO_SCANNER_PX
+    if (alfa < 0.004 && !noSegmento) continue
     // Dupla hélice: dois fios em fases opostas, ligados por degraus.
     const angulo = fita.fase + tempo * fita.giro + y * 0.045
     const dx = Math.sin(angulo) * fita.largura
     const profundidade = (Math.cos(angulo) + 1) / 2 // 0 atrás, 1 na frente
-    if (i === 0 && fita.brilho) {
+    if (noSegmento) {
+      const alfaVermelho = Math.max(alfa, 0.9 * envelope)
+      ctx.fillStyle = `rgba(${vr}, ${vg}, ${vb}, ${alfaVermelho.toFixed(3)})`
+      ctx.shadowColor = `rgba(${vr}, ${vg}, ${vb}, ${(0.8 * envelope).toFixed(3)})`
+      ctx.shadowBlur = 8
+    } else if (i === 0 && fita.brilho) {
       ctx.fillStyle = "rgba(254, 249, 195, 0.95)"
       ctx.shadowColor = `rgba(${r}, ${g}, ${b}, 0.85)`
       ctx.shadowBlur = 10
@@ -148,14 +261,16 @@ function desenharFita(fita: Fita, agora: number, dt: number) {
     }
     // Degrau entre os fios, mais fraco que os fios.
     if (i % 3 === 0 && Math.abs(dx) > 2) {
-      ctx.strokeStyle = `rgba(${r}, ${g}, ${b}, ${(alfa * 0.45).toFixed(3)})`
+      ctx.strokeStyle = noSegmento
+        ? `rgba(${vr}, ${vg}, ${vb}, ${(0.55 * envelope).toFixed(3)})`
+        : `rgba(${r}, ${g}, ${b}, ${(alfa * 0.45).toFixed(3)})`
       ctx.lineWidth = 1
       ctx.beginPath()
       ctx.moveTo(fita.x - dx, y)
       ctx.lineTo(fita.x + dx, y)
       ctx.stroke()
     }
-    const raio = fita.brilho ? 1.9 : 2.4
+    const raio = (fita.brilho ? 1.9 : 2.4) * (noSegmento ? 1.3 : 1)
     ctx.beginPath()
     ctx.arc(fita.x + dx, y, raio * (0.55 + profundidade * 0.6), 0, Math.PI * 2)
     ctx.fill()
@@ -164,6 +279,86 @@ function desenharFita(fita: Fita, agora: number, dt: number) {
     ctx.fill()
   }
   ctx.shadowBlur = 0
+}
+
+// Cantos de escaner, linha de varredura e o aviso pequeno ao lado do
+// segmento vermelho. Tudo no mesmo canvas aria-hidden: não intercepta
+// clique, não entra na busca nem na extração de texto e não é repetido
+// para leitor de tela.
+function desenharDestaqueScanner(destaque: DestaqueScanner) {
+  if (!ctx) return
+  const envelope = envelopeScanner(destaque)
+  if (envelope <= 0) return
+  const { fita } = destaque
+  const centroY = fita.cabeca - (destaque.deslocamento + SEGMENTO_SCANNER_PX / 2)
+  const meiaLargura = fita.largura + 14
+  const meiaAltura = SEGMENTO_SCANNER_PX / 2 + 10
+  const esquerda = fita.x - meiaLargura
+  const direita = fita.x + meiaLargura
+  const topo = centroY - meiaAltura
+  const base = centroY + meiaAltura
+  const canto = 9
+  const [cr, cg, cb] = CIANO_SCANNER
+  const [vr, vg, vb] = VERMELHO_ALERTA
+  ctx.save()
+  // Cantos do escaner, com pulso discreto.
+  const pulso = 0.75 + 0.25 * Math.sin((tempoAtivo - destaque.inicio) * 6)
+  ctx.strokeStyle = `rgba(${cr}, ${cg}, ${cb}, ${(0.9 * envelope * pulso).toFixed(3)})`
+  ctx.lineWidth = 1.5
+  ctx.beginPath()
+  ctx.moveTo(esquerda, topo + canto)
+  ctx.lineTo(esquerda, topo)
+  ctx.lineTo(esquerda + canto, topo)
+  ctx.moveTo(direita - canto, topo)
+  ctx.lineTo(direita, topo)
+  ctx.lineTo(direita, topo + canto)
+  ctx.moveTo(direita, base - canto)
+  ctx.lineTo(direita, base)
+  ctx.lineTo(direita - canto, base)
+  ctx.moveTo(esquerda + canto, base)
+  ctx.lineTo(esquerda, base)
+  ctx.lineTo(esquerda, base - canto)
+  ctx.stroke()
+  // Linha de varredura descendo dentro da moldura.
+  const varreduraY = topo + (((tempoAtivo - destaque.inicio) * 34) % (meiaAltura * 2))
+  ctx.strokeStyle = `rgba(${cr}, ${cg}, ${cb}, ${(0.45 * envelope).toFixed(3)})`
+  ctx.lineWidth = 1
+  ctx.beginPath()
+  ctx.moveTo(esquerda + 2, varreduraY)
+  ctx.lineTo(direita - 2, varreduraY)
+  ctx.stroke()
+  // Aviso pequeno ao lado, do lado que couber na tela.
+  const texto = "Gene X Detectado"
+  ctx.font = "600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+  const larguraCaixa = ctx.measureText(texto).width + 22
+  const alturaCaixa = 18
+  let caixaX = direita + 8
+  if (caixaX + larguraCaixa > window.innerWidth - 6) {
+    caixaX = esquerda - 8 - larguraCaixa
+  }
+  caixaX = Math.max(6, Math.min(caixaX, window.innerWidth - larguraCaixa - 6))
+  const caixaY = Math.max(
+    6,
+    Math.min(centroY - alturaCaixa / 2, window.innerHeight - alturaCaixa - 6),
+  )
+  // Fio ligando a moldura ao aviso.
+  ctx.strokeStyle = `rgba(${vr}, ${vg}, ${vb}, ${(0.7 * envelope).toFixed(3)})`
+  ctx.beginPath()
+  ctx.moveTo(caixaX > fita.x ? direita : esquerda, centroY)
+  ctx.lineTo(caixaX > fita.x ? caixaX : caixaX + larguraCaixa, caixaY + alturaCaixa / 2)
+  ctx.stroke()
+  ctx.fillStyle = `rgba(10, 0, 4, ${(0.82 * envelope).toFixed(3)})`
+  ctx.fillRect(caixaX, caixaY, larguraCaixa, alturaCaixa)
+  ctx.strokeRect(caixaX, caixaY, larguraCaixa, alturaCaixa)
+  // Ponto de alerta + texto.
+  ctx.fillStyle = `rgba(${vr}, ${vg}, ${vb}, ${envelope.toFixed(3)})`
+  ctx.beginPath()
+  ctx.arc(caixaX + 8, caixaY + alturaCaixa / 2, 2.5, 0, Math.PI * 2)
+  ctx.fill()
+  ctx.fillStyle = `rgba(255, 179, 193, ${envelope.toFixed(3)})`
+  ctx.textBaseline = "middle"
+  ctx.fillText(texto, caixaX + 15, caixaY + alturaCaixa / 2 + 0.5)
+  ctx.restore()
 }
 
 function desenhar(agora: number) {
@@ -176,8 +371,11 @@ function desenhar(agora: number) {
   }
   const dt = Math.min(0.1, (agora - ultimoQuadro) / 1000 || 0.033)
   ultimoQuadro = agora
+  tempoAtivo += dt
+  atualizarScanner()
   ctx.clearRect(0, 0, canvas.width, canvas.height)
   for (const fita of fitas) desenharFita(fita, agora, dt)
+  for (const destaque of destaques) desenharDestaqueScanner(destaque)
   raf = requestAnimationFrame(desenhar)
 }
 
