@@ -329,15 +329,15 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 > | A arma × A alvo | Pre | Pen | Tra | Vor | Mir |
 > |---|---:|---|---|---|---|
-> | 0×0 |6|—|—|—|—|
-> | 0×1 |0|—|—|—|—|
-> | 0×2 |0|—|—|—|—|
-> | 1×0 |9|+3|atravessa|sim|—|
-> | 1×1 |6|—|—|—|sim|
-> | 1×2 |0|—|—|—|sim|
-> | 2×0 |12|+6|atravessa|sim|—|
-> | 2×1 |9|+3|atravessa|sim|sim|
-> | 2×2 |6|—|—|—|sim|
+> | 0×0 | 6 | — | — | — | — |
+> | 0×1 | 0 | — | — | — | — |
+> | 0×2 | 0 | — | — | — | — |
+> | 1×0 | 9 | +3 | atravessa | sim | — |
+> | 1×1 | 6 | — | — | — | sim |
+> | 1×2 | 0 | — | — | — | sim |
+> | 2×0 | 12 | +6 | atravessa | sim | — |
+> | 2×1 | 9 | +3 | atravessa | sim | sim |
+> | 2×2 | 6 | — | — | — | sim |
 >
 > - **Pre** = tabela × (Q + 2) / 3.
 > - **Pen**: bônus de Precisão já somado no Pre da linha.
