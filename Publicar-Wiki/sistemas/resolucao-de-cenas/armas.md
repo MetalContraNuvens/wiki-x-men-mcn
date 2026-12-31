@@ -315,6 +315,9 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > ataque que dependem da distância saem da relação entre a categoria
 > da arma e a distância efetiva do alvo. Pre vale para todo tiro;
 > Tra, Vor, Las e Mir valem para a arma que tem o design.
+> O narrador diz a distância até o seu alvo em metros inteiros, e é
+> dela que sai a categoria do alvo: até 50 m ele está em Curta, de 51
+> a 150 m em Média e acima de 150 m em Longa.
 > Penetrante é o bônus de Precisão quando o A da arma é maior que o
 > A do alvo. A distância até o alvo também reduz o seu ataque, em
 > metros: com arma A0, o seu resultado sofre **−2 depois de 10 m e
