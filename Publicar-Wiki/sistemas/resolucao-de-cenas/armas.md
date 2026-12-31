@@ -265,8 +265,10 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > - **Anti-blindagem**: Pre dobra contra veículo e estrutura.
 >
 > - **Recuo**: o recuo da arma pede corpo para segurar; o atributo do dano é Atletismo no lugar de Agilidade.
-> - **Flechas**: design do arco. DnB soma Força no lugar de
->   Agilidade. O arco não fica carregado: recarregar sempre
+> - **Flechas**: design do arco. DnB soma Atletismo no lugar de
+>   Agilidade; a sua graduação em Força soma ao DnB no
+>   [[sistemas/resolucao-de-cenas/combate#ataque-poderoso|Ataque Poderoso]],
+>   por B abandonado. O arco não fica carregado: recarregar sempre
 >   imediatamente antes de atacar. O Crítico entra uma vez só, a
 >   partir de 4 GS.
 > - **Virote**: design da besta. Recarregar gasta ação primária. O
