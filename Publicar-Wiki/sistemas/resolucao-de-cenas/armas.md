@@ -139,12 +139,12 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Punho | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | [[#design-especial\|Natural]] |
 > | Cassetete | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | 1,5 |  |
 > | Bastão | Contusão | V0/A2/T0 | 4 | +4 | 0 | 0 | 0 | 0 | 2 | [[#design-especial\|Def]], [[#design-especial\|Haste]] |
-> | Nunchaku | Contusão | V0/A1/T2 | 4 | +1 | 0 | 0 | 0 | +1 | 1 | [[#design-especial\|Maleável]] |
+> | Nunchaku | Contusão | V0/A1/T2 | 2 | +1 | 0 | 0 | 0 | +1 | 1 | [[#design-especial\|Maleável]] |
 > | Corrente | Contusão | V2/A3/T2 | 4 | +5 | 0 | 0 | +8 | -2 | 1,5 | [[#design-especial\|Maleável]] |
-> | Chicote | Contusão | V0/A3/T2 | 4 | +3 | 0 | 0 | 0 | 0 | 1 | [[#design-especial\|Maleável]] |
+> | Chicote | Contusão | V0/A3/T2 | 2 | +3 | 0 | 0 | 0 | 0 | 1 | [[#design-especial\|Maleável]] |
 > | Martelo | Contusão | V0/A0/T0 | 2 | +2 | 0 | 0 | +4 | +1 | 1 | [[#design-especial\|Denso]] |
 > | Marreta | Contusão | V2/A1/T0 | 4 | +8 | 0 | 0 | +12 | -1 | 2 | [[#design-especial\|Denso]] |
-> | Escudo | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | 1,5 | [[#design-especial\|Def]] |
+> | Escudo | Contusão | V1/A0/T0 | 4 | +2 | 0 | 0 | +4 | 0 | 1,5 | [[#design-especial\|Def]] |
 > | Faca | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
 > | Garra | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | [[#design-especial\|Natural]] |
 > | Chakram | Corte | V0/A0/T0 | 3 | -4 | +4 | +9 | 0 | +1 | 1 | Retorno |
@@ -157,7 +157,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Katana | Corte | V0/A1/T1 | 6 | -2 | +7 | +9 | 0 | +1 | 1,5 | [[#design-especial\|Acuidade]] |
 > | Tridente | Perfuração | V3/A2/T0 | 5 | +8 | +6 | +12 | +6 | -3 | 2 | [[#design-especial\|Desarmar]], [[#design-especial\|Haste]] |
 > | Soco inglês | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | Mão livre |
-> | Manopla | Contusão | V1/A0/T0 | 2 | +2 | 0 | 0 | +4 | 0 | 1,5 | Mão livre |
+> | Manopla | Contusão | V1/A0/T0 | 4 | +2 | 0 | 0 | +4 | 0 | 1,5 | Mão livre |
 > | Tonfa | Contusão | V0/A1/T0 | 4 | +2 | 0 | 0 | 0 | +1 | 1,5 | [[#design-especial\|Def]] |
 > | Pé de cabra | Contusão | V1/A1/T0 | 4 | +6 | 0 | 0 | +8 | 0 | 1,5 | [[#design-especial\|Denso]] |
 > | Estilete | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
