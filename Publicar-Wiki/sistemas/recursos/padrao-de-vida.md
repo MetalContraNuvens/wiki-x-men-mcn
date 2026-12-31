@@ -71,6 +71,10 @@ Quando você tenta comprar algo acima da sua classe social, você paga a diferen
 
 A queda é o preço da compra: no +1, o seu PV fica 1 abaixo temporariamente, enquanto dura a dívida de 1 ano; no +2, o seu PV fica 1 abaixo permanentemente.
 
+## PV abaixo do requisito: aviso, sem trava
+
+Quando o seu PV está abaixo do requisito de uma arma ou de um traje seu, nada trava: você usa a arma e veste o traje normalmente, sem perder qualidade, traço ou valor nenhum. O que você recebe é um aviso de que o seu PV está abaixo do requisito, no momento do uso: com a arma, quando você saca ou ataca com ela; com o traje, quando você veste o traje ou sofre um ataque vestindo ele. O aviso informa a sua situação para você decidir o que fazer com ela; ele não bloqueia a ação nem reduz o que a arma ou o traje entrega.
+
 ## Serviços que o seu PV compra
 
 A [[faccoes/corps/tti|Trauma Team International (TTI)]], [[faccoes/corps/index#holdtrust|HoldTrust]] de saúde armada, resgata você quando você se fere em combate: no PV 4, o plano Silver manda uma ambulância pela estrada; no PV 6, o Gold vem de AV pelo céu com equipe armada; e no PV 8, o Platinum chega com equipe de elite autorizada a neutralizar qualquer ameaça ativa a você. O tempo de chegada e o que a equipe de cada plano está disposta a fazer estão nos [[faccoes/corps/tti#planos-por-padrão-de-vida|planos por Padrão de Vida da TTI]].

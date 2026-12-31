@@ -17,7 +17,7 @@ Vestindo o seu traje, você usa os valores do NT dele:
 
 - **VA:** a proteção do seu traje entra na [[sistemas/resolucao-de-cenas/combate#fórmula-de-dano|equação matriz de dano]] do sistema de combate.
 - **Volume:** o espaço que o seu traje ocupa tem efeito mecânico nas [[sistemas/resolucao-de-cenas/combate#regras-de-carga-e-volume|Regras de Carga e Volume]].
-- **PV:** o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para você criar e manter o seu traje. Você sustenta o patamar enquanto mantém esse PV; se o seu PV cair abaixo do requisito, o seu traje decai daquele nível de qualidade.
+- **PV:** o [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] mínimo para você criar e manter o seu traje. Você sustenta o patamar enquanto mantém esse PV; se o seu PV cair abaixo do requisito, nada trava e o seu traje não decai: você recebe um aviso de PV abaixo do requisito quando veste o traje ou sofre um ataque vestindo ele.
 
 | NT | Nível de Traje | VA  | Volume | PV  |
 | :-: | :------------- | :-: | :----: | :-: |
@@ -71,7 +71,7 @@ Você pode dar traços próprios ao seu traje: qualidades que o tornam melhor e 
 - **Superior:** saldo zero — você compra cada qualidade do seu traje com um defeito.
 - **Extraordinário:** o seu traje pode ter defeitos, e você pode adquirir qualidades além da quantidade de defeitos através de Legados para adquirir Qualidades de Fortuna para o Traje.
 
-Cada qualidade do seu traje tem o próprio **PV mínimo**, independente do PV mínimo do NT: os dois são patamares separados de [[sistemas/recursos/padrao-de-vida|Padrão de Vida]], e você precisa sustentar o maior deles. Exemplo: um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra de PV mínimo 6 exige PV 6; se o seu PV cair para 5, você perde só a qualidade de PV mínimo 6 e mantém o traje e as outras qualidades.
+Cada qualidade do seu traje tem o próprio **PV mínimo**, independente do PV mínimo do NT: os dois são patamares separados de [[sistemas/recursos/padrao-de-vida|Padrão de Vida]], e você precisa sustentar o maior deles. Exemplo: um traje de PV mínimo 4 com uma qualidade de PV mínimo 5 e outra de PV mínimo 6 exige PV 6; se o seu PV cair para 5, você mantém o traje e todas as qualidades, e recebe o aviso de PV abaixo do requisito ao vestir o traje ou sofrer um ataque vestindo ele.
 
 A lista de traços está em [[sistemas/recursos/qualidades-e-defeitos-de-traje|Qualidades e Defeitos de Traje]].
 

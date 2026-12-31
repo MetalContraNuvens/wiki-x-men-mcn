@@ -231,7 +231,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Cru | −4 | 0 | +4 | +8 | +12 | +16 | 4V − 4 |
 > | Crí | 4 | 8 | 12 | 16 | 20 | 24 | 4V + 4 |
 >
-> Arma com V2 ou mais é de duas mãos: atirar com uma mão só custa
+> Arma com V2 ou mais, pelo Volume original dela, é de duas mãos: atirar com uma mão só custa
 > −2B na rolagem.
 >
 > #### A — Alcance
