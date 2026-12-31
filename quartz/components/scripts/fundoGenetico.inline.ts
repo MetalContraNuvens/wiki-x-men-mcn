@@ -18,22 +18,29 @@
  * e um scanner detecta o gene X de tempos em tempos — um pedacinho de
  * uma fita fica vermelho (vermelho de alerta do tema, --cp-red), cercado
  * por cantos de escaner com linha de varredura e um aviso pequeno ao
- * lado, "Gene X Detectado". O ciclo do scanner é de 45s de animação
- * ativa, com 5 detecções garantidas por ciclo (pedido dele no mesmo dia:
- * 2 por ciclo era pouco), espaçadas de 7s a 11s uma da outra, inclusive
- * na virada de ciclo, e nunca duas ao mesmo tempo. Cada evento dura 3s.
+ * lado, "Gene X Detectado". O ciclo do scanner é de 30s de animação
+ * ativa, com 3 detecções garantidas por ciclo em cada camada, com
+ * agendamentos independentes (pedido dele no mesmo dia): 3 nas fitas
+ * laterais e outras 3 nas fitas atrás do texto — no PC até 6 por ciclo
+ * somando as camadas, podendo ocasionalmente coincidir uma de cada; no
+ * celular, 3 por ciclo na camada de trás. Dentro de cada camada, as
+ * detecções são espaçadas de 8s a 12s, inclusive na virada de ciclo, e
+ * nunca duas ao mesmo tempo. Cada evento dura 3s.
  */
 const MARGEM_MINIMA = 64
 const MAX_FITAS_POR_LADO = 8 // o dobro das 4 do piloto (#889)
 const PASSO = 7 // distância vertical entre pontos da hélice, em px
-const CICLO_SCANNER_S = 45 // ciclo de agendamento do scanner, em segundos
-const EVENTOS_SCANNER_POR_CICLO = 5 // detecções garantidas por ciclo (#889)
+const CICLO_SCANNER_S = 30 // ciclo de agendamento do scanner, em segundos
+const EVENTOS_SCANNER_POR_CICLO = 3 // detecções garantidas por ciclo em cada camada (#889)
 const DURACAO_SCANNER_S = 3
 const SEGMENTO_SCANNER_PX = 42 // comprimento do pedacinho vermelho
 const VERMELHO_ALERTA: [number, number, number] = [255, 0, 60] // --cp-red
 const CIANO_SCANNER: [number, number, number] = [0, 240, 255] // --cp-cyan
 
+type CamadaScanner = "lateral" | "fundo"
+
 type Fita = {
+  camada: CamadaScanner
   x: number
   cabeca: number
   velocidade: number
@@ -46,6 +53,7 @@ type Fita = {
 }
 
 type DestaqueScanner = {
+  camada: CamadaScanner
   fita: Fita
   deslocamento: number // distância atrás da cabeça onde o segmento começa
   inicio: number // em segundos de animação ativa
@@ -63,8 +71,17 @@ let corRgb: [number, number, number] = [252, 238, 9]
 // movimento reduzido congelam o ciclo junto com as fitas).
 let tempoAtivo = 0
 let destaques: DestaqueScanner[] = []
-let eventosAgendados: number[] = []
-let proximoCicloEm = -1
+// Um agendamento por camada, independentes entre si (#889): as 3
+// detecções laterais não têm relação com as 3 de trás do texto. A
+// defasagem inicial da camada de trás só evita que as duas nasçam
+// sempre juntas ao abrir a página; depois disso cada uma segue o seu
+// sorteio, e uma lateral pode ocasionalmente coincidir com uma de trás.
+type AgendamentoScanner = { eventos: number[]; proximoCicloEm: number }
+const DESLOCAMENTO_CAMADA_S: Record<CamadaScanner, number> = { lateral: 0, fundo: -3.5 }
+const agendamentos: Record<CamadaScanner, AgendamentoScanner> = {
+  lateral: { eventos: [], proximoCicloEm: -1 },
+  fundo: { eventos: [], proximoCicloEm: -1 },
+}
 
 function lerCor() {
   const valor = getComputedStyle(document.documentElement)
@@ -86,6 +103,7 @@ function margens(): { esquerda: number; direita: number } {
 
 function novaFita(parcial: Partial<Fita>): Fita {
   return {
+    camada: "fundo",
     x: 0,
     cabeca: Math.random() * window.innerHeight,
     velocidade: 22 + Math.random() * 26,
@@ -137,6 +155,7 @@ function montarFitas() {
     for (let i = 0; i < total; i++) {
       fitas.push(
         novaFita({
+          camada: "lateral",
           x: lado.inicio + ((i + 0.5) / total) * lado.largura,
           alfa: 0.55,
           brilho: true,
@@ -158,37 +177,43 @@ function envelopeScanner(destaque: DestaqueScanner): number {
   return Math.max(0, Math.min(1, decorrido / 0.3, restante / 0.6))
 }
 
-function agendarCicloScanner(inicioCiclo: number) {
-  // 5 detecções garantidas por ciclo de 45s, uma em cada faixa de 9s do
-  // ciclo, com sorteio de ±1s dentro da faixa: a primeira cai entre 3,5s
-  // e 5,5s do ciclo (cedo, para aparecer logo ao abrir a página), a
-  // última entre 39,5s e 41,5s, e o intervalo entre duas seguidas fica
-  // sempre entre 7s e 11s — inclusive da última de um ciclo para a
-  // primeira do seguinte (45 + 3,5..5,5 menos 39,5..41,5), então não há
-  // rajada na virada nem detecções simultâneas (o evento dura 3s).
+function agendarCicloScanner(camada: CamadaScanner, inicioCiclo: number) {
+  // 3 detecções garantidas por ciclo de 30s nesta camada, uma em cada
+  // faixa de 10s do ciclo, com sorteio de ±1s dentro da faixa: na camada
+  // lateral a primeira cai entre 4s e 6s do ciclo, na de trás entre 0,5s
+  // e 2,5s (defasagem inicial), e o intervalo entre duas seguidas da
+  // mesma camada fica sempre entre 8s e 12s — inclusive da última de um
+  // ciclo para a primeira do seguinte, então não há rajada na virada nem
+  // detecções simultâneas na mesma camada (o evento dura 3s).
+  const agendamento = agendamentos[camada]
+  const faixa = CICLO_SCANNER_S / EVENTOS_SCANNER_POR_CICLO // 10s por faixa
   for (let indice = 0; indice < EVENTOS_SCANNER_POR_CICLO; indice++) {
-    const faixa = CICLO_SCANNER_S / EVENTOS_SCANNER_POR_CICLO // 9s por faixa
-    eventosAgendados.push(inicioCiclo + faixa / 2 + indice * faixa + (Math.random() * 2 - 1))
+    agendamento.eventos.push(
+      inicioCiclo +
+        DESLOCAMENTO_CAMADA_S[camada] +
+        faixa / 2 +
+        indice * faixa +
+        (Math.random() * 2 - 1),
+    )
   }
-  eventosAgendados.sort((a, b) => a - b)
-  proximoCicloEm = inicioCiclo + CICLO_SCANNER_S
+  agendamento.eventos.sort((a, b) => a - b)
+  agendamento.proximoCicloEm = inicioCiclo + CICLO_SCANNER_S
 }
 
-function tentarIniciarScanner(): boolean {
+function tentarIniciarScanner(camada: CamadaScanner): boolean {
   const altura = window.innerHeight
-  // Nas margens quando elas existem (não cobre o texto); no celular,
-  // onde só há a camada de trás, o evento aparece nela mesmo. Se nenhuma
-  // fita das margens estiver em posição boa no instante agendado, a
-  // segunda passagem aceita qualquer fita e uma faixa vertical mais
-  // larga, para a detecção começar na hora marcada em vez de atrasar e
-  // bagunçar a contagem de 5 por ciclo.
-  const dasMargens = fitas.filter((fita) => fita.brilho)
-  const passagens: Array<{ candidatas: Fita[]; topo: number; base: number }> = [
-    { candidatas: dasMargens.length ? dasMargens : fitas, topo: 90, base: altura - 110 },
-    { candidatas: fitas, topo: 50, base: altura - 70 },
+  // Só fitas da própria camada: detecção lateral nunca migra para trás
+  // do texto nem o contrário. Se nenhuma fita da camada estiver em
+  // posição boa no instante agendado, a segunda passagem aceita uma
+  // faixa vertical mais larga da mesma camada, para a detecção começar
+  // na hora marcada em vez de atrasar e bagunçar a contagem do ciclo.
+  const daCamada = fitas.filter((fita) => fita.camada === camada)
+  const passagens: Array<{ topo: number; base: number }> = [
+    { topo: 90, base: altura - 110 },
+    { topo: 50, base: altura - 70 },
   ]
   for (const passagem of passagens) {
-    const candidatas = [...passagem.candidatas]
+    const candidatas = [...daCamada]
     for (let i = candidatas.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1))
       ;[candidatas[i], candidatas[j]] = [candidatas[j], candidatas[i]]
@@ -202,7 +227,7 @@ function tentarIniciarScanner(): boolean {
         const centroY = fita.cabeca - (deslocamento + SEGMENTO_SCANNER_PX / 2)
         const centroFinalY = centroY + fita.velocidade * DURACAO_SCANNER_S
         if (centroY > passagem.topo && centroY < passagem.base && centroFinalY < altura - 50) {
-          destaques.push({ fita, deslocamento, inicio: tempoAtivo })
+          destaques.push({ camada, fita, deslocamento, inicio: tempoAtivo })
           return true
         }
       }
@@ -211,27 +236,48 @@ function tentarIniciarScanner(): boolean {
   return false
 }
 
-function atualizarScanner() {
-  if (proximoCicloEm < 0) agendarCicloScanner(tempoAtivo)
-  if (tempoAtivo >= proximoCicloEm) agendarCicloScanner(proximoCicloEm)
+function atualizarScanner(dt: number) {
   destaques = destaques.filter((destaque) => tempoAtivo - destaque.inicio < DURACAO_SCANNER_S)
-  while (eventosAgendados.length && eventosAgendados[0] <= tempoAtivo) {
-    eventosAgendados.shift()
-    // Nunca dois destaques ao mesmo tempo: com o espaçamento de 7s a 11s
-    // e duração de 3s isso não acontece no caminho normal; se uma
-    // detecção atrasada encostar na seguinte, ela espera a atual acabar
-    // em vez de ser descartada, para o ciclo manter as 5.
-    if (destaques.length >= 1) {
-      eventosAgendados.push(destaques[0].inicio + DURACAO_SCANNER_S + 0.1)
-      eventosAgendados.sort((a, b) => a - b)
-      break
+  for (const camada of ["lateral", "fundo"] as CamadaScanner[]) {
+    const agendamento = agendamentos[camada]
+    if (!fitas.some((fita) => fita.camada === camada)) {
+      // Sem fitas nesta camada (celular, sem margens): o agendamento
+      // lateral simplesmente não aparece e não acumula — o relógio dele
+      // congela junto, então ao surgir margem (redimensionar para PC) o
+      // ciclo retoma de onde parou, sem rajada. Se ele ainda nem tinha
+      // começado, começa quando a camada aparecer.
+      if (agendamento.proximoCicloEm >= 0) {
+        agendamento.eventos = agendamento.eventos.map((evento) => evento + dt)
+        agendamento.proximoCicloEm += dt
+      }
+      destaques = destaques.filter((destaque) => destaque.camada !== camada)
+      continue
     }
-    // Sem fita elegível no instante (todas fora da tela), tenta de novo
-    // em 1,5s — continua contando para o mesmo ciclo.
-    if (!tentarIniciarScanner()) {
-      eventosAgendados.push(tempoAtivo + 1.5)
-      eventosAgendados.sort((a, b) => a - b)
-      break
+    if (agendamento.proximoCicloEm < 0) agendarCicloScanner(camada, tempoAtivo)
+    if (tempoAtivo >= agendamento.proximoCicloEm) {
+      agendarCicloScanner(camada, agendamento.proximoCicloEm)
+    }
+    while (agendamento.eventos.length && agendamento.eventos[0] <= tempoAtivo) {
+      agendamento.eventos.shift()
+      // Nunca dois destaques ao mesmo tempo na mesma camada: com o
+      // espaçamento de 8s a 12s e duração de 3s isso não acontece no
+      // caminho normal; se uma detecção atrasada encostar na seguinte,
+      // ela espera a atual acabar em vez de ser descartada, para o ciclo
+      // manter as 3 da camada. A outra camada não é afetada.
+      const emAndamento = destaques.find((destaque) => destaque.camada === camada)
+      if (emAndamento) {
+        agendamento.eventos.push(emAndamento.inicio + DURACAO_SCANNER_S + 0.1)
+        agendamento.eventos.sort((a, b) => a - b)
+        break
+      }
+      // Sem fita elegível da camada no instante (todas fora da tela),
+      // tenta de novo em 1,5s — continua contando para o mesmo ciclo e
+      // não invade a outra camada.
+      if (!tentarIniciarScanner(camada)) {
+        agendamento.eventos.push(tempoAtivo + 1.5)
+        agendamento.eventos.sort((a, b) => a - b)
+        break
+      }
     }
   }
 }
@@ -393,7 +439,7 @@ function desenhar(agora: number) {
   const dt = Math.min(0.1, (agora - ultimoQuadro) / 1000 || 0.033)
   ultimoQuadro = agora
   tempoAtivo += dt
-  atualizarScanner()
+  atualizarScanner(dt)
   ctx.clearRect(0, 0, canvas.width, canvas.height)
   for (const fita of fitas) desenharFita(fita, agora, dt)
   for (const destaque of destaques) desenharDestaqueScanner(destaque)
