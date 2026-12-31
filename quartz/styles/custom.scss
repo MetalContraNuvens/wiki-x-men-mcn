@@ -3079,3 +3079,36 @@ body[data-slug^="em-on/the-echoes/"] {
     padding: 7rem 1rem 2rem;
   }
 }
+
+/* Botão flutuante no celular (#737): em largura móvel o botão em tamanho
+   de desktop cobria o canto inferior direito do texto ao rolar. No móvel
+   ele encolhe (fonte e respiro menores, alvo de toque ainda de 2,5rem),
+   encosta mais no canto e esmaece enquanto a página rola — a classe
+   .solicitar-ajuste-rolando vem do script do componente e sai ~0,9s
+   depois que a rolagem para, quando o botão volta opaco e alcançável.
+   Foco de teclado nunca esmaece. O respiro de 4,5rem no .page-footer
+   segue garantindo o fim da página livre do botão. Desktop não muda. */
+@media all and (max-width: 800px) {
+  .solicitar-ajuste {
+    right: calc(0.75rem + env(safe-area-inset-right, 0px));
+    bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .solicitar-ajuste-botao {
+    font-size: 0.75rem;
+    min-height: 2.5rem;
+    padding: 0.4rem 0.7rem;
+    transition:
+      opacity 200ms ease,
+      background-color 140ms ease,
+      color 140ms ease;
+  }
+
+  .solicitar-ajuste-rolando .solicitar-ajuste-botao {
+    opacity: 0.3;
+  }
+
+  .solicitar-ajuste-rolando .solicitar-ajuste-botao:focus-visible {
+    opacity: 1;
+  }
+}
