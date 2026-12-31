@@ -240,11 +240,11 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > A0 Curta, A1 Média, A2 Longa. O Alcance Máximo da arma vem do A.
 > O que o Alcance faz no ataque está na relação de Alcance, abaixo.
 >
-> | A | Categoria | Alcance Máximo |
-> |---|---|---:|
-> | 0 | Curta | 50 m |
-> | 1 | Média | 150 m |
-> | 2 | Longa | 300 m |
+> | A | Categoria | Alcance Máximo | Redutor de ataque por distância |
+> |---|---|---:|---|
+> | 0 | Curta | 50 m | −2 depois de 10 m e −2 a cada 5 m adicionais |
+> | 1 | Média | 150 m | −2 depois de 20 m e −2 a cada 10 m adicionais |
+> | 2 | Longa | 300 m | −2 depois de 40 m e −2 a cada 20 m adicionais |
 >
 > A Qualidade amplia o Alcance Máximo, pela tabela de Qualidade.
 >
@@ -334,7 +334,6 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | 2×2 | 6 | — | — | — | +1B | sim |
 >
 > - **Pre** = tabela × (Q + 2) / 3.
-> - **Redutor por distância**: sai dos metros até o alvo, não da categoria dele — A0 −2 depois de 10 m e −2 a cada 5 m adicionais; A1 −2 depois de 20 m e −2 a cada 10 m adicionais; A2 −2 depois de 40 m e −2 a cada 20 m adicionais.
 > - **Pen**: bônus de Precisão já somado no Pre da linha.
 > - **Tra**: o tiro atravessa, como no design Transpassar.
 > - **Vor**: dano Vorpal.
