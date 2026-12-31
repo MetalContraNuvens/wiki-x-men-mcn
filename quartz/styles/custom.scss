@@ -10,6 +10,10 @@
    O tema claro segue Fotolito de Chuva, intacto. */
 [saved-theme="dark"] {
   --cp-yellow: #fcee09;
+  /* Fundo vivo de código genético (#889): cor padrão do piloto. Uma página
+     pode sobrescrever esta variável depois, se o Roque aprovar cor por
+     página; no piloto é amarelo cyberpunk em tudo. */
+  --fundo-genetico-cor: #fcee09;
   --cp-cyan: #00f0ff;
   --cp-red: #ff003c;
   --cp-surface-2: #1a1a1a;
@@ -42,6 +46,27 @@
 @media (prefers-reduced-transparency: reduce) {
   [saved-theme="dark"] .sidebar {
     background-image: none;
+  }
+}
+
+/* Fundo vivo de código genético (#889): canvas fixo atrás de tudo, só nas
+   margens laterais (o script desenha fora do #quartz-body), sem clique e
+   sem competir com a leitura. O conteúdo fica acima dele. */
+#fundo-genetico {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.page {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #fundo-genetico {
+    display: none;
   }
 }
 
