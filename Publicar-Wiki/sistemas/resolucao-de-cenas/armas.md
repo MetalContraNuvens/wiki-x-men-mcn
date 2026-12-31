@@ -19,7 +19,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | V | [[#volume\|Volume]] | 0 ou mais |
 > | A | [[#alcance\|Alcance]] | 0 a 3 |
 >
-> **E, Especialidades**: você ataca com a sua arma de mais de um jeito, e E conta quantas especialidades de Luta ela põe nas suas mãos. Quando você arremessa a sua arma, o arremesso fica fora dessa conta: arremessar soma +1 T só no seu ataque de arremesso. Com uma faca, você corta e perfura — E 2 — e ainda pode arremessá-la. Com uma espada, você corta e perfura — E 2. A sua arma chega no máximo a 3. O E é do design da sua arma, e o nome de cada especialidade é o mesmo do teste que você rola para acertar. No seu ataque, E entra no treinamento: T = (E − 1) + modificador (especialidade) − 1 se V + A = 0, mínimo 0. Cada nível de T remove 1B da sua rolagem, soma +1 DnA e +3 [[#crítico|Crítico]] ao seu ataque.
+> **E, Especialidades**: você ataca com a sua arma de mais de um jeito, e E conta quantas especialidades de Luta ela põe nas suas mãos. Quando a sua arma também golpeia de perto, o arremesso fica fora dessa conta: arremessar soma +1 T só no seu ataque de arremesso. Com uma faca, você corta e perfura — E 2 — e ainda pode arremessá-la. Com uma espada, você corta e perfura — E 2. Quando Arremesso é a única especialidade de ataque da sua arma, ela ocupa E 1: a sua shuriken tem E 1. A sua arma varia de 1 a 3 em E. O E é do design da sua arma, e o nome de cada especialidade é o mesmo do teste que você rola para acertar. No seu ataque, E entra no [[#treinamento|Treinamento]]: T = (E − 1) + modificador (especialidade) − 1 se V + A = 0, mínimo 0; com uma arma de puro arremesso, o seu ataque tem piso T 1. Cada nível de T remove 1B da sua rolagem, soma +1 DnA e +3 [[#crítico|Crítico]] ao seu ataque.
 >
 > ### Especialidade (base)
 >
@@ -77,7 +77,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >
 > ### Treinamento
 >
-> Quanto mais jeitos a sua arma põe nas suas mãos, mais treinamento o seu ataque pede: T = (E − 1) + modificador (especialidade) − 1 se V + A = 0, mínimo 0. Quando você arremessa, o arremesso fica fora de E e o modificador dele é +1T, só no seu ataque de arremesso. Quando você golpeia em Contusão, Perfuração ou Corte, o modificador é 0T. Arma pequena e curta, V0 e A0, reduz o Treinamento em 1: com uma faca, E 2, V0/A0, o seu ataque tem T 0 no corpo a corpo e T 1 quando você arremessa.
+> Quanto mais jeitos a sua arma põe nas suas mãos, mais treinamento o seu ataque pede: T = (E − 1) + modificador (especialidade) − 1 se V + A = 0, mínimo 0. Quando você arremessa uma arma que também golpeia de perto, o arremesso fica fora de E e o modificador dele é +1T, só no seu ataque de arremesso. Quando você golpeia em Contusão, Perfuração ou Corte, o modificador é 0T. Arma pequena e curta, V0 e A0, reduz o Treinamento em 1: com uma faca, E 2, V0/A0, o seu ataque tem T 0 no corpo a corpo e T 1 quando você arremessa. Com uma arma de puro arremesso, a sua arma tem E 1 e o seu ataque tem piso T 1, inclusive em V0/A0: a sua shuriken, E 1, V0/A0, tem T 1, porque arremessá-la pede treinamento.
 >
 > | Modifica | T0 | T1 | T2 | T3 | Fórmula |
 > |---|---|---|---|---|---|
@@ -164,7 +164,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > | Sai | Perfuração | V0/A0/T0 | 3 | -2 | +6 | +12 | 0 | +1 | 1 | [[#design-especial\|Desarmar]], Def |
 > | Lança curta | Perfuração | V1/A2/T0 | 5 | +4 | +6 | +12 | +2 | -1 | 2 | [[#design-especial\|Haste]] |
 > | Foice curta | Corte | V0/A1/T0 | 5 | -2 | +4 | +9 | 0 | +1 | 1,5 | [[sistemas/resolucao-de-cenas/combate#derrubar\|Derrubar]] |
-> | Shuriken | Arremesso | V0/A0/T0 | 3 | 0 | +6 | +6 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
+> | Shuriken | Arremesso | V0/A0/T1 | 4 | 0 | +9 | +6 | 0 | +1 | 1 | [[#design-especial\|Ocultável]] |
 > | Motosserra | Corte | V3/A1/T0 | 5 | +6 | +4 | +9 | +8 | -2 | 2 | Denso |
 > | Leque de guerra | Contusão | V0/A0/T0 | 2 | 0 | 0 | 0 | 0 | +1 | 1 | Def, Ocultável |
 >
