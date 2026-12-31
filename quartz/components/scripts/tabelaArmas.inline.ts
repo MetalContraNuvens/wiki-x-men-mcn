@@ -349,7 +349,7 @@ setupTabelaArmas();
 const LETRAS: Record<string, string> = {
   E: "E — Especialidades da arma (1 a 3): quantas especialidades ela permite usar.",
   Q: "Q — Qualidade da arma (0 Improvisada a 3 Extraordinária).",
-  V: "V — Volume da arma (0 a 5): tamanho e massa; alimenta Cruel, Estilhaçador e Rápido.",
+  V: "V — Volume da arma: tamanho e massa, sem teto; a tabela é referência e a fórmula vale para qualquer V. Alimenta Cruel, Estilhaçador e Rápido.",
   A: "A — Alcance da arma (0 a 3): metros além do tamanho de quem usa.",
   T: "T — Treinamento do ataque: cada nível é −1B na rolagem, +1 DnA e +3 Crítico.",
   DnA: "DnA — dano que multiplica pelos Graus de Sucesso: DANO = (DnA × GS) + DnB.",
