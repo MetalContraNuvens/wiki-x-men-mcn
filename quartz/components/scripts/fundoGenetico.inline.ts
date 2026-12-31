@@ -1,41 +1,43 @@
 /**
- * Fundo vivo de código genético (#889): colunas de A/C/G/T caindo devagar
- * só nas margens laterais fora do #quartz-body, atrás do conteúdo e nunca
- * sobre o texto. Cabeça brilhante, rastro apagando até o fundo.
+ * Fundo vivo de fitas de DNA (#889, ajuste do Roque em 2026-12-31):
+ * fitas de dupla hélice caindo devagar, cabeça brilhante em amarelo
+ * cyberpunk e rastro apagando até o fundo, em duas camadas:
  *
- * Travas do piloto: só no tema escuro; prefers-reduced-motion desliga;
- * aba oculta pausa; margem estreita (celular) desliga; canvas sem clique
- * (pointer-events: none no CSS) e fora da árvore de acessibilidade, então
- * busca e extração de texto não veem o efeito. A cor vem da variável CSS
- * --fundo-genetico-cor (padrão: amarelo cyberpunk do tema), preparada
- * para uma cor por página depois, se o Roque aprovar no piloto.
+ * - Margens laterais (desktop): fitas mais vivas, fora do #quartz-body.
+ * - Atrás do texto principal: fitas distantes e bem transparentes, atrás
+ *   do conteúdo (canvas com z-index abaixo da .page), sem competir com a
+ *   leitura. É esta camada que aparece no celular, onde não há margem.
+ *
+ * Travas: só no tema escuro; prefers-reduced-motion desliga; aba oculta
+ * pausa; canvas sem clique (pointer-events: none no CSS) e fora da árvore
+ * de acessibilidade, então busca e extração de texto não veem o efeito.
+ * A cor vem da variável CSS --fundo-genetico-cor (padrão: amarelo
+ * cyberpunk do tema), preparada para uma cor por página depois.
  */
-const BASES = "ACGT"
-const CELULA = 18
-const ESPACO_COLUNA = 28
 const MARGEM_MINIMA = 64
-const MAX_COLUNAS_POR_LADO = 6
+const MAX_FITAS_POR_LADO = 4
+const PASSO = 7 // distância vertical entre pontos da hélice, em px
 
-type Coluna = {
+type Fita = {
   x: number
   cabeca: number
   velocidade: number
-  rastro: number
-  letras: string[]
+  comprimento: number // em px, da cabeça até o fim do rastro
+  largura: number // amplitude da hélice, em px
+  fase: number
+  giro: number // velocidade de rotação da hélice
+  alfa: number // opacidade máxima da camada
+  brilho: boolean // cabeça com glow (camada das margens)
 }
 
 const reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)")
 
 let canvas: HTMLCanvasElement | null = null
 let ctx: CanvasRenderingContext2D | null = null
-let colunas: Coluna[] = []
+let fitas: Fita[] = []
 let raf = 0
 let ultimoQuadro = 0
 let corRgb: [number, number, number] = [252, 238, 9]
-
-function letra(): string {
-  return BASES[Math.floor(Math.random() * BASES.length)]
-}
 
 function lerCor() {
   const valor = getComputedStyle(document.documentElement)
@@ -55,37 +57,113 @@ function margens(): { esquerda: number; direita: number } {
   return { esquerda: rect.left, direita: window.innerWidth - rect.right }
 }
 
-function montarColunas() {
-  colunas = []
+function novaFita(parcial: Partial<Fita>): Fita {
+  return {
+    x: 0,
+    cabeca: Math.random() * window.innerHeight,
+    velocidade: 22 + Math.random() * 26,
+    comprimento: 220 + Math.random() * 180,
+    largura: 7,
+    fase: Math.random() * Math.PI * 2,
+    giro: 0.9 + Math.random() * 0.7,
+    alfa: 0.5,
+    brilho: false,
+    ...parcial,
+  }
+}
+
+function montarFitas() {
+  fitas = []
+  const larguraTela = window.innerWidth
   const { esquerda, direita } = margens()
+
+  // Camada distante, atrás do texto: poucas fitas largas, lentas e bem
+  // transparentes, espalhadas pela tela inteira. No celular é a única
+  // camada e continua sutil (alfa máximo baixo, sem glow).
+  const totalFundo = larguraTela < 700 ? 3 : 5
+  for (let i = 0; i < totalFundo; i++) {
+    fitas.push(
+      novaFita({
+        x: ((i + 0.5) / totalFundo) * larguraTela + (Math.random() * 60 - 30),
+        velocidade: 12 + Math.random() * 12,
+        comprimento: 320 + Math.random() * 220,
+        largura: 13 + Math.random() * 6,
+        alfa: 0.1,
+      }),
+    )
+  }
+
+  // Camada das margens: fitas estreitas e vivas, só onde há margem.
   const lados: Array<{ inicio: number; largura: number }> = [
     { inicio: 0, largura: esquerda },
-    { inicio: window.innerWidth - direita, largura: direita },
+    { inicio: larguraTela - direita, largura: direita },
   ]
   for (const lado of lados) {
     if (lado.largura < MARGEM_MINIMA) continue
-    const total = Math.min(
-      MAX_COLUNAS_POR_LADO,
-      Math.floor((lado.largura - 16) / ESPACO_COLUNA),
-    )
+    const total = Math.min(MAX_FITAS_POR_LADO, Math.floor(lado.largura / 44))
     for (let i = 0; i < total; i++) {
-      const rastro = 12 + Math.floor(Math.random() * 10)
-      colunas.push({
-        x: lado.inicio + 14 + i * ESPACO_COLUNA,
-        cabeca: Math.random() * window.innerHeight,
-        velocidade: 26 + Math.random() * 30,
-        rastro,
-        letras: Array.from({ length: rastro }, letra),
-      })
+      fitas.push(
+        novaFita({
+          x: lado.inicio + ((i + 0.5) / total) * lado.largura,
+          alfa: 0.55,
+          brilho: true,
+        }),
+      )
     }
   }
 }
 
 function ativo(): boolean {
   if (reduzMovimento.matches || document.hidden) return false
-  if (document.documentElement.getAttribute("saved-theme") !== "dark") return false
-  const { esquerda, direita } = margens()
-  return esquerda >= MARGEM_MINIMA || direita >= MARGEM_MINIMA
+  return document.documentElement.getAttribute("saved-theme") === "dark"
+}
+
+function desenharFita(fita: Fita, agora: number, dt: number) {
+  if (!ctx) return
+  const altura = window.innerHeight
+  fita.cabeca += fita.velocidade * dt
+  if (fita.cabeca - fita.comprimento > altura) {
+    fita.cabeca = -Math.random() * altura * 0.35
+  }
+  const [r, g, b] = corRgb
+  const tempo = agora / 1000
+  const pontos = Math.floor(fita.comprimento / PASSO)
+  for (let i = 0; i <= pontos; i++) {
+    const y = fita.cabeca - i * PASSO
+    if (y < -PASSO || y > altura + PASSO) continue
+    const fracao = i / pontos // 0 na cabeça, 1 no fim do rastro
+    const alfa = fita.alfa * (1 - fracao) * (1 - fracao)
+    if (alfa < 0.004) continue
+    // Dupla hélice: dois fios em fases opostas, ligados por degraus.
+    const angulo = fita.fase + tempo * fita.giro + y * 0.045
+    const dx = Math.sin(angulo) * fita.largura
+    const profundidade = (Math.cos(angulo) + 1) / 2 // 0 atrás, 1 na frente
+    if (i === 0 && fita.brilho) {
+      ctx.fillStyle = "rgba(254, 249, 195, 0.95)"
+      ctx.shadowColor = `rgba(${r}, ${g}, ${b}, 0.85)`
+      ctx.shadowBlur = 10
+    } else {
+      ctx.shadowBlur = 0
+      ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${alfa.toFixed(3)})`
+    }
+    // Degrau entre os fios, mais fraco que os fios.
+    if (i % 3 === 0 && Math.abs(dx) > 2) {
+      ctx.strokeStyle = `rgba(${r}, ${g}, ${b}, ${(alfa * 0.45).toFixed(3)})`
+      ctx.lineWidth = 1
+      ctx.beginPath()
+      ctx.moveTo(fita.x - dx, y)
+      ctx.lineTo(fita.x + dx, y)
+      ctx.stroke()
+    }
+    const raio = fita.brilho ? 1.9 : 2.4
+    ctx.beginPath()
+    ctx.arc(fita.x + dx, y, raio * (0.55 + profundidade * 0.6), 0, Math.PI * 2)
+    ctx.fill()
+    ctx.beginPath()
+    ctx.arc(fita.x - dx, y, raio * (1.15 - profundidade * 0.6), 0, Math.PI * 2)
+    ctx.fill()
+  }
+  ctx.shadowBlur = 0
 }
 
 function desenhar(agora: number) {
@@ -98,37 +176,8 @@ function desenhar(agora: number) {
   }
   const dt = Math.min(0.1, (agora - ultimoQuadro) / 1000 || 0.033)
   ultimoQuadro = agora
-  const altura = window.innerHeight
   ctx.clearRect(0, 0, canvas.width, canvas.height)
-  ctx.font = `14px "JetBrains Mono", ui-monospace, monospace`
-  ctx.textAlign = "center"
-  const [r, g, b] = corRgb
-  for (const coluna of colunas) {
-    const antes = Math.floor(coluna.cabeca / CELULA)
-    coluna.cabeca += coluna.velocidade * dt
-    if (Math.floor(coluna.cabeca / CELULA) !== antes) {
-      coluna.letras.pop()
-      coluna.letras.unshift(letra())
-    }
-    if (coluna.cabeca - coluna.rastro * CELULA > altura) {
-      coluna.cabeca = -Math.random() * altura * 0.4
-    }
-    for (let i = 0; i < coluna.rastro; i++) {
-      const y = coluna.cabeca - i * CELULA
-      if (y < -CELULA || y > altura + CELULA) continue
-      if (i === 0) {
-        ctx.fillStyle = "rgba(254, 249, 195, 0.95)"
-        ctx.shadowColor = `rgba(${r}, ${g}, ${b}, 0.8)`
-        ctx.shadowBlur = 8
-      } else {
-        const alfa = 0.55 * (1 - i / coluna.rastro)
-        ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${alfa.toFixed(3)})`
-        ctx.shadowBlur = 0
-      }
-      ctx.fillText(coluna.letras[i], coluna.x, y)
-    }
-  }
-  ctx.shadowBlur = 0
+  for (const fita of fitas) desenharFita(fita, agora, dt)
   raf = requestAnimationFrame(desenhar)
 }
 
@@ -143,7 +192,7 @@ function sincronizar() {
   canvas.width = window.innerWidth
   canvas.height = window.innerHeight
   lerCor()
-  montarColunas()
+  montarFitas()
   if (ativo()) {
     canvas.style.display = ""
     if (!raf) {
