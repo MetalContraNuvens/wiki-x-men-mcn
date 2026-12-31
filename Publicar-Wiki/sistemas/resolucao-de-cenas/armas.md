@@ -263,7 +263,6 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 >   Alcance.
 > - **Mira**: dá Visão Aguçada e permite Procurar e Concentrar com
 >   uma ação primária, pela relação de Alcance.
-> - **Laser**: +1B na rolagem, pela relação de Alcance.
 > - **Silenciada**: o tiro preserva a posição do atirador pelo som.
 > - **Anti-blindagem**: Pre dobra contra veículo e estrutura.
 >
@@ -314,7 +313,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > O Alcance é a característica principal do disparo: os valores do
 > ataque que dependem da distância saem da relação entre a categoria
 > da arma e a distância efetiva do alvo. Pre vale para todo tiro;
-> Tra, Vor, Las e Mir valem para a arma que tem o design.
+> Tra, Vor e Mir valem para a arma que tem o design.
 > O narrador diz a distância até o seu alvo em metros inteiros, e é
 > dela que sai a categoria do alvo: até 50 m ele está em Curta, de 51
 > a 150 m em Média e acima de 150 m em Longa.
@@ -328,23 +327,22 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > sofre −6 e uma A2 a 85 m sofre −6. A Precisão do tiro nas linhas
 > 0×1, 0×2 e 1×2 é 0, pela tabela.
 >
-> | A arma × A alvo | Pre | Pen | Tra | Vor | Las | Mir |
-> |---|---:|---|---|---|---|---|
-> | 0×0 | 6 | — | — | — | +1B | — |
-> | 0×1 | 0 | — | — | — | +1B | — |
-> | 0×2 | 0 | — | — | — | — | — |
-> | 1×0 | 9 | +3 | atravessa | sim | +1B | — |
-> | 1×1 | 6 | — | — | — | +1B | sim |
-> | 1×2 | 0 | — | — | — | +1B | sim |
-> | 2×0 | 12 | +6 | atravessa | sim | +1B | — |
-> | 2×1 | 9 | +3 | atravessa | sim | +1B | sim |
-> | 2×2 | 6 | — | — | — | +1B | sim |
+> | A arma × A alvo | Pre | Pen | Tra | Vor | Mir |
+> |---|---:|---|---|---|---|
+> | 0×0 |6|—|—|—|—|
+> | 0×1 |0|—|—|—|—|
+> | 0×2 |0|—|—|—|—|
+> | 1×0 |9|+3|atravessa|sim|—|
+> | 1×1 |6|—|—|—|sim|
+> | 1×2 |0|—|—|—|sim|
+> | 2×0 |12|+6|atravessa|sim|—|
+> | 2×1 |9|+3|atravessa|sim|sim|
+> | 2×2 |6|—|—|—|sim|
 >
 > - **Pre** = tabela × (Q + 2) / 3.
 > - **Pen**: bônus de Precisão já somado no Pre da linha.
 > - **Tra**: o tiro atravessa, como no design Transpassar.
 > - **Vor**: dano Vorpal.
-> - **Las**: +1B na rolagem.
 > - **Mir**: Procurar e Concentrar com uma ação primária.
 >
 > ### Montagem do disparo (qualidade comum, Q1)
