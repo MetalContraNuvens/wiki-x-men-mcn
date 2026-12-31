@@ -119,8 +119,11 @@ function calcular(arma: Arma, spec: string, q: number, maosSel: number) {
   const categoria = categoriaMaos(arma);
   const maos = categoria === 1.5 ? maosSel : categoria;
   const b = BASE[spec];
-  const e = arma.specs.filter((x) => x !== "Arremesso").length;
+  const e = Math.max(1, arma.specs.filter((x) => x !== "Arremesso").length);
   let t = Math.max(0, e - 1 + b.t - (arma.v + arma.a === 0 ? 1 : 0));
+  if (arma.specs.length === 1 && arma.specs[0] === "Arremesso") {
+    t = Math.max(1, t);
+  }
   const tExibido =
     t +
     (arma.design.includes("Maleável") ? 2 : 0) +
@@ -347,7 +350,7 @@ document.addEventListener("nav", setupTabelaArmas);
 setupTabelaArmas();
 
 const LETRAS: Record<string, string> = {
-  E: "E — Especialidades da arma (1 a 3): quantas especialidades ela permite usar.",
+  E: "E — Especialidades da arma (1 a 3): quantas especialidades ela permite usar; arma de puro arremesso tem E1 e piso T1.",
   Q: "Q — Qualidade da arma (0 Improvisada a 3 Extraordinária).",
   V: "V — Volume da arma: tamanho e massa, sem teto; a tabela é referência e a fórmula vale para qualquer V. Alimenta Cruel, Estilhaçador e Rápido.",
   A: "A — Alcance da arma (0 a 3): metros além do tamanho de quem usa.",
