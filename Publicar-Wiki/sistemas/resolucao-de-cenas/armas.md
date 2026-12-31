@@ -312,25 +312,29 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 > da arma e a distância efetiva do alvo. Pre vale para todo tiro;
 > Tra, Vor, Las e Mir valem para a arma que tem o design.
 > Penetrante é o bônus de Precisão quando o A da arma é maior que o
-> A do alvo. Quando o alvo está além do alcance da sua arma, o seu
-> ataque de disparo sofre **−2 no resultado da rolagem por degrau**
-> além do alcance: nas linhas 0×1 e 1×2, −2; na linha 0×2, dois
-> degraus, −4. A Precisão do tiro nessas linhas é 0, pela tabela.
+> A do alvo. A distância até o alvo também reduz o seu ataque, em
+> metros: com arma A0, o seu resultado sofre **−2 depois de 10 m e
+> mais −2 a cada 5 m adicionais**; com arma A1, **−2 depois de 20 m
+> e mais −2 a cada 10 m adicionais**; com arma A2, **−2 depois de
+> 40 m e mais −2 a cada 20 m adicionais**. O redutor acumula com a
+> distância: uma arma A0 atirando a 23 m sofre −6, uma A1 a 45 m
+> sofre −6 e uma A2 a 85 m sofre −6. A Precisão do tiro nas linhas
+> 0×1, 0×2 e 1×2 é 0, pela tabela.
 >
-> | A arma × A alvo | Pre | Ataque | Pen | Tra | Vor | Las | Mir |
-> |---|---:|---:|---|---|---|---|---|
-> | 0×0 | 6 | — | — | — | — | +1B | — |
-> | 0×1 | 0 | −2 | — | — | — | +1B | — |
-> | 0×2 | 0 | −4 | — | — | — | — | — |
-> | 1×0 | 9 | — | +3 | atravessa | sim | +1B | — |
-> | 1×1 | 6 | — | — | — | — | +1B | sim |
-> | 1×2 | 0 | −2 | — | — | — | +1B | sim |
-> | 2×0 | 12 | — | +6 | atravessa | sim | +1B | — |
-> | 2×1 | 9 | — | +3 | atravessa | sim | +1B | sim |
-> | 2×2 | 6 | — | — | — | — | +1B | sim |
+> | A arma × A alvo | Pre | Pen | Tra | Vor | Las | Mir |
+> |---|---:|---|---|---|---|---|
+> | 0×0 | 6 | — | — | — | +1B | — |
+> | 0×1 | 0 | — | — | — | +1B | — |
+> | 0×2 | 0 | — | — | — | — | — |
+> | 1×0 | 9 | +3 | atravessa | sim | +1B | — |
+> | 1×1 | 6 | — | — | — | +1B | sim |
+> | 1×2 | 0 | — | — | — | +1B | sim |
+> | 2×0 | 12 | +6 | atravessa | sim | +1B | — |
+> | 2×1 | 9 | +3 | atravessa | sim | +1B | sim |
+> | 2×2 | 6 | — | — | — | +1B | sim |
 >
 > - **Pre** = tabela × (Q + 2) / 3.
-> - **Ataque**: redutor no resultado da sua rolagem de ataque quando o alvo está além do alcance da sua arma, −2 por degrau.
+> - **Redutor por distância**: sai dos metros até o alvo, não da categoria dele — A0 −2 depois de 10 m e −2 a cada 5 m adicionais; A1 −2 depois de 20 m e −2 a cada 10 m adicionais; A2 −2 depois de 40 m e −2 a cada 20 m adicionais.
 > - **Pen**: bônus de Precisão já somado no Pre da linha.
 > - **Tra**: o tiro atravessa, como no design Transpassar.
 > - **Vor**: dano Vorpal.
