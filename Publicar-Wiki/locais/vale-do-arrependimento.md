@@ -7,7 +7,7 @@ aliases:
 
 O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: periferia extrema, antiga habitação social do Projeto Eden, hoje uma densa mancha residencial teocrática sob a Ordem da Terra Redimida e a vigilância dos Inquisidores. Faz fronteira com as [[locais/index|Terras Baldias]] e com as cercas eletrificadas das fazendas industriais da [[faccoes/corps/biotechnica|Biotechnica]].
 
-![Avenida de asfalto esburacado do Vale entre cortiços densos de dois a três andares, carros antigos, van da igreja e multidão na rua](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
+![Vista aérea do Vale do Arrependimento: favela horizontal de cortiços colados entre as Terras Baldias, as fazendas muradas da Biotechnica e Coronado City ao fundo](../imagens/locais/vale-do-arrependimento/vista-aerea-vale.jpg)
 
 ## Do Projeto Eden ao Vale
 
@@ -18,11 +18,15 @@ O Vale do Arrependimento é o Subúrbio Sul de [[cenario|Coronado City]]: perife
 - **1995–1996** — Incapaz de retomar o controle físico da área, a Night International sela um acordo tácito de não agressão com a liderança clerical. O distrito perde o nome oficial e passa a ser conhecido como o Vale do Arrependimento.
 - **1997** — O Vale opera como território teocrático analógico, sob vigilância direta dos Inquisidores.
 
+![Avenida do antigo Projeto Eden tomada pela feira e pelos puxadinhos, entre cortiços colados, com Coronado City ao fundo no alto do declive](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-distante.jpg)
+
 ## Geografia e moradia
 
 Diferente das favelas verticais e megatorres de outras periferias, o Vale é um labirinto contínuo e denso de cortiços e sobrados de alvenaria e madeira de dois a três andares, colados uns nos outros sobre os antigos lotes horizontais do Projeto Eden: uma grande favela horizontal, com dezenas de milhares de moradores, asfalto esburacado e carros antigos nas ruas cheias. Famílias numerosas, alta taxa de natalidade, poeira do deserto, criações comunitárias e fumaça de fogões rudimentares. Nas bordas, nos quintais apertados e nas lajes, hortas comunitárias e pequenos currais de aves, ovinos e cães de guarda, cultivados de forma braçal até as bordas das Terras Baldias.
 
-![Rua interna do Vale entre cortiços densos de dois a três andares, moradores na bomba manual, carros antigos e crianças na rua](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
+![Rua interna estreita do Vale entre cortiços de dois a três andares colados, moradores na bomba manual, crianças, bicicletas e picape antiga](../imagens/locais/vale-do-arrependimento/estrada-do-vale-ao-centro-proximo.jpg)
+
+![Laje do Vale com horta comunitária e pequeno curral de galinhas e ovelhas, sobre o mar de cortiços entre as Terras Baldias e as estufas da Biotechnica](../imagens/locais/vale-do-arrependimento/lajes-hortas-e-currais.jpg)
 
 ## A Ordem da Terra Redimida e os Inquisidores
 
@@ -30,9 +34,11 @@ A cultura do Vale é um purismo agrário: tecnologia individual é pecado de vai
 
 Quem vigia e reprime em nome dessa ordem são os [[faccoes/marginais/inquisidores|Inquisidores]], com quartel-general no Monastério de San Kevin. Identidade, valores, membros e história do grupo moram na [[faccoes/marginais/inquisidores|página dos Inquisidores]]; aqui fica o lugar e quem manda nele hoje.
 
+![Interior de galpão-templo da Terra Redimida com fila ordenada de moradores para a distribuição de rações](../imagens/locais/vale-do-arrependimento/templo-terra-redimida.jpg)
+
 ## Pontos de interesse
 
-![Monastério murado do Vale ao entardecer, cercado pela favela densa de cortiços, van da igreja e multidão junto ao portão](../imagens/locais/vale-do-arrependimento/abadia-central.jpg)
+![Monastério de San Kevin visto da rua ao entardecer, muro e portão de ferro cercados pela favela densa de cortiços, van coletiva junto ao portão](../imagens/locais/vale-do-arrependimento/abadia-central.jpg)
 
 ![Igrejinha do Vale](../imagens/locais/vale-do-arrependimento/igrejinha.jpg)
 
