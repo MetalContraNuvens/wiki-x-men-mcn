@@ -6,7 +6,7 @@ aliases: []
 
 ![Panorâmica de North Oak: morro desértico elevado, mansões espaçadas com grama e coqueiros artificiais, lotes em canteiro de obras, terreno murado com tratores, estrada cortando o morro e o Centro Corporativo ao longe embaixo](../imagens/locais/north-oak/panoramica-north-oak.jpg)
 
-North Oak é o morro das mansões de [[cenario|Coronado City]]: uma área afastada e alta, desértica, onde as mansões ficam longe umas das outras e a maior parte do morro ainda é canteiro de obras. É para lá que olha, do [[locais/centro-corporativo|Centro Corporativo]], quem rala no ar-condicionado sonhando um dia se aposentar no morro. Mansão em North Oak é o marco de moradia do [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] 8, o Executivo ([[sessoes/2a-temporada/s02e23|S02E23]]).
+North Oak é o morro das mansões de [[cenario|Coronado City]]: um grande condomínio de mansões numa área afastada e alta, desértica, voltado para o [[locais/centro-corporativo|Centro Corporativo]], onde as mansões ficam longe umas das outras e a maior parte do morro ainda é canteiro de obras. É para lá que olha, do [[locais/centro-corporativo|Centro Corporativo]], quem rala no ar-condicionado sonhando um dia se aposentar no morro. Mansão em North Oak é o marco de moradia do [[sistemas/recursos/padrao-de-vida|Padrão de Vida]] 8, o Executivo ([[sessoes/2a-temporada/s02e23|S02E23]]).
 
 ## Geografia
 

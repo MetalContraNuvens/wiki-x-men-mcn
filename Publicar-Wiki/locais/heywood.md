@@ -18,9 +18,9 @@ O bairro cresceu em corredores de prédios de apartamentos, calçada rachada, ch
 
 ## Quem manda hoje
 
-Quem manda nas ruas de Heywood são os Valentinos, a gangue latina do bairro, citada na mesma frase que os Les Fantòmes de [[locais/pacifica|Pacífica]], os Garras de Tigre de [[locais/japatown|Japatown]] e a máfia de Northside quando o assunto é quem protege, e quem cobra, cada território ([[sessoes/2a-temporada/s02e08|S02E08]]).
+Quem manda nas ruas de Heywood são os Valentinos, a gangue latina do bairro, citada na mesma frase que os Les Fantòmes de [[locais/pacifica|Pacífica]], os Garras de Tigre de [[locais/japatown|Japatown]] e a máfia italiana quando o assunto é quem protege, e quem cobra, cada território ([[sessoes/2a-temporada/s02e08|S02E08]]).
 
-O coração político dos Valentinos é o Bar "La Catedal", no subsolo de um antigo armazém de cimento da Família Gambetti: sede da gangue e território neutro para moradores de Heywood, ligado ao nome de Mateo Hernandez. O armazém era dos Gambetti, a Máfia do Cimento de Northside, e a fronteira entre Heywood e o distrito industrial antigo passa por dentro do bairro.
+O coração político dos Valentinos é o Bar "La Catedal", no subsolo de um antigo armazém de cimento da Família Gambetti: sede da gangue e território neutro para moradores de Heywood, ligado ao nome de Mateo Hernandez. O armazém era dos Gambetti, a Máfia do Cimento.
 
 Há famílias de Heywood que enriqueceram com a construção da cidade por vias que ninguém nomeia em voz alta. A de Bart Galvani, baixista dos Echoes, é uma delas, e ele rompeu com ela para viver de rock ([[sessoes/2a-temporada/s02e20|S02E20]]).
 
