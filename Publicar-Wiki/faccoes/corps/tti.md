@@ -6,7 +6,7 @@ aliases:
   - "Trauma Team"
 ---
 
-A Trauma Team International (TTI) é saúde armada: resgate médico sob contrato, com equipes táticas pesadamente armadas. A lealdade dela é ao limite de crédito do cliente, e no nível Platino a resposta é virtualmente instantânea.
+A Trauma Team International (TTI) é saúde armada: resgate médico sob contrato, com equipes táticas pesadamente armadas. A lealdade dela é ao limite de crédito do cliente, e no nível Platino a resposta é virtualmente instantânea. A sede fica em [[locais/medical-row|Medical Row]], o bairro dos hospitais e laboratórios da cidade, com heliporto próprio.
 
 ## HoldTrust
 
