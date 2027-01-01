@@ -59,7 +59,7 @@ Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, de [[locais/heywood|
 
 ### Trauma Team International (TTI)
 
-Saúde armada e resgate médico sob contrato, entidade HoldTrust neutra entre as megacorporações. [[faccoes/corps/tti|Página da TTI]]
+Saúde armada sob contrato, a equipe que desce do céu na velocidade do seu limite de crédito. Entidade HoldTrust neutra entre as megacorporações, sede em [[locais/medical-row|Medical Row]]. [[faccoes/corps/tti|Página da TTI]]
 
 ### X-Corp
 
