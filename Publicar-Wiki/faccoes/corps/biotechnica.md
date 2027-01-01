@@ -4,7 +4,7 @@ description: Megacorporação das farmacêuticas, sede em Medical Row com helipo
 aliases: []
 ---
 
-![Cientistas e equipe médica da Biotechnica de jaleco branco e verde cirúrgico diante da torre clínica em Medical Row, heliporto ao fundo](../../imagens/faccoes/corps/biotechnica/capa.jpg)
+![Imenso laboratório industrial da Biotechnica, galpão científico de pé-direito alto com mezaninos, dezenas de cientistas de jaleco branco e verde cirúrgico trabalhando em bancadas com microscópios, centrífugas e monitores CRT, grandes tanques de vidro com líquido verde e tubos, e recintos de contenção com macacos, coelhos e ratos de laboratório](../../imagens/faccoes/corps/biotechnica/capa.jpg)
 
 A **Biotechnica** é a megacorporação das farmacêuticas: as farmacêuticas do século XX tornaram-se uma só corporação, e marca farmacêutica antiga citada em [[cenario|Coronado City]] é subempresa desse grupo. A sede fica em [[locais/medical-row|Medical Row]], o bairro onde se concentram os hospitais, laboratórios e sistemas de saúde da cidade, com heliporto próprio.
 
