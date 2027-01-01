@@ -39,7 +39,7 @@ A gangue que manda nas ruas de [[locais/pacifica|Pacífica]], da guerra de infor
 
 ### Humanity First
 
-Ligada a [[personagens/jogadores/phoenix|Phoenix Wright Morgan]]. Corporação biotecnológica emergente voltada à vanguarda e à regeneração.
+A corporação ascendente de biotecnologia de [[personagens/jogadores/phoenix|Phoenix Wright Morgan]], voltada à vanguarda e à regeneração, com sede no [[locais/centro-corporativo|Centro Corporativo]]. [[faccoes/corps/humanity-first|Página da Humanity First]]
 
 ### Militech
 

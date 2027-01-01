@@ -26,7 +26,11 @@ Empresa de táxi de alto padrão, segurança e transporte no mesmo serviço: mot
 
 ### [[faccoes/corps/entidades-ascendentes|Entidades Ascendentes]]
 
-Nem toda corporação pesa o mesmo. Esta página explica a escala corporativa de Coronado City em três degraus: as Megacorps no topo; as Corporações Ascendentes, de segundo escalão, preenchendo os nichos infraestruturais ou estéticos que as Megacorps deixam de lado — como a Delamain Transit, a Velvet Overclock, a Ouroboros Reclamation, a Gallo Independent e a Humanity First. Ascendente é a corporação que potencialmente pode crescer até virar megacorp ou ser absorvida por uma antes disso, como a Delamain. Abaixo delas ficam as empresas comuns.
+Nem toda corporação pesa o mesmo. Esta página explica a escala corporativa de Coronado City em três degraus: as Megacorps no topo; as Corporações Ascendentes, de segundo escalão, preenchendo os nichos infraestruturais ou estéticos que as Megacorps deixam de lado — como a Delamain Transit, a Velvet Overclock, a Ouroboros Reclamation, a Gallo Independent e a [[faccoes/corps/humanity-first|Humanity First]]. Ascendente é a corporação que potencialmente pode crescer até virar megacorp ou ser absorvida por uma antes disso, como a Delamain. Abaixo delas ficam as empresas comuns.
+
+### [[faccoes/corps/humanity-first|Humanity First]]
+
+Corporação ascendente de biotecnologia de [[personagens/jogadores/phoenix|Phoenix Wright Morgan]], voltada à vanguarda e à regeneração, com sede no [[locais/centro-corporativo|Centro Corporativo]]. É empresa recente, fundada pelo próprio CEO, ainda no segundo escalão da escala corporativa.
 
 ### HoldTrust
 
