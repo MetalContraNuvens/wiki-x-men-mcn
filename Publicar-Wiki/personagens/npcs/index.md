@@ -25,6 +25,7 @@ Personagens não jogadores com página na wiki.
 - [[personagens/npcs/mimica|Mímica, Valérie Dupond, Dra. Simone Laveau, Maya Vence, Billy Ender]]
 - [[personagens/npcs/nina|Nina]]
 - [[personagens/npcs/nobody|Nobody, Nyx Calder]]
+- [[personagens/npcs/ogro|Ogro, campeão da arena do Estômago da Baleia]]
 - [[personagens/npcs/otto|Otto]]
 - [[personagens/npcs/santorua|Santorua, Flávio Araújo]]
 - [[personagens/npcs/senhor-x|Senhor X, Elias Ward]]
