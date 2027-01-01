@@ -27,7 +27,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 
 ## Facções e organizações
 
-- **Aldecaldos** — Clã nômade, entre os clãs antagonizados pela Ouroboros Reclamation nas bordas da Fronteira Leste. [[faccoes/nomades/aldecaldos|Aldecaldos]]
+- **Aldecaldos** — Clã nômade, entre os clãs antagonizados pela [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]] nas bordas da Fronteira Leste. [[faccoes/nomades/aldecaldos|Aldecaldos]]
 - **Arasaka** — Megacorporação entre as que tentam ampliar seu controle dentro de Coronado City. [[faccoes/corps/arasaka|Arasaka]]
 - **Ativos Biológicos** — Como as megacorporações tradicionais tratam os mutantes. [[faccoes/index|Facções]]
 - **Gambetti** — Família mafiosa italiana rica, a [[faccoes/marginais/gambetti|Máfia do Cimento]], dona de construtora com escritórios em [[locais/heywood|Heywood]] e casa da família em [[locais/north-oak|North Oak]]; o antigo armazém dela hoje abriga os [[faccoes/marginais/valentinos|Valentinos]]. [[faccoes/marginais/gambetti|Gambetti]]
@@ -35,6 +35,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Inquisidores** — Facção religiosa purista do [[locais/vale-do-arrependimento|Vale do Arrependimento]], braço de vigilância e repressão da Ordem da Terra Redimida. [[faccoes/marginais/inquisidores|Inquisidores]]
 - **Morlocks** — Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis, ligados a [[personagens/npcs/nobody|Nyx Calder]] (Nobody); operam em mercados cinzas e agoristas. [[faccoes/nomades/morlocks|Morlocks]]
 - **Nobody** — Nyx Calder, ligada aos Morlocks. [[personagens/npcs/nobody|Nobody]]
+- **Ouroboros Reclamation** — Corporação ascendente de reciclagem pesada e recuperação de metais raros nas bordas da Fronteira Leste, que lucra com o descarte da civilização e antagoniza os clãs nômades como os [[faccoes/nomades/aldecaldos|Aldecaldos]]. [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]]
 - **Propriedade Intelectual** — Como as megacorporações tradicionais tratam os mutantes. [[faccoes/index|Facções]]
 - **Salvadores / Sindicato da Orla** — Sindicato dos trabalhadores do [[locais/porto-offshore-e-cinturao-industrial|Porto Offshore]], ligado a [[personagens/npcs/tritao|Viktor Hale]]; os Arpões são seu braço armado humano e os Salvadores, os mutantes que entram em combate. [[faccoes/marginais/salvadores|Salvadores]] [[sessoes/2a-temporada/s02e15|S02E15]]
 - **Scavengers** — Traficantes de orgânicos e glândulas mutantes. [[faccoes/index|Facções]]

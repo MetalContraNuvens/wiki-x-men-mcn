@@ -1,17 +1,17 @@
 ---
 title: Aldecaldos
-description: Clã nômade antagonizado pela Ouroboros Reclamation nas bordas da Fronteira Leste.
+description: Clã nômade antagonizado pela [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]] nas bordas da Fronteira Leste.
 aliases: []
 ---
 
 ![Membros do clã nômade Aldecaldos, mecânicos e motoristas de jaqueta remendada em volta de carros customizados em acampamento no deserto ao entardecer](../../imagens/faccoes/nomades/aldecaldos/capa.jpg)
 
-Os **Aldecaldos** são um clã nômade, entre os clãs antagonizados pela Ouroboros Reclamation nas bordas da Fronteira Leste de [[cenario|Coronado City]].
+Os **Aldecaldos** são um clã nômade, entre os clãs antagonizados pela [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]] nas bordas da Fronteira Leste de [[cenario|Coronado City]].
 
 ## Ficha rápida
 
 - **Tipo:** clã nômade.
-- **Área:** bordas da Fronteira Leste, onde a Ouroboros Reclamation — reciclagem pesada e recuperação de metais raros, que lucra com o descarte da civilização — antagoniza os clãs nômades.
+- **Área:** bordas da Fronteira Leste, onde a [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]], corporação ascendente de reciclagem pesada, antagoniza os clãs nômades.
 
 ## Quem aparece ligado
 
@@ -24,7 +24,7 @@ Na [[sessoes/1a-temporada/s01e11|S01E11]], Sofia foge do castigo e se mistura à
 
 ## Navegação
 
-[[faccoes/nomades/index|Nômades]] · [[faccoes/nomades/morlocks|Morlocks]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
+[[faccoes/nomades/index|Nômades]] · [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]] · [[faccoes/nomades/morlocks|Morlocks]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
 
 > [!note]- Lore
 > ![Lore secreta](../../imagens/secreto/secreto-nomades.jpg)
