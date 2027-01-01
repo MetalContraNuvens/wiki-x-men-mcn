@@ -27,6 +27,8 @@ Exercer legalmente a medicina em Coronado City passa por filiação a uma corpor
 
 A TTI atua na cidade inteira a partir da sede em [[locais/medical-row|Medical Row]]: resgate médico sob contrato, por estrada ou pelo céu, com equipe armada dimensionada pelo plano do cliente. Ela não disputa território, não vende produto e não toma partido: a lealdade dela é ao limite de crédito de quem assinou.
 
+![Equipe tática da TTI descendo de rapel de um helicóptero de resgate branco e verde cirúrgico pairando sobre uma rua de Coronado City, paramédicos armados com mochilas médicas nas costas e papéis levantados pelo vento do rotor](../../imagens/faccoes/corps/tti/equipe-rapel.jpg)
+
 ### Planos por Padrão de Vida
 
 Quando você se fere em combate, é o plano que você assina que decide quão rápido o resgate chega até você, e o seu [[sistemas/recursos/padrao-de-vida|Padrão de Vida (PV)]] decide qual plano você assina:
@@ -36,6 +38,8 @@ Quando você se fere em combate, é o plano que você assina que decide quão r�
 - **PV 8 (TTI Platinum):** o "Anjo da Morte" chega em 3 minutos, e a equipe, de ex-militares, tem autorização para neutralizar qualquer ameaça ativa a você. Você assina esse plano a partir do PV 8.
 
 Contratar acima do seu nível segue a mesma conta de qualquer gasto: compare o PV do plano com o seu PV em [[sistemas/recursos/padrao-de-vida#como-você-gasta|Como você gasta]].
+
+![Equipe de extração da TTI correndo com um cliente ferido numa maca por uma avenida molhada, paramédico de combate tratando dele em movimento com monitor e oxigênio, escolta armada nos flancos e helicóptero de resgate pousado no meio da avenida com rotores girando e trânsito parado ao redor](../../imagens/faccoes/corps/tti/equipe-extracao.jpg)
 
 ## A sede em Medical Row
 
