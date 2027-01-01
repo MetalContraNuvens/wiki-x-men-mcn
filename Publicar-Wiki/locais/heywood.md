@@ -6,7 +6,7 @@ aliases: []
 
 ![Panorâmica de Heywood: malha densa de prédios de tijolo vermelho, trem elevado cortando o bairro, outdoor na divisa e o Centro Corporativo colado ao fundo](../imagens/locais/heywood/panoramica-heywood.jpg)
 
-Heywood é o bairro residencial denso de classe média de [[cenario|Coronado City]]: prédios de apartamentos de tijolo vermelho, escadas de incêndio, comércio de esquina e espanhol predominante na rua, território dos Valentinos. É onde cresceu [[personagens/jogadores/dante|Dante Alighieri]], filho de família brasileira que chegou nos anos 80, e onde nasceu [[faccoes/marginais/the-echoes|The Echoes]], a banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco.
+Heywood é o bairro residencial denso de classe média de [[cenario|Coronado City]]: prédios de apartamentos de tijolo vermelho, escadas de incêndio, comércio de esquina e espanhol predominante na rua, território dos [[faccoes/marginais/valentinos|Valentinos]]. É onde cresceu [[personagens/jogadores/dante|Dante Alighieri]], filho de família brasileira que chegou nos anos 80, e onde nasceu [[faccoes/marginais/the-echoes|The Echoes]], a banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco.
 
 ## Geografia
 
@@ -18,9 +18,7 @@ O bairro cresceu em corredores de prédios de apartamentos, calçada rachada, ch
 
 ## Quem manda hoje
 
-Quem manda nas ruas de Heywood são os Valentinos, a gangue latina do bairro, citada na mesma frase que os Les Fantòmes de [[locais/pacifica|Pacífica]], os Garras de Tigre de [[locais/japatown|Japatown]] e a máfia italiana quando o assunto é quem protege, e quem cobra, cada território ([[sessoes/2a-temporada/s02e08|S02E08]]).
-
-O coração político dos Valentinos é o Bar "La Catedal", no subsolo de um antigo armazém de cimento da Família Gambetti: sede da gangue e território neutro para moradores de Heywood, ligado ao nome de Mateo Hernandez. O armazém era dos Gambetti, a Máfia do Cimento.
+Quem manda nas ruas de Heywood são os [[faccoes/marginais/valentinos|Valentinos]], a gangue latina do bairro, citada na mesma frase que os [[faccoes/marginais/les-fantomes|Les Fantòmes]] de [[locais/pacifica|Pacífica]], os Garras de Tigre de [[locais/japatown|Japatown]] e a máfia italiana quando o assunto é quem protege, e quem cobra, cada território ([[sessoes/2a-temporada/s02e08|S02E08]]). A identidade da gangue, o nome ligado a ela e o papel político da sede moram na [[faccoes/marginais/valentinos|página dos Valentinos]]; aqui fica o bairro que ela manda.
 
 Há famílias de Heywood que enriqueceram com a construção da cidade por vias que ninguém nomeia em voz alta. A de Bart Galvani, baixista dos Echoes, é uma delas, e ele rompeu com ela para viver de rock ([[sessoes/2a-temporada/s02e20|S02E20]]).
 
@@ -36,7 +34,7 @@ A cena underground de Heywood existe desde antes do colapso: foi nela que Julian
 
 ## Pontos de interesse
 
-- **Bar "La Catedal"** — Subsolo do antigo armazém de cimento da Família Gambetti; coração político de Mateo Hernandez e sede dos Valentinos, território neutro para moradores de Heywood.
+- **Bar "La Catedal"** — No subsolo do antigo armazém de cimento da Família Gambetti, sede dos [[faccoes/marginais/valentinos|Valentinos]] e território neutro para moradores de Heywood; o coração político do bar está na [[faccoes/marginais/valentinos|página da gangue]].
 - **Roster Café** — Café onde [[personagens/jogadores/greeze|Greeze]] encontra [[personagens/npcs/joane-aux|Joane Aux]] e revela a ela sua mutação, congelando o tempo. É a Heywood que Joane precisa vir para publicar, porque no Vale não há computador ([[sessoes/2a-temporada/s02e13|S02E13]], [[sessoes/2a-temporada/s02e19|S02E19]], [[sessoes/2a-temporada/s02e25|S02E25]]).
 - **Outdoor dos Drummond** — Vinte metros de altura na Avenida Corporativa com a Rua Sete, desde 1991, anunciando a Drummond & Associados bem na divisa do bairro ([[personagens/jogadores/dante|Dante]]).
 - **Escola local** — Onde trabalha Rosa, esposa do taxista que indicou o contato para ajudar na educação de Zuri ([[sessoes/2a-temporada/s02e08|S02E08]]).
@@ -48,11 +46,11 @@ A cena underground de Heywood existe desde antes do colapso: foi nela que Julian
 
 Na primeira temporada, Heywood é a rotina de Dante entre o bairro e o trabalho ([[sessoes/1a-temporada/s01e05|S01E05]], [[sessoes/1a-temporada/s01e07|S01E07]]), o jardim contra o cinturão ([[sessoes/1a-temporada/s01e09|S01E09]]), a banda do bairro e o show dos Echoes ([[sessoes/1a-temporada/s01e11|S01E11]]) e a volta de metrô tarde da noite ([[sessoes/1a-temporada/s01e12|S01E12]]).
 
-Na segunda, o bairro vira palco: o apartamento novo dos Wayland e o taxista que fala dos Valentinos e de Rosa ([[sessoes/2a-temporada/s02e08|S02E08]]), o centro perto de Heywood ([[sessoes/2a-temporada/s02e09|S02E09]]), Alec e Julian vindos de Heywood ([[sessoes/2a-temporada/s02e12|S02E12]]), o encontro no café marcado e depois a mutação revelada a Joane ([[sessoes/2a-temporada/s02e13|S02E13]], [[sessoes/2a-temporada/s02e19|S02E19]]), a família do Bart ([[sessoes/2a-temporada/s02e20|S02E20]]), o bairro analógico ([[sessoes/2a-temporada/s02e23|S02E23]]) e a travessia de Greeze e Joane pelo tempo congelado até a câmera da Mag ([[sessoes/2a-temporada/s02e25|S02E25]]).
+Na segunda, o bairro vira palco: o apartamento novo dos Wayland e o taxista que fala dos [[faccoes/marginais/valentinos|Valentinos]] e de Rosa ([[sessoes/2a-temporada/s02e08|S02E08]]), o centro perto de Heywood ([[sessoes/2a-temporada/s02e09|S02E09]]), Alec e Julian vindos de Heywood ([[sessoes/2a-temporada/s02e12|S02E12]]), o encontro no café marcado e depois a mutação revelada a Joane ([[sessoes/2a-temporada/s02e13|S02E13]], [[sessoes/2a-temporada/s02e19|S02E19]]), a família do Bart ([[sessoes/2a-temporada/s02e20|S02E20]]), o bairro analógico ([[sessoes/2a-temporada/s02e23|S02E23]]) e a travessia de Greeze e Joane pelo tempo congelado até a câmera da Mag ([[sessoes/2a-temporada/s02e25|S02E25]]).
 
 ## Tensão com a cidade
 
-Heywood sustenta o centro sem pertencer a ele: a mão de obra sobe de trem para as torres, os jovens que conseguem saem do bairro como os Drummond saíram, e quem fica vive a poucos quarteirões das megacorporações sem que as escolas locais abram a porta delas. Dentro do bairro, a ordem da rua é dos Valentinos.
+Heywood sustenta o centro sem pertencer a ele: a mão de obra sobe de trem para as torres, os jovens que conseguem saem do bairro como os Drummond saíram, e quem fica vive a poucos quarteirões das megacorporações sem que as escolas locais abram a porta delas. Dentro do bairro, a ordem da rua é dos [[faccoes/marginais/valentinos|Valentinos]].
 
 ## O que corre na rede
 
@@ -60,4 +58,4 @@ Heywood sustenta o centro sem pertencer a ele: a mão de obra sobe de trem para 
 
 ## Navegação
 
-[[locais/index|Locais]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
+[[locais/index|Locais]] · [[faccoes/marginais/valentinos|Valentinos]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]

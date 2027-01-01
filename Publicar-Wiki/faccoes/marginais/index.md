@@ -11,3 +11,4 @@ Grupos marginais com página própria.
 - [[faccoes/marginais/inquisidores|Inquisidores]]
 - [[faccoes/marginais/les-fantomes|Les Fantòmes]]
 - [[faccoes/marginais/salvadores|Salvadores / Sindicato da Orla]]
+- [[faccoes/marginais/valentinos|Valentinos]]
