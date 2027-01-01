@@ -33,7 +33,7 @@ Os apelidos dos líderes são a linguagem conhecida da gangue: Phanton, para Bas
 
 ## Relações
 
-Com a comunidade de Pacífica, proteção e presença: a gangue se apresenta como quem cuida dos seus onde as corporações abandonaram o bairro ([[sessoes/1a-temporada/s01e01|S01E01]]). Com [[personagens/npcs/jean-baptiste-wayland|Jean-Baptiste Wayland]], respeito declarado: Ives poupou Nala em respeito ao avô dela ([[sessoes/1a-temporada/s01e04|S01E04]]). Com a [[faccoes/corps/x-corp|X-Corp]], antagonismo que corre na rede, nas páginas em-on abaixo. [[faccoes/marginais/valentinos|Valentinos]] e Garras de Tigre aparecem citados na mesma frase de territórios da cidade ([[sessoes/2a-temporada/s02e08|S02E08]]).
+Com a comunidade de Pacífica, proteção e presença: a gangue se apresenta como quem cuida dos seus onde as corporações abandonaram o bairro ([[sessoes/1a-temporada/s01e01|S01E01]]). Com [[personagens/npcs/jean-baptiste-wayland|Jean-Baptiste Wayland]], respeito declarado: Ives poupou Nala em respeito ao avô dela ([[sessoes/1a-temporada/s01e04|S01E04]]). Com a [[faccoes/corps/x-corp|X-Corp]], antagonismo que corre na rede, nas páginas em-on abaixo. [[faccoes/marginais/valentinos|Valentinos]] e [[faccoes/marginais/tyger-claws|Garras de Tigre]] aparecem citados na mesma frase de territórios da cidade ([[sessoes/2a-temporada/s02e08|S02E08]]).
 
 ## História nas sessões
 

@@ -21,8 +21,8 @@ Entre os megaprédios correm as Fendas Vermelhas, becos apertados e verticais qu
 ## Pontos de interesse
 
 - **Torre Arasaka (Regional)** — Cérebro operacional de Japatown e comando central de Kei Arasaka; abriga laboratórios do projeto de imortalidade sintética.
-- **Jig-Jig Street** — Mercado a céu aberto no coração de Japatown, epicentro do vício e da economia das sombras; barracas com lanternas Chōchin vendem softwares proibidos, dados roubados e prazeres sintéticos. Foi na rua Jig Jig que ficava o bordel dos Garras de Tigre desmantelado em [[sessoes/2a-temporada/s02e09|S02E09]].
-- **Boate Hakone** — Estabelecimento de luxo; base de operações de Rick Lee, líder das Tyger Claws.
+- **Jig-Jig Street** — Mercado a céu aberto no coração de Japatown, epicentro do vício e da economia das sombras; barracas com lanternas Chōchin vendem softwares proibidos, dados roubados e prazeres sintéticos. Foi na rua Jig Jig que ficava o bordel dos [[faccoes/marginais/tyger-claws|Garras de Tigre]] desmantelado em [[sessoes/2a-temporada/s02e09|S02E09]].
+- **Boate Hakone** — Estabelecimento de luxo; base de operações de Rick Lee, líder das [[faccoes/marginais/tyger-claws|Tyger Claws]].
 - **Kusatsu Onsen** — Vila de entretenimento e boate, centro de troca de informações criptografadas e de tráfico de influência para a elite corporativa.
 - **Nyuto Onsenkyo** — Local de acesso restrito, usado para negociações diplomáticas e vício de alto padrão.
 - **Clube Kurokawa** — Local exclusivo no submundo de Japatown, especializado na exposição e venda de mutantes transformados em atrações ou "joytoys" exóticos.
@@ -36,17 +36,15 @@ Entre os megaprédios correm as Fendas Vermelhas, becos apertados e verticais qu
 
 No papel, quem manda em Japatown é a [[faccoes/corps/arasaka|Arasaka]]: território administrativo japonês, baluarte diplomático e financeiro da megacorporação, com a Torre Arasaka como cérebro operacional do bairro. Em cena já se ouviu que a empresa comprou vários quarteirões da cidade e que o bairro "tinha que se chamar Arasakatown" ([[sessoes/2a-temporada/s02e23|S02E23]]) — fala de personagem, não nome oficial, mas diz bem de quem é a rua em horário comercial.
 
-No chão da noite, quem disputa o bairro são os Garras de Tigre, as Tyger Claws de Rick Lee, com base na Boate Hakone. O relato ouvido em sessão fala em muitas casas, milhares de Garras e polícia no bolso deles ([[sessoes/2a-temporada/s02e07|S02E07]]) — relato, não contagem confirmada. O que está provado em sessão é o tráfico humano: prisioneiras mantidas em bordel na rua Jig Jig, coleiras de choque, subsolo com catorze garotas e um lote de transporte com a mutante Lin Mei interceptado depois. A operação da [[faccoes/corps/x-corp|X-Corp]] entregou provas à polícia e rendeu prisões preventivas, mas o processo para desmantelar a organização é longo ([[sessoes/2a-temporada/s02e09|S02E09]]).
+No chão da noite, quem disputa o bairro são os [[faccoes/marginais/tyger-claws|Garras de Tigre]], as Tyger Claws de Rick Lee, com base na Boate Hakone: a gangue, o relato sobre o tamanho dela, o bordel da rua Jig Jig desmantelado e as prisões estão na página da [[faccoes/marginais/tyger-claws|facção]].
 
 ## Nas sessões
 
-É por um portal instável que [[personagens/jogadores/sofia|Sofia]] vê pela primeira vez o interior de uma boate de Japatown, decoração oriental e gente dançando, procurando Bia, desaparecida há mais de um mês ([[sessoes/2a-temporada/s02e06|S02E06]]). Na sessão seguinte, ela e [[personagens/jogadores/marianne|Marianne]] invadem o cativeiro dos Garras de Tigre, resgatam Bia e outras prisioneiras e enfrentam um membro mascarado de katana ([[sessoes/2a-temporada/s02e07|S02E07]]).
-
-O retorno ao bordel, pelos corredores de tapete escarlate e lanternas de papel, termina com a equipe tática da [[faccoes/corps/x-corp|X-Corp]] descendo ao subsolo e resgatando Yoko e outras treze garotas; Bia conta depois que foi vendida pelo namorado Júlio Armand ([[sessoes/2a-temporada/s02e09|S02E09]]). O tráfico dos Garras volta a aparecer no lote que transportava Lin Mei, libertada por Marianne e levada ao nivelamento da X-Corp ([[sessoes/2a-temporada/s02e24|S02E24]]). E é em conversa sobre a Arasaka que Japatown ganha o apelido ouvido em cena, "Arasakatown" ([[sessoes/2a-temporada/s02e23|S02E23]]).
+É por um portal instável que [[personagens/jogadores/sofia|Sofia]] vê pela primeira vez o interior de uma boate de Japatown, decoração oriental e gente dançando, procurando Bia, desaparecida há mais de um mês ([[sessoes/2a-temporada/s02e06|S02E06]]). O cativeiro dos [[faccoes/marginais/tyger-claws|Garras de Tigre]], o bordel da rua Jig Jig e o lote que transportava [[personagens/npcs/elastic-girl|Lin Mei]] são história da gangue e estão contados na página da [[faccoes/marginais/tyger-claws|facção]] ([[sessoes/2a-temporada/s02e07|S02E07]], [[sessoes/2a-temporada/s02e09|S02E09]], [[sessoes/2a-temporada/s02e24|S02E24]]). E é em conversa sobre a Arasaka que Japatown ganha o apelido ouvido em cena, "Arasakatown" ([[sessoes/2a-temporada/s02e23|S02E23]]).
 
 ## Ganchos e em construção
 
-Quanto de Japatown a Arasaka já comprou, quarteirão a quarteirão, e o que acontece com quem morava neles? Depois do bordel da rua Jig Jig, quantas casas dos Garras de Tigre continuam de pé, e quem protege o processo de desmantelar a organização? O que se negocia nos locais restritos de Nyuto Onsenkyo que não pode ser negociado no Konpeki Plaza? E o que os sensores oficiais escolhem não ver nas Fendas Vermelhas? Nada disso está fechado: são as perguntas que o bairro deixa abertas para a narrativa.
+Quanto de Japatown a Arasaka já comprou, quarteirão a quarteirão, e o que acontece com quem morava neles? Depois do bordel da rua Jig Jig, quantas casas dos [[faccoes/marginais/tyger-claws|Garras de Tigre]] continuam de pé, e quem protege o processo de desmantelar a organização? O que se negocia nos locais restritos de Nyuto Onsenkyo que não pode ser negociado no Konpeki Plaza? E o que os sensores oficiais escolhem não ver nas Fendas Vermelhas? Nada disso está fechado: são as perguntas que o bairro deixa abertas para a narrativa.
 
 ## Navegação
 

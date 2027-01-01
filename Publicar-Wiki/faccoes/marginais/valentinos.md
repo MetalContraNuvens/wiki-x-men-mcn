@@ -6,7 +6,7 @@ aliases: []
 
 ![Entrada do Bar La Catedal ao entardecer: escadaria descendo da calçada para o subsolo do antigo armazém de tijolo vermelho, letreiros em espanhol, mural dos Valentinos com coração sagrado e terço na parede, moradores entrando e saindo sem medo e dois homens encostados na parede em presença discreta](../../imagens/faccoes/marginais/valentinos/bar-la-catedal.jpg)
 
-**A gangue latina que manda nas ruas de Heywood, com coração político no Bar "La Catedal".** Os **Valentinos** são quem manda em [[locais/heywood|Heywood]], o bairro residencial denso de classe média e espanhol predominante na rua: citados na mesma frase que os [[faccoes/marginais/les-fantomes|Les Fantòmes]] de [[locais/pacifica|Pacífica]], os Garras de Tigre de [[locais/japatown|Japatown]] e a máfia italiana quando o assunto é quem protege, e quem cobra, cada território de [[cenario|Coronado City]] ([[sessoes/2a-temporada/s02e08|S02E08]]).
+**A gangue latina que manda nas ruas de Heywood, com coração político no Bar "La Catedal".** Os **Valentinos** são quem manda em [[locais/heywood|Heywood]], o bairro residencial denso de classe média e espanhol predominante na rua: citados na mesma frase que os [[faccoes/marginais/les-fantomes|Les Fantòmes]] de [[locais/pacifica|Pacífica]], os [[faccoes/marginais/tyger-claws|Garras de Tigre]] de [[locais/japatown|Japatown]] e a máfia italiana quando o assunto é quem protege, e quem cobra, cada território de [[cenario|Coronado City]] ([[sessoes/2a-temporada/s02e08|S02E08]]).
 
 ## Ficha rápida
 
@@ -43,7 +43,7 @@ O espanhol predominante é da rua de [[locais/heywood|Heywood]], não jargão da
 
 Com a Família Gambetti, a relação conhecida é a do prédio: o armazém de cimento onde fica o La Catedal era dos Gambetti, a Máfia do Cimento ([[locais/heywood|Heywood]]). Relação atual entre a família e a gangue não é afirmada no material revelado.
 
-Com as outras gangues de território, a relação conhecida é a da frase: [[faccoes/marginais/les-fantomes|Les Fantòmes]] em [[locais/pacifica|Pacífica]], Valentinos em Heywood, Garras de Tigre em [[locais/japatown|Japatown]] e a máfia italiana, cada uma dominando o seu bairro, na fala de [[personagens/npcs/tritao|Viktor Hale]] sobre o medo que os trabalhadores do porto têm de qualquer gangue ([[sessoes/2a-temporada/s02e08|S02E08]]). Aliança, guerra ou acordo entre elas não é afirmado.
+Com as outras gangues de território, a relação conhecida é a da frase: [[faccoes/marginais/les-fantomes|Les Fantòmes]] em [[locais/pacifica|Pacífica]], Valentinos em Heywood, [[faccoes/marginais/tyger-claws|Garras de Tigre]] em [[locais/japatown|Japatown]] e a máfia italiana, cada uma dominando o seu bairro, na fala de [[personagens/npcs/tritao|Viktor Hale]] sobre o medo que os trabalhadores do porto têm de qualquer gangue ([[sessoes/2a-temporada/s02e08|S02E08]]). Aliança, guerra ou acordo entre elas não é afirmado.
 
 Com os moradores de Heywood, a relação que o material mostra é a de proteção e pertencimento, no relato do taxista: família, cuidado mútuo e paz mantida pelos meninos da catedral depois da época do cartel ([[sessoes/2a-temporada/s02e08|S02E08]]). Com a polícia, a mesma fala marca distância: quem cuida do bairro são eles, não os policiais que passam na rua.
 
@@ -51,7 +51,7 @@ Com os moradores de Heywood, a relação que o material mostra é a de proteçã
 
 Os Valentinos entram na campanha pela boca de quem mora em Heywood. Na [[sessoes/2a-temporada/s02e08|S02E08]], Nala, recém-mudada para o apartamento novo no bairro, pega um táxi e ouve do taxista a apresentação inteira: a forte presença latina, os meninos da catedral mantendo a paz depois do cartel, o V com os dedos, o convite para a capela no fim de semana e o filho de uns 14 anos que está com eles. O taxista ainda indica a esposa, Rosa, que trabalha numa escola local, como contato para a educação de Zuri: Rosa é do bairro e da escola, não membro afirmado da gangue.
 
-Na mesma sessão, do outro lado da cidade, Viktor Hale coloca os Valentinos no mapa das gangues de território ao falar dos [[faccoes/marginais/salvadores|Salvadores]]: para os trabalhadores do porto, não há diferença entre um mutante e um cara armado, e os Valentinos de Heywood entram na mesma lista dos Les Fantòmes de Pacífica, dos Garras de Tigre de Japatown e da máfia italiana ([[sessoes/2a-temporada/s02e08|S02E08]]).
+Na mesma sessão, do outro lado da cidade, Viktor Hale coloca os Valentinos no mapa das gangues de território ao falar dos [[faccoes/marginais/salvadores|Salvadores]]: para os trabalhadores do porto, não há diferença entre um mutante e um cara armado, e os Valentinos de Heywood entram na mesma lista dos Les Fantòmes de Pacífica, dos [[faccoes/marginais/tyger-claws|Garras de Tigre]] de Japatown e da máfia italiana ([[sessoes/2a-temporada/s02e08|S02E08]]).
 
 Na [[sessoes/2a-temporada/s02e25|S02E25]], a marca da gangue aparece na rua durante a travessia de [[personagens/jogadores/greeze|Greeze]] e [[personagens/npcs/joane-aux|Joane Aux]] por Heywood: Greeze nota o negócio dos Valentinos e pergunta pelo significado, e a resposta que ele alcança é só que aquilo tem a ver com a gangue da região, uma característica dela cujo significado é mais complexo do que ele consegue ler. A página também não lê por ele.
 
