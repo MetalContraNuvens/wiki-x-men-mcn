@@ -45,7 +45,7 @@ Os **[[faccoes/nomades/aldecaldos|Aldecaldos]]** são um clã nômade, entre os 
 
 ### Salvadores / Sindicato da Orla
 
-Os **Salvadores / Sindicato da Orla**, ligados a [[personagens/npcs/tritao|Viktor Hale]], são uma facção armada e de resistência com controle energético e hídrico e base no porto industrial. Chamam-se "Irmãos de sangue" e "A espécie soberana". O panorama completo das facções está na página de [[faccoes/index|Facções]].
+Os **Salvadores / Sindicato da Orla**, ligados a [[personagens/npcs/tritao|Viktor Hale]], têm base no [[locais/porto-offshore-e-cinturao-industrial|porto industrial]]: os trabalhadores sindicalizados são a base, os Arpões são o braço armado humano pago pelo sindicato e os Salvadores são os mutantes que entram em combate ([[sessoes/2a-temporada/s02e15|S02E15]]). O panorama completo das facções está na página de [[faccoes/index|Facções]].
 
 ### Ameaças e opositores
 
