@@ -20,7 +20,7 @@ O bairro cresceu em corredores de prédios de apartamentos, calçada rachada, ch
 
 Quem manda nas ruas de Heywood são os [[faccoes/marginais/valentinos|Valentinos]], a gangue latina do bairro, citada na mesma frase que os [[faccoes/marginais/les-fantomes|Les Fantòmes]] de [[locais/pacifica|Pacífica]], os Garras de Tigre de [[locais/japatown|Japatown]] e a máfia italiana quando o assunto é quem protege, e quem cobra, cada território ([[sessoes/2a-temporada/s02e08|S02E08]]). A identidade da gangue, o nome ligado a ela e o papel político da sede moram na [[faccoes/marginais/valentinos|página dos Valentinos]]; aqui fica o bairro que ela manda.
 
-Há famílias de Heywood que enriqueceram com a construção da cidade por vias que ninguém nomeia em voz alta. A de Bart Galvani, baixista dos Echoes, é uma delas, e ele rompeu com ela para viver de rock ([[sessoes/2a-temporada/s02e20|S02E20]]).
+Há famílias de Heywood que enriqueceram com a construção da cidade por vias que ninguém nomeia em voz alta. A de [[personagens/npcs/bart|Bart Galvani]], baixista dos [[faccoes/marginais/the-echoes|Echoes]], é uma delas, e ele rompeu com ela para viver de rock ([[sessoes/2a-temporada/s02e20|S02E20]]); nenhuma fonte apresenta a família dele como a [[faccoes/marginais/gambetti|Família Gambetti]]. É em Heywood que ficam os escritórios da construtora dos [[faccoes/marginais/gambetti|Gambetti]], a [[faccoes/marginais/gambetti|Máfia do Cimento]], cuja casa de família fica em [[locais/north-oak|North Oak]]; a organização mora na [[faccoes/marginais/gambetti|página da família]].
 
 ## O bairro em 1997
 
@@ -34,11 +34,12 @@ A cena underground de Heywood existe desde antes do colapso: foi nela que Julian
 
 ## Pontos de interesse
 
-- **Bar "La Catedal"** — No subsolo do antigo armazém de cimento da Família Gambetti, sede dos [[faccoes/marginais/valentinos|Valentinos]] e território neutro para moradores de Heywood; o coração político do bar está na [[faccoes/marginais/valentinos|página da gangue]].
+- **Bar "La Catedal"** — No subsolo do antigo armazém de cimento da [[faccoes/marginais/gambetti|Família Gambetti]], sede dos [[faccoes/marginais/valentinos|Valentinos]] e território neutro para moradores de Heywood; o coração político do bar está na [[faccoes/marginais/valentinos|página da gangue]].
+- **Escritórios da construtora dos [[faccoes/marginais/gambetti|Gambetti]]** — A presença respeitável da [[faccoes/marginais/gambetti|Máfia do Cimento]] no bairro, sem letreiro que a entregue; a família e a casa em [[locais/north-oak|North Oak]] estão na [[faccoes/marginais/gambetti|página dos Gambetti]].
 - **Roster Café** — Café onde [[personagens/jogadores/greeze|Greeze]] encontra [[personagens/npcs/joane-aux|Joane Aux]] e revela a ela sua mutação, congelando o tempo. É a Heywood que Joane precisa vir para publicar, porque no Vale não há computador ([[sessoes/2a-temporada/s02e13|S02E13]], [[sessoes/2a-temporada/s02e19|S02E19]], [[sessoes/2a-temporada/s02e25|S02E25]]).
 - **Outdoor dos Drummond** — Vinte metros de altura na Avenida Corporativa com a Rua Sete, desde 1991, anunciando a Drummond & Associados bem na divisa do bairro ([[personagens/jogadores/dante|Dante]]).
 - **Escola local** — Onde trabalha Rosa, esposa do taxista que indicou o contato para ajudar na educação de Zuri ([[sessoes/2a-temporada/s02e08|S02E08]]).
-- **Apartamento-refúgio de Mag Mendoza** — É num apartamento de Heywood que [[personagens/npcs/mag|Mag Mendoza]] se refugia durante a separação de Bart Galvani, com câmera e notebook que entregam a filha de [[personagens/npcs/don-matteo-mendoza|Don Matteo Mendoza]] ([[sessoes/2a-temporada/s02e25|S02E25]]).
+- **Apartamento-refúgio de Mag Mendoza** — É num apartamento de Heywood que [[personagens/npcs/mag|Mag Mendoza]] se refugia durante a separação de [[personagens/npcs/bart|Bart Galvani]], com câmera e notebook que entregam a filha de [[personagens/npcs/don-matteo-mendoza|Don Matteo Mendoza]] ([[sessoes/2a-temporada/s02e25|S02E25]]).
 - **Apartamento dos Wayland** — Depois da mudança de vida, [[personagens/jogadores/nala|Nala]], [[personagens/npcs/mari-luce|Marie-Luce]] e Zuri moram num apartamento em Heywood: evolução grande contra a ocupação de Pacífica, e ainda outro mundo contra a Torre X ([[sessoes/2a-temporada/s02e08|S02E08]]).
 - **Apartamento de Dante** — [[personagens/jogadores/dante|Dante]] mora sozinho num apartamento de Heywood menor do que o que a família ocupava, e é para lá que volta de metrô depois dos turnos ([[sessoes/1a-temporada/s01e12|S01E12]], [[sessoes/2a-temporada/s02e02|S02E02]]).
 
@@ -58,4 +59,4 @@ Heywood sustenta o centro sem pertencer a ele: a mão de obra sobe de trem para 
 
 ## Navegação
 
-[[locais/index|Locais]] · [[faccoes/marginais/valentinos|Valentinos]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
+[[locais/index|Locais]] · [[faccoes/marginais/valentinos|Valentinos]] · [[faccoes/marginais/gambetti|Gambetti]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]

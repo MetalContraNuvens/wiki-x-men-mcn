@@ -44,6 +44,7 @@ Antes das mansões, havia um vilarejo de pessoas simples no lugar. Uma tragédia
 - **Portaria do condomínio** — Entrada monumental no pé do morro, com cancela, guarita de vidro, seguranças privados e muro alto subindo a encosta. É por ela que qualquer visita, entrega ou equipe de obra precisa passar.
 - **Terreno de Phoenix** — Lote enorme já murado, com tratores terraplanando a pedra do morro para a mansão que [[personagens/jogadores/phoenix|Phoenix Wright Morgan]] está construindo como base própria, vizinho de Richard Night no sentido de North Oak: longe ([[sessoes/2a-temporada/s02e23|S02E23]]).
 - **Mansão de Richard Night** — A mansão do prefeito e CEO da [[faccoes/corps/night-corp|Night Corp]] no morro, vista ao longe do terreno de Phoenix. É a referência de quem manda na cidade morando acima dela ([[sessoes/2a-temporada/s02e23|S02E23]]).
+- **Casa da [[faccoes/marginais/gambetti|Família Gambetti]]** — A casa da família da [[faccoes/marginais/gambetti|Máfia do Cimento]] no morro, entre as mansões; a família, a construtora e os escritórios em [[locais/heywood|Heywood]] estão na [[faccoes/marginais/gambetti|página dos Gambetti]].
 - **Estrada do morro** — A rua que corta o meio de North Oak entre os lotes, com a descida para a cidade de um lado e o topo rochoso do outro ([[sessoes/2a-temporada/s02e23|S02E23]]).
 
 ![Terreno em construção em North Oak, lote murado de terra pelada com tratores terraplanando a pedra do morro, mestre de obras com plantas enroladas e mansão pronta ao longe do outro lado da estrada](../imagens/locais/north-oak/terreno-phoenix.jpg)
@@ -58,4 +59,4 @@ North Oak é a cidade olhando para si mesma de cima. Embaixo, milhões de pessoa
 
 ## Navegação
 
-[[locais/index|Locais]] · [[cenario|Cenário]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
+[[locais/index|Locais]] · [[cenario|Cenário]] · [[faccoes/marginais/gambetti|Gambetti]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
