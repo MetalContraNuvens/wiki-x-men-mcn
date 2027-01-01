@@ -14,7 +14,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e02|S02E02 - O Acidente, o Hospital e a Oportunidade]] — 10/06/2026
 
-- [[personagens/jogadores/dante|Dante]] é atacado por mendigos no cinturão industrial e vai ao Hospital Geral da Night Corp.
+- [[personagens/jogadores/dante|Dante]] é atacado por mendigos no cinturão industrial e vai ao Hospital Geral da [[faccoes/corps/night-corp|Night Corp]].
 - Phoenix chega ao hospital após o acidente; Avo causa confusão com a segurança. Dante intervém usando o crachá da [[faccoes/corps/arasaka|Arasaka]] e blefando sobre a identidade de Phoenix.
 - Phoenix contrata Dante como motorista pessoal ("Jarbas") e revela que Dante é mutante com Gene X inativo, encarregando Avo de ajudá-lo a despertar.
 

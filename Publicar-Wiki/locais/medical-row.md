@@ -6,7 +6,7 @@ aliases: []
 
 ![Medical Row ao entardecer, torres hospitalares compactas com heliportos de cruz vermelha cercadas pelas torres corporativas do centro, helicóptero de resgate decolando, passarelas entre laboratórios e ambulâncias na rua de emergência](../imagens/locais/medical-row/panoramica-medical-row.jpg)
 
-**Medical Row** é o bairro da saúde de [[cenario|Coronado City]]: um bairro pequeno no centro da cidade, sem moradia, onde ficam os principais hospitais da cidade e se concentram os laboratórios e os sistemas de saúde dela. O maior hospital é o da Night Corp, e é aqui também que ficam a sede da [[faccoes/corps/tti|Trauma Team International (TTI)]] e a sede da [[faccoes/corps/biotechnica|Biotechnica]], todos com heliporto no topo.
+**Medical Row** é o bairro da saúde de [[cenario|Coronado City]]: um bairro pequeno no centro da cidade, sem moradia, onde ficam os principais hospitais da cidade e se concentram os laboratórios e os sistemas de saúde dela. O maior hospital é o da [[faccoes/corps/night-corp|Night Corp]], e é aqui também que ficam a sede da [[faccoes/corps/tti|Trauma Team International (TTI)]] e a sede da [[faccoes/corps/biotechnica|Biotechnica]], todos com heliporto no topo.
 
 Ninguém mora em Medical Row. Quem está no bairro está trabalhando, sendo atendido, esperando atendimento ou esperando alguém sair. De dia e de noite, o movimento é o mesmo: ambulância chegando, helicóptero pousando, fila na porta da emergência e luz acesa em janela de laboratório.
 
@@ -36,7 +36,7 @@ O resgate por cima é outra cidade: a equipe da TTI desce armada de helicóptero
 
 ## Pontos de interesse
 
-- **Hospital Geral da Night Corp** — O maior hospital da cidade e o maior prédio de Medical Row, com heliporto no topo e emergência lotada. É para onde vai quem é levado sem plano melhor: [[personagens/npcs/bastien-valois|Bastien Valois]] ficou em coma ali, em enfermaria superlotada ([[sessoes/1a-temporada/s01e04|S01E04]]), e [[personagens/jogadores/dante|Dante]] foi parar lá depois de ser atacado no cinturão industrial, onde presenciou a chegada de [[personagens/jogadores/phoenix|Phoenix]] de ambulância ([[sessoes/2a-temporada/s02e02|S02E02]]).
+- **Hospital Geral da [[faccoes/corps/night-corp|Night Corp]]** — O maior hospital da cidade e o maior prédio de Medical Row, com heliporto no topo e emergência lotada. É para onde vai quem é levado sem plano melhor: [[personagens/npcs/bastien-valois|Bastien Valois]] ficou em coma ali, em enfermaria superlotada ([[sessoes/1a-temporada/s01e04|S01E04]]), e [[personagens/jogadores/dante|Dante]] foi parar lá depois de ser atacado no cinturão industrial, onde presenciou a chegada de [[personagens/jogadores/phoenix|Phoenix]] de ambulância ([[sessoes/2a-temporada/s02e02|S02E02]]).
 - **Sede da [[faccoes/corps/tti|Trauma Team International (TTI)]]** — Base do resgate médico armado sob contrato, com heliporto próprio e equipes táticas de prontidão. Quem ela é, a neutralidade dela entre as megacorporações e os planos por Padrão de Vida estão na página da [[faccoes/corps/tti|TTI]].
 - **Sede da [[faccoes/corps/biotechnica|Biotechnica]]** — Torre de laboratórios de farmacêutica e biotecnologia, vidro verde aceso a noite inteira e heliporto no topo. O que se pesquisa lá dentro não é assunto público.
 - **Rua dos hospitais** — A rua de emergência do bairro: ambulâncias em fila, macas cruzando a calçada, fila de espera sob a marquise e passarelas de laboratório sobre a rua.

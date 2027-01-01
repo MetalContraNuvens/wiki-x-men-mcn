@@ -40,6 +40,10 @@ Concentra a indústria bélica e também os veículos e a aeronáutica e aeroesp
 
 As gigantes do petróleo fundiram-se numa só corporação: a Petrochem. Uma marca petrolífera antiga citada na cidade é, neste cenário, parte desse grupo.
 
+### [[faccoes/corps/night-corp|Night Corp]]
+
+Fora da lista setorial de fusões: é a corporação fundadora e de infraestrutura da cidade, empresa de Richard Night, CEO e prefeito. Polícia, bombeiros, educação pública, hidrelétrica, construção e o maior hospital da cidade, em [[locais/medical-row|Medical Row]], são dela.
+
 ### [[faccoes/corps/x-corp|X-Corp]]
 
 Tecnologia e comunicação sob o grupo da X-Corp, sediada na Torre X, no Centro Corporativo, e ligada a Elias Ward, o [[personagens/npcs/senhor-x|Senhor X]]. IBM, EBM, Apple e Microsoft fazem parte do grupo, assim como a Kodak, já citada em sessão, e gigantes da comunicação como CNN e BBC.

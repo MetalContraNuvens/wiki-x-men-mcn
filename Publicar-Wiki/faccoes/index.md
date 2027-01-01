@@ -49,6 +49,10 @@ Megacorporação entre as que tentam ampliar seu controle dentro de Coronado Cit
 
 Ligados a Nyx Calder, conhecida como [[personagens/npcs/nobody|Nobody]]. Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis. Operam em mercados cinzas e agoristas e permanecem invisíveis aos bancos de dados. São chamados de “Os invisíveis” e “Os esquecidos”. [[faccoes/nomades/morlocks|Página dos Morlocks]]
 
+### Night Corp
+
+A corporação fundadora e de infraestrutura de Coronado City, empresa de Richard Night, CEO e prefeito, dona do maior hospital da cidade em [[locais/medical-row|Medical Row]]. [[faccoes/corps/night-corp|Página da Night Corp]]
+
 ### Petrochem
 
 Megacorporação entre as que tentam ampliar seu controle dentro de Coronado City. [[faccoes/corps/petrochem|Página da Petrochem]]

@@ -12,6 +12,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Coronado City** — Metrópole autônoma erguida sobre Morro Bay; a história começa aqui, em novembro de 1997. [[cenario|Cenário]]
 - **Gangue dos Quatro** — NSA, CIA, FBI e DEA; controlam as rodovias federais, onde a Constituição dos Estados Unidos está suspensa. [[cenario|Cenário]]
 - **Megacorporações (Arasaka, Militech, Biotechnica, Petrochem)** — Corporações que tentam ampliar seu controle dentro de Coronado City; as tradicionais tratam mutantes como "Ativos Biológicos" ou "Propriedade Intelectual". [[cenario|Cenário]] [[faccoes/index|Facções]]
+- **Night Corp** — Corporação fundadora e de infraestrutura de Coronado City, empresa de Richard Night, CEO e prefeito. [[faccoes/corps/night-corp|Night Corp]]
 - **Night City** — Nome que Coronado City passa a ter depois da morte do prefeito Richard Night. [[cenario|Cenário]]
 - **Richard Night** — Prefeito de Coronado City, no fim do segundo mandato quando a história começa. [[cenario|Cenário]]
 
