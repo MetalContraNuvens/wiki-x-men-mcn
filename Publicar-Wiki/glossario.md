@@ -40,6 +40,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Senhor X** — Elias Ward, ligado à X-Corp. [[personagens/npcs/senhor-x|Senhor X]]
 - **The Echoes** — Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, formada em Heywood. [[faccoes/marginais/the-echoes|The Echoes]]
 - **Torre X** — Torre da X-Corp no Centro Corporativo. [[faccoes/corps/x-corp|X-Corp]]
+- **Valentinos** — Gangue latina que manda nas ruas de [[locais/heywood|Heywood]], com coração político no Bar "La Catedal", território neutro para os moradores do bairro. [[faccoes/marginais/valentinos|Valentinos]] [[sessoes/2a-temporada/s02e08|S02E08]]
 - **X-Corp** — Organização ligada a Elias Ward; atua em mídia, tecnologia óptica e vigilância; protege mutantes por meio de camuflagem financeira, dados e apaziguamento. [[faccoes/corps/x-corp|X-Corp]]
 
 ## Personagens
