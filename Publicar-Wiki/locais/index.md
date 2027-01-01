@@ -9,7 +9,7 @@ Locais de [[cenario|Coronado City]] que aparecem nas sessões publicadas ou nos 
 
 ## Bairros e regiões
 
-- **Centro Corporativo** — Selva de aço, vidro e neon; cérebro comercial e tecnológico da cidade, dominado pela Praça de Tungstênio. Sede da [[faccoes/corps/x-corp|X-Corp]] ([[faccoes/corps/x-corp|Torre X]]), IBM, EBM e [[faccoes/index#humanity-first|Humanity First]]. Fontes: Dossiê Regiões; [[faccoes/corps/x-corp|X-CORP (Torre X)]]; [[glossario|Glossário]].
+- **[[locais/centro-corporativo|Centro Corporativo]]** — Selva de aço, vidro e neon; cérebro comercial e tecnológico da cidade, dominado pela Praça de Tungstênio. Sede da [[faccoes/corps/x-corp|X-Corp]] ([[faccoes/corps/x-corp|Torre X]]), IBM, EBM e [[faccoes/index#humanity-first|Humanity First]]. Fontes: Dossiê Regiões; [[faccoes/corps/x-corp|X-CORP (Torre X)]]; [[glossario|Glossário]].
 - **[[locais/heywood|Heywood]]** — Bairro residencial denso de classe média, de prédios de apartamentos de alvenaria; território dos Valentinos, com forte presença latina. Fontes: [[sessoes/2a-temporada/s02e19|S02E19]]; [[sessoes/2a-temporada/s02e25|S02E25]]; Bairro - Heywood; Dossiê Regiões.
 - **[[locais/japatown|Japatown]]** — Distrito de arquitetura neooriental; funciona tecnicamente como território administrativo japonês dentro de Coronado City e é o baluarte diplomático e financeiro da [[faccoes/corps/arasaka|Arasaka]]. Fontes: Bairro - Japatown; Dossiê Regiões.
 - **[[locais/pacifica|Pacífica]]** — Antigo projeto de turismo de luxo abandonado após o colapso de 1994 e ocupado pela diáspora haitiana; favela vertical autogovernada, território de Les Fantòmes. [[locais/pacifica|Página de Pacífica]]
