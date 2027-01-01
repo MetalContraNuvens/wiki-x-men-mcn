@@ -33,6 +33,10 @@ Empresa de táxi de alto padrão, segurança durante o trajeto com motoristas de
 
 A escala entre Megacorps, Ascendentes e empresas comuns, e quais corporações citadas ocupam cada posição. [[faccoes/corps/entidades-ascendentes|Página das Entidades Ascendentes]]
 
+### Gallo Independent
+
+A gravadora e produtora de mídia de vanguarda de [[personagens/npcs/vic|Victória Gallo]], das performances cruas e das “Gravações Orgânicas”, casa de [[faccoes/marginais/the-echoes|The Echoes]]; sede não afirmada. [[faccoes/corps/gallo-independent|Página da Gallo Independent]]
+
 ### Gambetti
 
 A Família Gambetti, a Máfia do Cimento: família mafiosa italiana rica e dona de construtora, casa em [[locais/north-oak|North Oak]], escritórios em [[locais/heywood|Heywood]] e o antigo armazém hoje sede dos [[faccoes/marginais/valentinos|Valentinos]]. [[faccoes/marginais/gambetti|Página dos Gambetti]]

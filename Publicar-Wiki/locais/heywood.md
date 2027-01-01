@@ -30,7 +30,7 @@ Mesmo sendo classe média, a maioria de Heywood não tem computador, e-mail ou c
 
 Heywood tem código próprio de quem merece respeito e por quê, estética de sobrevivência aprendida errando, observando e ajustando. A presença latina do bairro inclui famílias brasileiras que chegaram nos anos 80 para recomeçar: os Alighieri e os Drummond dividiram o mesmo corredor, antes de os Drummond saírem de Heywood ([[personagens/jogadores/dante|Dante]]).
 
-A cena underground de Heywood existe desde antes do colapso: foi nela que Julian Vane tocava quando colidiu com Alec, e é a raiz de Heywood que os fãs cobram quando acusam os Echoes de se vender ([[faccoes/marginais/the-echoes|The Echoes]], [[sessoes/1a-temporada/s01e11|S01E11]]).
+A cena underground de Heywood existe desde antes do colapso: foi nela que Julian Vane tocava quando colidiu com Alec, e é a raiz de Heywood que os fãs cobram quando acusam os Echoes de se vender ([[faccoes/marginais/the-echoes|The Echoes]], [[sessoes/1a-temporada/s01e11|S01E11]]). A casa da banda é a [[faccoes/corps/gallo-independent|Gallo Independent]], de [[personagens/npcs/vic|Victória Gallo]]; Heywood é a origem dos Echoes, não sede afirmada da gravadora.
 
 ## Pontos de interesse
 
