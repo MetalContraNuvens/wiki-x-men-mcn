@@ -61,6 +61,7 @@ A wiki está em construção e evolução. Ausência não é inexistência: algu
 - [Corps](https://wiki-x-men-mcn.pages.dev/faccoes/corps/): megacorporações e entidades corporativas conhecidas, incluindo as HoldTrust neutras.
 - [Trauma Team International (TTI)](https://wiki-x-men-mcn.pages.dev/faccoes/corps/tti): saúde armada sob contrato, entidade HoldTrust neutra, planos por Padrão de Vida.
 - [Pacífica](https://wiki-x-men-mcn.pages.dev/locais/pacifica): favela vertical da diáspora haitiana ao sul, na costa do Pacífico, em cerca de dez complexos de resorts e shoppings ocupados; território de Les Fantòmes, com geografia, quem manda hoje, pontos de interesse e o atentado.
+- [Heywood](https://wiki-x-men-mcn.pages.dev/locais/heywood): bairro residencial denso de classe média colado no Centro Corporativo, tijolo vermelho, trem elevado e espanhol predominante na rua; território dos Valentinos, com geografia, quem manda hoje, pontos de interesse e as sessões das duas temporadas.
 - [Japatown](https://wiki-x-men-mcn.pages.dev/locais/japatown): distrito neooriental, território administrativo japonês e baluarte da Arasaka, com a Jig-Jig Street e os Garras de Tigre.
 - [Konpeki Plaza](https://wiki-x-men-mcn.pages.dev/locais/konpeki-plaza): mega-hotel HoldTrust, território neutro entre as megacorporações, níveis de hospedagem por Padrão de Vida.
 - [Porto Offshore e Cinturão Industrial](https://wiki-x-men-mcn.pages.dev/locais/porto-offshore-e-cinturao-industrial): artéria energética da cidade, sede da Petrochem e território dos Salvadores, o sindicato da Orla.
