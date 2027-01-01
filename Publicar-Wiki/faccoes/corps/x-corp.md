@@ -31,4 +31,6 @@ Na hierarquia da torre: pacientes e refugiados em observação ou abrigo, alunos
 ![X corp card](../../imagens/faccoes/corps/x-corp/x-corp-card.jpg)
 
 > [!note]- Lore
+> A X-Corp vigia a cidade inteira, mas ninguém vigia a X-Corp. A origem da corporação, o que a Torre X guarda acima dos estúdios e quem realmente decide por ela permanecem desconhecidos do público.
+>
 > ![Lore secreta](../../imagens/secreto/secreto-x-corp.jpg)
