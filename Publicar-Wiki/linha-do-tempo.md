@@ -32,7 +32,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 ### [[sessoes/2a-temporada/s02e05|S02E05 - Entre Portais, Máquinas e o Mar]] — 07/07/2026
 
 - Sofia faz exames de nivelamento na X-Corp, ocultando parte de seus poderes, e é designada para receber [[personagens/jogadores/nala|Nala]]; [[personagens/jogadores/phoenix|Phoenix]] avança no projeto NIA e discute com o [[personagens/npcs/senhor-x|Senhor Ward]] o acordo de neutralidade.
-- [[personagens/npcs/tritao|Viktor Hale]] invade a sede da Humanity First com [[personagens/jogadores/mael|Mael]] e confronta [[personagens/jogadores/dante|Dante]] e Phoenix; Phoenix declara que Nash está morto e aciona a Trauma Team.
+- [[personagens/npcs/tritao|Viktor Hale]] invade a sede da [[faccoes/corps/humanity-first|Humanity First]] com [[personagens/jogadores/mael|Mael]] e confronta [[personagens/jogadores/dante|Dante]] e Phoenix; Phoenix declara que Nash está morto e aciona a Trauma Team.
 
 ### [[sessoes/2a-temporada/s02e06|S02E06 - Entre Portais e Realidades Distorcidas]] — 10/07/2026
 
@@ -56,7 +56,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e10|S02E10 - Uma Nova Realidade]] — 05/08/2026
 
-- No primeiro dia na Humanity First, Dante sofre um colapso que desperta seus poderes de alteração da realidade e transforma o escritório presidencial em seu quarto de infância.
+- No primeiro dia na [[faccoes/corps/humanity-first|Humanity First]], Dante sofre um colapso que desperta seus poderes de alteração da realidade e transforma o escritório presidencial em seu quarto de infância.
 - O grupo se reúne na Torre X com Elias Ward, que oferece abrigo e treinamento na Academia X; fecham acordos de colaboração diplomática.
 
 ### [[sessoes/2a-temporada/s02e11|S02E11 - Cinzas de Coronado]] — 14/08/2026

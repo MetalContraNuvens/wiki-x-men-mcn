@@ -16,7 +16,7 @@ O centro é dominado pela Praça de Tungstênio, amplo espaço aberto cercado po
 
 ## Quem manda hoje
 
-Ninguém manda sozinho no Centro Corporativo: mandam as sedes, em disputa. A [[faccoes/corps/x-corp|X-Corp]] ocupa a Torre X, colosso de vidro fumê e aço cromado que domina a silhueta do bairro. IBM e EBM aparecem no centro como marcas do grupo X-Corp, não como empresas independentes, e a EBM foi sócia da Coronado Partnership no projeto de Pacífica. A Humanity First, corporação ascendente de biotecnologia ligada a [[personagens/jogadores/phoenix|Phoenix Wright Morgan]], também tem sede no bairro ([[sessoes/2a-temporada/s02e05|S02E05]], [[sessoes/2a-temporada/s02e06|S02E06]]).
+Ninguém manda sozinho no Centro Corporativo: mandam as sedes, em disputa. A [[faccoes/corps/x-corp|X-Corp]] ocupa a Torre X, colosso de vidro fumê e aço cromado que domina a silhueta do bairro. IBM e EBM aparecem no centro como marcas do grupo X-Corp, não como empresas independentes, e a EBM foi sócia da Coronado Partnership no projeto de Pacífica. A [[faccoes/corps/humanity-first|Humanity First]], ascendente de biotecnologia de [[personagens/jogadores/phoenix|Phoenix Wright Morgan]], também tem sede no bairro ([[sessoes/2a-temporada/s02e05|S02E05]], [[sessoes/2a-temporada/s02e06|S02E06]]); a empresa, seus membros e seus episódios estão na página dela.
 
 A Konpeki Plaza é o contraponto: mega-hotel de território neutro e diplomático entre as megacorporações, governado pelo modelo HoldTrust, com Arasaka, Militech, Biotechnica e Petrochem como donas em partes iguais e a X-Corp fora ([[sessoes/2a-temporada/s02e07|S02E07]]).
 
@@ -33,13 +33,13 @@ Hospedar-se na Konpeki é certificado de corpe ([[sessoes/1a-temporada/s01e07|S0
 - **Torre X** — Sede da [[faccoes/corps/x-corp|X-Corp]] e santuário mutante. Dentro dela ficam a Área X, zona de soberania biológica onde a manifestação de poderes mutantes é livre e incentivada, a Ala Médica no 5º andar, a biblioteca e o jardim interno ([[sessoes/2a-temporada/s02e04|S02E04]], [[sessoes/2a-temporada/s02e17|S02E17]], [[sessoes/2a-temporada/s02e20|S02E20]]).
 - **Praça de Tungstênio** — Amplo espaço aberto cercado por megacolunas de propaganda, museu a céu aberto e palco do festival de rock do prefeito Richard Night ([[sessoes/1a-temporada/s01e09|S01E09]], [[sessoes/2a-temporada/s02e21|S02E21]]).
 - **[[locais/konpeki-plaza|Konpeki Plaza]]** — Mega-hotel HoldTrust no coração do centro, território neutro e diplomático entre as megacorporações.
-- **Sede da Humanity First** — Corporação ascendente de biotecnologia de [[personagens/jogadores/phoenix|Phoenix Wright Morgan]] ([[sessoes/2a-temporada/s02e05|S02E05]]).
+- **Sede da [[faccoes/corps/humanity-first|Humanity First]]** — Sede da ascendente de biotecnologia no bairro ([[sessoes/2a-temporada/s02e05|S02E05]]); a descrição da empresa mora na página da facção.
 
 ## Nas sessões
 
 Na primeira temporada, o centro aparece na travessia de [[personagens/jogadores/dante|Dante]] vindo de Heywood, no show e na repressão da praça, na Konpeki como certificado de corpe e território neutro, e na praça-museu nomeada pelo taxista ([[sessoes/1a-temporada/s01e04|S01E04]], [[sessoes/1a-temporada/s01e06|S01E06]], [[sessoes/1a-temporada/s01e07|S01E07]], [[sessoes/1a-temporada/s01e08|S01E08]], [[sessoes/1a-temporada/s01e09|S01E09]]).
 
-Na segunda, o bairro vira moradia e trabalho: estágio e rotina dentro da Torre X, Área X e Ala Médica, a Humanity First e o nivelamento, a neutralidade da Konpeki posta à prova e o festival da Praça de Tungstênio se aproximando ([[sessoes/2a-temporada/s02e03|S02E03]], [[sessoes/2a-temporada/s02e04|S02E04]], [[sessoes/2a-temporada/s02e05|S02E05]], [[sessoes/2a-temporada/s02e07|S02E07]], [[sessoes/2a-temporada/s02e21|S02E21]], [[sessoes/2a-temporada/s02e23|S02E23]]).
+Na segunda, o bairro vira moradia e trabalho: estágio e rotina dentro da Torre X, Área X e Ala Médica, a sede da [[faccoes/corps/humanity-first|Humanity First]] e o nivelamento, a neutralidade da Konpeki posta à prova e o festival da Praça de Tungstênio se aproximando ([[sessoes/2a-temporada/s02e03|S02E03]], [[sessoes/2a-temporada/s02e04|S02E04]], [[sessoes/2a-temporada/s02e05|S02E05]], [[sessoes/2a-temporada/s02e07|S02E07]], [[sessoes/2a-temporada/s02e21|S02E21]], [[sessoes/2a-temporada/s02e23|S02E23]]).
 
 ## Tensão com a cidade
 
