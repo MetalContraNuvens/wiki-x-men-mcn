@@ -11,7 +11,7 @@ aliases: []
 ## Ficha rápida
 
 - **Tipo:** gangue territorial, entre os [[faccoes/marginais/index|Marginais]].
-- **Sede:** o Bar "La Catedal", no subsolo de um antigo armazém de cimento da Família Gambetti, em [[locais/heywood|Heywood]]: sede da gangue e território neutro para os moradores do bairro ([[locais/heywood|Heywood]]).
+- **Sede:** o Bar "La Catedal", no subsolo de um antigo armazém de cimento da [[faccoes/marginais/gambetti|Família Gambetti]], em [[locais/heywood|Heywood]]: sede da gangue e território neutro para os moradores do bairro ([[locais/heywood|Heywood]]).
 - **Nome ligado:** Mateo Hernandez, ligado ao coração político da gangue no La Catedal; o papel exato dele não é afirmado no material revelado ([[locais/heywood|Heywood]]).
 - **Cor e símbolo:** nenhuma cor oficial é afirmada em texto. O mural dos Valentinos com coração sagrado aparece na rua de Heywood, e o significado da marca é mais complexo do que Greeze conseguiu ler: característica da gangue da região, sem explicação fechada ([[sessoes/2a-temporada/s02e25|S02E25]]).
 - **Estado da página:** em construção.
@@ -31,7 +31,7 @@ O outro lado dessa ordem é o território neutro: o Bar "La Catedal" recebe os m
 
 ## A sede no Bar "La Catedal"
 
-O coração político dos Valentinos é o Bar "La Catedal", no subsolo de um antigo armazém de cimento da Família Gambetti, os Gambetti da Máfia do Cimento: sede da gangue, território neutro para moradores de Heywood e lugar ligado ao nome de Mateo Hernandez ([[locais/heywood|Heywood]]). A grafia "La Catedal" é a da lore do bairro e fica como está.
+O coração político dos Valentinos é o Bar "La Catedal", no subsolo de um antigo armazém de cimento da [[faccoes/marginais/gambetti|Família Gambetti]], os [[faccoes/marginais/gambetti|Gambetti]] da [[faccoes/marginais/gambetti|Máfia do Cimento]]: sede da gangue, território neutro para moradores de Heywood e lugar ligado ao nome de Mateo Hernandez ([[locais/heywood|Heywood]]). A grafia "La Catedal" é a da lore do bairro e fica como está.
 
 Por fora, é a fachada de tijolo vermelho de Heywood, com o mural dos Valentinos e o coração sagrado na parede e os letreiros em espanhol do bairro; por dentro, descendo para o subsolo do antigo armazém, é onde a gangue se encontra com o bairro sem que o bairro precise ter medo de entrar. O ponto de interesse em si, entre os outros de Heywood, está na página do [[locais/heywood|bairro]]; o papel político do bar mora aqui.
 
@@ -41,7 +41,7 @@ O espanhol predominante é da rua de [[locais/heywood|Heywood]], não jargão da
 
 ## Relações
 
-Com a Família Gambetti, a relação conhecida é a do prédio: o armazém de cimento onde fica o La Catedal era dos Gambetti, a Máfia do Cimento ([[locais/heywood|Heywood]]). Relação atual entre a família e a gangue não é afirmada no material revelado.
+Com a [[faccoes/marginais/gambetti|Família Gambetti]], a relação conhecida é a do prédio: o armazém de cimento onde fica o La Catedal era dos [[faccoes/marginais/gambetti|Gambetti]], a [[faccoes/marginais/gambetti|Máfia do Cimento]] ([[locais/heywood|Heywood]]). Relação atual entre a família e a gangue não é afirmada no material revelado.
 
 Com as outras gangues de território, a relação conhecida é a da frase: [[faccoes/marginais/les-fantomes|Les Fantòmes]] em [[locais/pacifica|Pacífica]], Valentinos em Heywood, [[faccoes/marginais/tyger-claws|Garras de Tigre]] em [[locais/japatown|Japatown]] e a máfia italiana, cada uma dominando o seu bairro, na fala de [[personagens/npcs/tritao|Viktor Hale]] sobre o medo que os trabalhadores do porto têm de qualquer gangue ([[sessoes/2a-temporada/s02e08|S02E08]]). Aliança, guerra ou acordo entre elas não é afirmado.
 

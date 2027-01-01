@@ -33,6 +33,10 @@ Empresa de táxi de alto padrão, segurança durante o trajeto com motoristas de
 
 A escala entre Megacorps, Ascendentes e empresas comuns, e quais corporações citadas ocupam cada posição. [[faccoes/corps/entidades-ascendentes|Página das Entidades Ascendentes]]
 
+### Gambetti
+
+A Família Gambetti, a Máfia do Cimento: família mafiosa italiana rica e dona de construtora, casa em [[locais/north-oak|North Oak]], escritórios em [[locais/heywood|Heywood]] e o antigo armazém hoje sede dos [[faccoes/marginais/valentinos|Valentinos]]. [[faccoes/marginais/gambetti|Página dos Gambetti]]
+
 ### Les Fantòmes
 
 A gangue que manda nas ruas de [[locais/pacifica|Pacífica]], da guerra de informação de Bastien ao comando mais duro de Ives Lorage. [[faccoes/marginais/les-fantomes|Página dos Les Fantòmes]]
