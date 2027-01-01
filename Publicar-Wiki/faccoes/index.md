@@ -69,6 +69,10 @@ Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, de [[locais/heywood|
 
 Saúde armada sob contrato, a equipe que desce do céu na velocidade do seu limite de crédito. Entidade HoldTrust neutra entre as megacorporações, sede em [[locais/medical-row|Medical Row]]. [[faccoes/corps/tti|Página da TTI]]
 
+### Tyger Claws
+
+Os Garras de Tigre de Rick Lee, que disputam o chão da noite de [[locais/japatown|Japatown]] a partir da Boate Hakone. [[faccoes/marginais/tyger-claws|Página das Tyger Claws]]
+
 ### Valentinos
 
 A gangue latina que manda nas ruas de [[locais/heywood|Heywood]], com coração político no Bar "La Catedal", território neutro para os moradores do bairro. [[faccoes/marginais/valentinos|Página dos Valentinos]]

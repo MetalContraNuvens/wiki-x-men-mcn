@@ -38,6 +38,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Salvadores / Sindicato da Orla** — Sindicato dos trabalhadores do [[locais/porto-offshore-e-cinturao-industrial|Porto Offshore]], ligado a [[personagens/npcs/tritao|Viktor Hale]]; os Arpões são seu braço armado humano e os Salvadores, os mutantes que entram em combate. [[faccoes/marginais/salvadores|Salvadores]] [[sessoes/2a-temporada/s02e15|S02E15]]
 - **Scavengers** — Traficantes de orgânicos e glândulas mutantes. [[faccoes/index|Facções]]
 - **Senhor X** — Elias Ward, ligado à X-Corp. [[personagens/npcs/senhor-x|Senhor X]]
+- **Tyger Claws** — Os Garras de Tigre de Rick Lee, gangue territorial que disputa o chão da noite de [[locais/japatown|Japatown]] a partir da Boate Hakone. [[faccoes/marginais/tyger-claws|Tyger Claws]] [[sessoes/2a-temporada/s02e09|S02E09]]
 - **The Echoes** — Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, formada em Heywood. [[faccoes/marginais/the-echoes|The Echoes]]
 - **Torre X** — Torre da X-Corp no Centro Corporativo. [[faccoes/corps/x-corp|X-Corp]]
 - **Valentinos** — Gangue latina que manda nas ruas de [[locais/heywood|Heywood]], com coração político no Bar "La Catedal", território neutro para os moradores do bairro. [[faccoes/marginais/valentinos|Valentinos]] [[sessoes/2a-temporada/s02e08|S02E08]]
