@@ -24,7 +24,7 @@ A Praça de Tungstênio é o palco público do poder: nela acontece o festival d
 
 ## O bairro em 1997
 
-Dentro das torres, o centro é ar-condicionado estéril e silêncio de negócio. Na praça, no fim do dia, trabalhadores e moradores de rua dividem o mesmo granito ([[sessoes/1a-temporada/s01e04|S01E04]]). A praça funciona como museu a céu aberto, com exposição permanente cercada pelos prédios de todas as corporações ([[sessoes/1a-temporada/s01e09|S01E09]]), e a campanha de Richard Night está por todo lugar, entre os neons das corporações ([[sessoes/1a-temporada/s01e07|S01E07]]).
+Dentro das torres, o centro é ar-condicionado estéril e silêncio de negócio. Na praça, no fim do dia, trabalhadores e moradores de rua dividem o mesmo granito ([[sessoes/1a-temporada/s01e04|S01E04]]). A praça funciona como museu a céu aberto, com exposição permanente cercada pelos prédios de todas as corporações ([[sessoes/1a-temporada/s01e09|S01E09]]), e a campanha de Richard Night, prefeito e CEO da [[faccoes/corps/night-corp|Night Corp]], está por todo lugar, entre os neons das corporações ([[sessoes/1a-temporada/s01e07|S01E07]]).
 
 Hospedar-se na Konpeki é certificado de corpe ([[sessoes/1a-temporada/s01e07|S01E07]]). Dentro da Torre X existe rotina de escola e moradia: aulas, refeitório, dormitório e jardim para quem vive e estuda na torre ([[sessoes/2a-temporada/s02e08|S02E08]], [[sessoes/2a-temporada/s02e16|S02E16]]), e estágio de 600 eddies por semana com plano para a família de quem entra ([[sessoes/2a-temporada/s02e03|S02E03]]).
 
