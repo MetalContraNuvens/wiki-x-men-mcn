@@ -12,7 +12,7 @@ As gigantes do petróleo fundiram-se numa só corporação: a **Petrochem**. Mar
 
 - **Tipo:** megacorporação tradicional, entre as que tentam ampliar seu controle dentro de Coronado City. As megacorporações tradicionais tratam mutantes como "Ativos Biológicos" ou "Propriedade Intelectual".
 - **Setor:** petróleo. A cidade é alimentada pelas termoelétricas da Petrochem, principal fonte de energia ([[sessoes/2a-temporada/s02e01|S02E01]]).
-- **Sede:** [[locais/porto-offshore-e-cinturao-industrial|Porto Offshore e Cinturão Industrial]] — manda no papel; quem manda no chão é outra história, no território dos Salvadores.
+- **Sede:** [[locais/porto-offshore-e-cinturao-industrial|Porto Offshore e Cinturão Industrial]] — manda no papel; quem manda no chão é outra história, no território dos [[faccoes/marginais/salvadores|Salvadores]].
 - **Consórcio neutro:** [[faccoes/corps/arasaka|Arasaka]], [[faccoes/corps/militech|Militech]], [[faccoes/corps/biotechnica|Biotechnica]] e Petrochem têm participações iguais, nenhuma manda mais que as outras, no consórcio da [[faccoes/corps/tti|TTI]] e do [[locais/konpeki-plaza|Konpeki Plaza]].
 
 ## Quem aparece ligado

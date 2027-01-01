@@ -35,7 +35,7 @@ Referência central dos termos da campanha. Cada entrada traz uma definição cu
 - **Morlocks** — Mutantes estigmatizados que vivem no subsolo, em esgotos e túneis, ligados a [[personagens/npcs/nobody|Nyx Calder]] (Nobody); operam em mercados cinzas e agoristas. [[faccoes/nomades/morlocks|Morlocks]]
 - **Nobody** — Nyx Calder, ligada aos Morlocks. [[personagens/npcs/nobody|Nobody]]
 - **Propriedade Intelectual** — Como as megacorporações tradicionais tratam os mutantes. [[faccoes/index|Facções]]
-- **Salvadores / Sindicato da Orla** — Sindicato dos trabalhadores do porto industrial, ligado a [[personagens/npcs/tritao|Viktor Hale]]; os Arpões são seu braço armado humano e os Salvadores, os mutantes que entram em combate. [[faccoes/index|Facções]] [[sessoes/2a-temporada/s02e15|S02E15]]
+- **Salvadores / Sindicato da Orla** — Sindicato dos trabalhadores do [[locais/porto-offshore-e-cinturao-industrial|Porto Offshore]], ligado a [[personagens/npcs/tritao|Viktor Hale]]; os Arpões são seu braço armado humano e os Salvadores, os mutantes que entram em combate. [[faccoes/marginais/salvadores|Salvadores]] [[sessoes/2a-temporada/s02e15|S02E15]]
 - **Scavengers** — Traficantes de orgânicos e glândulas mutantes. [[faccoes/index|Facções]]
 - **Senhor X** — Elias Ward, ligado à X-Corp. [[personagens/npcs/senhor-x|Senhor X]]
 - **The Echoes** — Banda de [[personagens/jogadores/alec|Alec O'Neil]], o Eco, formada em Heywood. [[faccoes/marginais/the-echoes|The Echoes]]

@@ -16,11 +16,11 @@ Os **Morlocks**, ligados a Nyx Calder, conhecida como [[personagens/npcs/nobody|
 
 ## Quem são
 
-Sociedade oculta em que se esconder é questão de sobrevivência ([[sessoes/2a-temporada/s02e04|S02E04]]): agoristas que querem existir paralelamente à humanidade, de preferência sem serem notados ([[sessoes/2a-temporada/s02e23|S02E23]]). Na história contada pelo [[personagens/npcs/senhor-x|Senhor X]], após o Massacre de Morro Bay, em 1982, os mutantes se dividiram entre [[faccoes/corps/x-corp|X-Corp]], Morlocks e Salvadores, depois de anos unidos tentando construir uma nação mutante sabotada ([[sessoes/2a-temporada/s02e09|S02E09]]).
+Sociedade oculta em que se esconder é questão de sobrevivência ([[sessoes/2a-temporada/s02e04|S02E04]]): agoristas que querem existir paralelamente à humanidade, de preferência sem serem notados ([[sessoes/2a-temporada/s02e23|S02E23]]). Na história contada pelo [[personagens/npcs/senhor-x|Senhor X]], após o Massacre de Morro Bay, em 1982, os mutantes se dividiram entre [[faccoes/corps/x-corp|X-Corp]], Morlocks e [[faccoes/marginais/salvadores|Salvadores]], depois de anos unidos tentando construir uma nação mutante sabotada ([[sessoes/2a-temporada/s02e09|S02E09]]).
 
 ## Relações
 
-Com a [[faccoes/corps/x-corp|X-Corp]], paz tensa: devolveram Clara a Silas para evitar problemas ([[sessoes/1a-temporada/s01e03|S01E03]]), Nobody nada falou sobre Sofia ([[sessoes/2a-temporada/s02e05|S02E05]]) e a paz com os Morlocks foi declarada prioridade da X-Corp após a missão ([[sessoes/2a-temporada/s02e16|S02E16]]). Com os Salvadores, pacto de não agressão: diante de Nobody, Viktor Hale ordenou o recuo imediato dos seus ([[sessoes/2a-temporada/s02e21|S02E21]]).
+Com a [[faccoes/corps/x-corp|X-Corp]], paz tensa: devolveram Clara a Silas para evitar problemas ([[sessoes/1a-temporada/s01e03|S01E03]]), Nobody nada falou sobre Sofia ([[sessoes/2a-temporada/s02e05|S02E05]]) e a paz com os Morlocks foi declarada prioridade da X-Corp após a missão ([[sessoes/2a-temporada/s02e16|S02E16]]). Com os [[faccoes/marginais/salvadores|Salvadores]], pacto de não agressão: diante de Nobody, Viktor Hale ordenou o recuo imediato dos seus ([[sessoes/2a-temporada/s02e21|S02E21]]).
 
 ## Nas sessões
 

@@ -42,8 +42,8 @@ Na segunda, o bairro vira destino: Nobody reivindica a proteção de Arthur e or
 
 ## Tensão com a cidade
 
-A superfície tem os Morlocks como lenda urbana, poucos corpes sabem deles, e a X-Corp prioriza paz em vez de levar Arthur à força ([[sessoes/2a-temporada/s02e16|S02E16]]). Os Salvadores honram um pacto de não agressão antigo com a matriarca ([[sessoes/2a-temporada/s02e21|S02E21]]). O Subsolo sobrevive sendo invisível: aparecer é confrontar, e os Morlocks evitam o confronto ([[sessoes/2a-temporada/s02e19|S02E19]]).
+A superfície tem os Morlocks como lenda urbana, poucos corpes sabem deles, e a X-Corp prioriza paz em vez de levar Arthur à força ([[sessoes/2a-temporada/s02e16|S02E16]]). Os [[faccoes/marginais/salvadores|Salvadores]] do [[locais/porto-offshore-e-cinturao-industrial|Porto Offshore]] honram um pacto de não agressão antigo com a matriarca: o porto e o Subsolo são dois territórios mutantes que não se invadem ([[sessoes/2a-temporada/s02e21|S02E21]]). O Subsolo sobrevive sendo invisível: aparecer é confrontar, e os Morlocks evitam o confronto ([[sessoes/2a-temporada/s02e19|S02E19]]).
 
 ## Navegação
 
-[[locais/index|Locais]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
+[[locais/index|Locais]] · [[faccoes/nomades/morlocks|Morlocks]] · [[faccoes/marginais/salvadores|Salvadores]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]

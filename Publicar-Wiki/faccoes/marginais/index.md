@@ -10,3 +10,4 @@ Grupos marginais com página própria.
 - [[faccoes/marginais/the-echoes|The Echoes]]
 - [[faccoes/marginais/inquisidores|Inquisidores]]
 - [[faccoes/marginais/les-fantomes|Les Fantòmes]]
+- [[faccoes/marginais/salvadores|Salvadores / Sindicato da Orla]]
