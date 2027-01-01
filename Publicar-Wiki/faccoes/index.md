@@ -33,6 +33,10 @@ Empresa de táxi de alto padrão, segurança durante o trajeto com motoristas de
 
 A escala entre Megacorps, Ascendentes e empresas comuns, e quais corporações citadas ocupam cada posição. [[faccoes/corps/entidades-ascendentes|Página das Entidades Ascendentes]]
 
+### Les Fantòmes
+
+A gangue que manda nas ruas de [[locais/pacifica|Pacífica]], da guerra de informação de Bastien ao comando mais duro de Ives Lorage. [[faccoes/marginais/les-fantomes|Página dos Les Fantòmes]]
+
 ### Humanity First
 
 Ligada a [[personagens/jogadores/phoenix|Phoenix Wright Morgan]]. Corporação biotecnológica emergente voltada à vanguarda e à regeneração.

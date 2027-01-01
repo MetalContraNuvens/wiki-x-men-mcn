@@ -6,7 +6,7 @@ aliases: []
 
 ![Vista panorâmica de Pacífica ao entardecer: cerca de dez complexos de resorts e shoppings ocupados como favela vertical sob neon magenta, a costa do Pacífico à esquerda, a Feira Noturna e a quadra do CET entre os prédios, e Coronado City distante ao norte, colada no porto](../imagens/locais/pacifica/panoramica-pacifica.jpg)
 
-Pacífica é a diáspora haitiana de [[cenario|Coronado City]]: uma mancha de concreto inacabado e neon magenta, favela vertical autogovernada e território de Les Fantòmes. Geograficamente isolada, é tratada como zona de risco pela NCPD, que raramente cruza suas fronteiras.
+Pacífica é a diáspora haitiana de [[cenario|Coronado City]]: uma mancha de concreto inacabado e neon magenta, favela vertical autogovernada e território dos [[faccoes/marginais/les-fantomes|Les Fantòmes]]. Geograficamente isolada, é tratada como zona de risco pela NCPD, que raramente cruza suas fronteiras.
 
 ## Geografia
 
@@ -24,7 +24,7 @@ Pacífica não tem prefeito, delegacia nem dono único. Quem segura o bairro sã
 
 [[personagens/npcs/jean-baptiste-wayland|Jean-Baptiste Wayland]], o Hougan do Concreto, é a liderança espiritual e comunitária: foi ele quem organizou a comunidade para manter a escola aberta depois do corte do projeto, e é a palavra dele que a diáspora escuta quando o assunto é o bairro inteiro ([[sessoes/1a-temporada/s01e01|S01E01]], [[sessoes/2a-temporada/s02e25|S02E25]]).
 
-Nas ruas, quem manda são os Les Fantòmes, e hoje quem comanda os Les Fantòmes é [[personagens/npcs/ives-lorage|Ives Lorage]], o Chumbo. Ives assumiu a gangue depois do tiro que derrubou [[personagens/npcs/bastien-valois|Bastien]], o Phanton, e o comando dele é mais duro que o do antecessor: tiroteios em plena luz do dia e jovens do bairro sumindo das salas do CET para as fileiras da gangue já são assunto corrente em Pacífica ([[sessoes/1a-temporada/s01e04|S01E04]], [[sessoes/2a-temporada/s02e25|S02E25]]).
+Nas ruas, quem manda são os [[faccoes/marginais/les-fantomes|Les Fantòmes]], e hoje quem comanda a gangue é [[personagens/npcs/ives-lorage|Ives Lorage]], o Chumbo. Ives assumiu a gangue depois do tiro que derrubou [[personagens/npcs/bastien-valois|Bastien]], o Phanton, e o comando dele é mais duro que o do antecessor: tiroteios em plena luz do dia e jovens do bairro sumindo das salas do CET para as fileiras da gangue já são assunto corrente em Pacífica ([[sessoes/1a-temporada/s01e04|S01E04]], [[sessoes/2a-temporada/s02e25|S02E25]]).
 
 Bastien está ausente. Depois do coma, ele se recupera na ala médica da Torre X, onde o [[gene-x|Gene X]] latente dele despertou como manipulação de sombras. Para o bairro, o Phanton é uma ausência que pesa: o líder que trocou os assaltos braçais pela guerra de informação não está mais em Pacífica, e o vácuo dele é o espaço onde Ives manda ([[sessoes/2a-temporada/s02e15|S02E15]], [[sessoes/2a-temporada/s02e20|S02E20]]).
 
@@ -38,13 +38,13 @@ Pacífica é o coração da resistência cultural haitiana na cidade: o dialeto 
 
 ### Soberania digital
 
-A independência de Pacífica também é digital. Os Les Fantòmes rodam sistema operacional próprio, feito por eles, nos computadores da gangue — foi num notebook pichado com esse sistema que Bastien mostrou a [[personagens/jogadores/nala|Nala]] como a gangue pagava fiança hackeando sem o pagador perceber ([[sessoes/1a-temporada/s01e01|S01E01]]). Sob Bastien, a gangue saiu dos assaltos braçais para a guerra de informação, a clonagem de credenciais e a extorsão cibernética ([[sessoes/1a-temporada/s01e04|S01E04]]). É a mesma lógica dos gatos de eletricidade aplicada à rede: se a corporação não fornece, Pacífica faz o seu e não pede licença.
+A independência de Pacífica também é digital: os [[faccoes/marginais/les-fantomes|Les Fantòmes]] rodam sistema operacional próprio nos computadores da gangue, a mesma lógica dos gatos de eletricidade aplicada à rede — se a corporação não fornece, Pacífica faz o seu e não pede licença. O detalhe dessa atuação mora na página da gangue.
 
 ## Pontos de interesse
 
 ### Feira Noturna
 
-O coração econômico do bairro. Barracas de roupa, comida, eletrônica remendada e o que mais a economia cinza movimentar, sob luz magenta e lâmpadas penduradas. É na feira que os Les Fantòmes convenceram os feirantes a trocar a "proteção" da polícia pela deles ([[sessoes/1a-temporada/s01e01|S01E01]]).
+O coração econômico do bairro. Barracas de roupa, comida, eletrônica remendada e o que mais a economia cinza movimentar, sob luz magenta e lâmpadas penduradas. É na feira que os [[faccoes/marginais/les-fantomes|Les Fantòmes]] convenceram os feirantes a trocar a "proteção" da polícia pela deles ([[sessoes/1a-temporada/s01e01|S01E01]]).
 
 ![Feira Noturna de Pacífica](../imagens/locais/pacifica/feira-noturna.jpg)
 
@@ -60,7 +60,7 @@ O epicentro social é o Centro Educacional Toussaint, o CET: uma escola de ponta
 
 ### O parque abandonado
 
-O parque de diversões desativado na costa, com a roda-gigante enferrujada, foi ocupado pelos Les Fantòmes e reacendido pela gangue: luzes religadas, itens devolvidos à comunidade e cerca de cinquenta membros reunidos na noite em que Bastien apresentou Nala a todos ([[sessoes/1a-temporada/s01e02|S01E02]]). É também o lugar do tiro que mudou o comando do bairro.
+O parque de diversões desativado na costa, com a roda-gigante enferrujada, foi ocupado pelos [[faccoes/marginais/les-fantomes|Les Fantòmes]] e reacendido pela gangue: luzes religadas, itens devolvidos à comunidade e cerca de cinquenta membros reunidos na noite em que Bastien apresentou Nala a todos ([[sessoes/1a-temporada/s01e02|S01E02]]). É também o lugar do tiro que mudou o comando do bairro.
 
 ## O atentado
 
