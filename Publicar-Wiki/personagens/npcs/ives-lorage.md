@@ -4,7 +4,7 @@ description: Ives Lorage, o Chumbo, comando atual dos Les Fantòmes de Pacífica
 aliases: []
 ---
 
-![Ives Lorage, o Chumbo, homem negro musculoso de dreadlocks longos com anéis de cobre e fios neon magenta, tatuagens geométricas no braço e no pescoço e colete jeans surrado, ao lado da moto estilizada com caveira púrpura e coldre de espingarda de cano curto, na rua da Feira Noturna de Pacífica sob neon magenta](../../imagens/personagens/npcs/ives-lorage/ives-moto-pacifica.jpg)
+![Ives Lorage, o Chumbo, homem negro musculoso de dreadlocks longos com anéis de cobre e fios neon magenta, tatuagens geométricas no braço e no pescoço e colete jeans surrado, montado num motão cruiser pesado com contas e búzios no guidão, vevê roxo no tanque, alforge com vevê, boneco pendurado e coldre lateral com espingarda de cano curto, na rua da Feira Noturna de Pacífica sob neon magenta](../../imagens/personagens/npcs/ives-lorage/ives-moto-pacifica.jpg)
 
 Ives Lorage, conhecido como **Chumbo**, é o comando atual dos [[faccoes/marginais/les-fantomes|Les Fantòmes]] de [[locais/pacifica|Pacífica]], desde o tiro que derrubou [[personagens/npcs/bastien-valois|Bastien Valois]], o Phanton ([[sessoes/1a-temporada/s01e04|S01E04]]).
 
