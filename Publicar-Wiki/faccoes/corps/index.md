@@ -26,7 +26,7 @@ Empresa de táxi de alto padrão, segurança e transporte no mesmo serviço: mot
 
 ### [[faccoes/corps/entidades-ascendentes|Entidades Ascendentes]]
 
-Nem toda corporação pesa o mesmo. Esta página explica a escala corporativa de Coronado City em três degraus: as Megacorps no topo; as Corporações Ascendentes, de segundo escalão, preenchendo os nichos infraestruturais ou estéticos que as Megacorps deixam de lado — como a Delamain Transit, a Velvet Overclock, a Ouroboros Reclamation, a Gallo Independent e a [[faccoes/corps/humanity-first|Humanity First]]. Ascendente é a corporação que potencialmente pode crescer até virar megacorp ou ser absorvida por uma antes disso, como a Delamain. Abaixo delas ficam as empresas comuns.
+Nem toda corporação pesa o mesmo. Esta página explica a escala corporativa de Coronado City em três degraus: as Megacorps no topo; as Corporações Ascendentes, de segundo escalão, preenchendo os nichos infraestruturais ou estéticos que as Megacorps deixam de lado — como a Delamain Transit, a Velvet Overclock, a [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]], a Gallo Independent e a [[faccoes/corps/humanity-first|Humanity First]]. Ascendente é a corporação que potencialmente pode crescer até virar megacorp ou ser absorvida por uma antes disso, como a Delamain. Abaixo delas ficam as empresas comuns.
 
 ### [[faccoes/corps/humanity-first|Humanity First]]
 
@@ -43,6 +43,10 @@ Concentra a indústria bélica e também os veículos e a aeronáutica e aeroesp
 ### [[faccoes/corps/petrochem|Petrochem]]
 
 As gigantes do petróleo fundiram-se numa só corporação: a Petrochem. Uma marca petrolífera antiga citada na cidade é, neste cenário, parte desse grupo.
+
+### [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]]
+
+Corporação ascendente de reciclagem pesada e recuperação de metais raros nas bordas da Fronteira Leste, lucrando com o descarte da civilização e antagonizando os clãs nômades como os [[faccoes/nomades/aldecaldos|Aldecaldos]]. Sede e liderança não afirmadas no material revelado.
 
 ### [[faccoes/corps/night-corp|Night Corp]]
 

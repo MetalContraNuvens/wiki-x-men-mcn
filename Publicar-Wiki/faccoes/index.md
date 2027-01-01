@@ -11,7 +11,7 @@ aliases:
 
 ### Aldecaldos
 
-Clã nômade, entre os clãs antagonizados pela Ouroboros Reclamation nas bordas da Fronteira Leste. [[faccoes/nomades/aldecaldos|Página dos Aldecaldos]]
+Clã nômade, entre os clãs antagonizados pela [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]] nas bordas da Fronteira Leste. [[faccoes/nomades/aldecaldos|Página dos Aldecaldos]]
 
 ### Arasaka
 
@@ -56,6 +56,10 @@ Ligados a Nyx Calder, conhecida como [[personagens/npcs/nobody|Nobody]]. Mutante
 ### Night Corp
 
 A corporação fundadora e de infraestrutura de Coronado City, empresa de Richard Night, CEO e prefeito, dona do maior hospital da cidade em [[locais/medical-row|Medical Row]]. [[faccoes/corps/night-corp|Página da Night Corp]]
+
+### Ouroboros Reclamation
+
+A corporação ascendente de reciclagem pesada e recuperação de metais raros nas bordas da Fronteira Leste, que lucra com o descarte da civilização e antagoniza os clãs nômades como os [[faccoes/nomades/aldecaldos|Aldecaldos]]; sede e liderança não afirmadas. [[faccoes/corps/ouroboros-reclamation|Página da Ouroboros Reclamation]]
 
 ### Petrochem
 
