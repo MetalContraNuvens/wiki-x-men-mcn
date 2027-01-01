@@ -22,7 +22,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 - [[personagens/jogadores/nala|Nala]] aceita estágio na [[faccoes/corps/x-corp|X-Corp]] (bolsa, Trauma Team Silver, alojamento) para ajudar a família e garantir tratamento a Zuri; a proposta é feita pela [[personagens/npcs/mimica|Dra. Simone Laveau]].
 - [[personagens/jogadores/mael|Mael]] treina com [[personagens/npcs/tritao|Viktor Hale]] nas Terras Baldias: levita e invoca chuva pela primeira vez.
-- Mael recusa a proposta da X-Corp e fica no [[faccoes/index|Sindicato da Orla]]; Nala aceita pelo bem da família.
+- Mael recusa a proposta da X-Corp e fica no [[faccoes/marginais/salvadores|Sindicato da Orla]]; Nala aceita pelo bem da família.
 
 ### [[sessoes/2a-temporada/s02e04|S02E04 - Entre as Ruínas da Normalidade]] — 23/06/2026
 
@@ -112,7 +112,7 @@ Acontecimentos da campanha em ordem cronológica **dentro da história**. A hist
 
 ### [[sessoes/2a-temporada/s02e21|S02E21 - Trégua nas Terras Baldias]] — 30/10/2026
 
-- Mael e os Salvadores interceptam um comboio nas Terras Baldias após o sepultamento do filho de [[personagens/npcs/jade|Jade]].
+- Mael e os [[faccoes/marginais/salvadores|Salvadores]] interceptam um comboio nas Terras Baldias após o sepultamento do filho de [[personagens/npcs/jade|Jade]].
 - Marianne e Nobody resgatam vítimas de tráfico humano e a mutante [[personagens/npcs/elastic-girl|Lin Mei]]; Viktor Hale recua diante da autoridade de Nobody (trégua histórica).
 - Nobody revela a Marianne a natureza de seu dom (invisível, intangível, esquecida) e as duas se abraçam.
 

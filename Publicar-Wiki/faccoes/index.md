@@ -59,7 +59,7 @@ Megacorporação entre as que tentam ampliar seu controle dentro de Coronado Cit
 
 ### Salvadores / Sindicato da Orla
 
-Ligados a [[personagens/npcs/tritao|Viktor Hale]], com base no [[locais/porto-offshore-e-cinturao-industrial|porto industrial]]: trabalhadores sindicalizados na base, Arpões como braço armado humano pago pelo sindicato e Salvadores como os mutantes que entram em combate ([[sessoes/2a-temporada/s02e15|S02E15]]).
+O sindicato da Orla de [[personagens/npcs/tritao|Viktor Hale]], com base nos galpões do [[locais/porto-offshore-e-cinturao-industrial|Porto Offshore]]: quem trabalha no porto, quem guarda o porto e quem luta por ele. [[faccoes/marginais/salvadores|Página dos Salvadores]]
 
 ### The Echoes
 

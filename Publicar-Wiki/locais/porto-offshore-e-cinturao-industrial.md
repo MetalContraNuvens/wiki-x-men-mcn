@@ -6,7 +6,7 @@ aliases: []
 
 ![Panorâmica do Porto Offshore e do Cinturão Industrial: navio e guindastes colossais nas docas, galpões e muros com murais no meio, instalação cercada e iluminada atrás e a cidade ao longe, sob névoa esverdeada](../imagens/locais/porto-offshore-e-cinturao-industrial/panoramica-porto-offshore.jpg)
 
-O **Porto Offshore e o Cinturão Industrial** são a artéria energética de [[cenario|Coronado City]]: a região onde a névoa tóxica gruda na roupa, o odor de combustível nunca sai do ar e guindastes colossais recortam o céu sobre as docas. É aqui que fica a sede da [[faccoes/corps/petrochem|Petrochem]] e é este o território dos [[faccoes/index#salvadores--sindicato-da-orla|Salvadores]], o sindicato da Orla.
+O **Porto Offshore e o Cinturão Industrial** são a artéria energética de [[cenario|Coronado City]]: a região onde a névoa tóxica gruda na roupa, o odor de combustível nunca sai do ar e guindastes colossais recortam o céu sobre as docas. É aqui que fica a sede da [[faccoes/corps/petrochem|Petrochem]] e é este o território dos [[faccoes/marginais/salvadores|Salvadores]], o sindicato da Orla.
 
 São dois lugares ligados e diferentes. Na água, o porto offshore trabalha: navios, contêineres, galpões e turnos que não param enquanto a cidade dorme. Atrás dele, o cinturão industrial range: fábricas e galpões de logística, muitos falidos ou abandonados, muros cobertos de arte e ruas onde o ônibus nem sempre para. Quem chega pela primeira vez sente os dois ao mesmo tempo — a máquina que alimenta a metrópole e a ferrugem que ela deixou para trás.
 
@@ -20,9 +20,7 @@ No cinturão, o ritmo é outro. Prédios enferrujados e fábricas abandonadas di
 
 ## Quem manda hoje
 
-A [[faccoes/corps/petrochem|Petrochem]] manda no papel: é a megacorporação do petróleo, sediada aqui, tentando ampliar seu controle dentro de Coronado City como as outras megacorps. Quem manda no chão é outra história. Os [[faccoes/index#salvadores--sindicato-da-orla|Salvadores / Sindicato da Orla]], ligados a [[personagens/npcs/tritao|Viktor Hale]], são a força do porto: trabalhadores sindicalizados na base, os Arpões como braço armado pago pelo sindicato e os próprios Salvadores como os mutantes que entram em combate pela causa ([[sessoes/2a-temporada/s02e15|S02E15]]).
-
-E o sindicato vai muito além do porto, pelo menos é o que Mael foi percebendo: relatos chegam por vigilantes de hospital, paramédicos de estrada e trabalhadores de outros bairros, trazendo notícia de acidente, de morte e de mutante em apuros ([[sessoes/2a-temporada/s02e08|S02E08]], [[sessoes/2a-temporada/s02e15|S02E15]]). Quanto dessa rede é fato e quanto é boato que cresce na névoa, ninguém explicou a Mael ainda — e a página também não explica.
+A [[faccoes/corps/petrochem|Petrochem]] manda no papel: é a megacorporação do petróleo, sediada aqui, tentando ampliar seu controle dentro de Coronado City como as outras megacorps. Quem manda no chão é outra história: os [[faccoes/marginais/salvadores|Salvadores / Sindicato da Orla]], de [[personagens/npcs/tritao|Viktor Hale]], são a força de quem trabalha no porto, e a estrutura do sindicato — base, Arpões e mutantes em combate, com a rede de relatos que parece ir além do porto — mora na [[faccoes/marginais/salvadores|página da facção]].
 
 ## O bairro em 1997
 
@@ -31,7 +29,7 @@ Em 1997 o porto não para e o cinturão apodrece. A máquina que alimenta a metr
 ## Pontos de interesse
 
 - **Sede da [[faccoes/corps/petrochem|Petrochem]]** — A corporação do petróleo tem sua sede na região, cercada e iluminada no meio da névoa, em contraste com o cinturão ao redor. O que acontece dentro dela não é assunto público.
-- **Galpões do sindicato da Orla** — Na zona portuária, fora das vistas dos seguranças externos, os galpões onde os trabalhadores tratam Viktor Hale como líder e onde Mael foi recebido, alimentado e treinado ([[sessoes/1a-temporada/s01e06|S01E06]], [[sessoes/1a-temporada/s01e10|S01E10]]).
+- **Galpões do [[faccoes/marginais/salvadores|sindicato da Orla]]** — Na zona portuária, fora das vistas dos seguranças externos, os galpões onde os trabalhadores tratam Viktor Hale como líder e onde Mael foi recebido, alimentado e treinado ([[sessoes/1a-temporada/s01e06|S01E06]], [[sessoes/1a-temporada/s01e10|S01E10]]).
 - **Estômago da Baleia** — Área subterrânea parcialmente inundada do porto offshore, a que Viktor guiou Mael pelos galpões: corredores e salas onde a água do mar entrou, lutas clandestinas e refúgio para conversa que não pode ser ouvida na superfície ([[sessoes/2a-temporada/s02e08|S02E08]], [[sessoes/2a-temporada/s02e15|S02E15]], [[sessoes/2a-temporada/s02e21|S02E21]]).
 - **Ateliê da Croma** — O estúdio de [[personagens/jogadores/marianne|Marianne Calder]] no cinturão industrial, num prédio cercado pelos murais que ela mesma pintou; é dela a maior parte da arte nos muros da região ([[sessoes/1a-temporada/s01e05|S01E05]], [[sessoes/2a-temporada/s02e07|S02E07]]).
 - **Galpão de logística falido** — Onde Ethan mantém escritório no mezanino, entre prédios enferrujados e grafites do cinturão ([[sessoes/1a-temporada/s01e05|S01E05]]).
@@ -42,7 +40,7 @@ Em 1997 o porto não para e o cinturão apodrece. A máquina que alimenta a metr
 
 É no cinturão que Ethan recebe a repórter Maya Vence e que Marianne, a Croma, encerra a entrevista no ateliê ([[sessoes/1a-temporada/s01e05|S01E05]]); é num galpão do cinturão que acontece o leilão de arte para figurões do alto escalão ([[sessoes/1a-temporada/s01e09|S01E09]]). Na zona portuária, Viktor acolhe Mael no sindicato ([[sessoes/1a-temporada/s01e06|S01E06]]) e o treina no terraço de um prédio diante dos galpões do porto ([[sessoes/1a-temporada/s01e10|S01E10]]).
 
-Na segunda temporada, [[personagens/jogadores/dante|Dante]] é atacado por mendigos no cinturão industrial, onde o ônibus não para ([[sessoes/2a-temporada/s02e02|S02E02]]). Mael recusa a proposta da [[faccoes/corps/x-corp|X-Corp]] e escolhe ficar com o Sindicato da Orla ([[sessoes/2a-temporada/s02e03|S02E03]]), conhece o Estômago da Baleia e treina no mar, longe dos satélites corporativos ([[sessoes/2a-temporada/s02e08|S02E08]]), volta do treinamento para ouvir os relatos dos trabalhadores no porto secreto ([[sessoes/2a-temporada/s02e15|S02E15]]) e escuta, no refúgio do Estômago da Baleia, a repulsa de Viktor pela jogada política do prefeito ([[sessoes/2a-temporada/s02e21|S02E21]]). A arte de Elis também já estava nos muros do cinturão antes de ela descer ao subsolo ([[sessoes/2a-temporada/s02e21|S02E21]]).
+Na segunda temporada, [[personagens/jogadores/dante|Dante]] é atacado por mendigos no cinturão industrial, onde o ônibus não para ([[sessoes/2a-temporada/s02e02|S02E02]]). Mael recusa a proposta da [[faccoes/corps/x-corp|X-Corp]] e escolhe ficar com o [[faccoes/marginais/salvadores|Sindicato da Orla]] ([[sessoes/2a-temporada/s02e03|S02E03]]), conhece o Estômago da Baleia e treina no mar, longe dos satélites corporativos ([[sessoes/2a-temporada/s02e08|S02E08]]), volta do treinamento para ouvir os relatos dos trabalhadores no porto secreto ([[sessoes/2a-temporada/s02e15|S02E15]]) e escuta, no refúgio do Estômago da Baleia, a repulsa de Viktor pela jogada política do prefeito ([[sessoes/2a-temporada/s02e21|S02E21]]). A arte de Elis também já estava nos muros do cinturão antes de ela descer ao subsolo ([[sessoes/2a-temporada/s02e21|S02E21]]).
 
 ## Tensão com a cidade
 
@@ -50,4 +48,4 @@ O que a cidade faz no dia em que a artéria energética parar — quem apaga pri
 
 ## Navegação
 
-[[locais/index|Locais]] · [[cenario|Cenário]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
+[[locais/index|Locais]] · [[cenario|Cenário]] · [[faccoes/marginais/salvadores|Salvadores]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
