@@ -30,4 +30,6 @@ Navios de carga gigantescos com o logo da Petrochem abastecem a cidade pelo mar 
 [[faccoes/corps/index|Corps]] · [[locais/porto-offshore-e-cinturao-industrial|Porto Offshore e Cinturão Industrial]] · [[locais/konpeki-plaza|Konpeki Plaza]] · [[faccoes/corps/tti|TTI]] · [[glossario|Glossário]]
 
 > [!note]- Lore
+> A Petrochem é a artéria energética da metrópole, mas a origem dessa artéria ninguém conta. As fusões que engoliram as gigantes do petróleo e os acordos que sustentam o monopólio seguem enterrados nos arquivos da corporação.
+>
 > ![Lore secreta](../../imagens/secreto/secreto-petrochem.jpg)

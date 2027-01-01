@@ -31,4 +31,6 @@ Arasaka e Militech são a força militar da cidade, com exércitos privados de v
 [[faccoes/corps/index|Corps]] · [[locais/konpeki-plaza|Konpeki Plaza]] · [[faccoes/corps/tti|TTI]] · [[glossario|Glossário]]
 
 > [!note]- Lore
+> A Militech mostra soldados, veículos e fronteiras guardadas; não mostra a própria história. Como a indústria bélica se concentrou numa só corporação e quem comanda esse arsenal por dentro é assunto classificado, longe de qualquer registro público.
+>
 > ![Lore secreta](../../imagens/secreto/secreto-militech.jpg)

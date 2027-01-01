@@ -32,4 +32,6 @@ O Projeto Pacífica nasceu da Coronado Partnership — Arasaka, Petrochem e EBM 
 [[faccoes/corps/index|Corps]] · [[locais/japatown|Japatown]] · [[locais/konpeki-plaza|Konpeki Plaza]] · [[faccoes/corps/tti|TTI]] · [[glossario|Glossário]]
 
 > [!note]- Lore
+> O que se conhece da Arasaka é a fachada: torres, contratos e segurança perene. Como tantas empresas orientais se tornaram uma só megacorporação, quem decide por trás dela e o que ela guarda dos próprios primórdios permanece fora do alcance público, sob sigilo corporativo.
+>
 > ![Lore secreta](../../imagens/secreto/secreto-arasaka.jpg)

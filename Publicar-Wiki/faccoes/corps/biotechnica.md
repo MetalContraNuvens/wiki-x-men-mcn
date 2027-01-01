@@ -33,4 +33,6 @@ Além da sede, fazendas industriais com cercas eletrificadas e estufas fazem fro
 [[faccoes/corps/index|Corps]] · [[locais/medical-row|Medical Row]] · [[faccoes/corps/tti|TTI]] · [[locais/konpeki-plaza|Konpeki Plaza]] · [[glossario|Glossário]]
 
 > [!note]- Lore
+> Dos laboratórios da Biotechnica só se vê o que ela deixa ver. A origem da fusão das farmacêuticas, os arquivos dos primeiros experimentos e o que nunca saiu dos recintos de contenção continuam guardados sob sigilo absoluto.
+>
 > ![Lore secreta](../../imagens/secreto/secreto-biotechnica.jpg)

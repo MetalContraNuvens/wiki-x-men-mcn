@@ -27,4 +27,6 @@ Na [[sessoes/1a-temporada/s01e11|S01E11]], Sofia foge do castigo e se mistura à
 [[faccoes/nomades/index|Nômades]] · [[faccoes/corps/ouroboros-reclamation|Ouroboros Reclamation]] · [[faccoes/nomades/morlocks|Morlocks]] · [[faccoes/index|Facções]] · [[glossario|Glossário]]
 
 > [!note]- Lore
+> Clã nômade não guarda arquivo, guarda memória, e a dos Aldecaldos não se conta a estranhos. De onde a família veio, o que a pôs na estrada e o que ela carrega do passado é história que só circula em volta da fogueira do acampamento.
+>
 > ![Lore secreta](../../imagens/secreto/secreto-nomades.jpg)

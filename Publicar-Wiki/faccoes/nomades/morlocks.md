@@ -31,4 +31,6 @@ Acolhem [[personagens/jogadores/sofia|Sofia]] no ferro-velho e orientam a fuga d
 [[faccoes/nomades/index|Nômades]] · [[faccoes/nomades/aldecaldos|Aldecaldos]] · [[locais/subsolo|Subsolo]] · [[personagens/npcs/nobody|Nobody]] · [[glossario|Glossário]]
 
 > [!note]- Lore
+> Os Morlocks são os invisíveis, e a invisibilidade começa na própria origem. Como essa comunidade se formou nos túneis, quem a reuniu e o que ela esconde do mundo da superfície continua sem resposta fora do Subsolo.
+>
 > ![Lore secreta](../../imagens/secreto/secreto-morlocks.jpg)
