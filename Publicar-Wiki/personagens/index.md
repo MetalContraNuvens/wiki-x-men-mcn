@@ -33,6 +33,7 @@ Personagens não jogadores com página na wiki.
 - [[personagens/npcs/julian-vane|Julian Vane]]
 - [[personagens/npcs/mimica|Mímica]]
 - [[personagens/npcs/nobody|Nobody]]
+- [[personagens/npcs/ogro|Ogro]]
 - [[personagens/npcs/otto|Otto]]
 - [[personagens/npcs/santorua|Santorua]]
 - [[personagens/npcs/senhor-x|Senhor X]]
