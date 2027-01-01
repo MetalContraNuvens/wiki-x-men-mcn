@@ -19,7 +19,7 @@ Locais de [[cenario|Coronado City]] que aparecem nas sessões publicadas ou nos 
 - **Medical Row** — Centro de pesquisa avançada, farmacêutica e biotecnologia; sede da [[faccoes/corps/biotechnica|Biotechnica]] e da Trauma Team International, com atuação agressiva dos [[faccoes/index|Scavengers]]. Fontes: Dossiê Regiões; [[glossario|Glossário]].
 - **Northside (Distrito Industrial Antigo)** — Região de asfalto rachado, galpões e canteiros de obras inacabados; território da Família Gambetti (Máfia do Cimento). Fontes: Dossiê Regiões; Bairro - Heywood.
 - **Parkview Tower** — Zona de luxo extremo e segurança privada de elite; sede da Night International e residência oficial de [[cenario|Richard Night]]. Fontes: Dossiê Regiões.
-- **Subsolo (Esgotos e Redes de Túneis)** — Labirinto de esgotos, fiação e túneis de manutenção; mundo analógico desconectado dos bancos de dados da superfície e território soberano dos [[faccoes/nomades/morlocks|Morlocks]]. Fontes: [[sessoes/2a-temporada/s02e18|S02E18]]; [[sessoes/2a-temporada/s02e19|S02E19]]; [[sessoes/2a-temporada/s02e20|S02E20]]; [[sessoes/2a-temporada/s02e21|S02E21]]; Dossiê Regiões; [[glossario|Glossário]].
+- **[[locais/subsolo|Subsolo (Esgotos e Redes de Túneis)]]** — Labirinto de esgotos, fiação e túneis de manutenção; mundo analógico desconectado dos bancos de dados da superfície e território soberano dos [[faccoes/nomades/morlocks|Morlocks]]. Fontes: [[sessoes/2a-temporada/s02e18|S02E18]]; [[sessoes/2a-temporada/s02e19|S02E19]]; [[sessoes/2a-temporada/s02e20|S02E20]]; [[sessoes/2a-temporada/s02e21|S02E21]]; Dossiê Regiões; [[glossario|Glossário]].
 
 ## Prédios e instalações
 
