@@ -51,7 +51,7 @@ Megacorporação entre as que tentam ampliar seu controle dentro de Coronado Cit
 
 ### Salvadores / Sindicato da Orla
 
-Ligados a [[personagens/npcs/tritao|Viktor Hale]]. Facção armada e de resistência com controle energético e hídrico e base no porto industrial. Chamam-se “Irmãos de sangue” e “A espécie soberana”.
+Ligados a [[personagens/npcs/tritao|Viktor Hale]], com base no [[locais/porto-offshore-e-cinturao-industrial|porto industrial]]: trabalhadores sindicalizados na base, Arpões como braço armado humano pago pelo sindicato e Salvadores como os mutantes que entram em combate ([[sessoes/2a-temporada/s02e15|S02E15]]).
 
 ### The Echoes
 
