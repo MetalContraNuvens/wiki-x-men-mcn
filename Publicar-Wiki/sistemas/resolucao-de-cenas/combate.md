@@ -304,6 +304,13 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 >   - **-3 GS:** Você arremessa o alvo a 2 metros de distância para cada 6 nos Dados Válidos (-1m para cada 2 graduações em Atletismo+Vigor do alvo).
 >   - **-4 GS:** O alvo cai de mau jeito e sofre 1 [[#barra-de-ferimentos-1x-vigor|Ferimento]] ou 1 [[sistemas/resolucao-de-cenas/combate#barra-de-lesões-vigor-1|Lesão]] imediata.
 >
+> ### 🎯 <span id="supressão"></span>SUPRESSÃO
+>
+> _Você faz fogo de cobertura sobre uma área e obriga quem está nela a se proteger._
+>
+> - **Custo:** [[#economia-de-ações-por-rodada|Ação Primária]] de Foco.
+> - **Efeito:** Quando você faz fogo de cobertura sobre uma área para distrair quem está nela, você rola o seu ataque uma vez e compara o resultado com a [[sistemas/resolucao-de-cenas/atributos-e-especialidades#vontade|Coragem]] passiva de cada personagem em cena. Quem tem Coragem passiva menor que o seu resultado busca cobertura ou fica atrás da cobertura onde já está. O dano é ilustrativo e interpretativo: o narrador decide os efeitos no cenário. Para personagem sem ficha, o narrador estima a Coragem passiva pela [[sistemas/resolucao-de-cenas/atributos-e-especialidades#vontade|Vontade]]: Vontade 3 vale 12, e o público geral e muitas crianças tendem a Vontade 2, Coragem passiva 8.
+>
 > ### 🎯 DISTRAIR
 >
 > _Você joga poeira ou um pano no rosto do oponente e quebra o ritmo dele._
@@ -531,7 +538,6 @@ Combate se resolve por tipo de ação, nesta ordem: [[#definições-de-escala-te
 > - **Terreno Superior / Inferior:** +1B / -1B no teste de Luta (não afeta Pontaria).
 > - **Distância de Pontaria:** Curta, Média e Longa são categorias do ataque, pelo Alcance da arma — A0 Curta, A1 Média, A2 Longa. O que a distância faz no seu tiro, inclusive o redutor de ataque pelos metros até o alvo, está na [[sistemas/resolucao-de-cenas/armas#relação-de-alcance|Relação de Alcance]] em Armas.
 > - **Ricochete:** Você usa a manobra de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Disparo]] e Arremesso para atingir o alvo pelo ricochete numa superfície: o seu tiro chega ao alvo mesmo com cobertura e sem linha direta até ele.
-> - **Supressão:** Você faz fogo de cobertura sobre uma área para distrair quem está nela, sem escolher um alvo. Você gasta a sua Ação Primária de ataque e rola o seu ataque uma vez: o resultado vale para cada personagem em cena, comparado com a [[sistemas/resolucao-de-cenas/atributos-e-especialidades#vontade|Coragem]] passiva de cada um. Quem tem Coragem passiva menor que o seu resultado busca cobertura ou fica atrás da cobertura onde já está. O seu dano é ilustrativo e interpretativo: o narrador decide os efeitos no cenário. Para personagem sem ficha, o narrador estima a Coragem passiva pela Vontade: Vontade 3 vale 12, e o público geral e muitas crianças tendem a Vontade 2, Coragem passiva 8.
 >
 > ### Modificadores de Dano
 >

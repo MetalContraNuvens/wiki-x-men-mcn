@@ -193,7 +193,7 @@ A sua arma é um objeto que você carrega e usa. O dano é do seu **ataque** com
 
 > [!note]- <span id="pontaria-disparo"></span>Pontaria: Disparo
 >
-> Você atira com a sua arma usando Disparo, especialidade de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]]; quando você lança a sua arma com a mão, você usa Arremesso, pelos valores da especialidade acima. Com [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]], o seu tiro contorna cobertura e linha direta; com Supressão, você faz fogo de cobertura, sem alvo, no [[sistemas/resolucao-de-cenas/combate#ataque|Combate]].
+> Você atira com a sua arma usando Disparo, especialidade de [[sistemas/resolucao-de-cenas/atributos-e-especialidades#pontaria|Pontaria]]; quando você lança a sua arma com a mão, você usa Arremesso, pelos valores da especialidade acima. Com [[sistemas/resolucao-de-cenas/combate#modificadores-de-ataque|Ricochete]], o seu tiro contorna cobertura e linha direta; com [[sistemas/resolucao-de-cenas/combate#supressão|Supressão]], manobra de Foco de Ação Primária, você faz fogo de cobertura sobre uma área para distrair quem está nela.
 >
 > Arma é objeto; quem tem dano é o ataque. A sua arma é de luta ou de
 > tiro: um fuzil e uma lâmina são itens separados, e para furar de perto
