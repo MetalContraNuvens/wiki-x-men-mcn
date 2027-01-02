@@ -46,7 +46,7 @@ Em 1985, as duas famílias chegaram a Coronado City com malas e expectativas que
 
 Heywood não era o que o prospecto mostrava.
 
-O prospecto mostrava o Centro Corporativo, as torres de New Harbor, a baía de Del Coronado refletindo uma cidade que parecia ter sido projetada por alguém que acreditava genuinamente que a arquitetura podia resolver a condição humana. O que o prospecto não mostrava era que Coronado City em 1985 era um canteiro de obras com aspirações de utopia — que os bairros onde pessoas como Sérgio e Roberto inevitavelmente acabariam ficando eram os bairros que a cidade ainda estava decidindo se ia terminar de construir.
+O prospecto mostrava o Centro Corporativo, as torres de [[locais/new-harbor|New Harbor]], a baía de Del Coronado refletindo uma cidade que parecia ter sido projetada por alguém que acreditava genuinamente que a arquitetura podia resolver a condição humana. O que o prospecto não mostrava era que Coronado City em 1985 era um canteiro de obras com aspirações de utopia — que os bairros onde pessoas como Sérgio e Roberto inevitavelmente acabariam ficando eram os bairros que a cidade ainda estava decidindo se ia terminar de construir.
 
 Heywood tinha suas próprias regras, sua própria estética de sobrevivência, seu próprio código de quem merecia respeito e por quê. As duas famílias brasileiras chegaram sem entender esse código e aprenderam da forma que se aprende o que não te é ensinado: errando, observando, ajustando.
 
