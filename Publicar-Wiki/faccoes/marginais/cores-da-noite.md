@@ -26,7 +26,7 @@ Roxy é a que sabe ler as pessoas, nas palavras de Marianne — foi ela quem ale
 
 Bia é artista, inspirada em Marianne. Um quadro dela, de uma borboleta com púrpura imperial que Marianne nunca tinha visto, rendeu bolsa na faculdade e cerca de 5.000 em leilão, parte ficando com o professor que agenciou a venda; antes disso ela não era pichadora nem artista. A tinta rara veio de presente do sugar — as versões sobre a origem não batem, e depois ela mesma indicou a feira noturna de Pacífica como lugar de pigmentos raros.
 
-O sugar, ciumento, paga um apartamento luxuoso em New Harbor, comida e roupa; Bia lava, limpa e cuida da casa, guarda dinheiro, não conta a ele da faculdade e não pisa no clube desde que o encontrou. Divide casa com Roxy, e o apartamento do sugar é o refúgio dela. Não tem celular — o contato era pelo apartamento — e não é de faltar aos estudos.
+O sugar, ciumento, paga um apartamento luxuoso em [[locais/new-harbor|New Harbor]], comida e roupa; Bia lava, limpa e cuida da casa, guarda dinheiro, não conta a ele da faculdade e não pisa no clube desde que o encontrou. Divide casa com Roxy, e o apartamento do sugar é o refúgio dela. Não tem celular — o contato era pelo apartamento — e não é de faltar aos estudos.
 
 Na primeira temporada, Bia parou de aparecer no trabalho e de responder às amigas. Dois dias depois, o porteiro do prédio negou que ela estivesse no apartamento, e ela continuou sem voltar para a casa que divide com Roxy, onde as coisas dela ficaram. Nas sessões seguintes, as amigas a citam como desaparecida.
 
