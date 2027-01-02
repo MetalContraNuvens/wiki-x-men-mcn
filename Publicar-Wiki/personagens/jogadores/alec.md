@@ -6,15 +6,19 @@ aliases:
   - "Alec O’Neil"
 ---
 
+![Alec O’Neil, o Eco, de microfone na mão em palco industrial sob luz magenta e âmbar](../../imagens/personagens/jogadores/alec/alec-eco-ficha.jpg)
+
 ## O Eco de Coronado
 
 ### I. Subfrequência (Subfrequency) | 1984 – 1990
 
-Nas sombras periféricas de Heywood, em 1984, aos 8 anos, Alec descobriu que o silêncio era uma ilusão. Para ele, o mundo era um bombardeio de frequências emocionais que ele não conseguia desligar. Ele possuía uma inteligência existencial precoce, ouvindo o que os adultos escondiam: a mágoa dos pais e o peso do cansaço operário.
+Nas sombras periféricas de [[locais/heywood|Heywood]], em 1984, aos 8 anos, Alec descobriu que o silêncio era uma ilusão. Para ele, o mundo era um bombardeio de frequências emocionais que ele não conseguia desligar. Ele possuía uma inteligência existencial precoce, ouvindo o que os adultos escondiam: a mágoa dos pais e o peso do cansaço operário.
 
 Nesta fase de isolamento, Alec sentia que sua natureza — tanto sua atração por outros garotos quanto sua mente que ecoava a dor alheia — o colocava em uma "subfrequência" que ninguém mais ouvia. Sua voz surgiu como o único instrumento capaz de organizar essa dissonância, transformando o ruído branco da cidade em sua primeira soberania musical.
 
 ### II. Armadura de Vidro (Glass Armor) | 1990 – 1995
+
+![Alec diante do espelho rachado do camarim, com o reflexo sorrindo como o ídolo glam que ele apresentava ao público](../../imagens/personagens/jogadores/alec/alec-armadura-de-vidro.jpg)
 
 Em 1990, aos 14 anos, a vida de Alec colidiu com a de [[personagens/npcs/julian-vane|Julian Vane]] (17 anos). Juntos, fundaram a banda [[faccoes/marginais/the-echoes|The Echoes]], uma fusão de guitarras viscerais e sintetizadores etéreos. Julian foi o primeiro a ouvir a verdadeira nota de Alec. No entanto, em [[cenario|Coronado City]], ser diferente era um alvo nas costas.
 
@@ -41,6 +45,8 @@ Em maio de 1997, aos 21 anos, Alec retornou aos palcos com a banda. O show de co
 ## Mutação
 
 Alec é um mutante. Sua mutação é o [[poderes/mimetismo|Mimetismo]] — as assinaturas biológicas e emocionais dos outros, sua arquitetura fisiológica e seu sistema límbico —, que ele exerce através das técnicas do **Mimetismo Empático** e da **Ressonância Límbica**.
+
+![Alec cantando de olhos fechados enquanto anéis gráficos de ressonância se espalham da sua voz sobre a plateia](../../imagens/personagens/jogadores/alec/alec-ressonancia-limbica.jpg)
 
 ## Sessões em que aparece
 
